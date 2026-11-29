@@ -14,6 +14,103 @@
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
 <main><h1 id="저장과-배포">저장과 배포</h1>
+<p><a id="platform-structure"></a></p>
+<h2
+id="2026-11-29--게임-저장소의-웹iosandroid-구조-로컬--미공개">2026-11-29
+· 게임 저장소의 웹·iOS·Android 구조 (로컬 · 미공개)</h2>
+<p>프로젝트 담당자의 요청으로 게임 저장소 <code>main</code>을
+웹·iOS·Android 세 갈래 구조로 정리했다. 로컬 커밋까지만 했고 GitHub
+업로드, 테스트 사이트, 공개 Pages에는 반영하지 않았다. 공개하려면 <a
+href="#development-workflow">테스트·공개 절차</a>에 따라 프로젝트
+담당자의 최종 승인이 필요하다.</p>
+<table>
+<thead>
+<tr>
+<th>폴더</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>web/</code></td>
+<td>웹 게임 원본. 파일 내용은 그대로 두고 위치만 옮겼다.</td>
+</tr>
+<tr>
+<td><code>ios/</code></td>
+<td>Capacitor iOS 앱(Xcode). 이전에는 <code>codex/ios-capacitor</code>
+브랜치에만 있었다.</td>
+</tr>
+<tr>
+<td><code>android/</code></td>
+<td>Capacitor 8.6.3 Android 앱(Android Studio). 이번에 새로 만들었다.
+iOS 전용 탭 바 대신 웹의 하단 메뉴를 쓴다.</td>
+</tr>
+<tr>
+<td><code>mobile/</code></td>
+<td><code>web/</code>을 앱용 <code>www/</code>로 복사하는 빌드
+스크립트와 앱 전용 기능</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>공개 배포 방식 변경:</strong> 이 구조가 <code>main</code>에
+올라가면 Pages는 <code>.github/workflows/pages.yml</code>이
+<code>web/</code> 폴더를 배포한다. 올리기 전에 <strong>Settings → Pages
+→ Source</strong>를 <strong>GitHub Actions</strong>로 바꿔야 한다. 기존
+설정(main / root)으로 두면 공개 게임이 열리지 않는다.</li>
+<li><strong>앱 반영:</strong> 게임 수정은 <code>web/</code>에서 하고
+<code>npm run ios:sync</code>, <code>npm run android:sync</code>로 앱에
+복사한다.</li>
+<li><strong>Android 빌드 환경:</strong> Gradle 8.14.3은 JDK 21에서
+실행된다. Android Studio 2026.2 내장 JDK 25로는
+실패한다(<code>Unsupported class file major version 69</code>).</li>
+<li><strong>함께 커밋한 작업분:</strong> 커밋되지 않은 채 남아 있던 두
+작업을 별도 커밋으로 넣었다. 설치물 카드 이름을 맨 위에 두는 변경은 <a
+href="log.html">테스트판에만 적용된 변경</a>과 같은 취지이며, 공개
+승인은 확인되지 않았다. 다른 하나는 iOS 모달 포커스와 탭 바
+수정이다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>확인</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>자동 테스트 <code>npm test</code></td>
+<td>14개 통과</td>
+</tr>
+<tr>
+<td>iOS 시뮬레이터용 빌드</td>
+<td>성공</td>
+</tr>
+<tr>
+<td>Android 디버그 APK</td>
+<td>성공 (JDK 21)</td>
+</tr>
+<tr>
+<td>앱에 들어간 게임 빌드</td>
+<td>1.13.81-notes-dec01</td>
+</tr>
+<tr>
+<td>시뮬레이터·에뮬레이터·실기기 실행, Actions 배포</td>
+<td>미확인</td>
+</tr>
+</tbody>
+</table>
+<p>로컬 커밋 <code>d23c376</code>(iOS 브랜치 병합) ·
+<code>baa9c7c</code>(구조 정리) · <code>96081e7</code>(남아 있던
+작업분). 근거 · <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-29-platform-structure/verification.json">검증
+기록 전사</a> · <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-29-platform-structure/pages.yml">Pages
+워크플로</a> · <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-29-platform-structure/mobile-README.md">모바일
+개발 안내</a> · <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-29-platform-structure/DEPLOY.md">배포
+안내</a></p>
 <h2 id="2026-11-29--생활-수첩과-은하계-성장-지도-공개">2026-11-29 · 생활
 수첩과 은하계 성장 지도 공개</h2>
 <p>생활 수첩의 최근·과거 제목과 반짝이 안내를 정리하고, 성장 지도의 레벨
@@ -74,7 +171,7 @@ href="https://github.com/crazyjamy/dustgame/commit/b1e6e445a61e2f8f83d7a78467b4c
 적용과 공개 적용을 구분해 기록한다.</p>
 <ul>
 <li>기준 날짜: 2026-11-25 · v1.13.81</li>
-<li>최종 수정일: 2026-11-27</li>
+<li>최종 수정일: 2026-11-29</li>
 <li>출처: <a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/VERSION.json">버전
 파일</a>, <a
@@ -124,32 +221,32 @@ href="https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/">일반
 테스트</a></p>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>장면</th>
 <th>확인 방법</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>빈 은하계</td>
 <td>보유 별 0마리와 모든 별을 보관한 상태를 각각 확인한다.</td>
 </tr>
-<tr class="even">
+<tr>
 <td>별 상세</td>
 <td>50종에서 별과 Lv.1~6을 고른다. 헬리아와 유로파의 두 번째 손길은 바로
 열 수 있다.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>이야기 미리보기</td>
 <td>첫인사, 성장 이야기 5편, 후일담 4편을 바로 읽는다. 미리보기는
 읽음이나 보상을 기록하지 않는다.</td>
 </tr>
-<tr class="even">
+<tr>
 <td>합치기 직전</td>
 <td>같은 종류 두 별을 준비한다. Lv.1~5 중 고른 별과 Lv.1 별을 직접 합쳐
 다음 이야기의 해금과 읽음을 확인한다.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>엽서 귀환</td>
 <td>첫 엽서와 이미 받은 엽서를 각각 준비한다. 귀환 보상 버튼으로 최초
 자동 표시와 중복 수령을 확인한다.</td>
@@ -201,34 +298,34 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUI
 <h2 id="최신-배포-상태">최신 배포 상태</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>채널</th>
 <th>확인 결과</th>
 <th>근거</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>비공개 테스트 사이트</td>
 <td><strong>v1.13.81</strong> · 2026-11-24 배포 성공</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">S26
 버전 파일</a></td>
 </tr>
-<tr class="even">
+<tr>
 <td>공개 게임 저장소 <code>main</code></td>
 <td><strong>1.13.81-bd316faf</strong> · 2026-11-27</td>
 <td><a
 href="https://github.com/crazyjamy/dustgame/blob/main/VERSION.json">저장소
 버전 파일</a></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>공개 GitHub Pages</td>
 <td><strong>1.13.81-bd316faf</strong> · 2026-11-27</td>
 <td><a href="https://crazyjamy.github.io/dustgame/VERSION.json">라이브
 버전 파일</a></td>
 </tr>
-<tr class="even">
+<tr>
 <td>GitHub 업로드용 패키지</td>
 <td><strong>v1.13.81</strong> · 압축과 참조 경로 검사 통과</td>
 <td><a
@@ -242,39 +339,39 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">
 <h2 id="이전에-확보한-v141-파일">이전에 확보한 v1.4.1 파일</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>항목</th>
 <th>제공 파일에 적힌 값</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>version</td>
 <td>1.4.1</td>
 </tr>
-<tr class="even">
+<tr>
 <td>build</td>
 <td>1.4.1-1d15f0c9</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>sourceCommit</td>
 <td>1d15f0c9da5057dbb3087e81420521fdcfca33c8</td>
 </tr>
-<tr class="even">
+<tr>
 <td>basePath</td>
 <td>/dustgame/</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>게임 저장소</td>
 <td><a
 href="https://github.com/crazyjamy/dustgame">https://github.com/crazyjamy/dustgame</a></td>
 </tr>
-<tr class="even">
+<tr>
 <td>안내에 적힌 게임 주소</td>
 <td><a
 href="https://crazyjamy.github.io/dustgame/">https://crazyjamy.github.io/dustgame/</a></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>위키 저장소</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki">https://github.com/crazyjamy/lmmwiki</a></td>
@@ -288,38 +385,38 @@ href="https://github.com/crazyjamy/lmmwiki">https://github.com/crazyjamy/lmmwiki
 <h3 id="저장-방식">저장 방식</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>항목</th>
 <th>확인한 내용</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>저장 위치</td>
 <td>브라우저 localStorage의 <code>tiny-dust-club-v1</code> 키</td>
 </tr>
-<tr class="even">
+<tr>
 <td>기기·브라우저 이동</td>
 <td>JSON 내보내기·불러오기 기능으로 안내</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>내보내기 형식</td>
 <td><code>tiny-dust-save</code>, schemaVersion 3</td>
 </tr>
-<tr class="even">
+<tr>
 <td>불러오기 지원</td>
 <td>해당 형식의 스키마 2·3과 기존 상태 JSON</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>파일 크기 제한</td>
 <td>UTF-8 기준 5MB 이하</td>
 </tr>
-<tr class="even">
+<tr>
 <td>안전장치</td>
 <td>불러오기 전 요약 확인, 불러오기·초기화 전 최근 기록 한 개를
 복구용으로 보관</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>서버 계정 동기화</td>
 <td>이번 확인 범위에서 구현을 발견하지 못함. 도입 계획은 미확인</td>
 </tr>
@@ -338,21 +435,21 @@ href="https://github.com/crazyjamy/lmmwiki">https://github.com/crazyjamy/lmmwiki
 <h3 id="검증-범위">검증 범위</h3>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>버전</th>
 <th>확인한 내용</th>
 <th>확인하지 않은 내용</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>v1.13.35</td>
 <td>자동 테스트 155개 통과. 이전 저장 유지, 후일담·개체별 기록, 합치기와
 읽음 상태 보존 검증. Chrome PC·390px 미리보기에서 기록 넘기기, 개인 기록
 분리, 팝업과 단서 카드, 새 이름 확인</td>
 <td>iPhone Safari 실기기, 실제 저장 용량 초과 화면 등 전체 환경</td>
 </tr>
-<tr class="even">
+<tr>
 <td>v1.13.63</td>
 <td>소스 자동 테스트 156개 통과, ZIP 압축 검사 통과 (<a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/verification.json">S23</a>)</td>
