@@ -1,5 +1,9 @@
 # 저장과 배포
 
+## 2026-11-29 · 생활 수첩과 은하계 성장 지도 공개
+
+생활 수첩의 최근·과거 제목과 반짝이 안내를 정리하고, 성장 지도의 레벨 비교표와 상세 화면 이동 버튼을 공개 게임에 반영했다. 빌드 1.13.81-49b24e6e · 공개용 기능 테스트 180개 통과. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5e2a58f208b6eae88809a49a0b114ed0a8ed1895) · [디자인 기준](design-guide.md#secondary-navigation)
+
 ## 2026-11-29 · 시각 위계·명도·간격과 게임 안내 공개
 
 테스트판 v256–258의 디자인과 문구 점검 결과를 공개 게임에 반영했다. 재료 구매, 설치물 획득·강화, 탐험 귀환 및 월간 이야기 안내를 포함한다. 공개 빌드는 1.13.81-cf4d2669다. [점검 결과](design-guide.md#review) · [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5526c5b969825471baa64bd18a984eee51ae47f5)
