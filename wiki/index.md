@@ -99,7 +99,7 @@
 | 채널 | 확인한 버전 | 근거 |
 | --- | --- | --- |
 | 비공개 테스트 사이트 | **v1.13.81** · 2026-11-24 배포 성공 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
-| 공개 게임 저장소 `main` | **v1.13.81** | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/main/VERSION.json) |
+| 공개 게임 저장소 `main` | **v1.13.81** | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/main/web/VERSION.json) |
 | 공개 GitHub Pages | **v1.13.81** | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) |
 | GitHub 업로드용 패키지 | **v1.13.81** · 압축과 참조 경로 검사 통과 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
 

@@ -70,4 +70,4 @@
 
 ## 게임 변경 작업
 
-게임 변경을 시작할 때 [개발 변경의 테스트·공개 절차](wiki/save-release.md#development-workflow)를 따른다. 일반 테스트와 DEV에서 확인한 내용을 기록하고 프로젝트 담당자가 최종 승인한 범위만 공개한다.
+게임 변경을 시작할 때 [개발 변경의 테스트·공개 절차](wiki/save-release.md#development-workflow)를 따른다. 일반 테스트와 DEV에서 확인한 내용을 기록하고 프로젝트 담당자가 최종 승인한 범위만 공개한다. 게임 저장소의 웹 게임 원본은 `web/`, iOS는 `ios/`, Android는 `android/`에 있다(2026-11-29 구조 변경, [저장과 배포](wiki/save-release.md#platform-structure)).
