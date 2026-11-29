@@ -1,5 +1,11 @@
 # 자료 목록과 출처
 
+## 2026-11-29 · 게임 저장소 구조 정리
+
+S29 · 게임 저장소 `main` 로컬 커밋 `baa9c7c`·`96081e7`(미업로드)의 설정 파일과 안내 문서 사본. 빌드 1.13.81-notes-dec01. `verification.json`은 원본 파일이 아니라 이 작업의 도구 실행 결과를 전사한 기록이다. [구조와 확인 범위](save-release.md#platform-structure)
+
+근거 · [패키지 설정](../raw/2026-11-29-platform-structure/package.json) · [Pages 워크플로](../raw/2026-11-29-platform-structure/pages.yml) · [모바일 개발 안내](../raw/2026-11-29-platform-structure/mobile-README.md) · [배포 안내](../raw/2026-11-29-platform-structure/DEPLOY.md) · [빌드 기록](../raw/2026-11-29-platform-structure/VERSION.json) · [검증 기록 전사](../raw/2026-11-29-platform-structure/verification.json)
+
 ## 2026-11-29 · 두 필자의 이야기 노트
 
 프로젝트 담당자가 루미와 나리의 노트를 분리하고 이야기 전반의 접이식 표시를 점검해 달라고 요청했다. 테스트판 262 소스 `52265e5a`의 이야기 화면, 별·별자리·설치물 원고, 일반 플레이와 DEV 장면을 대조했다. [표시 기준](design-guide.md#story-notes) · [검증 기록](log.md)

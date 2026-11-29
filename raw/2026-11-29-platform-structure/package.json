@@ -1,0 +1,27 @@
+{
+  "name": "dustgame-mobile",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "build:mobile": "node mobile/build.mjs",
+    "ios:sync": "npm run build:mobile -- --ios && node mobile/build-ios-icons.mjs && cap sync ios",
+    "ios:open": "cap open ios",
+    "android:sync": "npm run build:mobile -- --android && cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/filesystem": "8.1.5",
+    "@capacitor/haptics": "8.0.2",
+    "@capacitor/ios": "8.6.3",
+    "@capacitor/share": "8.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3",
+    "esbuild": "0.28.2"
+  }
+}

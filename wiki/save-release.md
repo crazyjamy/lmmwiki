@@ -1,5 +1,33 @@
 # 저장과 배포
 
+<a id="platform-structure"></a>
+
+## 2026-11-29 · 게임 저장소의 웹·iOS·Android 구조 (로컬 · 미공개)
+
+프로젝트 담당자의 요청으로 게임 저장소 `main`을 웹·iOS·Android 세 갈래 구조로 정리했다. 로컬 커밋까지만 했고 GitHub 업로드, 테스트 사이트, 공개 Pages에는 반영하지 않았다. 공개하려면 [테스트·공개 절차](#development-workflow)에 따라 프로젝트 담당자의 최종 승인이 필요하다.
+
+| 폴더 | 내용 |
+| --- | --- |
+| `web/` | 웹 게임 원본. 파일 내용은 그대로 두고 위치만 옮겼다. |
+| `ios/` | Capacitor iOS 앱(Xcode). 이전에는 `codex/ios-capacitor` 브랜치에만 있었다. |
+| `android/` | Capacitor 8.6.3 Android 앱(Android Studio). 이번에 새로 만들었다. iOS 전용 탭 바 대신 웹의 하단 메뉴를 쓴다. |
+| `mobile/` | `web/`을 앱용 `www/`로 복사하는 빌드 스크립트와 앱 전용 기능 |
+
+- **공개 배포 방식 변경:** 이 구조가 `main`에 올라가면 Pages는 `.github/workflows/pages.yml`이 `web/` 폴더를 배포한다. 올리기 전에 **Settings → Pages → Source**를 **GitHub Actions**로 바꿔야 한다. 기존 설정(main / root)으로 두면 공개 게임이 열리지 않는다.
+- **앱 반영:** 게임 수정은 `web/`에서 하고 `npm run ios:sync`, `npm run android:sync`로 앱에 복사한다.
+- **Android 빌드 환경:** Gradle 8.14.3은 JDK 21에서 실행된다. Android Studio 2026.2 내장 JDK 25로는 실패한다(`Unsupported class file major version 69`).
+- **함께 커밋한 작업분:** 커밋되지 않은 채 남아 있던 두 작업을 별도 커밋으로 넣었다. 설치물 카드 이름을 맨 위에 두는 변경은 [테스트판에만 적용된 변경](log.md)과 같은 취지이며, 공개 승인은 확인되지 않았다. 다른 하나는 iOS 모달 포커스와 탭 바 수정이다.
+
+| 확인 | 결과 |
+| --- | --- |
+| 자동 테스트 `npm test` | 14개 통과 |
+| iOS 시뮬레이터용 빌드 | 성공 |
+| Android 디버그 APK | 성공 (JDK 21) |
+| 앱에 들어간 게임 빌드 | 1.13.81-notes-dec01 |
+| 시뮬레이터·에뮬레이터·실기기 실행, Actions 배포 | 미확인 |
+
+로컬 커밋 `d23c376`(iOS 브랜치 병합) · `baa9c7c`(구조 정리) · `96081e7`(남아 있던 작업분). 근거 · [검증 기록 전사](../raw/2026-11-29-platform-structure/verification.json) · [Pages 워크플로](../raw/2026-11-29-platform-structure/pages.yml) · [모바일 개발 안내](../raw/2026-11-29-platform-structure/mobile-README.md) · [배포 안내](../raw/2026-11-29-platform-structure/DEPLOY.md)
+
 ## 2026-11-29 · 생활 수첩과 은하계 성장 지도 공개
 
 생활 수첩의 최근·과거 제목과 반짝이 안내를 정리하고, 성장 지도의 레벨 비교표와 상세 화면 이동 버튼을 공개 게임에 반영했다. 빌드 1.13.81-49b24e6e · 공개용 기능 테스트 180개 통과. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5e2a58f208b6eae88809a49a0b114ed0a8ed1895) · [디자인 기준](design-guide.md#secondary-navigation)
@@ -31,7 +59,7 @@
 2026-11-26 프로젝트 담당자 결정. 새 기능과 수정은 테스트 사이트에서 먼저 확인한다. 프로젝트 담당자가 해당 변경을 명시적으로 **최종**이라고 확정한 뒤에만 게임 저장소 `crazyjamy/dustgame`과 공개 GitHub Pages에 반영한다. 테스트 요청이나 위키 기록 요청은 공개 승인으로 취급하지 않는다. 위키에는 테스트 적용과 공개 적용을 구분해 기록한다.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-11-27
+- 최종 수정일: 2026-11-29
 - 출처: [버전 파일](../raw/v1.4.1/source/VERSION.json), [배포 안내](../raw/v1.4.1/source/DEPLOY.md), [화면·저장 처리](../raw/v1.4.1/source/dust.mjs), [기록 내보내기·불러오기](../raw/v1.4.1/source/save-files.mjs), [플레이어 설정](../raw/v1.4.1/source/player-settings.mjs)
 - 상태: 2026-11-24 테스트 배포와 공개 버전 확인. 저장 키와 내보내기 스키마는 v1.13.12 코드에서도 확인했습니다.
 
