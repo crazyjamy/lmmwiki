@@ -8,7 +8,7 @@
 
 - **공개 결과:** `main` `5cb46a4..88f9a59`를 올렸다. Pages Source를 GitHub Actions로 바꾼 뒤 **Deploy web to Pages**가 성공했고, 공개 주소는 HTTP 200으로 열린다. [배포 기록 전사](../raw/2026-11-29-public-release/deploy-record.json) · [라이브 버전 파일](../raw/2026-11-29-public-release/live-VERSION.json)
 - **함께 공개한 화면 변경:** 설치물 카드 이름을 카드 맨 위에 둔다. 상점 모아의 효과 문구는 [혜택 문구 기준](design-guide.md)에 맞춰 `골드 한 번에 수령`으로 줄였다(영어 `Collect all gold at once`).
-- **빌드 표기:** 라이브 `VERSION.json`은 `1.13.81-notes-dec01`이고, `sourceCommit`은 `52265e5a`로 이번 커밋에서 갱신하지 않았다.
+- **빌드 표기:** 공개 직후 라이브 `VERSION.json`은 `1.13.81-notes-dec01`(sourceCommit `52265e5a`)로 남아 있었다. 같은 날 커밋 `117de80`에서 빌드를 **`1.13.81-88f9a59f`**(sourceCommit `88f9a59`)로 바꾸고, 바뀐 파일의 `?v=` 캐시 표기도 갱신했다. Actions 배포가 성공했고 라이브 버전 파일에서 새 표기를 확인했다. [라이브 버전 파일](../raw/2026-11-29-build-88f9a59f/live-VERSION.json)
 - **미확인:** 공개 페이지에서 브라우저로 직접 플레이하는 확인은 하지 않았다. 앱 스토어나 TestFlight 배포도 하지 않았다.
 
 | 폴더 | 내용 |
@@ -129,8 +129,8 @@ GitHub Pages용 빌드 식별자는 **1.13.81-d7b619b5**입니다. 기존 엽서
 | 채널 | 확인 결과 | 근거 |
 | --- | --- | --- |
 | 비공개 테스트 사이트 | **v1.13.81** · 2026-11-24 배포 성공 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
-| 공개 게임 저장소 `main` | **1.13.81-notes-dec01** · 2026-11-29 · 커밋 `88f9a59` | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/main/web/VERSION.json) |
-| 공개 GitHub Pages | **1.13.81-notes-dec01** · 2026-11-29 · Actions 배포 | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) · [배포 기록](../raw/2026-11-29-public-release/deploy-record.json) |
+| 공개 게임 저장소 `main` | **1.13.81-88f9a59f** · 2026-11-29 · 커밋 `117de80` | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/main/web/VERSION.json) |
+| 공개 GitHub Pages | **1.13.81-88f9a59f** · 2026-11-29 · Actions 배포 | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) · [보관본](../raw/2026-11-29-build-88f9a59f/live-VERSION.json) · [배포 기록](../raw/2026-11-29-public-release/deploy-record.json) |
 | GitHub 업로드용 패키지 | **v1.13.81** · 압축과 참조 경로 검사 통과 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
 
 [전체 배포 이력](release-history.md)에서 배포 시각과 변경 사항을 볼 수 있습니다.

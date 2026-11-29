@@ -1,5 +1,9 @@
 # 자료 목록과 출처
 
+## 2026-11-29 · 공개 빌드 표기
+
+S31 · 공개 주소에서 받은 `VERSION.json` 원본. 빌드 `1.13.81-88f9a59f`, 게임 커밋 `117de80` 배포 후. [라이브 버전 파일](../raw/2026-11-29-build-88f9a59f/live-VERSION.json)
+
 ## 2026-11-29 · 게임 공개 배포
 
 S30 · `crazyjamy/dustgame` `main` `88f9a59` 공개 배포. `live-VERSION.json`은 공개 주소에서 받은 원본이다. `deploy-record.json`은 push·Actions·라이브 확인 결과를 전사한 기록이다. [공개 결과](save-release.md#platform-structure)
