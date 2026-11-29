@@ -8,7 +8,7 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-[게임 디자인 점검 결과](design-guide.md#review) · [시각 위계](design-guide.md#hierarchy) · [명도와 간격](design-guide.md#contrast-spacing) · [문구와 행동](design-guide.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
+[이야기 노트 표시 기준](design-guide.md#story-notes) · [게임 디자인 점검 결과](design-guide.md#review) · [시각 위계](design-guide.md#hierarchy) · [명도와 간격](design-guide.md#contrast-spacing) · [문구와 행동](design-guide.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
 ## 주제별 문서
 
@@ -58,7 +58,7 @@
 
 ## 2026-11-26 · 88개 별자리 월간 이야기
 
-[월간 원고 88개 전체](monthly-constellations.md)에서 별자리를 고르면 5편의 이야기, 루미의 접힌 관측 노트, 완성 엽서를 함께 읽을 수 있습니다.
+[월간 원고 88개 전체](monthly-constellations.md)에서 별자리를 고르면 5편의 이야기, 루미의 관측 노트, 완성 엽서를 함께 읽을 수 있습니다.
 
 ## 2026-11-25 · 랜덤 탐험 엽서와 가구 도안
 
