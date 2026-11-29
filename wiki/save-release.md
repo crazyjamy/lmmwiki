@@ -2,9 +2,14 @@
 
 <a id="platform-structure"></a>
 
-## 2026-11-29 · 게임 저장소의 웹·iOS·Android 구조 (로컬 · 미공개)
+## 2026-11-29 · 게임 저장소의 웹·iOS·Android 구조 공개
 
-프로젝트 담당자의 요청으로 게임 저장소 `main`을 웹·iOS·Android 세 갈래 구조로 정리했다. 로컬 커밋까지만 했고 GitHub 업로드, 테스트 사이트, 공개 Pages에는 반영하지 않았다. 공개하려면 [테스트·공개 절차](#development-workflow)에 따라 프로젝트 담당자의 최종 승인이 필요하다.
+프로젝트 담당자의 요청으로 게임 저장소 `main`을 웹·iOS·Android 세 갈래 구조로 정리했다. 처음에는 로컬에만 커밋했다. 이후 프로젝트 담당자가 이날 반영한 변경을 모두 GitHub에 올리도록 요청해 공개했다. 비공개 테스트 사이트는 거치지 않았다.
+
+- **공개 결과:** `main` `5cb46a4..88f9a59`를 올렸다. Pages Source를 GitHub Actions로 바꾼 뒤 **Deploy web to Pages**가 성공했고, 공개 주소는 HTTP 200으로 열린다. [배포 기록 전사](../raw/2026-11-29-public-release/deploy-record.json) · [라이브 버전 파일](../raw/2026-11-29-public-release/live-VERSION.json)
+- **함께 공개한 화면 변경:** 설치물 카드 이름을 카드 맨 위에 둔다. 상점 모아의 효과 문구는 [혜택 문구 기준](design-guide.md)에 맞춰 `골드 한 번에 수령`으로 줄였다(영어 `Collect all gold at once`).
+- **빌드 표기:** 라이브 `VERSION.json`은 `1.13.81-notes-dec01`이고, `sourceCommit`은 `52265e5a`로 이번 커밋에서 갱신하지 않았다.
+- **미확인:** 공개 페이지에서 브라우저로 직접 플레이하는 확인은 하지 않았다. 앱 스토어나 TestFlight 배포도 하지 않았다.
 
 | 폴더 | 내용 |
 | --- | --- |
@@ -13,10 +18,10 @@
 | `android/` | Capacitor 8.6.3 Android 앱(Android Studio). 이번에 새로 만들었다. iOS 전용 탭 바 대신 웹의 하단 메뉴를 쓴다. |
 | `mobile/` | `web/`을 앱용 `www/`로 복사하는 빌드 스크립트와 앱 전용 기능 |
 
-- **공개 배포 방식 변경:** 이 구조가 `main`에 올라가면 Pages는 `.github/workflows/pages.yml`이 `web/` 폴더를 배포한다. 올리기 전에 **Settings → Pages → Source**를 **GitHub Actions**로 바꿔야 한다. 기존 설정(main / root)으로 두면 공개 게임이 열리지 않는다.
+- **공개 배포 방식:** Pages는 `.github/workflows/pages.yml`이 `web/` 폴더를 배포한다. 게임 파일을 저장소 루트에 올리면 배포되지 않는다. 워크플로 파일을 올리려면 GitHub 토큰에 `workflow` 권한이 필요하다.
 - **앱 반영:** 게임 수정은 `web/`에서 하고 `npm run ios:sync`, `npm run android:sync`로 앱에 복사한다.
 - **Android 빌드 환경:** Gradle 8.14.3은 JDK 21에서 실행된다. Android Studio 2026.2 내장 JDK 25로는 실패한다(`Unsupported class file major version 69`).
-- **함께 커밋한 작업분:** 커밋되지 않은 채 남아 있던 두 작업을 별도 커밋으로 넣었다. 설치물 카드 이름을 맨 위에 두는 변경은 [테스트판에만 적용된 변경](log.md)과 같은 취지이며, 공개 승인은 확인되지 않았다. 다른 하나는 iOS 모달 포커스와 탭 바 수정이다.
+- **함께 커밋한 작업분:** 커밋되지 않은 채 남아 있던 두 작업을 별도 커밋 `96081e7`으로 넣었다. 하나는 설치물 카드 이름을 맨 위에 두는 변경으로, [테스트판 변경](log.md)과 같은 취지다. 다른 하나는 iOS 모달 포커스와 탭 바 수정이다. 둘 다 위 요청에 따라 공개했다.
 
 | 확인 | 결과 |
 | --- | --- |
@@ -24,9 +29,10 @@
 | iOS 시뮬레이터용 빌드 | 성공 |
 | Android 디버그 APK | 성공 (JDK 21) |
 | 앱에 들어간 게임 빌드 | 1.13.81-notes-dec01 |
-| 시뮬레이터·에뮬레이터·실기기 실행, Actions 배포 | 미확인 |
+| Actions Pages 배포 | 성공 (`88f9a59`) |
+| 시뮬레이터·에뮬레이터·실기기 실행 | 미확인 |
 
-로컬 커밋 `d23c376`(iOS 브랜치 병합) · `baa9c7c`(구조 정리) · `96081e7`(남아 있던 작업분). 근거 · [검증 기록 전사](../raw/2026-11-29-platform-structure/verification.json) · [Pages 워크플로](../raw/2026-11-29-platform-structure/pages.yml) · [모바일 개발 안내](../raw/2026-11-29-platform-structure/mobile-README.md) · [배포 안내](../raw/2026-11-29-platform-structure/DEPLOY.md)
+커밋 `d23c376`(iOS 브랜치 병합) · `baa9c7c`(구조 정리) · `96081e7`(남아 있던 작업분) · `88f9a59`(모아 문구). 근거 · [검증 기록 전사](../raw/2026-11-29-platform-structure/verification.json) · [Pages 워크플로](../raw/2026-11-29-platform-structure/pages.yml) · [모바일 개발 안내](../raw/2026-11-29-platform-structure/mobile-README.md) · [배포 안내](../raw/2026-11-29-platform-structure/DEPLOY.md)
 
 ## 2026-11-29 · 생활 수첩과 은하계 성장 지도 공개
 
@@ -123,8 +129,8 @@ GitHub Pages용 빌드 식별자는 **1.13.81-d7b619b5**입니다. 기존 엽서
 | 채널 | 확인 결과 | 근거 |
 | --- | --- | --- |
 | 비공개 테스트 사이트 | **v1.13.81** · 2026-11-24 배포 성공 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
-| 공개 게임 저장소 `main` | **1.13.81-bd316faf** · 2026-11-27 | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/main/VERSION.json) |
-| 공개 GitHub Pages | **1.13.81-bd316faf** · 2026-11-27 | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) |
+| 공개 게임 저장소 `main` | **1.13.81-notes-dec01** · 2026-11-29 · 커밋 `88f9a59` | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/main/web/VERSION.json) |
+| 공개 GitHub Pages | **1.13.81-notes-dec01** · 2026-11-29 · Actions 배포 | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) · [배포 기록](../raw/2026-11-29-public-release/deploy-record.json) |
 | GitHub 업로드용 패키지 | **v1.13.81** · 압축과 참조 경로 검사 통과 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
 
 [전체 배포 이력](release-history.md)에서 배포 시각과 변경 사항을 볼 수 있습니다.

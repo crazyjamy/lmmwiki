@@ -1,5 +1,9 @@
 # 변경 기록
 
+## 2026-11-29 · 웹·iOS·Android 구조와 상점 문구 공개
+
+프로젝트 담당자의 요청으로 이날 반영한 게임 변경을 모두 GitHub에 올렸다(`5cb46a4..88f9a59`). 웹·iOS·Android 구조, 설치물 카드 이름 상단 표시, 모아 효과 문구 `골드 한 번에 수령`이 포함된다. Pages는 GitHub Actions 배포로 바꿨고 배포에 성공했다. 공개 주소 응답과 공개 코드의 새 문구를 확인했다. [공개 결과](save-release.md#platform-structure)
+
 ## 2026-11-29 · 게임 저장소를 웹·iOS·Android 구조로 정리 (로컬)
 
 프로젝트 담당자의 요청으로 게임 저장소 `main`에 iOS 앱 브랜치를 합치고, 웹 게임을 `web/`으로 옮기고, Android 앱을 추가했다. 자동 테스트 14개 통과, iOS·Android 빌드 성공. 로컬 커밋만 했고 업로드와 공개는 하지 않았다. 공개 전에 Pages 배포 방식을 GitHub Actions로 바꿔야 한다. [구조와 확인 범위](save-release.md#platform-structure)
