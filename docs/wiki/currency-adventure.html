@@ -14,6 +14,59 @@
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
 <main><h1 id="재화와-모험">재화와 모험</h1>
+<p><a id="chosen-trip"></a></p>
+<h2 id="2026-11-30--목적지를-정하는-지정-탐험">2026-11-30 · 목적지를
+정하는 지정 탐험</h2>
+<p>프로젝트 담당자의 화면 코멘트(‘랜덤 탐험 말고 정해서 갈 수 있는
+탐험도 만들어줘’)에 따라 적용하고 같은 날
+<strong>1.13.81-40e8e832</strong>로 <a
+href="save-release.html#public-comment-release">공개 배포</a>했다. 아래
+세 가지 규칙은 같은 날 프로젝트 담당자가 선택지 중에서 정했다.</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>결정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>위치</td>
+<td>탐험 수첩의 ‘랜덤 탐험’ 탭 카드 안에서 목적지를 고른다(랜덤 · 풀잎별
+· 물방울별 · 달빛별). 별의 조건에 맞지 않는 목적지는 잠금 아이콘과
+조건(예: Lv.3 이상 · 이슬 별)을 표시하고 고를 수 없다.</td>
+</tr>
+<tr>
+<td>보상</td>
+<td>골드·탐험 재료·정수 보너스·도안 해금·귀환 횟수는 랜덤 탐험과 같다.
+엽서 추첨(30%), 별자리 달력의 별빛, 월간 별빛은 랜덤 탐험에서만
+받는다.</td>
+</tr>
+<tr>
+<td>임무</td>
+<td>목적지만 고르고, 목적지 안의 두 임무는 기존 규칙대로 뽑는다(아직
+하지 않은 임무가 2배 확률).</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>화면: 선택한 목적지에 따라 버튼이 ‘풀잎별로 떠나기’처럼 바뀌고,
+‘얻는 재료’와 ‘지정 탐험은 엽서와 별빛을 남기지 않아요.’를 표시한다.
+선택은 저장하지 않으며 조건이 안 맞게 되면 랜덤으로 돌아간다.</li>
+<li>확인: Chrome에서 새 별(Lv.1)로 풀잎별 지정 탐험을 보내 20초 뒤
+받았다. 골드 +5, 나뭇가지 +1, 나무 스툴 도안이 열렸다. 엽서 수와
+별자리·월간 기록은 바뀌지 않았고 귀환 결과에 별빛 진행 카드가 나오지
+않았다. 자동 테스트 17개 통과(지정 탐험 단위 테스트 3개 추가).
+출발·귀환은 로컬에서 확인했고 공개 웹에서는 하지 않았다. 물방울별·달빛별
+실제 출발, 영어 화면, 실기기는 미확인이다.</li>
+<li>근거: <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-30-screen-comments/feedback-2.json">화면
+코멘트 원본</a> · <a
+href="https://github.com/crazyjamy/dustgame/commit/40e8e83">게임 커밋
+40e8e83</a> <code>web/star-trips.mjs</code>(<code>depart</code>,
+<code>canVisit</code>),
+<code>web/dust.mjs</code>(<code>tripTargetPicker</code>, 귀환 처리)</li>
+</ul>
 <h2 id="재료를-사는-곳과-귀환-보상--2026-11-29">재료를 사는 곳과 귀환
 보상 · 2026-11-29</h2>
 <p>재료 가방에서 ‘반짝이로 조합 재료 사기’를 누르면 작은 상점의 ‘조합
