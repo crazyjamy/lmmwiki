@@ -119,7 +119,7 @@
 
 ### 화면 폭에 따른 여백
 
-2026-11-30 로컬 테스트판 기준. 카드 안쪽과 카드 사이에는 각자 역할에 맞는 간격을 준다. 도감·보관함·상점은 같은 격자 간격을 쓰고, 팝업 제목과 본문의 시작선은 맞춘다. 아래 수치는 이 게임의 기본 글자 크기에서의 CSS 픽셀 값이다. [Material 3 간격 가이드](https://m3.material.io/styles/spacing/overview)
+2026-11-30 공개 웹 게임 기준. 카드 안쪽과 카드 사이에는 각자 역할에 맞는 간격을 준다. 도감·보관함·상점은 같은 격자 간격을 쓰고, 팝업 제목과 본문의 시작선은 맞춘다. 아래 수치는 이 게임의 기본 글자 크기에서의 CSS 픽셀 값이다. [Material 3 간격 가이드](https://m3.material.io/styles/spacing/overview)
 
 | 역할 | 700px 이하 | 701–1023px | 1024px 이상 |
 | --- | ---: | ---: | ---: |
@@ -133,7 +133,7 @@
 
 ## 별이 자기 모양을 찾는 다섯 단계
 
-2026-11-30 로컬 테스트판 기준. 처음에는 비슷한 알갱이들이 자라면서 서로 다른 방향으로 뻗는다. 시리온은 꼭짓점이 길어지고, 네뷸라는 꽃잎 사이가 깊어지며, 해왕성은 한쪽에 파인 공간이 생겨 초승달이 된다. [Material Shapes 참고](https://developer.android.com/reference/kotlin/androidx/compose/material3/MaterialShapes)
+2026-11-30 공개 웹 게임 기준. 처음에는 비슷한 알갱이들이 자라면서 서로 다른 방향으로 뻗는다. 시리온은 꼭짓점이 길어지고, 네뷸라는 꽃잎 사이가 깊어지며, 해왕성은 한쪽에 파인 공간이 생겨 초승달이 된다. [Material Shapes 참고](https://developer.android.com/reference/kotlin/androidx/compose/material3/MaterialShapes)
 
 ![시리온·네뷸라·백색왜성·해왕성의 단계별 윤곽을 왼쪽부터 비교한 그림](../docs/design-examples/assets/star-growth.svg)
 
@@ -191,7 +191,7 @@
 
 <a id="game-icon-motion"></a>
 
-### 게임 조작 아이콘 · 로컬 테스트판
+### 게임 조작 아이콘 · 공개 웹 게임
 
 2026-11-30 적용. 메뉴에 마우스를 올리거나, 키보드로 포커스하거나, 터치하면 선택한 조작에 짧은 움직임을 준다. 도감에서는 네 칸이 차례로 반응하고 보관함에서는 뚜껑이 들린다. 책은 페이지, 엽서는 봉투 덮개가 움직인다. 탐험 출발은 종이비행기, 직접 탐사는 조준점, 재료 구매는 카트로 표시한다.
 
@@ -199,11 +199,11 @@
 
 <a id="game-licenses"></a>
 
-### 아이콘 크레디트와 라이선스 · 로컬 테스트판
+### 아이콘 크레디트와 라이선스 · 공개 웹 게임
 
 2026-11-30 기준. **작은 기록과 설정 → 라이선스와 출처**에서 항목을 펼치면 사용처와 저작권 원문을 읽을 수 있다. 표준 조작에 맞춘 아이콘은 useAnimations 3.1.1, 별 표시 전환의 눈과 빗금 등 선 도형은 Feather Icons에서 왔다. 두 MIT 아이콘을 수정해 배포할 때도 저작권 표시와 허가문을 함께 제공한다. [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md) · [useAnimations 원문](../raw/2026-11-30-game-licenses/web/assets/useanimations-LICENSE.txt) · [Feather 원문](../raw/2026-11-30-game-licenses/web/assets/licenses/feather-MIT.txt)
 
-영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. 게임 고유 코드와 콘텐츠의 공개 재사용 라이선스는 미지정이다. [게임 라이선스 목록](../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](sources.md#local-game-licenses) · [GitHub 테스트판의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/db864d7d758ec3089f4795bbb312ba26ced61ff3/LICENSES.md)
+영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. 게임 고유 코드와 콘텐츠의 공개 재사용 라이선스는 미지정이다. [게임 라이선스 목록](../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](sources.md#local-game-licenses) · [공개 게임의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/29bfb30a608881e191452d3c73403fdf06df9932/LICENSES.md) · [공개 검증 기록](save-release.md#public-game-design)
 
 ## 원화와 아이콘
 

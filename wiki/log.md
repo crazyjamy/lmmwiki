@@ -1,5 +1,9 @@
 # 변경 기록
 
+## 2026-11-30 · 별 성장 디자인과 라이선스 메뉴를 공개 게임에 반영
+
+테스트 브랜치의 디자인 변경을 웹 게임에 배포했다. 공개 주소에서 별의 다섯 성장 윤곽과 설정의 라이선스 원문 9개를 확인했다. [공개 빌드와 검증 기록](save-release.md#public-game-design)
+
 ## 2026-11-30 · 게임 디자인과 라이선스 테스트판을 GitHub에 반영
 
 색상 역할과 여백, 별 다섯 단계의 윤곽, 조작 아이콘과 설정의 라이선스 메뉴를 게임 테스트 브랜치에 올렸다. 자동 테스트 19개가 통과했다. [게임 테스트판 커밋](https://github.com/crazyjamy/dustgame/commit/db864d7d758ec3089f4795bbb312ba26ced61ff3) · [게임 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/db864d7d758ec3089f4795bbb312ba26ced61ff3/LICENSES.md)

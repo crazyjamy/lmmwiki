@@ -1,5 +1,9 @@
 # 자료 목록과 출처
 
+## 2026-11-30 · 디자인·라이선스 공개 빌드
+
+S38 · 공개 게임에서 받은 [버전 파일](../raw/2026-11-30-public-game-design/live-VERSION.json)이 빌드 **1.13.81-db864d7d**의 저장소 파일과 바이트 단위로 일치한다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46360603478) · [확인 범위](save-release.md#public-game-design)
+
 <a id="local-game-licenses"></a>
 
 ## 2026-11-30 · 로컬 테스트판 라이선스와 출처

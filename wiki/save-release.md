@@ -1,5 +1,14 @@
 # 저장과 배포
 
+<a id="public-game-design"></a>
+
+## 2026-11-30 · 별 성장 디자인과 라이선스 메뉴 공개
+
+[공개 웹 게임](https://crazyjamy.github.io/dustgame/)에 **1.13.81-db864d7d**를 배포했다. 도감에서 별 하나의 다섯 성장 윤곽을 구별할 수 있고, 설정의 **라이선스와 출처**에서 아이콘·글꼴·모바일 구성요소의 원문을 펼쳐 읽을 수 있다. [디자인 가이드](design-guide.md#game-licenses)
+
+- 공개 주소의 Chrome에서 색상·여백 토큰 적용, 도감 아이콘 반응과 성장 윤곽을 확인했다. 320px와 1080px에서 한국어·영어로 라이선스 파일 9개를 모두 열었고, 설정으로 돌아오면 같은 버튼에 포커스가 돌아왔다.
+- 자동 테스트 19개가 통과했다. 처음 두 배포에서는 업로드 직후 Pages가 파일을 찾지 못했다. 업로드가 끝나야 배포 작업이 시작되도록 바꾼 뒤 성공했다. [GitHub Actions 실행 결과](https://github.com/crazyjamy/dustgame/actions/runs/46360603478) · [공개 버전 파일 사본](../raw/2026-11-30-public-game-design/live-VERSION.json)
+
 <a id="ios-40e8e832"></a>
 
 ## 2026-11-30 · iOS 앱에 1.13.81-40e8e832 반영 (시뮬레이터)
