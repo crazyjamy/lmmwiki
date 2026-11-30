@@ -1,5 +1,9 @@
 # 변경 기록
 
+## 2026-12-01 · 루미의 수첩 3탭 테스트 배포
+
+프로젝트 담당자의 초보자 기획안 테스트 적용 요청으로 탐험·발견·별자리 달력을 배치했다. 테스트 소스 `47cb15b9`에서 랜덤 출발 → 엽서 → 귀환 결과 → 도안 → 나무 스툴 제작과 재접속 후 보존을 확인했다. 지정 탐험 중 재접속과 귀환 보상, 직접 탐사 진입 및 달력도 확인했다. 자동 테스트 188개 통과. [탐험 정책](currency-adventure.md) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site)
+
 ## 2026-11-30 · 전체 기록과 별 생성 아이콘 공개 반영
 
 프로젝트 담당자의 GitHub 반영 요청으로 Menu V4와 Infinity를 게임 main에 반영했다. 390px에서 기록 목록 복귀와 생성 중 은하계·조합 버튼의 Infinity 표시를 확인했다. 게임 테스트 26개 통과. [게임 변경](https://github.com/crazyjamy/dustgame/commit/1b9647fa1cd7c209422ce4621b6faa6f80b6a390)
