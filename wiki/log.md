@@ -1,5 +1,9 @@
 # 변경 기록
 
+## 2026-11-30 · 별자리 달력과 미발견 별 상세 여백
+
+모바일 캡처에서 확인된 날짜 입력칸·버튼 겹침과 속성 배지·단서 밀착을 조정했다. Chromium 320·390·402px에서 날짜 이동, 오늘 복귀와 미발견 별 상세 간격을 확인했다. [디자인 가이드](design-guide.md#mobile-popup-spacing) · [게임 변경](https://github.com/crazyjamy/dustgame/commit/dc7cafe3350cb463198170fd6b89653e425a1a2a)
+
 ## 2026-11-30 · 모험 엽서 150장과 엽서·단서 공통 화면 공개
 
 프로젝트 담당자의 요청으로 엽서의 한·영 제목과 공통 읽기 화면을 게임에 배포했다. 위키에서 별과 항로별 제목, 지난 기록에 적용되는 방식, 수첩과 상점의 도안 표시 기준을 확인할 수 있다. [제목 150장](currency-adventure.md#postcard-titles) · [디자인 가이드](design-guide.md#journal-components) · [공개 빌드](save-release.md#postcard-release)
