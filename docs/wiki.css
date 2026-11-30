@@ -293,3 +293,5 @@ details[open] { border-color: var(--color-border-control); }
   :root.dark { --card: var(--color-surface-panel); }
   .site-header, main, .wiki-home { background: var(--color-surface-panel); backdrop-filter: none; }
 }
+
+main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); height: auto; }

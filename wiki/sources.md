@@ -1,5 +1,21 @@
 # 자료 목록과 출처
 
+<a id="local-game-licenses"></a>
+
+## 2026-11-30 · 로컬 테스트판 라이선스와 출처
+
+S37 · 게임 작업본에서 [전체 목록](../raw/2026-11-30-game-licenses/LICENSES.md), [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md), 목록에서 연결한 배포용 라이선스 원문을 보관했다. 모바일 범위는 npm 잠금 파일, Swift 패키지 고정 버전과 Android 릴리스 실행 의존성을 기준으로 확인했다. [설정 메뉴와 디자인 가이드](design-guide.md#game-licenses)
+
+## 2026-11-30 · 게임 조작 아이콘
+
+S36 · 로컬 웹 테스트판의 [아이콘 가이드 사본](../raw/2026-11-30-icon-motion/ICON-GUIDE.md)과 [useAnimations 3.1.1 배포본 라이선스](../raw/2026-11-30-icon-motion/web/assets/useanimations-LICENSE.txt). [적용 규칙](design-guide.md#game-icon-motion)
+
+<a id="local-growth-spacing"></a>
+
+## 2026-11-30 · 로컬 테스트판의 화면 간격과 별 성장 원화
+
+S35 · 프로젝트 담당자의 요청에 따라 게임 작업본의 [간격과 성장 디자인 기준](../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)과 [별 윤곽 원본](../raw/2026-11-30-growth-spacing/star-art.mjs)을 보관했다. 두 파일은 게임 기준 커밋 `f31c42a` 위에서 수정한 로컬 테스트판의 사본이다. [디자인 가이드](design-guide.md#star-growth-shapes)
+
 ## 2026-11-30 · 화면 코멘트 반영 공개 배포
 
 S34 · `crazyjamy/dustgame` `main` `f31c42a`(소스 `40e8e83`) 공개 배포 후 공개 주소에서 받은 `VERSION.json` 원본. 저장소 파일과 바이트 단위로 같다. [라이브 버전 파일](../raw/2026-11-30-comment-release/live-VERSION.json) · [배포 결과](save-release.md#public-comment-release)

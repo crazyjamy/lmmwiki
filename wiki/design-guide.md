@@ -117,9 +117,39 @@
 
 부모의 간격과 자식의 위아래 여백이 같은 경계에 더해지지 않게 한다. 버튼은 최소 44px 높이로 잡고, 문구가 두 줄이면 높이를 늘린다. 달력의 7열 격자와 은하계에서 움직이는 별에는 목록 간격을 일괄 적용하지 않는다. 반투명 면과 글자 빛 효과는 실제 화면에서 확인한다.
 
-[명도와 간격 적용 예시](../docs/design-examples/index.html#contrast-spacing)
+### 화면 폭에 따른 여백
+
+2026-11-30 로컬 테스트판 기준. 카드 안쪽과 카드 사이에는 각자 역할에 맞는 간격을 준다. 도감·보관함·상점은 같은 격자 간격을 쓰고, 팝업 제목과 본문의 시작선은 맞춘다. 아래 수치는 이 게임의 기본 글자 크기에서의 CSS 픽셀 값이다. [Material 3 간격 가이드](https://m3.material.io/styles/spacing/overview)
+
+| 역할 | 700px 이하 | 701–1023px | 1024px 이상 |
+| --- | ---: | ---: | ---: |
+| 화면 좌우 여백 `--space-page` | 16px | 24px | 32px |
+| 카드 사이 `--space-grid` | 12px | 16px | 16px |
+| 팝업 제목·본문 좌우 여백 `--space-dialog` | 16px | 24px | 24px |
+
+도감에서는 이름과 설명을 4px로 묶고, 카드 안쪽에는 16px를 둔다. 설정 항목 사이는 12px, 나란한 읽기 버튼 사이는 8px다. 달력의 날짜 칸은 2px 간격과 44px 높이를 쓴다. [명도와 간격 적용 예시](../docs/design-examples/index.html#contrast-spacing)
+
+<a id="star-growth-shapes"></a>
+
+## 별이 자기 모양을 찾는 다섯 단계
+
+2026-11-30 로컬 테스트판 기준. 처음에는 비슷한 알갱이들이 자라면서 서로 다른 방향으로 뻗는다. 시리온은 꼭짓점이 길어지고, 네뷸라는 꽃잎 사이가 깊어지며, 해왕성은 한쪽에 파인 공간이 생겨 초승달이 된다. [Material Shapes 참고](https://developer.android.com/reference/kotlin/androidx/compose/material3/MaterialShapes)
+
+![시리온·네뷸라·백색왜성·해왕성의 단계별 윤곽을 왼쪽부터 비교한 그림](../docs/design-examples/assets/star-growth.svg)
+
+| 단계 | 작은 그림에서 확인할 특징 |
+| --- | --- |
+| 1 · 우주먼지 | 납작한 알갱이, 둥근 알갱이, 기울어진 알갱이의 세 실루엣으로 시작한다. |
+| 2 · 빛방울 | 넓은 모서리, 결정, 봉우리, 꽃잎, 구름, 둥근 지붕, 한쪽으로 흐르는 모양, 긴 타원 등 여덟 계열로 갈라진다. |
+| 3 · 별싹 | 각 종의 완성 윤곽을 34% 반영한다. 꽃잎, 각, 패인 면의 방향이 처음 구별된다. |
+| 4 · 아기별 | 완성 윤곽을 68% 반영한다. 꼭짓점이 길어지고 굴곡이 깊어진다. |
+| 5 · 별 | 50종 각자의 최종 윤곽과 무늬가 나타난다. 이후 레벨에서도 이 모습을 쓴다. |
+
+도감 상세의 다섯 칸, 은하계 초상, 직접 탐사 캐릭터는 같은 단계별 윤곽을 쓴다. 초승달은 몸이 파이는 만큼 얼굴을 안쪽으로 옮긴다. 미발견 별의 상세 초상은 회색 윤곽으로 표시해 어두운 팝업에서도 가장자리를 읽을 수 있다. [별 수집과 성장](dust-growth.md) · [로컬 테스트 자료](sources.md#local-growth-spacing)
 
 ## 기초 토큰
+
+2026-11-30 로컬 테스트판은 기존 게임 색을 Material 3 역할에 연결한다. `primary`와 `on-primary`는 주 행동의 표면과 글자에, `surface-container` 계열은 카드와 팝업에, `outline`과 `outline-variant`는 조작과 구분선에 쓴다. 별의 몸색은 종별 원화 색을 따른다. [게임의 색상 역할표](../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)
 
 | 역할 | 현재 코드 값과 적용 |
 | --- | --- |
@@ -128,7 +158,7 @@
 | 반투명 표면 | `--color-glass-card` `#161A1FB0` (카드), `--color-glass-overlay` `#161A1FED` (팝업), `--color-glass-reading` `#161A1FF5` (설정·토스트), `--color-glass-surface` `#1F242ABF` (하단 메뉴) |
 | 글자와 포커스 | `--color-text-primary` `#EEF5FB`, `--color-text-secondary` `#A4ABB4`, `--color-text-disabled` `#8B939D`, `--color-focus` `#A9D1FF` |
 | 글꼴과 크기 | DM Sans → Noto Sans KR → sans-serif. 기본 16px 환경에서 `--text-caption` / `--text-meta` 11 / 12px, `--text-label` 13px, `--text-body` / `--text-body-large` 14 / 16px, `--text-title-small` / `--text-title` / `--text-title-large` 18 / 20 / 24px, `--text-heading` / `--text-heading-large` 28 / 32px. 장식 문자와 기호는 40–68px |
-| 여백과 크기 | `--size-reading-target` 2.75rem (44px), `--dialog-desktop-width` 40rem. 공통 간격은 4·8·12·16·24px이며 개별 화면의 예외는 컴포넌트별 선언을 참조합니다. 별 상세 안쪽 상하 10px·좌우 14px, 도안 헤더 간격 12px·아래 10px, 도안 재료 행 간격 6px |
+| 여백과 크기 | `--size-reading-target` 2.75rem (44px), `--dialog-desktop-width` 40rem. 공통 간격은 4·8·12·16·24px이며 개별 화면의 예외는 컴포넌트별 선언을 참조합니다. 로컬 테스트판의 은하계 별 돌봄 패널 안쪽 상하 12px·좌우 16px, 도안 헤더 간격 12px·아래 10px, 도안 재료 행 간격 6px |
 | 모서리 | `--radius-tab` 0px, `--radius-field` 10px, `--radius-button` 12px, `--radius-card` 16px, `--radius-popup` 24px, `--radius-pill` 999px |
 | 반사와 깊이 | `--glass-backdrop` 5px 블러, `--glass-panel-sheen` 카드 그라데이션, `--glass-edge-light` 가장자리 반사, `--glass-card-shadow` 안쪽 1px, `--glass-floating-shadow` 안쪽 반사와 바깥 0 12px 32px −16px 그림자 |
 
@@ -158,6 +188,22 @@
 시스템 동작 줄이기, 게임의 움직임 감소·간소화 효과 설정에서는 쉬머, 반사, 재화 이동을 줄이거나 정지 상태로 표시합니다. 강제 색상에서는 쉬머를 끕니다. 시스템 투명도 줄이기에서는 팝업과 토스트를 불투명하게 표시하고 버튼의 이동 반사를 생략합니다.
 
 근거 · [문장 순서와 줄 수](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/story-effects.mjs#L7-L85) · [쉬머 스타일](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L923-L954) · [재화 효과](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L586-L645) · [골드 회전](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L337-L345) · [별 배경](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1384-L1415) · [탐험 궤도](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2582-L2591)
+
+<a id="game-icon-motion"></a>
+
+### 게임 조작 아이콘 · 로컬 테스트판
+
+2026-11-30 적용. 메뉴에 마우스를 올리거나, 키보드로 포커스하거나, 터치하면 선택한 조작에 짧은 움직임을 준다. 도감에서는 네 칸이 차례로 반응하고 보관함에서는 뚜껑이 들린다. 책은 페이지, 엽서는 봉투 덮개가 움직인다. 탐험 출발은 종이비행기, 직접 탐사는 조준점, 재료 구매는 카트로 표시한다.
+
+조작 피드백은 한 번 재생한다. 별이 태어나는 동안에는 격자 대기를 반복하고, 가구 제작이나 배치가 끝나면 체크가 한 번 그려진다. 기기·게임의 움직임 감소 또는 게임의 화면 효과 끄기를 적용하면 글과 정지 아이콘으로 같은 상태를 전달한다. [게임 아이콘 원본 가이드](../raw/2026-11-30-icon-motion/ICON-GUIDE.md) · [useAnimations](https://useanimations.com/#icons)
+
+<a id="game-licenses"></a>
+
+### 아이콘 크레디트와 라이선스 · 로컬 테스트판
+
+2026-11-30 기준. **작은 기록과 설정 → 라이선스와 출처**에서 항목을 펼치면 사용처와 저작권 원문을 읽을 수 있다. 표준 조작에 맞춘 아이콘은 useAnimations 3.1.1, 별 표시 전환의 눈과 빗금 등 선 도형은 Feather Icons에서 왔다. 두 MIT 아이콘을 수정해 배포할 때도 저작권 표시와 허가문을 함께 제공한다. [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md) · [useAnimations 원문](../raw/2026-11-30-game-licenses/web/assets/useanimations-LICENSE.txt) · [Feather 원문](../raw/2026-11-30-game-licenses/web/assets/licenses/feather-MIT.txt)
+
+영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. 게임 고유 코드와 콘텐츠의 공개 재사용 라이선스는 미지정이다. [게임 라이선스 목록](../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](sources.md#local-game-licenses) · [GitHub 테스트판의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/db864d7d758ec3089f4795bbb312ba26ced61ff3/LICENSES.md)
 
 ## 원화와 아이콘
 
