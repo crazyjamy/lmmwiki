@@ -1,5 +1,9 @@
 # 변경 기록
 
+## 2026-11-30 · 전체 기록과 별 생성 아이콘 공개 반영
+
+프로젝트 담당자의 GitHub 반영 요청으로 Menu V4와 Infinity를 게임 main에 반영했다. 390px에서 기록 목록 복귀와 생성 중 은하계·조합 버튼의 Infinity 표시를 확인했다. 게임 테스트 26개 통과. [게임 변경](https://github.com/crazyjamy/dustgame/commit/1b9647fa1cd7c209422ce4621b6faa6f80b6a390)
+
 ## 2026-11-30 · 전체 기록과 별 생성 아이콘 (테스트 사이트)
 
 사용자 요청에 따라 성장·공유 이야기의 전체 기록에 Menu V4, 별 생성 대기에 Infinity를 적용했다. 테스트 소스 `572d35e4`에서 랜덤 별 생성 중 Infinity 표시를 확인했다. [아이콘 기준](design-guide.md#reader-birth-icons)
