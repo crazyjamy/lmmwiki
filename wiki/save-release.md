@@ -1,5 +1,18 @@
 # 저장과 배포
 
+<a id="public-comment-release"></a>
+
+## 2026-11-30 · 화면 코멘트 반영과 지정 탐험 공개
+
+프로젝트 담당자의 배포 요청으로 **1.13.81-40e8e832**를 공개 웹 게임에 반영했다. 요청에 따라 바로 앞의 [별자리 달력 공개분](#public-sky-calendar)(`048cca4`)을 덮지 않도록 최신 `main` 위에 합쳤다. 소스 커밋 `40e8e83`, 빌드 표기 커밋 `f31c42a`. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/f31c42a) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46337794851) · [버전 파일](../raw/2026-11-30-comment-release/live-VERSION.json)
+
+- **포함한 변경:** 설치물 카드 정렬·간격, 나리의 부탁·설치물 상태별 카드, 생활 수첩 본문 정렬, 지정 탐험. [변경 내용](log.md) · [상태별 목록 카드](design-guide.md#status-cards) · [지정 탐험 규칙](currency-adventure.md#chosen-trip)
+- **합치기:** 로컬 작업은 `117de80` 기준이었다. 원격의 `a2af2a3`·`048cca4`를 먼저 받고, `dust.mjs`에서 겹친 세 곳(import 줄, 달력 상태 변수, 탐험 수첩 함수 머리)은 양쪽을 모두 살렸다.
+- **캐시 표기:** 바뀐 `dust.mjs`·`galaxy-theme.css`·`star-trips.mjs`·`en-interface.mjs`·`en-ui-patterns-c.mjs`와 이를 가져오는 `english.mjs`·`language.mjs`의 `?v=`를 `40e8e832`로 바꿨다. 주소를 바꾸지 않는 정적 서버에서 일곱 파일이 새 표기로 오류 없이 불러와지는 것을 확인했다.
+- **공개 웹:** Actions **Deploy web to Pages** 성공. 공개 버전 파일은 저장소 파일과 바이트 단위로 같다. 새 브라우저로 공개 주소를 열어 상점 카드(이야기 버튼이 효과 아래, 카드 높이 274px)와 별자리 달력 첫 화면(오늘 밤 별빛, 월간 이야기, 다음 행동)을 확인했고 스크립트 오류는 없었다.
+- **자동 검사:** `npm test` 17개 통과.
+- **미확인:** 공개 웹에서 지정 탐험 출발·귀환(로컬에서만 확인), 영어 화면, iOS·Android 앱 반영.
+
 <a id="public-sky-calendar"></a>
 
 ## 2026-11-30 · 별자리 달력 개선 공개

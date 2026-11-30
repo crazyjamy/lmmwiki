@@ -140,7 +140,7 @@
 | --- | --- | --- |
 | 주요·보조 버튼 | 진행은 파란 글래스, 즉시 보상 수령은 노랑, 보조 행동은 차콜 글래스. 호버·키보드 포커스에서 반사가 지나가고, 누르는 동안 짙은 파란 표면. 비활성은 차콜과 비활성 글자색. `aria-pressed`는 계속 유지되는 선택에 사용 | [`.button.primary` / `.button.secondary`](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1128-L1198), [비활성 스타일](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L204-L214) |
 | 밑줄 탭과 필터 | 도감·보관함은 `aria-selected`와 밑줄, 탐험 수첩은 `aria-pressed`와 파란 밑줄. 도감과 설치물 필터는 투명 표면에서 선택 테두리와 굵은 글자 | [상위 탭·필터 스타일](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2022-L2135), [탐험 탭 스타일](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2553-L2574) |
-| 별·가구·재료 카드 | 별은 발견·미발견 상태를 구분. 상점·보관함의 설치물은 맨 위에 이름을 두고 그림·상태, 가운데 정렬한 현재 효과 배지, 강화·배치·이야기 버튼 순으로 표시. 도안도 이름을 맨 위에 두고 발견 상태와 제작 재료를 표시. 보유 가구는 배치 상태와 레벨을 표시 | [도감·보관함 카드](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L199-L245), [가구 카드](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L811), [재료·도안 카드](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L1301-L1331) |
+| 별·가구·재료 카드 | 별은 발견·미발견 상태를 구분. 상점·보관함의 설치물은 이름·그림·상태(보유 시)·현재 효과 배지·이야기 버튼·강화·배치 버튼 순으로 모두 가운데 정렬한다. 카드 안쪽 16px, 그림 위아래 8px, 배지와 이야기 4px, 하단 버튼 12px(2026-11-30, 1.13.81-40e8e832). 미보유 카드에는 그림 아래 상태 문구를 두지 않는다. 도안도 이름을 맨 위에 두고 발견 상태와 제작 재료를 표시. 보유 가구는 배치 상태와 레벨을 표시 | [도감·보관함 카드](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L199-L245), [가구 카드](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L811), [재료·도안 카드](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L1301-L1331) |
 | 공용 팝업·별 상세 | 공용 팝업은 제목과 닫기 버튼을 고정하고 본문을 스크롤. Esc·바깥 클릭으로 닫으며 가능한 경우 이전 포커스를 복원. 은하계의 별 상세는 `#dustPopup .care-dock` | [팝업 열기·닫기](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L416-L424), [공용 표면 스타일](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1082-L1119), [별 상세](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2261) |
 | 토스트 | `notice` / `gold` / `sparkle` / `recipe` / `check`에 따라 아이콘과 색 변경. 자동 닫힘 2.5초, 호버·포커스 동안 유지, 닫기 버튼 제공 | [타이머와 포커스](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L83-L119), [표시 위치와 상태색](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1632-L1683) |
 | 배지와 진행률 | 효과 배지·보상 칩에는 짧은 상태나 보상 종류를 넣고, 이야기 순번은 텍스트로 표시. 탐험 중에는 진행 막대와 남은 시간, 귀환 후에는 보상 버튼. 은하계 성장 지도는 현재·목표 값과 막대를 함께 표시 | [배지 표면](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1208-L1215), [성장 진행률](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L657-L666), [탐험 진행·완료](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L1357-L1364) |
@@ -229,6 +229,24 @@
 | 수령할 보상 | 나리의 설치물·부탁 등 해당 항목에 옅은 노랑 배경을 쓰고, 실제 지급 버튼에 진한 노랑을 쓴다. | 수령하면 보유 또는 완료 상태로 바뀐다. |
 
 공용 표면은 `--color-reward-surface`(보상색 10%와 패널 배경 혼합), 모서리는 `--radius-field`(10px), 안쪽 여백은 12px이다. 루미의 숫자와 수령 버튼은 `--color-reward`(#F1D397)를 쓴다. 발견 장면에는 공용 문장 효과를 사용해 한 번에 한 문장만 비추고, 동작 줄이기 설정에서는 글을 정적으로 표시한다. [확인 대기 표시 예시](../docs/design-examples/index.html#action-reward)
+
+<a id="status-cards"></a>
+
+### 상태별 목록 카드 · 1.13.81-40e8e832
+
+2026-11-30 · 프로젝트 담당자의 화면 코멘트 요청으로 적용하고 같은 날 [공개 배포](save-release.md#public-comment-release)했다. 나리의 ‘부탁’과 ‘설치물’ 탭의 항목은 [생활 수첩](#hierarchy)의 기록처럼 하나씩 카드로 나눈다. 카드 면만 보고도 지금 받을 것, 할 수 있는 것, 끝난 것을 구분할 수 있게 한다.
+
+| 상태 | 카드 면 | 상태 문구와 행동 |
+| --- | --- | --- |
+| 받을 수 있음 | 옅은 노랑 `--color-reward-surface` | 이름 아래 노란 상태 문구(부탁은 ‘들어줬어요’). 너비를 채우는 노랑 받기 버튼 |
+| 진행 중 | 기본 기록 면 `--color-surface-raised` (#1F242A) | 보조색 ‘진행 중’. 바로 할 수 있으면 너비를 채우는 보조 버튼, 설치물이 필요하면 작은 이동 버튼 |
+| 완료·보유 | 면 없이 1px `--color-border-subtle` 테두리 | ‘✓ 완료’ 또는 ‘보유’. 이름과 본문을 보조색으로 낮추고 버튼은 두지 않는다 |
+
+- 글자: 이름 16px `--type-item-title`, 상태 12px `--type-metadata`, 부탁 문장 16px `--type-reading`(본문색), 설치물 조건 14px `--text-body`(보조색).
+- 간격: 부탁 카드 안쪽 16px, 설치물 퀘스트 카드 안쪽 12px, 카드 사이 12px, 구역 제목과 첫 카드 8px. 부탁 카드는 별 그림 32px, 설치물 퀘스트는 원화 36px를 이름 왼쪽에 둔다.
+- 순서는 기존과 같다. 받을 수 있음 → 진행 중 → 완료.
+
+출처 · [2026-11-30 화면 코멘트](../raw/2026-11-30-screen-comments/feedback.json) · [게임 커밋 40e8e83](https://github.com/crazyjamy/dustgame/commit/40e8e83) (`web/dust.mjs`의 `dailyWishesContent`, `web/galaxy-theme.css` 끝부분)
 
 나리의 ‘할 일’은 목표 제목, 필요한 행동과 남은 수량, 주요 버튼, 다음 보상 순서로 읽는다. 두 필자의 글은 [이야기 노트 표시 기준](#story-notes)에 따라 각자 제목과 본문을 바로 보여 준다. ‘할 일’과 ‘별 단서’는 팝업 안의 여백으로 구분한다. 재료에는 해당 정수 아이콘과 보유량/필요량을 함께 표시한다. 보관함 설치물의 다음 강화 효과는 별 상세의 ‘다음 단서’ 양식을 쓴다.
 

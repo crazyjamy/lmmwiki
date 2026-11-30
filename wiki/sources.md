@@ -1,5 +1,13 @@
 # 자료 목록과 출처
 
+## 2026-11-30 · 화면 코멘트 반영 공개 배포
+
+S34 · `crazyjamy/dustgame` `main` `f31c42a`(소스 `40e8e83`) 공개 배포 후 공개 주소에서 받은 `VERSION.json` 원본. 저장소 파일과 바이트 단위로 같다. [라이브 버전 파일](../raw/2026-11-30-comment-release/live-VERSION.json) · [배포 결과](save-release.md#public-comment-release)
+
+## 2026-11-30 · 로컬 화면 코멘트
+
+S33 · 프로젝트 담당자가 로컬 테스트 화면에 단 코멘트 원본(`feedback.json`, 2026-11-30 01:13 UTC 시점 사본). 각 코멘트의 요청 문장, 대상 요소, 화면 상태, 처리 답변을 담는다. 저장 도구는 게임 저장소 밖의 로컬 코멘트 서버다. [코멘트 원본](../raw/2026-11-30-screen-comments/feedback.json) · 같은 날 이후 코멘트까지 담은 사본 [feedback-2.json](../raw/2026-11-30-screen-comments/feedback-2.json)
+
 ## 2026-11-30 · 별자리 달력 공개 배포
 
 S32 · 달력의 가독성과 다음 행동 안내를 개선하고 공개 게임에 배포해 달라는 프로젝트 담당자의 요청을 근거로 기록했다. 320px 로컬 플레이와 공개 게임에서 확인한 범위는 배포 문서에 구분해 남겼다. 버전 JSON은 공개 주소에서 받은 원본이다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/048cca41bae3a05b69bb12f029effacb570ea262) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json) · [검증 범위](save-release.md#public-sky-calendar)

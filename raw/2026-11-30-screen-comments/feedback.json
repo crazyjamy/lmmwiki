@@ -1,0 +1,422 @@
+[
+  {
+    "id": "55fed8f3",
+    "status": "done",
+    "createdAt": "2026-11-30T00:47:23.408Z",
+    "text": "이부분은 없어도 될거같아",
+    "target": {
+      "selector": "#furnitureFilterResults > article.furniture-card:nth-of-type(9) > div.furniture-picture > span",
+      "tag": "span",
+      "classes": [],
+      "attrs": {},
+      "text": "새로운 살림 · 퀘스트 보상",
+      "parentText": "새로운 살림 · 퀘스트 보상",
+      "html": "<span>새로운 살림 · 퀘스트 보상</span>",
+      "rect": {
+        "x": 182,
+        "y": 359,
+        "w": 136,
+        "h": 23
+      },
+      "rel": {
+        "x": 0.47800114876507754,
+        "y": 0.14562458249833
+      },
+      "click": {
+        "x": 247,
+        "y": 362
+      }
+    },
+    "context": {
+      "page": "shop",
+      "modalOpen": false,
+      "modalTitle": null,
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 3212
+      },
+      "build": "1.13.81-88f9a59f"
+    },
+    "reply": "미획득 카드의 '새로운 살림 · 퀘스트 보상' 문구 제거. 보유 카드의 배치·레벨 상태는 유지",
+    "updatedAt": "2026-11-30T00:53:31.644Z"
+  },
+  {
+    "id": "ff4ddfcd",
+    "status": "done",
+    "createdAt": "2026-11-30T00:47:51.380Z",
+    "text": "효과 밑에 가운데 정렬로 넣어줘",
+    "target": {
+      "selector": "#furnitureFilterResults > article.furniture-card:nth-of-type(9) > div.furniture-info > div.furniture-toolbar > button.text-button.detail-link",
+      "tag": "button",
+      "classes": [
+        "text-button",
+        "detail-link"
+      ],
+      "attrs": {
+        "data-furniture-story": "hourglass:0"
+      },
+      "text": "이야기 0 / 10",
+      "parentText": "획득 퀘스트 보기 이야기 0 / 10",
+      "html": "<button class=\"text-button detail-link\" data-furniture-story=\"hourglass:0\">이야기 0 / 10</button>",
+      "rect": {
+        "x": 369,
+        "y": 469,
+        "w": 89,
+        "h": 42
+      },
+      "rel": {
+        "x": 0.6668376220156664,
+        "y": 0.5313995307008386
+      },
+      "click": {
+        "x": 428,
+        "y": 491
+      }
+    },
+    "context": {
+      "page": "shop",
+      "modalOpen": false,
+      "modalTitle": null,
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 3208
+      },
+      "build": "1.13.81-88f9a59f"
+    },
+    "reply": "이야기 버튼을 효과 배지 바로 아래 가운데로 이동",
+    "updatedAt": "2026-11-30T00:53:31.657Z"
+  },
+  {
+    "id": "0eb8c45c",
+    "status": "done",
+    "createdAt": "2026-11-30T00:48:01.688Z",
+    "text": "이것도 가운데 정렬로 해줘",
+    "target": {
+      "selector": "#furnitureFilterResults > article.furniture-card:nth-of-type(9) > h2.furniture-heading",
+      "tag": "h2",
+      "classes": [
+        "furniture-heading"
+      ],
+      "attrs": {},
+      "text": "펄서 시계",
+      "parentText": "펄서 시계 새로운 살림 · 퀘스트 보상 골드 생산 보너스 +2 · 환산 전 획득 퀘스트 보기 이야기 0 / 10",
+      "html": "<h2 class=\"furniture-heading\">펄서 시계</h2>",
+      "rect": {
+        "x": 20,
+        "y": 216,
+        "w": 460,
+        "h": 39
+      },
+      "rel": {
+        "x": 0.1782608695652174,
+        "y": 0.6096491228070176
+      },
+      "click": {
+        "x": 102,
+        "y": 240
+      }
+    },
+    "context": {
+      "page": "shop",
+      "modalOpen": false,
+      "modalTitle": null,
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 3212
+      },
+      "build": "1.13.81-88f9a59f"
+    },
+    "reply": "설치물 이름 가운데 정렬",
+    "updatedAt": "2026-11-30T00:53:31.670Z"
+  },
+  {
+    "id": "e4d22724",
+    "status": "done",
+    "createdAt": "2026-11-30T00:48:12.915Z",
+    "text": "가운데 정렬로 전체적으로 맞춰줘",
+    "target": {
+      "selector": "#furnitureFilterResults > article.furniture-card:nth-of-type(9) > div.furniture-info > span.effect-badge",
+      "tag": "span",
+      "classes": [
+        "effect-badge"
+      ],
+      "attrs": {},
+      "text": "골드 생산 보너스 +2 · 환산 전",
+      "parentText": "골드 생산 보너스 +2 · 환산 전 획득 퀘스트 보기 이야기 0 / 10",
+      "html": "<span class=\"effect-badge\">골드 생산 보너스 +2 · 환산 전</span>",
+      "rect": {
+        "x": 40,
+        "y": 425,
+        "w": 163,
+        "h": 26
+      },
+      "rel": {
+        "x": 0.8320428257336775,
+        "y": 0.5270432692307693
+      },
+      "click": {
+        "x": 176,
+        "y": 439
+      }
+    },
+    "context": {
+      "page": "shop",
+      "modalOpen": false,
+      "modalTitle": null,
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 3212
+      },
+      "build": "1.13.81-88f9a59f"
+    },
+    "reply": "카드 안 효과·이야기·단서·버튼 전체 가운데 정렬",
+    "updatedAt": "2026-11-30T00:53:31.682Z"
+  },
+  {
+    "id": "3c9d8065",
+    "status": "done",
+    "createdAt": "2026-11-30T00:50:11.455Z",
+    "text": "하이라키에 맞춰서 글씨 표현해줘 lmm 위키 참고해서",
+    "target": {
+      "selector": "#modal > div.modal-card.life-dialog > div.modal-body > section.journal-section.needs-review",
+      "tag": "section",
+      "classes": [
+        "journal-section",
+        "needs-review"
+      ],
+      "attrs": {},
+      "text": "새 소식 솔라의 작은 고마움 11월 30일 오전 09:49 · 작은 부탁 “오늘은 햇살이 드는 창가에 있고 싶어.” 그 작은 마음을 알아주었어요. 반짝이 3개를 나누었어요. 반짝이 +3",
+      "parentText": "새 소식 솔라의 작은 고마움 11월 30일 오전 09:49 · 작은 부탁 “오늘은 햇살이 드는 창가에 있고 싶어.” 그 작은 마음을 알아주었어요. 반짝이 3개를 나누었어요. 반짝이 +3 생활 기록은 최근 120개, ",
+      "html": "<section class=\"journal-section needs-review\"><h3 class=\"\">새 소식</h3><div class=\"life-timeline\"><article class=\"life-entry\"><div><h4>솔라의 작은 고마움</h4><small>11월 30일 오전 09:49 · 작은 부탁</small><p class=\"journal-line has-receipt\"><span class=\"journal-stars\" aria-hidden=\"true\"><span class=\"dust-art pastel-star \" role=\"img\" aria-label=\"솔라 우주먼지\" style=\"--dust-color:#f3d447;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"> <defs> <linearGradient id=\"dust-glow-17\" x1=\"14%\" y1=\"5%\" x2=\"82%\" ",
+      "rect": {
+        "x": 31,
+        "y": 276,
+        "w": 427,
+        "h": 222
+      },
+      "rel": {
+        "x": 0.8337236533957846,
+        "y": 0.008387960809191514
+      },
+      "click": {
+        "x": 387,
+        "y": 278
+      }
+    },
+    "context": {
+      "page": "room",
+      "modalOpen": true,
+      "modalTitle": "은하계 생활 수첩",
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 0
+      },
+      "build": "1.13.81-88f9a59f"
+    },
+    "reply": "글자 크기는 이미 위키 기준(18/16/12/16px). 본문 줄의 왼쪽 시작선을 하나로 맞추고 반짝이 수령 표시를 그림 칸 아래에 정렬",
+    "updatedAt": "2026-11-30T00:53:31.695Z"
+  },
+  {
+    "id": "7c27aae2",
+    "status": "done",
+    "createdAt": "2026-11-30T00:59:12.356Z",
+    "text": "행성 가구들 전체적으로 비효율적으로 카드 간격 쓰고 있는거 같은데 디자인 가이드에 맞춰서 수정해줘 하이라키 참고해서",
+    "target": {
+      "selector": "#furnitureFilterResults > article.furniture-card:nth-of-type(1) > h2.furniture-heading",
+      "tag": "h2",
+      "classes": [
+        "furniture-heading"
+      ],
+      "attrs": {},
+      "text": "행성 고리",
+      "parentText": "행성 고리 합치기 반짝이 +1 이야기 0 / 10 획득 퀘스트 보기",
+      "html": "<h2 class=\"furniture-heading\">행성 고리</h2>",
+      "rect": {
+        "x": 20,
+        "y": 286,
+        "w": 460,
+        "h": 39
+      },
+      "rel": {
+        "x": 0.17608695652173914,
+        "y": 0.4788676236044657
+      },
+      "click": {
+        "x": 101,
+        "y": 305
+      }
+    },
+    "context": {
+      "page": "shop",
+      "modalOpen": false,
+      "modalTitle": null,
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 518
+      },
+      "build": "1.13.81-88f9a59f"
+    },
+    "reply": "카드 안쪽 16px, 그림 위아래 8px, 이야기 4px, 버튼 12px로 정리. 그림 영역 150px 고정 높이를 없애 카드 높이 360px에서 274px로 줄임",
+    "updatedAt": "2026-11-30T01:06:01.796Z"
+  },
+  {
+    "id": "36074e22",
+    "status": "done",
+    "createdAt": "2026-11-30T01:04:04.852Z",
+    "text": "배경이 생긴건 좋은 데 아래도 디자인 가이드에 맞춰줘",
+    "target": {
+      "selector": "#furniture-mission-basket",
+      "tag": "article",
+      "classes": [
+        "daily-wish",
+        "needs-review"
+      ],
+      "attrs": {},
+      "text": "운석 표본 캡슐 루미의 모험 귀환 보상 1번 받기 받기",
+      "parentText": "설치물 퀘스트 보유 1/20 운석 표본 캡슐 루미의 모험 귀환 보상 1번 받기 받기 미세중력 온실 별 2종 발견하기 진행 중 항법 비콘 은하계 Lv.2 달성하기 진행 중 달 착륙 포드 별 5종 발견하기 진행 중 궤도",
+      "html": "<article id=\"furniture-mission-basket\" tabindex=\"-1\" class=\"daily-wish needs-review\"><svg class=\"material-icon furniture-art\" viewBox=\"0 0 52 52\" fill=\"none\" stroke=\"var(--furniture-outline, #a4abb4)\" stroke-width=\"0.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 21q0-11 15-11t15 11v15q0 7-15 7t-15-7Z\" fill=\"var(--furniture-surface, #aab5c01b)\"></path><path d=\"M11 23h30m-30 12h30\"></path><path d=\"m19 31 5-5 8 2 3 5-8 4Z\" fill=\"var(--furniture-highlight, #aab5c",
+      "rect": {
+        "x": 31,
+        "y": 241,
+        "w": 427,
+        "h": 97
+      },
+      "rel": {
+        "x": 0.9250585480093677,
+        "y": 0.2056829189538263
+      },
+      "click": {
+        "x": 426,
+        "y": 261
+      }
+    },
+    "context": {
+      "page": "room",
+      "modalOpen": true,
+      "modalTitle": "별빛 임무지기 나리",
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 0
+      },
+      "build": "1.13.81-88f9a59f"
+    },
+    "reply": "설치물 퀘스트 모든 항목에 같은 면·12px 안쪽 여백·항목 간격 12px 적용. 이름 16px, 조건 14px, 상태 12px. 받기 가능한 항목만 노랑 면 유지",
+    "updatedAt": "2026-11-30T01:06:01.805Z"
+  },
+  {
+    "id": "da0c11ad",
+    "status": "open",
+    "createdAt": "2026-11-30T01:11:48.688Z",
+    "text": "이부분도 카드 형식으로 해줘 완료 된 건과 진행 가능한 건과 디자인이 분리될수 있었으면해 생활 수첩 참고해서 디자인 가이드에 반영도 해주면 좋을 것 같아",
+    "target": {
+      "selector": "#dailyWishes > article.daily-wish > div",
+      "tag": "div",
+      "classes": [],
+      "attrs": {},
+      "text": "솔라 “오늘은 햇살이 드는 창가에 있고 싶어.”",
+      "parentText": "솔라 “오늘은 햇살이 드는 창가에 있고 싶어.” ✓ 완료",
+      "html": "<div><b>솔라</b><p>“오늘은 햇살이 드는 창가에 있고 싶어.”</p></div>",
+      "rect": {
+        "x": 31,
+        "y": 255,
+        "w": 397,
+        "h": 73
+      },
+      "rel": {
+        "x": 0.6501811308867538,
+        "y": 0.18699012451696007
+      },
+      "click": {
+        "x": 289,
+        "y": 269
+      }
+    },
+    "context": {
+      "page": "room",
+      "modalOpen": true,
+      "modalTitle": "별빛 임무지기 나리",
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 0
+      },
+      "build": "1.13.81-88f9a59f"
+    }
+  },
+  {
+    "id": "1e8ce98e",
+    "status": "open",
+    "createdAt": "2026-11-30T01:13:21.420Z",
+    "text": "랜덤 탐험 말고 정해서 갈수 있는 탐험도 만들어줘",
+    "target": {
+      "selector": "#modal > div.modal-card.trip-book-dialog > div.modal-body > div.trip-book > div.trip-book-content",
+      "tag": "div",
+      "classes": [
+        "trip-book-content"
+      ],
+      "attrs": {},
+      "text": "Lv.2 솔라의 탐험 돌아오는 길에 엽서를 보낼 때도 있어요. 랜덤 탐험 떠나기",
+      "parentText": "랜덤 탐험 직접 탐사 도안 단서 남은 발견 별자리 달력 Lv.2 솔라의 탐험 돌아오는 길에 엽서를 보낼 때도 있어요. 랜덤 탐험 떠나기",
+      "html": "<div class=\"trip-book-content\"><section class=\"expedition-entry\"> <header class=\"expedition-heading\"><span class=\"expedition-icon\"><span class=\"dust-art pastel-star \" role=\"img\" aria-label=\"솔라 빛방울\" style=\"--dust-color:#f3d447;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"> <defs> <linearGradient id=\"dust-glow-15\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(252, 237, 196)\"></stop><stop offset=\"0.47\" stop-color=\"rgb(247, 225, 126)\"></stop><stop offset=\"",
+      "rect": {
+        "x": 31,
+        "y": 189,
+        "w": 438,
+        "h": 523
+      },
+      "rel": {
+        "x": 0.5502283105022832,
+        "y": 0.6787762906309751
+      },
+      "click": {
+        "x": 272,
+        "y": 544
+      }
+    },
+    "context": {
+      "page": "room",
+      "modalOpen": true,
+      "modalTitle": "루미의 탐험 수첩",
+      "lang": "ko",
+      "url": "/",
+      "viewport": {
+        "w": 500,
+        "h": 770,
+        "dpr": 1,
+        "scrollY": 0
+      },
+      "build": "1.13.81-88f9a59f"
+    }
+  }
+]
