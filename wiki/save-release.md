@@ -1,5 +1,15 @@
 # 저장과 배포
 
+<a id="public-sky-calendar"></a>
+
+## 2026-11-30 · 별자리 달력 개선 공개
+
+프로젝트 담당자의 배포 요청으로 **1.13.81-a2af2a36**을 공개 웹 게임에 반영했다. 게임 배포 커밋은 `048cca4`, 달력 소스 커밋은 `a2af2a36`이다. [달력 사용법](monthly-constellations.md#sky-calendar-ui) · [게임 커밋](https://github.com/crazyjamy/dustgame/commit/048cca41bae3a05b69bb12f029effacb570ea262) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json)
+
+- **로컬 320px:** 달 이동과 윤년 날짜 선택, 랜덤 탐험 시작, 귀환 보상 수령, 새 이야기 열림, 이야기에서 돌아올 때 선택 날짜와 포커스 복귀를 확인했다.
+- **공개 웹:** 오늘 밤 별빛과 월간 이야기 진행률, 다음 행동 버튼, 날짜별 기록 펼치기, 이전 달 이동과 ‘오늘’ 복귀를 확인했다. 공개 버전 파일은 저장소 버전 파일과 바이트 단위로 일치했다.
+- **자동 검사:** `npm test` 14개 통과. 이번 검증 범위는 브라우저용 웹 게임이다.
+
 <a id="platform-structure"></a>
 
 ## 2026-11-29 · 게임 저장소의 웹·iOS·Android 구조 공개
@@ -65,7 +75,7 @@
 2026-11-26 프로젝트 담당자 결정. 새 기능과 수정은 테스트 사이트에서 먼저 확인한다. 프로젝트 담당자가 해당 변경을 명시적으로 **최종**이라고 확정한 뒤에만 게임 저장소 `crazyjamy/dustgame`과 공개 GitHub Pages에 반영한다. 테스트 요청이나 위키 기록 요청은 공개 승인으로 취급하지 않는다. 위키에는 테스트 적용과 공개 적용을 구분해 기록한다.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-11-29
+- 최종 수정일: 2026-11-30
 - 출처: [버전 파일](../raw/v1.4.1/source/VERSION.json), [배포 안내](../raw/v1.4.1/source/DEPLOY.md), [화면·저장 처리](../raw/v1.4.1/source/dust.mjs), [기록 내보내기·불러오기](../raw/v1.4.1/source/save-files.mjs), [플레이어 설정](../raw/v1.4.1/source/player-settings.mjs)
 - 상태: 2026-11-24 테스트 배포와 공개 버전 확인. 저장 키와 내보내기 스키마는 v1.13.12 코드에서도 확인했습니다.
 
@@ -129,8 +139,8 @@ GitHub Pages용 빌드 식별자는 **1.13.81-d7b619b5**입니다. 기존 엽서
 | 채널 | 확인 결과 | 근거 |
 | --- | --- | --- |
 | 비공개 테스트 사이트 | **v1.13.81** · 2026-11-24 배포 성공 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
-| 공개 게임 저장소 `main` | **1.13.81-88f9a59f** · 2026-11-29 · 커밋 `117de80` | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/main/web/VERSION.json) |
-| 공개 GitHub Pages | **1.13.81-88f9a59f** · 2026-11-29 · Actions 배포 | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) · [보관본](../raw/2026-11-29-build-88f9a59f/live-VERSION.json) · [배포 기록](../raw/2026-11-29-public-release/deploy-record.json) |
+| 공개 게임 저장소 `main` | **1.13.81-a2af2a36** · 2026-11-30 · 커밋 `048cca4` | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/048cca41bae3a05b69bb12f029effacb570ea262/web/VERSION.json) |
+| 공개 GitHub Pages | **1.13.81-a2af2a36** · 2026-11-30 · Actions 배포 | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json) · [배포 기록](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) |
 | GitHub 업로드용 패키지 | **v1.13.81** · 압축과 참조 경로 검사 통과 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
 
 [전체 배포 이력](release-history.md)에서 배포 시각과 변경 사항을 볼 수 있습니다.

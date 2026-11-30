@@ -3,7 +3,7 @@
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-11-29
+- 최종 수정일: 2026-11-30
 - 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
@@ -26,7 +26,7 @@
 
 - [별자리 월간 이야기](monthly-constellations.md)
 
-  별자리 88개의 이야기, 루미의 관측 노트, 완성 엽서, [모은 이야기와 날짜별 기록](monthly-constellations.md#collected-dates)
+  별자리 88개의 이야기, 루미의 관측 노트, 완성 엽서, [공개 달력 사용법](monthly-constellations.md#sky-calendar-ui), [모은 이야기와 날짜별 기록](monthly-constellations.md#collected-dates)
 
 - [방과 가구](room-furniture.md)
 
@@ -82,7 +82,7 @@
 
 - 게임 이름은 **별이 머무는 곳**입니다. 위키는 초기 이름인 「작고 소중한 먼지 키우기」로 시작했습니다.
 - 비공개 테스트 사이트의 최신 확인 버전은 **v1.13.81**입니다.
-- 공개 게임 저장소와 GitHub Pages는 **1.13.81-88f9a59f**입니다(2026-11-29, 커밋 `117de80`). [웹·iOS·Android 구조 공개](save-release.md#platform-structure)
+- 공개 게임 저장소와 GitHub Pages에서 확인한 최신 웹 빌드는 **1.13.81-a2af2a36**입니다(2026-11-30, 커밋 `048cca4`). [별자리 달력 공개 배포](save-release.md#public-sky-calendar)
 - 처음이라면 [게임 개요](overview.md) → [별 수집과 성장](dust-growth.md) → [확인이 필요한 사항](open-questions.md) 순서로 읽으세요.
 
 세 요정의 역할과 말투 예시는 [루미·나리·모아의 정체성](overview.md#루미나리모아의-정체성)에서 확인합니다.
