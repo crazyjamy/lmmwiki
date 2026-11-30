@@ -1,5 +1,9 @@
 # 변경 기록
 
+## 2026-11-30 · 전체 기록과 별 생성 아이콘 (테스트 사이트)
+
+사용자 요청에 따라 성장·공유 이야기의 전체 기록에 Menu V4, 별 생성 대기에 Infinity를 적용했다. 테스트 소스 `572d35e4`에서 랜덤 별 생성 중 Infinity 표시를 확인했다. [아이콘 기준](design-guide.md#reader-birth-icons)
+
 ## 2026-11-30 · 별자리 달력과 미발견 별 상세 여백
 
 모바일 캡처에서 확인된 날짜 입력칸·버튼 겹침과 속성 배지·단서 밀착을 조정했다. Chromium 320·390·402px에서 날짜 이동, 오늘 복귀와 미발견 별 상세 간격을 확인했다. [디자인 가이드](design-guide.md#mobile-popup-spacing) · [게임 변경](https://github.com/crazyjamy/dustgame/commit/dc7cafe3350cb463198170fd6b89653e425a1a2a)
