@@ -8,7 +8,7 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-[이야기 노트 표시 기준](design-guide.md#story-notes) · [조작 아이콘의 움직임](design-guide.md#game-icon-motion) · [게임 라이선스와 출처](design-guide.md#game-licenses) · [공개 빌드 확인](save-release.md#public-game-design) · [별의 단계별 윤곽](design-guide.md#star-growth-shapes) · [게임 디자인 점검 결과](design-guide.md#review) · [시각 위계](design-guide.md#hierarchy) · [명도와 간격](design-guide.md#contrast-spacing) · [문구와 행동](design-guide.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
+[모험 엽서 한·영 제목 150장](currency-adventure.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design-guide.md#journal-components) · [이야기 노트 표시 기준](design-guide.md#story-notes) · [조작 아이콘의 움직임](design-guide.md#game-icon-motion) · [게임 라이선스와 출처](design-guide.md#game-licenses) · [공개 빌드 확인](save-release.md#public-game-design) · [별의 단계별 윤곽](design-guide.md#star-growth-shapes) · [게임 디자인 점검 결과](design-guide.md#review) · [시각 위계](design-guide.md#hierarchy) · [명도와 간격](design-guide.md#contrast-spacing) · [문구와 행동](design-guide.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
 ## 주제별 문서
 
@@ -82,7 +82,7 @@
 
 - 게임 이름은 **별이 머무는 곳**입니다. 위키는 초기 이름인 「작고 소중한 먼지 키우기」로 시작했습니다.
 - 비공개 테스트 사이트의 최신 확인 버전은 **v1.13.81**입니다.
-- 공개 게임 저장소와 GitHub Pages에서 확인한 최신 웹 빌드는 **1.13.81-a2af2a36**입니다(2026-11-30, 커밋 `048cca4`). [별자리 달력 공개 배포](save-release.md#public-sky-calendar)
+- 공개 게임 저장소와 GitHub Pages에서 확인한 최신 웹 빌드는 **1.13.81-434e6564**입니다(2026-11-30). [모험 엽서 공개 배포](save-release.md#postcard-release)
 - 처음이라면 [게임 개요](overview.md) → [별 수집과 성장](dust-growth.md) → [확인이 필요한 사항](open-questions.md) 순서로 읽으세요.
 
 세 요정의 역할과 말투 예시는 [루미·나리·모아의 정체성](overview.md#루미나리모아의-정체성)에서 확인합니다.

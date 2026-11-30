@@ -7,7 +7,7 @@
 - 출처: [자료 목록](wiki/sources.md), [위키 구성 요청](raw/2026-11-18-wiki-request.md)
 - 확인한 버전은 비공개 테스트 사이트와 공개 GitHub Pages **v1.13.81**입니다. [저장과 배포](wiki/save-release.md)
 
-가장 최근에 확인한 공개 웹 빌드는 **1.13.81-a2af2a36**입니다. [별자리 달력 공개 배포와 검증](wiki/save-release.md#public-sky-calendar)을 확인할 수 있습니다.
+가장 최근에 확인한 공개 웹 빌드는 **1.13.81-434e6564**입니다. [모험 엽서 한·영 제목 150장](wiki/currency-adventure.md#postcard-titles) · [공개 배포와 검증](wiki/save-release.md#postcard-release)
 
 ## 여기서 시작하세요
 

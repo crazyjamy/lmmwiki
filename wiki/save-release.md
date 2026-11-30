@@ -1,5 +1,19 @@
 # 저장과 배포
 
+<a id="postcard-release"></a>
+
+## 2026-11-30 · 모험 엽서와 공통 컴포넌트 공개
+
+프로젝트 담당자의 요청으로 웹 빌드 **1.13.81-434e6564**를 공개했다. 공개 주소의 버전 파일과 한·영 엽서 제목 파일은 저장소의 배포본과 바이트 단위로 일치했다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [배포 커밋](https://github.com/crazyjamy/dustgame/commit/9ee5015446ccfe1374f47c2719cd2e14631d6b64) · [Pages 실행](https://github.com/crazyjamy/dustgame/actions/runs/46371937747)
+
+| 확인 환경 | 결과 |
+| --- | --- |
+| 자동 테스트 | 26개 통과. 모험 엽서 150장의 한국어·영어 제목이 각 언어에서 고유하고 수신 기록과 일치했다. 이전 저장 파일을 다시 읽거나 가져오는 경우도 확인했다. |
+| 공개 웹 · Chrome 320px | 이전 제목이 같던 솔라와 시리온 엽서를 임시 저장 기록으로 열었다. 모은 별 목록, 엽서 상세, 별의 기록, 생활 수첩에서 새 제목을 한국어·영어로 확인했다. |
+| 로컬 웹 · Chrome 320·390·1080px | 필터와 포커스 복귀, 소개 펼치기, 새 엽서에서 귀환 결과로 이동하기, 수첩에서 제작한 가구의 보관함 반영을 확인했다. |
+
+[모험 엽서 제목 150장](currency-adventure.md#postcard-titles) · [공통 컴포넌트](design-guide.md#journal-components) · [공개 파일 사본](sources.md#postcard-titles)
+
 <a id="public-game-design"></a>
 
 ## 2026-11-30 · 별 성장 디자인과 라이선스 메뉴 공개

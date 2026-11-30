@@ -1,5 +1,11 @@
 # 자료 목록과 출처
 
+<a id="postcard-titles"></a>
+
+## 2026-11-30 · 모험 엽서 제목과 공통 UI
+
+S39 · 게임에서 가져온 [한·영 제목 원본](../raw/2026-11-30-postcard-titles/postcard-titles.mjs), [컴포넌트 가이드 원본](../raw/2026-11-30-postcard-titles/COMPONENT-GUIDE.md), 공개 주소에서 받은 [버전 파일](../raw/2026-11-30-postcard-titles/live-VERSION.json)을 보관했다. 위키의 제목 표는 별 ID와 항로 ID를 기준으로 원본과 대조했다. [게임 소스 커밋](https://github.com/crazyjamy/dustgame/commit/434e6564328c004b331f3bf77ba6dfb16444ef1c) · [배포 검증](save-release.md#postcard-release)
+
 ## 2026-11-30 · 디자인·라이선스 공개 빌드
 
 S38 · 공개 게임에서 받은 [버전 파일](../raw/2026-11-30-public-game-design/live-VERSION.json)이 빌드 **1.13.81-db864d7d**의 저장소 파일과 바이트 단위로 일치한다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46360603478) · [확인 범위](save-release.md#public-game-design)

@@ -1,5 +1,189 @@
 # 재화와 모험
 
+<a id="postcard-titles"></a>
+
+## 모험 엽서 제목 150장
+
+별 50종이 세 항로에서 한 장씩 보내는 엽서다. 위성 온실에서 솔라는 잎을 꾹 눌러 자국을 남기고, 로제타는 잎 뒤에 숨은 벌레와 눈이 마주친다. 두 장은 각각 **잎에 남긴 동그라미**, **잎 뒤에서 둘이 빼꼼**이라는 제목으로 도착한다.
+
+**모은 별 → 모험 엽서**에서 장소를 고르면 받은 편지를 다시 읽을 수 있다. 별 상세의 **함께 쓴 이야기**에서도 같은 카드를 연다. 이전 기록을 불러오면 게임이 붙였던 제목과 해당 수신 기록이 함께 갱신되고, 편지와 받은 날짜는 보존된다. [엽서와 단서의 화면 구성](design-guide.md#journal-components)
+
+기준 및 최종 확인일은 2026-11-30이다. 아래 표는 도감 순서로 정리했다. [게임 제목 원본](https://github.com/crazyjamy/dustgame/blob/434e6564328c004b331f3bf77ba6dfb16444ef1c/web/postcard-titles.mjs) · [자료 목록](sources.md#postcard-titles)
+
+<details>
+<summary>위성 온실에서 온 엽서 50장</summary>
+
+| 보낸 별 | 한국어 제목 | 영어 제목 |
+| --- | --- | --- |
+| 솔라 | 잎에 남긴 동그라미 | A Little Circle in the Leaf |
+| 움브라 | 잎맥에 걸려 멈춘 날 | Where a Leaf Vein Stopped My Roll |
+| 로제타 | 잎 뒤에서 둘이 빼꼼 | Two Faces Peeking Out |
+| 네뷸라 | 바람 종에 가르쳐 줄 박자 | A Beat to Teach the Wind Chime |
+| 리라 | 잎 그늘에서 깜박 | I Nodded Off in the Shade |
+| 시리온 | 사각, 한 걸음 더 | One More Step, One More Rustle |
+| 아이오 | 조금만 더, 이 잎에서 | Just a Little Longer on This Leaf |
+| 베가 | 아침 인사의 답은 풀잎 | A Leaf for My Good Morning |
+| 청휘성 | 내 옆에서 자란 그림자 | The Shadow Growing Beside Me |
+| 미라 | 아직 비워 둔 모퉁이 | A Corner Left Blank |
+| 구상성단 | 잠깐 쉬어 간 잎맥 | A Rest Along the Leaf Vein |
+| 장밋빛성 | 나뭇잎이 흔들어 준 낮잠 | Rocked to Sleep by a Leaf |
+| 루나 | 잎 아래 먼저 건넨 손 | A Hand Held Out Under a Leaf |
+| 적색거성 | 숲에서 새어 나온 웃음 | I Heard the Forest Laugh |
+| 카펠라 | 잎을 뒤집어 찾은 행운 | Luck on the Underside of a Leaf |
+| 설원성 | 발밑에서 난 사각 소리 | The Rustle Underfoot |
+| 셀레네 | 이슬이 쉬어 간 잎 | Where a Dewdrop Took a Nap |
+| 태양핵 | 말 대신 내민 초록 한 장 | One Green Leaf Instead of Words |
+| 해왕성 | 숨은 곳을 아는 그림자 | The Shadow That Knew My Hiding Place |
+| 백색왜성 | 무늬가 바뀌는 모퉁이 | A New Pattern at Every Turn |
+| 타이탄 | 담요의 올을 닮은 길 | A Path Like Threads in a Blanket |
+| 목성 | 짧은 낮잠 한 조각 | A Crumb of a Nap |
+| 은하수 | 풀잎 한 장이 건너왔어 | A Little Leaf Came My Way |
+| 태양풍 | 그림자보다 늦게 숨었어 | My Shadow Beat Me to It |
+| 황금성 | 다음 산책을 위한 빈칸 | A Blank Space for Our Next Walk |
+| 중성자별 | 길은 끝나도 사각사각 | The Path Ends, the Rustle Stays |
+| 코마 | 잎사귀에 둥실 누워 | Floating on a Leaf |
+| 장미성운 | 인사를 접어 둔 풀잎 | A Greeting Tucked into a Leaf |
+| 왜행성 | 깨알만 한 숨바꼭질 | Hide-and-Seek, Sesame-Sized |
+| 유로파 | 돌아가는 길은 잎 뒷면에 | Home Is on the Back of the Leaf |
+| 헬리아 | 잎 위에 귀를 기울이면 | Listen Closely to a Leaf |
+| 스텔라 | 바람이 재워 준 오후 | An Afternoon Lulled by the Wind |
+| 트리톤 | 잎 한 장의 답례 | A Leaf in Return |
+| 소행성 | 내 가시까지 숨었을까? | Did I Hide My Prickles Too? |
+| 아리아 | 잎 뒷면에 그린 갈림길 | A Fork in the Road on a Leaf |
+| 나비성운 | 날개를 접고 걸은 길 | The Path I Walked with Folded Wings |
+| 얼음위성 | 모서리까지 받쳐 준 잎 | A Leaf That Held All My Corners |
+| 전파별 | 흙 위에서 받은 첫인사 | A Hello Above the Soil |
+| 오로라 | 잎에 가려도 보이는 것 | What a Leaf Couldn’t Hide |
+| 아이손 | 꼬리처럼 이어 그린 길 | A Trail Drawn Long as My Tail |
+| 펄서 | 잎맥을 따라 들린 자장가 | A Lullaby Along the Leaf Veins |
+| 중력파 | 흔들리는 잎에 몸을 맡겨 | Swaying with the Leaf |
+| 초신성 | 내 손에 건네준 이파리 | The Leaf You Put in My Hand |
+| 스피카 | 숲이 먼저 웃은 날 | The Day the Forest Laughed First |
+| 산개성단 | 다음에 내려앉을 빈칸 | An Empty Space for My Next Landing |
+| 암흑성운 | 안개 속에서도 들리는 길 | A Path You Can Hear Through the Mist |
+| 성간운 | 잎사귀에 풀어 놓은 낮잠 | A Nap Unfurled on a Leaf |
+| 칼리스토 | 도토리 모자 아래서 인사 | A Hello from Under My Acorn Cap |
+| 우주전파 | 사각사각, 숲의 웃음소리 | Rustle, Rustle, the Forest Laughs |
+| 프리즘성 | 잎 뒷면의 무늬 수첩 | A Pattern Book on the Back of a Leaf |
+
+</details>
+
+<details>
+<summary>태양풍 항로에서 온 엽서 50장</summary>
+
+| 보낸 별 | 한국어 제목 | 영어 제목 |
+| --- | --- | --- |
+| 솔라 | 러그에 가져갈 온기 | A Little Warmth for the Rug |
+| 움브라 | 한 바퀴는 집에서 | One Last Roll for Home |
+| 로제타 | 볼까지는 못 가렸어 | My Blush Gave Me Away |
+| 네뷸라 | 창틀을 두드리는 바람 | The Wind Taps on the Sill |
+| 리라 | 세 번만 숨을 쉬려다가 | I Only Meant to Take Three Breaths |
+| 시리온 | 빛이 지나간 뒤의 바닥 | After the Light Moved On |
+| 아이오 | 눈꺼풀에 덮은 햇살 | A Quilt of Sunlight |
+| 베가 | 새도 내 인사를 봤어 | The Bird Saw Me Wave |
+| 청휘성 | 햇살이 한 칸 앞서 | One Square Behind the Sun |
+| 미라 | 주머니를 열면 창가 냄새 | Open My Pocket and Smell the Window Air |
+| 구상성단 | 기대앉아 보던 빛 | Leaning Back to Watch the Light |
+| 장밋빛성 | 복숭앗빛 눈꺼풀 | Peach-Pink Eyelids |
+| 루나 | 창 안에서 먼저 손을 흔들면 | A Wave from Inside the Window |
+| 적색거성 | 햇살을 놓칠 때마다 | Every Time the Sunlight Slipped Away |
+| 카펠라 | 바람 대신 챙긴 향기 | A Scent to Take Home |
+| 설원성 | 겨울 창가에 번진 빛 | Light Across the Winter Sill |
+| 셀레네 | 눈 뜨면 다른 풍경 | Another View When I Wake |
+| 태양핵 | 고개를 갸웃한 내 관객 | My Audience Tilted Its Head |
+| 해왕성 | 집 앞까지 마중 나온 햇살 | Sunlight Walked Me Home |
+| 백색왜성 | 모양 없는 기념품 | A Souvenir Without a Shape |
+| 타이탄 | 햇살 한 폭을 펼치면 | When a Length of Sunlight Unfolds |
+| 목성 | 눈 감고 다녀온 먼 길 | A Long Trip with My Eyes Shut |
+| 은하수 | 유리에 뜬 내 얼굴 | My Face Afloat in the Glass |
+| 태양풍 | 한 칸쯤 앞서 가도 돼 | Go On, Sunlight, Take the Lead |
+| 황금성 | 담아 오고 싶던 바람 | The Breeze I Wanted to Bring You |
+| 중성자별 | 빛이 지운 바닥색 | The Color the Light Erased |
+| 코마 | 창가에서 떠난 꿈 여행 | A Dream Trip from the Sill |
+| 장미성운 | 창에 비친 분홍빛 인사 | A Pink Hello in the Glass |
+| 왜행성 | 작은 발로 쫓은 햇살 | Tiny Feet After the Sun |
+| 유로파 | 창가 향 한 모금 | A Sip of Windowsill Air |
+| 헬리아 | 레몬빛이 옮겨 간 자리 | Where the Lemon Light Landed |
+| 스텔라 | 눈꺼풀에 내려앉은 오후 | An Afternoon Resting on My Eyelids |
+| 트리톤 | 창 너머에서 고개를 갸웃 | A Head Tilt Beyond the Glass |
+| 소행성 | 잡으려면 또 한 칸 | One More Square Out of Reach |
+| 아리아 | 주머니에 남은 창가 내음 | Windowsill Air in My Pocket |
+| 나비성운 | 리본처럼 길어진 햇살 | Sunlight Unfurling Like a Ribbon |
+| 얼음위성 | 설탕별의 달콤한 낮잠 | A Sugar Star’s Sweet Nap |
+| 전파별 | 유리 한 장 사이의 우리 | A Pane of Glass Between Us |
+| 오로라 | 잡을 때마다 달라지는 빛 | A Different Light at Every Catch |
+| 아이손 | 빈 주머니를 따라온 향기 | The Scent That Followed My Empty Pocket |
+| 펄서 | 빛이 움직이는 동안 | While the Light Was Moving |
+| 중력파 | 눈 감으면 퍼지는 꿈 | A Dream Rippling Outward |
+| 초신성 | 집에 가면 네게 먼저 | You Get My First Hello at Home |
+| 스피카 | 쫓다 보니 집 앞이야 | The Chase Ended at My Door |
+| 산개성단 | 씨앗은 바람을 담고 싶어 | Can a Seed Carry the Wind? |
+| 암흑성운 | 흐린 유리 너머 바닥빛 | Floor Colors Through Misted Glass |
+| 성간운 | 매듭도 느슨해지는 햇살 | Sunlight to Loosen a Knot |
+| 칼리스토 | 유리에 비친 모자에게 | To the Cap I Saw in the Glass |
+| 우주전파 | 끝까지 따라온 햇살 | The Sunbeam That Followed Me Home |
+| 프리즘성 | 비 갠 창가의 냄새 | The Scent of a Window After Rain |
+
+</details>
+
+<details>
+<summary>달 뒤편 성운에서 온 엽서 50장</summary>
+
+| 보낸 별 | 한국어 제목 | 영어 제목 |
+| --- | --- | --- |
+| 솔라 | 두 번 꾹, 별 하나 | Two Pats and Out Popped a Star |
+| 움브라 | 이번 판은 달이 이겼어 | The Moon Won This Round |
+| 로제타 | 달 뒤에 비워 둔 자리 | A Seat Saved Behind the Moon |
+| 네뷸라 | 눈으로 듣는 합주 | A Duet You Can See |
+| 리라 | 별 하나로 눈을 가리고 | A Little Star for a Sleep Mask |
+| 시리온 | 한참을 마주 본 별 | The Star I Stayed to Watch |
+| 아이오 | 구름 담요 한 귀퉁이 | A Corner of the Cloud Blanket |
+| 베가 | 달에게 맡긴 아침 인사 | A Good Morning for the Moon to Deliver |
+| 청휘성 | 눈을 깜박여도 선물 | A Gift Even If You Blink |
+| 미라 | 천천히 이은 귀갓길 | Home, One Star at a Time |
+| 구상성단 | 묻고 싶은 말도 잠깐 쉬어 | Even Questions Need a Rest |
+| 장밋빛성 | 구름 한 장을 나눠 덮자 | Room for Two Under One Cloud |
+| 루나 | 달빛으로 돌아올 안부 | Come Back to Me by Moonlight |
+| 적색거성 | 별이랑 눈싸움한 얘기 | About My Staring Contest with a Star |
+| 카펠라 | 별을 이으니 우리 집 | Join the Stars and There’s Home |
+| 설원성 | 찬 밤에 가벼워진 마음 | A Lighter Heart on a Cold Night |
+| 셀레네 | 달구름에 또르르 | Rolling onto a Moon Cloud |
+| 태양핵 | 달이 웃은 걸까? | Did the Moon Just Smile? |
+| 해왕성 | 불 꺼진 뒤의 눈싸움 | A Staring Contest After Lights Out |
+| 백색왜성 | 아직 이름을 붙이지 마 | Let’s Leave It Unnamed |
+| 타이탄 | 마음의 주름이 펴지는 밤 | A Night to Smooth Out the Creases |
+| 목성 | 쿠션을 닮은 달구름 | A Moon Cloud Just Like My Cushion |
+| 은하수 | 달에 띄운 한 줄 | A Line for the Moon to Carry |
+| 태양풍 | 눈싸움은 딱 한 번만 더 | Just One More Staring Contest |
+| 황금성 | 별 사이로 난 우리 집 길 | Our Way Home Between the Stars |
+| 중성자별 | 대답 없이도 가벼워 | Lighter Without an Answer |
+| 코마 | 손에 안 잡히는 이불 | The Quilt I Couldn’t Catch |
+| 장미성운 | 꽃갈피 사이에 끼울 답장 | A Reply to Slip Beside My Flower Bookmark |
+| 왜행성 | 지고 나서 받은 반짝이 | A Sparkle for Second Place |
+| 유로파 | 컵받침 곁으로 가는 지도 | A Map Back to My Coaster |
+| 헬리아 | 별 하나에 건넨 물음 | A Question for One Star |
+| 스텔라 | 달구름 위의 쉼표 | A Rest on the Moon Clouds |
+| 트리톤 | 달을 거쳐 네 창까지 | By Way of the Moon to Your Window |
+| 소행성 | 눈을 깜박인 건 나였어 | I Was the One Who Blinked |
+| 아리아 | 별을 작게 불러 본 밤 | A Night of Calling Softly to the Stars |
+| 나비성운 | 날개가 가벼워진 밤 | A Night of Lighter Wings |
+| 얼음위성 | 달구름은 모서리도 포근해 | A Soft Landing for Every Corner |
+| 전파별 | 답장은 창가에서 기다릴게 | I’ll Wait at the Window for Your Reply |
+| 오로라 | 이번엔 별이 더 오래 봤어 | This Time the Star Held My Gaze |
+| 아이손 | 별 끝에서 우리 집까지 | From the Tip of a Star to Home |
+| 펄서 | 조용히 곁을 내준 별 | The Star That Kept Me Company |
+| 중력파 | 구름 담요 끝이 닿는 곳 | Where the Cloud Blanket Reaches |
+| 초신성 | 안부를 듣고 밝아진 달 | The Moon Lit Up at Your Hello |
+| 스피카 | 별이 나눠 준 한 톨 | One Little Sparkle from a Star |
+| 산개성단 | 떠돌다 찾아낸 집 모양 | A Familiar Shape After Wandering |
+| 암흑성운 | 안개처럼 풀린 물음 | A Question Lifting Like Mist |
+| 성간운 | 함께 덮을 만큼 긴 구름 | A Cloud Long Enough for Two |
+| 칼리스토 | 오늘 달에게 네 얘길 했어 | I Told the Moon About You Today |
+| 우주전파 | 다음 판에 대답할게 | My Answer Will Come in the Rematch |
+| 프리즘성 | 우리 은하계를 닮은 점들 | A Few Dots That Look Like Our Galaxy |
+
+</details>
+
 <a id="chosen-trip"></a>
 
 ## 2026-11-30 · 목적지를 정하는 지정 탐험
@@ -8,11 +192,11 @@
 
 | 항목 | 결정 |
 | --- | --- |
-| 위치 | 탐험 수첩의 ‘랜덤 탐험’ 탭 카드 안에서 목적지를 고른다(랜덤 · 풀잎별 · 물방울별 · 달빛별). 별의 조건에 맞지 않는 목적지는 잠금 아이콘과 조건(예: Lv.3 이상 · 이슬 별)을 표시하고 고를 수 없다. |
+| 위치 | 탐험 수첩의 ‘탐험’ 탭에서 목적지를 고른다(랜덤 · 풀잎별 · 물방울별 · 달빛별). 별의 조건에 맞지 않는 목적지는 잠금 아이콘과 조건(예: Lv.3 이상 · 이슬 별)을 표시하고 고를 수 없다. |
 | 보상 | 골드·탐험 재료·정수 보너스·도안 해금·귀환 횟수는 랜덤 탐험과 같다. 엽서 추첨(30%), 별자리 달력의 별빛, 월간 별빛은 랜덤 탐험에서만 받는다. |
 | 임무 | 목적지만 고르고, 목적지 안의 두 임무는 기존 규칙대로 뽑는다(아직 하지 않은 임무가 2배 확률). |
 
-- 화면: 선택한 목적지에 따라 버튼이 ‘풀잎별로 떠나기’처럼 바뀌고, ‘얻는 재료’와 ‘지정 탐험은 엽서와 별빛을 남기지 않아요.’를 표시한다. 선택은 저장하지 않으며 조건이 안 맞게 되면 랜덤으로 돌아간다.
+- 화면: 선택한 목적지에 따라 버튼이 ‘풀잎별로 떠나기’처럼 바뀌고, 목적지 선택지에 재료 이름이 표시된다. 지정 탐험을 고르면 ‘지정 탐험은 엽서와 별빛을 남기지 않아요.’라는 안내를 볼 수 있다. 선택은 저장하지 않으며 조건이 안 맞게 되면 랜덤으로 돌아간다.
 - 확인: Chrome에서 새 별(Lv.1)로 풀잎별 지정 탐험을 보내 20초 뒤 받았다. 골드 +5, 나뭇가지 +1, 나무 스툴 도안이 열렸다. 엽서 수와 별자리·월간 기록은 바뀌지 않았고 귀환 결과에 별빛 진행 카드가 나오지 않았다. 자동 테스트 17개 통과(지정 탐험 단위 테스트 3개 추가). 출발·귀환은 로컬에서 확인했고 공개 웹에서는 하지 않았다. 물방울별·달빛별 실제 출발, 영어 화면, 실기기는 미확인이다.
 - 근거: [화면 코멘트 원본](../raw/2026-11-30-screen-comments/feedback-2.json) · [게임 커밋 40e8e83](https://github.com/crazyjamy/dustgame/commit/40e8e83) `web/star-trips.mjs`(`depart`, `canVisit`), `web/dust.mjs`(`tripTargetPicker`, 귀환 처리)
 
@@ -29,7 +213,7 @@
 귀환 대기 카드에 별과 장소, 실제 임무의 발견 장면과 재료·골드를 표시한다. 보상을 받은 뒤 같은 귀환 흐름에서 발견과 보상, 월간 별빛 진행, 이번에 열린 편을 확인한다. 첫 엽서가 있으면 기존대로 전문을 먼저 펼치고, 닫으면 귀환 결과로 이동한다. 기존 재화·엽서 추첨·이야기 공개일·별빛 적립을 적용한다.
 
 - 기준 날짜: 2026-11-18 · 확인한 코드 v1.4.1
-- 최종 수정일: 2026-11-27
+- 최종 수정일: 2026-11-30
 - 출처: [재화 코드](../raw/v1.4.1/source/economy.mjs), [골드 누적 코드](../raw/v1.4.1/source/gold-clock.mjs), [하루 반짝이 코드](../raw/v1.4.1/source/daily-sparkles.mjs), [모험 코드](../raw/v1.4.1/source/adventures.mjs), [직접 탐험 코드](../raw/v1.4.1/source/desk-exploration.mjs), [과거 기획](../raw/earlier-plan/README.md)
 - 상태: 버전별 구현은 코드에서 확인했습니다. 배포 상태는 [저장과 배포](save-release.md)를 참고하세요.
 
