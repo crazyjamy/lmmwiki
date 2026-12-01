@@ -4,6 +4,10 @@
 
 ## 2026-12-01 · 공통 모션 토큰
 
+공개 웹 게임 빌드 **1.13.81-79f21877**. 공개 주소에서 버전 파일과 진입 HTML, 관련 CSS 3개·스크립트 2개를 내려받아 배포 소스와 바이트 단위로 일치함을 확인했다. [공개 버전 파일 사본](../raw/2026-12-01-motion-tokens/live-VERSION.json) · [공개 토큰 CSS](https://github.com/crazyjamy/dustgame/blob/79f2187726a9535e7e342be21d86196a562ffa04/web/motion-tokens.css) · [배포 결과](https://github.com/crazyjamy/dustgame/actions/runs/46609142073)
+
+실게임 주소의 임시 브라우저 프로필에서 저장된 모험·별자리 엽서 열기, 320px 터치의 첫 탭과 취소, 기기·게임 동작 줄이기, 화면 효과 끄기를 확인했다. 데스크톱에서는 도감 아이콘의 호버·키보드 포커스·타일 시차·재생 종료를 확인했다. 배포 전 공개 소스 자동 테스트 26개가 통과했다.
+
 프로젝트 담당자가 공유한 [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)와 [Material Web v0.192 웹 토큰](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)에서 시간 16단계와 표준·강조 곡선을 확인했다. 버튼, 엽서, 이야기, 아이콘의 기존 시간은 [게임 스타일](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/galaxy-theme.css)과 [아이콘 재생 코드](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/ui-icons.mjs)를 대조했다.
 
 비공개 테스트 소스 `9649aaf1`의 [토큰 선언 사본](../raw/2026-12-01-motion-tokens/motion-tokens.css)을 보관했다. 해당 버전의 로컬 브라우저 검증에서 320px 터치로 모은 엽서 열기, 터치 취소, 시스템 동작 줄이기와 데스크톱 호버 재생을 확인했다. 테스트판 자동 검사 190개 통과 후 비공개 배포를 확인했다. [선택 기준](design-guide.md#motion-tokens)

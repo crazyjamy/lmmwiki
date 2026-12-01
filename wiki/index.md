@@ -8,7 +8,7 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-[모션 토큰 · 시간과 곡선 선택 기준](design-guide.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design-guide.md#collection-postcard-tabs)
+[공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design-guide.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design-guide.md#collection-postcard-tabs)
 
 [모험 엽서 한·영 제목 150장](currency-adventure.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design-guide.md#journal-components) · [이야기 노트 표시 기준](design-guide.md#story-notes) · [조작 아이콘의 움직임](design-guide.md#game-icon-motion) · [게임 라이선스와 출처](design-guide.md#game-licenses) · [공개 빌드 확인](save-release.md#public-game-design) · [별의 단계별 윤곽](design-guide.md#star-growth-shapes) · [게임 디자인 점검 결과](design-guide.md#review) · [시각 위계](design-guide.md#hierarchy) · [명도와 간격](design-guide.md#contrast-spacing) · [문구와 행동](design-guide.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
