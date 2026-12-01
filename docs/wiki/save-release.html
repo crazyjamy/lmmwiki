@@ -14,6 +14,167 @@
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
 <main><h1 id="저장과-배포">저장과 배포</h1>
+<h2 id="2026-12-01--엽서-개편-공개-배포">2026-12-01 · 엽서 개편 공개
+배포</h2>
+<p>공개 웹 빌드 <strong>1.13.81-5e9dced4</strong>. 프로젝트 담당자의
+최종 승인 범위인 엽서 개편을 GitHub Pages에 반영했다. 모바일 검증은
+브라우저 에뮬레이션에서 수행했다. <a
+href="https://github.com/crazyjamy/dustgame/actions/runs/46602236101">배포
+실행</a> · <a href="sources.html#public-postcards">공개판 근거</a></p>
+<p><a id="ios-5bcf25d8"></a></p>
+<h2 id="2026-12-01--ios-앱에-11381-5bcf25d8-반영-시뮬레이터">2026-12-01
+· iOS 앱에 1.13.81-5bcf25d8 반영 (시뮬레이터)</h2>
+<p>프로젝트 담당자의 요청으로 <a href="#share-preview">공개 웹 빌드</a>
+<strong>1.13.81-5bcf25d8</strong>을 iOS 앱에 넣었다.
+<code>npm run ios:sync</code>로 <code>web/</code>을
+<code>ios/App/App/public/</code>에 복사했고, 복사된
+<code>VERSION.json</code>의 빌드가 같은 것을 확인했다. 복사본과 빌드
+결과는 Git에서 제외되는 폴더라 게임 저장소 커밋은 없다. 이전 iOS
+반영(1.13.81-40e8e832) 이후의 공개 변경이 함께 들어갔다. <a
+href="design-guide.html#copy-guard">복사 방지</a>도 이번에 처음 iOS 앱에
+들어갔다.</p>
+<table>
+<thead>
+<tr>
+<th>확인</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Xcode 27.2 · iPhone 18 Pro 시뮬레이터 Debug 빌드</td>
+<td>성공</td>
+</tr>
+<tr>
+<td>시뮬레이터 설치·실행</td>
+<td>첫 화면(은하계, 재화, 루미·나리, 은하계 생활 수첩 팝업) 표시. 기존
+기록 없는 새 게임 상태</td>
+</tr>
+<tr>
+<td>시뮬레이터 화면</td>
+<td>Xcode 27의 Device Hub로 열어 프로젝트 담당자가 직접 테스트하도록
+준비</td>
+</tr>
+<tr>
+<td>복사 방지·별명 입력칸·홈 설치물 길게 누르기</td>
+<td>미확인</td>
+</tr>
+<tr>
+<td>실기기·TestFlight·App Store</td>
+<td>하지 않음</td>
+</tr>
+<tr>
+<td>Android 반영</td>
+<td>하지 않음</td>
+</tr>
+</tbody>
+</table>
+<p><a id="share-preview"></a></p>
+<h2 id="2026-12-01--링크-공유-미리보기-공개">2026-12-01 · 링크 공유
+미리보기 공개</h2>
+<p>프로젝트 담당자의 공개 요청으로 웹 빌드
+<strong>1.13.81-5bcf25d8</strong>을 공개했다. 게임 주소를 메신저나 SNS에
+붙여 넣으면 제목 ‘별이 머무는 곳’, 소개 문장, 별 친구들이 있는 엽서
+이미지가 미리보기로 나오도록 <code>web/index.html</code>에 Open
+Graph·Twitter 카드 태그를 넣었다. 공유 이미지는
+<code>web/assets/share-cover.png</code>(1408×1117, 약 2.9MB)다. 게임
+화면과 저장 방식은 바뀌지 않았다.</p>
+<table>
+<thead>
+<tr>
+<th>확인</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>자동 테스트</td>
+<td>26개 통과</td>
+</tr>
+<tr>
+<td>Pages 배포</td>
+<td><a
+href="https://github.com/crazyjamy/dustgame/actions/runs/46557807018">GitHub
+Actions 성공</a></td>
+</tr>
+<tr>
+<td>공개 주소</td>
+<td>버전 파일이 저장소와 바이트 단위로 일치. 페이지에
+<code>og:image</code> 태그가 있고, 공유 이미지가 200 응답으로 저장소
+파일과 바이트 단위로 일치</td>
+</tr>
+<tr>
+<td>비공개 테스트 사이트</td>
+<td>거치지 않음. 공개 주소를 가리키는 공유 태그만 바뀌어 프로젝트
+담당자의 요청으로 바로 공개했다.</td>
+</tr>
+<tr>
+<td>실제 공유 미리보기</td>
+<td>카카오톡·SNS 등에서 미리보기가 어떻게 보이는지는
+<strong>미확인</strong></td>
+</tr>
+</tbody>
+</table>
+<p><a
+href="https://github.com/crazyjamy/dustgame/commit/5bcf25d887df1f32a28cc8a1f75033f91db7a12f">게임
+변경</a> · <a
+href="https://github.com/crazyjamy/dustgame/commit/1891b30">빌드 식별자
+갱신</a> · <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-01-share-preview/live-VERSION.json">공개
+버전 파일 사본</a></p>
+<p><a id="public-549dfa07"></a></p>
+<h2 id="2026-12-01--공개-웹-빌드-11381-549dfa07-확인">2026-12-01 · 공개
+웹 빌드 1.13.81-549dfa07 확인</h2>
+<p>2026-12-01 공개 주소의 <a
+href="https://crazyjamy.github.io/dustgame/VERSION.json">버전 파일</a>을
+확인했다. 빌드는 <strong>1.13.81-549dfa07</strong>이었다. 게임 저장소
+<code>main</code>의 <code>web/VERSION.json</code>(커밋
+<code>9678085</code>)과 바이트 단위로 일치한다. <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-01-public-549dfa07/live-VERSION.json">공개
+버전 파일 사본</a></p>
+<p><a href="#postcard-release">모험 엽서 공개</a>의 1.13.81-434e6564
+이후 게임 저장소 <code>main</code>의 빌드 식별자는 아래 순서로 바뀌었다.
+공개 주소에서 직접 확인한 빌드는 마지막 549dfa07뿐이다. 중간 빌드가 공개
+주소에 올라갔는지는 따로 확인하지 않았다.</p>
+<table>
+<thead>
+<tr>
+<th>빌드</th>
+<th>소스 커밋</th>
+<th>변경</th>
+<th>위키 기록</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.13.81-f72b4696</td>
+<td><code>f72b469</code></td>
+<td>게임 안 글자·이미지 복사 방지</td>
+<td><a href="design-guide.html#copy-guard">디자인 가이드</a></td>
+</tr>
+<tr>
+<td>1.13.81-dc7cafe3</td>
+<td><code>dc7cafe</code></td>
+<td>별자리 달력 날짜 조작과 미발견 별 단서 간격</td>
+<td><a href="design-guide.html#mobile-popup-spacing">디자인
+가이드</a></td>
+</tr>
+<tr>
+<td>1.13.81-1b9647fa</td>
+<td><code>1b9647f</code></td>
+<td>전체 기록 Menu V4와 별 생성 Infinity</td>
+<td><a href="design-guide.html#reader-birth-icons">디자인
+가이드</a></td>
+</tr>
+<tr>
+<td>1.13.81-549dfa07</td>
+<td><code>549dfa0</code></td>
+<td>루미의 탐험 수첩과 나리의 임무·보상 화면</td>
+<td><a href="currency-adventure.html#lumi-notebook">탐험 정책</a> · <a
+href="design-guide.html#nari-lumi-tabs">탭 기준</a></td>
+</tr>
+</tbody>
+</table>
 <p><a id="postcard-release"></a></p>
 <h2 id="2026-11-30--모험-엽서와-공통-컴포넌트-공개">2026-11-30 · 모험
 엽서와 공통 컴포넌트 공개</h2>
@@ -363,7 +524,7 @@ href="https://github.com/crazyjamy/dustgame/commit/b1e6e445a61e2f8f83d7a78467b4c
 적용과 공개 적용을 구분해 기록한다.</p>
 <ul>
 <li>기준 날짜: 2026-11-25 · v1.13.81</li>
-<li>최종 수정일: 2026-11-30</li>
+<li>최종 수정일: 2026-12-01</li>
 <li>출처: <a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/VERSION.json">버전
 파일</a>, <a

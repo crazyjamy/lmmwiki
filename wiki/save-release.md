@@ -1,5 +1,9 @@
 # 저장과 배포
 
+## 2026-12-01 · 엽서 개편 공개 배포
+
+공개 웹 빌드 **1.13.81-5e9dced4**. 프로젝트 담당자의 최종 승인 범위인 엽서 개편을 GitHub Pages에 반영했다. 모바일 검증은 브라우저 에뮬레이션에서 수행했다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46602236101) · [공개판 근거](sources.md#public-postcards)
+
 <a id="ios-5bcf25d8"></a>
 
 ## 2026-12-01 · iOS 앱에 1.13.81-5bcf25d8 반영 (시뮬레이터)

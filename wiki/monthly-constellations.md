@@ -1,8 +1,14 @@
 # 별자리 88개의 월간 이야기
 
-- 편성 기준 2026-11-26 · 최종 수정 2026-11-30
+- 편성 기준 2026-11-26 · 최종 수정 2026-12-01
 - 원본: [월간 이야기 원고 통합문서](../raw/2026-11-26-monthly-constellations/monthly-stories.xlsx) · [게임 캐릭터 설정](overview.md) · [재화와 모험](currency-adventure.md)
 - 테스트: [루미의 별자리 달력 열기](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/#monthly-stories)
+
+<a id="storage-postcards"></a>
+
+## 완성 엽서를 다시 읽는 곳 · 공개 게임
+
+2026-12-01 공개 빌드 1.13.81-5e9dced4부터 **도감 → 엽서 → 별자리**에서 지난달과 이번 달에 완성한 엽서를 모아 볼 수 있다. 별자리마다 마지막 회차까지 열리면 한 장이 나온다. 미리 쌓은 별빛은 해당 회차의 공개일이 되어야 반영된다. 달력에서 먼저 읽은 엽서도 같은 탭에 표시된다. [엽서 디자인과 정책](design-guide.md#storage-postcard-album)
 
 <a id="sky-calendar-ui"></a>
 

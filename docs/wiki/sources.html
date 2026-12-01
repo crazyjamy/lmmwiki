@@ -14,6 +14,58 @@
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
 <main><h1 id="자료-목록과-출처">자료 목록과 출처</h1>
+<p><a id="public-postcards"></a></p>
+<h2 id="2026-12-01--엽서-개편-공개판">2026-12-01 · 엽서 개편 공개판</h2>
+<p>프로젝트 담당자의 최종 배포 요청에 따라 테스트판의 엽서 변경을 공개
+게임에 통합했다. <a
+href="https://github.com/crazyjamy/dustgame/commit/5e9dced4b663a685ee858e0fe2f19c16820b9e78">공개
+게임 변경</a> · <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-01-public-postcards/live-VERSION.json">배포
+빌드 파일</a> · <a
+href="https://github.com/crazyjamy/dustgame/blob/5e9dced4b663a685ee858e0fe2f19c16820b9e78/COMPONENT-GUIDE.md">공통
+컴포넌트 기준</a></p>
+<h2 id="2026-12-01--엽서-필터-배치-검토-비공개-테스트판">2026-12-01 ·
+엽서 필터 배치 검토 (비공개 테스트판)</h2>
+<p>프로젝트 담당자의 615px 엽서 화면 코멘트와 테스트 소스
+<code>3a2ff650</code>의 엽서 선택기·필터 스타일을 기준으로 기록했다. <a
+href="design-guide.html#collection-postcard-tabs">디자인 가이드</a></p>
+<p><a id="storage-postcards"></a></p>
+<h2 id="2026-12-01--도감의-엽서-탭과-공통-카드">2026-12-01 · 도감의 엽서
+탭과 공통 카드</h2>
+<p>프로젝트 담당자가 보관함 통합 열람을 요청한 뒤 도감의 모험 엽서
+아래에 별자리 엽서 탭을 두는 방식으로 위치를 변경했다. 위치를 변경한
+테스트 소스는 <code>57c27c48</code>이다. 이어 프로젝트 담당자의 명칭·탭
+재검토 요청으로 테스트 소스 <code>365998dc</code>에서 도감 메뉴는
+‘엽서’, 종류는 ‘모험 / 별자리’로 줄이고 모험 필터를 접었다. 이후 입력
+방식 재검토 요청에 따라 테스트 소스 <code>54cc0659</code>에서 장소
+Select와 미수집 Switch를 직접 표시한다. 테스트판에서 가져온 <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-01-storage-postcards/star-record-card.mjs">공통
+카드 소스</a>와 <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-01-storage-postcards/monthly-sky.mjs">월간
+완성 판정 및 앨범 조회 소스</a>를 보관했다. <a
+href="design-guide.html#storage-postcard-album">디자인 기준</a></p>
+<p><a id="share-preview"></a></p>
+<h2 id="2026-12-01--링크-공유-미리보기-공개-빌드">2026-12-01 · 링크 공유
+미리보기 공개 빌드</h2>
+<p>S41 · 공개 주소에서 받은 <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-01-share-preview/live-VERSION.json">버전
+파일</a>이 빌드 <strong>1.13.81-5bcf25d8</strong>의 저장소 파일과 바이트
+단위로 일치한다. <a
+href="https://github.com/crazyjamy/dustgame/commit/5bcf25d887df1f32a28cc8a1f75033f91db7a12f">게임
+변경</a> · <a href="save-release.html#share-preview">배포 기록</a></p>
+<p><a id="public-549dfa07"></a></p>
+<h2 id="2026-12-01--공개-빌드-11381-549dfa07-버전-파일">2026-12-01 ·
+공개 빌드 1.13.81-549dfa07 버전 파일</h2>
+<p>S40 · 공개 주소에서 받은 <a
+href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-01-public-549dfa07/live-VERSION.json">버전
+파일</a>을 보관했다. 게임 저장소 <code>main</code>의
+<code>web/VERSION.json</code>(커밋 <code>9678085</code>)과 바이트 단위로
+일치한다. 복사 방지 기록의 근거는 <a
+href="https://github.com/crazyjamy/dustgame/commit/f72b46961782044ea803013257304e38845eab29">게임
+커밋 f72b469</a>의
+<code>web/dust.mjs</code>·<code>web/galaxy-theme.css</code> 변경이다. <a
+href="save-release.html#public-549dfa07">배포 확인</a> · <a
+href="design-guide.html#copy-guard">복사 방지</a></p>
 <h2 id="2026-12-01--탐험-수첩과-별빛-임무">2026-12-01 · 탐험 수첩과 별빛
 임무</h2>
 <p>프로젝트 담당자가 같은 날 테스트한 루미·나리 변경의 공개 반영을
@@ -200,13 +252,13 @@ href="https://crazyjamy.github.io/dustgame/VERSION.json">라이브 버전</a>
 작성자명과 캐릭터 설정을 확정했다.</p>
 <ul>
 <li>기준 날짜: 2026-11-24 · v1.13.75</li>
-<li>최종 수정일: 2026-11-30</li>
+<li>최종 수정일: 2026-12-01</li>
 <li>출처: 아래 원본 자료. 문서에 날짜가 없으면 보관일과 작성일을
 구분합니다.</li>
 </ul>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>ID</th>
 <th>자료</th>
 <th>자료 작성일</th>
@@ -215,7 +267,7 @@ href="https://crazyjamy.github.io/dustgame/VERSION.json">라이브 버전</a>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>S1</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/earlier-plan/README.md">기존
@@ -225,7 +277,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/earlier-plan/README.md"
 <td>이전에 생성한 기획 문서. 목표·계획을 포함하므로 확정된 결정이나 구현
 완료의 근거로 취급하지 않음</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S2</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/dustgame-github-pages-v1.4.1.zip">v1.4.1
@@ -234,7 +286,7 @@ ZIP</a></td>
 <td>2026-11-18</td>
 <td>전달받은 게임 파일. 실제 서비스의 최신 버전인지는 미확인</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S2-R</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/README.md">ZIP
@@ -243,7 +295,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/README.md
 <td>2026-11-18</td>
 <td>v1.4.1 설명 문서. S2를 바이트 변경 없이 압축 해제</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S2-C</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/tree/main/raw/v1.4.1/source">ZIP
@@ -252,7 +304,7 @@ href="https://github.com/crazyjamy/lmmwiki/tree/main/raw/v1.4.1/source">ZIP
 <td>2026-11-18</td>
 <td>기능의 구현 근거. 실제 플레이 검증과 구분</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S2-V</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/VERSION.json">VERSION.json</a></td>
@@ -260,7 +312,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/VERSION.j
 <td>2026-11-18</td>
 <td>version 1.4.1, build 1.4.1-1d15f0c9</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S3</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-wiki-request.md">위키
@@ -269,7 +321,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-wiki-request
 <td>2026-11-18</td>
 <td>이번 대화의 사용자 메시지</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S4</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-context-excerpt.md">가구
@@ -279,7 +331,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-context-exce
 <td>별도 대화 요약에서 전달된 요청. 전체 원문·이후 답변·반영 코드
 미확보</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S5</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.9.4/release-notes-excerpt.md">v1.9.4
@@ -291,7 +343,7 @@ v1.5.1~v1.9.4 변경 이력을 원문 그대로 발췌. <a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.9.4/COLOR-TOKENS.md">색상·글자
 크기 토큰 문서</a>도 함께 보관</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S6</td>
 <td>비공개 테스트 사이트 배포 소스 및 배포 기록</td>
 <td>2026-11-19 조회</td>
@@ -299,7 +351,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.9.4/COLOR-TOKENS.md"
 <td>사이트 배포 성공 55건 및 소스 버전 상수 대조. 최신 코드의
 별·이야기·가구·파견 수치 확인</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S7</td>
 <td><a
 href="https://github.com/crazyjamy/dustgame/blob/b82ecef95cccbb7289069ddd18ecfdd92406b/VERSION.json">공개
@@ -309,7 +361,7 @@ href="https://github.com/crazyjamy/dustgame/blob/b82ecef95cccbb7289069ddd18ecfdd
 <td>공개 저장소 <code>main</code>의 v1.7.1 표기. 라이브 Pages 버전은
 미확인</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S8</td>
 <td>GitHub Pages용 v1.9.4 ZIP 생성 로그</td>
 <td>2026-11-19</td>
@@ -317,14 +369,14 @@ href="https://github.com/crazyjamy/dustgame/blob/b82ecef95cccbb7289069ddd18ecfdd
 <td>생성 및 압축 무결성 검사 성공. <a href="save-release.html">저장과
 배포</a>에 요약</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S9</td>
 <td>비공개 테스트 사이트 배포 기록과 해당 소스</td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>사이트 56~75번 배포 성공 및 소스의 앱 버전 확인. 최신 v1.13.12</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S10</td>
 <td><a
 href="https://github.com/crazyjamy/dustgame/blob/b940e28fc44a8c5bda2b2c8c17a007111b053a50/VERSION.json">공개
@@ -335,7 +387,7 @@ href="https://crazyjamy.github.io/dustgame/VERSION.json">서비스 버전
 <td>2026-11-19</td>
 <td>두 채널 모두 v1.11.0 확인</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S11</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.12/VERSION.json">v1.13.12
@@ -347,14 +399,14 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.12/COLOR-TOKENS.m
 <td>GitHub Pages 업로드용 패키지의 버전 파일과 배포 소스의 원본 디자인
 가이드. ZIP 압축 검사 및 소스 테스트 122개 통과</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S12</td>
 <td>비공개 테스트 사이트 배포 기록과 해당 소스</td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>사이트 버전 76~80번 배포 성공과 앱 버전 확인. 최신 v1.13.17</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S13</td>
 <td><a
 href="https://github.com/crazyjamy/dustgame/blob/4641c1ccd1c5eea623206b4ed6e5cbe610e0b868/VERSION.json">공개
@@ -365,7 +417,7 @@ href="https://crazyjamy.github.io/dustgame/VERSION.json">서비스 버전
 <td>2026-11-19</td>
 <td>두 채널에서 v1.13.12 확인</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S14</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.17/VERSION.json">v1.13.17
@@ -377,7 +429,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.17/COLOR-TOKENS.m
 <td>GitHub Pages 업로드용 패키지의 버전 및 디자인 가이드 원본. 압축
 검사와 소스 테스트 122개 통과</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S15</td>
 <td>비공개 사이트 배포 기록 81~87 및 각 소스 버전</td>
 <td>2026-11-20 조회</td>
@@ -385,7 +437,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.17/COLOR-TOKENS.m
 <td>배포 성공 7건을 확인. 최신 소스 커밋은
 <code>19494e89bedb1ba58d35f19cbab05a38ac1e9d28</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S16</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.24/ICON-GUIDE.md">아이콘
@@ -397,7 +449,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.24/VERSION.json">
 <td>가이드와 버전 파일을 원본 그대로 보관. 소스 자동 테스트 123개와
 Chrome 모바일 너비 점검 확인</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S17</td>
 <td><a
 href="https://github.com/crazyjamy/dustgame/blob/558d2ad37bd7fefbac694e690d037898eded65d7/VERSION.json">공개
@@ -408,7 +460,7 @@ href="https://crazyjamy.github.io/dustgame/VERSION.json">라이브 Pages
 <td>2026-11-20</td>
 <td>업데이트 전 두 채널은 v1.13.12</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S18</td>
 <td><a
 href="https://github.com/crazyjamy/dustgame/blob/7c80480e3f8519a4b72e81032a6d96644fd96686/VERSION.json">공개
@@ -421,7 +473,7 @@ href="https://crazyjamy.github.io/dustgame/VERSION.json">운영 버전
 <td>2026-11-20</td>
 <td>공개 main 및 Pages v1.13.24 확인</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S19</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.27/VERSION.json">v1.13.27
@@ -431,7 +483,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.27/VERSION.json">
 <td>v1.13.25~27 비공개 배포 성공, 자동 테스트 125개 통과 및 ZIP 검사
 확인. 2026-11-23 공개 <code>main</code> 재조회 결과 v1.13.24</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S20</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/user-request-excerpts.md">사용자
@@ -441,7 +493,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/user-request-e
 <td>이번 대화의 명시적 이름 변경·이야기·기록·산출물 요청과 사용자 제공
 프로젝트 목표. 전체 대화 원문과 구분</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S21</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/RELEASE-NOTES.md">v1.13.35
@@ -455,7 +507,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/package-manife
 <td>전달용 ZIP의 버전·체크섬과 변경 내용. ZIP·전체 게임 소스는 공개
 위키에 추가하지 않으며 사용자에게 별도 다운로드 제공</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S22</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/verification.json">검증·배포
@@ -466,7 +518,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/verification.j
 미리보기와 비공개 배포 성공. 게임 저장소 버전 파일 v1.13.27. iPhone
 Safari 실기기·이번 ZIP의 Pages 배포는 미확인</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S23</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/VERSION.json">v1.13.63
@@ -480,14 +532,14 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/verification.j
 <td>v1.13.36~63 소스 변경 이력과 최신 비공개 배포, 자동 테스트 156개,
 공개 저장소 및 성공한 Pages 실행의 소스 확인</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S24</td>
 <td><a href="../stories.html">별 캐릭터 이야기 개정본</a></td>
 <td>2026-11-24</td>
 <td>2026-11-24</td>
 <td>검토용 HTML 원본. 별 50종 · 성장 이야기 250편 · 후일담 200편</td>
 </tr>
-<tr class="even">
+<tr>
 <td>S25</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.75/VERSION.json">v1.13.75
@@ -498,7 +550,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.75/COLOR-TOKENS.m
 <td>2026-11-24</td>
 <td>배포 버전 및 표·골드 안내·공통 토큰 원문</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S26</td>
 <td><a
 href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">v1.13.81
@@ -547,25 +599,25 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUI
 <h2 id="원본-무결성">원본 무결성</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>자료</th>
 <th>SHA-256</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>S21 전달용 v1.13.35 ZIP (위키 미포함)</td>
 <td><code>a7c4933624c94bacb1fec01c5da61f9c81f8e5c6488630c503cb95d2d5bbd0f4</code></td>
 </tr>
-<tr class="even">
+<tr>
 <td>S1 README</td>
 <td><code>cbc3775912923d350fb22be2fd603d411b3ff5ade18acb6cd98c5a4f2ee5c320</code></td>
 </tr>
-<tr class="odd">
+<tr>
 <td>S14 v1.13.17 배포용 ZIP</td>
 <td><code>58b2c2d0e6787aff4326108e18a92592db69064f718827ef447f9b368b1fbb72</code></td>
 </tr>
-<tr class="even">
+<tr>
 <td>S2 ZIP</td>
 <td><code>8aa9caf10af2bf99ce3337518ddee0ec4fc9890297a08b91b6ff6ae1f079a6b8</code></td>
 </tr>
@@ -579,33 +631,33 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUI
 <h2 id="상태-표기">상태 표기</h2>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>표기</th>
 <th>의미</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>확정</td>
 <td>명시적인 사용자 결정·승인 근거가 있음</td>
 </tr>
-<tr class="even">
+<tr>
 <td>코드 확인</td>
 <td>제공된 버전의 코드에서 근거를 확인함</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>변경 요청</td>
 <td>변경을 요청한 근거는 있으나 구현·반영은 별도로 확인해야 함</td>
 </tr>
-<tr class="even">
+<tr>
 <td>검토 중</td>
 <td>선택이나 구체적인 설계가 남아 있음</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>미확인</td>
 <td>자료 부족 또는 실제 동작·배포 상태를 확인하지 못함</td>
 </tr>
-<tr class="even">
+<tr>
 <td>AI 해석</td>
 <td>자료를 연결한 설명. 승인된 기획과 구분</td>
 </tr>

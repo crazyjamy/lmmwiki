@@ -1,5 +1,21 @@
 # 자료 목록과 출처
 
+<a id="public-postcards"></a>
+
+## 2026-12-01 · 엽서 개편 공개판
+
+프로젝트 담당자의 최종 배포 요청에 따라 테스트판의 엽서 변경을 공개 게임에 통합했다. [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/5e9dced4b663a685ee858e0fe2f19c16820b9e78) · [배포 빌드 파일](../raw/2026-12-01-public-postcards/live-VERSION.json) · [공통 컴포넌트 기준](https://github.com/crazyjamy/dustgame/blob/5e9dced4b663a685ee858e0fe2f19c16820b9e78/COMPONENT-GUIDE.md)
+
+## 2026-12-01 · 엽서 필터 배치 검토 (비공개 테스트판)
+
+프로젝트 담당자의 615px 엽서 화면 코멘트와 테스트 소스 `3a2ff650`의 엽서 선택기·필터 스타일을 기준으로 기록했다. [디자인 가이드](design-guide.md#collection-postcard-tabs)
+
+<a id="storage-postcards"></a>
+
+## 2026-12-01 · 도감의 엽서 탭과 공통 카드
+
+프로젝트 담당자가 보관함 통합 열람을 요청한 뒤 도감의 모험 엽서 아래에 별자리 엽서 탭을 두는 방식으로 위치를 변경했다. 위치를 변경한 테스트 소스는 `57c27c48`이다. 이어 프로젝트 담당자의 명칭·탭 재검토 요청으로 테스트 소스 `365998dc`에서 도감 메뉴는 ‘엽서’, 종류는 ‘모험 / 별자리’로 줄이고 모험 필터를 접었다. 이후 입력 방식 재검토 요청에 따라 테스트 소스 `54cc0659`에서 장소 Select와 미수집 Switch를 직접 표시한다. 테스트판에서 가져온 [공통 카드 소스](../raw/2026-12-01-storage-postcards/star-record-card.mjs)와 [월간 완성 판정 및 앨범 조회 소스](../raw/2026-12-01-storage-postcards/monthly-sky.mjs)를 보관했다. [디자인 기준](design-guide.md#storage-postcard-album)
+
 <a id="share-preview"></a>
 
 ## 2026-12-01 · 링크 공유 미리보기 공개 빌드
