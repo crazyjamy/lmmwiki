@@ -1,5 +1,11 @@
 # 자료 목록과 출처
 
+<a id="grouped-list-surfaces"></a>
+
+## 2026-12-02 · 목록 그룹과 면의 밝기 검토 근거
+
+프로젝트 담당자가 제시한 두 모바일 목록 화면에서 한 그룹의 공통 바탕, 행 배치와 묶음 하단의 행동을 참고했다. 공개 게임 빌드 1.13.81-0508129e의 색상 선언과 목록·완료 상태 스타일을 대조했다. 대비 값은 단색 조합을 계산한 값이다. [색상 토큰](https://github.com/crazyjamy/dustgame/blob/0508129e/web/color-tokens.css) · [나리·생활 수첩·탐험 화면 스타일](https://github.com/crazyjamy/dustgame/blob/0508129e/web/galaxy-theme.css) · [공통 기록 카드](https://github.com/crazyjamy/dustgame/blob/0508129e/web/journal-components.css)
+
 <a id="motion-tokens"></a>
 
 ## 2026-12-01 · 공통 모션 토큰
