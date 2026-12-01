@@ -255,6 +255,53 @@
 
 ## 모션과 접근성
 
+<a id="motion-tokens"></a>
+
+### 모션 토큰 선택 기준
+
+버튼을 눌렀을 때는 즉시 반응하고, 화면에 들어오는 요소는 도착 지점에서 부드럽게 멈춘다. **시간**은 동작이 얼마나 오래 보이는지, **이징**은 그 시간 동안 속도가 어떻게 바뀌는지를 정한다. 게임의 공통 선언 파일은 `motion-tokens.css`다. 기존 동작은 아래 역할 토큰을 재사용하고, 새 동작은 Material 3 기본 단계에서 시간과 곡선을 고른다. [게임 토큰 원본](../raw/2026-12-01-motion-tokens/motion-tokens.css) · [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)
+
+#### 새 전환의 시간과 곡선
+
+시간 이름은 `--motion-duration-` 뒤에 단계와 번호를 붙인다. 예를 들어 `--motion-duration-medium2`는 300ms다. 아래 사용 예는 게임의 새 컴포넌트를 위한 선택 기준이다.
+
+| 단계 | 1 | 2 | 3 | 4 | 고르는 때 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| `short` | 50ms | 100ms | 150ms | 200ms | 작은 아이콘이나 컨트롤의 상태 변화 |
+| `medium` | 250ms | 300ms | 350ms | 400ms | 선택 표시 이동, 패널 진입 |
+| `long` | 450ms | 500ms | 550ms | 600ms | 완료 체크처럼 한 번 읽을 수 있어야 하는 동작 |
+| `extra-long` | 700ms | 800ms | 900ms | 1000ms | 장면에서 시선을 옮기는 큰 이동 |
+
+곡선 이름 앞에는 `--motion-easing-`을 붙인다. 예를 들어 새 패널이 들어올 때의 출발점은 `medium1`(250ms)과 `emphasized-decelerate`, 닫힐 때는 `short3`(150ms)과 `emphasized-accelerate`다.
+
+| 움직임 | 곡선 | CSS 값 |
+| --- | --- | --- |
+| 화면 안에서 위치나 크기 변경 | `standard` | `cubic-bezier(.2, 0, 0, 1)` |
+| 짧은 등장 / 퇴장 | `standard-decelerate` / `standard-accelerate` | `cubic-bezier(0, 0, 0, 1)` / `cubic-bezier(.3, 0, 1, 1)` |
+| 큰 이동이나 크기 변화 | `emphasized` | Material Web의 단일 곡선 근사값으로 `standard`와 같은 값 사용 |
+| 강조된 등장 / 퇴장 | `emphasized-decelerate` / `emphasized-accelerate` | `cubic-bezier(.05, .7, .1, 1)` / `cubic-bezier(.3, 0, .8, .15)` |
+| 일정한 속도로 빛이 지나감 | `linear` | `linear` |
+
+#### 게임에서 이미 쓰는 동작
+
+| 상황 | 시간 토큰 | 곡선과 사용법 |
+| --- | --- | --- |
+| 버튼을 누르고 놓기 | `--motion-press` 80ms / `--motion-settle` 160ms | 크기는 `--motion-easing-settle`(ease-out)로 복귀 |
+| 표면 색과 토스트 | `--motion-state` 180ms | `--motion-easing-state`(ease)로 색 또는 불투명도 전환 |
+| 하단 메뉴 선택 표시 | `--motion-nav-selection` 340ms | `--motion-easing-nav-selection`으로 선택한 메뉴까지 이동 |
+| 조작 아이콘 | `--motion-icon-gesture` 420ms | `--motion-easing-gesture`(ease-in-out)로 한 번 재생. 도감 타일은 `--motion-icon-stagger` 40ms씩 두 번까지 늦게 시작하고, 마지막 타일 뒤 `--motion-icon-rest` 70ms 후 다시 재생 가능 |
+| 주요 버튼의 반사 | `--motion-command-reflection` 480ms | `--motion-easing-settle`로 한 번 통과 |
+| 모험·별자리 엽서의 광택 | `--motion-postcard-reveal` 1250ms | 열 때 `--motion-easing-gesture`로 한 번. 마우스 이동이나 터치에는 기울임 `--motion-settle`, 광택 농도 `--motion-state`를 쓰고 둘 다 `--motion-easing-settle`로 복귀 |
+| 처음 읽는 이야기의 빛 | `--motion-story-shimmer` 표시 줄당 2000ms | `--motion-easing-linear`로 문장을 차례로 비춤 |
+
+**적용과 변경.** 화면 CSS는 `transition: transform var(--motion-settle) var(--motion-easing-settle)`처럼 값을 참조한다. 같은 동작이 여러 화면에 생기면 공통 역할 이름을 재사용한다. 시간을 바꿀 때는 선언 파일을 먼저 고치고, 이 표와 해당 컴포넌트의 설명을 함께 갱신한다. 탐험 소요 시간, 알림을 읽는 시간, 별의 배경 궤도는 각 기능의 기준을 따른다.
+
+**입력과 동작 줄이기.** 마우스·터치·키보드는 같은 동작 토큰을 사용한다. 첫 탭에 행동을 처리하고, 손을 떼거나 스크롤로 터치가 취소되면 엽서를 원위치로 돌린다. 시스템 또는 게임에서 동작을 줄이면 아이콘은 정지하고 엽서는 고정된 광택을 보여준다. 게임에서 화면 효과까지 끄면 엽서 하단의 별 고유색 줄만 남는다. 설정을 바꾼 상태에서도 포커스, 선택 표시와 본문을 확인할 수 있어야 한다.
+
+기준·최종 수정일 2026-12-01. [검증 범위와 출처](sources.md#motion-tokens) · [Material Web 토큰 원본](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)
+
+### 개별 연출과 접근성
+
 | 모션 | 시간과 상태 |
 | --- | --- |
 | 버튼 반사 | `--motion-command-reflection` 480ms, 사용 가능한 주요 버튼과 이야기의 다음 버튼에 호버·포커스로 한 번 재생. 터치에서는 누르는 중 표면이 바뀝니다. |

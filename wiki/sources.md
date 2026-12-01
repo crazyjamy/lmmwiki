@@ -1,5 +1,13 @@
 # 자료 목록과 출처
 
+<a id="motion-tokens"></a>
+
+## 2026-12-01 · 공통 모션 토큰
+
+프로젝트 담당자가 공유한 [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)와 [Material Web v0.192 웹 토큰](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)에서 시간 16단계와 표준·강조 곡선을 확인했다. 버튼, 엽서, 이야기, 아이콘의 기존 시간은 [게임 스타일](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/galaxy-theme.css)과 [아이콘 재생 코드](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/ui-icons.mjs)를 대조했다.
+
+비공개 테스트 소스 `9649aaf1`의 [토큰 선언 사본](../raw/2026-12-01-motion-tokens/motion-tokens.css)을 보관했다. 해당 버전의 로컬 브라우저 검증에서 320px 터치로 모은 엽서 열기, 터치 취소, 시스템 동작 줄이기와 데스크톱 호버 재생을 확인했다. 테스트판 자동 검사 190개 통과 후 비공개 배포를 확인했다. [선택 기준](design-guide.md#motion-tokens)
+
 ## 2026-12-01 · 엽서와 아이콘 터치 반응 공개
 
 공개 빌드 **1.13.81-4a17d0e8**. 엽서 터치의 시작·해제·취소, 동작 줄이기, 아이콘 재생과 첫 탭 이동을 브라우저 에뮬레이션에서 확인했다. 자동 검사 26개 통과. 같은 소스를 iOS 앱에 동기화하고 iPhone 18 Pro 시뮬레이터 실행과 Release 아카이브 생성을 확인했다. App Store Connect 업로드는 Xcode 계정 접근 권한 부족으로 중단됐다. [공개 배포 기록](https://github.com/crazyjamy/dustgame/actions/runs/46604782026)
