@@ -1,5 +1,21 @@
 # 저장과 배포
 
+<a id="share-preview"></a>
+
+## 2026-12-01 · 링크 공유 미리보기 공개
+
+프로젝트 담당자의 공개 요청으로 웹 빌드 **1.13.81-5bcf25d8**을 공개했다. 게임 주소를 메신저나 SNS에 붙여 넣으면 제목 ‘별이 머무는 곳’, 소개 문장, 별 친구들이 있는 엽서 이미지가 미리보기로 나오도록 `web/index.html`에 Open Graph·Twitter 카드 태그를 넣었다. 공유 이미지는 `web/assets/share-cover.png`(1408×1117, 약 2.9MB)다. 게임 화면과 저장 방식은 바뀌지 않았다.
+
+| 확인 | 결과 |
+| --- | --- |
+| 자동 테스트 | 26개 통과 |
+| Pages 배포 | [GitHub Actions 성공](https://github.com/crazyjamy/dustgame/actions/runs/46557807018) |
+| 공개 주소 | 버전 파일이 저장소와 바이트 단위로 일치. 페이지에 `og:image` 태그가 있고, 공유 이미지가 200 응답으로 저장소 파일과 바이트 단위로 일치 |
+| 비공개 테스트 사이트 | 거치지 않음. 공개 주소를 가리키는 공유 태그만 바뀌어 프로젝트 담당자의 요청으로 바로 공개했다. |
+| 실제 공유 미리보기 | 카카오톡·SNS 등에서 미리보기가 어떻게 보이는지는 **미확인** |
+
+[게임 변경](https://github.com/crazyjamy/dustgame/commit/5bcf25d887df1f32a28cc8a1f75033f91db7a12f) · [빌드 식별자 갱신](https://github.com/crazyjamy/dustgame/commit/1891b30) · [공개 버전 파일 사본](../raw/2026-12-01-share-preview/live-VERSION.json)
+
 <a id="public-549dfa07"></a>
 
 ## 2026-12-01 · 공개 웹 빌드 1.13.81-549dfa07 확인

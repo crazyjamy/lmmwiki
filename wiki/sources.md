@@ -1,5 +1,11 @@
 # 자료 목록과 출처
 
+<a id="share-preview"></a>
+
+## 2026-12-01 · 링크 공유 미리보기 공개 빌드
+
+S41 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-share-preview/live-VERSION.json)이 빌드 **1.13.81-5bcf25d8**의 저장소 파일과 바이트 단위로 일치한다. [게임 변경](https://github.com/crazyjamy/dustgame/commit/5bcf25d887df1f32a28cc8a1f75033f91db7a12f) · [배포 기록](save-release.md#share-preview)
+
 <a id="public-549dfa07"></a>
 
 ## 2026-12-01 · 공개 빌드 1.13.81-549dfa07 버전 파일
