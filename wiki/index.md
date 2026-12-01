@@ -3,12 +3,14 @@
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-11-30
+- 최종 수정일: 2026-12-01
 - 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
 [모험 엽서 한·영 제목 150장](currency-adventure.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design-guide.md#journal-components) · [이야기 노트 표시 기준](design-guide.md#story-notes) · [조작 아이콘의 움직임](design-guide.md#game-icon-motion) · [게임 라이선스와 출처](design-guide.md#game-licenses) · [공개 빌드 확인](save-release.md#public-game-design) · [별의 단계별 윤곽](design-guide.md#star-growth-shapes) · [게임 디자인 점검 결과](design-guide.md#review) · [시각 위계](design-guide.md#hierarchy) · [명도와 간격](design-guide.md#contrast-spacing) · [문구와 행동](design-guide.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
+
+[루미의 탐험·발견 정책](currency-adventure.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design-guide.md#nari-lumi-tabs)
 
 ## 주제별 문서
 

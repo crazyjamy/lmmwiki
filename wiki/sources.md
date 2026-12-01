@@ -1,5 +1,9 @@
 # 자료 목록과 출처
 
+## 2026-12-01 · 탐험 수첩과 별빛 임무
+
+프로젝트 담당자가 같은 날 테스트한 루미·나리 변경의 공개 반영을 승인했다. [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/549dfa07486d912c70d301c12c1ae09fb104f082) · [검증 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)
+
 <a id="postcard-titles"></a>
 
 ## 2026-11-30 · 모험 엽서 제목과 공통 UI

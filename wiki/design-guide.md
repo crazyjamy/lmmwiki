@@ -1,10 +1,18 @@
 # 디자인 가이드
 
-## 2026-12-01 · 나리의 네 탭과 보상 배지 (테스트판)
+<a id="nari-lumi-tabs"></a>
+
+## 2026-12-01 · 나리와 루미의 탭 · 공개 기준
+
+루미는 탐험 · 발견 · 별자리 달력을 3등분하고, 나리는 네 탭을 4등분한다. 각 이름은 칸 가운데에 놓고 선택한 칸에 밑줄을 표시한다. 나리의 탭을 바꾸면 제목과 탭 버튼은 유지하고 본문과 선택 상태를 갱신한다. 같은 탭을 다시 눌러도 내용을 새로 그리지 않는다. 팝업을 열어 둔 동안 이미 재생한 안내 문장은 탭을 왕복해도 다시 반짝이지 않는다. 키보드 좌우 화살표로 인접 탭을, Home과 End로 처음과 마지막 탭을 선택한다.
+
+[공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/549dfa07486d912c70d301c12c1ae09fb104f082) · [탐험 정책](currency-adventure.md#lumi-notebook)
+
+### 나리의 오늘과 보상 배지
 
 ‘할 일’과 ‘부탁’을 ‘오늘’에 모으고 오늘 · 별 단서 · 설치물 · 은하계 성장 순으로 네 탭을 같은 너비로 배치한다. 오늘은 받을 보상, 추천 행동 한 가지, 별의 부탁, 나리와 루미의 펼쳐진 노트 순이다. 받을 수 있는 설치물과 읽은 은하계 챕터 보상에 별의 부탁 보상까지 더해 홈 배지와 오늘 목록에 같은 기준을 쓴다. 보상은 개별 수령하며 마지막 보상을 받으면 목록과 배지가 사라진다. 받을 부탁은 보상 목록에서 한 번만 표시하고, 나머지 부탁은 한 건 먼저 보여주며 여러 건이면 모두 열 수 있다. 설치물 수령 버튼은 ‘받아서 놓기’다. 별 상세와 상점에서 특정 설치물 퀘스트로 여는 경로도 유지한다. 아래의 5탭 설명은 이전 버전 기록이다.
 
-## 2026-12-01 · 직접 탐사 준비와 기록 (테스트판)
+## 2026-12-01 · 직접 탐사 준비와 기록 (공개판)
 
 탐험 목록에서 직접 탐사를 선택하면 수첩의 고정 헤더와 세 탭을 유지하고 본문을 관측소 준비 카드 한 장으로 바꾼다. 카드 안에는 장소, 안내, 동행 별 선택, 탐사 시작 순으로 배치한다. 재개할 때는 저장된 별과 이어가기 버튼을 표시한다. 귀환 기록은 보조 링크로 열고, 기록에서 준비로, 준비에서 목록으로 돌아간다. 본문 스크롤 여부가 바뀌어도 카드의 가로 폭을 유지한다. 지도 조작 안내는 펼쳐 보고, 조작 버튼은 최소 44px 높이를 사용한다.
 
@@ -377,7 +385,7 @@
 | 모은 별·도감 | 밑줄 탭과 필터, 발견·미발견 별 카드, 엽서 | [도감](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L199-L224) · [엽서함](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L920-L924) |
 | 보관함 | 보유 별·가구 탭, 별명·이야기·꺼내기, 가구 배치 상태 | [보관함](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L225-L245) · [보유 가구](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L1321-L1331) |
 | 작은 상점 | 재화 잔액, 가구와 재료 카드, 잠긴·제작 가능 도안 | [작은 상점](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L658) · [가구 제작](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L1301-L1319) |
-| 루미의 탐험 수첩 | 랜덤 탐험·직접 탐사·도안 단서·남은 발견 탭, 진행률, 귀환 보상 | [탐험 수첩](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L1341-L1367) |
+| 루미의 탐험 수첩 | 탐험·발견·별자리 달력, 직접 탐사 준비와 귀환 보상 | [탐험 수첩](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L1341-L1367) |
 | 나리의 별빛 임무·설정 | 임무 요약과 보상, 설정 스위치와 읽기 팝업 | [임무 UI](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L926-L980) · [설정](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L493-L513) |
 
 ## 디자인 변경 기록
