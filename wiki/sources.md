@@ -1,5 +1,11 @@
 # 자료 목록과 출처
 
+<a id="public-549dfa07"></a>
+
+## 2026-12-01 · 공개 빌드 1.13.81-549dfa07 버전 파일
+
+S40 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-public-549dfa07/live-VERSION.json)을 보관했다. 게임 저장소 `main`의 `web/VERSION.json`(커밋 `9678085`)과 바이트 단위로 일치한다. 복사 방지 기록의 근거는 [게임 커밋 f72b469](https://github.com/crazyjamy/dustgame/commit/f72b46961782044ea803013257304e38845eab29)의 `web/dust.mjs`·`web/galaxy-theme.css` 변경이다. [배포 확인](save-release.md#public-549dfa07) · [복사 방지](design-guide.md#copy-guard)
+
 ## 2026-12-01 · 탐험 수첩과 별빛 임무
 
 프로젝트 담당자가 같은 날 테스트한 루미·나리 변경의 공개 반영을 승인했다. [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/549dfa07486d912c70d301c12c1ae09fb104f082) · [검증 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)
@@ -97,7 +103,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 2026-11-27 · 제니의 사진과 개발 위키 반영 요청을 바탕으로 공개 작성자명과 캐릭터 설정을 확정했다.
 
 - 기준 날짜: 2026-11-24 · v1.13.75
-- 최종 수정일: 2026-11-30
+- 최종 수정일: 2026-12-01
 - 출처: 아래 원본 자료. 문서에 날짜가 없으면 보관일과 작성일을 구분합니다.
 
 | ID | 자료 | 자료 작성일 | 보관일 | 성격과 확인 범위 |

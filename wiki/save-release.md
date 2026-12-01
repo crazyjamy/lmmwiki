@@ -1,5 +1,20 @@
 # 저장과 배포
 
+<a id="public-549dfa07"></a>
+
+## 2026-12-01 · 공개 웹 빌드 1.13.81-549dfa07 확인
+
+2026-12-01 공개 주소의 [버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json)을 확인했다. 빌드는 **1.13.81-549dfa07**이었다. 게임 저장소 `main`의 `web/VERSION.json`(커밋 `9678085`)과 바이트 단위로 일치한다. [공개 버전 파일 사본](../raw/2026-12-01-public-549dfa07/live-VERSION.json)
+
+[모험 엽서 공개](#postcard-release)의 1.13.81-434e6564 이후 게임 저장소 `main`의 빌드 식별자는 아래 순서로 바뀌었다. 공개 주소에서 직접 확인한 빌드는 마지막 549dfa07뿐이다. 중간 빌드가 공개 주소에 올라갔는지는 따로 확인하지 않았다.
+
+| 빌드 | 소스 커밋 | 변경 | 위키 기록 |
+| --- | --- | --- | --- |
+| 1.13.81-f72b4696 | `f72b469` | 게임 안 글자·이미지 복사 방지 | [디자인 가이드](design-guide.md#copy-guard) |
+| 1.13.81-dc7cafe3 | `dc7cafe` | 별자리 달력 날짜 조작과 미발견 별 단서 간격 | [디자인 가이드](design-guide.md#mobile-popup-spacing) |
+| 1.13.81-1b9647fa | `1b9647f` | 전체 기록 Menu V4와 별 생성 Infinity | [디자인 가이드](design-guide.md#reader-birth-icons) |
+| 1.13.81-549dfa07 | `549dfa0` | 루미의 탐험 수첩과 나리의 임무·보상 화면 | [탐험 정책](currency-adventure.md#lumi-notebook) · [탭 기준](design-guide.md#nari-lumi-tabs) |
+
 <a id="postcard-release"></a>
 
 ## 2026-11-30 · 모험 엽서와 공통 컴포넌트 공개
@@ -125,7 +140,7 @@
 2026-11-26 프로젝트 담당자 결정. 새 기능과 수정은 테스트 사이트에서 먼저 확인한다. 프로젝트 담당자가 해당 변경을 명시적으로 **최종**이라고 확정한 뒤에만 게임 저장소 `crazyjamy/dustgame`과 공개 GitHub Pages에 반영한다. 테스트 요청이나 위키 기록 요청은 공개 승인으로 취급하지 않는다. 위키에는 테스트 적용과 공개 적용을 구분해 기록한다.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-11-30
+- 최종 수정일: 2026-12-01
 - 출처: [버전 파일](../raw/v1.4.1/source/VERSION.json), [배포 안내](../raw/v1.4.1/source/DEPLOY.md), [화면·저장 처리](../raw/v1.4.1/source/dust.mjs), [기록 내보내기·불러오기](../raw/v1.4.1/source/save-files.mjs), [플레이어 설정](../raw/v1.4.1/source/player-settings.mjs)
 - 상태: 2026-11-24 테스트 배포와 공개 버전 확인. 저장 키와 내보내기 스키마는 v1.13.12 코드에서도 확인했습니다.
 
