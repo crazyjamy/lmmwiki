@@ -6,6 +6,12 @@
 
 # 저장과 배포
 
+<a id="tonight-widget-release"></a>
+
+## 2026-12-02 · iOS ‘오늘 밤 별자리’ 위젯 공개 (게임 저장소)
+
+프로젝트 담당자의 최종 승인에 따라 게임 저장소 `main`에 [`d7db51e`](https://github.com/crazyjamy/dustgame/commit/d7db51e)를 올렸다. 같은 날 공개된 가구 꾸미기 커밋(`46f6eee`) 위에 다시 얹고 자동 테스트 38개 통과와 iPhone 18 Pro 시뮬레이터 빌드를 확인했다. 변경은 `ios/`·`mobile/`·`tests/`에만 있어 웹 게임 파일과 GitHub Pages 배포는 바뀌지 않았다(Pages 워크플로 미실행). App Store·TestFlight·실기기 배포는 하지 않았다. 실기기에서 쓰려면 Apple 개발자 계정에 앱 그룹 `group.io.github.crazyjamy.dustgame`을 등록해야 한다. [앱 위젯](widget-ideas.md#tonight-widget-build) · [위젯 디자인](design/screens.md#tonight-widget)
+
 ## 2026-12-01 · 엽서 개편 공개 배포
 
 공개 웹 빌드 **1.13.81-5e9dced4**. 프로젝트 담당자의 최종 승인 범위인 엽서 개편을 GitHub Pages에 반영했다. 모바일 검증은 브라우저 에뮬레이션에서 수행했다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46602236101) · [공개판 근거](sources.md#public-postcards)

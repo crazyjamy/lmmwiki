@@ -46,6 +46,10 @@
 
   골드, 반짝이, 하루 반짝이, 시간제 모험과 직접 탐험
 
+- [앱 위젯](widget-ideas.md) · [위젯 정책](widget-ideas.md#widget-policy) · [위젯 디자인](design/screens.md#tonight-widget)
+
+  iOS ‘오늘 밤 별자리’ 위젯(2026-12-02 공개)의 정책과 기록, 다른 위젯 후보
+
 - [배포 이력](release-history.md)
 
   v1.13.28~81 변경과 초기 90건 배포 이력
