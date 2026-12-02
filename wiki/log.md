@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-02 · 나리와 루미의 노트 카드 공개
+
+공개 배포 요청에 따라 노트 카드와 목록 호버 여백을 [게임에 반영했다](https://github.com/crazyjamy/dustgame/commit/6845f9a04a72729db8883ee0463c3ee9c264f85e). 공개판 테스트 38개 통과. [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/46856553455) 후 공개 URL의 변경 파일 10개가 배포 소스와 일치하는지 확인했다. [노트 카드 기준](design/tokens.md#lumi-note-spacing)
+
 ## 2026-12-02 · 디자인 가이드에 엽서 두 종류 예시 추가
 
 프로젝트 담당자의 요청에 따라 솔라의 위성 온실 편지와 카시오페이아자리 완성 편지를 게임 원고로 구성한 [시각 예시](../docs/design-examples/index.html#postcards)를 추가했다. 모험 엽서의 도착 시각, 별자리 표지, 공통 발신자 표시와 하단 색상 줄을 비교할 수 있다.
