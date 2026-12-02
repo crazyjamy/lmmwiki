@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-02 · 별자리 이야기와 나리 화면의 공통 노트 스타일
+
+오리온자리 1일편 〈나란한 단추〉를 테스트판에서 확인한 뒤 담당자의 공개 승인에 따라 [게임 소스](https://github.com/crazyjamy/dustgame/commit/4f3eebca2a8a7e391f5d0048c7f6fd02aac5210f)에 반영했다. 노트가 들어간 팝업의 바탕과 카드 명도를 [디자인 가이드의 공통 노트 카드 스타일](design/tokens.md#lumi-note-spacing)에 기록했다.
+
 ## 2026-12-02 · 조작별 호버 공개 반영 점검
 
 오늘 변경 기록을 공개 소스와 대조해 상단 재화 버튼, 하단 메뉴, 엽서 종류 선택기와 탐험 수첩 탭의 호버 보정을 [공개 게임](https://github.com/crazyjamy/dustgame/commit/3227be57f86dc6e131d9a4849ecf7b6fc5391bf1)에 반영했다. 달력 선택일과 비활성 항목도 구분한다. 공개판 테스트 38개 통과. [호버 가이드](design/tokens.md#hover-radius) · [엽서 예시](../docs/design-examples/index.html#postcards)
