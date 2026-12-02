@@ -28,7 +28,7 @@
 | 지속 혜택 | 연보라 `#D6C4FF` | [색상과 명도](color.md#shop-benefits) |
 | 모서리 | 버튼 12 · 카드·목록 그룹 16 · 팝업 24px | [기초 토큰](tokens.md#radius-roles) |
 | 모션 | `motion-tokens.css`의 역할 토큰 | [모션과 접근성](motion.md#motion-tokens) |
-| 행동별 모션 | 컴포넌트와 사용자 행동마다 `--motion-*` 토큰 연결 (테스트판) | [모션과 접근성](motion.md#interaction-motion) |
+| 행동별 모션 | 컴포넌트와 사용자 행동마다 `--motion-*` 토큰 연결 (공개판) | [모션과 접근성](motion.md#interaction-motion) |
 
 ## 기초
 
