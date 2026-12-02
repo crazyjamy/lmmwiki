@@ -62,12 +62,15 @@ body {
   position: sticky;
   top: 0;
   z-index: 20;
-  max-width: var(--shell-width);
-  margin: 0 auto var(--space-section);
+  /* 머리글 바탕과 구분선은 화면 끝까지, 내용은 본문 폭에 맞춘다 */
+  margin: 0 calc(-1 * max(var(--space-panel), env(safe-area-inset-left, 0px))) var(--space-section);
+  padding-inline: max(var(--space-panel), env(safe-area-inset-left, 0px));
   background: var(--color-surface-page);
   border-bottom: 1px solid var(--color-border-subtle);
 }
 .site-nav {
+  max-width: var(--shell-width);
+  margin-inline: auto;
   display: flex;
   align-items: center;
   gap: var(--space-related);
@@ -184,6 +187,18 @@ main :is(h2, h3, h4, section, a[id]) { scroll-margin-top: calc(var(--header-heig
 }
 .wiki-side .side-sections a.is-current { color: var(--color-brand-primary); font-weight: 600; }
 
+/* 날짜로 묶인 목차 항목: 날짜는 보조 정보 위계 */
+.wiki-side .side-sections .nav-date, .wiki-toc .nav-date {
+  padding: var(--space-related) var(--space-action) 2px;
+  color: var(--color-text-secondary);
+  font-size: var(--type-metadata);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .02em;
+  opacity: .8;
+}
+.wiki-side .side-sections .nav-date:first-child, .wiki-toc .nav-date:first-child { padding-top: 2px; }
+
 /* ── 오른쪽 '이 페이지' ─────────────────── */
 .wiki-toc { padding-bottom: var(--space-section); font-size: .8125rem; line-height: 1.45; }
 .wiki-toc .toc-title {
@@ -240,6 +255,15 @@ h4 {
   font-size: var(--type-task);
   font-weight: 700;
   color: var(--color-text-secondary);
+}
+.heading-date {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--color-text-secondary);
+  font-size: var(--type-metadata);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .02em;
 }
 main > h1 + h2, main > :is(h1, ul, p) + h2:first-of-type { margin-top: var(--space-section); }
 p { margin: 0 0 var(--space-action); }
@@ -306,18 +330,20 @@ blockquote {
 }
 blockquote > :last-child { margin-bottom: 0; }
 
-/* 표: 목록 그룹 한 면, 행은 바탕을 공유 */
-table {
-  display: block;
+/* 표: 목록 그룹 한 면, 행은 바탕을 공유하고 구분선은 면 끝까지 이어진다 */
+.table-wrap {
   max-width: 100%;
   overflow-x: auto;
   margin: var(--space-action) 0 var(--space-section);
-  border-spacing: 0;
   border-radius: var(--radius-card);
   background: var(--color-surface-raised);
+  scrollbar-color: var(--color-scroll-thumb) transparent;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
   font-size: var(--type-task);
   line-height: 1.65;
-  scrollbar-color: var(--color-scroll-thumb) transparent;
 }
 th, td { padding: 10px var(--space-panel); text-align: left; vertical-align: top; }
 td { min-width: 6em; color: var(--color-text-reading); border-top: 1px solid var(--color-border-subtle); }
@@ -400,6 +426,32 @@ main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); hei
 .wiki-home > h2#주제별-문서 + ul p + p a,
 .wiki-home > h2#주제별-문서 + ul p:first-child a:not(:first-child) { position: relative; z-index: 1; }
 
+/* 첫 화면 바로가기: 작은 조작 칩 */
+.wiki-home > .link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-related);
+  list-style: none;
+  margin: 0 0 var(--space-action);
+  padding: 0;
+}
+.wiki-home > .link-row li { margin: 0; }
+.wiki-home > .link-row a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: var(--space-caption) var(--space-action);
+  border-radius: var(--radius-button);
+  background: var(--color-surface-raised);
+  color: var(--color-text-reading);
+  font-size: var(--type-task);
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background-color var(--motion-state) var(--motion-easing-state), color var(--motion-state) var(--motion-easing-state);
+}
+.wiki-home > .link-row a:hover { background: var(--color-surface-control-hover); color: var(--color-text-primary); }
+.wiki-home > .link-row + :not(.link-row) { margin-top: var(--space-section); }
+
 /* ── 캐릭터 이야기·월간 별자리: 읽기 카드 ── */
 .story-reader > header { margin: 0 0 var(--space-section); }
 .story-reader header p { margin: var(--space-caption) 0; }
@@ -451,6 +503,10 @@ main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); hei
 .story-reader .back { margin-top: var(--space-section); font-size: var(--type-task); }
 
 /* ── 반응형 ─────────────────────────────── */
+/* 넓은 화면에서는 오른쪽 '이 페이지'가 구역을 보여 주므로 왼쪽은 문서 목록만 둔다 */
+@media (min-width: 75.0625rem) {
+  .wiki-shell:has(.wiki-toc) .side-sections { display: none; }
+}
 @media (max-width: 75rem) {
   .wiki-shell, .wiki-shell:not(:has(.wiki-toc)) { grid-template-columns: var(--side-width) minmax(0, 1fr); }
   .wiki-toc { display: none; }

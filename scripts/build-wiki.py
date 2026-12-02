@@ -97,10 +97,43 @@ def headings(content, level='h2'):
     return found
 
 
+DATED = re.compile(r'^(\d{4}-\d{2}-\d{2}) · (.+)$', re.S)
+
+
 def section_links(items):
-    return ''.join(
-        f'<li><a href="#{html.escape(a, quote=True)}">{html.escape(t)}</a></li>' for a, t in items
+    """제목 앞의 날짜가 같은 항목은 날짜 하나 아래에 묶는다."""
+    parts, last_date = [], None
+    for anchor, text in items:
+        dated = DATED.match(text)
+        date, label = dated.groups() if dated else (None, text)
+        if date and date != last_date:
+            parts.append(f'<li class="nav-date">{date}</li>')
+        last_date = date
+        parts.append(f'<li><a href="#{html.escape(anchor, quote=True)}">{html.escape(label)}</a></li>')
+    return ''.join(parts)
+
+
+def mark_dates(content):
+    """본문 h2·h3 앞의 날짜를 보조 정보 줄로 나눈다."""
+    return re.sub(
+        r'(<h([23]) id="[^"]+"[^>]*>)(\d{4}-\d{2}-\d{2}) · ',
+        r'\1<span class="heading-date">\3</span>',
+        content,
     )
+
+
+def link_rows(content):
+    """첫 화면 첫 구역 앞의 링크 모음 문단을 칩 목록으로 바꾼다."""
+    head, sep, rest = content.partition('<h2')
+
+    def row(match):
+        inner = match.group(1)
+        links = re.findall(r'<a [^>]+>.*?</a>', inner)
+        if not links or re.sub(r'<a [^>]+>.*?</a>|·|\s', '', inner):
+            return match.group(0)
+        return '<ul class="link-row">' + ''.join(f'<li>{a}</li>' for a in links) + '</ul>'
+
+    return re.sub(r'<p>(.*?)</p>', row, head) + sep + rest
 
 
 def page_sidebar(destination, sections=()):
@@ -201,6 +234,12 @@ def render(source):
     if source.parent == Path('wiki/design'):
         for anchor in re.findall(r'id="([^"]+)"', content):
             DESIGN_ANCHORS.setdefault(anchor, destination)
+    sections = headings(content)
+    content = mark_dates(content)
+    # 표는 목록 그룹 면(가로 스크롤) 안에서 폭을 꽉 채워 행 구분선이 끊기지 않게 한다
+    content = content.replace('<table>', '<div class="table-wrap"><table>').replace('</table>', '</table></div>')
+    if destination == OUTPUT / 'index.html':
+        content = link_rows(content)
     title = html.escape(markdown.splitlines()[0].removeprefix('# '))
     css = relative_url(destination, OUTPUT / 'wiki.css')
     main_class = ' class="wiki-home"' if destination == OUTPUT / 'index.html' else ''
@@ -214,7 +253,7 @@ def render(source):
 <link rel="stylesheet" href="{css}">
 </head>
 <body>
-{page_shell(destination, content, main_class, headings(content))}
+{page_shell(destination, content, main_class, sections)}
 </body></html>
 ''', encoding='utf-8')
 

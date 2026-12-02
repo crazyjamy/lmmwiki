@@ -22,7 +22,7 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>에서 내용을 바꾸지 않고 주제별로 옮겼습니다.</li>
 </ul>
 <h2 id="컴포넌트와-상태">컴포넌트와 상태</h2>
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
 <th>컴포넌트</th>
@@ -67,11 +67,11 @@
 <td><a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L493-L498">설정 스위치 마크업</a>, <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1257-L1308">스위치 스타일</a>, <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/COLOR-TOKENS.md">폼 적용 기준</a></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p><a id="journal-components"></a></p>
 <h2 id="엽서단서-공통-컴포넌트">엽서·단서 공통 컴포넌트</h2>
 <p>같은 모험 엽서는 도감, 별의 기록, 탐험 귀환에서 제목과 본문을 같은 순서로 읽는다. 다음 버튼은 연 곳에 따라 달라진다. 도감에서는 엽서 목록, 별의 기록에서는 다음 기록, 귀환에서는 보상 결과로 이어진다.</p>
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
 <th>화면</th>
@@ -96,7 +96,7 @@
 <td>장소 Select와 <strong>미수집 엽서 포함</strong> 스위치를 독립적으로 조작한다. 결과만 갱신되어 조작한 입력에 포커스가 유지된다.</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>2026-11-30 기준. <a href="https://github.com/crazyjamy/dustgame/blob/434e6564328c004b331f3bf77ba6dfb16444ef1c/COMPONENT-GUIDE.md">게임 공통 컴포넌트 가이드</a> · <a href="../currency-adventure.html#postcard-titles">한·영 엽서 제목 전체 목록</a> · <a href="../save-release.html#postcard-release">공개 빌드 확인</a></p>
 <p><a id="popup-layout"></a></p>
 <h2 id="팝업의-카드와-보조-조작">팝업의 카드와 보조 조작</h2>
@@ -112,7 +112,7 @@
 <p><a id="secondary-navigation"></a></p>
 <h2 id="작은-이동-버튼과-은하계-성장-지도">작은 이동 버튼과 은하계 성장 지도</h2>
 <p>카드 아래에서 다른 이야기나 상세 화면을 여는 보조 버튼은 행동을 나타내는 글자와 오른쪽 꺾쇠 한 개로 표시한다. 링크 색상, 글자와 꺾쇠 사이 8px, 최소 터치 높이 44px를 사용한다. 긴 제목은 줄바꿈하고 꺾쇠는 한 번만 표시한다. ‘후일담 읽기’, ‘첫 은하계의 이야기 읽기’, ‘모은 별자리 이야기 보기’가 이 패턴에 해당한다.</p>
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
 <th>조작</th>
@@ -137,10 +137,10 @@
 <td>재화나 상태가 바뀌는 버튼은 기존 보상·주요 행동 스타일을 따른다</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>성장 지도는 구간 제목과 상태를 한 줄에 놓고 구간 사이를 8px 띄운다. 단계별 자리 수와 반짝이 비용은 세 열의 표에서 비교한다. 레벨은 왼쪽, 수치는 오른쪽에 정렬한다. 현재 레벨에는 ‘현재’를 붙이고 아직 열리지 않은 구간에는 잠금 아이콘을 표시한다. 잠긴 구간도 펼쳐서 비용을 미리 볼 수 있다.</p>
 <h2 id="재사용-패턴">재사용 패턴</h2>
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
 <th>흐름</th>
@@ -169,7 +169,7 @@
 <td>목록에서 잠김·읽을 수 있음 표시 → 공용 읽기 팝업 → 이전·목차·다음, 또는 엽서 목록으로 복귀. <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L302-L319">이야기 뷰</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L918-L924">엽서 상세</a></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p><a href="index.html">디자인 가이드</a> › 컴포넌트와 패턴</p>
 </main>
 <aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#컴포넌트와-상태">컴포넌트와 상태</a></li><li><a href="#엽서단서-공통-컴포넌트">엽서·단서 공통 컴포넌트</a></li><li><a href="#팝업의-카드와-보조-조작">팝업의 카드와 보조 조작</a></li><li><a href="#진행-중-카드와-완료-카드-분리">진행 중 카드와 완료 카드 분리</a></li><li><a href="#작은-이동-버튼과-은하계-성장-지도">작은 이동 버튼과 은하계 성장 지도</a></li><li><a href="#재사용-패턴">재사용 패턴</a></li></ul></aside>

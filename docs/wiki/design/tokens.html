@@ -23,7 +23,7 @@
 </ul>
 <h2 id="기초-토큰-1">기초 토큰</h2>
 <p>2026-11-30 로컬 테스트판은 기존 게임 색을 Material 3 역할에 연결한다. <code>primary</code>와 <code>on-primary</code>는 주 행동의 표면과 글자에, <code>surface-container</code> 계열은 카드와 팝업에, <code>outline</code>과 <code>outline-variant</code>는 조작과 구분선에 쓴다. 별의 몸색은 종별 원화 색을 따른다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-30-growth-spacing/COLOR-TOKENS.md">게임의 색상 역할표</a></p>
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
 <th>역할</th>
@@ -64,11 +64,11 @@
 <td><code>--glass-backdrop</code> 5px 블러, <code>--glass-panel-sheen</code> 카드 그라데이션, <code>--glass-edge-light</code> 가장자리 반사, <code>--glass-card-shadow</code> 안쪽 1px, <code>--glass-floating-shadow</code> 안쪽 반사와 바깥 0 12px 32px −16px 그림자</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>근거 · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/color-tokens.css#L5-L122">토큰 선언</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.css#L1-L2">기본 글꼴과 컨트롤</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2261">별 상세 여백</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2630-L2634">도안 여백</a></p>
 <p><a id="radius-roles"></a></p>
 <h2 id="역할별-모서리-기준--2026-12-02-공개-게임-적용">역할별 모서리 기준 · 2026-12-02 공개 게임 적용</h2>
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
 <th>역할</th>
@@ -101,8 +101,48 @@
 <td>999px / 50% / 5px</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>게임 CSS에서는 <code>color-tokens.css</code>의 역할별 <code>--radius-*</code>를 참조한다. 부모와 윤곽이 이어지는 장식은 <code>inherit</code>를 쓴다. 누를 수 있는 이야기 카드는 카드 반경을, 카드 안의 행동 버튼은 버튼 반경을 따른다. 한 바탕을 공유하는 상점 구매 행은 평평하게 연결한다. 선택·완료·비활성 상태와 화면 폭이 바뀌어도 같은 역할은 같은 반경을 사용한다. 캐릭터·창문 등의 비대칭 실루엣은 전용 형태 토큰으로 관리한다.</p>
+<p><a id="hover-radius"></a></p>
+<h3 id="호버-시-모서리--2026-12-02-테스트판">호버 시 모서리 · 2026-12-02 테스트판</h3>
+<p>호버 배경은 조작 요소 자체에 그린다. 반경은 기본 상태의 역할 토큰을 따르고, 버튼 위를 덮는 반사광에는 <code>border-radius: inherit</code>를 쓴다. 별이나 재화의 뱃지, 포커스 링처럼 바깥에 표시할 요소는 유지한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>조작</th>
+<th>반경</th>
+<th>포인터를 올렸을 때</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>상단 골드·반짝이·생활 수첩·설정</td>
+<td><code>--radius-button</code> · 12px</td>
+<td>버튼 안쪽 배경을 밝힌다.</td>
+</tr>
+<tr>
+<td>하단 메뉴</td>
+<td><code>--radius-pill</code> · 999px</td>
+<td>선택 전 메뉴의 캡슐 안을 밝힌다. 현재 메뉴는 선택 표시를 유지한다.</td>
+</tr>
+<tr>
+<td>상점·도감·탐험 수첩의 밑줄 탭</td>
+<td><code>--radius-tab</code> · 0px</td>
+<td>글자와 아래 선을 강조한다.</td>
+</tr>
+<tr>
+<td>엽서 종류 탭</td>
+<td><code>--radius-segment</code> · 현재 7px</td>
+<td>바깥 필드의 10px에서 안쪽 여백 3px을 뺀 모양으로 강조한다.</td>
+</tr>
+<tr>
+<td>별 도감·엽서 카드</td>
+<td><code>--radius-card</code> · 16px</td>
+<td>누를 수 있는 카드 면을 밝힌다. 카드 안 버튼은 자체 반경을 쓴다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>이번에 추가한 호버는 호버를 지원하는 입력 환경에 적용한다. 선택한 날짜와 엽서 종류의 선택색을 유지하고, 잠긴 항목과 완료된 테마 링크에는 새 호버 배경을 적용하지 않는다. 키보드 탐색에는 기존 포커스 표시를 사용한다.</p>
 <p><a href="index.html">디자인 가이드</a> › 기초 토큰</p>
 </main>
 <aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#기초-토큰-1">기초 토큰</a></li><li><a href="#역할별-모서리-기준--2026-12-02-공개-게임-적용">역할별 모서리 기준 · 2026-12-02 공개 게임 적용</a></li></ul></aside>
