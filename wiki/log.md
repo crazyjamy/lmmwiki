@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-02 · 조작별 호버 공개 반영 점검
+
+오늘 변경 기록을 공개 소스와 대조해 상단 재화 버튼, 하단 메뉴, 엽서 종류 선택기와 탐험 수첩 탭의 호버 보정을 [공개 게임](https://github.com/crazyjamy/dustgame/commit/3227be57f86dc6e131d9a4849ecf7b6fc5391bf1)에 반영했다. 달력 선택일과 비활성 항목도 구분한다. 공개판 테스트 38개 통과. [호버 가이드](design/tokens.md#hover-radius) · [엽서 예시](../docs/design-examples/index.html#postcards)
+
 ## 2026-12-02 · 나리와 루미의 노트 카드 공개
 
 공개 배포 요청에 따라 노트 카드와 목록 호버 여백을 [게임에 반영했다](https://github.com/crazyjamy/dustgame/commit/6845f9a04a72729db8883ee0463c3ee9c264f85e). 공개판 테스트 38개 통과. [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/46856553455) 후 공개 URL의 변경 파일 10개가 배포 소스와 일치하는지 확인했다. [노트 카드 기준](design/tokens.md#lumi-note-spacing)
