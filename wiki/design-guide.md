@@ -342,6 +342,36 @@
 
 버튼을 눌렀을 때는 즉시 반응하고, 화면에 들어오는 요소는 도착 지점에서 부드럽게 멈춘다. **시간**은 동작이 얼마나 오래 보이는지, **이징**은 그 시간 동안 속도가 어떻게 바뀌는지를 정한다. 게임의 공통 선언 파일은 `motion-tokens.css`다. 기존 동작은 아래 역할 토큰을 재사용하고, 새 동작은 Material 3 기본 단계에서 시간과 곡선을 고른다. [공개 게임 토큰 CSS](https://github.com/crazyjamy/dustgame/blob/79f2187726a9535e7e342be21d86196a562ffa04/web/motion-tokens.css) · [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)
 
+<a id="interaction-motion"></a>
+
+#### 컴포넌트와 행동별 모션 · 2026-12-02 테스트판
+
+컴포넌트와 상태 변화를 먼저 고른다. 아래 이름에는 공통 접두어 `--motion-`가 붙는다. 예를 들어 `button-press`는 CSS에서 `var(--motion-button-press)`로 참조한다. 시간과 이징을 함께 쓰는 UI 동작은 두 값을 하나의 토큰으로 묶고, 읽기·연속 동작·JavaScript 타이머는 기존 전용 시간 토큰을 공유한다. 분류 참고 자료는 [Atlassian Applying motion](https://atlassian.design/foundations/motion/applying-motion)이다.
+
+| 컴포넌트 | 사용자 행동 또는 상태 | 토큰 이름 | 표현 |
+| --- | --- | --- | --- |
+| 공통 버튼·아이콘 버튼 | 마우스 올림 / 누름 / 뗌 | `button-hover` / `button-press` / `button-release`, `button-state` | 100 / 80 / 160ms. 표면 색 상태는 180ms. 키보드 포커스 표시는 즉시 적용 |
+| 버튼 반사·조작 아이콘 | 반사광과 아이콘 제스처 | `command-reflection`, `icon-gesture`, `icon-stagger`, `settings-icon` | 재사용되는 버튼과 아이콘의 개별 동작 |
+| 별 초상·은하계 별 | 마우스 올림 / 누름 / 선택 | `star-hover` / `star-press` / `star-select`, `star-label` | 초상만 확대·축소. 선택 후 이름과 후광 표시 |
+| 별 돌보기 | 쓰다듬기 / 손 떼기 / 두 번째 손길 | `rub-squish`, `pet-hint`, `pet-peek`, `pet-curl`, `pet-hop`, `europa-lean`, `pet-roll`, `pet-rock-reply` 등 | 별 성격과 반응 단계에 따라 기존 동작 선택 |
+| 배치·합치기·파견 | 길게 누름 / 집어 들기 / 대상에 올리기 / 합치기 | `hold-intent`, `drag-pickup`, `drop-target`, `merge-feedback`, `merge-arrive` | 포인터로 위치를 바꾸는 동안에는 좌표를 즉시 갱신 |
+| 하단 메뉴 | 누름 / 다른 메뉴 선택 | `nav-icon-press`, `nav-selection`, `nav-drop-in` | 아이콘 눌림과 선택 표시 이동 |
+| 도감·상점·보관함·나리·탐험 수첩 | 다른 탭 선택 | `tab-select` | 150ms. 이전·다음 방향에 따라 밑줄 표시. 엽서 종류 선택기는 면의 밝기로 표현 |
+| 도감·상점 필터 | 다른 조건 선택 | `filter-select` | 선택한 필터에 150ms 피드백 |
+| 설정 스위치 | 켜기 / 끄기 | `switch-toggle` | 150ms. 손잡이 위치와 트랙 색 전환 |
+| 선택 필드 | 선택 목록 열기 / 닫기 | `field-open` / `field-close` | 150 / 100ms. 브라우저가 제공하는 선택 창은 해당 플랫폼의 동작 사용 |
+| 접이식 항목 | 펼치기 / 접기 | `disclosure-toggle` / `disclosure-close` | 150 / 100ms. 콘텐츠 종료 전환은 지원 브라우저에 적용 |
+| 설정·수첩·이야기 모달 | 열기 / 닫기 | `modal-enter` / `modal-exit` | 250 / 100ms. 같은 모달 내부의 내용 교체 시 진입 효과 생략 |
+| 모달 뒤 배경 | 나타남 / 사라짐 | `blanket-enter` / `blanket-exit` | 200 / 100ms. 닫기 후 원래 조작으로 포커스 복귀 |
+| 은하계 별·설치물 요약 팝업 | 선택 / 해제 | `popup-enter` / `popup-exit` | 150 / 100ms. 다른 항목으로 바로 이동하면 새 선택 우선 |
+| 툴팁 | 안내 표시 / 숨김 | `tooltip-enter` / `tooltip-exit` | 100 / 50ms. 표시·숨김 전환을 지원하는 브라우저에서 적용 |
+| 토스트·완료 체크 | 표시 / 닫기 / 완료 | `toast-enter` / `toast-exit` / `check-complete` | 180 / 100 / 550ms. 알림 읽기 시간은 별도로 관리 |
+| 골드·반짝이 | 획득 / 지갑 도착 | `currency-gain-fade`, `currency-flight` | 수량 1.35초, 이동 660ms |
+| 엽서·관측 노트 | 엽서 열기 / 기울이기 / 반사광 터치·해제 | `postcard-reveal`, `postcard-tilt`, `postcard-highlight`, `note-touch`, `note-release`, `note-radius` | 노트는 터치 위치에 반사광을 표시 |
+| 이야기·성장·탐험 | 처음 읽기 / 진행 / 도착 | `story-shimmer`, `growth-progress`, `trip-progress`, `trip-arrival`, `trip-homecoming` | 문장·진행 표시·귀환에 맞는 기존 속도 사용 |
+
+동작 줄이기에서는 선택·내용·포커스를 즉시 반영한다. 비활성 조작에 눌림을 적용하지 않는다. 탐험 소요 시간, 보상 지급, 저장과 같은 게임 진행 조건은 시각 효과의 종료를 기다리지 않는다.
+
 #### 2026-12-02 테스트판 적용 범위
 
 쓰다듬기 반응, 캐릭터의 반복 동작, 골드 획득, 은하 배경, 완료 체크의 시간과 이징은 `motion-tokens.css`에서 관리한다. 골드와 반짝이가 지갑으로 날아가는 시간과 하단 메뉴 물방울의 표시 시간도 JavaScript에서 같은 CSS 토큰을 읽는다. 한 동작이 두 단계로 이어지면 앞 단계의 시간 토큰을 다음 단계의 지연에도 사용한다. 탐험 소요 시간과 보상 조건은 게임 진행 규칙을 따른다.
