@@ -22,6 +22,11 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>에서 내용을 바꾸지 않고 주제별로 옮겼습니다.</li>
 </ul>
 <h2 id="기초-토큰-1">기초 토큰</h2>
+<p><a id="tab-content-spacing"></a></p>
+<h3 id="탭-콘텐츠-여백">탭 콘텐츠 여백</h3>
+<p>모은 별·보관함·상점의 탭과 첫 콘텐츠 사이, 마지막 콘텐츠 아래에는 <code>--space-panel</code>(기본 16px)을 한 번 적용한다. 엽서처럼 탭이 중첩되면 마지막 콘텐츠 아래 여백은 바깥 패널이 담당한다.</p>
+<p>나리의 별빛 임무와 루미의 탐험 수첩은 탭을 고정하고 본문만 스크롤한다. 시작 여백 16px은 본문 안쪽에 둔다. 본문을 올린 거리만큼 여백도 줄어 16px 이상 올리면 탭 아래 고정 여백은 0px이다. 맨 위로 돌아오면 16px이 다시 보인다.</p>
+<p>2026-12-02 프로젝트 담당자 확정. <a href="https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c">공개 게임 변경</a></p>
 <p>2026-11-30 로컬 테스트판은 기존 게임 색을 Material 3 역할에 연결한다. <code>primary</code>와 <code>on-primary</code>는 주 행동의 표면과 글자에, <code>surface-container</code> 계열은 카드와 팝업에, <code>outline</code>과 <code>outline-variant</code>는 조작과 구분선에 쓴다. 별의 몸색은 종별 원화 색을 따른다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-30-growth-spacing/COLOR-TOKENS.md">게임의 색상 역할표</a></p>
 <div class="table-wrap"><table>
 <thead>

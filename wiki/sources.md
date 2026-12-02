@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+## 2026-12-02 · 탭 스크롤 여백 승인
+
+프로젝트 담당자가 테스트판에서 확인한 스크롤 여백의 공개 게임·가이드 적용을 요청했다. [탭 콘텐츠 여백](design/tokens.md#tab-content-spacing) · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)
+
 <a id="grouped-list-surfaces"></a>
 
 ## 2026-12-02 · 오늘 밤 별자리 위젯 최종 승인

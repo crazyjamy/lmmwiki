@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-02 · 탭 아래 스크롤 여백 공개 반영
+
+프로젝트 담당자의 요청으로 탭과 콘텐츠 사이의 기본 여백을 16px로 통일했다. 나리·루미 수첩에서는 시작 여백도 본문과 함께 스크롤한다. [탭 콘텐츠 여백](design/tokens.md#tab-content-spacing) · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)
+
 ## 2026-12-02 · 별자리 이야기와 나리 화면의 공통 노트 스타일
 
 오리온자리 1일편 〈나란한 단추〉를 테스트판에서 확인한 뒤 담당자의 공개 승인에 따라 [게임 소스](https://github.com/crazyjamy/dustgame/commit/4f3eebca2a8a7e391f5d0048c7f6fd02aac5210f)에 반영했다. 노트가 들어간 팝업의 바탕과 카드 명도를 [디자인 가이드의 공통 노트 카드 스타일](design/tokens.md#lumi-note-spacing)에 기록했다.
