@@ -45,7 +45,7 @@
 | 툴팁 | 안내 표시 / 숨김 | `tooltip-enter` / `tooltip-exit` | 100 / 50ms. 표시·숨김 전환을 지원하는 브라우저에서 적용 |
 | 토스트·완료 체크 | 표시 / 닫기 / 완료 | `toast-enter` / `toast-exit` / `check-complete` | 180 / 100 / 550ms. 알림 읽기 시간은 별도로 관리 |
 | 골드·반짝이 | 획득 / 지갑 도착 | `currency-gain-fade`, `currency-flight` | 수량 1.35초, 이동 660ms |
-| 엽서·관측 노트 | 엽서 열기 / 기울이기 / 반사광 터치·해제 | `postcard-reveal`, `postcard-tilt`, `postcard-highlight`, `note-touch`, `note-release`, `note-radius` | 루미의 노트는 직접 터치한 동안만 반사광을 표시한다. 마우스 호버 시 출처 링크는 단색 배경으로 강조한다. |
+| 모험·별자리 엽서 | 엽서 열기 / 기울이기 / 광택 | `postcard-reveal`, `postcard-tilt`, `postcard-highlight` | 엽서 표면이 포인터의 위치와 터치에 반응한다. |
 | 이야기·성장·탐험 | 처음 읽기 / 진행 / 도착 | `story-shimmer`, `growth-progress`, `trip-progress`, `trip-arrival`, `trip-homecoming` | 문장·진행 표시·귀환에 맞는 기존 속도 사용 |
 | 별 돌보기 | 손을 뗀 후 두 번째 터치 초대 / 답례 / 은하계에서 기뻐하는 표정 | `pet-invite-window` / `pet-reply-display` / `star-happy-display` | 초대를 2.6초간 표시하고, 응답 후 표정은 850ms, 은하계 기쁨 표시는 1.8초 유지 |
 | 엽서·안내 | 엽서에서 손 떼기 / 툴팁에 포인터 진입·이탈 / 토스트 읽기 | `postcard-touch-linger`, `tooltip-hover-wait` / `tooltip-leave-grace`, `toast-read-time` | 각각 180ms, 350 / 150ms, 2.5초. 토스트 위에 포인터나 키보드 포커스가 있으면 읽기 시간 일시 정지 |
