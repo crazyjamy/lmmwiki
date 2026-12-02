@@ -14,7 +14,7 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-[목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 테스트판](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens.md#collection-postcard-tabs)
+[목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens.md#collection-postcard-tabs)
 
 [모험 엽서 한·영 제목 150장](currency-adventure.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons.md#game-icon-motion) · [게임 라이선스와 출처](design/art-icons.md#game-licenses) · [공개 빌드 확인](save-release.md#public-game-design) · [별의 단계별 윤곽](design/art-icons.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing.md#hierarchy) · [명도와 간격](design/type-spacing.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
