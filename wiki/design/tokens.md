@@ -1,0 +1,47 @@
+---
+분류: 디자인 기초
+순서: 2
+메뉴: 기초 토큰
+---
+
+# 기초 토큰
+
+색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준.
+
+- 기준 날짜: 항목별 표기
+- 최종 수정일: 2026-12-02
+- 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
+
+## 기초 토큰
+
+2026-11-30 로컬 테스트판은 기존 게임 색을 Material 3 역할에 연결한다. `primary`와 `on-primary`는 주 행동의 표면과 글자에, `surface-container` 계열은 카드와 팝업에, `outline`과 `outline-variant`는 조작과 구분선에 쓴다. 별의 몸색은 종별 원화 색을 따른다. [게임의 색상 역할표](../../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)
+
+| 역할 | 현재 코드 값과 적용 |
+| --- | --- |
+| 강조와 재화 | `--color-brand-primary` `#8DBDFF` (선택 표시), `--color-glass-action` `#265AA3` (주요 버튼 표면), `--color-currency-gold` `#F1D397`, `--color-currency-sparkle` `#8ECBFF` |
+| 표면 | `--color-surface-page` `#101216`, `--color-surface-panel` `#161A1F`, `--color-surface-raised` `#1F242A`, `--color-surface-tag` `#252A30` |
+| 반투명 표면 | `--color-glass-card` `#161A1FB0` (카드), `--color-glass-overlay` `#161A1FED` (팝업), `--color-glass-reading` `#161A1FF5` (설정·토스트), `--color-glass-surface` `#1F242ABF` (하단 메뉴) |
+| 글자와 포커스 | `--color-text-primary` `#EEF5FB`, `--color-text-secondary` `#A4ABB4`, `--color-text-disabled` `#8B939D`, `--color-focus` `#A9D1FF` |
+| 글꼴과 크기 | DM Sans → Noto Sans KR → sans-serif. 기본 16px 환경에서 `--text-caption` / `--text-meta` 11 / 12px, `--text-label` 13px, `--text-body` / `--text-body-large` 14 / 16px, `--text-title-small` / `--text-title` / `--text-title-large` 18 / 20 / 24px, `--text-heading` / `--text-heading-large` 28 / 32px. 장식 문자와 기호는 40–68px |
+| 여백과 크기 | `--size-reading-target` 2.75rem (44px), `--dialog-desktop-width` 40rem. 공통 간격은 4·8·12·16·24px이며 개별 화면의 예외는 컴포넌트별 선언을 참조합니다. 로컬 테스트판의 은하계 별 돌봄 패널 안쪽 상하 12px·좌우 16px, 도안 헤더 간격 12px·아래 10px, 도안 재료 행 간격 6px |
+| 모서리 | `--radius-tab` 0px, `--radius-field` 10px, `--radius-button` 12px, `--radius-card` 16px, `--radius-popup` 24px, `--radius-pill` 999px |
+| 반사와 깊이 | `--glass-backdrop` 5px 블러, `--glass-panel-sheen` 카드 그라데이션, `--glass-edge-light` 가장자리 반사, `--glass-card-shadow` 안쪽 1px, `--glass-floating-shadow` 안쪽 반사와 바깥 0 12px 32px −16px 그림자 |
+
+근거 · [토큰 선언](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/color-tokens.css#L5-L122) · [기본 글꼴과 컨트롤](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.css#L1-L2) · [별 상세 여백](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2261) · [도안 여백](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2630-L2634)
+
+<a id="radius-roles"></a>
+
+## 역할별 모서리 기준 · 2026-12-02 공개 게임 적용
+
+| 역할 | 공통 반경 |
+| --- | --- |
+| 밑줄 탭 / 한 그룹의 연속 행 | 0px |
+| 선택 필드·카드 안의 작은 안내 면 | 10px |
+| 독립 행동 버튼 | 12px |
+| 콘텐츠 카드·목록 그룹 외곽 | 16px |
+| 팝업 외곽 | 24px |
+| 캡슐 칩 / 원형 요소 / 별 이름 옆 레벨 배지 | 999px / 50% / 5px |
+
+게임 CSS에서는 `color-tokens.css`의 역할별 `--radius-*`를 참조한다. 부모와 윤곽이 이어지는 장식은 `inherit`를 쓴다. 누를 수 있는 이야기 카드는 카드 반경을, 카드 안의 행동 버튼은 버튼 반경을 따른다. 한 바탕을 공유하는 상점 구매 행은 평평하게 연결한다. 선택·완료·비활성 상태와 화면 폭이 바뀌어도 같은 역할은 같은 반경을 사용한다. 캐릭터·창문 등의 비대칭 실루엣은 전용 형태 토큰으로 관리한다.
+
+[디자인 가이드](index.md) › 기초 토큰

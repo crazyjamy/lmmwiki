@@ -1,0 +1,116 @@
+---
+분류: 디자인 기초
+순서: 5
+메뉴: 모션과 접근성
+---
+
+# 모션과 접근성
+
+모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기.
+
+- 기준 날짜: 항목별 표기
+- 최종 수정일: 2026-12-02
+- 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
+
+## 모션과 접근성
+
+<a id="motion-tokens"></a>
+
+### 모션 토큰 선택 기준
+
+버튼을 눌렀을 때는 즉시 반응하고, 화면에 들어오는 요소는 도착 지점에서 부드럽게 멈춘다. **시간**은 동작이 얼마나 오래 보이는지, **이징**은 그 시간 동안 속도가 어떻게 바뀌는지를 정한다. 게임의 공통 선언 파일은 `motion-tokens.css`다. 기존 동작은 아래 역할 토큰을 재사용하고, 새 동작은 Material 3 기본 단계에서 시간과 곡선을 고른다. [공개 게임 토큰 CSS](https://github.com/crazyjamy/dustgame/blob/79f2187726a9535e7e342be21d86196a562ffa04/web/motion-tokens.css) · [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)
+
+<a id="interaction-motion"></a>
+
+#### 컴포넌트와 행동별 모션 · 2026-12-02 테스트판
+
+컴포넌트와 상태 변화를 먼저 고른다. 아래 이름에는 공통 접두어 `--motion-`가 붙는다. 예를 들어 `button-press`는 CSS에서 `var(--motion-button-press)`로 참조한다. 시간과 이징을 함께 쓰는 UI 동작은 두 값을 하나의 토큰으로 묶고, 읽기·연속 동작·JavaScript 타이머는 기존 전용 시간 토큰을 공유한다. 분류 참고 자료는 [Atlassian Applying motion](https://atlassian.design/foundations/motion/applying-motion)이다.
+
+| 컴포넌트 | 사용자 행동 또는 상태 | 토큰 이름 | 표현 |
+| --- | --- | --- | --- |
+| 공통 버튼·아이콘 버튼 | 마우스 올림 / 누름 / 뗌 | `button-hover` / `button-press` / `button-release`, `button-state` | 100 / 80 / 160ms. 표면 색 상태는 180ms. 키보드 포커스 표시는 즉시 적용 |
+| 버튼 반사·조작 아이콘 | 반사광과 아이콘 제스처 | `command-reflection`, `icon-gesture`, `icon-stagger`, `settings-icon` | 재사용되는 버튼과 아이콘의 개별 동작 |
+| 별 초상·은하계 별 | 마우스 올림 / 누름 / 선택 | `star-hover` / `star-press` / `star-select`, `star-label` | 초상만 확대·축소. 선택 후 이름과 후광 표시 |
+| 별 돌보기 | 쓰다듬기 / 손 떼기 / 두 번째 손길 | `rub-squish`, `pet-hint`, `pet-peek`, `pet-curl`, `pet-hop`, `europa-lean`, `pet-roll`, `pet-rock-reply` 등 | 별 성격과 반응 단계에 따라 기존 동작 선택 |
+| 배치·합치기·파견 | 길게 누름 / 집어 들기 / 대상에 올리기 / 합치기 | `hold-intent`, `drag-pickup`, `drop-target`, `merge-feedback`, `merge-arrive` | 포인터로 위치를 바꾸는 동안에는 좌표를 즉시 갱신 |
+| 하단 메뉴 | 누름 / 다른 메뉴 선택 | `nav-icon-press`, `nav-selection`, `nav-drop-in` | 아이콘 눌림과 선택 표시 이동 |
+| 도감·상점·보관함·나리·탐험 수첩 | 다른 탭 선택 | `tab-select` | 150ms. 이전·다음 방향에 따라 밑줄 표시. 엽서 종류 선택기는 면의 밝기로 표현 |
+| 도감·상점 필터 | 다른 조건 선택 | `filter-select` | 선택한 필터에 150ms 피드백 |
+| 설정 스위치 | 켜기 / 끄기 | `switch-toggle` | 150ms. 손잡이 위치와 트랙 색 전환 |
+| 선택 필드 | 선택 목록 열기 / 닫기 | `field-open` / `field-close` | 150 / 100ms. 브라우저가 제공하는 선택 창은 해당 플랫폼의 동작 사용 |
+| 접이식 항목 | 펼치기 / 접기 | `disclosure-toggle` / `disclosure-close` | 150 / 100ms. 콘텐츠 종료 전환은 지원 브라우저에 적용 |
+| 설정·수첩·이야기 모달 | 열기 / 닫기 | `modal-enter` / `modal-exit` | 250 / 100ms. 같은 모달 내부의 내용 교체 시 진입 효과 생략 |
+| 모달 뒤 배경 | 나타남 / 사라짐 | `blanket-enter` / `blanket-exit` | 200 / 100ms. 닫기 후 원래 조작으로 포커스 복귀 |
+| 은하계 별·설치물 요약 팝업 | 선택 / 해제 | `popup-enter` / `popup-exit` | 150 / 100ms. 다른 항목으로 바로 이동하면 새 선택 우선 |
+| 툴팁 | 안내 표시 / 숨김 | `tooltip-enter` / `tooltip-exit` | 100 / 50ms. 표시·숨김 전환을 지원하는 브라우저에서 적용 |
+| 토스트·완료 체크 | 표시 / 닫기 / 완료 | `toast-enter` / `toast-exit` / `check-complete` | 180 / 100 / 550ms. 알림 읽기 시간은 별도로 관리 |
+| 골드·반짝이 | 획득 / 지갑 도착 | `currency-gain-fade`, `currency-flight` | 수량 1.35초, 이동 660ms |
+| 엽서·관측 노트 | 엽서 열기 / 기울이기 / 반사광 터치·해제 | `postcard-reveal`, `postcard-tilt`, `postcard-highlight`, `note-touch`, `note-release`, `note-radius` | 노트는 터치 위치에 반사광을 표시 |
+| 이야기·성장·탐험 | 처음 읽기 / 진행 / 도착 | `story-shimmer`, `growth-progress`, `trip-progress`, `trip-arrival`, `trip-homecoming` | 문장·진행 표시·귀환에 맞는 기존 속도 사용 |
+| 별 돌보기 | 손을 뗀 후 두 번째 터치 초대 / 답례 / 은하계에서 기뻐하는 표정 | `pet-invite-window` / `pet-reply-display` / `star-happy-display` | 초대를 2.6초간 표시하고, 응답 후 표정은 850ms, 은하계 기쁨 표시는 1.8초 유지 |
+| 엽서·안내 | 엽서에서 손 떼기 / 툴팁에 포인터 진입·이탈 / 토스트 읽기 | `postcard-touch-linger`, `tooltip-hover-wait` / `tooltip-leave-grace`, `toast-read-time` | 각각 180ms, 350 / 150ms, 2.5초. 토스트 위에 포인터나 키보드 포커스가 있으면 읽기 시간 일시 정지 |
+| 배치 모드·별 숨기기·별자리 달력·나리 부탁 | 선택·해제 / 날짜 교체 / 목록 펼치기·접기 | `choice-change` | 상태가 바뀐 조작에 150ms. 화면을 다시 그린 경우 새로 표시한 버튼에 적용 |
+| 링크·기록 불러오기·설치물 | 누름 / 뗌 | `button-press` / `button-release` | 공통 눌림을 재사용. 설치물은 돌보기 모드에서 눌림을 표시 |
+| 직접 탐사 | 걷기 / 목적지 표시 / 화물 상자 밀기 / 재료 수집 | `desk-walk-cycle`, `desk-target-pulse`, `desk-push-pose`, `desk-crate-settle`, `desk-collect-burst`, `desk-walk-trail` | 지도 캔버스에서 토큰을 읽어 발걸음·파동·상자·입자를 그린다. 움직임 줄이기에서는 위치와 발견 상태를 즉시 읽을 수 있다 |
+| 당겨서 새로고침·위치 안내 | 당기기 안내 표시 / 재료 조합 또는 별 위치로 스크롤 | `refresh-hint` / `scroll-to-target` | 안내를 처음 표시할 때만 100ms. 움직임 줄이기 또는 장식 효과 끄기에서 스크롤은 즉시 이동 |
+| 직접 입력 | 음량 조절 / 별명·날짜 입력 / 끌기 | `input-direct` | 0ms. 값과 좌표는 입력 이벤트에서 바로 갱신 |
+
+동작 줄이기에서는 선택·내용·포커스를 즉시 반영한다. 비활성 조작에 눌림을 적용하지 않는다. 탐험 소요 시간, 보상 지급, 저장과 같은 게임 진행 조건은 시각 효과의 종료를 기다리지 않는다.
+
+#### 2026-12-02 테스트판 적용 범위
+
+쓰다듬기 반응, 캐릭터의 반복 동작, 골드 획득, 은하 배경, 완료 체크의 시간과 이징은 `motion-tokens.css`에서 관리한다. 골드와 반짝이가 지갑으로 날아가는 시간과 하단 메뉴 물방울의 표시 시간도 JavaScript에서 같은 CSS 토큰을 읽는다. 한 동작이 두 단계로 이어지면 앞 단계의 시간 토큰을 다음 단계의 지연에도 사용한다. 탐험 소요 시간과 보상 조건은 게임 진행 규칙을 따른다.
+
+#### 새 전환의 시간과 곡선
+
+시간 이름은 `--motion-duration-` 뒤에 단계와 번호를 붙인다. 예를 들어 `--motion-duration-medium2`는 300ms다. 아래 사용 예는 게임의 새 컴포넌트를 위한 선택 기준이다.
+
+| 단계 | 1 | 2 | 3 | 4 | 고르는 때 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| `short` | 50ms | 100ms | 150ms | 200ms | 작은 아이콘이나 컨트롤의 상태 변화 |
+| `medium` | 250ms | 300ms | 350ms | 400ms | 선택 표시 이동, 패널 진입 |
+| `long` | 450ms | 500ms | 550ms | 600ms | 완료 체크처럼 한 번 읽을 수 있어야 하는 동작 |
+| `extra-long` | 700ms | 800ms | 900ms | 1000ms | 장면에서 시선을 옮기는 큰 이동 |
+
+곡선 이름 앞에는 `--motion-easing-`을 붙인다. 예를 들어 새 패널이 들어올 때의 출발점은 `medium1`(250ms)과 `emphasized-decelerate`, 닫힐 때는 `short3`(150ms)과 `emphasized-accelerate`다.
+
+| 움직임 | 곡선 | CSS 값 |
+| --- | --- | --- |
+| 화면 안에서 위치나 크기 변경 | `standard` | `cubic-bezier(.2, 0, 0, 1)` |
+| 짧은 등장 / 퇴장 | `standard-decelerate` / `standard-accelerate` | `cubic-bezier(0, 0, 0, 1)` / `cubic-bezier(.3, 0, 1, 1)` |
+| 큰 이동이나 크기 변화 | `emphasized` | Material Web의 단일 곡선 근사값으로 `standard`와 같은 값 사용 |
+| 강조된 등장 / 퇴장 | `emphasized-decelerate` / `emphasized-accelerate` | `cubic-bezier(.05, .7, .1, 1)` / `cubic-bezier(.3, 0, .8, .15)` |
+| 일정한 속도로 빛이 지나감 | `linear` | `linear` |
+
+#### 게임에서 이미 쓰는 동작
+
+| 상황 | 시간 토큰 | 곡선과 사용법 |
+| --- | --- | --- |
+| 버튼을 누르고 놓기 | `--motion-press` 80ms / `--motion-settle` 160ms | 크기는 `--motion-easing-settle`(ease-out)로 복귀 |
+| 표면 색과 토스트 | `--motion-state` 180ms | `--motion-easing-state`(ease)로 색 또는 불투명도 전환 |
+| 하단 메뉴 선택 표시 | `--motion-nav-selection` 340ms | `--motion-easing-nav-selection`으로 선택한 메뉴까지 이동 |
+| 조작 아이콘 | `--motion-icon-gesture` 420ms | `--motion-easing-gesture`(ease-in-out)로 한 번 재생. 도감 타일은 `--motion-icon-stagger` 40ms씩 두 번까지 늦게 시작하고, 마지막 타일 뒤 `--motion-icon-rest` 70ms 후 다시 재생 가능 |
+| 주요 버튼의 반사 | `--motion-command-reflection` 480ms | `--motion-easing-settle`로 한 번 통과 |
+| 모험·별자리 엽서의 광택 | `--motion-postcard-reveal` 1250ms | 열 때 `--motion-easing-gesture`로 한 번. 마우스 이동이나 터치에는 기울임 `--motion-settle`, 광택 농도 `--motion-state`를 쓰고 둘 다 `--motion-easing-settle`로 복귀 |
+| 처음 읽는 이야기의 빛 | `--motion-story-shimmer` 표시 줄당 2000ms | `--motion-easing-linear`로 문장을 차례로 비춤 |
+
+**적용과 변경.** 화면 CSS는 `transition: transform var(--motion-settle) var(--motion-easing-settle)`처럼 값을 참조한다. 같은 동작이 여러 화면에 생기면 공통 역할 이름을 재사용한다. 시간을 바꿀 때는 선언 파일을 먼저 고치고, 이 표와 해당 컴포넌트의 설명을 함께 갱신한다. 탐험 소요 시간, 알림을 읽는 시간, 별의 배경 궤도는 각 기능의 기준을 따른다.
+
+**입력과 동작 줄이기.** 마우스·터치·키보드는 같은 동작 토큰을 사용한다. 첫 탭에 행동을 처리하고, 손을 떼거나 스크롤로 터치가 취소되면 엽서를 원위치로 돌린다. 시스템 또는 게임에서 동작을 줄이면 아이콘은 정지하고 엽서는 고정된 광택을 보여준다. 게임에서 화면 효과까지 끄면 엽서 하단의 별 고유색 줄만 남는다. 설정을 바꾼 상태에서도 포커스, 선택 표시와 본문을 확인할 수 있어야 한다.
+
+2026-12-01 공개 웹 게임 빌드 **1.13.81-79f21877**에 적용했다. [실게임 검증 기록](../sources.md#motion-tokens) · [Material Web 토큰 원본](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)
+
+### 개별 연출과 접근성
+
+| 모션 | 시간과 상태 |
+| --- | --- |
+| 버튼 반사 | `--motion-command-reflection` 480ms, 사용 가능한 주요 버튼과 이야기의 다음 버튼에 호버·포커스로 한 번 재생. 터치에서는 누르는 중 표면이 바뀝니다. |
+| 이야기·다음 단서 쉬머 | `--motion-story-shimmer` 2000ms × 표시 줄 수. 문장을 차례로 재생하고 글자는 제자리에 둡니다. 처음 읽는 이야기와 단서에 적용하며, 같은 내용의 재생 이력은 뷰에서 관리합니다. 이전 기록에서는 이 효과를 ‘스켈레톤 애니메이션’으로 표기했습니다. |
+| 골드·반짝이 수령 | 수령 가능 골드 아이콘은 3초 주기로 첫 22% 동안 1회전. 획득 숫자는 1.35초 동안 표시·페이드하며 아이콘은 조작한 지점에서 해당 재화 잔액으로 이동합니다. |
+| 별과 배경 | 은하계 배경 두 레이어는 120초와 84초로 이동. 탐험 중 별의 궤도는 해당 탐험 시간과 진행 시간에 맞춰 재생. 방 안 별의 이동과 포즈는 기본 CSS의 `dust-drift` 및 `.dust-lift`를 사용합니다. |
+
+시스템 동작 줄이기, 게임의 움직임 감소·간소화 효과 설정에서는 쉬머, 반사, 재화 이동을 줄이거나 정지 상태로 표시합니다. 강제 색상에서는 쉬머를 끕니다. 시스템 투명도 줄이기에서는 팝업과 토스트를 불투명하게 표시하고 버튼의 이동 반사를 생략합니다.
+
+근거 · [문장 순서와 줄 수](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/story-effects.mjs#L7-L85) · [쉬머 스타일](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L923-L954) · [재화 효과](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L586-L645) · [골드 회전](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L337-L345) · [별 배경](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1384-L1415) · [탐험 궤도](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2582-L2591)
+
+[디자인 가이드](index.md) › 모션과 접근성

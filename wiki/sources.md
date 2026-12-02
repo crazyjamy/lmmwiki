@@ -1,3 +1,9 @@
+---
+분류: 운영과 기록
+순서: 5
+메뉴: 자료 목록과 출처
+---
+
 # 자료 목록과 출처
 
 <a id="grouped-list-surfaces"></a>
@@ -16,7 +22,7 @@
 
 프로젝트 담당자가 공유한 [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)와 [Material Web v0.192 웹 토큰](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)에서 시간 16단계와 표준·강조 곡선을 확인했다. 버튼, 엽서, 이야기, 아이콘의 기존 시간은 [게임 스타일](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/galaxy-theme.css)과 [아이콘 재생 코드](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/ui-icons.mjs)를 대조했다.
 
-비공개 테스트 소스 `9649aaf1`의 [토큰 선언 사본](../raw/2026-12-01-motion-tokens/motion-tokens.css)을 보관했다. 해당 버전의 로컬 브라우저 검증에서 320px 터치로 모은 엽서 열기, 터치 취소, 시스템 동작 줄이기와 데스크톱 호버 재생을 확인했다. 테스트판 자동 검사 190개 통과 후 비공개 배포를 확인했다. [선택 기준](design-guide.md#motion-tokens)
+비공개 테스트 소스 `9649aaf1`의 [토큰 선언 사본](../raw/2026-12-01-motion-tokens/motion-tokens.css)을 보관했다. 해당 버전의 로컬 브라우저 검증에서 320px 터치로 모은 엽서 열기, 터치 취소, 시스템 동작 줄이기와 데스크톱 호버 재생을 확인했다. 테스트판 자동 검사 190개 통과 후 비공개 배포를 확인했다. [선택 기준](design/motion.md#motion-tokens)
 
 ## 2026-12-01 · 엽서와 아이콘 터치 반응 공개
 
@@ -30,13 +36,13 @@
 
 ## 2026-12-01 · 엽서 필터 배치 검토 (비공개 테스트판)
 
-프로젝트 담당자의 615px 엽서 화면 코멘트와 테스트 소스 `3a2ff650`의 엽서 선택기·필터 스타일을 기준으로 기록했다. [디자인 가이드](design-guide.md#collection-postcard-tabs)
+프로젝트 담당자의 615px 엽서 화면 코멘트와 테스트 소스 `3a2ff650`의 엽서 선택기·필터 스타일을 기준으로 기록했다. [디자인 가이드](design/screens.md#collection-postcard-tabs)
 
 <a id="storage-postcards"></a>
 
 ## 2026-12-01 · 도감의 엽서 탭과 공통 카드
 
-프로젝트 담당자가 보관함 통합 열람을 요청한 뒤 도감의 모험 엽서 아래에 별자리 엽서 탭을 두는 방식으로 위치를 변경했다. 위치를 변경한 테스트 소스는 `57c27c48`이다. 이어 프로젝트 담당자의 명칭·탭 재검토 요청으로 테스트 소스 `365998dc`에서 도감 메뉴는 ‘엽서’, 종류는 ‘모험 / 별자리’로 줄이고 모험 필터를 접었다. 이후 입력 방식 재검토 요청에 따라 테스트 소스 `54cc0659`에서 장소 Select와 미수집 Switch를 직접 표시한다. 테스트판에서 가져온 [공통 카드 소스](../raw/2026-12-01-storage-postcards/star-record-card.mjs)와 [월간 완성 판정 및 앨범 조회 소스](../raw/2026-12-01-storage-postcards/monthly-sky.mjs)를 보관했다. [디자인 기준](design-guide.md#storage-postcard-album)
+프로젝트 담당자가 보관함 통합 열람을 요청한 뒤 도감의 모험 엽서 아래에 별자리 엽서 탭을 두는 방식으로 위치를 변경했다. 위치를 변경한 테스트 소스는 `57c27c48`이다. 이어 프로젝트 담당자의 명칭·탭 재검토 요청으로 테스트 소스 `365998dc`에서 도감 메뉴는 ‘엽서’, 종류는 ‘모험 / 별자리’로 줄이고 모험 필터를 접었다. 이후 입력 방식 재검토 요청에 따라 테스트 소스 `54cc0659`에서 장소 Select와 미수집 Switch를 직접 표시한다. 테스트판에서 가져온 [공통 카드 소스](../raw/2026-12-01-storage-postcards/star-record-card.mjs)와 [월간 완성 판정 및 앨범 조회 소스](../raw/2026-12-01-storage-postcards/monthly-sky.mjs)를 보관했다. [디자인 기준](design/screens.md#storage-postcard-album)
 
 <a id="share-preview"></a>
 
@@ -48,7 +54,7 @@ S41 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-share-previe
 
 ## 2026-12-01 · 공개 빌드 1.13.81-549dfa07 버전 파일
 
-S40 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-public-549dfa07/live-VERSION.json)을 보관했다. 게임 저장소 `main`의 `web/VERSION.json`(커밋 `9678085`)과 바이트 단위로 일치한다. 복사 방지 기록의 근거는 [게임 커밋 f72b469](https://github.com/crazyjamy/dustgame/commit/f72b46961782044ea803013257304e38845eab29)의 `web/dust.mjs`·`web/galaxy-theme.css` 변경이다. [배포 확인](save-release.md#public-549dfa07) · [복사 방지](design-guide.md#copy-guard)
+S40 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-public-549dfa07/live-VERSION.json)을 보관했다. 게임 저장소 `main`의 `web/VERSION.json`(커밋 `9678085`)과 바이트 단위로 일치한다. 복사 방지 기록의 근거는 [게임 커밋 f72b469](https://github.com/crazyjamy/dustgame/commit/f72b46961782044ea803013257304e38845eab29)의 `web/dust.mjs`·`web/galaxy-theme.css` 변경이다. [배포 확인](save-release.md#public-549dfa07) · [복사 방지](design/principles.md#copy-guard)
 
 ## 2026-12-01 · 탐험 수첩과 별빛 임무
 
@@ -68,17 +74,17 @@ S38 · 공개 게임에서 받은 [버전 파일](../raw/2026-11-30-public-game-
 
 ## 2026-11-30 · 로컬 테스트판 라이선스와 출처
 
-S37 · 게임 작업본에서 [전체 목록](../raw/2026-11-30-game-licenses/LICENSES.md), [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md), 목록에서 연결한 배포용 라이선스 원문을 보관했다. 모바일 범위는 npm 잠금 파일, Swift 패키지 고정 버전과 Android 릴리스 실행 의존성을 기준으로 확인했다. [설정 메뉴와 디자인 가이드](design-guide.md#game-licenses)
+S37 · 게임 작업본에서 [전체 목록](../raw/2026-11-30-game-licenses/LICENSES.md), [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md), 목록에서 연결한 배포용 라이선스 원문을 보관했다. 모바일 범위는 npm 잠금 파일, Swift 패키지 고정 버전과 Android 릴리스 실행 의존성을 기준으로 확인했다. [설정 메뉴와 디자인 가이드](design/art-icons.md#game-licenses)
 
 ## 2026-11-30 · 게임 조작 아이콘
 
-S36 · 로컬 웹 테스트판의 [아이콘 가이드 사본](../raw/2026-11-30-icon-motion/ICON-GUIDE.md)과 [useAnimations 3.1.1 배포본 라이선스](../raw/2026-11-30-icon-motion/web/assets/useanimations-LICENSE.txt). [적용 규칙](design-guide.md#game-icon-motion)
+S36 · 로컬 웹 테스트판의 [아이콘 가이드 사본](../raw/2026-11-30-icon-motion/ICON-GUIDE.md)과 [useAnimations 3.1.1 배포본 라이선스](../raw/2026-11-30-icon-motion/web/assets/useanimations-LICENSE.txt). [적용 규칙](design/art-icons.md#game-icon-motion)
 
 <a id="local-growth-spacing"></a>
 
 ## 2026-11-30 · 로컬 테스트판의 화면 간격과 별 성장 원화
 
-S35 · 프로젝트 담당자의 요청에 따라 게임 작업본의 [간격과 성장 디자인 기준](../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)과 [별 윤곽 원본](../raw/2026-11-30-growth-spacing/star-art.mjs)을 보관했다. 두 파일은 게임 기준 커밋 `f31c42a` 위에서 수정한 로컬 테스트판의 사본이다. [디자인 가이드](design-guide.md#star-growth-shapes)
+S35 · 프로젝트 담당자의 요청에 따라 게임 작업본의 [간격과 성장 디자인 기준](../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)과 [별 윤곽 원본](../raw/2026-11-30-growth-spacing/star-art.mjs)을 보관했다. 두 파일은 게임 기준 커밋 `f31c42a` 위에서 수정한 로컬 테스트판의 사본이다. [디자인 가이드](design/art-icons.md#star-growth-shapes)
 
 ## 2026-11-30 · 화면 코멘트 반영 공개 배포
 
@@ -110,31 +116,31 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 
 ## 2026-11-29 · 두 필자의 이야기 노트
 
-프로젝트 담당자가 루미와 나리의 노트를 분리하고 이야기 전반의 접이식 표시를 점검해 달라고 요청했다. 테스트판 262 소스 `52265e5a`의 이야기 화면, 별·별자리·설치물 원고, 일반 플레이와 DEV 장면을 대조했다. [표시 기준](design-guide.md#story-notes) · [검증 기록](log.md)
+프로젝트 담당자가 루미와 나리의 노트를 분리하고 이야기 전반의 접이식 표시를 점검해 달라고 요청했다. 테스트판 262 소스 `52265e5a`의 이야기 화면, 별·별자리·설치물 원고, 일반 플레이와 DEV 장면을 대조했다. [표시 기준](design/principles.md#story-notes) · [검증 기록](log.md)
 
 ## 2026-11-29 · 문구와 행동 대조
 
-프로젝트 담당자의 플레이 문구 점검 요청, 테스트판의 재료 구매·설치물 퀘스트·보관함·월간 별빛 처리 코드와 한국어·영어 플레이 화면을 대조했다. 원고 집계에는 테스트판의 별 성장, 월간 별자리, 나리의 설치물 데이터를 사용했다. [디자인 점검 결과](design-guide.md#review) · [검증 기록](log.md)
+프로젝트 담당자의 플레이 문구 점검 요청, 테스트판의 재료 구매·설치물 퀘스트·보관함·월간 별빛 처리 코드와 한국어·영어 플레이 화면을 대조했다. 원고 집계에는 테스트판의 별 성장, 월간 별자리, 나리의 설치물 데이터를 사용했다. [디자인 점검 결과](design/principles.md#review) · [검증 기록](log.md)
 
 ## 2026-11-29 · 화면 위계 점검
 
-프로젝트 담당자가 요청한 디자인 가이드 전체 점검과 테스트판 256의 화면을 근거로 글자 역할, 화면별 읽는 순서와 행동 강조 기준을 정리했다. [적용 기준](design-guide.md#hierarchy)
+프로젝트 담당자가 요청한 디자인 가이드 전체 점검과 테스트판 256의 화면을 근거로 글자 역할, 화면별 읽는 순서와 행동 강조 기준을 정리했다. [적용 기준](design/type-spacing.md#hierarchy)
 
 ## 2026-11-28 · 작은 상점의 혜택과 배경
 
-프로젝트 담당자의 작은 상점 코멘트 5건. 설치물 목록의 반복 문구, 은하계 카드 배경, 모아와 설치물의 공통 혜택 표기를 요청했다. [디자인 가이드](design-guide.md#shop-benefits)
+프로젝트 담당자의 작은 상점 코멘트 5건. 설치물 목록의 반복 문구, 은하계 카드 배경, 모아와 설치물의 공통 혜택 표기를 요청했다. [디자인 가이드](design/color.md#shop-benefits)
 
 ## 2026-11-28 · 정보 카드와 추천 별
 
-프로젝트 담당자의 테스트판 화면 코멘트 7건. 생활 수첩, 조합 기록, 별자리 달력의 외곽선과 도감 한 줄 표기, 나리의 테마별 추천 안내를 요청했다. [반영 기준](design-guide.md#theme-clues)
+프로젝트 담당자의 테스트판 화면 코멘트 7건. 생활 수첩, 조합 기록, 별자리 달력의 외곽선과 도감 한 줄 표기, 나리의 테마별 추천 안내를 요청했다. [반영 기준](design/screens.md#theme-clues)
 
 ## 2026-11-28 · 귀환 알림과 수집 날짜
 
-프로젝트 담당자가 테스트 화면에 남긴 코멘트 11건과 테스트판 250의 플레이 경로를 근거로 기록했다. [확인할 항목의 표시](design-guide.md#review-surfaces) · [별자리 이야기 수집일](monthly-constellations.md#collected-dates) · [검증 기록](log.md)
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 11건과 테스트판 250의 플레이 경로를 근거로 기록했다. [확인할 항목의 표시](design/color.md#review-surfaces) · [별자리 이야기 수집일](monthly-constellations.md#collected-dates) · [검증 기록](log.md)
 
 ## 2026-11-28 · 보상 색상과 이야기 목록
 
-프로젝트 담당자가 테스트 화면에 남긴 코멘트 다섯 건과 기존 단서 카드·함께 쓴 이야기·나리의 탐험 보상 화면을 근거로 정리했다. [색상과 화면 기준](design-guide.md#action-and-reward-colors) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 다섯 건과 기존 단서 카드·함께 쓴 이야기·나리의 탐험 보상 화면을 근거로 정리했다. [색상과 화면 기준](design/color.md#action-and-reward-colors) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
 
 ## 2026-11-27 · 공개 은하계 반복 배경
 
@@ -243,9 +249,9 @@ S27 · 2026-11-25 게임 빌드 1.13.81-1974fe9c. 빌드 식별자와 아이콘 
 
 - 2026-11-27 · 프로젝트 담당자의 행성 고리 및 가구 이야기 회차 주석. 별빛 창가의 밝기·선 두께, 숫자 왼쪽·제목 오른쪽 정렬의 근거. [테스트판 229](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `3e539c16`.
 
-- 2026-11-27 · 프로젝트 담당자가 작은 상점의 항법 비콘과 꾸미기 재료에 같은 원화 기준을 요청했다. [테스트판 228](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `d53c8ed3`. [상점 원화 기준](design-guide.md#작은-상점의-가구와-재료)
+- 2026-11-27 · 프로젝트 담당자가 작은 상점의 항법 비콘과 꾸미기 재료에 같은 원화 기준을 요청했다. [테스트판 228](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `d53c8ed3`. [상점 원화 기준](design/art-icons.md#작은-상점의-가구와-재료)
 
-- 2026-11-27 · 프로젝트 담당자의 화면 주석 2건. 언어 선택의 시각적 무게와 가구 전체의 채도·윤곽 기준을 조정했다. [테스트판 227](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `734c5e98`. [가구 원화와 언어 선택](design-guide.md#가구-원화와-언어-선택--테스트판-227)
+- 2026-11-27 · 프로젝트 담당자의 화면 주석 2건. 언어 선택의 시각적 무게와 가구 전체의 채도·윤곽 기준을 조정했다. [테스트판 227](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `734c5e98`. [가구 원화와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227)
 
 - 2026-11-26 프로젝트 담당자가 첫 번째 캡처인 별 선택 카드의 디자인을 기준으로 지정했습니다. 테스트 사이트 소스 `ade256fb`. [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/b97408eff078c0323c56d015deee8badf2c74b2f).
 

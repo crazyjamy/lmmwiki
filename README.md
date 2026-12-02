@@ -3,7 +3,7 @@
 별을 수집하고 돌보는 게임의 기획, 코드에서 확인한 기능, 변경 요청과 확인할 사항을 정리합니다.
 
 - 기준 날짜: 2026-11-24
-- 최종 수정일: 2026-11-30
+- 최종 수정일: 2026-12-02
 - 출처: [자료 목록](wiki/sources.md), [위키 구성 요청](raw/2026-11-18-wiki-request.md)
 - 확인한 버전은 비공개 테스트 사이트와 공개 GitHub Pages **v1.13.81**입니다. [저장과 배포](wiki/save-release.md)
 
@@ -17,6 +17,7 @@
 | --- | --- |
 | [raw/](raw/) | 원본 자료와 ZIP을 그대로 푼 소스. 기존 원본은 수정·삭제하지 않습니다. |
 | [wiki/](wiki/) | 주제별 정리 문서 |
+| [wiki/design/](wiki/design/index.md) | 디자인 가이드. 기초 토큰·색상·글자와 여백·모션·원화, 컴포넌트·화면별 기준, 디자인 변경 기록 |
 | [wiki/index.md](wiki/index.md) | 전체 문서 목차 |
 | [wiki/log.md](wiki/log.md) | 자료 추가와 변경 기록 |
 | [AGENTS.md](AGENTS.md) | AI가 이 위키를 관리하는 규칙 |
@@ -25,7 +26,7 @@
 
 웹 위키는 [GitHub Pages](https://crazyjamy.github.io/lmmwiki/)에서 열 수 있습니다. Pages의 배포 원본은 `main` 브랜치의 `/docs`입니다. 다운로드한 저장소에서 `docs/index.html`을 직접 열어도 문서와 이야기 개정본을 읽을 수 있습니다.
 
-Markdown을 수정한 뒤 Pandoc이 설치된 환경에서 `python3 scripts/build-wiki.py`를 실행하면 `docs/`의 HTML이 갱신됩니다.
+Markdown을 수정한 뒤 Pandoc이 설치된 환경에서 `python3 scripts/build-wiki.py`를 실행하면 `docs/`의 HTML이 갱신됩니다. 왼쪽 목차는 각 문서 맨 위의 정보 블록(분류·순서·메뉴)으로 만들어지고, 빌드 끝에 깨진 링크를 검사합니다. 문서 작성 규칙은 [AGENTS.md](AGENTS.md#문서-구조와-웹-위키)에 있습니다.
 
 ## 자료를 추가할 때
 

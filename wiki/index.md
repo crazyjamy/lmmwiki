@@ -1,3 +1,9 @@
+---
+분류: 시작하기
+순서: 1
+메뉴: 전체 목차
+---
+
 # 전체 목차
 
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
@@ -8,11 +14,11 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-[목록 그룹과 면의 밝기 · 공개 기준](design-guide.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design-guide.md#card-brightness) · [컴포넌트와 행동별 모션 · 테스트판](design-guide.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design-guide.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design-guide.md#collection-postcard-tabs)
+[목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 테스트판](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens.md#collection-postcard-tabs)
 
-[모험 엽서 한·영 제목 150장](currency-adventure.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design-guide.md#journal-components) · [이야기 노트 표시 기준](design-guide.md#story-notes) · [조작 아이콘의 움직임](design-guide.md#game-icon-motion) · [게임 라이선스와 출처](design-guide.md#game-licenses) · [공개 빌드 확인](save-release.md#public-game-design) · [별의 단계별 윤곽](design-guide.md#star-growth-shapes) · [게임 디자인 점검 결과](design-guide.md#review) · [시각 위계](design-guide.md#hierarchy) · [명도와 간격](design-guide.md#contrast-spacing) · [문구와 행동](design-guide.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
+[모험 엽서 한·영 제목 150장](currency-adventure.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons.md#game-icon-motion) · [게임 라이선스와 출처](design/art-icons.md#game-licenses) · [공개 빌드 확인](save-release.md#public-game-design) · [별의 단계별 윤곽](design/art-icons.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing.md#hierarchy) · [명도와 간격](design/type-spacing.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
-[루미의 탐험·발견 정책](currency-adventure.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design-guide.md#nari-lumi-tabs)
+[루미의 탐험·발견 정책](currency-adventure.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design/screens.md#nari-lumi-tabs)
 
 ## 주제별 문서
 
@@ -44,9 +50,9 @@
 
   v1.13.28~81 변경과 초기 90건 배포 이력
 
-- [디자인 가이드](design-guide.md) · [정보 카드와 테마 추천](design-guide.md#theme-clues) · [상점 혜택 색상](design-guide.md#shop-benefits)
+- [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#theme-clues) · [상점 혜택 색상](design/color.md#shop-benefits)
 
-  [파랑·노랑과 보상·신규 표시](design-guide.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design-guide.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design-guide.md#가구-원화와-언어-선택--테스트판-227) · [선택 카드와 별 상세의 이름 표시](design-guide.md#선택-카드와-별-상세의-이름-표시)
+  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) · [선택 카드와 별 상세의 이름 표시](design/screens.md#선택-카드와-별-상세의-이름-표시)
 
 - [저장과 배포](save-release.md)
 
@@ -58,7 +64,7 @@
 
 ## 디자인 시스템
 
-[디자인 가이드](design-guide.md)에서 색상·타이포그래피·여백·모션 토큰, 화면별 사용처와 코드 링크를 확인하세요. [상태별 시각 예시](../docs/design-examples/index.html)에서는 버튼·탭·도안·진행률·팝업·토스트의 상태를 직접 비교할 수 있습니다.
+[디자인 가이드](design/index.md)에서 색상·타이포그래피·여백·모션 토큰, 화면별 사용처와 코드 링크를 확인하세요. [상태별 시각 예시](../docs/design-examples/index.html)에서는 버튼·탭·도안·진행률·팝업·토스트의 상태를 직접 비교할 수 있습니다.
 
 ## 2026-11-26 · 88개 별자리 월간 이야기
 
@@ -78,7 +84,7 @@
 
 ## 2026-11-25 · 랜덤 탐험과 제작 가구
 
-빌드 **1.13.81-1974fe9c**의 [랜덤 탐험 조건과 보상](currency-adventure.md), [가구 제작·강화](room-furniture.md), [재료와 가구 아이콘](design-guide.md)을 확인하세요.
+빌드 **1.13.81-1974fe9c**의 [랜덤 탐험 조건과 보상](currency-adventure.md), [가구 제작·강화](room-furniture.md), [재료와 가구 아이콘](design/index.md)을 확인하세요.
 
 근거 · [빌드 기록](../raw/build-1974fe9c/VERSION.json) · [아이콘 가이드](../raw/build-1974fe9c/ICON-GUIDE.md)
 

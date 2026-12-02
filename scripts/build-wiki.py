@@ -10,7 +10,7 @@ from urllib.parse import quote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'docs'
 STORY = Path('raw/2026-11-24-story-review/star-stories-revised.html')
-SOURCES = sorted((ROOT / 'wiki').glob('*.md')) + [ROOT / 'README.md', ROOT / 'AGENTS.md']
+SOURCES = sorted((ROOT / 'wiki').rglob('*.md')) + [ROOT / 'README.md', ROOT / 'AGENTS.md']
 REPO = 'https://github.com/crazyjamy/lmmwiki'
 
 def output_path(source):
@@ -22,27 +22,144 @@ def relative_url(destination, target):
     return Path(os.path.relpath(target, destination.parent)).as_posix()
 
 
-def page_header(destination):
-    links = [
-        (OUTPUT / 'index.html', '별이 머무는 곳', ' class="wiki-brand"'),
-        (OUTPUT / 'wiki/design-guide.html', '디자인 가이드', ''),
-        (OUTPUT / 'stories.html', '캐릭터 이야기', ''),
+# 왼쪽 사이드바. 위키 문서는 맨 위 정보 블록(분류·순서·메뉴)으로 자동 배치한다.
+#
+#   ---
+#   분류: 디자인 기초
+#   순서: 3
+#   메뉴: 색상과 명도
+#   ---
+#
+# 분류는 아래 순서로 보여 주고, 목록에 없는 분류는 맨 뒤에 붙는다.
+GROUP_ORDER = ['시작하기', '게임 기획', '디자인 기초', '디자인 적용', '운영과 기록']
+# Markdown 정보 블록이 없는 페이지(원본 HTML, 저장소 안내 등)
+EXTRA_NAV = [
+    ('README.md', '시작하기', 3, '저장소 안내'),
+    ('stories', '게임 기획', 2, '캐릭터 이야기'),
+    ('design-examples', '디자인 적용', 5, '상태별 시각 예시'),
+    ('AGENTS.md', '운영과 기록', 6, '위키 관리 규칙'),
+]
+
+
+def split_front_matter(text):
+    """맨 위 --- 블록을 읽어 (정보, 본문)으로 나눈다."""
+    match = re.match(r'---\n(.*?)\n---\n+', text, re.S)
+    if not match:
+        return {}, text
+    meta = {}
+    for line in match.group(1).splitlines():
+        key, sep, value = line.partition(':')
+        if sep:
+            meta[key.strip()] = value.strip()
+    return meta, text[match.end():]
+
+
+def build_nav():
+    entries = list(EXTRA_NAV)
+    missing = []
+    for source in SOURCES:
+        meta, _ = split_front_matter(source.read_text(encoding='utf-8'))
+        key = source.relative_to(ROOT).as_posix()
+        if {'분류', '메뉴'} <= meta.keys():
+            entries.append((key, meta['분류'], float(meta.get('순서', 99)), meta['메뉴']))
+        elif key not in {e[0] for e in EXTRA_NAV}:
+            missing.append(key)
+    for key in missing:
+        print('메뉴에 없는 문서(정보 블록 필요):', key)
+    groups = sorted({e[1] for e in entries},
+                    key=lambda g: (GROUP_ORDER.index(g) if g in GROUP_ORDER else len(GROUP_ORDER), g))
+    return [
+        (group, [(key, label) for key, _, _, label in sorted(
+            (e for e in entries if e[1] == group), key=lambda e: (e[2], e[3]))])
+        for group in groups
     ]
-    navigation = []
-    for target, label, css_class in links:
-        href = relative_url(destination, target)
-        current = ' aria-current="page"' if destination == target else ''
-        navigation.append(f'<a href="{href}"{css_class}{current}>{label}</a>')
-    navigation.append(f'<a href="{REPO}">GitHub</a>')
-    return (
-        '<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">\n'
-        + '\n'.join(navigation) + '\n</nav></header>'
+
+
+NAV_GROUPS = build_nav()
+
+# 사이드바에 소제목을 펼쳐 보이는 문서. 제목이 아주 많은 문서는 오른쪽 목차만 쓴다.
+SIDEBAR_SECTIONS_MAX = 30
+
+
+def nav_target(key):
+    if key == 'stories':
+        return OUTPUT / 'stories.html'
+    if key == 'design-examples':
+        return OUTPUT / 'design-examples/index.html'
+    return output_path(Path(key))
+
+
+def headings(content, level='h2'):
+    found = []
+    for anchor, text in re.findall(rf'<{level} id="([^"]+)"[^>]*>(.*?)</{level}>', content, re.S):
+        label = ' '.join(re.sub(r'<[^>]+>', '', text).split())
+        found.append((anchor, html.unescape(label)))
+    return found
+
+
+def section_links(items):
+    return ''.join(
+        f'<li><a href="#{html.escape(a, quote=True)}">{html.escape(t)}</a></li>' for a, t in items
     )
 
 
+def page_sidebar(destination, sections=()):
+    parts = []
+    for group, entries in NAV_GROUPS:
+        parts.append(f'<h2 class="side-group">{group}</h2><ul>')
+        for key, label in entries:
+            target = nav_target(key)
+            href = relative_url(destination, target)
+            current = destination == target
+            attr = ' aria-current="page"' if current else ''
+            parts.append(f'<li><a href="{href}"{attr}>{label}</a>')
+            if current and sections and len(sections) <= SIDEBAR_SECTIONS_MAX:
+                parts.append(f'<ul class="side-sections">{section_links(sections)}</ul>')
+            parts.append('</li>')
+        parts.append('</ul>')
+    return (
+        '<nav class="wiki-side" id="wiki-side" aria-label="위키 목차">'
+        + ''.join(parts) + '</nav>'
+    )
+
+
+def page_toc(sections):
+    if len(sections) < 2:
+        return ''
+    return (
+        '<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul>'
+        + section_links(sections) + '</ul></aside>'
+    )
+
+
+def page_header(destination):
+    home = relative_url(destination, OUTPUT / 'index.html')
+    return (
+        '<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">\n'
+        f'<a href="{home}" class="wiki-brand">별이 머무는 곳</a>\n'
+        '<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>\n'
+        f'<a href="{REPO}">GitHub</a>\n'
+        '</nav></header>'
+    )
+
+
+def page_shell(destination, content, main_class='', sections=()):
+    script = relative_url(destination, OUTPUT / 'wiki.js')
+    return (
+        f'{page_header(destination)}\n<div class="wiki-shell">\n'
+        f'{page_sidebar(destination, sections)}\n'
+        f'<main{main_class}>{content}</main>\n'
+        f'{page_toc(sections)}\n</div>\n<script src="{script}" defer></script>'
+    )
+
+
+DESIGN_ANCHORS = {}
+
+
 def render(source):
+    _, markdown = split_front_matter((ROOT / source).read_text(encoding='utf-8'))
     document = json.loads(subprocess.check_output(
-        ['pandoc', '-f', 'gfm', '-t', 'json', str(ROOT / source)]
+        ['pandoc', '-f', 'gfm', '-t', 'json'], input=markdown, text=True
     ))
     destination = output_path(source)
 
@@ -72,7 +189,7 @@ def render(source):
 
     rewrite(document)
     content = subprocess.check_output(
-        ['pandoc', '-f', 'json', '-t', 'html5'],
+        ['pandoc', '-f', 'json', '-t', 'html5', '--wrap=none'],
         input=json.dumps(document, ensure_ascii=False), text=True
     )
     if source == Path('wiki/monthly-constellations.md'):
@@ -81,7 +198,10 @@ def render(source):
             f'<section id="{anchor}">\n{entry}</section>\n'
             for anchor, entry in zip(entries[::2], entries[1::2])
         )
-    title = html.escape((ROOT / source).read_text().splitlines()[0].removeprefix('# '))
+    if source.parent == Path('wiki/design'):
+        for anchor in re.findall(r'id="([^"]+)"', content):
+            DESIGN_ANCHORS.setdefault(anchor, destination)
+    title = html.escape(markdown.splitlines()[0].removeprefix('# '))
     css = relative_url(destination, OUTPUT / 'wiki.css')
     main_class = ' class="wiki-home"' if destination == OUTPUT / 'index.html' else ''
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -94,8 +214,7 @@ def render(source):
 <link rel="stylesheet" href="{css}">
 </head>
 <body>
-{page_header(destination)}
-<main{main_class}>{content}</main>
+{page_shell(destination, content, main_class, headings(content))}
 </body></html>
 ''', encoding='utf-8')
 
@@ -107,12 +226,61 @@ def render_story():
         raise ValueError('Expected inline stylesheet in story source')
     story = before + '<link rel="stylesheet" href="wiki.css">' + after
     story = story.replace('<html lang="ko">', '<html lang="ko" class="dark">', 1)
-    header = page_header(OUTPUT / 'stories.html')
-    story = story.replace('<body><main>', f'<body>\n{header}\n<main class="story-reader">', 1)
+    body, close, rest = story.partition('</main>')
+    _, open_main, inner = body.partition('<body><main>')
+    if not open_main or not close:
+        raise ValueError('Expected <main> in story source')
+    shell = page_shell(OUTPUT / 'stories.html', inner, ' class="story-reader"')
+    story = body[:body.index('<body><main>')] + f'<body>\n{shell}' + rest
     (OUTPUT / 'stories.html').write_text(story, encoding='utf-8')
+
+
+def render_design_redirect():
+    """예전 주소 wiki/design-guide.html#… 를 나뉜 디자인 문서로 넘긴다."""
+    page = OUTPUT / 'wiki/design-guide.html'
+    home = relative_url(page, OUTPUT / 'wiki/design/index.html')
+    targets = {a: relative_url(page, d) for a, d in DESIGN_ANCHORS.items()}
+    page.write_text(f'''<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>디자인 가이드 · 별이 머무는 곳</title>
+<meta name="robots" content="noindex">
+<script>
+const map = {json.dumps(targets, ensure_ascii=False)};
+const id = decodeURIComponent(location.hash.slice(1));
+location.replace(id && map[id] ? map[id] + '#' + encodeURIComponent(id) : {json.dumps(home)});
+</script></head>
+<body><p>디자인 가이드는 <a href="{home}">주제별 문서</a>로 옮겼습니다.</p></body></html>
+''', encoding='utf-8')
+
+
+def check_links():
+    """docs/ 안의 상대 링크와 #앵커가 실제로 있는지 확인한다."""
+    from urllib.parse import unquote
+    ids, broken = {}, []
+    pages = [p for p in OUTPUT.rglob('*.html') if p.name != 'design-guide.html']
+    for page in pages:
+        ids[page] = set(re.findall(r'\sid="([^"]+)"', page.read_text(encoding='utf-8')))
+    for page in pages:
+        for href in re.findall(r'href="([^"]+)"', page.read_text(encoding='utf-8')):
+            url = urlsplit(html.unescape(href))
+            if url.scheme or url.netloc or href.startswith('mailto:'):
+                continue
+            target = (page.parent / unquote(url.path)).resolve() if url.path else page
+            if not target.exists():
+                broken.append(f'{page.relative_to(OUTPUT)} → {href} (파일 없음)')
+            elif url.fragment and target.suffix == '.html':
+                if target not in ids:
+                    ids[target] = set(re.findall(r'\sid="([^"]+)"', target.read_text(encoding='utf-8')))
+                if unquote(url.fragment) not in ids[target]:
+                    broken.append(f'{page.relative_to(OUTPUT)} → {href} (앵커 없음)')
+    for line in sorted(set(broken)):
+        print('깨진 링크:', line)
+    print(f'링크 검사: 문제 {len(set(broken))}건')
 
 
 for source in SOURCES:
     render(source.relative_to(ROOT))
 render_story()
+render_design_redirect()
 (OUTPUT / '.nojekyll').touch()
+check_links()

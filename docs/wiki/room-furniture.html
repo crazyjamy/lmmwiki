@@ -9,69 +9,30 @@
 <body>
 <header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
 <a href="../index.html" class="wiki-brand">별이 머무는 곳</a>
-<a href="design-guide.html">디자인 가이드</a>
-<a href="../stories.html">캐릭터 이야기</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html" aria-current="page">방과 가구</a><ul class="side-sections"><li><a href="#설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 · 2026-11-29</a></li><li><a href="#2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개 적용 · 나리의 설치물 자동 배치</a></li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">2026-11-26 · 루미의 도안 단서에서 가구 제작</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">2026-11-25 · 랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">2026-11-25 · 랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유 배치</a></li><li><a href="#방-성장--v141">방 성장 · v1.4.1</a></li><li><a href="#가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 · v1.4.1</a></li><li><a href="#확장-요청의-처리-이력">확장 요청의 처리 이력</a></li></ul></li><li><a href="currency-adventure.html">재화와 모험</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="../design-examples/index.html">상태별 시각 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="방과-가구">방과 가구</h1>
-<h2 id="설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 ·
-2026-11-29</h2>
-<p>별 상세와 나리의 부탁에서 좋아하는 설치물을 찾을 때, 미보유라면
-나리의 해당 획득 퀘스트가 열린다. 보관 중이면 ‘보관함 → 보유 설치물’에서
-다시 놓을 수 있다. ‘작은 쉼터의 기억’ 둘째 조각은 나리에게 받은 설치물을
-Lv.2로 강화하면 열린다. 해당 종류의 설치물이 없는 상태에서는 먼저 나리의
-퀘스트로 안내한다. <a href="design-guide.html#ui-copy">문구 점검</a></p>
-<h2 id="2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개
-적용 · 나리의 설치물 자동 배치</h2>
-<p>기존에는 첫 설치물인 행성 고리만 수령과 동시에 배치됐고, 나머지는
-수령 후 작은 상점에서 배치했다. 테스트판 248 및 공개 빌드
-1.13.81-ae1f07f1부터 나리의 별빛 임무에서 설치물을 처음 받으면 Lv.1로
-보유하고 은하계 기본 위치에 즉시 배치한다. 배치 효과도 함께 활성화한다.
-기존에 받은 설치물은 플레이어의 배치·회수 상태를 보존한다. 수령 이후에는
-기존 방식으로 회수·재배치·강화할 수 있다.</p>
+<h2 id="설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 · 2026-11-29</h2>
+<p>별 상세와 나리의 부탁에서 좋아하는 설치물을 찾을 때, 미보유라면 나리의 해당 획득 퀘스트가 열린다. 보관 중이면 ‘보관함 → 보유 설치물’에서 다시 놓을 수 있다. ‘작은 쉼터의 기억’ 둘째 조각은 나리에게 받은 설치물을 Lv.2로 강화하면 열린다. 해당 종류의 설치물이 없는 상태에서는 먼저 나리의 퀘스트로 안내한다. <a href="design/principles.html#ui-copy">문구 점검</a></p>
+<h2 id="2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개 적용 · 나리의 설치물 자동 배치</h2>
+<p>기존에는 첫 설치물인 행성 고리만 수령과 동시에 배치됐고, 나머지는 수령 후 작은 상점에서 배치했다. 테스트판 248 및 공개 빌드 1.13.81-ae1f07f1부터 나리의 별빛 임무에서 설치물을 처음 받으면 Lv.1로 보유하고 은하계 기본 위치에 즉시 배치한다. 배치 효과도 함께 활성화한다. 기존에 받은 설치물은 플레이어의 배치·회수 상태를 보존한다. 수령 이후에는 기존 방식으로 회수·재배치·강화할 수 있다.</p>
 <ul>
 <li>기준 날짜: 2026-11-18 · 확인한 코드 v1.4.1</li>
 <li>최종 수정일: 2026-11-27</li>
-<li>출처: <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/rooms.mjs">방
-코드</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/economy.mjs">재화
-코드</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/furniture.mjs">가구
-코드</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/furniture-extra.mjs">추가
-가구 데이터</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-context-excerpt.md">변경
-요청 맥락</a></li>
-<li>상태: v1.4.1 구현은 코드 확인. v1.9.4 배포본에서 확장 구현을
-확인했습니다. 아래 10종 표는 v1.4.1 이력입니다.</li>
+<li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/rooms.mjs">방 코드</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/economy.mjs">재화 코드</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/furniture.mjs">가구 코드</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/furniture-extra.mjs">추가 가구 데이터</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-context-excerpt.md">변경 요청 맥락</a></li>
+<li>상태: v1.4.1 구현은 코드 확인. v1.9.4 배포본에서 확장 구현을 확인했습니다. 아래 10종 표는 v1.4.1 이력입니다.</li>
 </ul>
-<h2 id="2026-11-26--루미의-도안-단서에서-가구-제작">2026-11-26 · 루미의
-도안 단서에서 가구 제작</h2>
-<p>작은 상점에 더해 <strong>루미의 탐험 수첩 → 도안 단서</strong>에서도
-발견한 도안으로 가구를 만들 수 있습니다. 미발견 도안에는 해금 단서를
-표시합니다. 발견한 도안의 ‘제작하고 놓기’는 해당 재료가 3개 이상일 때
-활성화됩니다. 제작하면 재료 3개를 사용해 은하계에 놓고 해당 도안을
-목록에서 뺍니다.</p>
-<p>근거 · 프로젝트 담당자의 제작 경로 추가 요청과 <a
-href="https://github.com/crazyjamy/dustgame/commit/1c4270da10a3fc41dfb3204d2d14a50c515b4c35">게임
-변경</a></p>
-<h2 id="2026-11-25--랜덤-탐험-엽서와-가구-도안">2026-11-25 · 랜덤 탐험
-엽서와 가구 도안</h2>
-<p>수첩의 도안 단서에는 아직 만들지 않은 가구가 표시됩니다. 가구와
-재료의 그림, 보유 수량과 필요 수량을 함께 보여줍니다. 미발견 도안에는
-해금 단서가, 발견한 도안에는 재료 수량에 따른 제작 가능 여부가
-표시됩니다.</p>
-<p>근거 · <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-d7b619b5/VERSION.json">빌드
-기록</a> · <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-d7b619b5/star-trips.mjs">탐험
-구현</a></p>
-<h2 id="2026-11-25--랜덤-탐험과-제작-가구">2026-11-25 · 랜덤 탐험과 제작
-가구</h2>
-<p>별빛 임무 설치물 20종에 탐험 제작 가구 3종이 추가됐습니다. 작은
-상점의 탐험 재료 탭에서 해금한 도안에 맞는 재료 3개로 제작하면 은하계에
-놓입니다.</p>
+<h2 id="2026-11-26--루미의-도안-단서에서-가구-제작">2026-11-26 · 루미의 도안 단서에서 가구 제작</h2>
+<p>작은 상점에 더해 <strong>루미의 탐험 수첩 → 도안 단서</strong>에서도 발견한 도안으로 가구를 만들 수 있습니다. 미발견 도안에는 해금 단서를 표시합니다. 발견한 도안의 ‘제작하고 놓기’는 해당 재료가 3개 이상일 때 활성화됩니다. 제작하면 재료 3개를 사용해 은하계에 놓고 해당 도안을 목록에서 뺍니다.</p>
+<p>근거 · 프로젝트 담당자의 제작 경로 추가 요청과 <a href="https://github.com/crazyjamy/dustgame/commit/1c4270da10a3fc41dfb3204d2d14a50c515b4c35">게임 변경</a></p>
+<h2 id="2026-11-25--랜덤-탐험-엽서와-가구-도안">2026-11-25 · 랜덤 탐험 엽서와 가구 도안</h2>
+<p>수첩의 도안 단서에는 아직 만들지 않은 가구가 표시됩니다. 가구와 재료의 그림, 보유 수량과 필요 수량을 함께 보여줍니다. 미발견 도안에는 해금 단서가, 발견한 도안에는 재료 수량에 따른 제작 가능 여부가 표시됩니다.</p>
+<p>근거 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-d7b619b5/VERSION.json">빌드 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-d7b619b5/star-trips.mjs">탐험 구현</a></p>
+<h2 id="2026-11-25--랜덤-탐험과-제작-가구">2026-11-25 · 랜덤 탐험과 제작 가구</h2>
+<p>별빛 임무 설치물 20종에 탐험 제작 가구 3종이 추가됐습니다. 작은 상점의 탐험 재료 탭에서 해금한 도안에 맞는 재료 3개로 제작하면 은하계에 놓입니다.</p>
 <table>
 <thead>
 <tr>
@@ -98,30 +59,16 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-d7b619b5/star-tri
 </tr>
 </tbody>
 </table>
-<p>획득한 가구는 보관함의 보유 가구 탭에서 배치·회수·강화합니다. 탐험
-가구의 강화 비용은 현재 레벨 × 40골드이고 최대 Lv.10입니다. 배치 중에는
-해당 목적지에서 레벨당 1골드씩 추가됩니다(Lv.1은 +0). 은하계에서 가구를
-누르면 이야기·강화 메뉴가 열립니다. 배치 모드의 눈 버튼으로 별을 잠시
-숨길 수 있습니다.</p>
-<p>근거 · <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/VERSION.json">빌드
-기록</a> · <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUIDE.md">아이콘
-가이드</a></p>
+<p>획득한 가구는 보관함의 보유 가구 탭에서 배치·회수·강화합니다. 탐험 가구의 강화 비용은 현재 레벨 × 40골드이고 최대 Lv.10입니다. 배치 중에는 해당 목적지에서 레벨당 1골드씩 추가됩니다(Lv.1은 +0). 은하계에서 가구를 누르면 이야기·강화 메뉴가 열립니다. 배치 모드의 눈 버튼으로 별을 잠시 숨길 수 있습니다.</p>
+<p>근거 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/VERSION.json">빌드 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUIDE.md">아이콘 가이드</a></p>
 <h2 id="한눈에-보기">한눈에 보기</h2>
 <ul>
-<li>지금은 설치물 <strong>20종</strong>을 <strong>별빛 임무</strong>
-보상으로 받고, 골드로 강화합니다. (v1.13.25~) 최대 레벨은 v1.5.0부터
-<strong>Lv.10</strong>입니다.</li>
-<li>은하계(이전의 방)는 <strong>100레벨</strong>입니다. v1.4.1에서는 방
-레벨 × 2마리까지 둘 수 있었습니다.</li>
-<li>좋아하는 설치물 곁에 둔 별에게는 <strong>자리 후일담</strong>이
-생깁니다. (v1.13.33~)</li>
-<li>초기 v1.4.1에서는 가구가 10종, 최대 Lv.5였고 골드로
-구매했습니다.</li>
+<li>지금은 설치물 <strong>20종</strong>을 <strong>별빛 임무</strong> 보상으로 받고, 골드로 강화합니다. (v1.13.25~) 최대 레벨은 v1.5.0부터 <strong>Lv.10</strong>입니다.</li>
+<li>은하계(이전의 방)는 <strong>100레벨</strong>입니다. v1.4.1에서는 방 레벨 × 2마리까지 둘 수 있었습니다.</li>
+<li>좋아하는 설치물 곁에 둔 별에게는 <strong>자리 후일담</strong>이 생깁니다. (v1.13.33~)</li>
+<li>초기 v1.4.1에서는 가구가 10종, 최대 Lv.5였고 골드로 구매했습니다.</li>
 </ul>
-<h2 id="현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유
-배치</h2>
+<h2 id="현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유 배치</h2>
 <table>
 <thead>
 <tr>
@@ -132,8 +79,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUI
 <tbody>
 <tr>
 <td>v1.13.12</td>
-<td>별과 장비를 행성 지평선 위쪽에도 배치. 배치한 별·장비와 그 위치의
-반짝이가 새로고침 뒤에도 남는지 소스 테스트에서 확인</td>
+<td>별과 장비를 행성 지평선 위쪽에도 배치. 배치한 별·장비와 그 위치의 반짝이가 새로고침 뒤에도 남는지 소스 테스트에서 확인</td>
 </tr>
 <tr>
 <td>v1.13.22</td>
@@ -141,8 +87,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUI
 </tr>
 <tr>
 <td>v1.13.24</td>
-<td>상단의 사용 중인 은하계 자리에 탐험 중인 별이 돌아올 자리도
-포함</td>
+<td>상단의 사용 중인 은하계 자리에 탐험 중인 별이 돌아올 자리도 포함</td>
 </tr>
 <tr>
 <td>v1.13.25</td>
@@ -153,31 +98,20 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUI
 <p><strong>설치물 얻는 방법 (v1.13.25~)</strong></p>
 <ol type="1">
 <li>첫 별의 이야기를 읽으면 <strong>행성 고리</strong>를 받습니다.</li>
-<li>이후 별 발견·모험·은하계 성장 등 설치물마다 정해진 조건을 별빛
-임무에서 확인합니다.</li>
+<li>이후 별 발견·모험·은하계 성장 등 설치물마다 정해진 조건을 별빛 임무에서 확인합니다.</li>
 <li>받은 설치물은 작은 상점에서 배치하고 골드로 강화합니다.</li>
 </ol>
-<p>근거: <a href="sources.html">자료 S19</a>, <a
-href="release-history.html">배포 이력</a></p>
-<h3 id="별과-설치물에-남는-기억--v11333-이후">별과 설치물에 남는 기억 ·
-v1.13.33 이후</h3>
+<p>근거: <a href="sources.html">자료 S19</a>, <a href="release-history.html">배포 이력</a></p>
+<h3 id="별과-설치물에-남는-기억--v11333-이후">별과 설치물에 남는 기억 · v1.13.33 이후</h3>
 <ul>
-<li>첫 본편을 읽은 별은 좋아하는 설치물 <strong>Lv.1</strong> 곁에서도
-자리 후일담을 발견합니다.</li>
-<li>기존 Lv.3 설치물 기억과 별개이며, 둘 다 ‘함께 쓴 이야기’에서 읽을 수
-있습니다.</li>
+<li>첫 본편을 읽은 별은 좋아하는 설치물 <strong>Lv.1</strong> 곁에서도 자리 후일담을 발견합니다.</li>
+<li>기존 Lv.3 설치물 기억과 별개이며, 둘 다 ‘함께 쓴 이야기’에서 읽을 수 있습니다.</li>
 <li>후일담을 읽은 뒤에는 해당 자리의 대사가 달라집니다.</li>
 <li>본편 해금이나 설치물 강화의 필수 조건은 아닙니다.</li>
 </ul>
-<p><a href="dust-growth.html">별의 이야기와 기록</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/RELEASE-NOTES.md">변경
-내용</a></p>
-<h3 id="가구-20종과-최대-lv10의-이전-규칙">가구 20종과 최대 Lv.10의 이전
-규칙</h3>
-<p>v1.5.0에서 구매 가구를 <strong>20종, 최대 Lv.10</strong>으로
-확장했습니다. v1.9.4 코드의 가구 목록과 레벨 상한에서도 같은 규모를
-확인했습니다. 가구 구매·강화는 골드를 쓰며, 배치한 가구에 효과가
-적용됩니다.</p>
+<p><a href="dust-growth.html">별의 이야기와 기록</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/RELEASE-NOTES.md">변경 내용</a></p>
+<h3 id="가구-20종과-최대-lv10의-이전-규칙">가구 20종과 최대 Lv.10의 이전 규칙</h3>
+<p>v1.5.0에서 구매 가구를 <strong>20종, 최대 Lv.10</strong>으로 확장했습니다. v1.9.4 코드의 가구 목록과 레벨 상한에서도 같은 규모를 확인했습니다. 가구 구매·강화는 골드를 쓰며, 배치한 가구에 효과가 적용됩니다.</p>
 <p><strong>은하계 전환 이후 바뀐 이름</strong></p>
 <table>
 <thead>
@@ -236,8 +170,7 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/RELEASE-NOTES.
 </tr>
 </tbody>
 </table>
-<p>근거: <a href="sources.html">자료 목록 S5~S6</a>, <a
-href="release-history.html">배포 이력</a></p>
+<p>근거: <a href="sources.html">자료 목록 S5~S6</a>, <a href="release-history.html">배포 이력</a></p>
 <h2 id="방-성장--v141">방 성장 · v1.4.1</h2>
 <table>
 <thead>
@@ -281,13 +214,9 @@ href="release-history.html">배포 이력</a></p>
 </tr>
 </tbody>
 </table>
-<p>이전 저장 데이터에서는 기존 방 보너스·보관함 용량·열린 모험 경로를
-보존하는 로직이 있습니다. 새 기록과 이전 기록의 표시가 완전히 같다고
-단정하지 않습니다.</p>
-<h2 id="가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 ·
-v1.4.1</h2>
-<p>구매·업그레이드는 골드를 사용합니다. 아래는 <strong>배치한
-가구</strong>의 효과이며, L은 해당 가구 레벨(1~5)입니다.</p>
+<p>이전 저장 데이터에서는 기존 방 보너스·보관함 용량·열린 모험 경로를 보존하는 로직이 있습니다. 새 기록과 이전 기록의 표시가 완전히 같다고 단정하지 않습니다.</p>
+<h2 id="가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 · v1.4.1</h2>
+<p>구매·업그레이드는 골드를 사용합니다. 아래는 <strong>배치한 가구</strong>의 효과이며, L은 해당 가구 레벨(1~5)입니다.</p>
 <table>
 <thead>
 <tr>
@@ -350,34 +279,23 @@ v1.4.1</h2>
 </tbody>
 </table>
 <ul>
-<li>업그레이드 비용은 Lv.1→2부터 차례로 40 / 80 / 140 /
-220골드입니다.</li>
-<li>보유 레벨의 허용 범위와 업그레이드 상한은 코드에서 1~5로
-제한합니다.</li>
-<li>가구 효과가 <strong>하루 바닥 반짝이 수량을 늘리는 로직</strong>은
-v1.4.1의 daily-sparkles.mjs에서 확인되지 않습니다.</li>
+<li>업그레이드 비용은 Lv.1→2부터 차례로 40 / 80 / 140 / 220골드입니다.</li>
+<li>보유 레벨의 허용 범위와 업그레이드 상한은 코드에서 1~5로 제한합니다.</li>
+<li>가구 효과가 <strong>하루 바닥 반짝이 수량을 늘리는 로직</strong>은 v1.4.1의 daily-sparkles.mjs에서 확인되지 않습니다.</li>
 </ul>
 <p><strong>효과 적용 근거</strong></p>
 <ul>
 <li>가구 코드: activeLevel, lampFactor, cushionBonus</li>
-<li><a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-engine.mjs">성장
-코드</a>: pet, mergeDust, readStory</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-engine.mjs">성장 코드</a>: pet, mergeDust, readStory</li>
 <li>재화 코드: goldAmount, collectGold</li>
-<li><a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/adventures.mjs">모험
-코드</a>: startAdventure, claimAdventure</li>
-<li><a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/desk-exploration.mjs">탐험
-코드</a>: finishDesk</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/adventures.mjs">모험 코드</a>: startAdventure, claimAdventure</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/desk-exploration.mjs">탐험 코드</a>: finishDesk</li>
 </ul>
 <h2 id="확장-요청의-처리-이력">확장 요청의 처리 이력</h2>
-<p>초기 위키에 남겼던 가구 수·레벨 상한 확대와 반짝이 효과 추가 요청은
-후속 배포에서 구현을 확인했습니다. 새 가구 이름·가격·레벨별 효과는
-<strong>미확인</strong>입니다.</p>
-<p>관련 문서: <a href="../index.html">목차</a>, <a
-href="dust-growth.html">별 수집과 성장</a>, <a
-href="currency-adventure.html">재화와 모험</a>, <a
-href="open-questions.html">확인이 필요한 사항</a></p>
+<p>초기 위키에 남겼던 가구 수·레벨 상한 확대와 반짝이 효과 추가 요청은 후속 배포에서 구현을 확인했습니다. 새 가구 이름·가격·레벨별 효과는 <strong>미확인</strong>입니다.</p>
+<p>관련 문서: <a href="../index.html">목차</a>, <a href="dust-growth.html">별 수집과 성장</a>, <a href="currency-adventure.html">재화와 모험</a>, <a href="open-questions.html">확인이 필요한 사항</a></p>
 </main>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 · 2026-11-29</a></li><li><a href="#2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개 적용 · 나리의 설치물 자동 배치</a></li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">2026-11-26 · 루미의 도안 단서에서 가구 제작</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">2026-11-25 · 랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">2026-11-25 · 랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유 배치</a></li><li><a href="#방-성장--v141">방 성장 · v1.4.1</a></li><li><a href="#가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 · v1.4.1</a></li><li><a href="#확장-요청의-처리-이력">확장 요청의 처리 이력</a></li></ul></aside>
+</div>
+<script src="../wiki.js" defer></script>
 </body></html>

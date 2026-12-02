@@ -9,48 +9,27 @@
 <body>
 <header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
 <a href="../index.html" class="wiki-brand">별이 머무는 곳</a>
-<a href="design-guide.html">디자인 가이드</a>
-<a href="../stories.html">캐릭터 이야기</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html" aria-current="page">별 수집과 성장</a><ul class="side-sections"><li><a href="#2026-11-28--첫-합치기와-생활-수첩-테스트-적용">2026-11-28 · 첫 합치기와 생활 수첩 테스트 적용</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#캐릭터-이야기-개정본">캐릭터 이야기 개정본</a></li><li><a href="#현재-배포본--별-수집과-이야기">현재 배포본 · 별 수집과 이야기</a></li><li><a href="#함께-쓴-이야기와-추가-발견--v11335">함께 쓴 이야기와 추가 발견 · v1.13.35</a></li><li><a href="#초기-v141-규칙">초기 v1.4.1 규칙</a></li><li><a href="#과거-기획과-다른-내용">과거 기획과 다른 내용</a></li><li><a href="#2026-11-26--별-50종의-두-번째-손길-테스트-적용">2026-11-26 · 별 50종의 두 번째 손길 (테스트 적용)</a></li></ul></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="currency-adventure.html">재화와 모험</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="../design-examples/index.html">상태별 시각 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="별-수집과-성장">별 수집과 성장</h1>
-<h2 id="2026-11-28--첫-합치기와-생활-수첩-테스트-적용">2026-11-28 · 첫
-합치기와 생활 수첩 테스트 적용</h2>
-<p>첫 솔라와 Lv.1 솔라 한 마리가 은하계에 있고 아직 첫 이야기가 열리지
-않았으면, 첫 합치기 확인에서 먼저 만난 솔라를 ‘자랄 친구’로 표시한다.
-‘솔라 키우기’로 첫 솔라의 개체 ID·별명·자리와 합치기 정산을 이어가고, 첫
-이야기를 열 수 있다. 첫 솔라가 보관 또는 탐험 중이면 해당 경로를
-안내한다. 식별 가능한 첫 솔라가 없거나 후보가 여럿이면 기존 합치기
-선택을 사용한다.</p>
-<p>생활 수첩은 후일담, 새 설치물 관련 일상, 일반 소식 순으로 미열람 카드
-한 장을 표시한다. 수령할 수 있는 관련 반짝이는 카드 상단에 표시한다.
-같은 일상이 연달아 이어질 때 이전 기록에서 횟수와 마지막 시각을 함께
-표시하며 원본을 보존한다. 소식 열람은 후일담 읽음·보상 수령과
-별개다.</p>
+<h2 id="2026-11-28--첫-합치기와-생활-수첩-테스트-적용">2026-11-28 · 첫 합치기와 생활 수첩 테스트 적용</h2>
+<p>첫 솔라와 Lv.1 솔라 한 마리가 은하계에 있고 아직 첫 이야기가 열리지 않았으면, 첫 합치기 확인에서 먼저 만난 솔라를 ‘자랄 친구’로 표시한다. ‘솔라 키우기’로 첫 솔라의 개체 ID·별명·자리와 합치기 정산을 이어가고, 첫 이야기를 열 수 있다. 첫 솔라가 보관 또는 탐험 중이면 해당 경로를 안내한다. 식별 가능한 첫 솔라가 없거나 후보가 여럿이면 기존 합치기 선택을 사용한다.</p>
+<p>생활 수첩은 후일담, 새 설치물 관련 일상, 일반 소식 순으로 미열람 카드 한 장을 표시한다. 수령할 수 있는 관련 반짝이는 카드 상단에 표시한다. 같은 일상이 연달아 이어질 때 이전 기록에서 횟수와 마지막 시각을 함께 표시하며 원본을 보존한다. 소식 열람은 후일담 읽음·보상 수령과 별개다.</p>
 <ul>
 <li>기준 날짜: 2026-11-24 · v1.13.81</li>
 <li>최종 수정일: 2026-11-29</li>
-<li>출처: <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/earlier-plan/README.md">S1
-기존 기획</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/README.md">S2-R
-버전 설명</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-data.mjs">먼지
-데이터</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-engine.mjs">성장
-코드</a></li>
+<li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/earlier-plan/README.md">S1 기존 기획</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/README.md">S2-R 버전 설명</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-data.mjs">먼지 데이터</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-engine.mjs">성장 코드</a></li>
 <li>상태: 코드 확인. 실제 플레이 검증·최종 기획 승인은 별도입니다.</li>
 </ul>
 <h2 id="한눈에-보기">한눈에 보기</h2>
 <ul>
-<li>같은 종류의 별 두 마리를 합치면 <strong>높은 쪽보다 한 레벨</strong>
-성장합니다. 최대 Lv.6입니다. (v1.13.26~)</li>
-<li>별마다 <strong>다섯 편의 성장 이야기</strong>가 있고, 합쳐서 레벨을
-올리면 열립니다.</li>
-<li>플레이 행동에 따라 <strong>후일담</strong>이 생기고, 별 상세의 ‘함께
-쓴 이야기’에서 이어 읽습니다. (v1.13.33~35)</li>
-<li>2026-11-24 <strong>캐릭터 이야기 개정본</strong>은 v1.13.64부터
-게임에 반영했습니다.</li>
+<li>같은 종류의 별 두 마리를 합치면 <strong>높은 쪽보다 한 레벨</strong> 성장합니다. 최대 Lv.6입니다. (v1.13.26~)</li>
+<li>별마다 <strong>다섯 편의 성장 이야기</strong>가 있고, 합쳐서 레벨을 올리면 열립니다.</li>
+<li>플레이 행동에 따라 <strong>후일담</strong>이 생기고, 별 상세의 ‘함께 쓴 이야기’에서 이어 읽습니다. (v1.13.33~35)</li>
+<li>2026-11-24 <strong>캐릭터 이야기 개정본</strong>은 v1.13.64부터 게임에 반영했습니다.</li>
 </ul>
 <h2 id="캐릭터-이야기-개정본">캐릭터 이야기 개정본</h2>
 <p>2026-11-24 개정본에는 별 50종의 이야기를 담았습니다.</p>
@@ -79,20 +58,14 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-engi
 <ul>
 <li>대사를 일상적인 말로 다듬고, 인물의 행동으로 장면을 보여줍니다.</li>
 <li>친구 후일담은 별마다 한 가지 만남을 예시로 수록했습니다.</li>
-<li>테스트 v1.13.64와 공개 v1.13.65부터 반영했습니다. <a
-href="release-history.html">배포 이력</a></li>
+<li>테스트 v1.13.64와 공개 v1.13.65부터 반영했습니다. <a href="release-history.html">배포 이력</a></li>
 </ul>
 <p><a href="../stories.html">이야기 개정본 HTML</a></p>
-<h2 id="현재-배포본--별-수집과-이야기">현재 배포본 · 별 수집과
-이야기</h2>
+<h2 id="현재-배포본--별-수집과-이야기">현재 배포본 · 별 수집과 이야기</h2>
 <ul>
-<li>은하계에 빈자리가 하나라도 있으면 ‘새 별 만나기’가 빛납니다. 모험
-중인 별의 귀환 자리도 사용 중인 자리에 포함합니다.</li>
-<li>별 카드는 바깥을 탭하면 닫힙니다. 상단에 골드·별 상세·보관·합치기를
-나란히 두고, 아래에는 다음 단서를 표시합니다. 별명 수정은 Lv.5부터
-표시하며, 함께 쓴 이야기는 별 상세에서 엽니다.</li>
-<li>도감 필터는 ‘전체’, ‘발견’, ‘미발견’, ‘성장’이며 숫자 뒤 단위를
-생략합니다. <a href="design-guide.html">디자인 가이드</a></li>
+<li>은하계에 빈자리가 하나라도 있으면 ‘새 별 만나기’가 빛납니다. 모험 중인 별의 귀환 자리도 사용 중인 자리에 포함합니다.</li>
+<li>별 카드는 바깥을 탭하면 닫힙니다. 상단에 골드·별 상세·보관·합치기를 나란히 두고, 아래에는 다음 단서를 표시합니다. 별명 수정은 Lv.5부터 표시하며, 함께 쓴 이야기는 별 상세에서 엽니다.</li>
+<li>도감 필터는 ‘전체’, ‘발견’, ‘미발견’, ‘성장’이며 숫자 뒤 단위를 생략합니다. <a href="design/index.html">디자인 가이드</a></li>
 </ul>
 <h3 id="성장-단계--v11381">성장 단계 · v1.13.81</h3>
 <table>
@@ -131,34 +104,23 @@ href="release-history.html">배포 이력</a></li>
 </tr>
 </tbody>
 </table>
-<p>크기는 Lv.1부터 Lv.5까지 기존 크기의 76%, 83%, 89%, 95%, 100%입니다.
-Lv.6도 100%입니다. 도감 상세에는 다섯 모습이 표시되며, 미발견 별은
-윤곽으로 보여줍니다. <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">S26
-버전 파일</a></p>
-<p>2026-11-30 공개 웹 게임에서는 1단계의 알갱이가 2단계에 여덟 계열로
-갈라지고 3단계부터 종별 윤곽이 드러납니다. <a
-href="design-guide.html#star-growth-shapes">다섯 단계 실루엣
-비교</a></p>
+<p>크기는 Lv.1부터 Lv.5까지 기존 크기의 76%, 83%, 89%, 95%, 100%입니다. Lv.6도 100%입니다. 도감 상세에는 다섯 모습이 표시되며, 미발견 별은 윤곽으로 보여줍니다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">S26 버전 파일</a></p>
+<p>2026-11-30 공개 웹 게임에서는 1단계의 알갱이가 2단계에 여덟 계열로 갈라지고 3단계부터 종별 윤곽이 드러납니다. <a href="design/art-icons.html#star-growth-shapes">다섯 단계 실루엣 비교</a></p>
 <h3 id="첫-만남과-자리-교체--v11363">첫 만남과 자리 교체 · v1.13.63</h3>
 <ul>
 <li>첫날의 솔라와 처음 만나는 별이 성격을 담은 인사를 건넵니다.</li>
 <li>본편은 같은 종류의 별을 합쳐 해금합니다.</li>
-<li>첫 이야기를 준비하는 중 자리가 가득 차면, 잠시 보관할 별을 화면에서
-선택할 수 있습니다.
+<li>첫 이야기를 준비하는 중 자리가 가득 차면, 잠시 보관할 별을 화면에서 선택할 수 있습니다.
 <ul>
 <li>보관함에 같은 종류가 있으면 → 자리 교체 후 합치기</li>
 <li>새 별이 필요하면 → 조합 재료 화면</li>
 </ul></li>
 </ul>
 <p><a href="release-history.html">배포 이력</a></p>
-<h3 id="레벨이-달라도-합치기--v11326">레벨이 달라도 합치기 ·
-v1.13.26</h3>
-<p>같은 종류의 두 별은 레벨이 달라도 합칠 수 있습니다. 결과는 높은
-쪽보다 한 단계 높고, 성장 상한은 Lv.6입니다.</p>
+<h3 id="레벨이-달라도-합치기--v11326">레벨이 달라도 합치기 · v1.13.26</h3>
+<p>같은 종류의 두 별은 레벨이 달라도 합칠 수 있습니다. 결과는 높은 쪽보다 한 단계 높고, 성장 상한은 Lv.6입니다.</p>
 <blockquote>
-<p>예: 같은 종류의 Lv.1과 Lv.3을 합치면 <strong>Lv.4</strong>가
-됩니다.</p>
+<p>예: 같은 종류의 Lv.1과 Lv.3을 합치면 <strong>Lv.4</strong>가 됩니다.</p>
 </blockquote>
 <p><a href="sources.html">자료 S19</a></p>
 <h3 id="버전별-변화">버전별 변화</h3>
@@ -176,8 +138,7 @@ v1.13.26</h3>
 </tr>
 <tr>
 <td>v1.8.9</td>
-<td>50종마다 성장 이야기 다섯 편. 이야기에서 관측 주제와 참고 자료
-확인</td>
+<td>50종마다 성장 이야기 다섯 편. 이야기에서 관측 주제와 참고 자료 확인</td>
 </tr>
 <tr>
 <td>v1.9.2</td>
@@ -185,8 +146,7 @@ v1.13.26</h3>
 </tr>
 <tr>
 <td>v1.9.3</td>
-<td>실루엣 21가지로 다양화, 일부 별에 점·띠·물결 무늬. 미발견 별은
-윤곽만 표시</td>
+<td>실루엣 21가지로 다양화, 일부 별에 점·띠·물결 무늬. 미발견 별은 윤곽만 표시</td>
 </tr>
 <tr>
 <td>v1.13.20</td>
@@ -198,26 +158,13 @@ v1.13.26</h3>
 </tr>
 </tbody>
 </table>
-<p>세부 변경은 <a href="release-history.html">배포 이력</a>, 근거는 <a
-href="sources.html">자료 목록</a>을 참고하세요.</p>
-<h2 id="함께-쓴-이야기와-추가-발견--v11335">함께 쓴 이야기와 추가 발견 ·
-v1.13.35</h2>
+<p>세부 변경은 <a href="release-history.html">배포 이력</a>, 근거는 <a href="sources.html">자료 목록</a>을 참고하세요.</p>
+<h2 id="함께-쓴-이야기와-추가-발견--v11335">함께 쓴 이야기와 추가 발견 · v1.13.35</h2>
 <ul>
-<li><strong>성장 이야기:</strong> 모든 별이 질문 하나를 가지고 이야기가
-이어집니다. 첫 만남 → 작은 바람 → 시도 → 친구와의 발견 → 달라진 일상
-본문에는 별의 행동과 대화를 담습니다. 테스트판 262부터 천문 설명은 본문
-아래 ‘루미의 관측 노트’에서 바로 읽습니다. <a
-href="design-guide.html#story-notes">이야기 노트 표시 기준</a></li>
-<li><strong>한곳에서 읽기:</strong> 별 상세와 선택 카드의 ‘함께 쓴
-이야기’에서 성장 이야기·여행 후일담과 엽서·설치물 추억·친구 기록을
-이전·다음 기록으로 이어 읽습니다.</li>
-<li><strong>개체 구분:</strong> 성장·추억·친구 기록은 선택한 UID를
-기준으로 모읍니다. 같은 종류가 여러 마리면 기록을 볼 별을 선택합니다.
-기존 엽서는 종별 공동 기록이므로, 개체의 여행으로 오인하지 않도록
-표시합니다.</li>
-<li><strong>선택 카드:</strong> 현재 상황과 다음 단서 하나를 제안합니다.
-단서 수행은 본편 해금 조건이 아니며, 기록함을 열기만 해서는 미읽은
-본편을 읽음 처리하지 않습니다.</li>
+<li><strong>성장 이야기:</strong> 모든 별이 질문 하나를 가지고 이야기가 이어집니다. 첫 만남 → 작은 바람 → 시도 → 친구와의 발견 → 달라진 일상 본문에는 별의 행동과 대화를 담습니다. 테스트판 262부터 천문 설명은 본문 아래 ‘루미의 관측 노트’에서 바로 읽습니다. <a href="design/principles.html#story-notes">이야기 노트 표시 기준</a></li>
+<li><strong>한곳에서 읽기:</strong> 별 상세와 선택 카드의 ‘함께 쓴 이야기’에서 성장 이야기·여행 후일담과 엽서·설치물 추억·친구 기록을 이전·다음 기록으로 이어 읽습니다.</li>
+<li><strong>개체 구분:</strong> 성장·추억·친구 기록은 선택한 UID를 기준으로 모읍니다. 같은 종류가 여러 마리면 기록을 볼 별을 선택합니다. 기존 엽서는 종별 공동 기록이므로, 개체의 여행으로 오인하지 않도록 표시합니다.</li>
+<li><strong>선택 카드:</strong> 현재 상황과 다음 단서 하나를 제안합니다. 단서 수행은 본편 해금 조건이 아니며, 기록함을 열기만 해서는 미읽은 본편을 읽음 처리하지 않습니다.</li>
 </ul>
 <h3 id="후일담이-생기는-조건">후일담이 생기는 조건</h3>
 <table>
@@ -236,15 +183,13 @@ href="design-guide.html#story-notes">이야기 노트 표시 기준</a></li>
 </tr>
 <tr>
 <td>지정 항로에서 귀환</td>
-<td>첫 본편을 읽은 뒤 별마다 정한 항로에서 귀환. 반복 엽서인 귀환도
-가능</td>
+<td>첫 본편을 읽은 뒤 별마다 정한 항로에서 귀환. 반복 엽서인 귀환도 가능</td>
 <td>후일담을 읽은 뒤 여행 표식과 대사</td>
 </tr>
 <tr>
 <td>다른 별과 가까이 지내기</td>
 <td>첫 본편을 읽은 뒤 다른 종류의 별과 가까이 배치</td>
-<td>두 별의 서로 다른 방식이 드러나는 대화, 읽은 뒤 해당 친구 곁의
-대사</td>
+<td>두 별의 서로 다른 방식이 드러나는 대화, 읽은 뒤 해당 친구 곁의 대사</td>
 </tr>
 <tr>
 <td>다섯 본편 완독</td>
@@ -255,25 +200,15 @@ href="design-guide.html#story-notes">이야기 노트 표시 기준</a></li>
 </table>
 <h3 id="기록과-보상-원칙">기록과 보상 원칙</h3>
 <ul>
-<li>기존 설치물 Lv.3의 ‘오래 함께한 자리’ 기억도 보존하고 함께
-표시합니다.</li>
+<li>기존 설치물 Lv.3의 ‘오래 함께한 자리’ 기억도 보존하고 함께 표시합니다.</li>
 <li>새 후일담은 재화 보상을 추가하지 않습니다.</li>
 <li>저장·합치기·보관·내보내기 후에도 발견과 읽음 상태를 유지합니다.</li>
 <li>반복 발견·재읽기로 기록이나 재화를 중복 지급하지 않습니다.</li>
 </ul>
-<p><strong>근거:</strong> <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/RELEASE-NOTES.md">v1.13.35
-릴리스 노트</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/package-manifest.json">버전·패키지
-명세</a>, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/verification.json">검증
-결과 전사</a></p>
-<p><strong>검증 범위:</strong> 코드 확인과 Chrome 미리보기 검증입니다.
-iPhone Safari 실기기 검증은 별도입니다. 전체 게임 소스는 사용자에게
-전달하는 ZIP에 있고, 이 공개 위키에는 추가하지 않습니다.</p>
+<p><strong>근거:</strong> <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/RELEASE-NOTES.md">v1.13.35 릴리스 노트</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/package-manifest.json">버전·패키지 명세</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/verification.json">검증 결과 전사</a></p>
+<p><strong>검증 범위:</strong> 코드 확인과 Chrome 미리보기 검증입니다. iPhone Safari 실기기 검증은 별도입니다. 전체 게임 소스는 사용자에게 전달하는 ZIP에 있고, 이 공개 위키에는 추가하지 않습니다.</p>
 <h2 id="초기-v141-규칙">초기 v1.4.1 규칙</h2>
-<p>아래는 초기 v1.4.1 코드에서 확인한 규칙입니다. 이 시기에는 수집하는
-친구를 <strong>먼지</strong>라고 불렀습니다.</p>
+<p>아래는 초기 v1.4.1 코드에서 확인한 규칙입니다. 이 시기에는 수집하는 친구를 <strong>먼지</strong>라고 불렀습니다.</p>
 <h3 id="수집과-탄생">수집과 탄생</h3>
 <table>
 <thead>
@@ -309,25 +244,18 @@ iPhone Safari 실기기 검증은 별도입니다. 전체 게임 소스는 사�
 </tr>
 </tbody>
 </table>
-<p>근거: 성장 코드의 checkMix, mix, finishMix. 발견한 조합과 도감은 <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/collection-book.mjs">수집
-코드</a>에서 관리합니다.</p>
+<p>근거: 성장 코드의 checkMix, mix, finishMix. 발견한 조합과 도감은 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/collection-book.mjs">수집 코드</a>에서 관리합니다.</p>
 <h3 id="합치기와-이야기">합치기와 이야기</h3>
 <ul>
-<li>방에 있는 <strong>같은 종류·같은 레벨</strong> 두 마리를 합칩니다.
-보관·모험 중인 먼지는 제외됩니다.</li>
+<li>방에 있는 <strong>같은 종류·같은 레벨</strong> 두 마리를 합칩니다. 보관·모험 중인 먼지는 제외됩니다.</li>
 <li>두 마리가 한 마리가 되고 레벨이 1 올라갑니다. 최대 Lv.6입니다.</li>
 <li>기준으로 선택한 먼지의 식별자·별명·자리를 유지합니다.</li>
-<li>Lv.2~6에서 이야기가 한 편씩 열립니다. 이미 읽은 이야기는 다시 볼 수
-있습니다.</li>
-<li>합치기 자체에는 골드·반짝이 비용이 없습니다. 배치한 러그에 따른
-반짝이 보상이 있습니다.</li>
+<li>Lv.2~6에서 이야기가 한 편씩 열립니다. 이미 읽은 이야기는 다시 볼 수 있습니다.</li>
+<li>합치기 자체에는 골드·반짝이 비용이 없습니다. 배치한 러그에 따른 반짝이 보상이 있습니다.</li>
 </ul>
-<p>근거: 성장 코드의 mergeCandidates, mergeDust, level, unlockedStories,
-readStory.</p>
+<p>근거: 성장 코드의 mergeCandidates, mergeDust, level, unlockedStories, readStory.</p>
 <h3 id="쓰다듬기">쓰다듬기</h3>
-<p>쓰다듬기는 반짝이를 모으는 행동입니다. v1.4.1의 pet 함수는 경험치를
-올리지 않습니다.</p>
+<p>쓰다듬기는 반짝이를 모으는 행동입니다. v1.4.1의 pet 함수는 경험치를 올리지 않습니다.</p>
 <table>
 <thead>
 <tr>
@@ -351,14 +279,11 @@ readStory.</p>
 </table>
 <h3 id="보관">보관</h3>
 <ul>
-<li>보관과 꺼내기에서 먼지를 새로 생성하지 않고 같은 먼지 데이터를
-유지합니다.</li>
+<li>보관과 꺼내기에서 먼지를 새로 생성하지 않고 같은 먼지 데이터를 유지합니다.</li>
 <li>골드 생산은 보관 중 멈추며, 꺼낼 때 방 수용 한도를 확인합니다.</li>
 <li>공간 계산에는 모험 중인 친구의 자리도 포함합니다.</li>
 </ul>
-<p>근거: 성장 코드의 storeDust, takeOutDust, <a
-href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/rooms.mjs">방
-코드</a>의 homeCount.</p>
+<p>근거: 성장 코드의 storeDust, takeOutDust, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/rooms.mjs">방 코드</a>의 homeCount.</p>
 <h2 id="과거-기획과-다른-내용">과거 기획과 다른 내용</h2>
 <table>
 <thead>
@@ -381,32 +306,16 @@ href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/rooms.mjs
 </tr>
 </tbody>
 </table>
-<p>현재 승인된 기획을 무엇으로 삼을지는 <strong>미확인</strong>입니다.
-코드에서 확인되는 버전별 사실을 보존하며, S1을 수정하거나 승인된 과거
-결정을 임의로 폐기하지 않습니다.</p>
-<p>관련 문서: <a href="../index.html">목차</a>, <a
-href="room-furniture.html">방과 가구</a>, <a
-href="currency-adventure.html">재화와 모험</a>, <a
-href="open-questions.html">확인이 필요한 사항</a></p>
-<h3 id="유로파와-헬리아의-두-번째-손길--확정">유로파와 헬리아의 두 번째
-손길 · 확정</h3>
-<p>은하계에 배치한 유로파와 헬리아는 모든 성장 단계에서 고유 행동을
-보인다. 기존 문지르기 완료 후 손을 떼면 유로파는 손끝 쪽으로 기대고,
-헬리아는 그쪽으로 폴짝 뛴다. 다시 탭하면 유로파는 눈을 감고 더 기대고,
-헬리아는 한 번 더 뛰며 윙크한다. 고유 행동은 반복해서 볼 수 있다. 반짝이
-지급량과 재지급 대기시간은 기존 쓰다듬기 정책을 따른다. 손 떼기와 두
-번째 탭에는 보상이 없다. 레벨 상승과 성장 이야기 해금은 합치기 기준을
-따른다.</p>
-<p>근거는 2026-11-26 프로젝트 담당자의 대상 변경 요청과 <a
-href="https://github.com/crazyjamy/dustgame/commit/8f0dab9cb2c4823ee4df778fbba9884febd81f64">게임
-변경 기록</a>이다.</p>
-<h2 id="2026-11-26--별-50종의-두-번째-손길-테스트-적용">2026-11-26 · 별
-50종의 두 번째 손길 (테스트 적용)</h2>
-<p>은하계에 배치한 별 50종은 Lv.1부터 두 번째 손길을 경험할 수 있다.
-기존 첫인사와 이야기 성격에 따라 기대기·뛰기·구르기·흔들기·빼꼼
-보기·웅크리기 중 한 동작과 별별 응답 문구를 사용한다. 문지르기 보상은
-기존 기준을 따르며 두 번째 탭은 추가 지급 없이 반응만 보여준다.</p>
-<p>근거: 2026-11-26 프로젝트 담당자 요청, 테스트 사이트 소스
-<code>f69e752a</code>.</p>
+<p>현재 승인된 기획을 무엇으로 삼을지는 <strong>미확인</strong>입니다. 코드에서 확인되는 버전별 사실을 보존하며, S1을 수정하거나 승인된 과거 결정을 임의로 폐기하지 않습니다.</p>
+<p>관련 문서: <a href="../index.html">목차</a>, <a href="room-furniture.html">방과 가구</a>, <a href="currency-adventure.html">재화와 모험</a>, <a href="open-questions.html">확인이 필요한 사항</a></p>
+<h3 id="유로파와-헬리아의-두-번째-손길--확정">유로파와 헬리아의 두 번째 손길 · 확정</h3>
+<p>은하계에 배치한 유로파와 헬리아는 모든 성장 단계에서 고유 행동을 보인다. 기존 문지르기 완료 후 손을 떼면 유로파는 손끝 쪽으로 기대고, 헬리아는 그쪽으로 폴짝 뛴다. 다시 탭하면 유로파는 눈을 감고 더 기대고, 헬리아는 한 번 더 뛰며 윙크한다. 고유 행동은 반복해서 볼 수 있다. 반짝이 지급량과 재지급 대기시간은 기존 쓰다듬기 정책을 따른다. 손 떼기와 두 번째 탭에는 보상이 없다. 레벨 상승과 성장 이야기 해금은 합치기 기준을 따른다.</p>
+<p>근거는 2026-11-26 프로젝트 담당자의 대상 변경 요청과 <a href="https://github.com/crazyjamy/dustgame/commit/8f0dab9cb2c4823ee4df778fbba9884febd81f64">게임 변경 기록</a>이다.</p>
+<h2 id="2026-11-26--별-50종의-두-번째-손길-테스트-적용">2026-11-26 · 별 50종의 두 번째 손길 (테스트 적용)</h2>
+<p>은하계에 배치한 별 50종은 Lv.1부터 두 번째 손길을 경험할 수 있다. 기존 첫인사와 이야기 성격에 따라 기대기·뛰기·구르기·흔들기·빼꼼 보기·웅크리기 중 한 동작과 별별 응답 문구를 사용한다. 문지르기 보상은 기존 기준을 따르며 두 번째 탭은 추가 지급 없이 반응만 보여준다.</p>
+<p>근거: 2026-11-26 프로젝트 담당자 요청, 테스트 사이트 소스 <code>f69e752a</code>.</p>
 </main>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#2026-11-28--첫-합치기와-생활-수첩-테스트-적용">2026-11-28 · 첫 합치기와 생활 수첩 테스트 적용</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#캐릭터-이야기-개정본">캐릭터 이야기 개정본</a></li><li><a href="#현재-배포본--별-수집과-이야기">현재 배포본 · 별 수집과 이야기</a></li><li><a href="#함께-쓴-이야기와-추가-발견--v11335">함께 쓴 이야기와 추가 발견 · v1.13.35</a></li><li><a href="#초기-v141-규칙">초기 v1.4.1 규칙</a></li><li><a href="#과거-기획과-다른-내용">과거 기획과 다른 내용</a></li><li><a href="#2026-11-26--별-50종의-두-번째-손길-테스트-적용">2026-11-26 · 별 50종의 두 번째 손길 (테스트 적용)</a></li></ul></aside>
+</div>
+<script src="../wiki.js" defer></script>
 </body></html>

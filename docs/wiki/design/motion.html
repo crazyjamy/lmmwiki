@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ko" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모션과 접근성 · 별이 머무는 곳</title>
+<link rel="stylesheet" href="../../wiki.css">
+</head>
+<body>
+<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
+<a href="../../index.html" class="wiki-brand">별이 머무는 곳</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
+<a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
+</nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../../index.html">전체 목차</a></li><li><a href="../overview.html">게임 개요</a></li><li><a href="../../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="../dust-growth.html">별 수집과 성장</a></li><li><a href="../../stories.html">캐릭터 이야기</a></li><li><a href="../monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="../room-furniture.html">방과 가구</a></li><li><a href="../currency-adventure.html">재화와 모험</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="index.html">디자인 가이드 개요</a></li><li><a href="tokens.html">기초 토큰</a></li><li><a href="color.html">색상과 명도</a></li><li><a href="type-spacing.html">글자와 여백</a></li><li><a href="motion.html" aria-current="page">모션과 접근성</a><ul class="side-sections"><li><a href="#모션과-접근성-1">모션과 접근성</a></li></ul></li><li><a href="art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="principles.html">화면 원칙과 문구</a></li><li><a href="components.html">컴포넌트와 패턴</a></li><li><a href="screens.html">화면별 기준</a></li><li><a href="changelog.html">디자인 변경 기록</a></li><li><a href="../../design-examples/index.html">상태별 시각 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="../save-release.html">저장과 배포</a></li><li><a href="../release-history.html">배포 이력</a></li><li><a href="../open-questions.html">확인이 필요한 사항</a></li><li><a href="../log.html">변경 기록</a></li><li><a href="../sources.html">자료 목록과 출처</a></li><li><a href="../../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<main><h1 id="모션과-접근성">모션과 접근성</h1>
+<p>모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기.</p>
+<ul>
+<li>기준 날짜: 항목별 표기</li>
+<li>최종 수정일: 2026-12-02</li>
+<li>출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>에서 내용을 바꾸지 않고 주제별로 옮겼습니다.</li>
+</ul>
+<h2 id="모션과-접근성-1">모션과 접근성</h2>
+<p><a id="motion-tokens"></a></p>
+<h3 id="모션-토큰-선택-기준">모션 토큰 선택 기준</h3>
+<p>버튼을 눌렀을 때는 즉시 반응하고, 화면에 들어오는 요소는 도착 지점에서 부드럽게 멈춘다. <strong>시간</strong>은 동작이 얼마나 오래 보이는지, <strong>이징</strong>은 그 시간 동안 속도가 어떻게 바뀌는지를 정한다. 게임의 공통 선언 파일은 <code>motion-tokens.css</code>다. 기존 동작은 아래 역할 토큰을 재사용하고, 새 동작은 Material 3 기본 단계에서 시간과 곡선을 고른다. <a href="https://github.com/crazyjamy/dustgame/blob/79f2187726a9535e7e342be21d86196a562ffa04/web/motion-tokens.css">공개 게임 토큰 CSS</a> · <a href="https://m3.material.io/styles/motion/easing-and-duration/tokens-specs">Material 3 모션 명세</a></p>
+<p><a id="interaction-motion"></a></p>
+<h4 id="컴포넌트와-행동별-모션--2026-12-02-테스트판">컴포넌트와 행동별 모션 · 2026-12-02 테스트판</h4>
+<p>컴포넌트와 상태 변화를 먼저 고른다. 아래 이름에는 공통 접두어 <code>--motion-</code>가 붙는다. 예를 들어 <code>button-press</code>는 CSS에서 <code>var(--motion-button-press)</code>로 참조한다. 시간과 이징을 함께 쓰는 UI 동작은 두 값을 하나의 토큰으로 묶고, 읽기·연속 동작·JavaScript 타이머는 기존 전용 시간 토큰을 공유한다. 분류 참고 자료는 <a href="https://atlassian.design/foundations/motion/applying-motion">Atlassian Applying motion</a>이다.</p>
+<table>
+<thead>
+<tr>
+<th>컴포넌트</th>
+<th>사용자 행동 또는 상태</th>
+<th>토큰 이름</th>
+<th>표현</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>공통 버튼·아이콘 버튼</td>
+<td>마우스 올림 / 누름 / 뗌</td>
+<td><code>button-hover</code> / <code>button-press</code> / <code>button-release</code>, <code>button-state</code></td>
+<td>100 / 80 / 160ms. 표면 색 상태는 180ms. 키보드 포커스 표시는 즉시 적용</td>
+</tr>
+<tr>
+<td>버튼 반사·조작 아이콘</td>
+<td>반사광과 아이콘 제스처</td>
+<td><code>command-reflection</code>, <code>icon-gesture</code>, <code>icon-stagger</code>, <code>settings-icon</code></td>
+<td>재사용되는 버튼과 아이콘의 개별 동작</td>
+</tr>
+<tr>
+<td>별 초상·은하계 별</td>
+<td>마우스 올림 / 누름 / 선택</td>
+<td><code>star-hover</code> / <code>star-press</code> / <code>star-select</code>, <code>star-label</code></td>
+<td>초상만 확대·축소. 선택 후 이름과 후광 표시</td>
+</tr>
+<tr>
+<td>별 돌보기</td>
+<td>쓰다듬기 / 손 떼기 / 두 번째 손길</td>
+<td><code>rub-squish</code>, <code>pet-hint</code>, <code>pet-peek</code>, <code>pet-curl</code>, <code>pet-hop</code>, <code>europa-lean</code>, <code>pet-roll</code>, <code>pet-rock-reply</code> 등</td>
+<td>별 성격과 반응 단계에 따라 기존 동작 선택</td>
+</tr>
+<tr>
+<td>배치·합치기·파견</td>
+<td>길게 누름 / 집어 들기 / 대상에 올리기 / 합치기</td>
+<td><code>hold-intent</code>, <code>drag-pickup</code>, <code>drop-target</code>, <code>merge-feedback</code>, <code>merge-arrive</code></td>
+<td>포인터로 위치를 바꾸는 동안에는 좌표를 즉시 갱신</td>
+</tr>
+<tr>
+<td>하단 메뉴</td>
+<td>누름 / 다른 메뉴 선택</td>
+<td><code>nav-icon-press</code>, <code>nav-selection</code>, <code>nav-drop-in</code></td>
+<td>아이콘 눌림과 선택 표시 이동</td>
+</tr>
+<tr>
+<td>도감·상점·보관함·나리·탐험 수첩</td>
+<td>다른 탭 선택</td>
+<td><code>tab-select</code></td>
+<td>150ms. 이전·다음 방향에 따라 밑줄 표시. 엽서 종류 선택기는 면의 밝기로 표현</td>
+</tr>
+<tr>
+<td>도감·상점 필터</td>
+<td>다른 조건 선택</td>
+<td><code>filter-select</code></td>
+<td>선택한 필터에 150ms 피드백</td>
+</tr>
+<tr>
+<td>설정 스위치</td>
+<td>켜기 / 끄기</td>
+<td><code>switch-toggle</code></td>
+<td>150ms. 손잡이 위치와 트랙 색 전환</td>
+</tr>
+<tr>
+<td>선택 필드</td>
+<td>선택 목록 열기 / 닫기</td>
+<td><code>field-open</code> / <code>field-close</code></td>
+<td>150 / 100ms. 브라우저가 제공하는 선택 창은 해당 플랫폼의 동작 사용</td>
+</tr>
+<tr>
+<td>접이식 항목</td>
+<td>펼치기 / 접기</td>
+<td><code>disclosure-toggle</code> / <code>disclosure-close</code></td>
+<td>150 / 100ms. 콘텐츠 종료 전환은 지원 브라우저에 적용</td>
+</tr>
+<tr>
+<td>설정·수첩·이야기 모달</td>
+<td>열기 / 닫기</td>
+<td><code>modal-enter</code> / <code>modal-exit</code></td>
+<td>250 / 100ms. 같은 모달 내부의 내용 교체 시 진입 효과 생략</td>
+</tr>
+<tr>
+<td>모달 뒤 배경</td>
+<td>나타남 / 사라짐</td>
+<td><code>blanket-enter</code> / <code>blanket-exit</code></td>
+<td>200 / 100ms. 닫기 후 원래 조작으로 포커스 복귀</td>
+</tr>
+<tr>
+<td>은하계 별·설치물 요약 팝업</td>
+<td>선택 / 해제</td>
+<td><code>popup-enter</code> / <code>popup-exit</code></td>
+<td>150 / 100ms. 다른 항목으로 바로 이동하면 새 선택 우선</td>
+</tr>
+<tr>
+<td>툴팁</td>
+<td>안내 표시 / 숨김</td>
+<td><code>tooltip-enter</code> / <code>tooltip-exit</code></td>
+<td>100 / 50ms. 표시·숨김 전환을 지원하는 브라우저에서 적용</td>
+</tr>
+<tr>
+<td>토스트·완료 체크</td>
+<td>표시 / 닫기 / 완료</td>
+<td><code>toast-enter</code> / <code>toast-exit</code> / <code>check-complete</code></td>
+<td>180 / 100 / 550ms. 알림 읽기 시간은 별도로 관리</td>
+</tr>
+<tr>
+<td>골드·반짝이</td>
+<td>획득 / 지갑 도착</td>
+<td><code>currency-gain-fade</code>, <code>currency-flight</code></td>
+<td>수량 1.35초, 이동 660ms</td>
+</tr>
+<tr>
+<td>엽서·관측 노트</td>
+<td>엽서 열기 / 기울이기 / 반사광 터치·해제</td>
+<td><code>postcard-reveal</code>, <code>postcard-tilt</code>, <code>postcard-highlight</code>, <code>note-touch</code>, <code>note-release</code>, <code>note-radius</code></td>
+<td>노트는 터치 위치에 반사광을 표시</td>
+</tr>
+<tr>
+<td>이야기·성장·탐험</td>
+<td>처음 읽기 / 진행 / 도착</td>
+<td><code>story-shimmer</code>, <code>growth-progress</code>, <code>trip-progress</code>, <code>trip-arrival</code>, <code>trip-homecoming</code></td>
+<td>문장·진행 표시·귀환에 맞는 기존 속도 사용</td>
+</tr>
+<tr>
+<td>별 돌보기</td>
+<td>손을 뗀 후 두 번째 터치 초대 / 답례 / 은하계에서 기뻐하는 표정</td>
+<td><code>pet-invite-window</code> / <code>pet-reply-display</code> / <code>star-happy-display</code></td>
+<td>초대를 2.6초간 표시하고, 응답 후 표정은 850ms, 은하계 기쁨 표시는 1.8초 유지</td>
+</tr>
+<tr>
+<td>엽서·안내</td>
+<td>엽서에서 손 떼기 / 툴팁에 포인터 진입·이탈 / 토스트 읽기</td>
+<td><code>postcard-touch-linger</code>, <code>tooltip-hover-wait</code> / <code>tooltip-leave-grace</code>, <code>toast-read-time</code></td>
+<td>각각 180ms, 350 / 150ms, 2.5초. 토스트 위에 포인터나 키보드 포커스가 있으면 읽기 시간 일시 정지</td>
+</tr>
+<tr>
+<td>배치 모드·별 숨기기·별자리 달력·나리 부탁</td>
+<td>선택·해제 / 날짜 교체 / 목록 펼치기·접기</td>
+<td><code>choice-change</code></td>
+<td>상태가 바뀐 조작에 150ms. 화면을 다시 그린 경우 새로 표시한 버튼에 적용</td>
+</tr>
+<tr>
+<td>링크·기록 불러오기·설치물</td>
+<td>누름 / 뗌</td>
+<td><code>button-press</code> / <code>button-release</code></td>
+<td>공통 눌림을 재사용. 설치물은 돌보기 모드에서 눌림을 표시</td>
+</tr>
+<tr>
+<td>직접 탐사</td>
+<td>걷기 / 목적지 표시 / 화물 상자 밀기 / 재료 수집</td>
+<td><code>desk-walk-cycle</code>, <code>desk-target-pulse</code>, <code>desk-push-pose</code>, <code>desk-crate-settle</code>, <code>desk-collect-burst</code>, <code>desk-walk-trail</code></td>
+<td>지도 캔버스에서 토큰을 읽어 발걸음·파동·상자·입자를 그린다. 움직임 줄이기에서는 위치와 발견 상태를 즉시 읽을 수 있다</td>
+</tr>
+<tr>
+<td>당겨서 새로고침·위치 안내</td>
+<td>당기기 안내 표시 / 재료 조합 또는 별 위치로 스크롤</td>
+<td><code>refresh-hint</code> / <code>scroll-to-target</code></td>
+<td>안내를 처음 표시할 때만 100ms. 움직임 줄이기 또는 장식 효과 끄기에서 스크롤은 즉시 이동</td>
+</tr>
+<tr>
+<td>직접 입력</td>
+<td>음량 조절 / 별명·날짜 입력 / 끌기</td>
+<td><code>input-direct</code></td>
+<td>0ms. 값과 좌표는 입력 이벤트에서 바로 갱신</td>
+</tr>
+</tbody>
+</table>
+<p>동작 줄이기에서는 선택·내용·포커스를 즉시 반영한다. 비활성 조작에 눌림을 적용하지 않는다. 탐험 소요 시간, 보상 지급, 저장과 같은 게임 진행 조건은 시각 효과의 종료를 기다리지 않는다.</p>
+<h4 id="2026-12-02-테스트판-적용-범위">2026-12-02 테스트판 적용 범위</h4>
+<p>쓰다듬기 반응, 캐릭터의 반복 동작, 골드 획득, 은하 배경, 완료 체크의 시간과 이징은 <code>motion-tokens.css</code>에서 관리한다. 골드와 반짝이가 지갑으로 날아가는 시간과 하단 메뉴 물방울의 표시 시간도 JavaScript에서 같은 CSS 토큰을 읽는다. 한 동작이 두 단계로 이어지면 앞 단계의 시간 토큰을 다음 단계의 지연에도 사용한다. 탐험 소요 시간과 보상 조건은 게임 진행 규칙을 따른다.</p>
+<h4 id="새-전환의-시간과-곡선">새 전환의 시간과 곡선</h4>
+<p>시간 이름은 <code>--motion-duration-</code> 뒤에 단계와 번호를 붙인다. 예를 들어 <code>--motion-duration-medium2</code>는 300ms다. 아래 사용 예는 게임의 새 컴포넌트를 위한 선택 기준이다.</p>
+<table>
+<thead>
+<tr>
+<th>단계</th>
+<th style="text-align: right;">1</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">3</th>
+<th style="text-align: right;">4</th>
+<th>고르는 때</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>short</code></td>
+<td style="text-align: right;">50ms</td>
+<td style="text-align: right;">100ms</td>
+<td style="text-align: right;">150ms</td>
+<td style="text-align: right;">200ms</td>
+<td>작은 아이콘이나 컨트롤의 상태 변화</td>
+</tr>
+<tr>
+<td><code>medium</code></td>
+<td style="text-align: right;">250ms</td>
+<td style="text-align: right;">300ms</td>
+<td style="text-align: right;">350ms</td>
+<td style="text-align: right;">400ms</td>
+<td>선택 표시 이동, 패널 진입</td>
+</tr>
+<tr>
+<td><code>long</code></td>
+<td style="text-align: right;">450ms</td>
+<td style="text-align: right;">500ms</td>
+<td style="text-align: right;">550ms</td>
+<td style="text-align: right;">600ms</td>
+<td>완료 체크처럼 한 번 읽을 수 있어야 하는 동작</td>
+</tr>
+<tr>
+<td><code>extra-long</code></td>
+<td style="text-align: right;">700ms</td>
+<td style="text-align: right;">800ms</td>
+<td style="text-align: right;">900ms</td>
+<td style="text-align: right;">1000ms</td>
+<td>장면에서 시선을 옮기는 큰 이동</td>
+</tr>
+</tbody>
+</table>
+<p>곡선 이름 앞에는 <code>--motion-easing-</code>을 붙인다. 예를 들어 새 패널이 들어올 때의 출발점은 <code>medium1</code>(250ms)과 <code>emphasized-decelerate</code>, 닫힐 때는 <code>short3</code>(150ms)과 <code>emphasized-accelerate</code>다.</p>
+<table>
+<thead>
+<tr>
+<th>움직임</th>
+<th>곡선</th>
+<th>CSS 값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>화면 안에서 위치나 크기 변경</td>
+<td><code>standard</code></td>
+<td><code>cubic-bezier(.2, 0, 0, 1)</code></td>
+</tr>
+<tr>
+<td>짧은 등장 / 퇴장</td>
+<td><code>standard-decelerate</code> / <code>standard-accelerate</code></td>
+<td><code>cubic-bezier(0, 0, 0, 1)</code> / <code>cubic-bezier(.3, 0, 1, 1)</code></td>
+</tr>
+<tr>
+<td>큰 이동이나 크기 변화</td>
+<td><code>emphasized</code></td>
+<td>Material Web의 단일 곡선 근사값으로 <code>standard</code>와 같은 값 사용</td>
+</tr>
+<tr>
+<td>강조된 등장 / 퇴장</td>
+<td><code>emphasized-decelerate</code> / <code>emphasized-accelerate</code></td>
+<td><code>cubic-bezier(.05, .7, .1, 1)</code> / <code>cubic-bezier(.3, 0, .8, .15)</code></td>
+</tr>
+<tr>
+<td>일정한 속도로 빛이 지나감</td>
+<td><code>linear</code></td>
+<td><code>linear</code></td>
+</tr>
+</tbody>
+</table>
+<h4 id="게임에서-이미-쓰는-동작">게임에서 이미 쓰는 동작</h4>
+<table>
+<thead>
+<tr>
+<th>상황</th>
+<th>시간 토큰</th>
+<th>곡선과 사용법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>버튼을 누르고 놓기</td>
+<td><code>--motion-press</code> 80ms / <code>--motion-settle</code> 160ms</td>
+<td>크기는 <code>--motion-easing-settle</code>(ease-out)로 복귀</td>
+</tr>
+<tr>
+<td>표면 색과 토스트</td>
+<td><code>--motion-state</code> 180ms</td>
+<td><code>--motion-easing-state</code>(ease)로 색 또는 불투명도 전환</td>
+</tr>
+<tr>
+<td>하단 메뉴 선택 표시</td>
+<td><code>--motion-nav-selection</code> 340ms</td>
+<td><code>--motion-easing-nav-selection</code>으로 선택한 메뉴까지 이동</td>
+</tr>
+<tr>
+<td>조작 아이콘</td>
+<td><code>--motion-icon-gesture</code> 420ms</td>
+<td><code>--motion-easing-gesture</code>(ease-in-out)로 한 번 재생. 도감 타일은 <code>--motion-icon-stagger</code> 40ms씩 두 번까지 늦게 시작하고, 마지막 타일 뒤 <code>--motion-icon-rest</code> 70ms 후 다시 재생 가능</td>
+</tr>
+<tr>
+<td>주요 버튼의 반사</td>
+<td><code>--motion-command-reflection</code> 480ms</td>
+<td><code>--motion-easing-settle</code>로 한 번 통과</td>
+</tr>
+<tr>
+<td>모험·별자리 엽서의 광택</td>
+<td><code>--motion-postcard-reveal</code> 1250ms</td>
+<td>열 때 <code>--motion-easing-gesture</code>로 한 번. 마우스 이동이나 터치에는 기울임 <code>--motion-settle</code>, 광택 농도 <code>--motion-state</code>를 쓰고 둘 다 <code>--motion-easing-settle</code>로 복귀</td>
+</tr>
+<tr>
+<td>처음 읽는 이야기의 빛</td>
+<td><code>--motion-story-shimmer</code> 표시 줄당 2000ms</td>
+<td><code>--motion-easing-linear</code>로 문장을 차례로 비춤</td>
+</tr>
+</tbody>
+</table>
+<p><strong>적용과 변경.</strong> 화면 CSS는 <code>transition: transform var(--motion-settle) var(--motion-easing-settle)</code>처럼 값을 참조한다. 같은 동작이 여러 화면에 생기면 공통 역할 이름을 재사용한다. 시간을 바꿀 때는 선언 파일을 먼저 고치고, 이 표와 해당 컴포넌트의 설명을 함께 갱신한다. 탐험 소요 시간, 알림을 읽는 시간, 별의 배경 궤도는 각 기능의 기준을 따른다.</p>
+<p><strong>입력과 동작 줄이기.</strong> 마우스·터치·키보드는 같은 동작 토큰을 사용한다. 첫 탭에 행동을 처리하고, 손을 떼거나 스크롤로 터치가 취소되면 엽서를 원위치로 돌린다. 시스템 또는 게임에서 동작을 줄이면 아이콘은 정지하고 엽서는 고정된 광택을 보여준다. 게임에서 화면 효과까지 끄면 엽서 하단의 별 고유색 줄만 남는다. 설정을 바꾼 상태에서도 포커스, 선택 표시와 본문을 확인할 수 있어야 한다.</p>
+<p>2026-12-01 공개 웹 게임 빌드 <strong>1.13.81-79f21877</strong>에 적용했다. <a href="../sources.html#motion-tokens">실게임 검증 기록</a> · <a href="https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss">Material Web 토큰 원본</a></p>
+<h3 id="개별-연출과-접근성">개별 연출과 접근성</h3>
+<table>
+<thead>
+<tr>
+<th>모션</th>
+<th>시간과 상태</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>버튼 반사</td>
+<td><code>--motion-command-reflection</code> 480ms, 사용 가능한 주요 버튼과 이야기의 다음 버튼에 호버·포커스로 한 번 재생. 터치에서는 누르는 중 표면이 바뀝니다.</td>
+</tr>
+<tr>
+<td>이야기·다음 단서 쉬머</td>
+<td><code>--motion-story-shimmer</code> 2000ms × 표시 줄 수. 문장을 차례로 재생하고 글자는 제자리에 둡니다. 처음 읽는 이야기와 단서에 적용하며, 같은 내용의 재생 이력은 뷰에서 관리합니다. 이전 기록에서는 이 효과를 ‘스켈레톤 애니메이션’으로 표기했습니다.</td>
+</tr>
+<tr>
+<td>골드·반짝이 수령</td>
+<td>수령 가능 골드 아이콘은 3초 주기로 첫 22% 동안 1회전. 획득 숫자는 1.35초 동안 표시·페이드하며 아이콘은 조작한 지점에서 해당 재화 잔액으로 이동합니다.</td>
+</tr>
+<tr>
+<td>별과 배경</td>
+<td>은하계 배경 두 레이어는 120초와 84초로 이동. 탐험 중 별의 궤도는 해당 탐험 시간과 진행 시간에 맞춰 재생. 방 안 별의 이동과 포즈는 기본 CSS의 <code>dust-drift</code> 및 <code>.dust-lift</code>를 사용합니다.</td>
+</tr>
+</tbody>
+</table>
+<p>시스템 동작 줄이기, 게임의 움직임 감소·간소화 효과 설정에서는 쉬머, 반사, 재화 이동을 줄이거나 정지 상태로 표시합니다. 강제 색상에서는 쉬머를 끕니다. 시스템 투명도 줄이기에서는 팝업과 토스트를 불투명하게 표시하고 버튼의 이동 반사를 생략합니다.</p>
+<p>근거 · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/story-effects.mjs#L7-L85">문장 순서와 줄 수</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L923-L954">쉬머 스타일</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L586-L645">재화 효과</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L337-L345">골드 회전</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L1384-L1415">별 배경</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2582-L2591">탐험 궤도</a></p>
+<p><a href="index.html">디자인 가이드</a> › 모션과 접근성</p>
+</main>
+
+</div>
+<script src="../../wiki.js" defer></script>
+</body></html>

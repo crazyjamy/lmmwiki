@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>디자인 가이드 · 별이 머무는 곳</title>
+<link rel="stylesheet" href="../../wiki.css">
+</head>
+<body>
+<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
+<a href="../../index.html" class="wiki-brand">별이 머무는 곳</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
+<a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
+</nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../../index.html">전체 목차</a></li><li><a href="../overview.html">게임 개요</a></li><li><a href="../../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="../dust-growth.html">별 수집과 성장</a></li><li><a href="../../stories.html">캐릭터 이야기</a></li><li><a href="../monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="../room-furniture.html">방과 가구</a></li><li><a href="../currency-adventure.html">재화와 모험</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="index.html" aria-current="page">디자인 가이드 개요</a><ul class="side-sections"><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#기초">기초</a></li><li><a href="#적용">적용</a></li><li><a href="#기록">기록</a></li><li><a href="#새-자료를-반영할-때">새 자료를 반영할 때</a></li></ul></li><li><a href="tokens.html">기초 토큰</a></li><li><a href="color.html">색상과 명도</a></li><li><a href="type-spacing.html">글자와 여백</a></li><li><a href="motion.html">모션과 접근성</a></li><li><a href="art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="principles.html">화면 원칙과 문구</a></li><li><a href="components.html">컴포넌트와 패턴</a></li><li><a href="screens.html">화면별 기준</a></li><li><a href="changelog.html">디자인 변경 기록</a></li><li><a href="../../design-examples/index.html">상태별 시각 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="../save-release.html">저장과 배포</a></li><li><a href="../release-history.html">배포 이력</a></li><li><a href="../open-questions.html">확인이 필요한 사항</a></li><li><a href="../log.html">변경 기록</a></li><li><a href="../sources.html">자료 목록과 출처</a></li><li><a href="../../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<main><h1 id="디자인-가이드">디자인 가이드</h1>
+<p>「별이 머무는 곳」 게임 화면의 색상·글자·여백·모션 기준과 컴포넌트, 화면별 적용 기록을 주제별로 나눠 정리합니다.</p>
+<ul>
+<li>기준 날짜: 항목별 표기</li>
+<li>최종 수정일: 2026-12-02</li>
+<li>출처: 하위 문서의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>를 내용 변경 없이 주제별 문서로 나눴습니다.</li>
+</ul>
+<h2 id="한눈에-보기">한눈에 보기</h2>
+<p>아래 값은 하위 문서에 기록된 기준을 모은 것입니다. 바꿀 때는 해당 문서를 먼저 고칩니다.</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>기준</th>
+<th>문서</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>글꼴</td>
+<td>DM Sans → Noto Sans KR → sans-serif</td>
+<td><a href="tokens.html">기초 토큰</a></td>
+</tr>
+<tr>
+<td>읽는 본문</td>
+<td>16px · <code>--type-reading</code></td>
+<td><a href="type-spacing.html#hierarchy">글자와 여백</a></td>
+</tr>
+<tr>
+<td>간격 단계</td>
+<td>4 · 8 · 12 · 16 · 24px</td>
+<td><a href="type-spacing.html#contrast-spacing">글자와 여백</a></td>
+</tr>
+<tr>
+<td>최소 터치 높이</td>
+<td>44px · <code>--size-reading-target</code></td>
+<td><a href="tokens.html">기초 토큰</a></td>
+</tr>
+<tr>
+<td>본문 대비</td>
+<td>배경과 4.5:1 이상</td>
+<td><a href="type-spacing.html#contrast-spacing">글자와 여백</a></td>
+</tr>
+<tr>
+<td>주요 행동</td>
+<td>파랑 <code>#265AA3</code></td>
+<td><a href="color.html#action-and-reward-colors">색상과 명도</a></td>
+</tr>
+<tr>
+<td>지금 받기·새 소식</td>
+<td>노랑 <code>#F1D397</code></td>
+<td><a href="color.html#action-and-reward-colors">색상과 명도</a></td>
+</tr>
+<tr>
+<td>지속 혜택</td>
+<td>연보라 <code>#D6C4FF</code></td>
+<td><a href="color.html#shop-benefits">색상과 명도</a></td>
+</tr>
+<tr>
+<td>모서리</td>
+<td>버튼 12 · 카드·목록 그룹 16 · 팝업 24px</td>
+<td><a href="tokens.html#radius-roles">기초 토큰</a></td>
+</tr>
+<tr>
+<td>모션</td>
+<td><code>motion-tokens.css</code>의 역할 토큰</td>
+<td><a href="motion.html#motion-tokens">모션과 접근성</a></td>
+</tr>
+<tr>
+<td>행동별 모션</td>
+<td>컴포넌트와 사용자 행동마다 <code>--motion-*</code> 토큰 연결 (테스트판)</td>
+<td><a href="motion.html#interaction-motion">모션과 접근성</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="기초">기초</h2>
+<ul>
+<li><a href="tokens.html">기초 토큰</a> · 색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준</li>
+<li><a href="color.html">색상과 명도</a> · 파랑·노랑·연보라의 역할, 카드별 명도, 목록 그룹의 면 밝기</li>
+<li><a href="type-spacing.html">글자와 여백</a> · 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백</li>
+<li><a href="motion.html">모션과 접근성</a> · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기</li>
+<li><a href="art-icons.html">원화와 아이콘</a> · 별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스</li>
+</ul>
+<h2 id="적용">적용</h2>
+<ul>
+<li><a href="principles.html">화면 원칙과 문구</a> · 화면 점검 결과, 버튼 문구, 이야기 노트 순서, 도움 문구, 복사 방지</li>
+<li><a href="components.html">컴포넌트와 패턴</a> · 버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름</li>
+<li><a href="screens.html">화면별 기준</a> · 도감·나리·루미·별 상세 등 화면 단위의 표시 기준</li>
+<li><a href="../../design-examples/index.html">상태별 시각 예시</a> · 버튼·탭·도안·진행률·팝업·토스트의 상태 비교</li>
+</ul>
+<h2 id="기록">기록</h2>
+<ul>
+<li><a href="changelog.html">디자인 변경 기록</a> · 2026-11-25 이후 화면별 디자인 변경과 테스트 적용 기록</li>
+<li><a href="../log.html">전체 변경 기록</a> · 위키 전체의 자료 추가와 변경</li>
+</ul>
+<h2 id="새-자료를-반영할-때">새 자료를 반영할 때</h2>
+<p>같은 주제의 문서에서 기준을 고치고, 날짜와 근거를 함께 적습니다. 어느 문서에도 맞지 않는 화면 변경은 <a href="changelog.html">디자인 변경 기록</a>에 남깁니다. 문서를 추가하거나 옮기면 이 목록과 <a href="../../index.html">전체 목차</a>를 함께 갱신합니다.</p>
+</main>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#기초">기초</a></li><li><a href="#적용">적용</a></li><li><a href="#기록">기록</a></li><li><a href="#새-자료를-반영할-때">새 자료를 반영할 때</a></li></ul></aside>
+</div>
+<script src="../../wiki.js" defer></script>
+</body></html>

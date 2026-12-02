@@ -1,3 +1,9 @@
+---
+분류: 운영과 기록
+순서: 1
+메뉴: 저장과 배포
+---
+
 # 저장과 배포
 
 ## 2026-12-01 · 엽서 개편 공개 배포
@@ -8,7 +14,7 @@
 
 ## 2026-12-01 · iOS 앱에 1.13.81-5bcf25d8 반영 (시뮬레이터)
 
-프로젝트 담당자의 요청으로 [공개 웹 빌드](#share-preview) **1.13.81-5bcf25d8**을 iOS 앱에 넣었다. `npm run ios:sync`로 `web/`을 `ios/App/App/public/`에 복사했고, 복사된 `VERSION.json`의 빌드가 같은 것을 확인했다. 복사본과 빌드 결과는 Git에서 제외되는 폴더라 게임 저장소 커밋은 없다. 이전 iOS 반영(1.13.81-40e8e832) 이후의 공개 변경이 함께 들어갔다. [복사 방지](design-guide.md#copy-guard)도 이번에 처음 iOS 앱에 들어갔다.
+프로젝트 담당자의 요청으로 [공개 웹 빌드](#share-preview) **1.13.81-5bcf25d8**을 iOS 앱에 넣었다. `npm run ios:sync`로 `web/`을 `ios/App/App/public/`에 복사했고, 복사된 `VERSION.json`의 빌드가 같은 것을 확인했다. 복사본과 빌드 결과는 Git에서 제외되는 폴더라 게임 저장소 커밋은 없다. 이전 iOS 반영(1.13.81-40e8e832) 이후의 공개 변경이 함께 들어갔다. [복사 방지](design/principles.md#copy-guard)도 이번에 처음 iOS 앱에 들어갔다.
 
 | 확인 | 결과 |
 | --- | --- |
@@ -45,10 +51,10 @@
 
 | 빌드 | 소스 커밋 | 변경 | 위키 기록 |
 | --- | --- | --- | --- |
-| 1.13.81-f72b4696 | `f72b469` | 게임 안 글자·이미지 복사 방지 | [디자인 가이드](design-guide.md#copy-guard) |
-| 1.13.81-dc7cafe3 | `dc7cafe` | 별자리 달력 날짜 조작과 미발견 별 단서 간격 | [디자인 가이드](design-guide.md#mobile-popup-spacing) |
-| 1.13.81-1b9647fa | `1b9647f` | 전체 기록 Menu V4와 별 생성 Infinity | [디자인 가이드](design-guide.md#reader-birth-icons) |
-| 1.13.81-549dfa07 | `549dfa0` | 루미의 탐험 수첩과 나리의 임무·보상 화면 | [탐험 정책](currency-adventure.md#lumi-notebook) · [탭 기준](design-guide.md#nari-lumi-tabs) |
+| 1.13.81-f72b4696 | `f72b469` | 게임 안 글자·이미지 복사 방지 | [디자인 가이드](design/principles.md#copy-guard) |
+| 1.13.81-dc7cafe3 | `dc7cafe` | 별자리 달력 날짜 조작과 미발견 별 단서 간격 | [디자인 가이드](design/changelog.md#mobile-popup-spacing) |
+| 1.13.81-1b9647fa | `1b9647f` | 전체 기록 Menu V4와 별 생성 Infinity | [디자인 가이드](design/changelog.md#reader-birth-icons) |
+| 1.13.81-549dfa07 | `549dfa0` | 루미의 탐험 수첩과 나리의 임무·보상 화면 | [탐험 정책](currency-adventure.md#lumi-notebook) · [탭 기준](design/screens.md#nari-lumi-tabs) |
 
 <a id="postcard-release"></a>
 
@@ -62,13 +68,13 @@
 | 공개 웹 · Chrome 320px | 이전 제목이 같던 솔라와 시리온 엽서를 임시 저장 기록으로 열었다. 모은 별 목록, 엽서 상세, 별의 기록, 생활 수첩에서 새 제목을 한국어·영어로 확인했다. |
 | 로컬 웹 · Chrome 320·390·1080px | 필터와 포커스 복귀, 소개 펼치기, 새 엽서에서 귀환 결과로 이동하기, 수첩에서 제작한 가구의 보관함 반영을 확인했다. |
 
-[모험 엽서 제목 150장](currency-adventure.md#postcard-titles) · [공통 컴포넌트](design-guide.md#journal-components) · [공개 파일 사본](sources.md#postcard-titles)
+[모험 엽서 제목 150장](currency-adventure.md#postcard-titles) · [공통 컴포넌트](design/components.md#journal-components) · [공개 파일 사본](sources.md#postcard-titles)
 
 <a id="public-game-design"></a>
 
 ## 2026-11-30 · 별 성장 디자인과 라이선스 메뉴 공개
 
-[공개 웹 게임](https://crazyjamy.github.io/dustgame/)에 **1.13.81-db864d7d**를 배포했다. 도감에서 별 하나의 다섯 성장 윤곽을 구별할 수 있고, 설정의 **라이선스와 출처**에서 아이콘·글꼴·모바일 구성요소의 원문을 펼쳐 읽을 수 있다. [디자인 가이드](design-guide.md#game-licenses)
+[공개 웹 게임](https://crazyjamy.github.io/dustgame/)에 **1.13.81-db864d7d**를 배포했다. 도감에서 별 하나의 다섯 성장 윤곽을 구별할 수 있고, 설정의 **라이선스와 출처**에서 아이콘·글꼴·모바일 구성요소의 원문을 펼쳐 읽을 수 있다. [디자인 가이드](design/art-icons.md#game-licenses)
 
 - 공개 주소의 Chrome에서 색상·여백 토큰 적용, 도감 아이콘 반응과 성장 윤곽을 확인했다. 320px와 1080px에서 한국어·영어로 라이선스 파일 9개를 모두 열었고, 설정으로 돌아오면 같은 버튼에 포커스가 돌아왔다.
 - 자동 테스트 19개가 통과했다. 처음 두 배포에서는 업로드 직후 Pages가 파일을 찾지 못했다. 업로드가 끝나야 배포 작업이 시작되도록 바꾼 뒤 성공했다. [GitHub Actions 실행 결과](https://github.com/crazyjamy/dustgame/actions/runs/46360603478) · [공개 버전 파일 사본](../raw/2026-11-30-public-game-design/live-VERSION.json)
@@ -93,7 +99,7 @@
 
 프로젝트 담당자의 배포 요청으로 **1.13.81-40e8e832**를 공개 웹 게임에 반영했다. 요청에 따라 바로 앞의 [별자리 달력 공개분](#public-sky-calendar)(`048cca4`)을 덮지 않도록 최신 `main` 위에 합쳤다. 소스 커밋 `40e8e83`, 빌드 표기 커밋 `f31c42a`. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/f31c42a) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46337794851) · [버전 파일](../raw/2026-11-30-comment-release/live-VERSION.json)
 
-- **포함한 변경:** 설치물 카드 정렬·간격, 나리의 부탁·설치물 상태별 카드, 생활 수첩 본문 정렬, 지정 탐험. [변경 내용](log.md) · [상태별 목록 카드](design-guide.md#status-cards) · [지정 탐험 규칙](currency-adventure.md#chosen-trip)
+- **포함한 변경:** 설치물 카드 정렬·간격, 나리의 부탁·설치물 상태별 카드, 생활 수첩 본문 정렬, 지정 탐험. [변경 내용](log.md) · [상태별 목록 카드](design/color.md#status-cards) · [지정 탐험 규칙](currency-adventure.md#chosen-trip)
 - **합치기:** 로컬 작업은 `117de80` 기준이었다. 원격의 `a2af2a3`·`048cca4`를 먼저 받고, `dust.mjs`에서 겹친 세 곳(import 줄, 달력 상태 변수, 탐험 수첩 함수 머리)은 양쪽을 모두 살렸다.
 - **캐시 표기:** 바뀐 `dust.mjs`·`galaxy-theme.css`·`star-trips.mjs`·`en-interface.mjs`·`en-ui-patterns-c.mjs`와 이를 가져오는 `english.mjs`·`language.mjs`의 `?v=`를 `40e8e832`로 바꿨다. 주소를 바꾸지 않는 정적 서버에서 일곱 파일이 새 표기로 오류 없이 불러와지는 것을 확인했다.
 - **공개 웹:** Actions **Deploy web to Pages** 성공. 공개 버전 파일은 저장소 파일과 바이트 단위로 같다. 새 브라우저로 공개 주소를 열어 상점 카드(이야기 버튼이 효과 아래, 카드 높이 274px)와 별자리 달력 첫 화면(오늘 밤 별빛, 월간 이야기, 다음 행동)을 확인했고 스크립트 오류는 없었다.
@@ -117,7 +123,7 @@
 프로젝트 담당자의 요청으로 게임 저장소 `main`을 웹·iOS·Android 세 갈래 구조로 정리했다. 처음에는 로컬에만 커밋했다. 이후 프로젝트 담당자가 이날 반영한 변경을 모두 GitHub에 올리도록 요청해 공개했다. 비공개 테스트 사이트는 거치지 않았다.
 
 - **공개 결과:** `main` `5cb46a4..88f9a59`를 올렸다. Pages Source를 GitHub Actions로 바꾼 뒤 **Deploy web to Pages**가 성공했고, 공개 주소는 HTTP 200으로 열린다. [배포 기록 전사](../raw/2026-11-29-public-release/deploy-record.json) · [라이브 버전 파일](../raw/2026-11-29-public-release/live-VERSION.json)
-- **함께 공개한 화면 변경:** 설치물 카드 이름을 카드 맨 위에 둔다. 상점 모아의 효과 문구는 [혜택 문구 기준](design-guide.md)에 맞춰 `골드 한 번에 수령`으로 줄였다(영어 `Collect all gold at once`).
+- **함께 공개한 화면 변경:** 설치물 카드 이름을 카드 맨 위에 둔다. 상점 모아의 효과 문구는 [혜택 문구 기준](design/index.md)에 맞춰 `골드 한 번에 수령`으로 줄였다(영어 `Collect all gold at once`).
 - **빌드 표기:** 공개 직후 라이브 `VERSION.json`은 `1.13.81-notes-dec01`(sourceCommit `52265e5a`)로 남아 있었다. 같은 날 커밋 `117de80`에서 빌드를 **`1.13.81-88f9a59f`**(sourceCommit `88f9a59`)로 바꾸고, 바뀐 파일의 `?v=` 캐시 표기도 갱신했다. Actions 배포가 성공했고 라이브 버전 파일에서 새 표기를 확인했다. [라이브 버전 파일](../raw/2026-11-29-build-88f9a59f/live-VERSION.json)
 - **미확인:** 공개 페이지에서 브라우저로 직접 플레이하는 확인은 하지 않았다. 앱 스토어나 TestFlight 배포도 하지 않았다.
 
@@ -146,11 +152,11 @@
 
 ## 2026-11-29 · 생활 수첩과 은하계 성장 지도 공개
 
-생활 수첩의 최근·과거 제목과 반짝이 안내를 정리하고, 성장 지도의 레벨 비교표와 상세 화면 이동 버튼을 공개 게임에 반영했다. 빌드 1.13.81-49b24e6e · 공개용 기능 테스트 180개 통과. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5e2a58f208b6eae88809a49a0b114ed0a8ed1895) · [디자인 기준](design-guide.md#secondary-navigation)
+생활 수첩의 최근·과거 제목과 반짝이 안내를 정리하고, 성장 지도의 레벨 비교표와 상세 화면 이동 버튼을 공개 게임에 반영했다. 빌드 1.13.81-49b24e6e · 공개용 기능 테스트 180개 통과. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5e2a58f208b6eae88809a49a0b114ed0a8ed1895) · [디자인 기준](design/components.md#secondary-navigation)
 
 ## 2026-11-29 · 시각 위계·명도·간격과 게임 안내 공개
 
-테스트판 v256–258의 디자인과 문구 점검 결과를 공개 게임에 반영했다. 재료 구매, 설치물 획득·강화, 탐험 귀환 및 월간 이야기 안내를 포함한다. 공개 빌드는 1.13.81-cf4d2669다. [점검 결과](design-guide.md#review) · [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5526c5b969825471baa64bd18a984eee51ae47f5)
+테스트판 v256–258의 디자인과 문구 점검 결과를 공개 게임에 반영했다. 재료 구매, 설치물 획득·강화, 탐험 귀환 및 월간 이야기 안내를 포함한다. 공개 빌드는 1.13.81-cf4d2669다. [점검 결과](design/principles.md#review) · [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5526c5b969825471baa64bd18a984eee51ae47f5)
 
 ## 2026-11-27 · 탐험 수첩·별 도감 공개 게임 반영
 
@@ -164,7 +170,7 @@
 
 공개 전후 Chrome의 모바일 너비 390px와 데스크톱 너비 1280px에서 첫 안내를 지나 은하계로 들어갔다. 반복 배경의 장식 연결선이 없고 별빛 점 183개가 유지되는지 확인했다. 오늘의 별자리를 눌러 달력을 연 뒤 닫고 새로고침해 별과 재화가 유지되는 것도 확인했다.
 
-[디자인 기준](design-guide.md#2026-11-26--은하계-배경의-별자리) · [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/e98b003bfe7d2e5c58d6b3719433bca01d5dfd19) · [라이브 버전](https://crazyjamy.github.io/dustgame/VERSION.json)
+[디자인 기준](design/changelog.md#2026-11-26--은하계-배경의-별자리) · [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/e98b003bfe7d2e5c58d6b3719433bca01d5dfd19) · [라이브 버전](https://crazyjamy.github.io/dustgame/VERSION.json)
 
 ## 2026-11-27 · 가구 이야기와 영어 설정 공개 배포
 
