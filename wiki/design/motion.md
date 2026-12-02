@@ -22,7 +22,7 @@
 
 <a id="interaction-motion"></a>
 
-#### 컴포넌트와 행동별 모션 · 2026-12-02 테스트판
+#### 컴포넌트와 행동별 모션 · 2026-12-02 공개판
 
 컴포넌트와 상태 변화를 먼저 고른다. 아래 이름에는 공통 접두어 `--motion-`가 붙는다. 예를 들어 `button-press`는 CSS에서 `var(--motion-button-press)`로 참조한다. 시간과 이징을 함께 쓰는 UI 동작은 두 값을 하나의 토큰으로 묶고, 읽기·연속 동작·JavaScript 타이머는 기존 전용 시간 토큰을 공유한다. 분류 참고 자료는 [Atlassian Applying motion](https://atlassian.design/foundations/motion/applying-motion)이다.
 
@@ -57,7 +57,9 @@
 
 동작 줄이기에서는 선택·내용·포커스를 즉시 반영한다. 비활성 조작에 눌림을 적용하지 않는다. 탐험 소요 시간, 보상 지급, 저장과 같은 게임 진행 조건은 시각 효과의 종료를 기다리지 않는다.
 
-#### 2026-12-02 테스트판 적용 범위
+#### 2026-12-02 공개 게임 적용 범위
+
+같은 날 테스트판에서 검증한 행동별 모션을 GitHub Pages에 배포했다. 공개판의 엽서 잔광은 `web/postcard-foil.mjs`에서 `postcard-touch-linger`를 읽는다. 직접 탐사 연출은 `web/desk-scene.mjs`, 설정·상점·배치 모드는 게임 화면에서 같은 토큰을 사용한다. [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/b58053744e06e706d7610ac1a77bb2b42d31f7fe)
 
 쓰다듬기 반응, 캐릭터의 반복 동작, 골드 획득, 은하 배경, 완료 체크의 시간과 이징은 `motion-tokens.css`에서 관리한다. 골드와 반짝이가 지갑으로 날아가는 시간과 하단 메뉴 물방울의 표시 시간도 JavaScript에서 같은 CSS 토큰을 읽는다. 한 동작이 두 단계로 이어지면 앞 단계의 시간 토큰을 다음 단계의 지연에도 사용한다. 탐험 소요 시간과 보상 조건은 게임 진행 규칙을 따른다.
 
