@@ -369,6 +369,13 @@
 | 골드·반짝이 | 획득 / 지갑 도착 | `currency-gain-fade`, `currency-flight` | 수량 1.35초, 이동 660ms |
 | 엽서·관측 노트 | 엽서 열기 / 기울이기 / 반사광 터치·해제 | `postcard-reveal`, `postcard-tilt`, `postcard-highlight`, `note-touch`, `note-release`, `note-radius` | 노트는 터치 위치에 반사광을 표시 |
 | 이야기·성장·탐험 | 처음 읽기 / 진행 / 도착 | `story-shimmer`, `growth-progress`, `trip-progress`, `trip-arrival`, `trip-homecoming` | 문장·진행 표시·귀환에 맞는 기존 속도 사용 |
+| 별 돌보기 | 손을 뗀 후 두 번째 터치 초대 / 답례 / 은하계에서 기뻐하는 표정 | `pet-invite-window` / `pet-reply-display` / `star-happy-display` | 초대를 2.6초간 표시하고, 응답 후 표정은 850ms, 은하계 기쁨 표시는 1.8초 유지 |
+| 엽서·안내 | 엽서에서 손 떼기 / 툴팁에 포인터 진입·이탈 / 토스트 읽기 | `postcard-touch-linger`, `tooltip-hover-wait` / `tooltip-leave-grace`, `toast-read-time` | 각각 180ms, 350 / 150ms, 2.5초. 토스트 위에 포인터나 키보드 포커스가 있으면 읽기 시간 일시 정지 |
+| 배치 모드·별 숨기기·별자리 달력·나리 부탁 | 선택·해제 / 날짜 교체 / 목록 펼치기·접기 | `choice-change` | 상태가 바뀐 조작에 150ms. 화면을 다시 그린 경우 새로 표시한 버튼에 적용 |
+| 링크·기록 불러오기·설치물 | 누름 / 뗌 | `button-press` / `button-release` | 공통 눌림을 재사용. 설치물은 돌보기 모드에서 눌림을 표시 |
+| 직접 탐사 | 걷기 / 목적지 표시 / 화물 상자 밀기 / 재료 수집 | `desk-walk-cycle`, `desk-target-pulse`, `desk-push-pose`, `desk-crate-settle`, `desk-collect-burst`, `desk-walk-trail` | 지도 캔버스에서 토큰을 읽어 발걸음·파동·상자·입자를 그린다. 움직임 줄이기에서는 위치와 발견 상태를 즉시 읽을 수 있다 |
+| 당겨서 새로고침·위치 안내 | 당기기 안내 표시 / 재료 조합 또는 별 위치로 스크롤 | `refresh-hint` / `scroll-to-target` | 안내를 처음 표시할 때만 100ms. 움직임 줄이기 또는 장식 효과 끄기에서 스크롤은 즉시 이동 |
+| 직접 입력 | 음량 조절 / 별명·날짜 입력 / 끌기 | `input-direct` | 0ms. 값과 좌표는 입력 이벤트에서 바로 갱신 |
 
 동작 줄이기에서는 선택·내용·포커스를 즉시 반영한다. 비활성 조작에 눌림을 적용하지 않는다. 탐험 소요 시간, 보상 지급, 저장과 같은 게임 진행 조건은 시각 효과의 종료를 기다리지 않는다.
 
