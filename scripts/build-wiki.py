@@ -10,6 +10,9 @@ from urllib.parse import quote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'docs'
 STORY = Path('raw/2026-11-24-story-review/star-stories-revised.html')
+# 컴포넌트 예시: docs/design-examples/index.html을 원본으로 두고 위키 화면 틀 안의 페이지를 만든다
+EXAMPLES_SOURCE = Path('docs/design-examples/index.html')
+EXAMPLES = OUTPUT / 'wiki/design/examples.html'
 SOURCES = sorted((ROOT / 'wiki').rglob('*.md')) + [ROOT / 'README.md', ROOT / 'AGENTS.md']
 REPO = 'https://github.com/crazyjamy/lmmwiki'
 
@@ -36,7 +39,7 @@ GROUP_ORDER = ['시작하기', '게임 기획', '디자인 기초', '디자인 �
 EXTRA_NAV = [
     ('README.md', '시작하기', 3, '저장소 안내'),
     ('stories', '게임 기획', 2, '캐릭터 이야기'),
-    ('design-examples', '디자인 적용', 5, '상태별 시각 예시'),
+    ('design-examples', '디자인 적용', 5, '컴포넌트 예시'),
     ('AGENTS.md', '운영과 기록', 6, '위키 관리 규칙'),
 ]
 
@@ -85,7 +88,7 @@ def nav_target(key):
     if key == 'stories':
         return OUTPUT / 'stories.html'
     if key == 'design-examples':
-        return OUTPUT / 'design-examples/index.html'
+        return EXAMPLES
     return output_path(Path(key))
 
 
@@ -208,6 +211,8 @@ def render(source):
                     target = (ROOT / source.parent / url.path).resolve().relative_to(ROOT)
                     if target == STORY:
                         address[0] = relative_url(destination, OUTPUT / 'stories.html')
+                    elif target == EXAMPLES_SOURCE:
+                        address[0] = relative_url(destination, EXAMPLES)
                     elif ROOT / target in SOURCES:
                         address[0] = relative_url(destination, output_path(target))
                     elif (ROOT / target).is_relative_to(OUTPUT) and (ROOT / target).is_file():
@@ -274,6 +279,62 @@ def render_story():
     (OUTPUT / 'stories.html').write_text(story, encoding='utf-8')
 
 
+def render_examples():
+    """상태별 시각 예시를 위키 화면 틀(목차·이 페이지) 안에 넣는다. 원본 페이지는 그대로 둔다."""
+    source_path = ROOT / EXAMPLES_SOURCE
+    source = source_path.read_text(encoding='utf-8')
+    base = source_path.parent
+
+    def relink(match):
+        attr, url = match.group(1), match.group(2)
+        parts = urlsplit(url)
+        if parts.scheme or parts.netloc or not parts.path:
+            return match.group(0)
+        target = (base / parts.path).resolve()
+        new = relative_url(EXAMPLES, target) + (f'?{parts.query}' if parts.query else '') \
+            + (f'#{parts.fragment}' if parts.fragment else '')
+        return f'{attr}="{new}"'
+
+    source = re.sub(r'\b(href|src)="([^"]+)"', relink, source)
+    styles = ''.join(re.findall(r'<link rel="stylesheet"[^>]+>\n?', source.split('</head>')[0]))
+    intro = re.search(r'<header class="examples-header">.*?<p>(.*?)</p>\s*</header>', source, re.S).group(1)
+    body = re.search(r'<main id="main">(.*?)</main>', source, re.S).group(1)
+    after = source.split('</main>', 1)[1].split('</div>', 1)[1]
+    after = after.split('</body>')[0]
+
+    def add_id(match):
+        attrs, title = match.group(1), match.group(2)
+        if 'id="' in attrs:
+            return match.group(0)
+        slug = re.sub(r'[^0-9A-Za-z가-힣]+', '-', html.unescape(title)).strip('-').lower()
+        return f'<section{attrs} id="ex-{slug}">\n      <h2>{title}</h2>'
+
+    body = re.sub(r'<section([^>]*)>\s*<h2>(.*?)</h2>', add_id, body)
+    section_ids = [(a, html.unescape(re.sub(r'<[^>]+>', '', t)))
+                   for a, t in re.findall(r'<section[^>]*\sid="([^"]+)"[^>]*>\s*<h2>(.*?)</h2>', body)]
+    guide = relative_url(EXAMPLES, OUTPUT / 'wiki/design/components.html')
+    content = (
+        '<h1>컴포넌트 예시</h1>\n'
+        '<p>버튼·탭·카드·진행률·팝업·토스트를 게임과 같은 CSS로 그려, 상태별로 직접 눌러 보며 비교합니다.</p>\n'
+        f'<ul><li>기준: {intro}</li>'
+        f'<li>사용 기준: <a href="{guide}">컴포넌트와 패턴</a></li></ul>\n'
+        f'{body}'
+    )
+    css = relative_url(EXAMPLES, OUTPUT / 'wiki.css')
+    EXAMPLES.write_text(f'''<!doctype html>
+<html lang="ko" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컴포넌트 예시 · 별이 머무는 곳</title>
+{styles}<link rel="stylesheet" href="{css}">
+</head>
+<body class="examples-page">
+{page_shell(EXAMPLES, content, ' class="component-examples"', section_ids)}
+{after}</body></html>
+''', encoding='utf-8')
+
+
 def render_design_redirect():
     """예전 주소 wiki/design-guide.html#… 를 나뉜 디자인 문서로 넘긴다."""
     page = OUTPUT / 'wiki/design-guide.html'
@@ -320,6 +381,7 @@ def check_links():
 for source in SOURCES:
     render(source.relative_to(ROOT))
 render_story()
+render_examples()
 render_design_redirect()
 (OUTPUT / '.nojekyll').touch()
 check_links()
