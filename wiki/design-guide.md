@@ -342,6 +342,10 @@
 
 버튼을 눌렀을 때는 즉시 반응하고, 화면에 들어오는 요소는 도착 지점에서 부드럽게 멈춘다. **시간**은 동작이 얼마나 오래 보이는지, **이징**은 그 시간 동안 속도가 어떻게 바뀌는지를 정한다. 게임의 공통 선언 파일은 `motion-tokens.css`다. 기존 동작은 아래 역할 토큰을 재사용하고, 새 동작은 Material 3 기본 단계에서 시간과 곡선을 고른다. [공개 게임 토큰 CSS](https://github.com/crazyjamy/dustgame/blob/79f2187726a9535e7e342be21d86196a562ffa04/web/motion-tokens.css) · [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)
 
+#### 2026-12-02 테스트판 적용 범위
+
+쓰다듬기 반응, 캐릭터의 반복 동작, 골드 획득, 은하 배경, 완료 체크의 시간과 이징은 `motion-tokens.css`에서 관리한다. 골드와 반짝이가 지갑으로 날아가는 시간과 하단 메뉴 물방울의 표시 시간도 JavaScript에서 같은 CSS 토큰을 읽는다. 한 동작이 두 단계로 이어지면 앞 단계의 시간 토큰을 다음 단계의 지연에도 사용한다. 탐험 소요 시간과 보상 조건은 게임 진행 규칙을 따른다.
+
 #### 새 전환의 시간과 곡선
 
 시간 이름은 `--motion-duration-` 뒤에 단계와 번호를 붙인다. 예를 들어 `--motion-duration-medium2`는 300ms다. 아래 사용 예는 게임의 새 컴포넌트를 위한 선택 기준이다.
