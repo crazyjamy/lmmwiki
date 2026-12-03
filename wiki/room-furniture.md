@@ -40,7 +40,7 @@
 | 조개 조명 | 쌍진주 | 빛조개 1개 |
 | 달빛 선반 | 그믐달 받침 | 달빛석 1개 |
 
-확인 범위 · 테스트판 소스 `5e071b3b`에서 198개 테스트 통과. 23종의 레벨 조건, 재료 부족, 제작 차감, 저장 복원과 무료 재장착을 검사했다. 로컬 DEV에서 행성 고리 첫 강화와 제작, 새로고침 후 장착 유지와 해제를 확인했다. 배포 후 일반 테스트에서 나무 스툴의 잎새 발판 미리보기와 나뭇가지 2개 비용을 확인했다. [기획 요청](../raw/2026-12-02-furniture-customization/request.md) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) · [DEV 장면 선택](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1)
+확인 범위 · 테스트판 소스 `5e071b3b`에서 198개 테스트 통과. 23종의 레벨 조건, 재료 부족, 제작 차감, 저장 복원과 무료 재장착을 검사했다. 로컬 DEV에서 행성 고리 첫 강화와 제작, 새로고침 후 장착 유지와 해제를 확인했다. 배포 후 일반 테스트에서 나무 스툴의 잎새 발판 미리보기와 나뭇가지 2개 비용을 확인했다. [기획 요청](../raw/2026-12-02-furniture-customization/request.md) · [장식 도안 전후 비교 그림](../raw/2026-12-02-furniture-customization/furniture-designs.png) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) · [DEV 장면 선택](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1)
 
 ## 설치물 안내와 강화 경로 · 2026-11-29
 

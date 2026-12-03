@@ -22,6 +22,8 @@
 
 프로젝트 담당자가 적용 대상과 강화 후 이용 방향을 제시했다. 테스트판 312의 도안과 비용 및 검증 범위를 주제 문서에 기록했다. [요청 원문](../raw/2026-12-02-furniture-customization/request.md) · [방과 가구](room-furniture.md#furniture-customization)
 
+작업 중 게임 저장소의 로컬 `design-preview/`에 만든 가구 23종의 장식 전후 비교 그림을 옮겨 보관했다. 원문 자료가 아니라 작업 산출물이다. [장식 도안 그림 PNG](../raw/2026-12-02-furniture-customization/furniture-designs.png) · [SVG](../raw/2026-12-02-furniture-customization/furniture-designs.svg)
+
 <a id="grouped-list-surfaces"></a>
 
 ## 2026-12-02 · 목록 그룹과 면의 밝기 검토 근거
