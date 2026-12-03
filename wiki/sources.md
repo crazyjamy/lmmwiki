@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="main-section-motion-source"></a>
+
+## 2026-12-03 · 메인 화면과 탭 전환
+
+비공개 테스트 소스 `0b22fa78` 기준. Chrome 데스크톱과 390px에서 도감·보관함·상점 진입, 월간 엽서 탭, 도감 필터, 상점 재료 바로가기, 은하계 복귀를 확인했다. 같은 상점 화면을 다시 열었을 때와 시스템 동작 줄이기를 켰을 때의 재생 생략도 확인했다. 테스트판 자동 검사 198개 통과. [디자인 가이드](design/motion.md#popup-section-motion)
+
+<a id="popup-section-motion-source"></a>
+
+## 2026-12-03 · 팝업 섹션 모션 토큰
+
+비공개 테스트판 소스 `56f5282b`의 토큰과 섹션 선택 코드를 원본으로 보관했다. 테스트판 자동 검사 198개가 통과했다. Chrome 데스크톱·390px에서 첫날 안내, 별·설치물 빠른 팝업, 별 상세, 조합, 수첩, 임무·탐험 탭, 설정과 확인창을 열었다. 기본 지연과 각 섹션의 재생 시간을 확인하고, 간격 30ms·상한 65ms로 바꾸었을 때 계산값도 확인했다. 시스템 동작 줄이기에서 순차 등장이 생략되는 것을 확인했다. 이번 검증은 브라우저에서 수행했다. [토큰 선언](../raw/2026-12-03-popup-section-motion/motion-tokens.css) · [섹션 선택 코드](../raw/2026-12-03-popup-section-motion/interaction-motion.mjs) · [디자인 가이드](design/motion.md#popup-section-motion)
+
 ## 2026-12-03 · 공개 게임 라이선스
 
 공개 게임 커밋에서 [자체 제작물 이용 조건](../raw/2026-12-03-game-license/LICENSE)과 [라이선스·출처 목록](../raw/2026-12-03-game-license/LICENSES.md)을 원본 그대로 보관했다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/a9fd42e) · [위키 이용 안내](design/art-icons.md#game-licenses)

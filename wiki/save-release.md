@@ -6,6 +6,12 @@
 
 # 저장과 배포
 
+<a id="public-section-motion"></a>
+
+## 2026-12-03 · 화면과 팝업의 순차 등장 공개
+
+프로젝트 담당자의 최종 업로드 요청으로 게임 빌드 **1.13.81-a71c6bdf**를 공개했다. 게임 자동 검사 38개와 모바일 웹 빌드가 통과했다. Pages 배포 성공 후 공개 버전 파일이 저장소와 바이트 단위로 일치함을 확인했다. [공개 게임 소스](https://github.com/crazyjamy/dustgame/commit/a71c6bdfcbfafec38dd44cd993c0c8fb67d2f8b9) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47053829701) · [모션 가이드](design/motion.md#popup-section-motion)
+
 <a id="tonight-widget-release"></a>
 
 ## 2026-12-02 · iOS ‘오늘 밤 별자리’ 위젯 공개 (게임 저장소)

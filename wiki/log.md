@@ -6,6 +6,18 @@
 
 # 변경 기록
 
+## 2026-12-03 · 섹션 모션 공개
+
+게임 빌드 **1.13.81-a71c6bdf**를 공개하고 모션 가이드에 최종 적용 범위를 반영했다. [공개 배포와 검증](save-release.md#public-section-motion)
+
+## 2026-12-03 · 화면과 필터에 순차 등장 확대
+
+비공개 테스트판의 메인 메뉴, 탭, 필터 결과에 팝업과 같은 시간표를 적용했다. 같은 화면의 데이터 갱신에서는 재생을 생략한다. [디자인 가이드](design/motion.md#popup-section-motion) · [검증 범위](sources.md#main-section-motion-source)
+
+## 2026-12-03 · 팝업 섹션의 순차 등장 기준 정리
+
+프로젝트 담당자의 요청으로 등장 시간·곡선, 시작 간격, 최대 지연, 불투명도와 이동 거리를 역할 토큰으로 정리했다. 테스트판의 기본 시간표와 동작 줄이기 기준을 디자인 가이드에 기록했다. [팝업 섹션 모션](design/motion.md#popup-section-motion) · [원본과 검증 범위](sources.md#popup-section-motion-source)
+
 ## 2026-12-03 · 공개 게임의 코드·에셋 재사용 조건 반영
 
 공개 게임의 라이선스에 맞춰 자체 제작물의 사전 허락 조건과 Material Shapes를 참고한 범위를 정리했다. [게임 라이선스 안내](design/art-icons.md#game-licenses) · [게임 배포 기록](https://github.com/crazyjamy/dustgame/actions/runs/47009100691)
