@@ -14,7 +14,7 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-[가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 장식 제작 조건](room-furniture.md#furniture-customization)
+[가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture.md#furniture-customization)
 
 [화면·탭·팝업 섹션의 순차 등장 · 공개판 토큰과 시간표](design/motion.md#popup-section-motion)
 

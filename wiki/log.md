@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-03 · 두 버전의 장식 해금 기준 통일
+
+프로젝트 담당자의 통일 요청에 따라 테스트판의 제작 레벨을 Lv.10에서 공개판과 같은 Lv.2로 낮췄다. 재료가 부족해도 장식을 미리볼 수 있고, 이미 만든 장식은 장식 관리에서 다시 장착할 수 있다. [상태별 표시 기준](room-furniture.md#furniture-customization)
+
 ## 2026-12-03 · 장식 미리보기와 제작 조건 대조
 
 프로젝트 담당자의 요청으로 공개판과 테스트판 347의 버튼 표시를 레벨·재료 상태별로 정리했다. [가구 장식 비교표](room-furniture.md#furniture-customization) · [검증 근거](sources.md#ornament-layout-source)
