@@ -38,7 +38,7 @@
 
   별자리 88개의 이야기, 루미의 관측 노트, 완성 엽서, [공개 달력 사용법](monthly-constellations.md#sky-calendar-ui), [모은 이야기와 날짜별 기록](monthly-constellations.md#collected-dates)
 
-- [방과 가구](room-furniture.md)
+- [방과 가구](room-furniture.md) · [강화 후 꾸미기](room-furniture.md#furniture-customization)
 
   방 100레벨, 수용 한도, 설치물 20종의 퀘스트 획득·10단계 강화, 이전 구성
 

@@ -10,8 +10,6 @@
 
 프로젝트 담당자가 테스트판에서 확인한 스크롤 여백의 공개 게임·가이드 적용을 요청했다. [탭 콘텐츠 여백](design/tokens.md#tab-content-spacing) · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)
 
-<a id="grouped-list-surfaces"></a>
-
 ## 2026-12-02 · 오늘 밤 별자리 위젯 최종 승인
 
 프로젝트 담당자가 ‘오늘 밤 별자리’ 위젯의 구현을 요청하고, 시뮬레이터 확인 뒤 최종 승인과 위젯 디자인·정책의 위키 정리를 요청했다. [승인 원문](../raw/2026-12-02-widget-ideas/approval.md) · [게임 커밋 d7db51e](https://github.com/crazyjamy/dustgame/commit/d7db51e) · [앱 위젯](widget-ideas.md#widget-policy)
@@ -19,6 +17,12 @@
 ## 2026-12-02 · 앱 위젯 아이디어 요청
 
 프로젝트 담당자가 앱 위젯의 개발 방법을 묻고 아이디어 정리를 요청했다. 위젯 후보는 기존 위키의 탐험·별자리·성장·저장 기록을 근거로 한 AI 제안이다. [요청 원문](../raw/2026-12-02-widget-ideas/request.md) · [앱 위젯 아이디어](widget-ideas.md)
+
+## 2026-12-02 · 가구 꾸미기 요청과 확인 범위
+
+프로젝트 담당자가 적용 대상과 강화 후 이용 방향을 제시했다. 테스트판 312의 도안과 비용 및 검증 범위를 주제 문서에 기록했다. [요청 원문](../raw/2026-12-02-furniture-customization/request.md) · [방과 가구](room-furniture.md#furniture-customization)
+
+<a id="grouped-list-surfaces"></a>
 
 ## 2026-12-02 · 목록 그룹과 면의 밝기 검토 근거
 
