@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-03 · 장식 미리보기와 제작 조건 대조
+
+프로젝트 담당자의 요청으로 공개판과 테스트판 347의 버튼 표시를 레벨·재료 상태별로 정리했다. [가구 장식 비교표](room-furniture.md#furniture-customization) · [검증 근거](sources.md#ornament-layout-source)
+
 ## 2026-12-03 · 가구 장식 단서와 버튼 배치 공개
 
 프로젝트 담당자가 테스트판 347에서 검토한 장식 배치를 공개판에 적용하도록 요청했다. 강화 버튼 옆 연필을 장식 조건 아래의 이름 있는 보조 버튼으로 옮겼다. 공개판은 Lv.2부터 미리보기와 제작을 제공하며 테스트판 347은 Lv.10에서 제작한다. [디자인 가이드](design/components.md#ornament-controls) · [검증 근거](sources.md#ornament-layout-source)
