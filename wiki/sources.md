@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="ornament-layout-source"></a>
+
+## 2026-12-03 · 가구 장식 단서와 버튼 배치
+
+테스트판 347에서 검토한 배치를 공개판의 23종 가구에 적용했다. 공개판 소스의 브라우저 검증에서 보관함 → 보유 설치물 → 나무 스툴 Lv.2 → 잎새 발판 제작·장착을 확인했다. 새로고침 뒤 장식 관리에서 장착 상태를 다시 확인했다. 자동 테스트 38개가 통과했다. 장식 테스트는 각 가구의 레벨과 재료 조건, 최초 제작 비용, 저장 복원과 무료 재장착을 확인한다. [공개 소스 변경](https://github.com/crazyjamy/dustgame/commit/f2b7660f7870221474f94ea7593c6c3d2fdd29dd) · [가구 장식 정책](room-furniture.md#furniture-customization)
+
 <a id="main-section-motion-source"></a>
 
 ## 2026-12-03 · 메인 화면과 탭 전환
