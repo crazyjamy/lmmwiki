@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-03 · 공개 게임의 코드·에셋 재사용 조건 반영
+
+공개 게임의 라이선스에 맞춰 자체 제작물의 사전 허락 조건과 Material Shapes를 참고한 범위를 정리했다. [게임 라이선스 안내](design/art-icons.md#game-licenses) · [게임 배포 기록](https://github.com/crazyjamy/dustgame/actions/runs/47009100691)
+
 ## 2026-12-03 · 가구 장식 도안 그림 보관
 
 게임 저장소에 커밋되지 않고 남아 있던 가구 장식 전후 비교 그림 2개를 위키 원본 폴더로 옮기고 출처에 연결했다. [자료 목록](sources.md) · [방과 가구](room-furniture.md#furniture-customization)

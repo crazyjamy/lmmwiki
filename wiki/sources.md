@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+## 2026-12-03 · 공개 게임 라이선스
+
+공개 게임 커밋에서 [자체 제작물 이용 조건](../raw/2026-12-03-game-license/LICENSE)과 [라이선스·출처 목록](../raw/2026-12-03-game-license/LICENSES.md)을 원본 그대로 보관했다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/a9fd42e) · [위키 이용 안내](design/art-icons.md#game-licenses)
+
 ## 2026-12-02 · 탭 스크롤 여백 승인
 
 프로젝트 담당자가 테스트판에서 확인한 스크롤 여백의 공개 게임·가이드 적용을 요청했다. [탭 콘텐츠 여백](design/tokens.md#tab-content-spacing) · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)

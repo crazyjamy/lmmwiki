@@ -9,7 +9,7 @@
 별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-02
+- 최종 수정일: 2026-12-03
 - 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
 
 ## 원화와 아이콘
@@ -50,11 +50,17 @@
 
 <a id="game-licenses"></a>
 
-## 아이콘 크레디트와 라이선스 · 공개 웹 게임
+## 게임 코드·에셋 이용 조건과 외부 자료
+
+2026-12-03 기준. 누구나 공식 배포본으로 게임을 플레이할 수 있다. 자체 제작 코드, 별·가구 그림, 이야기, 효과음 등을 복제·수정·재배포하거나 다른 작품에 이용하려면 법령상 허용되는 경우를 제외하고 해당 권리자의 사전 허락이 필요하다. 영리·비영리 목적 모두에 적용된다. 제3자 자료는 각 자료의 이용 조건을 따른다. [게임 이용 조건 원문](../../raw/2026-12-03-game-license/LICENSE)
+
+별의 성장 윤곽은 Material Shapes를 참고했다. AndroidX 공식 도형 구현인 `MaterialShapes.kt`에는 Apache License 2.0이 적용된다. 게임 안에서는 **작은 기록과 설정 → 라이선스와 출처**에서 한·영 안내와 공식 소스를 확인할 수 있다. [공개 게임의 출처 목록](https://github.com/crazyjamy/dustgame/blob/a9fd42e/LICENSES.md) · [Apache License 2.0 원문](https://www.apache.org/licenses/LICENSE-2.0)
+
+### 아이콘과 글꼴 고지
 
 2026-11-30 기준. **작은 기록과 설정 → 라이선스와 출처**에서 항목을 펼치면 사용처와 저작권 원문을 읽을 수 있다. 표준 조작에 맞춘 아이콘은 useAnimations 3.1.1, 별 표시 전환의 눈과 빗금 등 선 도형은 Feather Icons에서 왔다. 두 MIT 아이콘을 수정해 배포할 때도 저작권 표시와 허가문을 함께 제공한다. [아이콘 가이드](../../raw/2026-11-30-game-licenses/ICON-GUIDE.md) · [useAnimations 원문](../../raw/2026-11-30-game-licenses/web/assets/useanimations-LICENSE.txt) · [Feather 원문](../../raw/2026-11-30-game-licenses/web/assets/licenses/feather-MIT.txt)
 
-영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. 게임 고유 코드와 콘텐츠의 공개 재사용 라이선스는 미지정이다. [게임 라이선스 목록](../../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](../sources.md#local-game-licenses) · [공개 게임의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/29bfb30a608881e191452d3c73403fdf06df9932/LICENSES.md) · [공개 검증 기록](../save-release.md#public-game-design)
+영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. [게임 라이선스 목록](../../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](../sources.md#local-game-licenses) · [공개 게임의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/29bfb30a608881e191452d3c73403fdf06df9932/LICENSES.md) · [공개 검증 기록](../save-release.md#public-game-design)
 
 ## 가구 원화와 언어 선택 · 테스트판 227
 
