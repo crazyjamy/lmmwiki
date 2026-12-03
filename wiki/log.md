@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-03 · 솔라 Lv.2 편지와 분자운 (테스트판)
+
+담당자의 시범 적용 요청으로 솔라의 첫 편지와 루미 노트를 한국어·영어로 수정했다. 첫 합치기와 재열람을 검증했다. [성장 이야기 적용 기준](dust-growth.md) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+
 ## 2026-12-02 · 탭 아래 스크롤 여백 공개 반영
 
 프로젝트 담당자의 요청으로 탭과 콘텐츠 사이의 기본 여백을 16px로 통일했다. 나리·루미 수첩에서는 시작 여백도 본문과 함께 스크롤한다. [탭 콘텐츠 여백](design/tokens.md#tab-content-spacing) · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)
