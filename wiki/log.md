@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-03 · 유로파 첫 성장 이야기 (테스트판)
+
+담당자의 요청으로 유로파 Lv.2의 본문·관측 노트를 두 언어로 수정하고 테스트판에 배포했다. [성장 이야기](dust-growth.md) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+
 ## 2026-12-03 · 솔라 Lv.2 편지와 분자운 (테스트판)
 
 담당자의 시범 적용 요청으로 솔라의 첫 편지와 루미 노트를 한국어·영어로 수정했다. 첫 합치기와 재열람을 검증했다. [성장 이야기 적용 기준](dust-growth.md) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
