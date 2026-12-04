@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 테스트판 377 설치물 효과표 팝업
+
+프로젝트 담당자의 요청으로 ‘설치물 효과와 중첩 규칙 보기’를 소리 설정과 같은 별도 팝업으로 옮겼다. 표를 끝까지 읽고 뒤로가면 설정 목록의 원래 항목으로 돌아간다. [컴포넌트 기준](design/components.md#settings-popup-back) · [검증](sources.md#furniture-effects-popup-test)
+
 ## 2026-12-04 · 테스트판 376 설정 하위 팝업과 뒤로가기
 
 프로젝트 담당자의 요청으로 ‘소리와 화면 효과’를 별도 팝업으로 옮기고, 설정에서 들어간 안내·도움말·기록 확인 팝업에 공통 헤더 뒤로가기를 적용했다. 돌아온 설정에서 원래 항목과 스크롤 위치를 복원한다. [컴포넌트 기준](design/components.md#settings-popup-back) · [검증](sources.md#settings-popup-back-test)

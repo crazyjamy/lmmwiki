@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-테스트판 **376** · [소리와 화면 효과 팝업과 설정으로 돌아가기](design/components.md#settings-popup-back)
+테스트판 **377** · [소리·설치물 효과 팝업과 설정으로 돌아가기](design/components.md#settings-popup-back)
 
 공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type)
 
