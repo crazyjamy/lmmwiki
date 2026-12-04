@@ -8,7 +8,7 @@
 
 ## 2026-12-04 · itch.io 영어 첫 실행과 실행 횟수
 
-미국 이용자를 위한 영어 기본 설정과 itch.io 접속 확인 요청을 반영했다. 테스트판 379와 itch.io용 ZIP에서 처음 안내를 영어로 표시하고, 기존 언어 선택을 복원한다. itch.io용 ZIP은 `itch_game_open`으로 게임 실행을 집계한다. [배포 범위와 검증](save-release.md#itch-launch)
+미국 이용자를 위한 영어 기본 설정과 itch.io 접속 확인 요청을 반영했다. 테스트판 379와 itch.io용 ZIP에서 처음 안내를 영어로 표시하고, 기존 언어 선택을 복원한다. itch.io용 ZIP은 `itch_game_open`으로 게임 실행을 집계한다. 프로젝트 담당자의 요청으로 전달한 파일 97개와 일치하는 소스를 게임 저장소에 보관하고, 배포 문서에 ZIP 재생성 방법을 추가했다. [게임 배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md#itch-html5) · [배포 범위와 검증](save-release.md#itch-launch)
 
 ## 2026-12-04 · PC 공통 팝업 너비 공개
 

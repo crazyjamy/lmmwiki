@@ -14,7 +14,7 @@
 
 itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. itch.io의 게임 프레임이 시작될 때 `itch_game_open`을 한 번 보낸다. 한 사람이 새로고침하면 실행 횟수가 한 번 늘어난다. 게임 소개 페이지만 본 방문은 이 이벤트에 포함되지 않는다. 운영자는 업로드 후 게임을 실행하고 GA4 **보고서 → 실시간 → 이벤트 이름별 이벤트 수**에서 확인한다. [Google 실시간 보고서](https://support.google.com/analytics/answer/9271392?hl=ko)
 
-배포 ZIP은 공개 빌드 1.13.81-4c38fe76에서 만들었고, itch.io 빌드 표기는 1.13.81-4c38fe76-itch.1이다. 브라우저에서 ZIP의 파일을 서로 다른 도메인의 페이지와 게임 프레임으로 열어 영어 첫 실행, 한국어 선택 후 재접속, 영어로 재전환, 분석 태그가 차단된 경우의 플레이를 확인했다. 실제 Google 태그가 만든 요청을 전송 직전에 검사해 게임을 열 때마다 `itch_game_open`이 한 번 기록되는 것을 확인했다. itch.io 업로드와 운영 보고서 수신은 업로드 후 확인한다.
+배포 ZIP은 공개 빌드 1.13.81-4c38fe76에서 만들었고, itch.io 빌드 표기는 1.13.81-4c38fe76-itch.1이다. 브라우저에서 ZIP의 파일을 서로 다른 도메인의 페이지와 게임 프레임으로 열어 영어 첫 실행, 한국어 선택 후 재접속, 영어로 재전환, 분석 태그가 차단된 경우의 플레이를 확인했다. 실제 Google 태그가 만든 요청을 전송 직전에 검사해 게임을 열 때마다 `itch_game_open`이 한 번 기록되는 것을 확인했다. 전달한 ZIP의 파일 97개는 [게임 저장소의 itch.io 빌드 소스](https://github.com/crazyjamy/dustgame/tree/4f92501fe96e79894b1656096a24d949d8c46b19/web)와 일치한다. [게임 배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md#itch-html5)에 같은 파일명으로 ZIP을 다시 만드는 명령과 업데이트 절차를 기록했다. itch.io 실서비스 업로드와 GA4 운영 보고서 수신은 미확인이다.
 
 <a id="reading-dialog-width-public"></a>
 
