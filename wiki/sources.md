@@ -6,6 +6,11 @@
 
 # 자료 목록과 출처
 
+## 2026-12-04 · 테스트판 우주 재료
+
+프로젝트 담당자의 2026-12-04 테스트 사이트 적용 요청과 테스트 소스 ecbb9a1을 근거로 기록했다. [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+
+
 <a id="ornament-layout-source"></a>
 
 ## 2026-12-03 · 가구 장식 단서와 버튼 배치

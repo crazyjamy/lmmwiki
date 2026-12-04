@@ -6,6 +6,11 @@
 
 # 전체 목차
 
+## 2026-12-04 · 테스트판 우주 재료
+
+[탐험 재료](currency-adventure.md) · [돌의자 제작](room-furniture.md) · [재료 원화](design/art-icons.md) [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+
+
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
