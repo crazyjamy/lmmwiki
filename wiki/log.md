@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · itch.io 영어 첫 실행과 실행 횟수
+
+미국 이용자를 위한 영어 기본 설정과 itch.io 접속 확인 요청을 반영했다. 테스트판 379와 itch.io용 ZIP에서 처음 안내를 영어로 표시하고, 기존 언어 선택을 복원한다. itch.io용 ZIP은 `itch_game_open`으로 게임 실행을 집계한다. [배포 범위와 검증](save-release.md#itch-launch)
+
 ## 2026-12-04 · PC 공통 팝업 너비 공개
 
 담당자의 공개 요청으로 테스트판 378의 크기 기준을 공개 빌드 **1.13.81-4c38fe76**에 적용했다. 701px 이상에서는 설치물 효과표·소리·처음 안내 다시 보기·나리 임무·탐험 수첩·별 조합이 설정 목록과 같은 기본 640px 너비를 쓴다. 700px 이하에서는 가용 너비 안에서 최대 500px를 사용한다. [디자인 기준](design/components.md#reading-dialog-size) · [공개판 확인 기록](save-release.md#reading-dialog-width-public)

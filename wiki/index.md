@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+테스트판 **379** · [itch.io의 영어 첫 실행과 게임 실행 집계](save-release.md#itch-launch)
+
 공개 빌드 **1.13.81-4c38fe76** · [설치물 효과표와 PC 공통 팝업 너비](design/components.md#reading-dialog-size)
 
 이전 공개 빌드 **1.13.81-fa0d4e34** · [소리·설치물 효과 팝업과 설정으로 돌아가기](design/components.md#settings-popup-back)
