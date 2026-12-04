@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 테스트판 376 설정 하위 팝업과 뒤로가기
+
+프로젝트 담당자의 요청으로 ‘소리와 화면 효과’를 별도 팝업으로 옮기고, 설정에서 들어간 안내·도움말·기록 확인 팝업에 공통 헤더 뒤로가기를 적용했다. 돌아온 설정에서 원래 항목과 스크롤 위치를 복원한다. [컴포넌트 기준](design/components.md#settings-popup-back) · [검증](sources.md#settings-popup-back-test)
+
 ## 2026-12-04 · 처음 안내와 설정 공통 행 공개
 
 프로젝트 담당자의 공개 반영 승인에 따라 테스트판 374·375의 안내 다시 보기, 설정 행, 글자 크기를 공개 빌드 **1.13.81-24410ed1**에 반영했다. [설정 공통 행](design/components.md#settings-action-rows) · [처음 안내 다시 보기](design/components.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type) · [배포 확인](sources.md#settings-ui-public)
