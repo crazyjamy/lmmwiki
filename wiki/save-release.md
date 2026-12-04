@@ -6,6 +6,10 @@
 
 # 저장과 배포
 
+## 2026-12-04 · 공개판 탐험 재료와 이야기
+
+공개 빌드 **1.13.81-0cd592f8**. 테스트판 369~370의 우주 재료·원화·원고와 수첩 열람 기능을 공개 게임에 연결했다. 6개 임무에서 이전 공개 저장의 보상 1회 지급·재료 3개 제작을 대조했고, 390px 브라우저에서 한영 21편 열람 및 읽음 저장 복원을 확인했다. 공개판 자동 테스트 38개 통과. [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/47296687080) · [한국어·영어 원고](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/travel-chapters.mjs) · [탐험 조건과 보상](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/star-trips.mjs)
+
 <a id="public-section-motion"></a>
 
 ## 2026-12-03 · 화면과 팝업의 순차 등장 공개

@@ -6,12 +6,9 @@
 
 # 전체 목차
 
-## 2026-12-04 · 테스트판 우주 재료
+## 2026-12-04 · 공개판 탐험 재료와 이야기
 
-[탐험 재료](currency-adventure.md) · [돌의자 제작](room-furniture.md) · [재료 원화](design/art-icons.md) [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
-
-탐험 소재와 연결 이야기는 작은 소행성·감람석 능선·달의 바다 세 곳을 기준으로 정리했다.
-
+공개 빌드 **1.13.81-0cd592f8**. [탐험 조건과 보상](currency-adventure.md#expedition-release) · [발견 6편과 가구 이야기 15편](room-furniture.md#expedition-stories) · [재료와 가구 원화](design/art-icons.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)
 
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
@@ -21,7 +18,7 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-공개 빌드 **1.13.81-17bf3a55** · [별 조합·가구 UI 변경 기록](log.md) · [가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture.md#furniture-customization)
+이전 공개 빌드 **1.13.81-17bf3a55** · [별 조합·가구 UI 변경 기록](log.md) · [가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture.md#furniture-customization)
 
 [팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion.md#popup-section-motion)
 

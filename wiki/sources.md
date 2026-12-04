@@ -6,12 +6,9 @@
 
 # 자료 목록과 출처
 
-## 2026-12-04 · 테스트판 우주 재료
+## 2026-12-04 · 공개판 탐험 재료와 이야기
 
-프로젝트 담당자의 2026-12-04 테스트 사이트 적용 요청과 테스트 소스 ecbb9a1을 근거로 기록했다. [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
-
-프로젝트 담당자의 탐험 이야기 전반 수정 요청과 테스트 소스 86267c1. 광물 참고 자료는 [혜성 먼지의 감람석](https://ntrs.nasa.gov/citations/20220009318)과 [아폴로 15호 달 현무암 표본](https://www.lpi.usra.edu/lunar/missions/apollo/apollo_15/samples/)이다.
-
+[한국어·영어 원고](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/travel-chapters.mjs) · [탐험 조건과 보상](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/star-trips.mjs) · [공개 원화](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/space-items.mjs) · [실제 혜성 먼지의 감람석](https://ntrs.nasa.gov/citations/20220009318) · [달 현무암 표본](https://www.lpi.usra.edu/lunar/missions/apollo/apollo_15/samples/)
 
 <a id="ornament-layout-source"></a>
 
