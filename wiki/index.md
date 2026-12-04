@@ -10,6 +10,8 @@
 
 [탐험 재료](currency-adventure.md) · [돌의자 제작](room-furniture.md) · [재료 원화](design/art-icons.md) [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
 
+탐험 소재와 연결 이야기는 작은 소행성·감람석 능선·달의 바다 세 곳을 기준으로 정리했다.
+
 
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
