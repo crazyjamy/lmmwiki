@@ -16,6 +16,10 @@ itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. 
 
 첫 배포 ZIP은 공개 빌드 1.13.81-4c38fe76에서 만들었고, itch.io 빌드 표기는 1.13.81-4c38fe76-itch.1이다. 브라우저에서 ZIP의 파일을 서로 다른 도메인의 페이지와 게임 프레임으로 열어 영어 첫 실행, 한국어 선택 후 재접속, 영어로 재전환, 분석 태그가 차단된 경우의 플레이를 확인했다. 실제 Google 태그가 만든 요청을 전송 직전에 검사해 게임을 열 때마다 `itch_game_open`이 한 번 기록되는 것을 확인했다. 전달한 ZIP의 파일 97개는 [게임 저장소의 itch.io 빌드 소스](https://github.com/crazyjamy/dustgame/tree/4f92501fe96e79894b1656096a24d949d8c46b19/web)와 일치한다. [게임 배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md#itch-html5)에 같은 파일명으로 ZIP을 다시 만드는 명령과 업데이트 절차를 기록했다. itch.io 실서비스 업로드와 GA4 운영 보고서 수신은 미확인이다.
 
+### 2026-12-04 공개판과 itch.3
+
+공개 게임 빌드는 `1.13.81-7856ff17`, itch.io 업로드 파일은 `where-stars-stay-itch.zip`이며 빌드 표기는 `1.13.81-7856ff17-itch.3`이다. 두 배포본에서 영어 문구와 하단 은하계 탭 아이콘을 확인했다. GitHub Pages의 첫 실행 언어는 한국어, itch.io용 ZIP의 첫 실행 언어는 영어다. ZIP을 영어로 실행하고 한국어로 바꾼 뒤 재접속해 선택이 유지되는지 확인했다. 게임 프레임을 열 때 발생하는 실행 이벤트도 검증했다. itch.io 운영 페이지 파일 교체는 별도 단계다. [itch.3 소스](https://github.com/crazyjamy/dustgame/tree/9fb0ed7fb5a2956977213a98c50720d3a8686b0e/web)
+
 ### 영어 문구와 기존 저장 기록
 
 2026-12-04 · 프로젝트 담당자의 영어판 점검 요청에 따라 테스트판 380과 itch.io 빌드 `1.13.81-4c38fe76-itch.2`의 문구를 수정했다. 업로드 파일명은 `where-stars-stay-itch.zip`이다. [itch.io 빌드 소스](https://github.com/crazyjamy/dustgame/tree/c9adbff26b5e9f9337d31b8bfa09883875720570/web)
