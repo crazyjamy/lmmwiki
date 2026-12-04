@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 처음 안내 다시 보기 팝업 정리
+
+프로젝트 담당자의 요청으로 설정의 ‘처음 안내 다시 보기’에 공통 팝업 크기를 적용했다. 테스트판 374에서 네 장을 이전·다음 아이콘으로 넘길 수 있다. [디자인 기준](design/components.md#welcome-replay) · [화면 크기별 확인 기록](sources.md#welcome-replay-test)
+
 ## 2026-12-04 · 별·가구 팝업의 은청색 쉬머 공개
 
 프로젝트 담당자의 승인에 따라 테스트판 373의 밝기와 한 문장씩 재생하는 방식을 공개 빌드 **1.13.81-e2b9e94e**에 반영했다. [모션 기준](design/motion.md#popup-cue-shimmer) · [공개판 검증](sources.md#popup-cue-shimmer-test) · [배포 결과](https://github.com/crazyjamy/dustgame/actions/runs/47302733341)

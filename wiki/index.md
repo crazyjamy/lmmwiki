@@ -8,6 +8,8 @@
 
 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
 
+테스트판 **374** · [처음 안내 다시 보기의 팝업 크기와 이전·다음 버튼](design/components.md#welcome-replay)
+
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 
 이전 공개 빌드 **1.13.81-0cd592f8**. [탐험 조건과 보상](currency-adventure.md#expedition-release) · [발견 6편과 가구 이야기 15편](room-furniture.md#expedition-stories) · [재료와 가구 원화](design/art-icons.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)
