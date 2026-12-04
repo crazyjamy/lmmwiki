@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 처음 안내의 원형 점과 설정 목록 행
+
+프로젝트 담당자가 페이지 표시 모양, 글자 크기, 설정 상하단 디자인의 통일을 요청했다. 테스트판 375에서 현재 장을 원의 채움으로 표시하고 설정 바로가기·도움말·기록 관리에 같은 행을 적용했다. 도감의 단서, 보관함 안내, 상점 버튼의 글자 크기도 조정했다. [컴포넌트](design/components.md#settings-action-rows) · [글자 크기](design/type-spacing.md#settings-guide-type) · [검증](sources.md#settings-ui-test)
+
 ## 2026-12-04 · 처음 안내 다시 보기 팝업 정리
 
 프로젝트 담당자의 요청으로 설정의 ‘처음 안내 다시 보기’에 공통 팝업 크기를 적용했다. 테스트판 374에서 네 장을 이전·다음 아이콘으로 넘길 수 있다. [디자인 기준](design/components.md#welcome-replay) · [화면 크기별 확인 기록](sources.md#welcome-replay-test)
