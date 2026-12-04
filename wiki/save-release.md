@@ -6,6 +6,12 @@
 
 # 저장과 배포
 
+<a id="reading-dialog-width-public"></a>
+
+## 2026-12-04 · 설치물 효과표와 PC 팝업 너비
+
+공개 빌드 **1.13.81-4c38fe76**. 공개판 코드로 360·390·700·701·1280px 화면에서 설치물 효과표와 소리 설정의 크기를 비교했다. 한국어·영어에서 설치물 20종의 Lv.1·Lv.10 효과가 이전과 같고, 표의 마지막 행에서 뒤로가면 설정 목록의 원래 위치와 선택 항목이 복원됐다. 공개판 자동 테스트 38개 통과. [게임 소스](https://github.com/crazyjamy/dustgame/commit/4c38fe76e7572409787314cc9175cd175817b8ae) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47315619478) · [디자인 기준](design/components.md#reading-dialog-size)
+
 ## 2026-12-04 · 소리·설치물 효과 팝업과 설정 복귀
 
 공개 빌드 **1.13.81-fa0d4e34**에 테스트판 376·377의 설정 팝업을 적용했다. 설정에서 연 하위 화면은 왼쪽 화살표로 직전 화면의 위치를 복원하고, 오른쪽 ×로 게임에 돌아간다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [검증 경로](sources.md#settings-navigation-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47312775517)
