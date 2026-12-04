@@ -16,7 +16,7 @@
 
 [가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture.md#furniture-customization)
 
-[화면·탭·팝업 섹션의 순차 등장 · 공개판 토큰과 시간표](design/motion.md#popup-section-motion)
+[팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion.md#popup-section-motion)
 
 [목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens.md#collection-postcard-tabs)
 
