@@ -18,10 +18,19 @@
 <p>모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기.</p>
 <ul>
 <li>기준 날짜: 항목별 표기</li>
-<li>최종 수정일: 2026-12-03</li>
+<li>최종 수정일: 2026-12-04</li>
 <li>출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>에서 내용을 바꾸지 않고 주제별로 옮겼습니다.</li>
 </ul>
 <h2 id="모션과-접근성-1">모션과 접근성</h2>
+<p><a id="popup-cue-shimmer"></a></p>
+<h3 id="은하계-팝업의-단서와-장식-재료--2026-12-04-테스트판-371">은하계 팝업의 단서와 장식 재료 · 2026-12-04 테스트판 371</h3>
+<p>안내 문구는 열자마자 모두 읽을 수 있다. 솔라 등 별의 ‘다음 단서’는 한 문장씩 강조한다. 가구에 ‘다음 레벨’과 ‘장식 재료’가 함께 보이면 위쪽 안내를 마친 뒤 아래 안내를 강조한다.</p>
+<ul>
+<li>글자는 제자리에 두고 본문색 <code>#D0D8E0</code> 위로 옅은 회청색이 한 번 지나간다. 가장 밝은 부분도 <code>#E4EEF8</code>을 36% 농도로 겹친다.</li>
+<li>안내 한 문장마다 300ms 쉬고 표시 한 줄당 3200ms 동안 재생한다. 같은 플레이 중 은하계 팝업을 다시 열면 이미 강조한 문구는 정적으로 표시한다.</li>
+<li>시스템의 동작 줄이기나 강제 색상이 켜져 있거나 게임에서 시각 효과를 끄면 본문만 표시한다.</li>
+</ul>
+<p><a href="../sources.html#popup-cue-shimmer-test">테스트와 검증 기록</a></p>
 <p><a id="motion-tokens"></a></p>
 <h3 id="모션-토큰-선택-기준">모션 토큰 선택 기준</h3>
 <p>버튼을 눌렀을 때는 즉시 반응하고, 화면에 들어오는 요소는 도착 지점에서 부드럽게 멈춘다. <strong>시간</strong>은 동작이 얼마나 오래 보이는지, <strong>이징</strong>은 그 시간 동안 속도가 어떻게 바뀌는지를 정한다. 게임의 공통 선언 파일은 <code>motion-tokens.css</code>다. 기존 동작은 아래 역할 토큰을 재사용하고, 새 동작은 Material 3 기본 단계에서 시간과 곡선을 고른다. <a href="https://github.com/crazyjamy/dustgame/blob/79f2187726a9535e7e342be21d86196a562ffa04/web/motion-tokens.css">공개 게임 토큰 CSS</a> · <a href="https://m3.material.io/styles/motion/easing-and-duration/tokens-specs">Material 3 모션 명세</a></p>

@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="popup-cue-shimmer-test"></a>
+
+## 2026-12-04 · 별·가구 안내 모션 테스트
+
+프로젝트 담당자의 동시 재생·속도·색감 수정 요청. 테스트판 371, 소스 `7121a67`. 같은 소스의 브라우저 DEV ‘가구 장식 제작’ 장면에서 솔라와 미세중력 온실을 눌러 안내의 활성 문장, 재생 간격과 정지를 확인했다. [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) · [디자인 기준](design/motion.md#popup-cue-shimmer)
+
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 
 [한국어·영어 원고](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/travel-chapters.mjs) · [탐험 조건과 보상](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/star-trips.mjs) · [공개 원화](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/space-items.mjs) · [실제 혜성 먼지의 감람석](https://ntrs.nasa.gov/citations/20220009318) · [달 현무암 표본](https://www.lpi.usra.edu/lunar/missions/apollo/apollo_15/samples/)

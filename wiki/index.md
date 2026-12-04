@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[별·가구 팝업의 단서와 장식 재료 강조 · 테스트판 371](design/motion.md#popup-cue-shimmer)
+
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 
 공개 빌드 **1.13.81-0cd592f8**. [탐험 조건과 보상](currency-adventure.md#expedition-release) · [발견 6편과 가구 이야기 15편](room-furniture.md#expedition-stories) · [재료와 가구 원화](design/art-icons.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)

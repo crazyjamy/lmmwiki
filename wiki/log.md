@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 테스트판 371 별·가구 안내 강조
+
+프로젝트 담당자의 요청으로 함께 움직이던 안내를 위에서 아래로 한 문장씩 강조한다. 표시 한 줄의 재생 시간을 2초에서 3.2초로 늘리고 흰색 반사광을 옅은 회청색으로 바꿨다. 브라우저에서 솔라의 다음 단서와 미세중력 온실의 다음 레벨 → 장식 재료 → 정지 순서, 같은 가구를 다시 열었을 때 정적 표시를 확인했다. 기존 자동 테스트 198개 통과. [모션 기준](design/motion.md#popup-cue-shimmer) · [검증 근거](sources.md#popup-cue-shimmer-test)
+
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 
 공개 빌드 **1.13.81-0cd592f8**. 테스트판 369~370의 우주 재료·원화·원고와 수첩 열람 기능을 공개 게임에 연결했다. 6개 임무에서 이전 공개 저장의 보상 1회 지급·재료 3개 제작을 대조했고, 390px 브라우저에서 한영 21편 열람 및 읽음 저장 복원을 확인했다. 공개판 자동 테스트 38개 통과. [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/47296687080) · [한국어·영어 원고](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/travel-chapters.mjs) · [탐험 조건과 보상](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/star-trips.mjs)
