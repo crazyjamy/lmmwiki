@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 처음 안내와 설정 공통 행 공개
+
+프로젝트 담당자의 공개 반영 승인에 따라 테스트판 374·375의 안내 다시 보기, 설정 행, 글자 크기를 공개 빌드 **1.13.81-24410ed1**에 반영했다. [설정 공통 행](design/components.md#settings-action-rows) · [처음 안내 다시 보기](design/components.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type) · [배포 확인](sources.md#settings-ui-public)
+
 ## 2026-12-04 · 처음 안내의 원형 점과 설정 목록 행
 
 프로젝트 담당자가 페이지 표시 모양, 글자 크기, 설정 상하단 디자인의 통일을 요청했다. 테스트판 375에서 현재 장을 원의 채움으로 표시하고 설정 바로가기·도움말·기록 관리에 같은 행을 적용했다. 도감의 단서, 보관함 안내, 상점 버튼의 글자 크기도 조정했다. [컴포넌트](design/components.md#settings-action-rows) · [글자 크기](design/type-spacing.md#settings-guide-type) · [검증](sources.md#settings-ui-test)

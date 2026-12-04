@@ -6,9 +6,9 @@
 
 # 전체 목차
 
-공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
+공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type)
 
-테스트판 **375** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type)
+이전 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
 
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 

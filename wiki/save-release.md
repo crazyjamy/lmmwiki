@@ -6,6 +6,10 @@
 
 # 저장과 배포
 
+## 2026-12-04 · 처음 안내 다시 보기와 설정 화면
+
+공개 빌드 **1.13.81-24410ed1**. 테스트판 374·375의 UI를 공개 게임에 반영했다. 첫 방문 안내와 설정에서 여는 다시 보기의 진입 경로를 각각 확인했다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [공개판 확인 기록](sources.md#settings-ui-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47308506927)
+
 ## 2026-12-04 · 별·가구 팝업의 은청색 쉬머
 
 테스트판 373에서 승인한 단서와 장식 재료의 순서·밝기·속도를 공개 빌드 **1.13.81-e2b9e94e**에 반영했다. [모션 가이드](design/motion.md#popup-cue-shimmer) · [공개 게임](https://crazyjamy.github.io/dustgame/) · [배포 결과](https://github.com/crazyjamy/dustgame/actions/runs/47302733341)
