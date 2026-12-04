@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-[별·가구 팝업의 단서와 장식 재료 강조 · 테스트판 372](design/motion.md#popup-cue-shimmer)
+[별·가구 팝업의 단서와 장식 재료 강조 · 테스트판 373](design/motion.md#popup-cue-shimmer)
 
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 
