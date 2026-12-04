@@ -6,6 +6,10 @@
 
 # 저장과 배포
 
+## 2026-12-04 · 소리·설치물 효과 팝업과 설정 복귀
+
+공개 빌드 **1.13.81-fa0d4e34**에 테스트판 376·377의 설정 팝업을 적용했다. 설정에서 연 하위 화면은 왼쪽 화살표로 직전 화면의 위치를 복원하고, 오른쪽 ×로 게임에 돌아간다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [검증 경로](sources.md#settings-navigation-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47312775517)
+
 ## 2026-12-04 · 처음 안내 다시 보기와 설정 화면
 
 공개 빌드 **1.13.81-24410ed1**. 테스트판 374·375의 UI를 공개 게임에 반영했다. 첫 방문 안내와 설정에서 여는 다시 보기의 진입 경로를 각각 확인했다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [공개판 확인 기록](sources.md#settings-ui-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47308506927)

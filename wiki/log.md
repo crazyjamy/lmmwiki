@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 설정 하위 팝업과 뒤로가기 공개
+
+담당자의 공개 요청으로 테스트판 376·377을 공개 빌드 **1.13.81-fa0d4e34**에 반영했다. ‘소리와 화면 효과’와 ‘설치물 효과와 중첩 규칙 보기’를 각각 공통 크기의 팝업에서 열고, 헤더 왼쪽 화살표로 설정의 원래 항목에 돌아갈 수 있다. [디자인 기준](design/components.md#settings-popup-back) · [공개판 확인 기록](sources.md#settings-navigation-public)
+
 ## 2026-12-04 · 테스트판 377 설치물 효과표 팝업
 
 프로젝트 담당자의 요청으로 ‘설치물 효과와 중첩 규칙 보기’를 소리 설정과 같은 별도 팝업으로 옮겼다. 표를 끝까지 읽고 뒤로가면 설정 목록의 원래 항목으로 돌아간다. [컴포넌트 기준](design/components.md#settings-popup-back) · [검증](sources.md#furniture-effects-popup-test)

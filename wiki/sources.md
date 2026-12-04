@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="settings-navigation-public"></a>
+
+## 2026-12-04 · 공개판 설정 탐색과 설치물 효과표 확인
+
+공개 빌드 **1.13.81-fa0d4e34**. 360×640·390×844·1280×800 브라우저에서 한국어·영어로 이전 공개판의 설치물 20종과 Lv.1·Lv.10 효과 및 설명을 대조했다. 소리와 설치물 효과 팝업의 크기가 같고 마지막 행까지 스크롤해도 헤더가 유지됐다. 헤더 화살표·브라우저 뒤로가기·Escape로 목록의 스크롤과 포커스를 복원하고, ×로 게임에 복귀하는 동작을 확인했다.
+
+처음 안내 다시 보기, 성장과 골드 안내, 자세한 게임 설명, 라이선스, 성장 지도 안의 이야기, 불러오기·복구 미리보기, 새로 시작 확인을 각각 열고 돌아왔다. 소리·화면 설정은 새로고침 뒤에도 유지됐다. 공개판 자동 테스트 38개 통과. [게임 소스](https://github.com/crazyjamy/dustgame/commit/fa0d4e34f30aff4284da28dfc604f202539d3de4) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47312775517) · [설정 팝업 기준](design/components.md#settings-popup-back)
+
 <a id="furniture-effects-popup-test"></a>
 
 ## 2026-12-04 · 테스트판 377 설치물 효과 팝업 검증
