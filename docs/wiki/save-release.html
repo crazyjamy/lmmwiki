@@ -19,7 +19,15 @@
 <h2 id="itchio의-첫-실행-언어와-게임-실행-집계">itch.io의 첫 실행 언어와 게임 실행 집계</h2>
 <p>2026-12-04 · 테스트판 379와 itch.io 업로드용 <code>where-stars-stay-itch.zip</code>은 저장된 언어가 없을 때 첫 안내부터 영어로 연다. 언어를 이미 선택한 플레이어는 저장된 한국어 또는 영어로 시작한다. 언어 항목이 없는 예전 설정은 나머지 값을 유지하며 영어를 기본으로 사용한다. GitHub Pages 공개 빌드 1.13.81-4c38fe76의 기본 언어는 한국어다.</p>
 <p>itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. itch.io의 게임 프레임이 시작될 때 <code>itch_game_open</code>을 한 번 보낸다. 한 사람이 새로고침하면 실행 횟수가 한 번 늘어난다. 게임 소개 페이지만 본 방문은 이 이벤트에 포함되지 않는다. 운영자는 업로드 후 게임을 실행하고 GA4 <strong>보고서 → 실시간 → 이벤트 이름별 이벤트 수</strong>에서 확인한다. <a href="https://support.google.com/analytics/answer/9271392?hl=ko">Google 실시간 보고서</a></p>
-<p>배포 ZIP은 공개 빌드 1.13.81-4c38fe76에서 만들었고, itch.io 빌드 표기는 1.13.81-4c38fe76-itch.1이다. 브라우저에서 ZIP의 파일을 서로 다른 도메인의 페이지와 게임 프레임으로 열어 영어 첫 실행, 한국어 선택 후 재접속, 영어로 재전환, 분석 태그가 차단된 경우의 플레이를 확인했다. 실제 Google 태그가 만든 요청을 전송 직전에 검사해 게임을 열 때마다 <code>itch_game_open</code>이 한 번 기록되는 것을 확인했다. 전달한 ZIP의 파일 97개는 <a href="https://github.com/crazyjamy/dustgame/tree/4f92501fe96e79894b1656096a24d949d8c46b19/web">게임 저장소의 itch.io 빌드 소스</a>와 일치한다. <a href="https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md#itch-html5">게임 배포 문서</a>에 같은 파일명으로 ZIP을 다시 만드는 명령과 업데이트 절차를 기록했다. itch.io 실서비스 업로드와 GA4 운영 보고서 수신은 미확인이다.</p>
+<p>첫 배포 ZIP은 공개 빌드 1.13.81-4c38fe76에서 만들었고, itch.io 빌드 표기는 1.13.81-4c38fe76-itch.1이다. 브라우저에서 ZIP의 파일을 서로 다른 도메인의 페이지와 게임 프레임으로 열어 영어 첫 실행, 한국어 선택 후 재접속, 영어로 재전환, 분석 태그가 차단된 경우의 플레이를 확인했다. 실제 Google 태그가 만든 요청을 전송 직전에 검사해 게임을 열 때마다 <code>itch_game_open</code>이 한 번 기록되는 것을 확인했다. 전달한 ZIP의 파일 97개는 <a href="https://github.com/crazyjamy/dustgame/tree/4f92501fe96e79894b1656096a24d949d8c46b19/web">게임 저장소의 itch.io 빌드 소스</a>와 일치한다. <a href="https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md#itch-html5">게임 배포 문서</a>에 같은 파일명으로 ZIP을 다시 만드는 명령과 업데이트 절차를 기록했다. itch.io 실서비스 업로드와 GA4 운영 보고서 수신은 미확인이다.</p>
+<h3 id="영어-문구와-기존-저장-기록">영어 문구와 기존 저장 기록</h3>
+<p>2026-12-04 · 프로젝트 담당자의 영어판 점검 요청에 따라 테스트판 380과 itch.io 빌드 <code>1.13.81-4c38fe76-itch.2</code>의 문구를 수정했다. 업로드 파일명은 <code>where-stars-stay-itch.zip</code>이다. <a href="https://github.com/crazyjamy/dustgame/tree/c9adbff26b5e9f9337d31b8bfa09883875720570/web">itch.io 빌드 소스</a></p>
+<ul>
+<li>설치물은 설정·나리의 임무·보관함·별 상세에서 <em>Furniture</em>로 부른다. 설치물에 붙이는 장식은 <em>ornament</em>로 구분한다.</li>
+<li>버튼에는 행동을 쓴다. 보상과 효과는 수량과 발생 조건을 함께 표시한다. 예를 들어 <em>Collect sparkles</em>는 받기 버튼이고, <em>+1 sparkle for a new postcard</em>는 새 엽서 한 장을 받았을 때의 추가 효과다.</li>
+<li>탐험 메모는 별이 보고 들은 일을 자기 목소리로 들려준다. 생활 수첩은 이미 저장된 한국어 원문도 선택 언어로 표시한다. 플레이어가 붙인 별명은 엽서 안에서도 그대로 쓴다.</li>
+<li>영어 점검에는 처음 안내, 성장·골드 예시, 성장 지도 보상, 설치물 효과표, 장식 제작, 탐험 발견과 과거 수첩을 포함한다. 언어 선택지의 ‘한국어’는 한국어 사용자가 알아볼 수 있게 원어로 표시한다.</li>
+</ul>
 <p><a id="reading-dialog-width-public"></a></p>
 <h2 id="2026-12-04--설치물-효과표와-pc-팝업-너비"><span class="heading-date">2026-12-04</span>설치물 효과표와 PC 팝업 너비</h2>
 <p>공개 빌드 <strong>1.13.81-4c38fe76</strong>. 공개판 코드로 360·390·700·701·1280px 화면에서 설치물 효과표와 소리 설정의 크기를 비교했다. 한국어·영어에서 설치물 20종의 Lv.1·Lv.10 효과가 이전과 같고, 표의 마지막 행에서 뒤로가면 설정 목록의 원래 위치와 선택 항목이 복원됐다. 공개판 자동 테스트 38개 통과. <a href="https://github.com/crazyjamy/dustgame/commit/4c38fe76e7572409787314cc9175cd175817b8ae">게임 소스</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/47315619478">Pages 배포</a> · <a href="design/components.html#reading-dialog-size">디자인 기준</a></p>
