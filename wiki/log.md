@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-04 · 별·가구 팝업의 은청색 쉬머 공개
+
+프로젝트 담당자의 승인에 따라 테스트판 373의 밝기와 한 문장씩 재생하는 방식을 공개 빌드 **1.13.81-e2b9e94e**에 반영했다. [모션 기준](design/motion.md#popup-cue-shimmer) · [공개판 검증](sources.md#popup-cue-shimmer-test) · [배포 결과](https://github.com/crazyjamy/dustgame/actions/runs/47302733341)
+
 ## 2026-12-04 · 테스트판 373 단서와 장식 재료의 쉬머 밝기
 
 프로젝트 담당자의 요청으로 쉬머 중심과 양옆을 한 톤 밝게 조정했다. 헬리아의 다음 단서와 미세중력 온실의 다음 레벨·장식 재료에서 새 색상과 한 줄당 3.2초의 순차 재생을 확인했다. [모션 기준](design/motion.md#popup-cue-shimmer)

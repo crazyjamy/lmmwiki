@@ -16,7 +16,7 @@
 
 <a id="popup-cue-shimmer"></a>
 
-### 은하계 팝업의 단서와 장식 재료 · 2026-12-04 테스트판 373
+### 은하계 팝업의 단서와 장식 재료 · 2026-12-04 공개 기준
 
 안내 문구는 열자마자 모두 읽을 수 있다. 솔라 등 별의 ‘다음 단서’는 한 문장씩 강조한다. 가구에 ‘다음 레벨’과 ‘장식 재료’가 함께 보이면 위쪽 안내를 마친 뒤 아래 안내를 강조한다.
 
@@ -24,7 +24,7 @@
 - 안내 한 문장마다 300ms 쉬고 표시 한 줄당 3200ms 동안 재생한다. 은하계에서 별이나 가구 팝업을 열 때마다 한 차례 재생한다. 열린 채로 두면 마지막 문장에서 멈추고, 같은 팝업 안에서 정보가 갱신될 때는 새 문구만 강조한다.
 - 시스템의 동작 줄이기나 강제 색상이 켜져 있거나 게임에서 시각 효과를 끄면 본문만 표시한다.
 
-[테스트와 검증 기록](../sources.md#popup-cue-shimmer-test)
+공개 빌드 **1.13.81-e2b9e94e**. [공개 게임 소스](https://github.com/crazyjamy/dustgame/commit/e2b9e94ed5223eaa4fcbffccb8fb641db236345a) · [테스트와 검증 기록](../sources.md#popup-cue-shimmer-test)
 
 <a id="motion-tokens"></a>
 
@@ -143,6 +143,7 @@
 | 조작 아이콘 | `--motion-icon-gesture` 420ms | `--motion-easing-gesture`(ease-in-out)로 한 번 재생. 도감 타일은 `--motion-icon-stagger` 40ms씩 두 번까지 늦게 시작하고, 마지막 타일 뒤 `--motion-icon-rest` 70ms 후 다시 재생 가능 |
 | 주요 버튼의 반사 | `--motion-command-reflection` 480ms | `--motion-easing-settle`로 한 번 통과 |
 | 모험·별자리 엽서의 광택 | `--motion-postcard-reveal` 1250ms | 열 때 `--motion-easing-gesture`로 한 번. 마우스 이동이나 터치에는 기울임 `--motion-settle`, 광택 농도 `--motion-state`를 쓰고 둘 다 `--motion-easing-settle`로 복귀 |
+| 별·가구 팝업의 안내 | `--motion-cue-shimmer` 표시 줄당 3200ms | 문장마다 300ms 쉬고 `--motion-easing-linear`로 한 문장씩 강조 |
 | 처음 읽는 이야기의 빛 | `--motion-story-shimmer` 표시 줄당 2000ms | `--motion-easing-linear`로 문장을 차례로 비춤 |
 
 **적용과 변경.** 화면 CSS는 `transition: transform var(--motion-settle) var(--motion-easing-settle)`처럼 값을 참조한다. 같은 동작이 여러 화면에 생기면 공통 역할 이름을 재사용한다. 시간을 바꿀 때는 선언 파일을 먼저 고치고, 이 표와 해당 컴포넌트의 설명을 함께 갱신한다. 탐험 소요 시간, 알림을 읽는 시간, 별의 배경 궤도는 각 기능의 기준을 따른다.
@@ -156,7 +157,7 @@
 | 모션 | 시간과 상태 |
 | --- | --- |
 | 버튼 반사 | `--motion-command-reflection` 480ms, 사용 가능한 주요 버튼과 이야기의 다음 버튼에 호버·포커스로 한 번 재생. 터치에서는 누르는 중 표면이 바뀝니다. |
-| 이야기·다음 단서 쉬머 | `--motion-story-shimmer` 2000ms × 표시 줄 수. 문장을 차례로 재생하고 글자는 제자리에 둡니다. 처음 읽는 이야기와 단서에 적용하며, 같은 내용의 재생 이력은 뷰에서 관리합니다. 이전 기록에서는 이 효과를 ‘스켈레톤 애니메이션’으로 표기했습니다. |
+| 처음 읽는 이야기의 쉬머 | `--motion-story-shimmer` 2000ms × 표시 줄 수. 글자를 제자리에 두고 문장을 차례로 강조한다. 별·가구의 안내에는 [팝업 단서 기준](#popup-cue-shimmer)을 적용한다. |
 | 골드·반짝이 수령 | 수령 가능 골드 아이콘은 3초 주기로 첫 22% 동안 1회전. 획득 숫자는 1.35초 동안 표시·페이드하며 아이콘은 조작한 지점에서 해당 재화 잔액으로 이동합니다. |
 | 별과 배경 | 은하계 배경 두 레이어는 120초와 84초로 이동. 탐험 중 별의 궤도는 해당 탐험 시간과 진행 시간에 맞춰 재생. 방 안 별의 이동과 포즈는 기본 CSS의 `dust-drift` 및 `.dust-lift`를 사용합니다. |
 
