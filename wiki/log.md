@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-05 · 별 상세 카드 배경 수정
+
+공개판 트리톤 화면에서 팝업과 세 항목이 같은 배경 토큰을 쓰던 문제를 수정했다. 팝업 바탕을 한 단계 낮춰 이야기·설치물·성장 카드가 구분된다. [화면 기준](design/screens.md#star-profile-priority) · [공개 게임 수정](https://github.com/crazyjamy/dustgame/commit/196484778377eb12dbf1a5a178f2fdf3d5119965)
+
 ## 2026-12-05 · 별 상세 공개 반영
 
 담당자의 공개 승인에 따라 테스트판에서 확정한 별 상세 배치를 공개 게임에 통합했다. 대사와 손길 안내를 먼저 표시하고 첫 만남 소개는 이야기 안으로, 계열·희귀도는 도감으로 옮겼다. 획득 퀘스트와 설치물 이름은 한 면에 두 줄로 구성했다. 성장·조합과 설치물 상세는 별도 팝업으로 열리며 손길 반응 때 아래 목록 위치를 유지한다. 테스트판 자동 검사 202개 통과. [화면 기준](design/screens.md#star-profile-priority) · [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/5943333206fe5b64e9f6d6e9a7a1c8ebdf50a1af)
