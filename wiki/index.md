@@ -6,7 +6,9 @@
 
 # 전체 목차
 
-공개 빌드 **1.13.81-62763bb2** · [별 상세·첫 만남·좋아하는 설치물](design/screens.md#star-profile-priority)
+공개 빌드 **1.13.81-4fccfc45** · [설치물 카드 하단 보조 버튼](design/components.md#card-footer-action)
+
+이전 공개 빌드 **1.13.81-62763bb2** · [별 상세·첫 만남·좋아하는 설치물](design/screens.md#star-profile-priority)
 
 이전 테스트판 **379** · [itch.io의 영어 첫 실행과 게임 실행 집계](save-release.md#itch-launch)
 

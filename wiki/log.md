@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-05 · 설치물 카드 하단 보조 버튼 공개
+
+테스트판 395에서 확정한 배치를 별 상세에 배포했다. 상태별 하단 행동, 전체 폭 구분선과 터치 영역을 [컴포넌트 가이드](design/components.md#card-footer-action)에 기록했다. 다른 화면은 검토 대상으로만 살폈다. [공개 변경](https://github.com/crazyjamy/dustgame/commit/01efead6a05f6d1293763db9e6694c7b0cd6abe1)
+
 ## 2026-12-05 · 별 상세 카드 배경 수정
 
 공개판 트리톤 화면에서 팝업과 세 항목이 같은 배경 토큰을 쓰던 문제를 수정했다. 팝업 바탕을 한 단계 낮춰 이야기·설치물·성장 카드가 구분된다. [화면 기준](design/screens.md#star-profile-priority) · [공개 게임 수정](https://github.com/crazyjamy/dustgame/commit/196484778377eb12dbf1a5a178f2fdf3d5119965)
