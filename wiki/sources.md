@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="individual-farewell-source"></a>
+
+## 2026-12-07 · 남은 별의 성장과 배웅 결정 근거
+
+프로젝트 담당자가 같은 종류의 별이 서로 다른 수로 남는 상황을 제기하고, 첫 배웅과 이후의 개별 배웅을 구분하는 제안을 승인했다. 승인 요청 원문은 “제안한 정책으로 정리해서 위키에 정리해줘”이다. [확정한 정책](dust-growth.md#individual-farewell) · [기존 마지막 관측 공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
+
 ## 2026-12-06 · 작은 상점의 확장 카드
 
 프로젝트 담당자가 제공한 Lv.3 상점 화면과 기존 진행률·카드 하단 버튼 가이드, 테스트판 415의 브라우저 실측을 기준으로 정리했다. [표시 기준](design/components.md#shop-galaxy-card) · [확인 기록](log.md#shop-galaxy-ui-test)
