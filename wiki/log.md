@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-06 · 마지막 관측 정책과 테스트판 400의 양면 엽서
+
+고양이 개발자 제니. 수집 별 50종의 배웅 조건, 같은 종류의 마지막 탄생, 성장 완료 후의 돌봄과 기존 개체 처리 기준을 기록했다. 테스트판 400(소스 `afe3871d`)에 양면 엽서 50장과 한국어·영어 마지막 이야기, 출처가 있는 루미의 노트를 배포했다. 미리보기에서 엽서를 넘겨도 배웅이나 획득 처리는 일어나지 않는다. [성장 정책](dust-growth.md#final-observation) · [원고와 검증 기록](sources.md#final-postcard-sources) · [테스트판 엽서](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
+
 ## 2026-12-05 · 테스트판 399까지의 나리·루미 카드 디자인 공개
 
 담당자의 공개 배포 요청에 따라 테스트판 396~399의 화면 변경을 공개 게임에 반영했다. 나리의 별 단서는 제목부터 추천 변경까지 한 카드로 묶고, 관련 테마는 별도 카드와 ‘모든 테마 보기’를 유지한다. 은하계 성장은 확장 전후 자리 수와 반짝이 필요량·보유량을 표시하고 첫 이야기를 카드 하단에서 연다. 루미의 날짜별 관측 기록은 선택한 날의 별자리와 그날 모은 이야기를 나누어 보여 준다. 앞서 공개한 별 상세의 설치물 버튼과 같은 구분선·터치 영역을 쓴다. [화면별 기준](design/screens.md#nari-lumi-cards) · [공통 버튼](design/components.md#card-footer-action) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
