@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-2026-12-07 **확정 정책 · 게임 적용 전** · [첫 배웅 뒤에 남은 별의 성장과 개별 배웅](dust-growth.md#individual-farewell)
+테스트판 **416** · [은하계 50자리와 별 50종](room-furniture.md#galaxy-capacity) · [첫 배웅 뒤에 남은 별의 성장과 개별 배웅](dust-growth.md#individual-farewell)
 
 테스트판 **415** · [작은 상점의 은하계 확장 카드](design/components.md#shop-galaxy-card)
 

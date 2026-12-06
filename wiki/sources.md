@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="galaxy-companion-test"></a>
+
+## 2026-12-07 · 은하계 자리와 남은 별의 테스트 기준
+
+프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture.md#early-expansions) · [테스트 장면](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&scene=companions&star=crumb) · [검증 기록](log.md#galaxy-companion-test)
+
 <a id="individual-farewell-source"></a>
 
 ## 2026-12-07 · 남은 별의 성장과 배웅 결정 근거
