@@ -6,7 +6,9 @@
 
 # 전체 목차
 
-공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
+공개 빌드 **1.13.81-48f91ccf** · [설정에서 DEV 장면 선택과 일반 은하계로 돌아가기](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099)
+
+이전 공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
 
 이전 공개 빌드 **1.13.81-4b77a076** · [나리 추천 카드와 루미 별자리 달력](design/screens.md#nari-lumi-cards) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
 
@@ -86,7 +88,7 @@
 
 - [저장과 배포](save-release.md)
 
-  브라우저 저장, 기록 이동, 버전과 배포 확인 범위 · [일반 테스트와 DEV 장면의 진입 방법, 저장 범위](save-release.md#dev-scenes) · [게임 저장소의 웹·iOS·Android 구조](save-release.md#platform-structure)
+  브라우저 저장, 기록 이동, 버전과 배포 확인 범위 · [공개 게임과 테스트판의 DEV 진입 방법, 저장 범위](save-release.md#dev-scenes) · [게임 저장소의 웹·iOS·Android 구조](save-release.md#platform-structure)
 
 - [확인이 필요한 사항](open-questions.md)
 
