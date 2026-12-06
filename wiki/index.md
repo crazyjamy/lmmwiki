@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+테스트판 **415** · [작은 상점의 은하계 확장 카드](design/components.md#shop-galaxy-card)
+
 테스트판 **414** · [첫 두 번의 은하계 확장에 골드 사용](room-furniture.md#early-expansions) · [재화 선택과 재접속 확인](log.md#early-expansion-test)
 
 공개 빌드 **1.13.81-ca18517a** · [DEV 모드 팝업의 전환과 장면 선택](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)

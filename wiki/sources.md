@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+## 2026-12-06 · 작은 상점의 확장 카드
+
+프로젝트 담당자가 제공한 Lv.3 상점 화면과 기존 진행률·카드 하단 버튼 가이드, 테스트판 415의 브라우저 실측을 기준으로 정리했다. [표시 기준](design/components.md#shop-galaxy-card) · [확인 기록](log.md#shop-galaxy-ui-test)
+
 ## 2026-12-06 · 초반 은하계 확장 비용
 
 프로젝트 담당자가 제보한 재화 적립 속도 차이와 첫 두 확장에 대한 테스트 승인, 테스트판 414 소스 `86b79049`, 기존 저장과 DEV 장면의 재접속 확인을 근거로 기록했다. [정책과 가격표](room-furniture.md#early-expansions) · [검증 결과](log.md#early-expansion-test)
