@@ -6,7 +6,9 @@
 
 # 전체 목차
 
-공개 빌드 **1.13.81-48f91ccf** · [설정에서 DEV 장면 선택과 일반 은하계로 돌아가기](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099)
+공개 빌드 **1.13.81-ca18517a** · [DEV 모드 팝업의 전환과 장면 선택](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)
+
+이전 공개 빌드 **1.13.81-48f91ccf** · [설정에서 DEV 장면 선택과 일반 은하계로 돌아가기](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099)
 
 이전 공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
 

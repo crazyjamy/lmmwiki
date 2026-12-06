@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+## 2026-12-06 · DEV 모드 전용 팝업
+
+프로젝트 담당자가 DEV 켜기·끄기와 원하는 장면 선택을 한 팝업에 배치하고 위키에 정책으로 기록하도록 요청했다. [확정 정책](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)
+
 ## 2026-12-06 · 공개판 DEV 장면 선택 근거
 
 프로젝트 담당자가 공개 게임 설정에 DEV 스위치를 두고 테스트 사이트의 장면 선택을 이용할 수 있도록 요청했다. 테스트판 412의 장면 목록을 기준으로 공개판의 별·재화·엽서 저장 경로와 연습 종료 후 복귀를 확인했다. [정책과 확인 경로](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099) · [장면별 테스트](https://github.com/crazyjamy/dustgame/blob/48f91ccfff475e482ce435d755c6fc229890116e/tests/dev-scenes.test.mjs)
