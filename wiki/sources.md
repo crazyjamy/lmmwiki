@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+## 2026-12-06 · 초반 은하계 확장 비용
+
+프로젝트 담당자가 제보한 재화 적립 속도 차이와 첫 두 확장에 대한 테스트 승인, 테스트판 414 소스 `86b79049`, 기존 저장과 DEV 장면의 재접속 확인을 근거로 기록했다. [정책과 가격표](room-furniture.md#early-expansions) · [검증 결과](log.md#early-expansion-test)
+
 ## 2026-12-06 · DEV 모드 전용 팝업
 
 프로젝트 담당자가 DEV 켜기·끄기와 원하는 장면 선택을 한 팝업에 배치하고 위키에 정책으로 기록하도록 요청했다. [확정 정책](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)

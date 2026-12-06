@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+테스트판 **414** · [첫 두 번의 은하계 확장에 골드 사용](room-furniture.md#early-expansions) · [재화 선택과 재접속 확인](log.md#early-expansion-test)
+
 공개 빌드 **1.13.81-ca18517a** · [DEV 모드 팝업의 전환과 장면 선택](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)
 
 이전 공개 빌드 **1.13.81-48f91ccf** · [설정에서 DEV 장면 선택과 일반 은하계로 돌아가기](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099)
