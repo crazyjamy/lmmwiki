@@ -6,9 +6,9 @@
 
 # 전체 목차
 
-테스트판 **400** · [마지막 관측과 성장 완료 정책](dust-growth.md#final-observation) · [별 50종의 마지막 관측 엽서 미리보기](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
+공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
 
-공개 빌드 **1.13.81-4b77a076** · [나리 추천 카드와 루미 별자리 달력](design/screens.md#nari-lumi-cards) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
+이전 공개 빌드 **1.13.81-4b77a076** · [나리 추천 카드와 루미 별자리 달력](design/screens.md#nari-lumi-cards) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
 
 이전 공개 빌드 **1.13.81-4fccfc45** · [설치물 카드 하단 보조 버튼](design/components.md#card-footer-action)
 

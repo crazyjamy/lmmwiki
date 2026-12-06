@@ -10,6 +10,7 @@
 
 ## 2026-12-06 · 마지막 관측 정책과 엽서 원고
 
+- 2026-12-06 프로젝트 담당자가 오늘 논의한 성장 정책 전체와 엽서의 5% 빛 반응, 글자 고정을 공개 게임에 반영하도록 확정했다. [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087) · [성장 완료와 저장 처리](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/star-lifecycle.mjs) · [50종 회귀 검증](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/tests/final-observation.test.mjs)
 - 기획 근거는 [전체 50종 공통 정책과 종류별 관측 소재](../raw/2026-12-06-final-observation/policy-ko.md)에 보관했다.
 - [한국어 원고](../raw/2026-12-06-final-observation/postcards-ko.md)와 [영어 원고](../raw/2026-12-06-final-observation/postcards-en.md)에 마지막 이야기, 이전 별의 앞면, 새 별의 뒷면, 루미의 천문 노트와 각 출처를 수록했다.
 - 게임의 50종 식별자와 양 언어 원고를 대조했다. 테스트판 400 소스에서 솔라의 한국어 엽서 앞뒷면과 관측 노트, 유로파의 영어 엽서 앞뒷면과 출처 링크를 브라우저에서 확인했다. 기존 자동 테스트 202개가 통과했다. [위키 정책](dust-growth.md#final-observation) · [테스트판 엽서](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
