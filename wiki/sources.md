@@ -14,6 +14,13 @@
 
 <a id="nari-mission-source"></a>
 
+
+<a id="homecoming-inventory-source"></a>
+
+## 2026-12-07 · 귀가의 별모빌 보유 카드와 귀환
+
+공개판에서 확인한 좌표와 두 차례 귀환의 수집 수는 [검증 기록](log.md#homecoming-inventory-check)에 남겼다. 구현과 대조할 때는 [귀환 연출·기념 엽서 변경](https://github.com/crazyjamy/dustgame/commit/24e19493)과 [보유 설치물 카드 변경](https://github.com/crazyjamy/dustgame/commit/55eeb99f)을 참고한다.
+
 ## 2026-12-07 · 별빛 임무지기 나리의 미션 정책
 
 이번 개편의 공개 빌드는 `1.13.81-cb523dae`다. [공개 버전 명세](../raw/2026-12-07-nari-missions/public-release-VERSION.json) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/cb523dae)
