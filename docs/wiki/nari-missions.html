@@ -16,7 +16,7 @@
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html" aria-current="page">나리의 미션 정책</a><ul class="side-sections"><li><a href="#오늘--무엇부터-하면-될까">오늘 · 무엇부터 하면 될까?</a></li><li><a href="#별의-부탁--하루-한-번-받는-고마움">별의 부탁 · 하루 한 번 받는 고마움</a></li><li><a href="#설치물--획득-조건-20개">설치물 · 획득 조건 20개</a></li><li><a href="#별-단서--다음에-만날-별">별 단서 · 다음에 만날 별</a></li><li><a href="#은하계-성장--이야기-보상과-기억-복원">은하계 성장 · 이야기 보상과 기억 복원</a></li><li><a href="#확인-이력">확인 이력</a></li></ul></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="별빛-임무지기-나리의-미션-정책">별빛 임무지기 나리의 미션 정책</h1>
 <ul>
-<li>기준 날짜: 2026-12-07 · 공개 웹판 v1.13.81 · 빌드 <code>1.13.81-cb523dae</code></li>
+<li>기준 날짜: 2026-12-07 · 공개 웹판 v1.13.81 · 빌드 <code>1.13.81-b2a4a356</code></li>
 <li>최종 수정일: 2026-12-07</li>
 <li>출처: <a href="sources.html#nari-mission-source">공개 버전 원본과 구현 근거</a></li>
 </ul>
@@ -58,7 +58,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>〈어제의 별빛〉은 나리가 처음 건네는 관측 엽서다. 날짜나 미션 획득과 관계없이 간직할 때까지 표시한다. 간직하면 같은 자리에 〈나보다 오래된 나〉가 이어진다. 두 편을 간직하면 오늘 탭에서 사라지며 보관한 엽서에서 다시 읽을 수 있다. ‘지금 할 일’은 목표와 행동·보상을 안내하며 나리와 루미의 노트는 이 카드에서 제외했다. <a href="https://github.com/crazyjamy/dustgame/blob/72af99ed/web/dust.mjs#L451-L471">관측 이야기</a></p>
+<p>〈어제의 별빛〉은 나리가 처음 건네는 관측 엽서다. 날짜나 미션 획득과 관계없이 간직할 때까지 표시한다. 간직하면 같은 자리에 〈나보다 오래된 나〉가 이어진다. 두 편을 간직하면 오늘 탭에서 사라지며 모은 별 → 엽서 → 이야기 엽서에서 다시 읽을 수 있다. 나리 구역은 간직한 편을 0/2~2/2로 표시하며, 각 카드를 누르면 해당 편이 열린다. <a href="design/screens.html#collection-postcard-tabs">엽서 종류별 집계</a> ‘지금 할 일’은 목표와 행동·보상을 안내하며 나리와 루미의 노트는 이 카드에서 제외했다. <a href="https://github.com/crazyjamy/dustgame/blob/72af99ed/web/dust.mjs#L451-L471">관측 이야기</a></p>
 <h2 id="별의-부탁--하루-한-번-받는-고마움">별의 부탁 · 하루 한 번 받는 고마움</h2>
 <p>은하계에 머무는 <strong>별 한 마리마다</strong> 부탁 하나가 생긴다. 같은 종류도 각자 받을 수 있다. 보관 중이거나 탐험에 나간 별은 대상에서 빠진다. 한국 시간 **자정(00:00)**에 부탁이 바뀐다. <a href="https://github.com/crazyjamy/dustgame/blob/72af99ed/web/dust-life.mjs#L99-L109">부탁 배정과 수령</a></p>
 <div class="table-wrap"><table>

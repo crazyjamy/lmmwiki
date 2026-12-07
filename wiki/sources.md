@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-07 · [엽서 탭 개편 공개 코드](https://github.com/crazyjamy/dustgame/blob/b2a4a356/web/dust.mjs)와 [버전 명세](../raw/2026-12-07-story-postcards/VERSION.json)를 근거로 두 탭 구성과 수집 장수 기준을 갱신했다.
+
 <a id="nari-mission-source"></a>
 
 ## 2026-12-07 · 별빛 임무지기 나리의 미션 정책

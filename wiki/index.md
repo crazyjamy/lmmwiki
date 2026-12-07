@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+공개 빌드 **1.13.81-b2a4a356** · [두 엽서 탭과 수집 기준](design/screens.md#collection-postcard-tabs)
+
 공개 빌드 **1.13.81-cb523dae** · [나리의 미션과 관측 엽서](nari-missions.md) · [기억 카드와 뒤로가기 디자인](design/screens.md)
 
 2026-12-07 공개 · 은하계 초반 골드 확장과 남은 별의 개별 성장·배웅. [공개 변경](https://github.com/crazyjamy/dustgame/commit/10d7c32d2dda987e4edfd02bdabef898c29309e1)

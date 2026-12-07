@@ -6,6 +6,8 @@
 
 # 변경 기록
 
+2026-12-07 · 모은 별의 엽서를 모험과 이야기 두 탭으로 정리했다. 나리의 두 편에 공통 엽서 카드를 적용했다. [화면과 집계](design/screens.md#collection-postcard-tabs) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/b2a4a356)
+
 <a id="shelter-final-return"></a>
 
 ## 2026-12-07 · 공개 게임에서 마지막 기억을 읽고 돌아오기
