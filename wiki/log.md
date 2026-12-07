@@ -6,6 +6,8 @@
 
 # 변경 기록
 
+2026-12-07 · 공개 게임의 모험·나리·별자리·마지막 관측에 같은 빈 상태 문단을 적용했다. 공개판의 모험 행동 버튼은 유지했다. [엽서 화면 기준](design/screens.md#collection-postcard-tabs) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/684f1263)
+
 2026-12-07 · 테스트 사이트 일반 모드에서 마지막 관측 0장일 때 미리보기 버튼이 없고 DEV 모드에서는 원고가 열리는 것을 확인했다. [엽서 표시 기준](design/screens.md#collection-postcard-tabs) · [DEV 미리보기](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final)
 
 2026-12-07 · 모은 별의 엽서를 모험과 이야기 두 탭으로 정리했다. 나리의 두 편에 공통 엽서 카드를 적용했다. [화면과 집계](design/screens.md#collection-postcard-tabs) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/b2a4a356)

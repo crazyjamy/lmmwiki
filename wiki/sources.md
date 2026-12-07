@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-07 · [공개 게임의 엽서 빈 상태 변경](https://github.com/crazyjamy/dustgame/commit/684f1263)을 기준으로 네 구역의 안내 표시 방식을 갱신했다.
+
 2026-12-07 · [엽서 탭 개편 공개 코드](https://github.com/crazyjamy/dustgame/blob/b2a4a356/web/dust.mjs)와 [버전 명세](../raw/2026-12-07-story-postcards/VERSION.json)를 근거로 두 탭 구성과 수집 장수 기준을 갱신했다.
 
 <a id="nari-mission-source"></a>
