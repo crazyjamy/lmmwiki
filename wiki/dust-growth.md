@@ -54,7 +54,7 @@
 
 **자리와 재화.** 새 별은 자신의 이름과 기록으로 시작한다. 이전 별의 배치 또는 보관 상태, 모인 골드와 생산 시간, 받을 반짝이, 그날의 부탁 수령 상태를 이어받는다. 탐험 보상은 귀환한 뒤 수령하고 배웅한다. 새 별을 처음 쓰다듬으면 엽서 뒷면의 첫인사를 들려준다.
 
-**테스트판에서 원고 미리보기.** ‘모은 별 → 엽서 → 이야기 엽서 → 마지막 관측 엽서 미리보기’에서 50종을 바로 고를 수 있다. 앞면과 뒷면을 뒤집고, 한국어·영어를 바꾸거나 마지막 이야기와 관측 노트를 펼쳐 본다. 미리보기는 소유 여부와 성장 조건에 관계없이 열리며 엽서 획득이나 성장 완료를 기록하지 않는다. [테스트 엽서 열기](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
+**테스트 사이트의 DEV 모드에서 원고 미리보기.** 일반 모드에서는 수집한 엽서와 추억을 열람한다. DEV 모드를 켜면 ‘모은 별 → 엽서 → 이야기 엽서 → 마지막 관측 엽서 미리보기’에서 50종을 바로 고를 수 있다. 앞면과 뒷면을 뒤집고, 한국어·영어를 바꾸거나 마지막 이야기와 관측 노트를 펼쳐 본다. 미리보기는 소유 여부와 성장 조건에 관계없이 열리며 엽서 획득이나 성장 완료를 기록하지 않는다. [테스트 엽서 열기](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
 
 [엽서 조작과 동작 줄이기](design/motion.md#final-letter-motion) · [정책 원문과 50종 관측 소재](../raw/2026-12-06-final-observation/policy-ko.md) · [한국어 원고 50종](../raw/2026-12-06-final-observation/postcards-ko.md) · [영어 원고 50종](../raw/2026-12-06-final-observation/postcards-en.md)
 
