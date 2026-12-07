@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+공개 빌드 **1.13.81-63a194af** · [귀가의 별모빌과 복원 보상 안내](design/screens.md#homecoming-mobile)
+
 공개 빌드 **1.13.81-684f1263** · [네 엽서 구역의 빈 상태 안내](design/screens.md#collection-postcard-tabs)
 
 공개 빌드 **1.13.81-b2a4a356** · [두 엽서 탭과 수집 기준](design/screens.md#collection-postcard-tabs)
