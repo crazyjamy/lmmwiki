@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-07 공개 · 은하계 초반 골드 확장과 남은 별의 개별 성장·배웅. [공개 변경](https://github.com/crazyjamy/dustgame/commit/10d7c32d2dda987e4edfd02bdabef898c29309e1)
+
 테스트판 **416** · [은하계 50자리와 별 50종](room-furniture.md#galaxy-capacity) · [첫 배웅 뒤에 남은 별의 성장과 개별 배웅](dust-growth.md#individual-farewell)
 
 테스트판 **415** · [작은 상점의 은하계 확장 카드](design/components.md#shop-galaxy-card)
