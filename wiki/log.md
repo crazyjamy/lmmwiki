@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-07 · 최고 성장 별의 홈 크기 공개 반영
+
+담당자의 공개 배포 요청에 따라 Lv.6 별의 홈 그림에 75%를 적용했다. 기존 저장의 별도 같은 레벨 판정으로 표시한다. [홈 크기 정책](room-furniture.md#home-star-size) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/b6791eafe71382dc9c52803b76558c32ec4ba9f4)
+
 ## 2026-12-07 · 최고 성장 별의 홈 표시
 
 담당자의 최고 성장 시 적용 요청으로 테스트판 446에 Lv.6 홈 그림 75% 자동 표시를 반영했다. DEV 비교 장면의 시작값도 75%로 조정했다. [홈 별 크기 정책](room-furniture.md#home-star-size)
