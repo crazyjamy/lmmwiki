@@ -14,6 +14,109 @@
 
 개편 전 공개 웹판 [버전 응답 원본](../raw/2026-12-07-nari-missions/live-VERSION.json)이 가리킨 빌드는 `1.13.81-72af99ed`다. [해당 소스 커밋](https://github.com/crazyjamy/dustgame/tree/72af99edef6622dea46f85d7e50c5fb38013593f/web)에서 [목표 추천](../raw/2026-12-07-nari-missions/progression.mjs)과 [설치물 획득 조건](../raw/2026-12-07-nari-missions/furniture-quests.mjs)을 원본으로 보관했다. [미션 정책](nari-missions.md)에 부탁·이야기 수령과 화면 구성의 근거도 연결했다.
 
+2026-12-07 · 프로젝트 담당자가 테스트판 417까지 논의한 은하계·별 정책과 화면의 공개 배포를 승인했다. 변경 범위는 초반 확장, 상점·성장 지도, 개별 성장과 배웅, 설정의 연습 장면이다. [공개 변경](https://github.com/crazyjamy/dustgame/commit/10d7c32d2dda987e4edfd02bdabef898c29309e1)
+
+<a id="galaxy-companion-test"></a>
+
+## 2026-12-07 · 은하계 자리와 남은 별의 테스트 기준
+
+프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture.md#early-expansions) · [테스트 장면](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&scene=companions&star=crumb) · [검증 기록](log.md#galaxy-companion-test)
+
+<a id="individual-farewell-source"></a>
+
+## 2026-12-07 · 남은 별의 성장과 배웅 결정 근거
+
+프로젝트 담당자가 같은 종류의 별이 서로 다른 수로 남는 상황을 제기하고, 첫 배웅과 이후의 개별 배웅을 구분하는 제안을 승인했다. 승인 요청 원문은 “제안한 정책으로 정리해서 위키에 정리해줘”이다. [확정한 정책](dust-growth.md#individual-farewell) · [기존 마지막 관측 공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
+
+## 2026-12-06 · 작은 상점의 확장 카드
+
+프로젝트 담당자가 제공한 Lv.3 상점 화면과 기존 진행률·카드 하단 버튼 가이드, 테스트판 415의 브라우저 실측을 기준으로 정리했다. [표시 기준](design/components.md#shop-galaxy-card) · [확인 기록](log.md#shop-galaxy-ui-test)
+
+## 2026-12-06 · 초반 은하계 확장 비용
+
+프로젝트 담당자가 제보한 재화 적립 속도 차이와 첫 두 확장에 대한 테스트 승인, 테스트판 414 소스 `86b79049`, 기존 저장과 DEV 장면의 재접속 확인을 근거로 기록했다. [정책과 가격표](room-furniture.md#early-expansions) · [검증 결과](log.md#early-expansion-test)
+
+## 2026-12-06 · DEV 모드 전용 팝업
+
+프로젝트 담당자가 DEV 켜기·끄기와 원하는 장면 선택을 한 팝업에 배치하고 위키에 정책으로 기록하도록 요청했다. [확정 정책](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)
+
+## 2026-12-06 · 공개판 DEV 장면 선택 근거
+
+프로젝트 담당자가 공개 게임 설정에 DEV 스위치를 두고 테스트 사이트의 장면 선택을 이용할 수 있도록 요청했다. 테스트판 412의 장면 목록을 기준으로 공개판의 별·재화·엽서 저장 경로와 연습 종료 후 복귀를 확인했다. [정책과 확인 경로](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099) · [장면별 테스트](https://github.com/crazyjamy/dustgame/blob/48f91ccfff475e482ce435d755c6fc229890116e/tests/dev-scenes.test.mjs)
+
+<a id="final-postcard-sources"></a>
+
+## 2026-12-06 · 마지막 관측 정책과 엽서 원고
+
+- 2026-12-06 프로젝트 담당자가 오늘 논의한 성장 정책 전체와 엽서의 5% 빛 반응, 글자 고정을 공개 게임에 반영하도록 확정했다. [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087) · [성장 완료와 저장 처리](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/star-lifecycle.mjs) · [50종 회귀 검증](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/tests/final-observation.test.mjs)
+- 기획 근거는 [전체 50종 공통 정책과 종류별 관측 소재](../raw/2026-12-06-final-observation/policy-ko.md)에 보관했다.
+- [한국어 원고](../raw/2026-12-06-final-observation/postcards-ko.md)와 [영어 원고](../raw/2026-12-06-final-observation/postcards-en.md)에 마지막 이야기, 이전 별의 앞면, 새 별의 뒷면, 루미의 천문 노트와 각 출처를 수록했다.
+- 게임의 50종 식별자와 양 언어 원고를 대조했다. 테스트판 400 소스에서 솔라의 한국어 엽서 앞뒷면과 관측 노트, 유로파의 영어 엽서 앞뒷면과 출처 링크를 브라우저에서 확인했다. 기존 자동 테스트 202개가 통과했다. [위키 정책](dust-growth.md#final-observation) · [테스트판 엽서](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
+
+<a id="settings-navigation-public"></a>
+
+## 2026-12-04 · 공개판 설정 탐색과 설치물 효과표 확인
+
+공개 빌드 **1.13.81-fa0d4e34**. 360×640·390×844·1280×800 브라우저에서 한국어·영어로 이전 공개판의 설치물 20종과 Lv.1·Lv.10 효과 및 설명을 대조했다. 소리와 설치물 효과 팝업의 크기가 같고 마지막 행까지 스크롤해도 헤더가 유지됐다. 헤더 화살표·브라우저 뒤로가기·Escape로 목록의 스크롤과 포커스를 복원하고, ×로 게임에 복귀하는 동작을 확인했다.
+
+처음 안내 다시 보기, 성장과 골드 안내, 자세한 게임 설명, 라이선스, 성장 지도 안의 이야기, 불러오기·복구 미리보기, 새로 시작 확인을 각각 열고 돌아왔다. 소리·화면 설정은 새로고침 뒤에도 유지됐다. 공개판 자동 테스트 38개 통과. [게임 소스](https://github.com/crazyjamy/dustgame/commit/fa0d4e34f30aff4284da28dfc604f202539d3de4) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47312775517) · [설정 팝업 기준](design/components.md#settings-popup-back)
+
+<a id="furniture-effects-popup-test"></a>
+
+## 2026-12-04 · 테스트판 377 설치물 효과 팝업 검증
+
+소스 `7eab913`. 테스트판 376의 펼침 목록과 새 팝업의 안내 문구 및 설치물 20종의 Lv.1·Lv.10 효과를 한국어·영어에서 대조했다. 360×640, 390×844, 1280×800 화면에서 소리 설정 팝업과 크기가 일치했다. 마지막 행까지 스크롤해도 헤더가 제자리에 있고, 뒤로가면 목록 위치와 선택 항목이 복원됐다. Escape·브라우저 뒤로가기와 ×로 게임 복귀도 확인했다. 자동 테스트 198개 통과. [설정 팝업 기준](design/components.md#settings-popup-back)
+
+<a id="settings-popup-back-test"></a>
+
+## 2026-12-04 · 설정 하위 팝업 탐색 검증
+
+테스트판 376, 소스 `6e11ec8`. 360×640·390×844·1280×800 브라우저에서 한국어·영어로 설정 하위 화면 아홉 곳을 열고 돌아와 항목 포커스와 목록 스크롤 위치가 복원되는지 확인했다. 성장 지도 안의 이야기에서 두 단계 뒤로가기, 안내 네 장 중 페이지 이동과 헤더 뒤로가기 구분, 브라우저 뒤로가기와 Escape, ×로 게임 복귀를 확인했다. 효과음·음량·움직임·반짝이 설정은 새로고침 뒤에도 유지됐다. 첫 방문 안내와 별 상세에서 직접 여는 골드 안내의 헤더도 확인했다. 자동 테스트 198개 통과. [설정 팝업 기준](design/components.md#settings-popup-back)
+
+<a id="settings-ui-public"></a>
+
+## 2026-12-04 · 처음 안내와 설정 공개판 확인
+
+공개 빌드 **1.13.81-24410ed1**. 공개판 코드로 360×640·390×844·1280×800 브라우저에서 나리 임무와 안내 다시 보기의 크기를 비교하고, 네 장의 이전·다음 버튼과 8px 원형 표시를 확인했다. 설정 행의 44px 터치 영역과 16px 항목명, 언어별 버튼 이름, 기록 내보내기, 불러오기·복구 미리보기와 취소를 확인했다. 공개판 자동 테스트 38개 통과.
+
+공개 주소의 버전과 HTML·스타일·게임 및 아이콘 모듈을 릴리스 파일과 대조했다. 공개 게임에서 설정 → 처음 안내 다시 보기로 들어가 원형 점과 페이지 이동을 확인했다. [게임 소스](https://github.com/crazyjamy/dustgame/commit/24410ed11f381bec6e2f1b7de7a324cc0c6d905c) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47308506927)
+
+<a id="settings-ui-test"></a>
+
+## 2026-12-04 · 테스트판 375 설정과 안내 검증
+
+소스 `e7ef2ea`. 360×640·390×844·1280×800 브라우저에서 설정 상하단 행의 글자 크기·아이콘 정렬과 최소 44px 높이를 확인했다. 한국어·영어에서 안내 네 장을 왕복해 점 네 개가 모두 8×8px을 유지하고 현재 장과 화면 읽기용 이름이 함께 바뀌는 것을 확인했다. 소리·효과 펼침, 설치물 표, 기록 파일 내려받기, 키보드로 파일 선택 후 불러오기 미리보기·취소, 새로 시작 확인창에서 돌아가기를 검사했다. 모바일·PC의 은하계·도감·보관함·상점에서 실제 글자 크기를 비교했다. 자동 테스트 198개 통과. [설정과 안내](design/components.md#settings-action-rows) · [글자 크기](design/type-spacing.md#settings-guide-type)
+
+<a id="welcome-replay-test"></a>
+
+## 2026-12-04 · 처음 안내 다시 보기 검증
+
+테스트판 374, 소스 `1cd23c3`. 프로젝트 담당자의 팝업 크기 통일과 아이콘 버튼 요청을 반영했다. ‘작은 기록과 설정 → 처음 안내 다시 보기’에서 네 장을 왕복하고 닫았다. 360×640, 390×844, 1280×800 화면에서 팝업 실측 크기는 각각 336×616, 366×700, 500×700px로 나리 임무와 같았다. 한국어·영어의 버튼 이름, 44×44px 터치 영역, 페이지 표시 위치를 확인했다. 새 플레이에서는 첫 안내를 거쳐 은하계에 진입했다. 자동 테스트 198개 통과. [컴포넌트 기준](design/components.md#welcome-replay)
+
+<a id="popup-cue-shimmer-test"></a>
+
+## 2026-12-04 · 별·가구 안내 모션 테스트
+
+공개 빌드 **1.13.81-e2b9e94e**. 공개판 자동 테스트 38개 통과. 공개 주소의 버전 정보와 HTML·스타일·모션 모듈을 릴리스 파일과 대조했다. 공개 게임의 기존 솔라 빛방울을 눌러 단서의 색과 재생 시간을 확인했다. 행성 고리를 다시 열어 다음 레벨 → 장식 재료 → 두 줄 모두 정지 순서를 브라우저에서 확인했다. [게임 소스](https://github.com/crazyjamy/dustgame/commit/e2b9e94ed5223eaa4fcbffccb8fb641db236345a) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47302733341)
+
+테스트판 373, 소스 `79314d0`. 헬리아와 미세중력 온실을 눌러 쉬머 중심색과 순차 재생을 브라우저에서 확인했다. 자동 테스트 198개 통과.
+
+테스트판 372, 소스 `2fb15f5`. 일반 모드의 유로파 팝업을 닫았다 다시 열어 같은 단서의 재생을 확인했다. DEV 장면에서는 미세중력 온실의 ‘다음 레벨’에서 빛이 이동하는 동안 ‘장식 재료’는 정지했고, 순서가 넘어간 뒤 마지막에는 두 문장 모두 멈췄다. 기존 자동 테스트 198개 통과.
+
+프로젝트 담당자의 동시 재생·속도·색감 수정 요청. 테스트판 371, 소스 `7121a67`. 같은 소스의 브라우저 DEV ‘가구 장식 제작’ 장면에서 솔라와 미세중력 온실을 눌러 안내의 활성 문장, 재생 간격과 정지를 확인했다. [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) · [디자인 기준](design/motion.md#popup-cue-shimmer)
+
+## 2026-12-04 · 공개판 탐험 재료와 이야기
+
+[한국어·영어 원고](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/travel-chapters.mjs) · [탐험 조건과 보상](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/star-trips.mjs) · [공개 원화](https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/space-items.mjs) · [실제 혜성 먼지의 감람석](https://ntrs.nasa.gov/citations/20220009318) · [달 현무암 표본](https://www.lpi.usra.edu/lunar/missions/apollo/apollo_15/samples/)
+
+<a id="ornament-layout-source"></a>
+
+## 2026-12-03 · 가구 장식 단서와 버튼 배치
+
+두 버전 통일 후 테스트판 자동 검사 198개가 통과했다. 가구 23종의 Lv.1 제작 제한, Lv.2의 재료 부족·충족, 최초 제작 비용, 저장 복원과 무료 재장착을 확인했다.
+
+이전 비교 기록 · 테스트판 347의 소스 `458dde38`에서 장식 제작 레벨, 재료 조건, 제작·관리 버튼의 표시 분기를 대조했다. 테스트판에서 검토한 배치를 공개판의 23종 가구에 적용했다. 공개판 소스의 브라우저 검증에서 보관함 → 보유 설치물 → 나무 스툴 Lv.2 → 잎새 발판 제작·장착을 확인했다. 새로고침 뒤 장식 관리에서 장착 상태를 다시 확인했다. 자동 테스트 38개가 통과했다. 장식 테스트는 각 가구의 레벨과 재료 조건, 최초 제작 비용, 저장 복원과 무료 재장착을 확인한다. [공개 소스 변경](https://github.com/crazyjamy/dustgame/commit/f2b7660f7870221474f94ea7593c6c3d2fdd29dd) · [가구 장식 정책](room-furniture.md#furniture-customization)
+
 <a id="main-section-motion-source"></a>
 
 ## 2026-12-03 · 메인 화면과 탭 전환

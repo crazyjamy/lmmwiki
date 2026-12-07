@@ -6,6 +6,42 @@
 
 # 전체 목차
 
+공개 빌드 **1.13.81-cb523dae** · [나리의 미션과 관측 엽서](nari-missions.md) · [기억 카드와 뒤로가기 디자인](design/screens.md)
+
+2026-12-07 공개 · 은하계 초반 골드 확장과 남은 별의 개별 성장·배웅. [공개 변경](https://github.com/crazyjamy/dustgame/commit/10d7c32d2dda987e4edfd02bdabef898c29309e1)
+
+테스트판 **416** · [은하계 50자리와 별 50종](room-furniture.md#galaxy-capacity) · [첫 배웅 뒤에 남은 별의 성장과 개별 배웅](dust-growth.md#individual-farewell)
+
+테스트판 **415** · [작은 상점의 은하계 확장 카드](design/components.md#shop-galaxy-card)
+
+테스트판 **414** · [첫 두 번의 은하계 확장에 골드 사용](room-furniture.md#early-expansions) · [재화 선택과 재접속 확인](log.md#early-expansion-test)
+
+공개 빌드 **1.13.81-ca18517a** · [DEV 모드 팝업의 전환과 장면 선택](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)
+
+이전 공개 빌드 **1.13.81-48f91ccf** · [설정에서 DEV 장면 선택과 일반 은하계로 돌아가기](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099)
+
+이전 공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
+
+이전 공개 빌드 **1.13.81-4b77a076** · [나리 추천 카드와 루미 별자리 달력](design/screens.md#nari-lumi-cards) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
+
+이전 공개 빌드 **1.13.81-4fccfc45** · [설치물 카드 하단 보조 버튼](design/components.md#card-footer-action)
+
+이전 공개 빌드 **1.13.81-62763bb2** · [별 상세·첫 만남·좋아하는 설치물](design/screens.md#star-profile-priority)
+
+이전 테스트판 **379** · [itch.io의 영어 첫 실행과 게임 실행 집계](save-release.md#itch-launch)
+
+이전 공개 빌드 **1.13.81-4c38fe76** · [설치물 효과표와 PC 공통 팝업 너비](design/components.md#reading-dialog-size)
+
+이전 공개 빌드 **1.13.81-fa0d4e34** · [소리·설치물 효과 팝업과 설정으로 돌아가기](design/components.md#settings-popup-back)
+
+이전 공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type)
+
+이전 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
+
+## 2026-12-04 · 공개판 탐험 재료와 이야기
+
+이전 공개 빌드 **1.13.81-0cd592f8**. [탐험 조건과 보상](currency-adventure.md#expedition-release) · [발견 6편과 가구 이야기 15편](room-furniture.md#expedition-stories) · [재료와 가구 원화](design/art-icons.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)
+
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
@@ -14,7 +50,9 @@
 
 게임 변경 작업은 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다.
 
-[화면·탭·팝업 섹션의 순차 등장 · 공개판 토큰과 시간표](design/motion.md#popup-section-motion)
+이전 공개 빌드 **1.13.81-17bf3a55** · [별 조합·가구 UI 변경 기록](log.md) · [가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture.md#furniture-customization)
+
+[팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion.md#popup-section-motion)
 
 [목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens.md#collection-postcard-tabs)
 
@@ -66,7 +104,7 @@
 
 - [저장과 배포](save-release.md)
 
-  브라우저 저장, 기록 이동, 버전과 배포 확인 범위 · [일반 테스트와 DEV 장면의 진입 방법, 저장 범위](save-release.md#dev-scenes) · [게임 저장소의 웹·iOS·Android 구조](save-release.md#platform-structure)
+  브라우저 저장, 기록 이동, 버전과 배포 확인 범위 · [공개 게임과 테스트판의 DEV 진입 방법, 저장 범위](save-release.md#dev-scenes) · [게임 저장소의 웹·iOS·Android 구조](save-release.md#platform-structure)
 
 - [확인이 필요한 사항](open-questions.md)
 

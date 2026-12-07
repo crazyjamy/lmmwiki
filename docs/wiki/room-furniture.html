@@ -13,13 +13,253 @@
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
 <div class="wiki-shell">
-<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html" aria-current="page">방과 가구</a><ul class="side-sections"><li><a href="#가구-강화-후-꾸미기--2026-12-02-공개-적용">가구 강화 후 꾸미기 · 2026-12-02 공개 적용</a></li><li><a href="#설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 · 2026-11-29</a></li><li><a href="#2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개 적용 · 나리의 설치물 자동 배치</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">루미의 도안 단서에서 가구 제작</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유 배치</a></li><li><a href="#방-성장--v141">방 성장 · v1.4.1</a></li><li><a href="#가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 · v1.4.1</a></li><li><a href="#확장-요청의-처리-이력">확장 요청의 처리 이력</a></li></ul></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html" aria-current="page">방과 가구</a><ul class="side-sections"><li><a href="#은하계에-몇-마리가-머물-수-있나요">은하계에 몇 마리가 머물 수 있나요?</a></li><li><a href="#테스트판-414--첫-두-번의-은하계-확장">테스트판 414 · 첫 두 번의 은하계 확장</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li><a href="#가구-장식--2026-12-04-공개-기준">가구 장식 · 2026-12-04 공개 기준</a></li><li><a href="#설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 · 2026-11-29</a></li><li><a href="#2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개 적용 · 나리의 설치물 자동 배치</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">루미의 도안 단서에서 가구 제작</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유 배치</a></li><li><a href="#방-성장--v141">방 성장 · v1.4.1</a></li><li><a href="#가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 · v1.4.1</a></li><li><a href="#확장-요청의-처리-이력">확장 요청의 처리 이력</a></li></ul></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="방과-가구">방과 가구</h1>
 <p>설치물 20종의 획득 조건과 수령 위치는 <a href="nari-missions.html">별빛 임무지기 나리의 미션 정책</a>에서 확인한다.</p>
+<p><a id="galaxy-capacity"></a></p>
+<h2 id="은하계에-몇-마리가-머물-수-있나요">은하계에 몇 마리가 머물 수 있나요?</h2>
+<p>2026-12-07 · 공개판 기준. 은하계는 Lv.1의 두 자리에서 시작해 한 레벨마다 두 자리씩 늘어난다. 같은 종류의 별 두 마리도 자리는 각각 하나씩 쓴다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>플레이어가 보는 수치</th>
+<th>세는 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>도감 50종</td>
+<td>만난 종류를 센다. 같은 종류를 여러 마리 만나도 한 종이다.</td>
+</tr>
+<tr>
+<td>최종 별 최대 50마리</td>
+<td>종류별 첫 배웅으로 한 마리씩 태어난다. 일반 별까지 세면 총 보유량은 50마리를 넘을 수 있다.</td>
+</tr>
+<tr>
+<td>은하계 Lv.25 · 50자리</td>
+<td>50종을 한 마리씩 동시에 꺼내 둘 수 있는 크기다. 도감 진행과 관계없이 확장할 수 있고, 탐험 중인 별도 돌아올 자리 하나를 쓴다.</td>
+</tr>
+<tr>
+<td>은하계 Lv.100 · 200자리</td>
+<td>현재 확장 상한이다. 보관함은 은하계와 별도로 자리를 센다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>예시.</strong> 최종 별 50마리와 일반 솔라 한 마리가 있다면 총 51마리다. Lv.25에서는 50마리를 은하계에 두고 한 마리를 보관할 수 있다. Lv.26으로 넓히면 52자리가 되어 51마리 모두 은하계에 둘 수 있다. 일반 솔라를 계속 키울지, 성장 후 배웅할지는 플레이어가 고른다. <a href="dust-growth.html#individual-farewell">남은 별의 성장과 배웅</a></p>
+<p><strong>확정 범위.</strong> 공개판에서 골드를 선택할 수 있는 확장은 Lv.1 → 2와 Lv.2 → 3이다. Lv.3 → 4부터는 반짝이를 쓴다. 50자리에 이르는 Lv.25까지 골드 선택을 열거나 성장 지도에 50자리 표시를 더하는 안은 검토 중이다. 현재 Lv.25에 별도 수집 보상은 없다. <a href="#early-expansions">단계별 가격</a> · <a href="sources.html#galaxy-companion-test">결정과 확인 근거</a></p>
+<p><a id="early-expansions"></a></p>
+<h2 id="테스트판-414--첫-두-번의-은하계-확장">테스트판 414 · 첫 두 번의 은하계 확장</h2>
+<p>2026-12-06 프로젝트 담당자가 골드로도 첫 두 번의 확장을 시험하는 방향을 승인했다. 기존에는 모든 레벨에서 반짝이를 썼다. 테스트판에서는 작은 상점이나 나리의 은하계 성장, 설정의 성장 지도에서 한 재화를 골라 즉시 확장한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>확장</th>
+<th>은하계 자리</th>
+<th style="text-align: right;">반짝이로 확장</th>
+<th style="text-align: right;">골드로 확장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lv.1 → Lv.2</td>
+<td>2 → 4</td>
+<td style="text-align: right;">80개</td>
+<td style="text-align: right;">240</td>
+</tr>
+<tr>
+<td>Lv.2 → Lv.3</td>
+<td>4 → 6</td>
+<td style="text-align: right;">220개</td>
+<td style="text-align: right;">660</td>
+</tr>
+<tr>
+<td>Lv.3 → Lv.4</td>
+<td>6 → 8</td>
+<td style="text-align: right;">480개</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table></div>
+<p>선택한 재화에서 표시된 가격 전액을 차감한다. 잔액이 부족한 선택지는 비활성화하고 부족량을 표시한다. Lv.4부터는 기존 반짝이 가격표를 따른다. 기존 저장에도 현재 레벨의 다음 확장부터 적용한다.</p>
+<p><strong>검토 중</strong> · 골드 가격의 적정성과 이후 레벨로 확대할지는 일반 플레이에서 세 번째 별을 만난 시점, 설치물 강화 후 잔액, 두 확장을 연달아 살 수 있는 빈도를 보고 결정한다. <a href="https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/">테스트 게임</a> · <a href="log.html#early-expansion-test">검증 기록</a></p>
+<p><a id="expedition-stories"></a></p>
+<h2 id="2026-12-04--공개판-탐험-재료와-이야기"><span class="heading-date">2026-12-04</span>공개판 탐험 재료와 이야기</h2>
+<p>이전 공개판에서 각 가구에 붙어 있던 짧은 글을 목적지별 수첩으로 확장했다. 루미의 <strong>발견 → 탐험 이야기 보기</strong> 또는 <strong>보관함 → 보유 설치물 → 상세보기 → 함께 쓴 이야기 읽기</strong>에서 연다. 발견 기록은 해당 임무 보상을 받은 뒤, 가구 5편은 제작 후 Lv.1·3·5·7·10에서 차례로 열린다. 기존 진행도에서 이미 달성한 조건도 인정하며 읽음 상태를 저장한다. <a href="https://github.com/crazyjamy/dustgame/blob/0cd592f85b89df412727f007abf876f319c76552/web/travel-chapters.mjs">한국어·영어 원고</a></p>
+<h3 id="작은-소행성--작은-돌의자">작은 소행성 · 작은 돌의자</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>열리는 조건</th>
+<th>제목</th>
+<th>이야기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>탐험 임무 완료</td>
+<td>분화구의 암석 조각 모으기</td>
+<td>분화구 가장자리에서 납작한 암석 조각을 발견했어요. 별은 손바닥에 올려 이리저리 돌려 보다가 가장 매끈한 면에 볼을 대 보았어요.</td>
+</tr>
+<tr>
+<td>탐험 임무 완료</td>
+<td>바위 틈의 암석 조각 찾기</td>
+<td>바위 그늘에 작은 암석 조각이 끼어 있었어요. 별이 손끝으로 톡 건드리자 살며시 떠올랐어요. 별은 두 손으로 조각을 받아 가방에 넣었어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.1</td>
+<td>세 조각의 자리</td>
+<td>나리가 소행성에서 가져온 돌 둘을 나란히 세웠어요. 그 위에 납작한 돌을 얹자 별 하나가 앉을 자리가 생겼어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.3</td>
+<td>돌에 그린 지도</td>
+<td>의자 한쪽에 가느다란 흰 줄이 있었어요. 루미가 그 줄을 수첩에 옮겨 그리자 별이 옆에 점 하나를 찍었어요. “여기가 내가 돌을 주운 곳이야.”</td>
+</tr>
+<tr>
+<td>가구 Lv.5</td>
+<td>발끝이 닿는 높이</td>
+<td>별이 의자에서 발을 달랑거렸어요. 나리가 넓적한 돌을 발밑으로 밀어 주자 두 발이 나란히 톡, 내려앉았어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.7</td>
+<td>비워 둔 자리</td>
+<td>탐험을 떠난 날, 나리는 돌의자를 문 옆에 두었어요. 한밤중에 돌아온 별이 배낭을 툭 내려놓고 그 위에 걸터앉았어요. 발밑에는 나리가 놓아 준 납작돌이 꼭 그 자리에 있었어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.10</td>
+<td>지도에 더한 점</td>
+<td>다음 날 루미가 의자 곁에서 수첩을 펼쳤어요. 별은 첫 번째 점에서 손가락 한 마디쯤 떨어진 곳을 짚었어요. “이번엔 여기까지 갔어.” 루미가 연필을 건넸어요.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="감람석-능선--감람석-등불">감람석 능선 · 감람석 등불</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>열리는 조건</th>
+<th>제목</th>
+<th>이야기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>탐험 임무 완료</td>
+<td>바위 틈의 감람석 찾기</td>
+<td>능선의 바위 틈에서 연둣빛 알갱이 하나가 보였어요. 별이 몸을 옮기자 빛이 사라졌어요. 한 발 비켜서니 햇살이 다시 감람석에 닿았어요.</td>
+</tr>
+<tr>
+<td>탐험 임무 완료</td>
+<td>비탈에서 결정 줍기</td>
+<td>비탈 아래에서 감람석을 하나 골랐어요. 별이 손전등 앞에 얇은 모서리를 대자 장갑에 초록 점이 맺혔어요. 돌아가서 나리에게 먼저 보여 주기로 했어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.1</td>
+<td>창가에 난 초록 창</td>
+<td>나리는 능선에서 가져온 감람석 세 조각을 작은 등불의 테에 끼웠어요. 불을 켜자 창틀에 연둣빛 네모가 생겼어요. 가장 작은 별이 거기 손을 넣어 보았어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.3</td>
+<td>물결 한 줄</td>
+<td>등불 앞에 물잔을 놓았더니 벽에 초록 줄이 생겼어요. 별이 잔을 살짝 건드렸어요. 물은 금세 잠잠해졌는데 벽 위의 줄은 한 번 더 흔들렸어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.5</td>
+<td>긴 꼬리의 물고기</td>
+<td>루미가 등불 앞에 두 손을 포개자 물결 위로 물고기 그림자가 나타났어요. 별도 새끼손가락을 보탰어요. 루미가 손을 멈춰도 꼬리만은 계속 헤엄쳤어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.7</td>
+<td>한 사람 몫의 불빛</td>
+<td>엽서를 쓰던 별이 옆자리의 하품 소리를 들었어요. 등불을 책상 쪽으로 돌리자 이불 위의 초록 네모가 엽서 끝으로 옮겨 왔어요. 별은 그 안에 마지막 한 줄을 썼어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.10</td>
+<td>돌아오는 창문</td>
+<td>탐험을 마친 별이 저 멀리 연둣빛 창문을 봤어요. 긴 꼬리 하나가 창틀을 쓱 지나갔어요. 루미였어요. 별도 배낭을 내려놓고 새끼손가락을 흔들었어요.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="달의-바다--달빛-선반">달의 바다 · 달빛 선반</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>열리는 조건</th>
+<th>제목</th>
+<th>이야기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>탐험 임무 완료</td>
+<td>평원의 검은 돌 찾기</td>
+<td>멀리서 바다처럼 보이던 곳에 내려섰어요. 발밑에는 검은 돌이 넓게 펼쳐져 있었어요. 별은 오래전 용암이 식어 굳은 현무암 조각 하나를 집어 들었어요.</td>
+</tr>
+<tr>
+<td>탐험 임무 완료</td>
+<td>분화구의 현무암 모으기</td>
+<td>작은 분화구 가장자리에 납작한 현무암이 있었어요. 별은 수첩 위에 돌을 놓아 보았어요. 한쪽이 들뜨자 뒤집어 보았고, 이번에는 네 귀퉁이가 가만히 있었어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.1</td>
+<td>첫 엽서의 자리</td>
+<td>루미는 달에서 가져온 짙은 회색 현무암 두 개를 받침으로 놓고, 넓은 조각 하나를 그 위에 얹었어요. 하얀 엽서를 세워 보니 검은 돌 위에서 연필로 그린 분화구가 또렷했어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.3</td>
+<td>돌 사이의 쪽지</td>
+<td>선반을 닦던 나리의 손에 종이 귀퉁이가 걸렸어요. “다음에는 같이 가자.” 루미는 그 쪽지를 엽서 옆에 세우고, 아래에 연필 한 자루를 놓았어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.5</td>
+<td>연필로 그린 길</td>
+<td>다음 날 쪽지 뒷면에는 작은 지도가 생겼어요. 동그란 돌에서 시작한 점선이 분화구 둘레를 천천히 돌았어요. 길 끝에는 별 둘이 앉을 만큼 넓은 바위가 그려져 있었어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.7</td>
+<td>두 번째 돌</td>
+<td>둘이 다녀온 날, 엽서 앞에 납작한 돌 하나가 놓였어요. 지도 속 바위에 앉아서 골랐대요. 돌을 비스듬히 세우자 자꾸 미끄러지던 엽서가 꼭 맞게 기대었어요.</td>
+</tr>
+<tr>
+<td>가구 Lv.10</td>
+<td>다음 엽서를 위해</td>
+<td>선반이 엽서로 가득 찬 밤, 루미는 돌 하나를 옆으로 옮겼어요. 손바닥만 한 자리가 새로 났어요. 나리가 그 앞에 연필을 눕히고 빈 엽서 한 장을 기대어 두었어요.</td>
+</tr>
+</tbody>
+</table></div>
 <p><a id="furniture-customization"></a></p>
-<h2 id="가구-강화-후-꾸미기--2026-12-02-공개-적용">가구 강화 후 꾸미기 · 2026-12-02 공개 적용</h2>
-<p>공개 빌드 <code>1.13.81-ccea4f28</code>에 가구 23종의 장식을 적용했다. Lv.2부터 강화 버튼 오른쪽의 연필을 눌러 미리본다. 별이 잘 보이도록 장식의 면과 테두리 명도를 낮췄다. 공개판 자동 테스트 34개 통과. Pages 배포 후 공개 주소에서 버전과 장식 관련 파일을 대조했다. <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/46841118121">배포 기록</a></p>
-<p>별빛 임무 설치물 20종과 탐험 제작 가구 3종은 각각 Lv.2부터 장식을 만들 수 있다. Lv.1에는 강화 안내가 보인다. 은하계에서 가구를 누르거나 보관함에서 보유 가구를 열어 ‘가구 꾸미기’를 선택한다. 미리보기는 무료이며 ‘제작하고 장착’을 누를 때 해당 재료를 한 번 사용한다. 이후에는 무료로 빼거나 다시 장착할 수 있다. 가구 원화 위에 장식을 얹고 가구별로 장착 여부를 저장한다. 기존 스툴 전용 발판을 사용하던 기록에서도 새 잎새 발판은 처음부터 제작한다.</p>
+<h2 id="가구-장식--2026-12-04-공개-기준">가구 장식 · 2026-12-04 공개 기준</h2>
+<p>미제작 장식만 업그레이드 옆에 표시한다. Lv.2부터 재료가 부족하면 미리보기, 충분하면 제작을 제공한다. 제작이 끝나면 카드에서 장식 버튼을 숨기고 일반·탐험 가구 상세의 ‘장식 변경’으로 미리보기를 열고, ‘장식 해제’ 또는 ‘다시 장착’을 눌러 무료로 적용한다. Lv.10에서 아직 제작하지 않았다면 장식 버튼만 남긴다.</p>
+<p>별빛 임무 설치물 20종과 탐험 가구 3종은 Lv.2부터 장식을 미리볼 수 있다. 은하계의 가구 팝업과 보관함의 보유 가구 카드에서는 다음 강화 효과와 장식 재료를 따로 안내한다. 탐험 가구의 ‘작은 이야기’에서도 본문 뒤에 같은 단서와 버튼을 표시한다.</p>
+<h3 id="공개판테스트판-공통-표시-기준">공개판·테스트판 공통 표시 기준</h3>
+<p>별빛 임무 설치물 20종과 탐험 가구 3종에 같은 기준을 적용한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>상태</th>
+<th>표시와 행동</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lv.1</td>
+<td>장식이 열리는 Lv.2와 필요한 재료를 안내한다.</td>
+</tr>
+<tr>
+<td>Lv.2 이상 · 재료 부족</td>
+<td>부족한 수량을 안내하고 <strong>장식 미리보기</strong>를 표시한다. 모습을 미리 볼 수 있고 제작 버튼은 비활성이다.</td>
+</tr>
+<tr>
+<td>Lv.2 이상 · 재료 충분</td>
+<td>재료 수량 아래 <strong>장식 제작</strong>을 표시한다.</td>
+</tr>
+<tr>
+<td>제작 완료</td>
+<td><strong>가구 상세 → 장식 변경</strong>에서 무료로 빼거나 다시 장착한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>장식 제작</strong>을 누르면 미리보기가 열린다. 재료는 <strong>제작하고 장착</strong>을 눌렀을 때 한 번 차감한다. 제작한 장식은 보관함의 <strong>가구 상세 → 장식 변경</strong>에서 무료로 빼거나 다시 장착할 수 있다.</p>
+<p>기존 스툴 전용 발판을 사용하던 기록에서도 새 잎새 발판은 처음부터 제작한다. 가구 원화 위에 장식을 얹고, 별이 잘 보이도록 장식의 면과 테두리 명도를 낮춘다. <a href="design/components.html#ornament-controls">배치 가이드</a> · <a href="sources.html#ornament-layout-source">검증 근거</a></p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -32,117 +272,117 @@
 <tr>
 <td>행성 고리</td>
 <td>잎새 고리</td>
-<td>나뭇가지 2개</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
 <td>미세중력 온실</td>
 <td>새싹 지지대</td>
-<td>나뭇가지 2개</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
 <td>항법 비콘</td>
-<td>조개 등갓</td>
-<td>빛조개 1개</td>
+<td>결정 등갓</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>달 착륙 포드</td>
-<td>나무 착륙발</td>
-<td>나뭇가지 2개</td>
+<td>암석 착륙발</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
 <td>궤도 기록 장치</td>
 <td>잎갈피</td>
-<td>나뭇가지 2개</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
 <td>열 제어 모듈</td>
 <td>물결 테두리</td>
-<td>빛조개 1개</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>운석 표본 캡슐</td>
 <td>표본 이름표</td>
-<td>나뭇가지 2개</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
 <td>태양풍 감지기</td>
 <td>바람 방울</td>
-<td>빛조개 1개</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>펄서 시계</td>
 <td>초승달 시곗바늘</td>
-<td>달빛석 1개</td>
+<td>달 현무암 1개</td>
 </tr>
 <tr>
 <td>우주 전파 수신기</td>
-<td>조개 다이얼</td>
-<td>빛조개 1개</td>
+<td>결정 다이얼</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>태양광 집광기</td>
-<td>자개 날개</td>
-<td>빛조개 1개</td>
+<td>감람석 날개</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>우주 먼지 포집기</td>
-<td>진주 마개</td>
-<td>빛조개 1개</td>
+<td>결정 마개</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>심우주 송신기</td>
 <td>메아리 접시</td>
-<td>빛조개 1개</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>데이터 회수 캡슐</td>
 <td>엽서 표찰</td>
-<td>나뭇가지 2개</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
 <td>별빛 분광기</td>
-<td>자개 모서리</td>
-<td>빛조개 1개</td>
+<td>감람석 모서리</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>쌍성 관측기</td>
 <td>쌍둥이 달</td>
-<td>달빛석 1개</td>
+<td>달 현무암 1개</td>
 </tr>
 <tr>
 <td>궤도 실험실</td>
 <td>표본 받침</td>
-<td>나뭇가지 2개</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
 <td>태양 관측기</td>
 <td>일식 고리</td>
-<td>달빛석 1개</td>
+<td>달 현무암 1개</td>
 </tr>
 <tr>
 <td>재진입 열 차폐판</td>
 <td>은빛 방패 테두리</td>
-<td>달빛석 1개</td>
+<td>달 현무암 1개</td>
 </tr>
 <tr>
 <td>혜성 얼음 시료</td>
 <td>위성 결정</td>
-<td>달빛석 1개</td>
+<td>달 현무암 1개</td>
 </tr>
 <tr>
-<td>나무 스툴</td>
-<td>잎새 발판</td>
-<td>나뭇가지 2개</td>
+<td>작은 돌의자</td>
+<td>납작돌 발판</td>
+<td>소행성 암석 조각 2개</td>
 </tr>
 <tr>
-<td>조개 조명</td>
-<td>쌍진주</td>
-<td>빛조개 1개</td>
+<td>감람석 등불</td>
+<td>작은 쌍결정</td>
+<td>감람석 결정 1개</td>
 </tr>
 <tr>
 <td>달빛 선반</td>
 <td>그믐달 받침</td>
-<td>달빛석 1개</td>
+<td>달 현무암 1개</td>
 </tr>
 </tbody>
 </table></div>
@@ -175,23 +415,23 @@
 </thead>
 <tbody>
 <tr>
-<td>나무 스툴</td>
-<td>나뭇가지</td>
+<td>작은 돌의자</td>
+<td>소행성 암석 조각</td>
 <td>6골드</td>
 </tr>
 <tr>
-<td>조개 조명</td>
-<td>빛조개</td>
+<td>감람석 등불</td>
+<td>감람석 결정</td>
 <td>반짝이 2개</td>
 </tr>
 <tr>
 <td>달빛 선반</td>
-<td>달빛석</td>
+<td>달 현무암</td>
 <td>반짝이 3개</td>
 </tr>
 </tbody>
 </table></div>
-<p>획득한 가구는 보관함의 보유 가구 탭에서 배치·회수·강화합니다. 탐험 가구의 강화 비용은 현재 레벨 × 40골드이고 최대 Lv.10입니다. 배치 중에는 해당 목적지에서 레벨당 1골드씩 추가됩니다(Lv.1은 +0). 은하계에서 가구를 누르면 이야기·강화 메뉴가 열립니다. 배치 모드의 눈 버튼으로 별을 잠시 숨길 수 있습니다.</p>
+<p>획득한 가구는 보관함의 보유 설치물 탭에서 배치·회수·강화합니다. 탐험 가구의 강화 비용은 현재 레벨 × 40골드이고 최대 Lv.10입니다. 배치 중에는 해당 목적지에서 레벨당 1골드씩 추가됩니다(Lv.1은 +0). 은하계에서 가구를 누르면 이야기·강화 메뉴가 열립니다. 배치 모드의 눈 버튼으로 별을 잠시 숨길 수 있습니다.</p>
 <p>근거 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/VERSION.json">빌드 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUIDE.md">아이콘 가이드</a></p>
 <h2 id="한눈에-보기">한눈에 보기</h2>
 <ul>
@@ -427,7 +667,7 @@
 <p>초기 위키에 남겼던 가구 수·레벨 상한 확대와 반짝이 효과 추가 요청은 후속 배포에서 구현을 확인했습니다. 새 가구 이름·가격·레벨별 효과는 <strong>미확인</strong>입니다.</p>
 <p>관련 문서: <a href="../index.html">목차</a>, <a href="dust-growth.html">별 수집과 성장</a>, <a href="currency-adventure.html">재화와 모험</a>, <a href="open-questions.html">확인이 필요한 사항</a></p>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#가구-강화-후-꾸미기--2026-12-02-공개-적용">가구 강화 후 꾸미기 · 2026-12-02 공개 적용</a></li><li><a href="#설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 · 2026-11-29</a></li><li><a href="#2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개 적용 · 나리의 설치물 자동 배치</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">루미의 도안 단서에서 가구 제작</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유 배치</a></li><li><a href="#방-성장--v141">방 성장 · v1.4.1</a></li><li><a href="#가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 · v1.4.1</a></li><li><a href="#확장-요청의-처리-이력">확장 요청의 처리 이력</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#은하계에-몇-마리가-머물-수-있나요">은하계에 몇 마리가 머물 수 있나요?</a></li><li><a href="#테스트판-414--첫-두-번의-은하계-확장">테스트판 414 · 첫 두 번의 은하계 확장</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li><a href="#가구-장식--2026-12-04-공개-기준">가구 장식 · 2026-12-04 공개 기준</a></li><li><a href="#설치물-안내와-강화-경로--2026-11-29">설치물 안내와 강화 경로 · 2026-11-29</a></li><li><a href="#2026-11-28-공개-적용--나리의-설치물-자동-배치">2026-11-28 공개 적용 · 나리의 설치물 자동 배치</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">루미의 도안 단서에서 가구 제작</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#현재-배포본--설치물과-자유-배치">현재 배포본 · 설치물과 자유 배치</a></li><li><a href="#방-성장--v141">방 성장 · v1.4.1</a></li><li><a href="#가구-10종--최대-5단계--v141">가구 10종 · 최대 5단계 · v1.4.1</a></li><li><a href="#확장-요청의-처리-이력">확장 요청의 처리 이력</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
