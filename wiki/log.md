@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+2026-12-07 · 나리의 관측 엽서, 설치물 획득 안내, 기억 카드의 다음 행동과 복귀 규칙을 공개 게임에 반영했다. [미션 정책](nari-missions.md) · [디자인 가이드](design/screens.md) · [공개 코드](https://github.com/crazyjamy/dustgame/commit/cb523dae)
+
+## 2026-12-07 · 나리 미션 정책 정리
+
+공개 웹판의 추천 순서, 일일 부탁, 설치물 20종, 은하계 이야기의 수령 조건을 한 문서에 모았다. [나리의 미션 정책](nari-missions.md) · [확인한 빌드와 출처](sources.md#nari-mission-source)
+
 ## 2026-12-03 · 섹션 모션 공개
 
 게임 빌드 **1.13.81-a71c6bdf**를 공개하고 모션 가이드에 최종 적용 범위를 반영했다. [공개 배포와 검증](save-release.md#public-section-motion)

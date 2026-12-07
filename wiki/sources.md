@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="nari-mission-source"></a>
+
+## 2026-12-07 · 별빛 임무지기 나리의 미션 정책
+
+이번 개편의 공개 빌드는 `1.13.81-cb523dae`다. [공개 버전 명세](../raw/2026-12-07-nari-missions/public-release-VERSION.json) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/cb523dae)
+
+개편 전 공개 웹판 [버전 응답 원본](../raw/2026-12-07-nari-missions/live-VERSION.json)이 가리킨 빌드는 `1.13.81-72af99ed`다. [해당 소스 커밋](https://github.com/crazyjamy/dustgame/tree/72af99edef6622dea46f85d7e50c5fb38013593f/web)에서 [목표 추천](../raw/2026-12-07-nari-missions/progression.mjs)과 [설치물 획득 조건](../raw/2026-12-07-nari-missions/furniture-quests.mjs)을 원본으로 보관했다. [미션 정책](nari-missions.md)에 부탁·이야기 수령과 화면 구성의 근거도 연결했다.
+
 <a id="main-section-motion-source"></a>
 
 ## 2026-12-03 · 메인 화면과 탭 전환
