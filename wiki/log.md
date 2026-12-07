@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-07 · 최고 성장 안내와 세 별의 관측 한 줄
+
+담당자의 공개 반영 요청으로 은하계 홈에 확인형 공통 안내를 추가하고 솔라·유로파·리라의 5화에 루미의 관측을 담았다. 50종 × 5회 × 2개 언어에서 문장 적용 범위를 검사했다. [정책](dust-growth.md#mature-home-notes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/6159ea235fb4fdfe89f14172f7be1a381ca9ca5a)
+
 ## 2026-12-07 · 최고 성장 별의 홈 크기 공개 반영
 
 담당자의 공개 배포 요청에 따라 Lv.6 별의 홈 그림에 75%를 적용했다. 기존 저장의 별도 같은 레벨 판정으로 표시한다. [홈 크기 정책](room-furniture.md#home-star-size) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/b6791eafe71382dc9c52803b76558c32ec4ba9f4)
