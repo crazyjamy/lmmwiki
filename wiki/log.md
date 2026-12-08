@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 달력 상세 링크 모바일 깨짐 수정 (테스트판)
+
+사용자 캡처에서 이야기 보기 세로 줄바꿈 및 중복 화살표 확인. 그림 SVG 선택자를 직계 자식으로 제한하고 공통 링크의 중복 SVG를 제거했다. 단어 단위 줄바꿈 유지, 하단 수집 링크 동일 적용. 자동 테스트 78/78 통과. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/e858976ed0d17d158fcecefbb3420100a2a2a8e9) · [가이드](design/components.md). 공개판 미변경, 보호 사이트 실제 모바일 재검증 미완료.
+
 ## 2026-12-09 · 달력과 수집 기록 분리 및 별자리 상세 테스트판
 
 중복 날짜 입력을 단일 필드로 통합하고 달력 누적 목록을 모은 별 영역으로 이동, 링크 제공. 실제 별자리 그림과 캐릭터 이야기식 5편 진행선, 잠금 제목 보호 및 필요한 별빛 조건을 적용했다. 자동 테스트 77/77 통과, 테스트 브랜치 [51c0cec](https://github.com/crazyjamy/dustgame/commit/51c0cec29fa53be72d3233245f14bd1555e3bbe4), 공개판 변경 없음. 보호된 테스트판 실제 플레이·실기기 UI는 미검증. [정책](monthly-constellations.md#calendar-collection-separation) · [가이드](design/components.md).
