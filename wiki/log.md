@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-08 · 관측 기반 별자리 이야기 공개 배포
+
+담당자가 실제 검증의 로그인 차단 안내 후 공개 배포를 명시적으로 요청하여 테스트판과 동일한 웹·관련 테스트 및 위젯 JS 변경 10개 파일을 공개 브랜치에 반영했다. 기존 iOS 네이티브 소스와 배포 문서는 보존했다. 자동 테스트 73/73 통과, 실패·건너뜀 없음. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/7b2251c14577f2769971dc68e92a76a5a57c617e) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48068020638) · [정책](monthly-constellations.md#observation-based-stories). Vercel 로그인 보호 유지, 실제 플레이 및 모바일 실기기 검증 미완료.
+
 ## 2026-12-08 · 관측 기반 별자리 이야기 통합 테스트
 
 담당자 승인에 따라 월간 고정 편성과 날짜 제한을 폐지하고 당일 서울 별자리/먼 하늘 탐험 대상별 귀환 1회당 1편(최대 5회)을 즉시 해금한다. 기존 기록 및 엽서는 유지한다. 읽을 달과 최신 미리보기 중복을 없애고 관측별 진행을 표시한다. [정책](monthly-constellations.md#observation-based-stories) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f829a2bc8f1c5c70dd4709a79ce6ddb223fc230b) · 자동 테스트 73/73. 공개판 미반영, 실제 Vercel 로그인 보호 환경 플레이 미검증.
