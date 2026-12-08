@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="vercel-test-workflow"></a>
+
+## 2026-12-08 · Vercel 기반 테스트 절차 확정
+
+프로젝트 담당자가 신규 웹 변경의 기본 테스트 환경을 Vercel Preview로 정하고 자동 테스트·커밋·배포·실제 플레이·저장 검증을 단계별로 기록하도록 요청했다. 공개 배포는 별도 승인 및 관련 검증 완료 후 진행한다. 별빛 창가 변경 커밋 `ac26483c`은 자동 테스트 71개 통과와 [Vercel 성공 상태](https://vercel.com/star-1fcf/dustgame-web/EkCiQa4mGtXvpLwCcto8vpGw8Y5E)를 확인했으나 로그인 보호로 실제 UI 검증은 미완료였다. 이번 작업은 개발 문서 갱신이며 게임 기능의 공개 반영은 아니다. [확정 절차](save-release.md#development-workflow) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md)
+
 ## 2026-12-08 · 별빛 창가와 먼 하늘 관측 탐험 테스트 적용
 
 담당자 승인에 따라 Lv.10 해금 조건을 유지하고 창가의 별자리 확대 관측, 기존 이야기·엽서 읽기와 장거리 파견을 추가했다. 기존 원고 88종과 수집 기록을 공유하며 미래 월간편의 탐험 해금은 보존한다. 자동 검사 71개 통과(기존 68개 + 신규 3개). 공개판은 변경하지 않았다. [확정 정책](monthly-constellations.md#starlight-window-expedition) · [테스트 브랜치 커밋](https://github.com/crazyjamy/dustgame/commit/ac26483cdd611e3365f6ff8c5196cd4a51eae4f6)
