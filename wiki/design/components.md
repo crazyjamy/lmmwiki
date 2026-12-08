@@ -99,7 +99,7 @@
 
 <a id="mobile-fullscreen-dialog"></a>
 
-## 모바일 전체 화면 모달 · 2026-12-08 확정 (테스트판)
+## 모바일 전체 화면 모달 · 2026-12-08 확정 (공개판)
 
 | 화면 너비 / 유형 | 표시 방식 |
 | --- | --- |
@@ -109,7 +109,7 @@
 
 별 상세·성장, 이야기·관측 노트·별빛 창가, 탐험 수첩·나리·생활 수첩·설정·조합 등 일반 콘텐츠에 공통 모달 규칙을 적용한다. 헤더는 고정하고 콘텐츠만 스크롤하며 탭의 기존 스크롤 구조를 유지한다. 이야기의 하단 이전·다음 탐색은 스크롤 영역 안의 고정형 하단을 사용하며, 콘텐츠 내 개별 행동은 기존 위치를 유지한다. 기존 뒤로가기·닫기·포커스와 스크롤 복원, 색상·타이포·여백 토큰을 유지한다. iOS 상하좌우 안전 영역을 반영하고 전체 화면 전환에서는 카드 확대 모션을 제거하여 기존 오버레이 페이드만 사용한다. 은하계의 별 선택용 작은 조작 패널은 변경하지 않는다.
 
-구현: [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/751222188b06bdf821bb392228f72aa369896f95) · 자동 테스트 74개 통과, [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/CEzn9Gtz5bdry7ksQRzvQefuPMb7). 로그인 보호 유지로 실제 브라우저 화면·기기 검증은 미완료이며 공개판 미반영.
+구현: [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/751222188b06bdf821bb392228f72aa369896f95) · 자동 테스트 74개 통과, [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/CEzn9Gtz5bdry7ksQRzvQefuPMb7). 로그인 보호 유지로 개발 환경의 실제 브라우저 화면·기기 검증은 미완료였으나 담당자의 테스트판 확인 및 공개 승인에 따라 공개 소스에 반영했다. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/cb2157f45b302cadbc10885a11d772d76d793161) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/48044499253).
 
 <a id="popup-layout"></a>
 
