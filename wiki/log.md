@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-08 · 관측 기반 별자리 이야기 통합 테스트
+
+담당자 승인에 따라 월간 고정 편성과 날짜 제한을 폐지하고 당일 서울 별자리/먼 하늘 탐험 대상별 귀환 1회당 1편(최대 5회)을 즉시 해금한다. 기존 기록 및 엽서는 유지한다. 읽을 달과 최신 미리보기 중복을 없애고 관측별 진행을 표시한다. [정책](monthly-constellations.md#observation-based-stories) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f829a2bc8f1c5c70dd4709a79ce6ddb223fc230b) · 자동 테스트 73/73. 공개판 미반영, 실제 Vercel 로그인 보호 환경 플레이 미검증.
+
 ## 2026-12-08 · 날짜별 하늘 비교 카드 통합 및 이야기 정책 점검
 
 서울 밤 9시와 같은 시각의 다른 하늘을 한 카드의 두 영역으로 묶고 공통 전체 폭 구분선을 적용했다. 관측 및 저장 조건은 유지한다. 미열람 추천과 월간 최근 해금 회차가 중복되는 조건을 확인했으며 중복 제거는 검토 중으로 기록했다. 자동 테스트 75/75. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/9345f49cce779aef7bbe09e462577d983f338b5f) · [가이드](design/components.md#daily-sky-comparison) · [별자리 정책](monthly-constellations.md#sky-calendar-ui). 공개판 미반영, 보호된 테스트 환경 실제 UI 미검증.
