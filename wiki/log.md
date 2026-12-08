@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-08 · 모바일 전체 화면 모달 테스트 적용
+
+담당자의 승인에 따라 767px 이하 일반 콘텐츠 모달을 전체 화면으로 전환하고 확인·보상·짧은 입력 및 768px 이상에서는 기존 중앙 팝업 규칙을 유지한다. 안전 영역, 고정 헤더, 본문 스크롤, 이야기 하단 탐색, 기존 뒤로가기·저장 및 모션 정책을 유지했다. [디자인 가이드](design/components.md#mobile-fullscreen-dialog) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/751222188b06bdf821bb392228f72aa369896f95) · [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/CEzn9Gtz5bdry7ksQRzvQefuPMb7). npm test 74/74, 실제 모바일 화면 검증은 로그인 보호로 미완료. 공개판 미반영.
+
 ## 2026-12-08 · 별빛 창가·먼 하늘 탐험·DEV 제한 공개 반영
 
 담당자의 명시적 공개 승인에 따라 테스트판의 웹 변경만 `main`에 반영했다. 기존 공개 문서와 iOS 위젯 변경은 유지했다. `npm test` 72개 통과, 실패·건너뜀 0개. Vercel 로그인 보호는 유지한다. 인증 보호 및 로컬 브라우저 부재로 실제 테스트판 플레이는 미완료이며, 이번 공개 승인은 해당 제한을 고지한 뒤 받았다. [공개 커밋 84c57e46](https://github.com/crazyjamy/dustgame/commit/84c57e468af0029d626c5564c0351f4deba7413a) · [Pages 배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/48041748993) (Pages 배포 성공 확인). [별빛 창가 정책](monthly-constellations.md#starlight-window-expedition) · [DEV 및 배포 정책](save-release.md#dev-scenes)
