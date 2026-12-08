@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 별자리 달력 UX 테스트판
+
+날짜 선택 → 하늘 비교 → 대상 행동 → 미열람 추천 → 수집 기록/상세 순으로 개선. 관측 정보 접기, 오늘 복귀, 상태별 서울 탐험 버튼과 특정 먼 하늘 파견, 상세/읽음 갱신을 추가했다. 기존 저장과 보상 규칙 유지. 자동 테스트 75/75 통과. 테스트 브랜치 커밋 [eb0a51c](https://github.com/crazyjamy/dustgame/commit/eb0a51cc50f679433ecf084ed161241b051d3216), 공개 브랜치 미변경. 로그인 보호 유지, 실제 보호된 사이트 플레이 및 실기기 UI 확인 미완료. [정책](monthly-constellations.md#calendar-user-flow) · [디자인](design/components.md#날짜-기반-수집-화면-2026-12-09-테스트판).
+
 ## 2026-12-08 · 관측 기반 별자리 이야기 공개 배포
 
 담당자가 실제 검증의 로그인 차단 안내 후 공개 배포를 명시적으로 요청하여 테스트판과 동일한 웹·관련 테스트 및 위젯 JS 변경 10개 파일을 공개 브랜치에 반영했다. 기존 iOS 네이티브 소스와 배포 문서는 보존했다. 자동 테스트 73/73 통과, 실패·건너뜀 없음. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/7b2251c14577f2769971dc68e92a76a5a57c617e) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48068020638) · [정책](monthly-constellations.md#observation-based-stories). Vercel 로그인 보호 유지, 실제 플레이 및 모바일 실기기 검증 미완료.
