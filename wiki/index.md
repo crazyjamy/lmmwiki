@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens.md#story-chapter-list) · [테스트판 검증](log.md#story-list-mobile-check) · [공개판 모바일 검증](log.md#public-story-list-mobile-check)
+공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens.md#story-chapter-list) · [테스트판 검증](log.md#story-list-mobile-check) · [공개판 모바일 검증](log.md#public-story-list-mobile-check) · [읽기 후 복귀 검증](log.md#public-story-list-mobile-return)
 
 공개 빌드 **1.13.81-cfe851f3** · [보유 설치물 카드와 강화·장식 안내](room-furniture.md#owned-furniture-cards)
 
