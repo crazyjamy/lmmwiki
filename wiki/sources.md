@@ -6,7 +6,7 @@
 
 # 자료 목록과 출처
 
-2026-12-08 · [성장 후일담 연속 읽기 변경](https://github.com/crazyjamy/dustgame/commit/24499e5032576bef796b8878764b2b8967d0ca8c)과 [공개판 모바일 검증](log.md#public-growth-afterword-sequence)에 열린 후일담 간 이동과 성장 이야기 복귀 결과를 기록했다.
+2026-12-08 · [성장 후일담 연속 읽기 변경](https://github.com/crazyjamy/dustgame/commit/24499e5032576bef796b8878764b2b8967d0ca8c)과 [공개판 모바일 검증](log.md#public-growth-afterword-sequence) 및 [두 번째 후일담에서 시작한 왕복 검증](log.md#public-growth-afterword-middle-return)에 열린 후일담 간 이동과 성장 이야기 복귀 결과를 기록했다.
 
 2026-12-08 · [후일담 스크롤 복귀 수정](https://github.com/crazyjamy/dustgame/commit/fee506df7bfc29f3fbc1309fdd9e2c5d96ab1597)과 [공개판 모바일 재검증](log.md#public-afterword-scroll-return)에 두 시작 위치의 측정값을 기록했다.
 
