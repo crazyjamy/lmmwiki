@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-08 · 날짜별 하늘 비교 카드 통합 및 이야기 정책 점검
+
+서울 밤 9시와 같은 시각의 다른 하늘을 한 카드의 두 영역으로 묶고 공통 전체 폭 구분선을 적용했다. 관측 및 저장 조건은 유지한다. 미열람 추천과 월간 최근 해금 회차가 중복되는 조건을 확인했으며 중복 제거는 검토 중으로 기록했다. 자동 테스트 75/75. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/9345f49cce779aef7bbe09e462577d983f338b5f) · [가이드](design/components.md#daily-sky-comparison) · [별자리 정책](monthly-constellations.md#sky-calendar-ui). 공개판 미반영, 보호된 테스트 환경 실제 UI 미검증.
+
 ## 2026-12-08 · 모바일 전체 화면 모달 공개 배포
 
 담당자의 테스트판 확인과 공개 승인에 따라 모달 관련 4개 파일만 공개판에 반영했다. 767px 이하 일반 콘텐츠 전체 화면, 확인·보상·짧은 입력 및 768px 이상 기존 중앙 모달을 유지한다. 공개 후보 자동 테스트 74/74 통과, 실패·건너뜀 없음. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/cb2157f45b302cadbc10885a11d772d76d793161) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48044499253) · [디자인 가이드](design/components.md#mobile-fullscreen-dialog). 테스트판 로그인 보호 유지. 자체 실기기 및 공개 브라우저 화면 검증은 미실시.
