@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-08 · [공개 게임 모바일에서 후일담 네 편 역순 읽기](log.md#public-growth-afterword-fourth-return)로 네 번째 행의 포커스와 목록 펼침·스크롤 복원을 확인했다.
+
 2026-12-08 · [공개 게임 모바일 역순 읽기 검증](log.md#public-growth-afterword-reverse-return)에서 마지막 열린 후일담의 포커스와 목록 펼침·스크롤 복원을 확인했다.
 
 2026-12-08 · [성장 후일담 연속 읽기 변경](https://github.com/crazyjamy/dustgame/commit/24499e5032576bef796b8878764b2b8967d0ca8c)과 [공개판 모바일 검증](log.md#public-growth-afterword-sequence) 및 [두 번째 후일담에서 시작한 왕복 검증](log.md#public-growth-afterword-middle-return)에 열린 후일담 간 이동과 성장 이야기 복귀 결과를 기록했다.
