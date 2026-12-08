@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-08 · [이야기 복귀 수정 소스](https://github.com/crazyjamy/dustgame/commit/9b4d652f5789617c074d18884b261e6fe5ad71d0)와 [공개판 모바일 재검증](log.md#public-story-return-fixed)에 세 목록의 스크롤·포커스·펼침 복원 결과를 기록했다.
+
 2026-12-08 · [이야기 목록 공개 소스](https://github.com/crazyjamy/dustgame/commit/b0f402294ab2da0f2c5c530a77293bb34c371881)와 [테스트 게임 모바일 검증](log.md#story-list-mobile-check), [공개 게임 모바일 검증](log.md#public-story-list-mobile-check), [읽기 후 복귀 검증](log.md#public-story-list-mobile-return)을 근거로 이야기 행과 화면별 행동을 정리했다.
 
 2026-12-08 · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/cfe851f)과 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/cfe851f/COMPONENT-GUIDE.md)를 기준으로 보유 설치물 카드의 글자, 버튼과 접이식 안내를 정리했다.
