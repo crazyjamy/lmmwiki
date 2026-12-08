@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-08 · 별빛 창가와 먼 하늘 관측 탐험 테스트 적용
+
+담당자 승인에 따라 Lv.10 해금 조건을 유지하고 창가의 별자리 확대 관측, 기존 이야기·엽서 읽기와 장거리 파견을 추가했다. 기존 원고 88종과 수집 기록을 공유하며 미래 월간편의 탐험 해금은 보존한다. 자동 검사 71개 통과(기존 68개 + 신규 3개). 공개판은 변경하지 않았다. [확정 정책](monthly-constellations.md#starlight-window-expedition) · [테스트 브랜치 커밋](https://github.com/crazyjamy/dustgame/commit/ac26483cdd611e3365f6ff8c5196cd4a51eae4f6)
+
 <a id="public-growth-afterword-fourth-return"></a>
 
 ## 2026-12-08 · 네 편이 모두 열린 후일담에서 네 번째 편으로 복귀
