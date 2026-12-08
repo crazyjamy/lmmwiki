@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-08 · 프로젝트 담당자의 Vercel 테스트 절차 정식화 요청과 [별빛 창가 테스트 커밋](https://github.com/crazyjamy/dustgame/commit/ac26483cdd611e3365f6ff8c5196cd4a51eae4f6), [Vercel 배포 결과](https://vercel.com/star-1fcf/dustgame-web/EkCiQa4mGtXvpLwCcto8vpGw8Y5E)를 근거로 [개발·검증 절차](save-release.md#development-workflow)를 확정했다. 자동 검사, 배포 성공과 실제 UI 확인은 별개로 기록한다.
+
 2026-12-08 · [공개 게임 모바일에서 후일담 네 편 역순 읽기](log.md#public-growth-afterword-fourth-return)로 네 번째 행의 포커스와 목록 펼침·스크롤 복원을 확인했다.
 
 2026-12-08 · [공개 게임 모바일 역순 읽기 검증](log.md#public-growth-afterword-reverse-return)에서 마지막 열린 후일담의 포커스와 목록 펼침·스크롤 복원을 확인했다.
