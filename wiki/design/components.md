@@ -111,6 +111,14 @@
 
 구현: [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/751222188b06bdf821bb392228f72aa369896f95) · 자동 테스트 74개 통과, [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/CEzn9Gtz5bdry7ksQRzvQefuPMb7). 로그인 보호 유지로 개발 환경의 실제 브라우저 화면·기기 검증은 미완료였으나 담당자의 테스트판 확인 및 공개 승인에 따라 공개 소스에 반영했다. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/cb2157f45b302cadbc10885a11d772d76d793161) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/48044499253).
 
+<a id="daily-sky-comparison"></a>
+
+## 날짜별 하늘 비교 카드 · 2026-12-08 테스트판
+
+서울 밤 9시와 같은 시각의 다른 지역 하늘을 한 카드로 묶는다. 두 영역은 같은 배경 `--color-surface-raised`를 공유하고 전체 폭 1px 공통 `--color-border-subtle` 디바이더로 분리한다. 각 영역은 `--space-panel` 여백과 기존 별자리 그림·제목·설명·행동을 유지한다. 추가 카드 배경을 겹치지 않는다. 관측·별빛·기록 수집 정책은 변경하지 않는다.
+
+[테스트 커밋](https://github.com/crazyjamy/dustgame/commit/9345f49cce779aef7bbe09e462577d983f338b5f)
+
 <a id="popup-layout"></a>
 
 ## 팝업의 카드와 보조 조작
