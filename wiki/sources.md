@@ -19,6 +19,8 @@
 
 ## 2026-12-07 · 귀가의 별모빌 보유 카드와 귀환
 
+2026-12-08 공개 빌드 **1.13.81-1ace3839**의 카드 문구와 조작 기준은 [게임 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/1ace3839/COMPONENT-GUIDE.md)에서 확인할 수 있다.
+
 공개판에서 확인한 좌표와 두 차례 귀환의 수집 수는 [검증 기록](log.md#homecoming-inventory-check)에 남겼다. 구현과 대조할 때는 [귀환 연출·기념 엽서 변경](https://github.com/crazyjamy/dustgame/commit/24e19493)과 [보유 설치물 카드 변경](https://github.com/crazyjamy/dustgame/commit/55eeb99f)을 참고한다.
 
 ## 2026-12-07 · 별빛 임무지기 나리의 미션 정책
