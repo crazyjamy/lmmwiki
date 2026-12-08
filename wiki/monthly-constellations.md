@@ -10,6 +10,8 @@
 - 원본: [월간 이야기 원고 통합문서](../raw/2026-11-26-monthly-constellations/monthly-stories.xlsx) · [게임 캐릭터 설정](overview.md) · [재화와 모험](currency-adventure.md)
 - 테스트: [루미의 별자리 달력 열기](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/#monthly-stories)
 
+- 2026-12-09 테스트판 추가 확정: 서울 및 다른 하늘의 관측 근거는 공통 ‘루미의 관측 노트’로 항상 표시한다. 기존 접기·펼치기 방식은 대체하며 관측 계산·보상은 유지한다.
+
 <a id="calendar-collection-separation"></a>
 
 ## 2026-12-09 · 달력과 수집 기록 분리 (확정, 테스트판)
