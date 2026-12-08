@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens.md#story-chapter-list) · [모바일 검증](log.md#story-list-mobile-check)
+
 공개 빌드 **1.13.81-cfe851f3** · [보유 설치물 카드와 강화·장식 안내](room-furniture.md#owned-furniture-cards)
 
 공개 빌드 **1.13.81-1ace3839** · [귀가의 별모빌 보유 카드와 귀환 보상](design/screens.md#homecoming-shelf-card)
