@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+공개 빌드 **1.13.81-fee506df** · [후일담 세 편 연속 읽기 복귀 재검증](log.md#public-afterword-scroll-return)
+
 공개 빌드 **1.13.81-9b4d652f** · [후일담·작은 쉼터의 기억·은하계 성장 복귀 재검증](log.md#public-story-return-fixed) · [세 편 연속 읽기 후 복귀](log.md#public-story-sequence-return)
 
 공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens.md#story-chapter-list) · [테스트판 검증](log.md#story-list-mobile-check) · [공개판 모바일 검증](log.md#public-story-list-mobile-check) · [읽기 후 복귀 검증](log.md#public-story-list-mobile-return)
