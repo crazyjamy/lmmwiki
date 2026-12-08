@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-08 · 모바일 전체 화면 모달 공개 배포
+
+담당자의 테스트판 확인과 공개 승인에 따라 모달 관련 4개 파일만 공개판에 반영했다. 767px 이하 일반 콘텐츠 전체 화면, 확인·보상·짧은 입력 및 768px 이상 기존 중앙 모달을 유지한다. 공개 후보 자동 테스트 74/74 통과, 실패·건너뜀 없음. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/cb2157f45b302cadbc10885a11d772d76d793161) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48044499253) · [디자인 가이드](design/components.md#mobile-fullscreen-dialog). 테스트판 로그인 보호 유지. 자체 실기기 및 공개 브라우저 화면 검증은 미실시.
+
 ## 2026-12-08 · 모바일 전체 화면 모달 테스트 적용
 
 담당자의 승인에 따라 767px 이하 일반 콘텐츠 모달을 전체 화면으로 전환하고 확인·보상·짧은 입력 및 768px 이상에서는 기존 중앙 팝업 규칙을 유지한다. 안전 영역, 고정 헤더, 본문 스크롤, 이야기 하단 탐색, 기존 뒤로가기·저장 및 모션 정책을 유지했다. [디자인 가이드](design/components.md#mobile-fullscreen-dialog) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/751222188b06bdf821bb392228f72aa369896f95) · [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/CEzn9Gtz5bdry7ksQRzvQefuPMb7). npm test 74/74, 실제 모바일 화면 검증은 로그인 보호로 미완료. 공개판 미반영.
