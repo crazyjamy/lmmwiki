@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="dev-test-only"></a>
+
+## 2026-12-08 · DEV 테스트 전용 정책과 Vercel 배포
+
+프로젝트 담당자가 공개 게임에서 DEV 모드를 숨기고 테스트 사이트에만 남기도록 확정했다. 테스트 브랜치에 호스트 제한, 설정 버튼 및 직접 진입·기존 탭 플래그 차단을 구현했다. 일반 저장 기록은 변경하지 않는다. 별빛 창가와 먼 하늘 탐험을 포함한 `npm test` 72개 통과, [테스트 커밋 6f7d20ba](https://github.com/crazyjamy/dustgame/commit/6f7d20ba104482a92647c92a4103bcfa00856804), [Vercel 배포 success](https://vercel.com/star-1fcf/dustgame-web/CGD8c1jNhXKB1r9nBmLhSZyhsH6h) 확인. 실제 Vercel 접속은 로그인 보호로 차단되었고 로컬 브라우저 실행 파일도 없어 플레이 검증 미완료. 별빛 창가와 DEV 제한 모두 공개 반영은 검증 후 진행한다. [정책](save-release.md#dev-scenes)
+
 <a id="vercel-test-workflow"></a>
 
 ## 2026-12-08 · Vercel 기반 테스트 절차 확정
