@@ -42,28 +42,179 @@
 <p>23종 모두 버튼 너비가 카드와 같은 399px, 높이가 44px였다. 버튼의 왼쪽·오른쪽·아래쪽 끝이 카드와 일치해 ‘모든 테마 보기’와 같은 하단 전체 폭 기준을 충족했다. <a href="design/components.html#card-footer-action">카드 하단 보조 버튼 기준</a></p>
 <p><a id="furniture-detail-return"></a></p>
 <h3 id="가구-상세-닫기-후-스크롤과-포커스">‘가구 상세’ 닫기 후 스크롤과 포커스</h3>
-<p>같은 431 × 790px 화면에서 일반 설치물과 탐험 제작 가구를 한 종씩 확인했다. ‘보유 설치물’ 목록을 스크롤한 뒤, 화면에 보이는 ‘가구 상세’를 눌러 열고 상세 화면의 ‘닫기’를 눌렀다. 두 경우 모두 목록의 스크롤 위치가 그대로였고, 포커스는 상세를 열 때 누른 버튼으로 돌아왔다.</p>
+<p>공개 게임의 431 × 790px 브라우저 화면에서 DEV 모드의 ‘가구 장식 제작’ 연습 데이터를 사용했다. 먼저 확인한 우주 먼지 포집기와 감람석 등불을 포함해 일반 설치물 20종과 탐험 제작 가구 3종을 모두 검증했다.</p>
+<p>‘보관함 → 보유 설치물’에서 각 카드의 ‘가구 상세’를 눌러 열린 화면의 제목을 확인하고 ‘닫기’를 눌렀다. <strong>23종 모두</strong> 열기 직전과 닫은 직후의 목록 스크롤 차이가 0px였고, 포커스는 해당 카드에서 눌렀던 ‘가구 상세’ 버튼으로 돌아왔다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th>확인한 카드</th>
+<th>종류</th>
+<th>카드</th>
 <th style="text-align: right;">열기 직전 스크롤</th>
 <th style="text-align: right;">닫은 직후 스크롤</th>
-<th>닫은 직후 포커스</th>
+<th>눌렀던 버튼으로 포커스 복귀</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>우주 먼지 포집기 · 일반 설치물</td>
-<td style="text-align: right;">3,541px</td>
-<td style="text-align: right;">3,541px</td>
-<td>우주 먼지 포집기 카드의 ‘가구 상세’ 버튼</td>
+<td>일반 설치물</td>
+<td>행성 고리</td>
+<td style="text-align: right;">33px</td>
+<td style="text-align: right;">33px</td>
+<td>확인</td>
 </tr>
 <tr>
-<td>감람석 등불 · 탐험 제작 가구</td>
+<td>일반 설치물</td>
+<td>미세중력 온실</td>
+<td style="text-align: right;">304px</td>
+<td style="text-align: right;">304px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>항법 비콘</td>
+<td style="text-align: right;">895px</td>
+<td style="text-align: right;">895px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>달 착륙 포드</td>
+<td style="text-align: right;">1,189px</td>
+<td style="text-align: right;">1,189px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>궤도 기록 장치</td>
+<td style="text-align: right;">1,483px</td>
+<td style="text-align: right;">1,483px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>열 제어 모듈</td>
+<td style="text-align: right;">1,777px</td>
+<td style="text-align: right;">1,777px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>운석 표본 캡슐</td>
+<td style="text-align: right;">2,071px</td>
+<td style="text-align: right;">2,071px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>태양풍 감지기</td>
+<td style="text-align: right;">2,365px</td>
+<td style="text-align: right;">2,365px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>펄서 시계</td>
+<td style="text-align: right;">2,659px</td>
+<td style="text-align: right;">2,659px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>우주 전파 수신기</td>
+<td style="text-align: right;">2,953px</td>
+<td style="text-align: right;">2,953px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>태양광 집광기</td>
+<td style="text-align: right;">3,247px</td>
+<td style="text-align: right;">3,247px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>우주 먼지 포집기</td>
+<td style="text-align: right;">3,541px</td>
+<td style="text-align: right;">3,541px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>심우주 송신기</td>
+<td style="text-align: right;">3,835px</td>
+<td style="text-align: right;">3,835px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>데이터 회수 캡슐</td>
+<td style="text-align: right;">4,129px</td>
+<td style="text-align: right;">4,129px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>별빛 분광기</td>
+<td style="text-align: right;">4,422px</td>
+<td style="text-align: right;">4,422px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>쌍성 관측기</td>
+<td style="text-align: right;">4,716px</td>
+<td style="text-align: right;">4,716px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>궤도 실험실</td>
+<td style="text-align: right;">5,010px</td>
+<td style="text-align: right;">5,010px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>태양 관측기</td>
+<td style="text-align: right;">5,304px</td>
+<td style="text-align: right;">5,304px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>재진입 열 차폐판</td>
+<td style="text-align: right;">5,598px</td>
+<td style="text-align: right;">5,598px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>일반 설치물</td>
+<td>혜성 얼음 시료</td>
+<td style="text-align: right;">5,892px</td>
+<td style="text-align: right;">5,892px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>탐험 제작 가구</td>
+<td>작은 돌의자</td>
+<td style="text-align: right;">548px</td>
+<td style="text-align: right;">548px</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>탐험 제작 가구</td>
+<td>감람석 등불</td>
 <td style="text-align: right;">6,160px</td>
 <td style="text-align: right;">6,160px</td>
-<td>감람석 등불 카드의 ‘가구 상세’ 버튼</td>
+<td>확인</td>
+</tr>
+<tr>
+<td>탐험 제작 가구</td>
+<td>달빛 선반</td>
+<td style="text-align: right;">6,161px</td>
+<td style="text-align: right;">6,161px</td>
+<td>확인</td>
 </tr>
 </tbody>
 </table></div>
