@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+공개 빌드 **1.13.81-cfe851f3** · [보유 설치물 카드와 강화·장식 안내](room-furniture.md#owned-furniture-cards)
+
 공개 빌드 **1.13.81-1ace3839** · [귀가의 별모빌 보유 카드와 귀환 보상](design/screens.md#homecoming-shelf-card)
 
 공개 빌드 **1.13.81-684f1263** · [네 엽서 구역의 빈 상태 안내](design/screens.md#collection-postcard-tabs)

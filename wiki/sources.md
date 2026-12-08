@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-08 · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/cfe851f)과 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/cfe851f/COMPONENT-GUIDE.md)를 기준으로 보유 설치물 카드의 글자, 버튼과 접이식 안내를 정리했다.
+
 2026-12-07 · [별모빌 안내와 명도 변경](https://github.com/crazyjamy/dustgame/commit/63a194af) 및 [복원 보상 판정](https://github.com/crazyjamy/dustgame/blob/63a194af/web/room-memory.mjs)을 기준으로 장식 획득과 표시 방식을 정리했다.
 
 2026-12-07 · [공개 게임의 엽서 빈 상태 변경](https://github.com/crazyjamy/dustgame/commit/684f1263)을 기준으로 네 구역의 안내 표시 방식을 갱신했다.
