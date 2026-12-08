@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-2026-12-08 테스트 · [관측 기반 별자리 이야기 통합 정책](monthly-constellations.md#observation-based-stories)
+2026-12-08 공개 · [관측 기반 별자리 이야기 통합 정책](monthly-constellations.md#observation-based-stories)
 
 [후일담 4/4에서 네 번째 편으로 복귀](log.md#public-growth-afterword-fourth-return)
 
