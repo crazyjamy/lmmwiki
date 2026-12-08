@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[마지막 열린 후일담부터 역순으로 읽은 뒤 복귀](log.md#public-growth-afterword-reverse-return)
+
 공개 빌드 **1.13.81-24499e50** · [성장 후일담 연속 읽기와 목록 복귀](log.md#public-growth-afterword-sequence) · [두 번째 후일담에서 시작한 왕복 검증](log.md#public-growth-afterword-middle-return)
 
 공개 빌드 **1.13.81-fee506df** · [후일담 세 편 연속 읽기 복귀 재검증](log.md#public-afterword-scroll-return)
