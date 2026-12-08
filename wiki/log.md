@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 달력과 수집 기록 분리 및 별자리 상세 테스트판
+
+중복 날짜 입력을 단일 필드로 통합하고 달력 누적 목록을 모은 별 영역으로 이동, 링크 제공. 실제 별자리 그림과 캐릭터 이야기식 5편 진행선, 잠금 제목 보호 및 필요한 별빛 조건을 적용했다. 자동 테스트 77/77 통과, 테스트 브랜치 [51c0cec](https://github.com/crazyjamy/dustgame/commit/51c0cec29fa53be72d3233245f14bd1555e3bbe4), 공개판 변경 없음. 보호된 테스트판 실제 플레이·실기기 UI는 미검증. [정책](monthly-constellations.md#calendar-collection-separation) · [가이드](design/components.md).
+
 ## 2026-12-09 · 별자리 달력 UX 테스트판
 
 날짜 선택 → 하늘 비교 → 대상 행동 → 미열람 추천 → 수집 기록/상세 순으로 개선. 관측 정보 접기, 오늘 복귀, 상태별 서울 탐험 버튼과 특정 먼 하늘 파견, 상세/읽음 갱신을 추가했다. 기존 저장과 보상 규칙 유지. 자동 테스트 75/75 통과. 테스트 브랜치 커밋 [eb0a51c](https://github.com/crazyjamy/dustgame/commit/eb0a51cc50f679433ecf084ed161241b051d3216), 공개 브랜치 미변경. 로그인 보호 유지, 실제 보호된 사이트 플레이 및 실기기 UI 확인 미완료. [정책](monthly-constellations.md#calendar-user-flow) · [디자인](design/components.md#날짜-기반-수집-화면-2026-12-09-테스트판).
