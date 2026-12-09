@@ -8,9 +8,9 @@
 
 <a id="moa-solar-flame"></a>
 
-## 모아 태양 불꽃형 · 테스트판
+## 모아 태양 불꽃형 · 공개판
 
-솔라와 구별하기 위해 비대칭으로 솟은 불꽃 몸체와 둥근 하단을 쓴다. 따뜻한 황금빛 입체 음영, 반투명 날개, 눈과 미소는 기존 요정 스타일을 유지하고 소품은 추가하지 않는다. 솔라·루미·나리와 수령용 골드는 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/7e0ed6204c7c2720c163abce250c64856afb53e5). 공개판 미반영.
+솔라와 구별하기 위해 비대칭으로 솟은 불꽃 몸체와 둥근 하단을 쓴다. 따뜻한 황금빛 입체 음영, 반투명 날개, 눈과 미소는 기존 요정 스타일을 유지하고 소품은 추가하지 않는다. 솔라·루미·나리와 수령용 골드는 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/7e0ed6204c7c2720c163abce250c64856afb53e5). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/f66e47a72a35745f4491c4a3f71b3e86ff421ca3). GitHub Pages 배포 #97 성공.
 
 <a id="collectible-gold"></a>
 
