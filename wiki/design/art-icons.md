@@ -6,6 +6,11 @@
 
 # 원화와 아이콘
 
+
+## 2026-12-09 · 부재중 알림 zZ (테스트판)
+
+생활 수첩 내부의 `offline` 기록에서 등장 별 초상이 없을 때 사용하던 책 아이콘을 공통 `uiIcon('away')` zZ로 교체한다. 연보라 `--color-tertiary`, 24px 원본 그리드, 기존 알림 그림 칸을 사용하며 정적으로 표시한다. 등장 별 초상 및 다른 기록의 책, 상단 생활 수첩 진입 아이콘은 유지한다. Notification V4는 미적용. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/6f2853fe449023438d6b7f0d6395816a417944dd).
+
 ## 2026-12-09 · 미발견 별 실루엣 (테스트판)
 
 2026-12-09 공개 웹에 단색 SVG 실루엣 적용. Notification V4는 검토 후보이며 미적용. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
