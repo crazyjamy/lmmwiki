@@ -8,6 +8,8 @@
 
 ## 2026-12-09 · 미발견 별 실루엣 (테스트판)
 
+2026-12-09 공개 웹에 단색 SVG 실루엣 적용. Notification V4는 검토 후보이며 미적용. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
+
 도감 스크롤 중 검정/회색이 번갈아 보이는 현상에 대응해 공통 별 초상의 단색 SVG 방식을 적용한다. 부재 중 알림 아이콘은 useAnimations Notification V4를 후보로 검토하되 아직 적용하지 않는다.
 
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
