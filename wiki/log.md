@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 미발견 별 스크롤 명도 안정화 (테스트판)
+
+공통 별 초상에서 미발견 상태의 필터 변환 및 발광을 제거하고 단색 SVG 윤곽으로 표시한다. 수집·단서·상세는 동일 색상 토큰을 사용하고 발견 별 및 저장 데이터는 변경하지 않는다. npm test 89/89 통과. 실제 iOS 스크롤은 미검증. Notification V4는 검토 후보(미적용). [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/177b3b4aeeddc4505cfe8181ff1faa633b51630d)
+
 ## 2026-12-09 · 나리 3탭과 생활 수첩 알림 행 (테스트판)
 
 설치물 상시 탭을 별도 획득 조건 화면으로 분리하고 오늘의 목록 링크 및 기존 특정 퀘스트 이동/수령을 유지했다. 생활 수첩 날짜별 그룹, 공통 notificationRow/recordGroup, 36px 캐릭터, 12px 행 여백, 4px 정보 간격, 150% 본문 행간, 옅은 전체 폭 디바이더(설치물 목록 포함)를 적용했다. 기존 보상·저장·읽음 조건 유지. npm test 88/88 통과. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f3037a2f85388cdef4a3b8485e36b39ca72c2d28) · [정책](nari-missions.md) · [컴포넌트](design/components.md) · [화면](design/screens.md). 실제 모바일 플레이 미검증, 공개판 미변경.
