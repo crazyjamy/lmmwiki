@@ -162,5 +162,7 @@
 2026-12-09 테스트판 보완: 보관한 별의 `storage-row-group` 바깥에만 공통 5% 외곽선을 적용한다. 내부 `storage-card` 행은 투명 배경, 평평한 모서리, border 및 box-shadow 없음. 기존 독립 카드와 상태별 강조는 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/9a2dbbb172e958d3987abd131de2944352e7da50).
 
 
-### 2026-12-09 · 마지막 관측 독립 카드 보완 (테스트판)
+### 2026-12-09 · 마지막 관측 독립 카드 보완 (테스트판·공개판)
 배웅 기억 요약/기록 그룹 및 배웅 후 두 별의 독립 비교 카드는 공통 `--color-card-edge`(1px inset, 5%)와 불투명 raised 면을 사용한다. 그룹 내부 행에는 개별 외곽선 금지. 엽서 고유 아트와 반사는 유지한다. 카드 전체 opacity 변경 금지. 독립 카드와 그룹의 경계 적용 여부를 실제 화면의 computed style로 점검한다.
+
+보관함 그룹 및 마지막 관측 카드 외곽선 공개 반영: [bf3cc109](https://github.com/crazyjamy/dustgame/commit/bf3cc10930ae8f0dfa22c0883074344babbfdce4).
