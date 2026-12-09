@@ -11,8 +11,8 @@
 ## 2026-12-09 · 별 위 수령용 골드 (테스트판)
 
 - 별·요정의 부드러운 입체 스타일에 맞춘 둥근 버터 옐로 동전. 중앙 네 꼭짓점 별 문양, 얇은 밝은 테두리와 은은한 광원.
-- 28px 원화, 기존 44px 터치 영역 유지. 3초 주기 2px 부유 모션, 모션 감소/간소화 시 정지. 수령 클릭·수량·생산 주기·저장 및 기존 수령 보상 연출은 유지한다.
-- `collectibleGoldArt()` 전용 SVG를 사용하고 지갑·상점·재화 아이콘은 변경하지 않는다. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/c11deb784e26549cd07d3cd180903844d8b1e4e3). 공개판 미반영.
+- 28px 원화, 기존 44px 터치 영역 유지. 3초 주기 세로축 360° 회전(1.2초 회전, 1.8초 정지), 모션 감소/간소화 시 정지. 수령 클릭·수량·생산 주기·저장 및 기존 수령 보상 연출은 유지한다.
+- `collectibleGoldArt()` 전용 SVG를 사용하고 지갑·상점·재화 아이콘은 변경하지 않는다. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/c11deb784e26549cd07d3cd180903844d8b1e4e3). [회전 복원 커밋](https://github.com/crazyjamy/dustgame/commit/367e97d5ba0df5e041ffb1e52a29bab063c67c56). 공개판 미반영.
 
 <a id="fairy-portraits"></a>
 
