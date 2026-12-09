@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-09 공개 브랜치 · [누락 UI 동기화](log.md#public-dec09-notebook-sync).
+
 2026-12-09 공개 웹 · [마지막 관측 배웅 흐름과 카드 5%](log.md#public-dec09-farewell) · [성장 정책](dust-growth.md) · [색상 가이드](design/color.md).
 
 2026-12-09 공개 웹 · [오늘의 UI 통합 배포](log.md#public-dec09-ui) · [공통 카드 5%](design/color.md#card-brightness) · [컴포넌트](design/components.md) · [화면 기준](design/screens.md). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
