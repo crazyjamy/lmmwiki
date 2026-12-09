@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 나리 3탭과 생활 수첩 알림 행 (테스트판)
+
+설치물 상시 탭을 별도 획득 조건 화면으로 분리하고 오늘의 목록 링크 및 기존 특정 퀘스트 이동/수령을 유지했다. 생활 수첩 날짜별 그룹, 공통 notificationRow/recordGroup, 36px 캐릭터, 12px 행 여백, 4px 정보 간격, 150% 본문 행간, 옅은 전체 폭 디바이더(설치물 목록 포함)를 적용했다. 기존 보상·저장·읽음 조건 유지. npm test 88/88 통과. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f3037a2f85388cdef4a3b8485e36b39ca72c2d28) · [정책](nari-missions.md) · [컴포넌트](design/components.md) · [화면](design/screens.md). 실제 모바일 플레이 미검증, 공개판 미변경.
+
 ## 2026-12-09 · 나리 작은 쉼터 기억·설치물 목록 UI (테스트판)
 
 다음 할 일을 미션 체크리스트 위로 이동하고 제목·진행도·행동·상태 위계를 정리했다. 설치물 공유 카드의 원화 36px, 행 12px, 제목/설명 4px, 직선 구분선을 적용. 기존 해금·보상·저장 및 이동 경로, 수령 강조 유지. npm test 86/86 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/917eb1e7a956334e99716d796fdf77b924df92c3) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/2Sp32Tiq8iZFTwHRLENPEZo2QLqa) · [화면 기준](design/screens.md). 로그인 보호 유지, 실제 모바일 화면 미검증, 공개판 미변경.
