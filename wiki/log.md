@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 공통 카드 경계 안정화 (테스트판)
+
+일반 독립 카드/목록 그룹에 18% 중립색 1px 내부 선을 공통 적용한다. 기본 면은 불투명한 raised, 미발견/미수집은 panel로 구분하며 전체 opacity는 유지한다. 보상·선택·완료 상태 및 내부 디바이더는 기존 정책 유지. npm test 90/90 통과. 실제 iOS 스크롤/명도 미검증. 공개판 미변경. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/127e5a5a3c3cd9b84cb029d4478bcca806a479c6) · [색상 가이드](design/color.md#card-brightness).
+
 ## 2026-12-09 · 미발견 별 스크롤 명도 안정화 (테스트판)
 
 공통 별 초상에서 미발견 상태의 필터 변환 및 발광을 제거하고 단색 SVG 윤곽으로 표시한다. 수집·단서·상세는 동일 색상 토큰을 사용하고 발견 별 및 저장 데이터는 변경하지 않는다. npm test 89/89 통과. 실제 iOS 스크롤은 미검증. Notification V4는 검토 후보(미적용). [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/177b3b4aeeddc4505cfe8181ff1faa633b51630d)
