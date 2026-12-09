@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-09 테스트판 · [모아 태양 불꽃형](design/art-icons.md#moa-solar-flame) · [첫 방문 안내 UX](design/components.md#first-visit-guide).
+
 2026-12-09 공개판 · [별 위 수령용 골드 원화](design/art-icons.md#collectible-gold).
 
 2026-12-09 공개 브랜치 · [루미·모아·나리 공통 원화 및 이전·컨셉 비교](design/art-icons.md#fairy-portraits).

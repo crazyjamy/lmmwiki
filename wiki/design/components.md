@@ -229,6 +229,12 @@
 
 구현은 설정의 버튼을 만드는 `settingsAction`과 아이콘·항목명·보조 아이콘을 배치하는 `settingsRowContent`를 공유한다. 설정 하위 팝업을 여는 버튼은 `settingsPage`와 연결하고, 언어 선택은 연결된 `label`과 `select`를 사용한다. [글자 크기](type-spacing.md#settings-guide-type) · [확인 기록](../sources.md#settings-ui-test)
 
+<a id="first-visit-guide"></a>
+
+## 첫 방문 안내 UX · 테스트판
+
+네 장 구조는 유지한다. 첫 장 솔라의 인사 바로 아래에 은하계에서 솔라를 선택하고 쓰다듬는 첫 행동을 안내한다. 바로 시작 또는 조작과 요정 둘러보기 선택 가능, 중간 장에는 계속 읽기와 안내 건너뛰고 시작하기 제공. 마지막 장에서는 은하계로 이동할 수 있다. 골드 예시는 실제 수령 아이콘, 반짝이는 획득 동작 중심의 짧은 안내를 사용한다. 다시 보기의 공통 팝업 크기·진행 점·이전/다음 아이콘·스와이프 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/7e0ed6204c7c2720c163abce250c64856afb53e5). 공개판 미반영.
+
 <a id="welcome-replay"></a>
 
 ## 처음 안내 다시 보기 · 공개 기준
