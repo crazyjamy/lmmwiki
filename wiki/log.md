@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 공통 카드 외곽선 명도 조정 (테스트판)
+
+담당자 요청으로 `--color-card-edge` 알파 18% → 12% 조정. 기존 1px 두께, 배경, 보상 및 선택 상태, 내부 디바이더 유지. npm test 90/90 통과. 실제 iOS 미검증, 공개판 미변경. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/a45f9d9ebbb3bd6ace72455f1c8e7679251b8ad2) · [색상 가이드](design/color.md#card-brightness).
+
 ## 2026-12-09 · 공통 카드 경계 안정화 (테스트판)
 
 일반 독립 카드/목록 그룹에 18% 중립색 1px 내부 선을 공통 적용한다. 기본 면은 불투명한 raised, 미발견/미수집은 panel로 구분하며 전체 opacity는 유지한다. 보상·선택·완료 상태 및 내부 디바이더는 기존 정책 유지. npm test 90/90 통과. 실제 iOS 스크롤/명도 미검증. 공개판 미변경. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/127e5a5a3c3cd9b84cb029d4478bcca806a479c6) · [색상 가이드](design/color.md#card-brightness).
