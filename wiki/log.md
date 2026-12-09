@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+## 2026-12-09 · 루미·모아·나리 원화 통일 (테스트판)
+
+- 기존 개별 선화에서 별과 같은 부드러운 입체 SVG로 변경. 역할·보상·저장 정책 유지.
+- `npm test` 98개 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/dd038d7981dc92e81ff443792e75b5164772464a) Vercel success 확인.
+- 테스트 URL 접속 시 Vercel 로그인 화면으로 이동하여 실제 플레이 검증 미완료. 로컬 Chromium 실행 파일 부재로 모바일 화면 검증도 미완료. 공개판 미반영.
+- [원화 가이드](design/art-icons.md#fairy-portraits).
+
+
 <a id="public-dec09-notebook-sync"></a>
 
 ## 2026-12-09 · 누락 UI 공개 동기화
