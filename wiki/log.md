@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="public-dec09-ui"></a>
+
+## 2026-12-09 · UI 통합 공개 배포
+
+담당자 공개 승인에 따라 오늘 누적 테스트판의 공통 아코디언, 나리 다음 행동 및 3탭과 설치물 조건, 생활 수첩 공통 알림 행, 전체 폭 옅은 디바이더, 미발견 별 단색 SVG 및 일반 카드 5%·1px 외곽선을 공개 브랜치에 반영했다. 앞서 공개한 달력·별자리 상세·버튼·카드 간격 기준을 유지한다. 공개판과 테스트판의 변경 9개 파일 SHA 일치 확인. npm test 90/90 통과, 실패·건너뜀 없음. 기존 저장, 보상, 공개 DEV 제한, iOS 네이티브 및 배포 설정 유지. Notification V4는 후보로 미적용. 로컬 Chromium 실행 파일 부재로 실제 플레이 및 iPhone 스크롤 검증 미완료. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de) · [Pages 실행](https://github.com/crazyjamy/dustgame/actions/runs/48260656131) (배포 성공) · [색상](design/color.md#card-brightness) · [공통 컴포넌트](design/components.md) · [화면](design/screens.md) · [나리 정책](nari-missions.md).
+
 ## 2026-12-09 · 공통 카드 외곽선 5% (테스트판)
 
 담당자 확정에 따라 `--color-card-edge` 알파 12% → 5% 조정. 1px 두께, 배경, 선택·보상·완료 상태 및 내부 디바이더 유지. npm test 90/90 통과. 실제 iOS 미검증, 공개판 미변경. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4c0d23dc9b22b9694d165c6ea5bb75d4592b489a) · [색상 가이드](design/color.md#card-brightness).
