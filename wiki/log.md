@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-09 · 나리 작은 쉼터 기억·설치물 목록 UI (테스트판)
+
+다음 할 일을 미션 체크리스트 위로 이동하고 제목·진행도·행동·상태 위계를 정리했다. 설치물 공유 카드의 원화 36px, 행 12px, 제목/설명 4px, 직선 구분선을 적용. 기존 해금·보상·저장 및 이동 경로, 수령 강조 유지. npm test 86/86 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/917eb1e7a956334e99716d796fdf77b924df92c3) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/2Sp32Tiq8iZFTwHRLENPEZo2QLqa) · [화면 기준](design/screens.md). 로그인 보호 유지, 실제 모바일 화면 미검증, 공개판 미변경.
+
 ## 2026-12-09 · 공개판 QA 후 아코디언과 필수 행동 개선 (테스트판)
 
 담당자 승인으로 Vercel 테스트판에만 관측 기록→이야기→미수집 목록, 지역별 첫 5개/나머지 및 한 지역 펼침, 현재 탐험 목적지/변경→출발, 설치물 강화·장식 해금 안내/행동 기본 표시, 새 후일담 기본 펼침, 공통 disclosureSummary 및 44px/단일 화살표, 데스크톱 일반 콘텐츠 700px 팝업 높이를 적용했다. 저장·보상·해금 규칙, 모바일 전체 화면 및 확인/보상 예외는 유지한다. 변경 6개 파일. npm test 85/85 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/6f55516fba95c2d9e486eea35268fa41b8fb141d) · [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/14WVqfgzXYLahruiuQs5XrPHjuWW) · [컴포넌트](design/components.md) · [화면별 기준](design/screens.md). 보호 사이트 직접 접속 시 로그인 화면으로 이동하며 보호 유지. 로컬 Chromium 실행 파일 부재로 실제 모바일/PC 플레이 회귀검증 미완료. 공개 main 미변경.
