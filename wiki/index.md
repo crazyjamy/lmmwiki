@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-09 테스트판 · [별 위 수령용 골드 원화](design/art-icons.md#collectible-gold).
+
 2026-12-09 공개 브랜치 · [루미·모아·나리 공통 원화 및 이전·컨셉 비교](design/art-icons.md#fairy-portraits).
 
 2026-12-09 공개 브랜치 · [누락 UI 동기화](log.md#public-dec09-notebook-sync).

@@ -6,6 +6,11 @@
 
 # 변경 기록
 
+## 2026-12-09 · 별 위 수령용 골드 디자인 (테스트판)
+
+- 둥근 버터 옐로 입체 동전, 네 꼭짓점 별 문양, 28px 원화와 44px 터치 영역. 기존 회전 대신 3초의 2px 부유 모션. 재화 정책 및 월렛·상점 아이콘 유지.
+- `npm test` 99개 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/c11deb784e26549cd07d3cd180903844d8b1e4e3), Vercel success 확인. 테스트 주소가 Vercel 로그인으로 이동하여 실제 플레이 및 모바일/PC 화면 검증 미완료. 공개판 미반영.
+
 ## 2026-12-09 · 요정 공통 원화 공개 브랜치 반영
 
 - 최종 소품 없는 SVG를 선별 적용. 공개 브랜치 자동 테스트 97개 통과, 실패·건너뜀 0. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/f5e3d47e3b517dc151447d41accdfdb2372d0fa0).
