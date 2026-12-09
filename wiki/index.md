@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-09 공개 웹 · [오늘의 UI 통합 배포](log.md#public-dec09-ui) · [공통 카드 5%](design/color.md#card-brightness) · [컴포넌트](design/components.md) · [화면 기준](design/screens.md). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
+
 2026-12-08 공개 · [관측 기반 별자리 이야기 통합 정책](monthly-constellations.md#observation-based-stories)
 
 [후일담 4/4에서 네 번째 편으로 복귀](log.md#public-growth-afterword-fourth-return)
@@ -67,7 +69,7 @@
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-12-08
+- 최종 수정일: 2026-12-09
 - 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 게임 변경 작업은 [Vercel 기반 개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다. · [2026-12-08 확정 기록](log.md#vercel-test-workflow)
