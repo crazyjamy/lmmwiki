@@ -22,6 +22,12 @@
 
 열린 편은 채운 점과 책 아이콘, 잠긴 편은 빈 점과 자물쇠로 구분한다. 행에는 제목과 읽기 상태 또는 해금 조건을 표시한다. 모바일에서 열린 편과 잠긴 편은 같은 좌우 여백을 사용한다. 본문을 여는 행, 구간을 펼치는 행, 조건을 달성하는 행동 버튼은 각각 독립적으로 조작할 수 있다. [화면별 적용 기준](screens.md#story-chapter-list)
 
+<a id="flat-action-buttons"></a>
+
+## 행동 중요도별 면 버튼 · 테스트판
+
+`.button.secondary` 일반 보조, `.button.secondary.action-accent` 강조 보조, `.button.primary` 주요 실행, `.button.reward` 실제 보상. 보관함 회수는 일반, 강화 및 제작 가능은 강조 보조, 장식 변경·미리보기는 일반, 설치는 주요 실행. 가구 상세의 기존 텍스트 하단 행은 유지. 은하계 확장과 부탁 배치 행동은 강조 보조. 비활성 우선, 터치 크기·간격·게임 정책 유지. 공통 실행 버튼에만 적용하며 전용 탐색 컨트롤은 별도 규칙 유지. [색상 토큰](color.md#flat-action-surfaces) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4fae24959d2aa997d2912ec6270883813eced923). 공개판 미반영.
+
 <a id="card-footer-action"></a>
 
 ## 카드 하단 보조 버튼

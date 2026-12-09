@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 테스트판 · [행동 중요도별 면 버튼](design/color.md#flat-action-surfaces) · [컴포넌트](design/components.md#flat-action-buttons).
+
 2026-12-09 공개판 · [모아 태양 불꽃형](design/art-icons.md#moa-solar-flame) · [게임 사용법·첫 방문 안내 UX](design/components.md#first-visit-guide).
 
 2026-12-09 공개판 · [별 위 수령용 골드 원화](design/art-icons.md#collectible-gold).
