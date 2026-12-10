@@ -6,6 +6,8 @@
 
 # 디자인 가이드
 
+2026-12-10 추가 기준 · [별 감정 32종 원화 시트](art-icons.md#emotion-library-32) · [별 모션·접근성](motion.md#star-emotion-motion) · [루미 기록 탭 4상태](screens.md#record-tab-states) · [선물 및 장식 모바일 검토안](screens.md#gift-ornament-ui-review) · [설치물 장식 69개 외형](art-icons.md#ornament-design-sheet). 상태별로 공개/테스트/검토를 구분한다.
+
 「별이 머무는 곳」 게임 화면의 색상·글자·여백·모션 기준과 컴포넌트, 화면별 적용 기록을 주제별로 나눠 정리합니다.
 
 - 기준 날짜: 항목별 표기

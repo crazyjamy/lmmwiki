@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/motion.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
+
 2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons.md#eye-expression-benchmark).
 
 2026-12-10 테스트판 · [반달 눈 라운딩 및 성격별 5감정](design/art-icons.md#eye-expression-benchmark).

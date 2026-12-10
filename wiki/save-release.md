@@ -6,6 +6,18 @@
 
 # 저장과 배포
 
+<a id="dec10-release-matrix"></a>
+
+## 2026-12-10 · 공개/테스트 분리 기준
+
+| 채널 | 확인한 저장소 HEAD | 현재 범위 |
+|---|---|---|
+| 공개 main / GitHub Pages | [9748788](https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7) | 직접 탐사 신규 진입 없음, 기존 재개·귀환 보존; 통합 일지 전체 보관 및 5개씩 더 보기 |
+| Vercel 테스트 codex/vercel-preview | [91d600a](https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec) | 직접 탐사 기록 숨김, 30개 일반 귀환 상세, 32종 감정 독립 검증; Vercel success |
+| 기획 | 위키 상세안 | 선물 소비·선호 기록·신규 장식·실제 일상 감정·걸음 센서 미구현 |
+
+2026-12-10 브랜치 HEAD 확인. 이 문서 통합 작업에서 게임 코드/공개 배포/저장 변경 없음. 공개판 반영 범위는 [변경 기록](log.md#dec10-thread-policy) 기준이며 이전 날짜의 버전 표는 역사 기록으로 유지.
+
 <a id="itch-launch"></a>
 
 ## itch.io의 첫 실행 언어와 게임 실행 집계

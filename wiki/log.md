@@ -6,6 +6,24 @@
 
 # 변경 기록
 
+<a id="dec10-thread-policy"></a>
+
+## 2026-12-10 · 오늘 스레드 정책 통합 정리
+
+현재 확인한 브랜치: [공개 main 9748788](https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7), [테스트 91d600a](https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec), Vercel success. 이번 작업은 문서 정합성·설계 가이드 보완이며 게임 코드와 배포를 변경하지 않는다.
+
+| 주제 | 상태 | 최신 기준 |
+|---|---|---|
+| 루미 기록·별자리 | 공개 | [받을 보상/새 이야기 4상태, 읽음 즉시 갱신 및 별자리 화면](design/screens.md#record-tab-states) |
+| 직접 탐사 신규 시작 | 공개 | [신규 진입 중지, 기존 재개/귀환 및 혜성 얼음 시료 대체](currency-adventure.md#survey-backlog) |
+| 직접 탐사 기록 비노출 | 테스트 승인 | [기록·별 상세에서 숨김, 원본 보존](currency-adventure.md#hide-survey-records). 공개는 아직 통합 일지 |
+| 탐험 일지 | 테스트 승인/일부 공개 | [테스트 최신 30개 보관](currency-adventure.md#expedition-journal-limit), [공개는 상한 없이 5개 단위 더 보기 및 스크롤 안정화](design/screens.md#public-expedition-scroll) |
+| 잉여 재료 선물/꾸미기 | 기획 검토 | [50종 선호·100개 대사·23종 장식·경제 시뮬레이션](currency-adventure.md#gift-economy-simulation), [화면](design/screens.md#gift-ornament-ui-review), [외형](design/art-icons.md#ornament-design-sheet) |
+| 선물 및 32종 감정 | 독립 테스트판 적용 | [감정 원화](design/art-icons.md#emotion-library-32), [모션 및 접근성](design/motion.md#star-emotion-motion), [게임 적용 범위](dust-growth.md#star-emotion-policy) |
+| 실제 게임의 모든 일상 감정 | 후속 검토 | 상황별 트리거·Lv.6·저장·언어·접근성·실기기 검증 후 승인 |
+
+기존 원본 및 날짜별 기록 보존. 최신 명세를 관련 주제 문서에 연결했으며 기존 확정 게임 정책을 새 제안으로 덮어쓰지 않았다. 공개/테스트 동기화 차이는 [저장과 배포](save-release.md#dec10-release-matrix), 남은 검증은 [확인이 필요한 사항](open-questions.md#dec10-next-checks).
+
 ## 2026-12-10 · 32종 감정·컨디션 표정 확대 (테스트판)
 
 별 50종·Lv.3~5에 공통 32종 감정/컨디션 확장. 긍정·애착 8(기쁨, 환희, 웃김, 애정, 뿌듯함, 고마움, 안도, 편안함), 호기심·사고 7(놀람, 호기심, 경이로움, 혼란, 집중, 의심, 기대), 컨디션 6(졸림, 피곤함, 늘어짐, 지루함, 하품, 잠듦), 불편·슬픔 11(슬픔, 실망, 외로움, 걱정, 두려움, 민망함, 수줍음, 화남, 짜증, 싫음, 울먹임). [기본 감정 및 FACS 참고 연구](https://link.springer.com/article/10.3758/s13428-013-0421-3), [Cowen & Keltner 27개 경험 범주 연구](https://pubmed.ncbi.nlm.nih.gov/28874542/) 참고; 별 표정은 독자 디자인, 신체 컨디션 별도 분류. 눈과 입 연속 보간 유지, 눈썹 기울기·눈물·볼·광택도 연속 보간. 감정별 몸 동작 및 성격별 진폭, 1450ms/감소 0ms. 50×3×32=4800 조합 연속성·복귀 검사, 대표 별 32종 정적 렌더 비교, npm test 129/129. 실제 모바일 재생은 미검증. 감정은 독립 검증 전용으로 기존 선물 결과·저장·경제·공개판 미변경. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec).
