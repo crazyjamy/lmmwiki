@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 공개판 · [탐험 기록 스크롤 및 더 보기](design/screens.md#public-expedition-scroll).
+
 검토 중 · [선물하기·설치물 꾸미기 모바일 시안 및 화면 상태](design/screens.md#gift-ornament-ui-review).
 
 검토 중 · [재료 경제 시뮬레이션](currency-adventure.md#gift-economy-simulation) · [전체 50종 선물 대사와 반응](currency-adventure.md#gift-voices-50).
