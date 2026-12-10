@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+검토 중 · [50종 별·23종 설치물 전수 검토 및 상세 정책안](currency-adventure.md#surplus-material-audit).
+
 2026-12-10 테스트판 · [탐험 일지 보관 및 더 보기](currency-adventure.md#expedition-journal-limit) · [화면 기준](design/screens.md#expedition-journal-limit).
 
 검토 중 · [잉여 탐험 재료 활용: 선물과 설치물 꾸미기](currency-adventure.md#surplus-material-draft).
