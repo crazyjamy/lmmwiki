@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 선물 표정 연속 모션 개선 (테스트판)
+
+단계별 SVG 재생성 대신 동일 눈/입 폐곡선 제어점 연속 보간, 볼/눈 광택 투명도 보간 및 구간별 몸 easing 적용. 기존 1.10/1.45초와 감소 설정 유지. 전체 50종×3레벨×2종 매 1ms 숫자 검사, 대표 5종 7시점 정적 렌더 검토. npm test 127/127(실패/건너뜀 0). [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/8eef330f685bc9e4fc1a2225c92b1d9116dd1a73), Vercel success. 실제 모바일 재생 미검증, 기존 쓰다듬기 및 공개판 미변경. [원화 기준](design/art-icons.md#eye-expression-benchmark).
+
 ## 2026-12-10 · 성격별 선물 표정 개선 (테스트판)
 
 사용자 승인에 따라 다섯 성격별 일반/선호 표정 10조합 및 움브라 윙크 예외를 독립 선물 검증 화면에 구현. 실제 게임 원화, 기존 몸 동작, 1.10/1.45초 유지, 4단계 얼굴 변화와 평소 얼굴 복귀, 감소 설정 0초. 50종 일반/선호 차이 및 단계 경계 자동 검사, npm test 126/126 통과(실패/건너뜀 0). [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/fb683020151b29d1099b427007a6ffc7e274a427), Vercel success 확인. 실제 모바일 모션 미검증(기존 인증 제한), 공개판·기존 쓰다듬기·재료/저장 변동 없음. [원화 기준](design/art-icons.md#eye-expression-benchmark).
