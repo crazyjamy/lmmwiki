@@ -26,6 +26,8 @@
 
 ## 2026-12-10 · 전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)
 
+검토용 [전체 23종 설치물 장식 디자인 시트 및 원화 기준](design/art-icons.md#ornament-design-sheet) 작성 완료. 신규 아트 레이어는 검토용, 게임 구현은 미진행.
+
 기준: [테스트 게임 소스 49c14fa](https://github.com/crazyjamy/dustgame/tree/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web). 데이터 모듈 DUSTS, personality, CHARACTERS, PET_REACTIONS, FURNITURE, designs, destinations, designLevel, mergeDust, star-lifecycle 실제 실행으로 전수 대조. 50종, 성격 5종 각 10종, 고유 행동 프로필 5종(솔라/움브라/로제타/네뷸라/리라), 쓰다듬기 전용 반응 3종(로제타/아이오/베가). 기본 설치물 20종+탐험 제작 3종에 장식 23개; 귀가의 별모빌은 별도 특별 보상(1차 제외). 선호 설치물은 기존 10종에만 배정.
 
 ### 선물 취향 초안: 50종 전수 매핑
