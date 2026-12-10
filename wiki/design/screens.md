@@ -6,6 +6,12 @@
 
 # 화면별 기준
 
+<a id="gift-motion-preview"></a>
+
+## 2026-12-10 · 별 선물 반응 모션 검증용 프로토타입 (검토 중)
+
+[독립 테스트 화면](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/gift-motion-preview.html) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4). 기존 게임 렌더러 기반 50종, Lv.3~5 선택. 일반 1,100ms, 선호 1,450ms, 감소 설정 0ms(정적 표정). 관찰 lean / 꿈꾸미 rest / 수줍음 peek / 장난 hop / 호기심 look; 기존 5종 고유 동작 우선(knead/roll/peek/sway/rest). 시작 0%, 준비 28%, 반응 68%, 복귀 100%. 완료 시 실제 performance.now 관측값 표시, 재생 중 버튼 비활성, 선택 변경/감소 설정 시 취소. 검증용 공통 대사(100종 대사 미연결). 재료·성장·저장·기존 쓰다듬기와 분리. npm test 123개 통과(실패/건너뜀 0), 50종×2종×3레벨 마크업 및 시간 설정 검사. Vercel success 확인. 클라우드 브라우저 Vercel 인증 요구, 로컬 Chromium 실행 파일 부재로 실제 프레임 속도·재생 시간·모바일 시각 검증 미완료. 공개 미반영.
+
 <a id="gift-ornament-ui-review"></a>
 
 ## 2026-12-10 · 선물 및 설치물 꾸미기 모바일 UI (검토 중)
