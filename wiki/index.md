@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+검토 중 · [별 선물 반응 모션 검증용 화면](design/screens.md#gift-motion-preview).
+
 2026-12-10 공개판 · [탐험 기록 스크롤 및 더 보기](design/screens.md#public-expedition-scroll).
 
 검토 중 · [선물하기·설치물 꾸미기 모바일 시안 및 화면 상태](design/screens.md#gift-ornament-ui-review).
