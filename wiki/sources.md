@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-10 · [직접 탐사 정책과 루미 기록 공개 동기화](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/48519336134) · [실제 공개 검증 기록](log.md#public-lumi-survey-sync).
+
 2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/uvqGh2mR7aaNuSSezvyYpkStyq92) · [기록 탭 변경](design/screens.md#lumi-records-refresh).
 
 2026-12-10 · [기록 탭 표시 순서와 조건](design/screens.md#lumi-records-order)은 [공개 게임 구현](https://github.com/crazyjamy/dustgame/blob/cf3dff3/web/dust.mjs#L3275-L3278)을 따른다.
