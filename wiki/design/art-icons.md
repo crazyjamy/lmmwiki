@@ -14,9 +14,9 @@
 
 <a id="collectible-gold-size"></a>
 
-### 2026-12-10 · 수령용 골드 크기 조정 (테스트판)
+### 2026-12-10 · 수령용 골드 크기 조정 (공개판)
 
-별 위 골드의 표시 크기만 28px에서 24px로 줄인다. 기존 44px 터치 영역, 위치, 세로축 360° 회전과 3초 주기, 모션 감소 설정, 보상·저장 정책은 유지한다. 지갑·상점 등 재화 아이콘은 변경하지 않는다. 공개판은 기존 28px 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/928c73bace322b661f306411f9b820803ddd8748).
+별 위 골드의 표시 크기만 28px에서 24px로 줄인다. 기존 44px 터치 영역, 위치, 세로축 360° 회전과 3초 주기, 모션 감소 설정, 보상·저장 정책은 유지한다. 지갑·상점 등 재화 아이콘은 변경하지 않는다. 공개판 24px 적용. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/536be314ba820d8cd050892a818991e602b2d1a0). [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/928c73bace322b661f306411f9b820803ddd8748).
 
 <a id="collectible-gold"></a>
 
