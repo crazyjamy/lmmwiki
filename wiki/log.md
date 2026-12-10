@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 탐험 기록 스크롤 공개 배포
+
+사용자 공개 승인에 따라 기록 탭 상단 고정·초상 반복 모션 제거·5개씩 더 보기·본문 스크롤 위치 보존만 공개 반영. 공개판의 통합 직접 탐사 기록, 기존 상세 전체 보관, 보상·해금·저장을 유지하며 테스트판의 30개 저장 상한 및 직접 탐사 비노출은 제외. 35개 탐험 상세 및 기존 직접 탐사 기록을 포함한 표시·복원 테스트와 정확한 공개 커밋에서 npm test 120/120 통과(실패·건너뜀 0). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7) · [Pages #105 성공](https://github.com/crazyjamy/dustgame/actions/runs/48530405478). 공개 PC 브라우저에서 생활 수첩 닫기 → 루미 → 기록 진입, 이전 탐험 1회·기존 직접 탐사 완주 0회, 실제 배포 스크립트 record-scroll-1, 본문 overflow auto·touch-action pan-y 및 상단 탭 노출 확인. 기존 저장을 변경하지 않아 기록 5개 초과 실화면 및 iPhone 실기기 스크롤은 미검증. [화면 기준](design/screens.md#public-expedition-scroll).
+
 ## 2026-12-10 · 탐험 기록 스크롤 안정화 (테스트판)
 
 기록 탭의 상단 탭 고정으로 스크롤 높이 변화 제거, 더 보기 시 실제 본문 스크롤 위치 보존 및 신규 첫 기록으로 스크롤 없는 포커스 이동, 초상 반복 모션 제거. 기존 30개 보관·5개씩 표시·저장·보상 유지. npm test 121개 통과, 실패·건너뜀 0. 로컬 Chromium 실행 파일 부재로 실제 모바일 스크롤 미검증. 공개판 미변경. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/957047611b036c308f907cf536b68c71c18a8f8e) · [화면 기준](design/screens.md#expedition-journal-limit).
