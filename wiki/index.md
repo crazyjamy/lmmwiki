@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons.md#eye-expression-benchmark).
+
 2026-12-10 테스트판 · [반달 눈 라운딩 및 성격별 5감정](design/art-icons.md#eye-expression-benchmark).
 
 2026-12-10 테스트판 · [성격별 일반/선호 선물 표정 및 4단계 모션](design/art-icons.md#eye-expression-benchmark).
