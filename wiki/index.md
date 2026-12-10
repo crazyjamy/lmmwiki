@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+검토 중 · [선물하기·설치물 꾸미기 모바일 시안 및 화면 상태](design/screens.md#gift-ornament-ui-review).
+
 검토 중 · [재료 경제 시뮬레이션](currency-adventure.md#gift-economy-simulation) · [전체 50종 선물 대사와 반응](currency-adventure.md#gift-voices-50).
 
 검토용 디자인 가이드 · [설치물 23종 기본·기존·신규 장식 비교 시트](design/art-icons.md#ornament-design-sheet).
