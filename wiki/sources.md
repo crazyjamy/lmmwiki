@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/uvqGh2mR7aaNuSSezvyYpkStyq92) · [기록 탭 변경](design/screens.md#lumi-records-refresh).
+
 2026-12-10 · [기록 탭 표시 순서와 조건](design/screens.md#lumi-records-order)은 [공개 게임 구현](https://github.com/crazyjamy/dustgame/blob/cf3dff3/web/dust.mjs#L3275-L3278)을 따른다.
 
 2026-12-10 · [공개 게임 배포](https://github.com/crazyjamy/dustgame/actions/runs/48514753374) · [프로젝트 담당자 요청 발췌](../raw/2026-12-10-collection-expedition/user-request-excerpts.md)와 [미리보기 소스](https://github.com/crazyjamy/dustgame/tree/4fc75bd/web)를 기준으로 수집 카드와 탐험 기록을 정리했다.
