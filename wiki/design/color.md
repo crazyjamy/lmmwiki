@@ -10,7 +10,7 @@
 
 ## 2026-12-10 · 행동 중요도별 면 버튼 (테스트판)
 
-기존 차콜 글래스 보조 버튼을 불투명 단색 면으로 바꾸고 중요도를 색으로 구분한다. 일반 보조 #303740 / #D0D8E0, 강조 보조 #293F5E / #A9D1FF, 주요 실행 기존 #265AA3 / #EEF5FB, 즉시 수령 기존 노랑, 비활성 차콜. 테스트판 보완: 배경 #2B3138, 글자 #A0AAB5, 보조 설명 #929CA8, opacity 1. 카드 면과 구별하며 활성보다 낮은 위계 유지. 각 역할의 호버·누름 토큰을 별도로 정의하고 테두리·그림자·반사를 제거한다. 키보드 포커스 2px 유지. 카드 외곽선 5%, 텍스트 링크, 탭·선택 입력, 탐색용 아이콘은 기존 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4fae24959d2aa997d2912ec6270883813eced923). [공개판 반영](https://github.com/crazyjamy/dustgame/commit/2fc60c48e9ae94270d79c8814a1df4cf125ce3b9).
+기존 차콜 글래스 보조 버튼을 불투명 단색 면으로 바꾸고 중요도를 색으로 구분한다. 일반 보조 #303740 / #D0D8E0, 강조 보조 #293F5E / #A9D1FF, 주요 실행 기존 #265AA3 / #EEF5FB, 즉시 수령 기존 노랑, 비활성 차콜. 공개판 보완: 배경 #2B3138, 글자 #A0AAB5, 보조 설명 #929CA8, opacity 1. 카드 면과 구별하며 활성보다 낮은 위계 유지. [비활성 개선 공개 커밋](https://github.com/crazyjamy/dustgame/commit/d74ba1cd2628e8e129313c5cdd6b32f4367912cf). 각 역할의 호버·누름 토큰을 별도로 정의하고 테두리·그림자·반사를 제거한다. 키보드 포커스 2px 유지. 카드 외곽선 5%, 텍스트 링크, 탭·선택 입력, 탐색용 아이콘은 기존 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4fae24959d2aa997d2912ec6270883813eced923). [공개판 반영](https://github.com/crazyjamy/dustgame/commit/2fc60c48e9ae94270d79c8814a1df4cf125ce3b9).
 
 파랑·노랑·연보라의 역할, 카드별 명도, 목록 그룹의 면 밝기.
 
