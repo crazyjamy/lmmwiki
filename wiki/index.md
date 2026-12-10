@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 테스트판 · [별 눈 표정 및 깜빡임 공통 원화 개선](design/art-icons.md#star-eye-curves).
+
 검토 중 · [별 선물 반응 모션 검증용 화면](design/screens.md#gift-motion-preview).
 
 2026-12-10 공개판 · [탐험 기록 스크롤 및 더 보기](design/screens.md#public-expedition-scroll).
