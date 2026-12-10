@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+검토 중 · [눈 표정 벤치마킹 및 성격별 일반/선호 표정 시안](design/art-icons.md#eye-expression-benchmark).
+
 2026-12-10 테스트판 · [별 눈 표정 및 깜빡임 공통 원화 개선](design/art-icons.md#star-eye-curves).
 
 검토 중 · [별 선물 반응 모션 검증용 화면](design/screens.md#gift-motion-preview).
