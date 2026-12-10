@@ -27,7 +27,14 @@
 <h2 id="수집과-탐험-기록--2026-12-10-공개-기준">수집과 탐험 기록 · 2026-12-10 공개 기준</h2>
 <p><strong>모은 별 › 수집</strong>에는 ‘도안과 설치물’을 세로 목록으로 배치하고 그 아래에 테마 수집 카드를 둔다. 도안 이름, 발견·제작 상태, 재료 이름과 보유량·필요량을 카드에서 읽는다. 제목 오른쪽 책 버튼을 누르면 해당 탐험 상세가 열린다. <a href="components.html#blueprint-materials">도안 카드 규격</a></p>
 <p><strong>탐험 상세</strong>의 ‘탐험 정보’에는 장소, 재료, 참여 조건과 탐험 설명을 모은다. 도안을 얻기 전에는 ‘도안 단서’를 강조하고, ‘남은 발견’에는 아직 찾을 항목이 있을 때만 목록을 표시한다. 하단 ‘함께 쓴 이야기’에는 열린 편 수와 전체 편 수를 함께 표시한다. 행 전체를 누르면 해당 장소의 이야기 목록이 열린다.</p>
-<p><strong>루미의 탐험 수첩 › 기록</strong>에서는 날짜별 귀환 일지를 바로 읽는다. 장소와 동행한 별, 귀환 시각, 탐사 결과, 얻은 물품과 수량을 생활 수첩의 기록 행처럼 묶는다. 모험 엽서와 모은 별자리 이야기는 각각 해당 수집 탭에서 연다.</p>
+<p><a id="lumi-records-order"></a></p>
+<p><strong>루미의 탐험 수첩 › 기록</strong>은 위에서부터 <strong>받을 보상 → 새로 열린 이야기 → 탐사 일지</strong> 순서로 표시한다.</p>
+<ol type="1">
+<li><strong>받을 보상</strong>은 수령할 귀환 보상이 있을 때만 표시한다.</li>
+<li><strong>새로 열린 이야기</strong>는 열렸지만 아직 읽지 않은 이야기가 있을 때만 표시한다.</li>
+<li><strong>탐사 일지</strong>는 항상 표시한다. 앞의 두 항목이 모두 없으면 일지가 첫 항목이다. 귀환 기록이 없으면 ‘아직 탐사 기록이 없어요.’를 표시한다.</li>
+</ol>
+<p>탐사 일지는 날짜별로 묶는다. 장소와 동행한 별, 귀환 시각, 탐사 결과, 얻은 물품과 수량을 생활 수첩의 기록 행처럼 묶는다. 모험 엽서와 모은 별자리 이야기는 각각 해당 수집 탭에서 연다.</p>
 <p><strong>별자리</strong>의 ‘이날의 별자리’ 카드에는 날짜 선택과 ‘오늘’ 버튼을 둔다. 오늘을 보는 동안 버튼은 비활성화되고 다른 날짜를 보면 활성화된다. 날짜를 가리킨 상태와 선택한 상태를 구분한다. 새로 열린 이야기는 제목과 별자리·회차가 담긴 목록 행으로 연다. 별자리 관측 기록과 이야기 목록은 행 사이 여백, 둥근 호버 영역과 키보드 포커스 표시를 공유한다. 관측 기록은 행 전체로 펼치고 접는다. 나리의 관측 엽서는 공통 엽서 디자인을 사용한다. 나리의 설치물 획득 조건은 기존 미션 카드 구성을 따른다.</p>
 <p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-10-collection-expedition/user-request-excerpts.md">요청 발췌</a> · <a href="https://github.com/crazyjamy/dustgame/commit/9013f4e">탐사 일지</a> · <a href="https://github.com/crazyjamy/dustgame/commit/857dd1e">탐험 상세</a> · <a href="https://github.com/crazyjamy/dustgame/commit/c23f2c6">관측 기록과 도안 목록</a></p>
 <p><a id="story-chapter-list"></a></p>
@@ -257,6 +264,7 @@
 <p><a href="../monthly-constellations.html#storage-postcards">월간 별자리 수집</a> · <a href="../sources.html#public-postcards">공개판 근거</a> · <a href="../sources.html#storage-postcards">테스트판 변경 과정</a></p>
 <p><a id="lumi-calendar-controls"></a></p>
 <h2 id="2026-12-10--루미-달력과-발견-기록-정렬-테스트판"><span class="heading-date">2026-12-10</span>루미 달력과 발견 기록 정렬 (테스트판)</h2>
+<p>현재 공개판의 탭 구성과 표시 조건은 <a href="#lumi-records-order">기록 탭 공개 기준</a>을 따른다.</p>
 <ul>
 <li>관측 날짜 행에 오늘 버튼과 날짜 입력(달력)을 함께 배치. 오늘 버튼은 과거·미래·오늘 모두 노출하고 오늘 선택 상태를 표시한다. 이전 상태 행의 별도 오늘로 버튼 제거. 날짜 변경 후 원래 조작 위치 유지.</li>
 <li>별자리 탭의 모은 별자리 이야기 하단 링크는 발견과 보상 및 모은 별의 별자리 이야기와 중복되어 제거한다. 기존 수집 기록 및 개별 관측 기록 진입은 유지.</li>
@@ -264,9 +272,11 @@
 </ul>
 <p><a id="lumi-three-tabs"></a></p>
 <h2 id="2026-12-10--루미-3탭-재정비-테스트판"><span class="heading-date">2026-12-10</span>루미 3탭 재정비 (테스트판)</h2>
+<p>현재 공개판의 탭 구성과 표시 조건은 <a href="#lumi-records-order">기록 탭 공개 기준</a>을 따른다.</p>
 <p>탐험 · 별자리 · 발견과 보상 세 탭. 별자리에서 달력 바로 표시, 날짜 선택 유지. 별빛 모으기·먼 하늘 원정은 탐험 탭으로 연결. 귀환 보상 배지 유지. 기존 밑줄·면 버튼·카드 토큰 준수. <a href="../currency-adventure.html#lumi-three-tabs">정책</a>. 아래 2탭은 이전 설계 이력.</p>
 <p><a id="lumi-two-tabs"></a></p>
 <h2 id="2026-12-10--루미-2탭-테스트판"><span class="heading-date">2026-12-10</span>루미 2탭 (테스트판)</h2>
+<p>현재 공개판의 탭 구성과 표시 조건은 <a href="#lumi-records-order">기록 탭 공개 기준</a>을 따른다.</p>
 <p>탐험 / 발견과 보상 탭을 동일 너비 밑줄형으로 배치. 탐험에는 오늘 별자리와 달력 상세, 출발/진행, 먼 하늘 원정; 발견과 보상에는 수령 건수 배지, 미수령 귀환, 새 이야기, 수집 기록과 도안. 기존 공통 팝업, 면 버튼과 텍스트 링크, 카드 토큰 유지. 산책은 기획 단계로 미노출. <a href="../currency-adventure.html#lumi-two-tabs">정책</a> · <a href="../currency-adventure.html#walk-draft">산책 초안</a>.</p>
 <p><a id="nari-lumi-tabs"></a></p>
 <h2 id="2026-12-01--나리와-루미의-탭--공개-기준"><span class="heading-date">2026-12-01</span>나리와 루미의 탭 · 공개 기준</h2>
