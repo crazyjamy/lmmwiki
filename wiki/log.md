@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 루미 3탭 UX 재정비
+
+- 사용자 승인에 따라 탐험 · 별자리 · 발견과 보상으로 변경. 달력 바로 접근, 날짜 유지, 원정 선택은 탐험에서, 귀환 배지 유지. 보상·저장 정책 변경 없음. npm test 114개 통과/실패 0/건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/a0acc8d42e9a4f3bf1b2e8169502c8c9aed069c6) · [정책](currency-adventure.md#lumi-three-tabs). 공개판 미반영, 실화면 검증 별도.
+
 ## 2026-12-10 · 루미 2탭과 별빛 산책 기획 초안
 
 - 사용자 승인에 따라 탐험 / 발견과 보상 통합, 달력 상세 유지, 귀환 우선 및 건수 배지, 새 이야기·기록·도안 연결. 저장·보상 수치 유지. npm test 114개 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/2eae27ae3e144a90f6116f8b9d720c12ae36022b) · [정책](currency-adventure.md#lumi-two-tabs) · [산책·센서·위젯 기획 초안](currency-adventure.md#walk-draft). 공개판 미반영, 실화면 검증 별도.

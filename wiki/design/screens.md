@@ -128,6 +128,12 @@
 
 [월간 별자리 수집](../monthly-constellations.md#storage-postcards) · [공개판 근거](../sources.md#public-postcards) · [테스트판 변경 과정](../sources.md#storage-postcards)
 
+<a id="lumi-three-tabs"></a>
+
+## 2026-12-10 · 루미 3탭 재정비 (테스트판)
+
+탐험 · 별자리 · 발견과 보상 세 탭. 별자리에서 달력 바로 표시, 날짜 선택 유지. 별빛 모으기·먼 하늘 원정은 탐험 탭으로 연결. 귀환 보상 배지 유지. 기존 밑줄·면 버튼·카드 토큰 준수. [정책](../currency-adventure.md#lumi-three-tabs). 아래 2탭은 이전 설계 이력.
+
 <a id="lumi-two-tabs"></a>
 
 ## 2026-12-10 · 루미 2탭 (테스트판)
