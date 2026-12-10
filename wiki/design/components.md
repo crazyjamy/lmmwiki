@@ -26,7 +26,7 @@
 
 ## 행동 중요도별 면 버튼 · 테스트판
 
-`.button.secondary` 일반 보조, `.button.secondary.action-accent` 강조 보조, `.button.primary` 주요 실행, `.button.reward` 실제 보상. 보관함 회수는 일반, 강화 및 제작 가능은 강조 보조, 장식 변경·미리보기는 일반, 설치는 주요 실행. 가구 상세의 기존 텍스트 하단 행은 유지. 은하계 확장과 부탁 배치 행동은 강조 보조. 비활성 우선, 터치 크기·간격·게임 정책 유지. 공통 실행 버튼에만 적용하며 전용 탐색 컨트롤은 별도 규칙 유지. [색상 토큰](color.md#flat-action-surfaces) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4fae24959d2aa997d2912ec6270883813eced923). [공개판 반영](https://github.com/crazyjamy/dustgame/commit/2fc60c48e9ae94270d79c8814a1df4cf125ce3b9).
+`.button.secondary` 일반 보조, `.button.secondary.action-accent` 강조 보조, `.button.primary` 주요 실행, `.button.reward` 실제 보상. 보관함 회수는 일반, 강화 및 제작 가능은 강조 보조, 장식 변경·미리보기는 일반, 설치는 주요 실행. 가구 상세의 기존 텍스트 하단 행은 유지. 은하계 확장과 부탁 배치 행동은 강조 보조. 비활성 우선, 터치 크기·간격·게임 정책 유지. 테스트판 보완: 보유·부족 수량에 중복 투명도를 적용하지 않는다. 상점 설치물 원화의 타원형 조명을 제거하고 카드 배경에 연결한다. 공통 실행 버튼에만 적용하며 전용 탐색 컨트롤은 별도 규칙 유지. [색상 토큰](color.md#flat-action-surfaces) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4fae24959d2aa997d2912ec6270883813eced923). [공개판 반영](https://github.com/crazyjamy/dustgame/commit/2fc60c48e9ae94270d79c8814a1df4cf125ce3b9).
 
 <a id="shop-story-footer"></a>
 
