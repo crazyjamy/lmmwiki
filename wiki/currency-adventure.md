@@ -6,6 +6,8 @@
 
 # 재화와 모험
 
+검토 중 · [선물하기·장식 변경 모바일 시안과 UI 상태 표](design/screens.md#gift-ornament-ui-review). 경제/선호 정책안의 화면 연결이며 새로운 확정 정책은 아님.
+
 <a id="gift-economy-simulation"></a>
 
 ## 2026-12-10 · 탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)
