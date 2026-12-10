@@ -12,6 +12,12 @@
 
 솔라와 구별하기 위해 비대칭으로 솟은 불꽃 몸체와 둥근 하단을 쓴다. 따뜻한 황금빛 입체 음영, 반투명 날개, 눈과 미소는 기존 요정 스타일을 유지하고 소품은 추가하지 않는다. 솔라·루미·나리와 수령용 골드는 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/7e0ed6204c7c2720c163abce250c64856afb53e5). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/f66e47a72a35745f4491c4a3f71b3e86ff421ca3). GitHub Pages 배포 #97 성공.
 
+<a id="collectible-gold-size"></a>
+
+### 2026-12-10 · 수령용 골드 크기 조정 (테스트판)
+
+별 위 골드의 표시 크기만 28px에서 24px로 줄인다. 기존 44px 터치 영역, 위치, 세로축 360° 회전과 3초 주기, 모션 감소 설정, 보상·저장 정책은 유지한다. 지갑·상점 등 재화 아이콘은 변경하지 않는다. 공개판은 기존 28px 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/928c73bace322b661f306411f9b820803ddd8748).
+
 <a id="collectible-gold"></a>
 
 ## 2026-12-09 · 별 위 수령용 골드 (공개판)

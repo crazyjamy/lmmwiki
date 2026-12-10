@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 테스트판 · [별 위 수령용 골드 24px](design/art-icons.md#collectible-gold-size).
+
 2026-12-10 공개판 · [설치물 획득 퀘스트 개별 팝업](design/components.md#furniture-unlock-detail).
 
 2026-12-10 공개판 · [상점 설치물 이야기 카드 하단 A안](design/components.md#shop-story-footer).
