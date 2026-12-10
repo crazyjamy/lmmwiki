@@ -6,7 +6,7 @@
 
 # 자료 목록과 출처
 
-2026-12-10 · [프로젝트 담당자 요청 발췌](../raw/2026-12-10-collection-expedition/user-request-excerpts.md)와 [미리보기 소스](https://github.com/crazyjamy/dustgame/tree/4fc75bd/web)를 기준으로 수집 카드와 탐험 기록을 정리했다.
+2026-12-10 · [공개 게임 배포](https://github.com/crazyjamy/dustgame/actions/runs/48514753374) · [프로젝트 담당자 요청 발췌](../raw/2026-12-10-collection-expedition/user-request-excerpts.md)와 [미리보기 소스](https://github.com/crazyjamy/dustgame/tree/4fc75bd/web)를 기준으로 수집 카드와 탐험 기록을 정리했다.
 
 2026-12-08 · 프로젝트 담당자의 Vercel 테스트 절차 정식화 요청과 [별빛 창가 테스트 커밋](https://github.com/crazyjamy/dustgame/commit/ac26483cdd611e3365f6ff8c5196cd4a51eae4f6), [Vercel 배포 결과](https://vercel.com/star-1fcf/dustgame-web/EkCiQa4mGtXvpLwCcto8vpGw8Y5E)를 근거로 [개발·검증 절차](save-release.md#development-workflow)를 확정했다. 자동 검사, 배포 성공과 실제 UI 확인은 별개로 기록한다.
 

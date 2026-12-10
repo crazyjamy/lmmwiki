@@ -6,7 +6,9 @@
 
 # 변경 기록
 
-## 2026-12-10 · 수집과 탐험 기록 미리보기
+## 2026-12-10 · 수집과 탐험 기록 공개
+
+공개판 변경분으로 자동 테스트 110개를 통과했다. 공개 게임에서 도안 세 장의 재료 스탬프, 작은 소행성 탐험 준비 버튼(높이 46px), 책 버튼에서 ‘함께 쓴 이야기’ 목록으로 이동하는 흐름과 루미의 기록 탭을 확인했다. 기존 직접 탐사 시작과 보상 규칙은 공개판 기준을 유지했다. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/cf3dff3a64d7cef1e2cbb952e37237a2d89f8743) · [배포 결과](https://github.com/crazyjamy/dustgame/actions/runs/48514753374)
 
 도안 목록과 탐험 상세의 역할, 기록 탭의 귀환 일지, 별자리 목록의 조작 방식을 정리했다. 재료 스탬프와 책 버튼, 탐험 준비·제작 버튼의 크기와 색상 기준을 기록했다. [화면별 기준](design/screens.md#collection-expedition) · [컴포넌트 규격](design/components.md#blueprint-materials)
 
