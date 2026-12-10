@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 직접 탐사 신규 진입 보류 (테스트판)
+
+- 사용자 승인에 따라 신규 진입 중단, 기존 진행·즉시 귀환·기록 보존. 혜성 얼음 시료는 기존 완주 또는 모험 10회, 하루 첫 시간제 귀환 보너스. 산책은 백로그. 자동 테스트 112개 통과(저장 복원·중복·자정·기존 완주 포함). [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f65bcf104dc7c4ac8e7660ddcbc88529d7aade0f) · [정책](currency-adventure.md#survey-backlog). 공개판 미반영. 실화면 검증 별도.
+
 ## 2026-12-10 · 비활성 버튼 및 상점 원화 공개 반영
 
 - 사용자 승인에 따라 두 디자인 변경만 공개판에 반영. 클릭 제한·저장·재화 정책 유지. npm test 107개 통과, 실패·건너뜀 0. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/d74ba1cd2628e8e129313c5cdd6b32f4367912cf).

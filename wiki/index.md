@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 테스트판 · [직접 탐사 백로그 및 보상 이전](currency-adventure.md#survey-backlog).
+
 2026-12-10 공개판 · [비활성 면 버튼 가독성 및 상점 설치물 원화](design/components.md#flat-action-buttons).
 
 2026-12-10 공개판 · [별 위 수령용 골드 24px](design/art-icons.md#collectible-gold-size).
