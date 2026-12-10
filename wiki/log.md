@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="lumi-records-refresh-test"></a>
+
+## 2026-12-10 · 루미의 읽음 갱신과 통합 탐험 일지 (테스트판)
+
+고양이 개발자 제니 · 프로젝트 담당자의 개선 승인. 기존 보상 → 새 이야기 → 일지 순서와 조건을 유지하고, 읽고 뒤로 갔을 때 다음 미열람 회차 또는 영역 제거를 즉시 반영한다. 기록 탭의 일지를 일반 탐험·지정 탐험·먼 하늘 원정·이전 모험·직접 탐사의 날짜별 기록으로 통합했다. 신규 귀환 수령부터 실제 지급 수량과 시각을 저장하며 과거 상세는 생성하지 않고 기존 횟수만 표시한다. 보상 지급·해금 규칙, 직접 탐사 백로그, 기존 저장 유지. npm test 118개 통과, 실패·건너뜀 0. 네 상태, 다음 회차, 마지막 읽음, 저장 복원과 중복 수령 방지 테스트 포함. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/uvqGh2mR7aaNuSSezvyYpkStyq92) · [화면](design/screens.md#lumi-records-refresh) · [정책](currency-adventure.md#expedition-return-history). 실제 모바일 플레이는 Vercel 로그인 보호 및 로컬 브라우저 실행 파일 부재로 미검증. 공개판 미변경.
+
 ## 2026-12-10 · 수집과 탐험 기록 공개
 
 [기록 탭 공개 기준](design/screens.md#lumi-records-order)에 표시 순서와 각 항목의 노출 조건을 명시하고, 이전 테스트판 정책에서 연결했다.
