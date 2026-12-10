@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 선물 반응 모션 프로토타입 (테스트판 검토 중)
+
+50종 실제 원화 기반 독립 모션 검증 화면, 일반 1,100ms/선호 1,450ms/감소 0ms, 실제 측정 표시 구현. npm test 123개 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4) Vercel success. 실제 재생 관측은 인증 보호 및 로컬 브라우저 부재로 미완료. 모션 검증 외 기존 게임/저장/재화/공개판 미변경. [검증 가이드](design/screens.md#gift-motion-preview).
+
 ## 2026-12-10 · 탐험 기록 스크롤 공개 배포
 
 사용자 공개 승인에 따라 기록 탭 상단 고정·초상 반복 모션 제거·5개씩 더 보기·본문 스크롤 위치 보존만 공개 반영. 공개판의 통합 직접 탐사 기록, 기존 상세 전체 보관, 보상·해금·저장을 유지하며 테스트판의 30개 저장 상한 및 직접 탐사 비노출은 제외. 35개 탐험 상세 및 기존 직접 탐사 기록을 포함한 표시·복원 테스트와 정확한 공개 커밋에서 npm test 120/120 통과(실패·건너뜀 0). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7) · [Pages #105 성공](https://github.com/crazyjamy/dustgame/actions/runs/48530405478). 공개 PC 브라우저에서 생활 수첩 닫기 → 루미 → 기록 진입, 이전 탐험 1회·기존 직접 탐사 완주 0회, 실제 배포 스크립트 record-scroll-1, 본문 overflow auto·touch-action pan-y 및 상단 탭 노출 확인. 기존 저장을 변경하지 않아 기록 5개 초과 실화면 및 iPhone 실기기 스크롤은 미검증. [화면 기준](design/screens.md#public-expedition-scroll).
