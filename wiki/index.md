@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 미리보기 · [수집과 탐험 기록](design/screens.md#collection-expedition) · [도안 카드의 재료와 행동](design/components.md#blueprint-materials)
+
 2026-12-10 테스트판 · [루미 달력 및 발견 기록 정렬](design/screens.md#lumi-calendar-controls).
 
 2026-12-10 테스트판 · [루미 3탭 재정비](currency-adventure.md#lumi-three-tabs) · [화면 가이드](design/screens.md#lumi-three-tabs).

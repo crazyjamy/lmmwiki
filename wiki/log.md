@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 수집과 탐험 기록 미리보기
+
+도안 목록과 탐험 상세의 역할, 기록 탭의 귀환 일지, 별자리 목록의 조작 방식을 정리했다. 재료 스탬프와 책 버튼, 탐험 준비·제작 버튼의 크기와 색상 기준을 기록했다. [화면별 기준](design/screens.md#collection-expedition) · [컴포넌트 규격](design/components.md#blueprint-materials)
+
 ## 2026-12-10 · 루미 관측 날짜 및 발견 기록 버튼
 
 - 오늘 버튼을 날짜 옆에 상시 배치, 별자리 하단 중복 기록 링크 제거, 발견 기록 1열 면 버튼 정렬. 데이터 및 보상 유지. npm test 115개 통과/실패 0/건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/0623b22e3a1e9fed763a4ff874d4410442b43b89) · [가이드](design/screens.md#lumi-calendar-controls). 공개판 미반영, 실화면 별도 검증.
