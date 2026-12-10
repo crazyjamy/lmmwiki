@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 테스트판 · [루미 2탭 정책](currency-adventure.md#lumi-two-tabs) · [별빛 산책 기획 초안](currency-adventure.md#walk-draft) · [화면 가이드](design/screens.md#lumi-two-tabs).
+
 2026-12-10 테스트판 · [직접 탐사 백로그 및 보상 이전](currency-adventure.md#survey-backlog).
 
 2026-12-10 공개판 · [비활성 면 버튼 가독성 및 상점 설치물 원화](design/components.md#flat-action-buttons).

@@ -128,6 +128,12 @@
 
 [월간 별자리 수집](../monthly-constellations.md#storage-postcards) · [공개판 근거](../sources.md#public-postcards) · [테스트판 변경 과정](../sources.md#storage-postcards)
 
+<a id="lumi-two-tabs"></a>
+
+## 2026-12-10 · 루미 2탭 (테스트판)
+
+탐험 / 발견과 보상 탭을 동일 너비 밑줄형으로 배치. 탐험에는 오늘 별자리와 달력 상세, 출발/진행, 먼 하늘 원정; 발견과 보상에는 수령 건수 배지, 미수령 귀환, 새 이야기, 수집 기록과 도안. 기존 공통 팝업, 면 버튼과 텍스트 링크, 카드 토큰 유지. 산책은 기획 단계로 미노출. [정책](../currency-adventure.md#lumi-two-tabs) · [산책 초안](../currency-adventure.md#walk-draft).
+
 <a id="nari-lumi-tabs"></a>
 
 ## 2026-12-01 · 나리와 루미의 탭 · 공개 기준

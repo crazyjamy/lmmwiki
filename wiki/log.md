@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 루미 2탭과 별빛 산책 기획 초안
+
+- 사용자 승인에 따라 탐험 / 발견과 보상 통합, 달력 상세 유지, 귀환 우선 및 건수 배지, 새 이야기·기록·도안 연결. 저장·보상 수치 유지. npm test 114개 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/2eae27ae3e144a90f6116f8b9d720c12ae36022b) · [정책](currency-adventure.md#lumi-two-tabs) · [산책·센서·위젯 기획 초안](currency-adventure.md#walk-draft). 공개판 미반영, 실화면 검증 별도.
+
 ## 2026-12-10 · 직접 탐사 신규 진입 보류 (테스트판)
 
 - 사용자 승인에 따라 신규 진입 중단, 기존 진행·즉시 귀환·기록 보존. 혜성 얼음 시료는 기존 완주 또는 모험 10회, 하루 첫 시간제 귀환 보너스. 산책은 백로그. 자동 테스트 112개 통과(저장 복원·중복·자정·기존 완주 포함). [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f65bcf104dc7c4ac8e7660ddcbc88529d7aade0f) · [정책](currency-adventure.md#survey-backlog). 공개판 미반영. 실화면 검증 별도.
