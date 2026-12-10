@@ -26,13 +26,13 @@
 
 ## 행동 중요도별 면 버튼 · 테스트판
 
-`.button.secondary` 일반 보조, `.button.secondary.action-accent` 강조 보조, `.button.primary` 주요 실행, `.button.reward` 실제 보상. 보관함 회수는 일반, 강화 및 제작 가능은 강조 보조, 장식 변경·미리보기는 일반, 설치는 주요 실행. 가구 상세의 기존 텍스트 하단 행은 유지. 은하계 확장과 부탁 배치 행동은 강조 보조. 비활성 우선, 터치 크기·간격·게임 정책 유지. 공통 실행 버튼에만 적용하며 전용 탐색 컨트롤은 별도 규칙 유지. [색상 토큰](color.md#flat-action-surfaces) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4fae24959d2aa997d2912ec6270883813eced923). 공개판 미반영.
+`.button.secondary` 일반 보조, `.button.secondary.action-accent` 강조 보조, `.button.primary` 주요 실행, `.button.reward` 실제 보상. 보관함 회수는 일반, 강화 및 제작 가능은 강조 보조, 장식 변경·미리보기는 일반, 설치는 주요 실행. 가구 상세의 기존 텍스트 하단 행은 유지. 은하계 확장과 부탁 배치 행동은 강조 보조. 비활성 우선, 터치 크기·간격·게임 정책 유지. 공통 실행 버튼에만 적용하며 전용 탐색 컨트롤은 별도 규칙 유지. [색상 토큰](color.md#flat-action-surfaces) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4fae24959d2aa997d2912ec6270883813eced923). [공개판 반영](https://github.com/crazyjamy/dustgame/commit/2fc60c48e9ae94270d79c8814a1df4cf125ce3b9).
 
 <a id="shop-story-footer"></a>
 
 ## 상점 설치물 이야기 카드 하단 A안 · 테스트판
 
-미보유 설치물은 이름 → 원화 → 효과 → 강조 보조 면 버튼 ‘획득 퀘스트 보기’ → 카드 하단 ‘이야기 보기’ 순서. 하단은 기존 Card Footer Action을 재사용하고 최소 44px, 상단 구분선, 중앙 정렬, 공용 책 아이콘 16px, 아이콘·문구 사이 8px와 중립색 진행도(0 / 10)를 사용한다. 화살표는 넣지 않는다. 보유 설치물은 하단 ‘가구 상세’. Tertiary Text와 Tertiary Card Footer는 같은 중요도이며 너비와 배치가 다르다. 전자는 콘텐츠 내부 이동, 후자는 카드 하단 전체 너비 이동에 사용한다. 기존 해금·저장·이야기 이동 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4aeb7277b34e3a697077a3d6a6867002e0d77f74). 공개판 미반영.
+미보유 설치물은 이름 → 원화 → 효과 → 강조 보조 면 버튼 ‘획득 퀘스트 보기’ → 카드 하단 ‘이야기 보기’ 순서. 하단은 기존 Card Footer Action을 재사용하고 최소 44px, 상단 구분선, 중앙 정렬, 공용 책 아이콘 16px, 아이콘·문구 사이 8px와 중립색 진행도(0 / 10)를 사용한다. 화살표는 넣지 않는다. 보유 설치물은 하단 ‘가구 상세’. Tertiary Text와 Tertiary Card Footer는 같은 중요도이며 너비와 배치가 다르다. 전자는 콘텐츠 내부 이동, 후자는 카드 하단 전체 너비 이동에 사용한다. 기존 해금·저장·이야기 이동 유지. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/4aeb7277b34e3a697077a3d6a6867002e0d77f74). [공개판 반영](https://github.com/crazyjamy/dustgame/commit/2fc60c48e9ae94270d79c8814a1df4cf125ce3b9).
 
 <a id="card-footer-action"></a>
 
@@ -333,4 +333,4 @@ FAQ식 목차·카드형 목록은 사용하지 않는다. 첫 방문과 설정�
 <a id="furniture-unlock-detail"></a>
 ### 설치물 획득 퀘스트 상세 (테스트판)
 
-개별 설치물의 ‘획득 퀘스트 보기’는 전체 목록 자동 스크롤이 아닌 공통 페이지형 팝업으로 연결한다. 작은 쉼터의 기억 카드 구조를 재사용하여 원화·이름·상태·조건 완료 수 → 실제 이동 가능한 다음 할 일 → 조건 리스트 → 수령 가능한 보상 버튼 순으로 구성한다. 기존 면 버튼과 카드·간격 토큰을 적용하고 내부 스크롤을 유지한다. 이전 팝업 진입은 공통 뒤로가기로 복귀한다. 전체 목록은 나리의 오늘에서 유지한다. 획득 조건·보상 변경 없음. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/3354a30ef9939600f34e17d091df841b69c7dade). 공개판 미반영.
+개별 설치물의 ‘획득 퀘스트 보기’는 전체 목록 자동 스크롤이 아닌 공통 페이지형 팝업으로 연결한다. 작은 쉼터의 기억 카드 구조를 재사용하여 원화·이름·상태·조건 완료 수 → 실제 이동 가능한 다음 할 일 → 조건 리스트 → 수령 가능한 보상 버튼 순으로 구성한다. 기존 면 버튼과 카드·간격 토큰을 적용하고 내부 스크롤을 유지한다. 이전 팝업 진입은 공통 뒤로가기로 복귀한다. 전체 목록은 나리의 오늘에서 유지한다. 획득 조건·보상 변경 없음. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/3354a30ef9939600f34e17d091df841b69c7dade). [공개판 반영](https://github.com/crazyjamy/dustgame/commit/2fc60c48e9ae94270d79c8814a1df4cf125ce3b9).

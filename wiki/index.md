@@ -6,11 +6,11 @@
 
 # 전체 목차
 
-2026-12-10 테스트판 · [설치물 획득 퀘스트 개별 팝업](design/components.md#furniture-unlock-detail).
+2026-12-10 공개판 · [설치물 획득 퀘스트 개별 팝업](design/components.md#furniture-unlock-detail).
 
-2026-12-10 테스트판 · [상점 설치물 이야기 카드 하단 A안](design/components.md#shop-story-footer).
+2026-12-10 공개판 · [상점 설치물 이야기 카드 하단 A안](design/components.md#shop-story-footer).
 
-2026-12-10 테스트판 · [행동 중요도별 면 버튼](design/color.md#flat-action-surfaces) · [컴포넌트](design/components.md#flat-action-buttons).
+2026-12-10 공개판 · [행동 중요도별 면 버튼](design/color.md#flat-action-surfaces) · [컴포넌트](design/components.md#flat-action-buttons).
 
 2026-12-09 공개판 · [모아 태양 불꽃형](design/art-icons.md#moa-solar-flame) · [게임 사용법·첫 방문 안내 UX](design/components.md#first-visit-guide).
 
