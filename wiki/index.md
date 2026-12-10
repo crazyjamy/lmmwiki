@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+검토 중 · [재료 경제 시뮬레이션](currency-adventure.md#gift-economy-simulation) · [전체 50종 선물 대사와 반응](currency-adventure.md#gift-voices-50).
+
 검토용 디자인 가이드 · [설치물 23종 기본·기존·신규 장식 비교 시트](design/art-icons.md#ornament-design-sheet).
 
 검토 중 · [50종 별·23종 설치물 전수 검토 및 상세 정책안](currency-adventure.md#surplus-material-audit).
