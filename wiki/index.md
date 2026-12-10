@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 테스트판 · [읽음 갱신과 통합 탐험 일지](design/screens.md#lumi-records-refresh) · [귀환 기록 저장 정책](currency-adventure.md#expedition-return-history).
+
 2026-12-10 공개판 · [기록 탭 표시 순서](design/screens.md#lumi-records-order) · [수집과 탐험 기록](design/screens.md#collection-expedition) · [도안 카드의 재료와 행동](design/components.md#blueprint-materials)
 
 2026-12-10 테스트판 · [루미 달력 및 발견 기록 정렬](design/screens.md#lumi-calendar-controls).
