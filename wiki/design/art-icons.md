@@ -6,6 +6,37 @@
 
 # 원화와 아이콘
 
+<a id="eye-expression-benchmark"></a>
+
+## 2026-12-10 · 눈 표정 벤치마킹 및 감정별 원화 (검토 중)
+
+사용자 피드백: 눈을 곡선으로 바꾼 이후에도 반응이 획일적이다. 기준 [22f9b31](https://github.com/crazyjamy/dustgame/tree/22f9b31edb6c6165c9c3ecb66d0485d9a72b9905/web). 실제 giftMotion 50종 전수 실행: content 10, wink 1, blush 10, joy 10, sleep 10, smile 9. CSS에서는 content/joy가 같은 눈웃음, blush/smile이 같은 열린 눈, 일반·선호가 동일 face를 공유한다. 따라서 사실상 4가지 눈 상태로 수렴하며 강도/시간 증가만으로 감정 차이를 만들기 어렵다.
+
+### 참고 사례 및 적용 원칙
+
+- [다마고치 Paradise 공식 자료](https://toy.bandai.co.jp/assets/products/tamagotchi/documents/paradise_comic1/EN.pdf): 돌봄·수면·기쁨을 눈/입 조합으로 구분. [공식 매뉴얼](https://www.bandai.com/amfile/file/download/file/32/product/1275788/).
+- [Slime Rancher 공식 미디어](https://www.slimerancher.com/media/?buy=true), [커뮤니티 상태 표정 문서](https://slimerancher.fandom.com/wiki/Agitation): 단순 얼굴에서도 일반 행복/큰 기쁨/배고픔/불편함을 구별. 이 게임에는 부정적 선물 반응 자체는 도입하지 않음.
+- [Nintendo Kirby 개발자 인터뷰](https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-4-kirby-and-the-forgotten-land-part-3/): 캐릭터 고유 성질과 몸의 움직임 연계. 기존 별 실루엣 유지.
+- [Rive 독립 작가 인터랙티브 마스코트](https://rive.app/community/files/18720-35184-robot-expressions/): 입력을 따라가는 시선과 감정 상태 변화. 참고 원리만 활용, 타 작품 원화/모션 복제 없음.
+
+![실제 별 원화 기반 독자 표정 검토안](assets/ornaments/expression-sheet.svg)
+
+| 성격 | 일반 선물 | 선호 선물 | 대표 동작 |
+|---|---|---|---|
+| 조용한 관찰자 | 부드러운 반쯤 열린 눈 | 천천히 눈웃음 후 다시 뜸 | 살짝 기대기 |
+| 느긋한 꿈꾸미 | 내려간 눈꺼풀과 작은 미소 | 아래 곡선 감은 눈, 느린 복귀 | 웅크림 |
+| 수줍은 다정함 | 시선 아래/옆으로 이동 | 한쪽 눈 먼저 감고 볼 발그레 | 빼꼼 |
+| 장난꾸러기 | 둥글게 뜨는 눈 | 큰 눈웃음과 열린 입, 다시 반짝이는 눈 | 통통 |
+| 호기심 수집가 | 재료 방향으로 양쪽 시선 이동 | 동그란 큰 눈, 작은 열린 입 | 살펴보기 |
+
+일반/선호별 각각 눈+입+시선 조합을 정의하고 기존 5종 고유 동작·평소 표정과 분리한다. 예: 움브라는 윙크 유지, 로제타는 수줍은 시선, 리라는 느린 휴식. 50종에 성격 공통 조합을 연결하되 종별 고유 행동 우선. 눈 위치/획 굵기/실루엣·Lv.1 입 없음 기준 유지. 눈 감기만 반복하지 않으며 부정적인 선물 평가 없음.
+
+### 타이밍 검토안
+
+- 일반 1100ms 유지: 0–150ms 인지/시선, 150–400ms 표정 변화, 400–800ms 유지, 800–1100ms 평소 표정 복귀.
+- 선호 1450ms 유지: 0–180ms 인지, 180–550ms 성격별 강조, 550–1050ms 반응 유지, 1050–1450ms 복귀. 감았다 뜨는 경우 전체 시간 중 감은 상태만 계속 유지하지 않음. 감소 설정은 정적 감정과 대사, 버튼 지연 없음.
+- 실제 50종×Lv.3~5×2종, 36px/136px 크기, 모션 감소·연속 터치·시선/눈 감기/복귀 검증 필요. 정적 시안 SVG 15개 초상 렌더/XML 확인. 실제 모션 구현 및 모바일 검증 미진행. 게임 경제·저장·공개판 변경 없음.
+
 <a id="star-eye-curves"></a>
 
 ## 2026-12-10 · 별 눈 표정 원화 기준 (테스트판)
