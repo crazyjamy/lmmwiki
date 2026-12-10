@@ -1,13 +1,17 @@
 ---
-
-2026-12-10 테스트판 · [직접 탐사 기록 비노출](currency-adventure.md#hide-survey-records) · [화면 기준](design/screens.md#hide-survey-records).
-
 분류: 시작하기
 순서: 1
 메뉴: 전체 목차
 ---
 
 # 전체 목차
+
+2026-12-10 테스트판 · [탐험 일지 보관 및 더 보기](currency-adventure.md#expedition-journal-limit) · [화면 기준](design/screens.md#expedition-journal-limit).
+
+검토 중 · [잉여 탐험 재료 활용: 선물과 설치물 꾸미기](currency-adventure.md#surplus-material-draft).
+
+2026-12-10 테스트판 · [직접 탐사 기록 비노출](currency-adventure.md#hide-survey-records) · [화면 기준](design/screens.md#hide-survey-records).
+
 
 2026-12-10 공개판 · [읽음 갱신과 통합 탐험 일지](design/screens.md#lumi-records-refresh) · [귀환 기록 저장 정책](currency-adventure.md#expedition-return-history).
 
