@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-10 공개판 · [비활성 면 버튼 가독성 및 상점 설치물 원화](design/components.md#flat-action-buttons).
+
 2026-12-10 공개판 · [별 위 수령용 골드 24px](design/art-icons.md#collectible-gold-size).
 
 2026-12-10 공개판 · [설치물 획득 퀘스트 개별 팝업](design/components.md#furniture-unlock-detail).
