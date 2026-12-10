@@ -1,4 +1,7 @@
 ---
+
+2026-12-10 테스트판 · [직접 탐사 기록 비노출](currency-adventure.md#hide-survey-records) · [화면 기준](design/screens.md#hide-survey-records).
+
 분류: 시작하기
 순서: 1
 메뉴: 전체 목차
