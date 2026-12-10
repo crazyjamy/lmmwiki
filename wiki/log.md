@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-10 · 별 눈 표정 곡선 개선 (테스트판)
+
+사용자 피드백에 따라 기존 세로 압축 방식 제거, 공통 눈 SVG에서 타원/감은 눈/눈웃음·윙크를 독립 곡선으로 표시. 선물 검증 및 기존 쓰다듬기·행복·휴식·깜빡임 개선, 기쁜 동안만 미소 표시. 50종×5레벨 원화 마크업 검사 및 실제 3종 정적 SVG 시각 검토. npm test 125개 통과(실패/건너뜀 0), 변경분 일치 및 Vercel success 확인. 이전 Vercel 인증 및 로컬 브라우저 제약으로 실제 모바일 모션 미검증. 공개 및 게임 경제·저장 미변경. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/22f9b31edb6c6165c9c3ecb66d0485d9a72b9905) · [원화 기준](design/art-icons.md#star-eye-curves).
+
 ## 2026-12-10 · 선물 반응 모션 프로토타입 (테스트판 검토 중)
 
 50종 실제 원화 기반 독립 모션 검증 화면, 일반 1,100ms/선호 1,450ms/감소 0ms, 실제 측정 표시 구현. npm test 123개 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4) Vercel success. 실제 재생 관측은 인증 보호 및 로컬 브라우저 부재로 미완료. 모션 검증 외 기존 게임/저장/재화/공개판 미변경. [검증 가이드](design/screens.md#gift-motion-preview).
