@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 모바일 이야기 카드 및 별빛 창가 공개 반영
+
+혜린님 명시적 공개 승인에 따라 테스트 ef79973의 모바일 이야기 카드·별빛 창가 잠금 안내 수정만 main 08b6d55에 적용. CSS·회귀 검사·캐시 story-hover-3·공개 VERSION만 변경, 기존 GA·공개 설정·네이티브·저장/보상 유지. 공개 후보 tree 63234afe8a5d29e1df02cdd7f6266dcfd5131034 로컬/원격 일치. npm test 650/650(실패·건너뜀 0), [edc8afb](https://github.com/crazyjamy/dustgame/commit/edc8afbbe361da35f245485dd0309fd23a2ca080), [Pages run 48783380680](https://github.com/crazyjamy/dustgame/actions/runs/48783380680) success. 실제 공개 PC 브라우저 재접속 후 캐시 story-hover-3 확인. 은하계 → 별빛 창가 잠금 안내: border 0px, shadow none, 좌측 정렬, gap 8px, 버튼 44px 확인; 별자리 달력 보기 → 루미 탐험 수첩 별자리 탭 정상 이동. 솔라 → 별 상세보기 → 함께 쓴 이야기 → 좋아하는 자리의 추억: 그룹/행 너비 각각 580px, 그룹 padding 0, radius 16px, hover row #2b3138 / 그룹 #1f242a 확인. 골드275·반짝이24·Lv.2·성장1/5·자리1 기존 기록 유지. 실제 iPhone 터치 및 친구·엽서 보유 상태는 미검증(공통 CSS와 회귀 검사 통과). 테스트판 인증 보호 유지.
+
 ## 2026-12-11 · 모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)
 
 혜린님 iPhone 공개판 캡처 2건 제보. (1) 함께 쓴 이야기 친구 기록 행의 배경이 사각형으로 잘리고 터치 후 남음. 기존 그룹 padding-inline과 무조건 :hover 규칙 원인. 그룹 여백을 행 내부로 이동, 행 전체 너비 및 첫/마지막 외측 카드 반경 유지, hover:none에서 비활성 hover 제거, 실제 누르는 동안만 공통 토큰 표시. 엽서·자리·친구의 공유 행 적용. [58b72fa](https://github.com/crazyjamy/dustgame/commit/58b72fa1fda2459f08f7bd450c4a014efd1ac8f6) Vercel success, npm test 649/649. (2) 별빛 창가 잠금 안내에 일반 surface inset 테두리 표시. 잠금 안내만 테두리/면 제거, 제목·본문 좌측 정렬, 공통 간격 및 44px 버튼 최소 크기 적용, 해금 Lv.10·달력 이동 유지. [ef79973](https://github.com/crazyjamy/dustgame/commit/ef79973c21bc0f63f2284474e9d94a479e4e112e) Vercel success, npm test 650/650(실패·건너뜀 0), 최종 로컬/원격 tree dccec6e493d68cb1a5b8931db576e393d1c7649e 일치. 모듈 캐시 키 일치 검사 및 역할 전용 선택자 검사 초기 실패 후 CSS 전용 수정으로 재검증 통과. 캐시 story-hover-3. 공개 main 08b6d55는 유지, 별도 승인 전 공개 변경 없음. Vercel 일반 테스트 URL은 로그인 요구로 실제 모바일/PC 수정 화면·동작 미검증. 저장/보상 정책 변경 없음.
