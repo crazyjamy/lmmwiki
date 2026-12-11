@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
+
+혜린님 모바일 이미지 1·2를 3번 귀환 팝업과 통일 요청. 기존 rewardAmount/아이콘/보상 색상/16px 및 notificationRow 재사용, rewardGroup 공통 래퍼로 탐험 준비·수령 전 안내·탐험 일지·귀환 결과 연결. 과거 기록의 실제 수량 유지, 랜덤 정수는 공용 recipe 아이콘, 알 수 없는 과거 재료는 bag 아이콘+원래 이름, 조건부 보상의 첫 귀환/새 엽서 문구 유지. 예상 보상과 실제 지급 구분. 저장·보상·해금 정책 변경 없음. npm test 초기 캐시 선택자 실패 649/650 → 독립 UI cache query 허용 후 652/652 (실패·건너뜀 0). 로컬/원격 tree a9d7ed40513c3b7b8d7d05144b6be58ed225ff35 일치. [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success. 테스트 일반 URL은 로그인 요구로 실제 화면/모바일 실기기 확인 못함; 공개판 c8d54e3 유지. [공통 보상 칩](design/components.md#expedition-reward-chips-20261211).
+
 ## 2026-12-11 · 하단 탭 2·3 정보 구조 공개 반영
 
 혜린님 명시적 공개 승인으로 테스트 5b3eb7f의 변경 33개 파일 및 공개 VERSION만 기존 main edc8afb 위에 적용. 기존 GA·공개 설정·네이티브·저장/해금/보상 유지. 후보 tree a598a468741815c33f5307428e19e9c6616e82 로컬/원격 일치, npm test 650/650 (실패·건너뜀 0), [c8d54e3](https://github.com/crazyjamy/dustgame/commit/c8d54e35c94c351ddee2ce9f0baa53b72f5b0463), [Pages run 48794843204](https://github.com/crazyjamy/dustgame/actions/runs/48794843204) success. 공개 PC 브라우저에서 별 도감 4탭·배웅 필터 빈 상태·발견한 조합법 팝업 및 복귀, 별자리 수집 중→관측 기록→미수집, 테마 수집→도안과 설치물 순서 확인. 보관함 0/20·은하계 빈자리 1, 보유 설치물 1·설치 중 1·보관 중 0, 행성 고리 Lv.1 효과와 강화 관리 펼침 및 Lv.2 업그레이드 버튼 확인. 기존 골드 275·반짝이 24·솔라 1개체 유지. 보관 별 꺼내기·완성 테마 보상 수령·실제 모바일/iPhone은 대상 데이터/기기 부재로 미검증. [화면 기준](design/screens.md#bottom-tabs-ia-20261211).
