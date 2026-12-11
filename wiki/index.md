@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [탐험 중 골드 생산 일시정지 복구 · 테스트판](currency-adventure.md#trip-clock) · [검증 기록](log.md)
+
 - [반짝이와 골드 사용 구분](currency-adventure.md#currency-roles) · 공개판의 행동별 결제 기준
 
 ## 2026-12-11 · 골드 소비처 개선 공개 반영
