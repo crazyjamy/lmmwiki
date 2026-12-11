@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+## 2026-12-11 공통 카드 역할 구조 정리 (테스트판)
+- [공통 카드 5역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 c6b7e03](https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291) · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경. 실제 PC 및 390px 대표 화면 확인; 전수 하위/실기기 미검증.
+
 ## 2026-12-11 성장 완료와 배웅 선택 분리 (확정 · 테스트 적용)
 - [핵심 정책](dust-growth.md#player-choice-farewell) · [화면·엽서](design/screens.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure.md#farewell-economy) · [저장 QA](save-release.md#farewell-migration-qa) · [추가 결정](open-questions.md#farewell-open-review). 도감에서 동일 개체 다시 초대 확정·테스트 적용. [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
 
