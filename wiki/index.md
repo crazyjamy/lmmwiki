@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 공개 후 후속 개선 (테스트판)
+
+- [잔여 검토](open-questions.md) · [저장 QA](save-release.md) · [변경 이력](log.md). 테스트 [ec15819](https://github.com/crazyjamy/dustgame/commit/ec158197f65cd6a24f8819e050030fcd99df830e) Vercel success, npm test 171/171. 설정·성장 안내 한영 혼용 보완 및 기존 다중 탭 충돌 회귀 추가. 실제 테스트판 인증 보호로 화면 검증 잔여, 공개 main 6a4a242 미변경.
+
 ## 2026-12-11 공개판 반영 완료
 
 - [공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 배포·검증](save-release.md#farewell-public-release) · [변경 이력](log.md). 최종 main [6a4a242](https://github.com/crazyjamy/dustgame/commit/6a4a2425d6dea82514e47303abd2ca61df9f99f6), Pages success, npm test 167/167; 공개 브라우저 기존 기록과 원본 백업 메뉴·도감 및 안내 검증. 최초 캐시 오류 수정 후 정상. 테스트 9e0c5c1 Vercel success. 실기기·다중 탭 및 일부 언어 혼용 잔여.
