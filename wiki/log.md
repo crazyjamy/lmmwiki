@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 별 상세 이야기 공통 호버 공개 반영
+
+혜린님 공개 승인에 따라 테스트 2c351f2의 Hover 수정만 main 22f2946에 적용. CSS·회귀 검사·CSS 캐시 키 story-hover-1·공개 VERSION만 변경하고 기존 GA·공개 설정·저장·보상·네이티브 유지. 공개 후보 tree cb3521decb80100c6d71402e1a62abe0722a7e8a 로컬/원격 일치. npm test 648/648(실패·건너뜀 0), [08b6d55](https://github.com/crazyjamy/dustgame/commit/08b6d55f216871104de49969db058c46f3e31395), [Pages run 48776295413](https://github.com/crazyjamy/dustgame/actions/runs/48776295413) success. 실제 공개 브라우저 재접속 → 솔라 선택 → 별 상세보기 → 함께 쓴 이야기: CSS 캐시 키 확인. 진입 카드·열린 성장 회차·자리의 추억(행성 고리 곁에서)에 실제 포인터를 올려 모두 rgb(43,49,56) / #2b3138 확인, 그룹 배경 rgb(31,36,42) 유지, 잠긴 회차 기본 rgb(22,26,31) 유지. 골드275·반짝이24·성장1/5·자리1 기존 기록 유지 확인. 엽서·친구 보유 분기와 모바일 실기기는 미검증; 테스트판 인증 보호 유지.
+
 ## 2026-12-11 · 별 상세 이야기 공통 호버 (테스트판)
 
 혜린님 제보: 공통 카드 역할이지만 별 상세 이야기와 회차/그룹 행의 hover가 다름. 원인: 기존 chapter-list-row 카드만 hover 토큰에 연결되고 profile star-link 및 그룹 행은 별도/투명 스타일 우선순위를 사용함. 공통 card-surfaces.css에서 독립 진입/회차 및 활성 그룹 행에 동일 `--color-surface-hover` 연결, 그룹 외곽·잠김·읽음·포커스 및 터치/저장/보상 유지. 캐시 키 story-hover-1, 회귀 검사 추가. `npm test` 648/648(실패·건너뜀 0), 원격/로컬 tree 일치, [2c351f2](https://github.com/crazyjamy/dustgame/commit/2c351f22e8bac796c063dae86a28c5b5b65fa154) Vercel success. 실제 테스트 URL 접속 시 Vercel 로그인 화면으로 이동해 마우스 호버 실화면·실기기 미검증. 공개 main 22f2946 변경 없음.
