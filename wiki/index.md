@@ -8,7 +8,7 @@
 
 ## 2026-12-11 · 마지막 관측 공통 디자인 적용 (테스트판)
 
-- [화면 기준](design/screens.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. 실제 브라우저 검증 잔여. 공개판 유지.
+- [화면 기준](design/screens.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. PC·390px 실제 화면 검증, 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success 및 44px 확인. 공개판 유지.
 
 ## 2026-12-11 · 가구 보상 개선 공개 반영
 
