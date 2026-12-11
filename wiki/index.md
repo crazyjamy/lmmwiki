@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 마지막 관측 공통 디자인 적용 (테스트판)
+
+- [화면 기준](design/screens.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. 실제 브라우저 검증 잔여. 공개판 유지.
+
 ## 2026-12-11 · 가구 보상 개선 공개 반영
 
 - [가구 정책](room-furniture.md) · [재화 정책](currency-adventure.md) · [변경 기록](log.md). 공개 [c2a6089](https://github.com/crazyjamy/dustgame/commit/c2a60899d8141b077b32fa1262c18d899346e8a9) Pages success, 641/641. 공개 화면 24종 및 강화비 안내·기존 저장 유지 확인. 실제 보상 수령 및 실기기 검증 잔여.
