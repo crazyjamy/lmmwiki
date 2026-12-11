@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 공개 전 최종 점검
+
+- [저장 이행·롤백 검증](save-release.md#final-release-gate-20261211) · [잔여 검토](open-questions.md) · [변경 기록](log.md). 테스트 52700ec, 공개 1b7edad, npm test 163/163; 실제 구형→신형 이행 통과, 신형→구형 복원 실패 재현. 호환 복구 빌드 및 백업/장애 안내 준비 전 공개 보류 권고. 게임 코드/배포 미변경.
+
 ## 2026-12-11 공통 컴포넌트 QA 4단계 (테스트판)
 - [컴포넌트 QA 및 보완](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 52700ec](https://github.com/crazyjamy/dustgame/commit/52700ec550cb450400ada3dbb6067eb26b1db8d0) · Vercel success · npm test 163/163. 360/390/430px·PC, 한영 및 DEV 배웅/재초대 확인. 공개 main 미변경; 실기기·미검증 분기·공개 전 저장 호환 검토 잔여.
 
