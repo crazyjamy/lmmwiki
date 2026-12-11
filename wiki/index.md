@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 가구 함께 쓴 이야기 스크롤 공개 반영
+
+- [화면 기준](design/screens.md#shared-story-scroll-20261211) · [6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c) Pages success, 173/173. 공통 기록 스크롤 실화면 검증, 가구 전용·실기기 QA 잔여.
+
 ## 2026-12-11 · 가구 함께 쓴 이야기 스크롤 보완 (테스트판)
 
 - [화면 기준](design/screens.md#shared-story-scroll-20261211) · [변경 기록](log.md). [88ce24a](https://github.com/crazyjamy/dustgame/commit/88ce24a4af00d2a34ad88b960e1ad39743888c61) Vercel success, npm test 173/173. 수정 실화면 검증 잔여, 공개판 유지.
