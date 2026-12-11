@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+**2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth.md#live-emotion-policy) · [모션 충돌 정책](design/motion.md#live-motion-policy) · [선물 및 재료](currency-adventure.md#gift-live-test) · [장식 23종](room-furniture.md#variant-live-test) · [검증 및 배포](log.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
+
 **2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/motion.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
 
 2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons.md#eye-expression-benchmark).

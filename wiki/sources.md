@@ -6,6 +6,11 @@
 
 # 자료 목록과 출처
 
+## 2026-12-11 · 생활 감정/선물/장식 구현 근거
+
+- [테스트 커밋 c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94): web/star-emotion-policy.mjs, web/live-star-motion.mjs, web/star-gifts.mjs, web/star-gift-voices.mjs, web/ornament-variants.mjs, web/dust.mjs, tests/star-life-gifts-variants.test.mjs.
+- 혜린님 스레드 테스트 적용 승인, 기존 디자인 시트/정책은 이전 기록 유지.
+
 2026-12-10 · [직접 탐사 정책과 루미 기록 공개 동기화](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/48519336134) · [실제 공개 검증 기록](log.md#public-lumi-survey-sync).
 
 2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/uvqGh2mR7aaNuSSezvyYpkStyq92) · [기록 탭 변경](design/screens.md#lumi-records-refresh).

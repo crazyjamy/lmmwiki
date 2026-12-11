@@ -6,6 +6,10 @@
 
 # 저장과 배포
 
+## 2026-12-11 · 생활 감정/선물/장식 테스트 릴리스
+
+승인 범위는 테스트만. [테스트 커밋 c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94). 공개 main 유지. 신규 선택 저장 필드 starGifts 및 starTrips.newOrnaments는 기존 필드를 덮어쓰지 않는다. 133개 자동 테스트 통과. 실제 모바일, 저장 재접속 플레이 및 Vercel 접근 검증과 감정 매끄러움 확인 후 별도 공개 승인.
+
 <a id="dec10-release-matrix"></a>
 
 ## 2026-12-10 · 공개/테스트 분리 기준

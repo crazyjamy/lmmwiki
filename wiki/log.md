@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="dec11-life-test"></a>
+
+## 2026-12-11 · 생활 감정 → 선물 → 장식 테스트 적용
+
+작성: 고양이 개발자 제니. 근거: 혜린님의 스레드 테스트 승인. 공개 main 변경 없음. 테스트 브랜치 [c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94), [테스트 사이트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/).
+
+- [감정 조건](dust-growth.md#live-emotion-policy)과 [모션 충돌](design/motion.md#live-motion-policy) 확정(테스트 범위), 이어서 [선물](currency-adventure.md#gift-live-test), [장식](room-furniture.md#variant-live-test) 구현. 통합 번들 배포이며 개별 순차 공개는 아님.
+- 자동 회귀 검사 133개 통과: 50종 선호/대사, 23종 장식 소유 및 무료 교체, 저장 검증 포함. 기본 영문 대사 100개 연결. 실기기 표정/스크롤/FPS 및 실제 브라우저 플레이 검증은 미완료. 배포 결과는 커밋 상태에서 확인.
+- 기존 저장과 재화/성장 유지, 새로운 생활 감정 자체는 저장하지 않음. 이야기 전용 강한 감정의 세부 트리거는 후속 기획.
+
 <a id="dec10-thread-policy"></a>
 
 ## 2026-12-10 · 오늘 스레드 정책 통합 정리
