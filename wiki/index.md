@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 별 상세 이야기 공통 호버 (테스트판)
+
+- [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md). [2c351f2](https://github.com/crazyjamy/dustgame/commit/2c351f22e8bac796c063dae86a28c5b5b65fa154) Vercel success, npm test 648/648. 실제 포인터 검증 잔여, 공개판 유지.
+
 
 ## 2026-12-11 · 이야기 공통 디자인 및 마지막 관측 공개 반영
 
