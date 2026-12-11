@@ -6,6 +6,12 @@
 
 # 컴포넌트와 패턴
 
+<a id="final-observation-components-20261211"></a>
+
+## 2026-12-11 · 마지막 관측 공통 읽기 컴포넌트 (테스트판)
+
+마지막 관측의 엽서 고유 원화·우표·5% 빛 반사·앞뒤 뒤집기 유지. 과거 엽서의 마지막 이야기는 기본 펼침 정적 읽기 본문, 좌측 정렬, 구역 제목 18px / 본문 16px 및 reading 색상 토큰을 적용한다. 루미 관측 노트는 공통 `storyNote`(`data-card-surface="surface"`, 연보라 점, radius16px, padding16px)로 항상 펼치고 여러 출처를 공통 최소 44px 링크로 제공한다. 신규 관측은 기존에 같은 관측 문장이 마지막 이야기와 노트에 중복되어 있어 노트 한 번만 표시. 함께한 기록은 공통 `ui-disclosure`와 단일 우측 꺾쇠를 유지하고 내부 읽기 본문에 reading 토큰 적용. 관련 간격 8px, 행동 간격 12px, 독립 구역 간 24px 기준. 별자리에서 지내는 별 제목 18px. 공통 모달·기존 버튼·기억 카드·해금·배웅·재초대·저장 정책 유지. [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success.
+
 ## 2026-12-11 · 이야기 타임라인 공통 카드 연결 (테스트판)
 
 독립 성장 이야기 타임라인은 `storyStep(available, options, extra)`를 통해 행 자체에 열린 편 `data-card-surface="card"`, 잠긴 편 `data-card-surface="muted"`를 자동 연결한다. 공통 1px inset 5% 외곽선 및 radius 16px, 잠긴 편 panel 면, 열린 편 raised 면, 미열람 보상 면과 기존 hover 상태를 유지한다. 진행점·연결선은 바깥 li에 남겨 카드 테두리와 겹치지 않는다. 별 성장/함께 쓴 이야기·후일담·가구·은하계 기억·별자리·탐험의 독립 이야기 단계에 동일 적용. 일반 `recordGroup` 내부 행 및 은하계 성장 지도 복합 아코디언은 기존 그룹 구조 유지(겹테두리 금지). 해금·읽음·저장·보상 변경 없음.
