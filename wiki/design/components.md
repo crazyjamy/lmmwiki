@@ -6,6 +6,13 @@
 
 # 컴포넌트와 패턴
 
+## 2026-12-11 · 함께 쓴 이야기 일반 기록 그룹 공통 카드 연결 (테스트판)
+
+성장 타임라인은 독립 카드로 유지. 별의 함께 쓴 이야기 하단 도착한 엽서와 여행·좋아하는 자리의 추억·친구와의 기록 및 성장 외 추가 기록을 `recordGroup(rows, '', 'divided', 'group')`에 연결. 기록 그룹 바깥 1px inset 5%, raised #1F242A, radius 16px, 내부 행 투명·무테두리 및 공통 구분선, 읽음/미열람 및 진입 동작 보존. 기록이 없으면 안내 문구만 유지. 해금·저장·보상 정책 변경 없음.
+
+테스트판 [ad24921](https://github.com/crazyjamy/dustgame/commit/ad2492181e70ab51ac623d0353669c107f2bd0ac) Vercel success. 동시 변경 c6d3911(마지막 관측 읽기 버튼 개선)을 보존하고 dust.mjs 및 회귀 테스트 2개 파일만 반영. `npm test` 646/646, 실패·건너뜀 0(신규 그룹 검사 1). 실제 연결 Chrome 새로고침 → 솔라 선택 → 별 상세보기 → 함께 쓴 이야기. 성장 카드 5개 유지, 엽서 및 자리 추억 그룹 각각 computed style 16px/inset rgba(163,175,188,.05)/raised rgb(31,36,42), 내부 행 투명·radius 0·shadow none; 친구 0편 안내만 표시. 390×844 CSS viewport에서 그룹 폭 348px, scrollWidth=clientWidth=348, 가로 넘침 없음; viewport 복원. 골드 13·반짝이 8 및 별 기록 유지. 실제 iOS/Android 기기 및 복수 기록·친구 기록 보유 상태는 미검증(정적 회귀 검사 포함). 공개판 미반영.
+
+
 <a id="final-observation-components-20261211"></a>
 
 ## 2026-12-11 · 마지막 관측 공통 읽기 컴포넌트 (테스트판)
