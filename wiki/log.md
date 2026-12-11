@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 성장 단계별 골드 소비처 개선 (테스트판)
+
+혜린님의 단계별 골드 소비처 개선 요청과 테스트 업로드 승인에 따라 [테스트 커밋 683d24d](https://github.com/crazyjamy/dustgame/commit/683d24d02f0829068bbb1c4b622bae5f99d94082)을 codex/vercel-preview에 반영. Vercel success. npm test 653/653 통과(실패·건너뜀 0). 확장 결제·부족 잔액·기존 장식 무료 재장착·저장 복원 검증. 테스트 URL은 Vercel 로그인 화면까지 확인. 실제 기기 결제와 장기 잔액 분포는 미검증. 공개판 적용 전.
+
 ## 2026-12-11 · 탐험 보상 칩 공개 반영
 
 테스트 bc56c6a 승인 범위 6개 파일 및 공개 VERSION만 main c8d54e3에 반영. 기존 GA·공개 설정·네이티브·저장/해금/보상 유지. npm test 652/652(실패·건너뜀 0); 로컬/원격 tree 02b207c201217058f6aeaeffd0f2262d6a2bf199 일치. [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6), [Pages run 48796640349](https://github.com/crazyjamy/dustgame/actions/runs/48796640349) success. 공개 PC에서 새 캐시 키 reward-icons-1 및 루미 탐험·기록 탭 진입, 골드275·반짝이24·솔라 Lv.2·이전 탐험 1회 유지 확인. 기존 QA 기록에 상세 영수증과 설치물 보너스가 없어 실제 칩 출력 및 모바일 실기기는 미검증; 수량·조건·알 수 없는 재료 회귀 검사 통과. 테스트판 Vercel success 유지. [공통 보상 칩](design/components.md#expedition-reward-chips-20261211).

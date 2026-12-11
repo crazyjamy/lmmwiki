@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 성장 단계별 골드 소비처 개선 (테스트판)
+
+[재화 정책](currency-adventure.md) · [확장 및 장식 비용](room-furniture.md) · [검증 기록](log.md).
+
 ## 2026-12-11 · 탐험 보상 칩 공개 반영
 
 - [디자인 가이드](design/components.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6), Pages success, 652/652. 공개 PC 탐험·기록 진입 확인, 실제 칩 출력·모바일 미검증.
