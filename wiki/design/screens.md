@@ -6,6 +6,12 @@
 
 # 화면별 기준
 
+<a id="final-observation-reading-20261211"></a>
+
+## 2026-12-11 · 마지막 관측 읽기 화면 (테스트판)
+
+엽서 → 앞/뒷면 보기 → 과거 엽서의 마지막 이야기(기본 펼침) → 루미의 관측 노트(기본 펼침, 출처 포함) → 함께한 기록(공통 아코디언) → 별의 기록 → 해당 시 별자리에서 지내는 별/재초대 카드 순. 신규 관측은 동일 관측 글의 중복을 제거하고 노트 한 번만 표시한다. 기존 엽서의 원고·앞뒤 모습·모션 및 기존 선택·저장·보상은 보존; 공통 모달 크기/스크롤 규칙 유지. [컴포넌트 기준](components.md#final-observation-components-20261211) · [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success.
+
 <a id="player-choice-farewell-ui"></a>
 
 <a id="shared-story-scroll-20261211"></a>
