@@ -22,6 +22,12 @@
 
 <a id="blueprint-materials"></a>
 
+## 2026-12-11 · 카드 경계·공통 컴포넌트 QA (검토, 미수정)
+
+기준: 테스트 커밋 8b43458. 실제 연결된 PC 브라우저에서 도감 50종(발견 2/미발견 48), 상점 설치물 17개, 보관함 그룹/설치물 3개, 생활 수첩/루미 탐험·별자리·기록/설정 대표 카드의 CSS 계산값 확인. 공통 16px 반경 및 1px inset rgba(163,175,188,.05) 정상. 보관함 개별 행의 무테두리는 의도된 규칙.
+- 실제 누락: 별 상세 좋아하는 설치물 그룹 .star-favorite-group(raised, 16px, border 0, shadow none). 코드상 독립 .star-link/.star-news-group도 공통 경계에 미등록. 그룹 내부 행에는 별도 외곽 금지. 나리 별 단서 #missionCollection 및 은하계 진행도 .mission-progress도 raised/16px, border 0, shadow none. 인접 related-themes/shelter-memory-card 정상. 루미 비교 카드 내부 observation-note는 별도 면+외곽이 있어 의도적인 작성자 노트 예외인지 검토.
+- 공통 CSS/JS 재사용 있음: .button, .card-footer-action, .modal-card, uiIcon, storyRow, recordGroup, notificationRow, postcardCard, clueNote, blueprintCard, choiceFilters. 하지만 card-surfaces.css의 화면별 선택자 열거 및 star-detail.css 등 개별 스타일이 누락을 만들 수 있음. 권장: 독립 card/group/flat row 및 state/art 예외를 명시하는 공통 역할 클래스, 토큰 단일 소스, 기존 화면 점진 전환; 모든 테두리 강제 적용 금지. 기존 선택/완료/보상/미수집/엽서 원화 예외 유지. 계산 스타일 회귀와 360/390/430px·PC 한영 체크 추가 권장. 실제 모바일 실기기 및 모든 하위 상태는 미검증.
+
 ## 도안 카드의 재료와 행동 · 2026-12-10 공개 기준
 
 | 요소 | 표시와 조작 |
