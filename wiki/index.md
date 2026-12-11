@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)
+
+- [공통 컴포넌트](design/components.md#mobile-story-window-20261211) · [변경 기록](log.md). [ef79973](https://github.com/crazyjamy/dustgame/commit/ef79973c21bc0f63f2284474e9d94a479e4e112e) Vercel success, 650/650. 공개판 유지; 실제 모바일 검증 잔여.
+
 ## 2026-12-11 · 별 상세 이야기 공통 호버 공개 반영
 
 - [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [08b6d55](https://github.com/crazyjamy/dustgame/commit/08b6d55f216871104de49969db058c46f3e31395) Pages success, npm test 648/648. 공개 실제 진입·회차·그룹 행의 동일 Hover 색 확인.
