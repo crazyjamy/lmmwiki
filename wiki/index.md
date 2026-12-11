@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 후속 개선 공개판 반영 완료
+
+- [공개 게임](https://crazyjamy.github.io/dustgame/) · [저장 QA](save-release.md) · [잔여 검토](open-questions.md) · [변경 이력](log.md). 사용자 공개 승인에 따라 테스트 ec15819의 변경 경로 28개와 공개 VERSION 갱신을 기존 공개 main 6a4a242에 적용. 공개 전용 파일·GA·네이티브 유지. [b9d655c](https://github.com/crazyjamy/dustgame/commit/b9d655cdf581f77c1ebbcbeed35b97defae3a070), Pages run 48723487594 success, npm test 171/171, 캐시 키 `copy-polish-1`. 실제 공개 한영 즉시 전환 및 기존 기록 유지 확인.
+
 ## 2026-12-11 공개 후 후속 개선 (테스트판)
 
 - [잔여 검토](open-questions.md) · [저장 QA](save-release.md) · [변경 이력](log.md). 테스트 [ec15819](https://github.com/crazyjamy/dustgame/commit/ec158197f65cd6a24f8819e050030fcd99df830e) Vercel success, npm test 171/171. 설정·성장 안내 한영 혼용 보완 및 기존 다중 탭 충돌 회귀 추가. 실제 테스트판 인증 보호로 화면 검증 잔여, 공개 main 6a4a242 미변경.
