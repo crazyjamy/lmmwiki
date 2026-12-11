@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 골드 소비처 개선 공개 반영
+
+혜린님의 공개 반영 요청에 따라 테스트 683d24d의 변경 40개 파일과 공개 버전 정보를 main에 적용했다. [공개 커밋 a8b610b](https://github.com/crazyjamy/dustgame/commit/a8b610be0a54fa75a6c9fd3a1f929214129c6de6). [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/48801740768) 성공. npm test 653/653 통과. 공개 VERSION은 1.13.81-683d24d-public.1. 기존 브라우저 저장에서 골드 275·반짝이 24 및 솔라 빛방울 확인. 은하계 → 작은 상점에서 새 골드 사용처 안내와 240골드 확장 버튼을 확인했다. 실제 결제, 모바일 실기기와 장기 잔액 분포는 미검증.
+
 ## 2026-12-11 · 성장 단계별 골드 소비처 개선 (테스트판)
 
 혜린님의 단계별 골드 소비처 개선 요청과 테스트 업로드 승인에 따라 [테스트 커밋 683d24d](https://github.com/crazyjamy/dustgame/commit/683d24d02f0829068bbb1c4b622bae5f99d94082)을 codex/vercel-preview에 반영. Vercel success. npm test 653/653 통과(실패·건너뜀 0). 확장 결제·부족 잔액·기존 장식 무료 재장착·저장 복원 검증. 테스트 URL은 Vercel 로그인 화면까지 확인. 실제 기기 결제와 장기 잔액 분포는 미검증. 공개판 적용 전.

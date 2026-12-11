@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 골드 소비처 개선 공개 반영
+
+[재화 정책](currency-adventure.md) · [확장·장식 가격](room-furniture.md) · [배포 및 검증](log.md).
+
 ## 2026-12-11 · 성장 단계별 골드 소비처 개선 (테스트판)
 
 [재화 정책](currency-adventure.md) · [확장 및 장식 비용](room-furniture.md) · [검증 기록](log.md).
