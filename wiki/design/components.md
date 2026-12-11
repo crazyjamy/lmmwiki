@@ -10,7 +10,7 @@
 
 ## 2026-12-11 · 마지막 관측 공통 읽기 컴포넌트 (테스트판)
 
-마지막 관측의 엽서 고유 원화·우표·5% 빛 반사·앞뒤 뒤집기 유지. 과거 엽서의 마지막 이야기는 기본 펼침 정적 읽기 본문, 좌측 정렬, 구역 제목 18px / 본문 16px 및 reading 색상 토큰을 적용한다. 루미 관측 노트는 공통 `storyNote`(`data-card-surface="surface"`, 연보라 점, radius16px, padding16px)로 항상 펼치고 여러 출처를 공통 최소 44px 링크로 제공한다. 신규 관측은 기존에 같은 관측 문장이 마지막 이야기와 노트에 중복되어 있어 노트 한 번만 표시. 함께한 기록은 공통 `ui-disclosure`와 단일 우측 꺾쇠를 유지하고 내부 읽기 본문에 reading 토큰 적용. 관련 간격 8px, 행동 간격 12px, 독립 구역 간 24px 기준. 별자리에서 지내는 별 제목 18px. 공통 모달·기존 버튼·기억 카드·해금·배웅·재초대·저장 정책 유지. [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success.
+마지막 관측의 엽서 고유 원화·우표·5% 빛 반사·앞뒤 뒤집기 유지. 과거 엽서의 마지막 이야기는 기본 펼침 정적 읽기 본문, 좌측 정렬, 구역 제목 18px / 본문 16px 및 reading 색상 토큰을 적용한다. 루미 관측 노트는 공통 `storyNote`(`data-card-surface="surface"`, 연보라 점, radius16px, padding16px)로 항상 펼치고 여러 출처를 공통 최소 44px 링크로 제공한다. 신규 관측은 기존에 같은 관측 문장이 마지막 이야기와 노트에 중복되어 있어 노트 한 번만 표시. 함께한 기록은 공통 `ui-disclosure`와 단일 우측 꺾쇠를 유지하고 내부 읽기 본문에 reading 토큰 적용. 관련 간격 8px, 행동 간격 12px, 독립 구역 간 24px 기준. 별자리에서 지내는 별 제목 18px. 앞뒤 보기와 별의 기록 버튼 최소 높이 44px(후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9)). 공통 모달·기존 버튼·기억 카드·해금·배웅·재초대·저장 정책 유지. [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success.
 
 ## 2026-12-11 · 이야기 타임라인 공통 카드 연결 (테스트판)
 
