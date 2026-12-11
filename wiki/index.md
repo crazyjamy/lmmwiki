@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 저장 안정성 및 안내 문구 보완 (테스트판)
+
+- [저장 보호·복구 절차](save-release.md#farewell-v2-recovery) · [추가 검토](open-questions.md) · [변경 이력](log.md). 테스트 [277ccf6](https://github.com/crazyjamy/dustgame/commit/277ccf6611300d9e8890abc3d7c50eee46c20f08) Vercel success, npm test 166/166. 구형 원본 별도 백업·실패 보호, 호환 복구 브랜치, 한영 안내 개선. 실제 테스트 사이트 인증 보호로 화면 검증 잔여, 공개판 미변경.
+
 ## 2026-12-11 공개 전 최종 점검
 
 - [저장 이행·롤백 검증](save-release.md#final-release-gate-20261211) · [잔여 검토](open-questions.md) · [변경 기록](log.md). 테스트 52700ec, 공개 1b7edad, npm test 163/163; 실제 구형→신형 이행 통과, 신형→구형 복원 실패 재현. 호환 복구 빌드 및 백업/장애 안내 준비 전 공개 보류 권고. 게임 코드/배포 미변경.
