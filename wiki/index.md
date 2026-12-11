@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+## 2026-12-11 성장 완료와 배웅 선택 분리 (최종 기획 확정 · 미구현)
+- [핵심 정책](dust-growth.md#player-choice-farewell) · [화면·엽서](design/screens.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure.md#farewell-economy) · [저장 QA](save-release.md#farewell-migration-qa) · [추가 결정](open-questions.md#farewell-open-review). 기존 배포는 그대로. 전 종 완료 후 보유 0의 활동 복귀 방식은 P0 미확정.
+
 ## 2026-12-11 배웅 뒤 이어받은 별의 구분 (테스트판)
 - [성장·배웅](dust-growth.md) · [변경 기록](log.md). 기존 정책 유지, 자동 155/155, 실제 화면 미검증. 공개 미변경.
 
