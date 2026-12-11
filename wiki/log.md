@@ -6,6 +6,13 @@
 
 # 변경 기록
 
+## 2026-12-11 · 함께 쓴 이야기 일반 기록 그룹 공통 카드 연결 (테스트판)
+
+성장 타임라인은 독립 카드로 유지. 별의 함께 쓴 이야기 하단 도착한 엽서와 여행·좋아하는 자리의 추억·친구와의 기록 및 성장 외 추가 기록을 `recordGroup(rows, '', 'divided', 'group')`에 연결. 기록 그룹 바깥 1px inset 5%, raised #1F242A, radius 16px, 내부 행 투명·무테두리 및 공통 구분선, 읽음/미열람 및 진입 동작 보존. 기록이 없으면 안내 문구만 유지. 해금·저장·보상 정책 변경 없음.
+
+테스트판 [ad24921](https://github.com/crazyjamy/dustgame/commit/ad2492181e70ab51ac623d0353669c107f2bd0ac) Vercel success. 동시 변경 c6d3911(마지막 관측 읽기 버튼 개선)을 보존하고 dust.mjs 및 회귀 테스트 2개 파일만 반영. `npm test` 646/646, 실패·건너뜀 0(신규 그룹 검사 1). 실제 연결 Chrome 새로고침 → 솔라 선택 → 별 상세보기 → 함께 쓴 이야기. 성장 카드 5개 유지, 엽서 및 자리 추억 그룹 각각 computed style 16px/inset rgba(163,175,188,.05)/raised rgb(31,36,42), 내부 행 투명·radius 0·shadow none; 친구 0편 안내만 표시. 390×844 CSS viewport에서 그룹 폭 348px, scrollWidth=clientWidth=348, 가로 넘침 없음; viewport 복원. 골드 13·반짝이 8 및 별 기록 유지. 실제 iOS/Android 기기 및 복수 기록·친구 기록 보유 상태는 미검증(정적 회귀 검사 포함). 공개판 미반영.
+
+
 ## 2026-12-11 · 마지막 관측 공통 디자인 가이드 적용 (테스트판)
 
 혜린님 요청. 기존 전용 details/summary 대신 과거 엽서 마지막 이야기의 정적 읽기 본문과 공통 루미 노트 적용, 출처 여러 개 지원, 읽기 타이포·정렬·간격·구역 제목 토큰 적용. 신규 관측에서 동일 노트 중복 제거. 엽서 원화·반사·뒤집기, 공통 함께한 기록/버튼, 성장·배웅·재초대·보상·기존 저장 정책 유지. 캐시 키 일관화 및 CSS 전달 청크 재생성. 테스트 `npm test` 645/645 통과(실패·건너뜀 0), 50종×한영×과거/신규 200개 조합의 원고·공통 노트·출처와 앞뒤 전환 검사 포함. 최초 cache-key 검사 실패 후 전체 의존 그래프 키 통일 및 재실행 통과. 로컬과 원격 Git 트리 해시 일치. [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c), Vercel success. [테스트 사이트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 로컬 Chromium 실행 바이너리 누락을 연결 Chrome으로 대체. 실제 테스트 URL DEV → 마지막 관측 엽서 미리보기 → 솔라 앞뒤 전환 및 한영 전환 확인. PC 640×700, 390×844 모바일 전체 화면·가로 넘침 없음, 본문16px/구역18px/노트 패딩·radius16px/출처44px 확인. 최초 뒤집기 버튼 43px로 측정되어 최소 44px 읽기 타깃 적용 및 별의 기록 버튼도 동일 토큰 연결, [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success, npm test 645/645 재통과. 최신 CSS 키와 PC·390px 뒤집기 버튼 44px 확인. DEV 마지막 관측 직전 → 완료 → 엽서 진입에서 새 정책 감사 원고·노트 1개·함께한 기록·별의 기록 확인; 새로고침 후 DEV 완료 상태 유지. 일반 저장 변경 없음. 모바일 실기기 및 전체 50종 실화면, 배웅·재초대 재실행은 미검증. 공개 main 변경 없음.
