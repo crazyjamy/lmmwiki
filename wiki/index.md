@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 가구 보상 개선 공개 반영
+
+- [가구 정책](room-furniture.md) · [재화 정책](currency-adventure.md) · [변경 기록](log.md). 공개 [c2a6089](https://github.com/crazyjamy/dustgame/commit/c2a60899d8141b077b32fa1262c18d899346e8a9) Pages success, 641/641. 공개 화면 24종 및 강화비 안내·기존 저장 유지 확인. 실제 보상 수령 및 실기기 검증 잔여.
+
 ## 2026-12-11 · 가구 함께 쓴 이야기 스크롤 공개 반영
 
 - [화면 기준](design/screens.md#shared-story-scroll-20261211) · [6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c) Pages success, 173/173. 공통 기록 스크롤 실화면 검증, 가구 전용·실기기 QA 잔여.
