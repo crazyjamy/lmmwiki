@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 하단 탭 2·3 정보 구조 공개 반영
+
+- [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [c8d54e3](https://github.com/crazyjamy/dustgame/commit/c8d54e35c94c351ddee2ce9f0baa53b72f5b0463), Pages success, 650/650. 공개 PC 도감·별자리·수집·보관함 확인; 모바일 실기기 미검증.
+
 ## 2026-12-11 · 하단 탭 2·3 정보 구조 정리 (확정)
 
 - [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md). 별 도감/별자리/엽서/수집, 쉬고 있는 별/보유 설치물. 테스트 브랜치 [5b3eb7f](https://github.com/crazyjamy/dustgame/commit/5b3eb7f71dc8c5335722b00913247ef9d5d296aa) 반영, 공개판 유지.
