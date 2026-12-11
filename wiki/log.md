@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 공개판 가구 보상 지급 감사
+
+[공개 6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c) 기준 일반 가구 20종·제작 3종의 1~10레벨 배치/회수 460건, 귀가 별모빌 2건, 경계 재현 2건, 요정 일괄 수령·저장 복원 중첩 1건 총 465/465 및 기존 173/173 통과. 태양 관측기 첫 수령 날짜 조건 불일치 및 합치기 보상 표현, 환산 전 골드, 조건부 귀환 보너스 및 설정 안내 누락을 검토 항목으로 기록. [방과 가구 감사](room-furniture.md) · [기록 커밋](https://github.com/crazyjamy/lmmwiki/commit/6e47ad078c1762aa4a24f88df511caa74e6b6cf7). 게임 코드·공개판·실제 사용자 저장 변경 없음. 실기기 클릭 검증은 미실시.
+
 ## 2026-12-11 · 가구 함께 쓴 이야기 스크롤 공개 반영
 
 사용자 공개 승인에 따라 테스트 88ce24a의 CSS/캐시 키/회귀 검사 4개 경로 및 공개 VERSION 갱신만 main에 적용. [6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c), GitHub Pages run 48725612603 success, npm test 173/173. 공개 실제 브라우저 새로고침 후 notebook-layout.css?v=shared-story-scroll-1 CSSOM 55규칙/contain paint 확인. 도감→솔라→함께 쓴 이야기(같은 공통 컴포넌트) 본문 630px/스크롤 1135px, 헤더 68px 고정, 프로필 64px·그룹 헤더 static, 실제 스크롤 505/505 도달 및 마지막 버튼 본문 내 확인. 골드275/반짝이24/기존 솔라·저장 정상, 보상 소비 없음. 탐험 제작 가구 미보유로 가구 전용 진입 및 모바일 실기기 가림 재현 검증은 잔여.
