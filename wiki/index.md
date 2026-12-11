@@ -6,6 +6,11 @@
 
 # 전체 목차
 
+
+## 2026-12-11 · 이야기 공통 디자인 및 마지막 관측 공개 반영
+
+- [공통 컴포넌트](design/components.md) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [22f2946](https://github.com/crazyjamy/dustgame/commit/22f29467b6d1a19230977ec50d52f5c69340bb7b) Pages success, 647/647. 공개 실제 솔라 기록·기존 저장 및 카드 경계 검증.
+
 ## 2026-12-11 · 마지막 관측 공통 디자인 적용 (테스트판)
 
 - [화면 기준](design/screens.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. PC·390px 실제 화면 검증, 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success 및 44px 확인. 공개판 유지.
