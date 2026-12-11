@@ -6,6 +6,10 @@
 
 # 화면별 기준
 
+## 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
+
+루미의 탐험 수첩 탐험 탭에서는 귀환 예상 보상을 조건이 포함된 아이콘 칩으로, 기록 탭에서는 실제 획득 기록을 아이콘 칩으로 표시. 귀환 결과와 동일한 [공통 보상 칩](components.md#expedition-reward-chips-20261211) 및 기존 notificationRow·카드·버튼을 사용한다. 결과·조건·수량·저장 정책 변화 없음. [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 실제 모바일 및 테스트 화면은 로그인 제한으로 미검증. 공개판 유지.
+
 <a id="bottom-tabs-ia-20261211"></a>
 
 ## 2026-12-11 · 하단 탭 2·3 정보 구조 (확정, 공개 반영)
