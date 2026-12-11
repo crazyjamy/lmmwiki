@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 모바일 이야기 카드 및 별빛 창가 공개 반영
+
+- [공통 컴포넌트](design/components.md#mobile-story-window-20261211) · [변경 기록](log.md). [edc8afb](https://github.com/crazyjamy/dustgame/commit/edc8afbbe361da35f245485dd0309fd23a2ca080) Pages success, 650/650. 공개 PC 카드 전체 너비·라운드 및 별빛 창가 달력 이동 확인; iPhone 실기기 미검증.
+
 ## 2026-12-11 · 모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)
 
 - [공통 컴포넌트](design/components.md#mobile-story-window-20261211) · [변경 기록](log.md). [ef79973](https://github.com/crazyjamy/dustgame/commit/ef79973c21bc0f63f2284474e9d94a479e4e112e) Vercel success, 650/650. 공개판 유지; 실제 모바일 검증 잔여.
