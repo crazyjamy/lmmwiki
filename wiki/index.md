@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 가구 함께 쓴 이야기 스크롤 보완 (테스트판)
+
+- [화면 기준](design/screens.md#shared-story-scroll-20261211) · [변경 기록](log.md). [88ce24a](https://github.com/crazyjamy/dustgame/commit/88ce24a4af00d2a34ad88b960e1ad39743888c61) Vercel success, npm test 173/173. 수정 실화면 검증 잔여, 공개판 유지.
+
 ## 2026-12-11 · 후속 개선 공개판 반영 완료
 
 - [공개 게임](https://crazyjamy.github.io/dustgame/) · [저장 QA](save-release.md) · [잔여 검토](open-questions.md) · [변경 이력](log.md). 사용자 공개 승인에 따라 테스트 ec15819의 변경 경로 28개와 공개 VERSION 갱신을 기존 공개 main 6a4a242에 적용. 공개 전용 파일·GA·네이티브 유지. [b9d655c](https://github.com/crazyjamy/dustgame/commit/b9d655cdf581f77c1ebbcbeed35b97defae3a070), Pages run 48723487594 success, npm test 171/171, 캐시 키 `copy-polish-1`. 실제 공개 한영 즉시 전환 및 기존 기록 유지 확인.
