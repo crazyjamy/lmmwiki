@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 공개판 반영 완료
+
+- [공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 배포·검증](save-release.md#farewell-public-release) · [변경 이력](log.md). 최종 main [6a4a242](https://github.com/crazyjamy/dustgame/commit/6a4a2425d6dea82514e47303abd2ca61df9f99f6), Pages success, npm test 167/167; 공개 브라우저 기존 기록과 원본 백업 메뉴·도감 및 안내 검증. 최초 캐시 오류 수정 후 정상. 테스트 9e0c5c1 Vercel success. 실기기·다중 탭 및 일부 언어 혼용 잔여.
+
 ## 2026-12-11 저장 안정성 및 안내 문구 보완 (테스트판)
 
 - [저장 보호·복구 절차](save-release.md#farewell-v2-recovery) · [추가 검토](open-questions.md) · [변경 이력](log.md). 테스트 [277ccf6](https://github.com/crazyjamy/dustgame/commit/277ccf6611300d9e8890abc3d7c50eee46c20f08) Vercel success, npm test 166/166. 구형 원본 별도 백업·실패 보호, 호환 복구 브랜치, 한영 안내 개선. 실제 테스트 사이트 인증 보호로 화면 검증 잔여, 공개판 미변경.
