@@ -6,6 +6,10 @@
 
 # 저장과 배포
 
+## 2026-12-11 · P0 저장/모션 QA 후속
+
+테스트 [48abda9](https://github.com/crazyjamy/dustgame/commit/48abda99b47f9045a0da1643049c21b8b0de40db). 134개 자동 테스트 통과. 이전 필드 없는 저장 복원 및 재료 부족 실패 시 보유량/소유권 불변 확인. 기존 장식 경로 저장 실패 롤백 추가. Vercel 로그인 제한으로 실제 브라우저 재접속 및 모바일 시각 검증 미완료. 공개 main 유지.
+
 ## 2026-12-11 · 생활 감정/선물/장식 테스트 릴리스
 
 승인 범위는 테스트만. [테스트 커밋 c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94). 공개 main 유지. 신규 선택 저장 필드 starGifts 및 starTrips.newOrnaments는 기존 필드를 덮어쓰지 않는다. 133개 자동 테스트 통과. 실제 모바일, 저장 재접속 플레이 및 Vercel 접근 검증과 감정 매끄러움 확인 후 별도 공개 승인.
