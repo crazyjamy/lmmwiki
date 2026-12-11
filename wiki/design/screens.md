@@ -6,6 +6,10 @@
 
 # 화면별 기준
 
+## 2026-12-11 · 탐험 보상 칩 공개 반영
+
+기존 [공통 보상 칩](components.md#expedition-reward-chips-20261211) 화면 정책을 [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6)로 공개 배포 완료. PC 탐험/기록 진입 및 기존 데이터 유지 확인. 실제 칩 표시와 모바일 실기기는 미검증.
+
 ## 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
 
 루미의 탐험 수첩 탐험 탭에서는 귀환 예상 보상을 조건이 포함된 아이콘 칩으로, 기록 탭에서는 실제 획득 기록을 아이콘 칩으로 표시. 귀환 결과와 동일한 [공통 보상 칩](components.md#expedition-reward-chips-20261211) 및 기존 notificationRow·카드·버튼을 사용한다. 결과·조건·수량·저장 정책 변화 없음. [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 실제 모바일 및 테스트 화면은 로그인 제한으로 미검증. 공개판 유지.
