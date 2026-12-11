@@ -8,7 +8,7 @@
 
 ## 2026-12-11 · 하단 탭 2·3 정보 구조 정리 (확정)
 
-- [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md). 별 도감/별자리/엽서/수집, 쉬고 있는 별/보유 설치물. 테스트 반영 대상, 공개판 유지.
+- [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md). 별 도감/별자리/엽서/수집, 쉬고 있는 별/보유 설치물. 테스트 브랜치 [5b3eb7f](https://github.com/crazyjamy/dustgame/commit/5b3eb7f71dc8c5335722b00913247ef9d5d296aa) 반영, 공개판 유지.
 
 ## 2026-12-11 · 모바일 이야기 카드 및 별빛 창가 공개 반영
 
