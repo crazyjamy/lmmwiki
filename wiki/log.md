@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 가구 보상 및 중첩 안내 개선 (테스트판)
+
+사용자 승인에 따라 태양 관측기 실제 첫 수령 기록, 합치기 정산 반짝이 합계, 달 착륙 포드 환산 전/강화 비교, 루미 조건부 예상 보상, 설정 24종 및 강화 비용 예외를 보완. 신규 정책 외 수치·비용·저장 유지. [52b7622](https://github.com/crazyjamy/dustgame/commit/52b762255c77eaf55575ccc521b109eb6fb8c1b4) Vercel success, npm test 641/641 (신규 468, 기존 173; 실패·스킵 0), 변경 31경로 캐시 키 furniture-rewards-1. Vercel 테스트 URL 브라우저 진입 시 인증 보호 로그인 표시, 실제 플레이/실기기 검증 미완료. 공개 main 6925dee 유지. [방과 가구](room-furniture.md) · [재화와 모험](currency-adventure.md).
+
 ## 2026-12-11 · 공개판 가구 보상 지급 감사
 
 [공개 6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c) 기준 일반 가구 20종·제작 3종의 1~10레벨 배치/회수 460건, 귀가 별모빌 2건, 경계 재현 2건, 요정 일괄 수령·저장 복원 중첩 1건 총 465/465 및 기존 173/173 통과. 태양 관측기 첫 수령 날짜 조건 불일치 및 합치기 보상 표현, 환산 전 골드, 조건부 귀환 보너스 및 설정 안내 누락을 검토 항목으로 기록. [방과 가구 감사](room-furniture.md) · [기록 커밋](https://github.com/crazyjamy/lmmwiki/commit/6e47ad078c1762aa4a24f88df511caa74e6b6cf7). 게임 코드·공개판·실제 사용자 저장 변경 없음. 실기기 클릭 검증은 미실시.
