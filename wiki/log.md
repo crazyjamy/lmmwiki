@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+## 2026-12-11 · 배웅한 별 다시 초대 (확정 · 테스트 적용)
+
+혜린님 2026-12-11 확정: 도감에서 배웅한 별의 상세 또는 추억의 다시 초대 행동을 선택하면 은하계 빈자리 조건에서 동일 UID·별명·성장 완료·기억으로 복귀한다. 비용·새 탄생·추가 엽서/보상 없음. 반복 배웅/초대는 동일 개체로 처리. 배웅 시점 이후 수입은 없으며 초대 시 생산 시계 재시작, 선물/부탁/반짝이 일일 제한 유지. 예전 기록에 남지 않은 과거 시계·세부 데이터는 복원할 수 없으며 보존된 이름/이야기와 UID 기반으로 이행한다. 빈 은하계도 저장 가능.
+
+[테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경. 신규 관측 엽서는 공통 한영 감사 문구 및 종별 루미 관측 문장으로 적용, 50종 개별 원고 감수 잔여. [성장](dust-growth.md#player-choice-farewell) · [화면](design/screens.md#player-choice-farewell-ui) · [QA](save-release.md#farewell-migration-qa).
+
 ## 2026-12-11 · 성장 완료와 배웅 선택 분리 (최종 기획 확정)
 
 혜린님이 개선 정책의 최종 점검 및 위키 반영을 요청. 첫 배웅과 후계 별 자동 생성 → Lv.6/성장 5편/마지막 관측 확정으로 종류 완료, 기존 개체 유지, 이후 함께/보관/배웅 선택. 기존 최종 별도 배웅 선택 가능, 같은 종 추가 탄생 제한 유지, 도감/기록/엽서 종류당 한 번, 50종 완료와 동시 보유 분리. 공개/테스트 게임 미변경. 실제 기존 코드의 newUid 필수, 일반 0마리 restore 거부와 50종 완료 후 탄생 차단, 현재 보유 기반 초기 미션 조건 확인. 전 종 완료 후 빈 은하계 재활동 경로는 P0 미확정(명시적인 동일 개체 재초대 추천; 영구 배웅 대안 별도 검토)으로 기록. 기존 문서의 과거 배포 정책은 역사 기록으로 보존·새 기준 연결. [핵심](dust-growth.md#player-choice-farewell) · [자리](room-furniture.md#galaxy-capacity) · [화면](design/screens.md#player-choice-farewell-ui) · [경제](currency-adventure.md#farewell-economy) · [나리](nari-missions.md#farewell-missions) · [저장 QA](save-release.md#farewell-migration-qa) · [잔여](open-questions.md#farewell-open-review). 문서만 변경, 게임 테스트 미실행.
