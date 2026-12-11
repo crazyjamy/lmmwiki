@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 가구 보상 개선 공개판 반영
+
+사용자 공개 승인에 따라 52b7622 변경 31개+공개 VERSION 1개를 기존 main 6925dee에 적용. 변경 전 31경로 main/preview 부모 blob 동일, 후보 [c2a6089](https://github.com/crazyjamy/dustgame/commit/c2a60899d8141b077b32fa1262c18d899346e8a9) 32개 blob 전부 원격 일치, main 바로 다음 1커밋. npm test 641/641(468 신규, 기존 173; 실패/스킵 0), Pages run 48741769215 success. 공개 브라우저 새로고침 후 furniture-rewards-1 로딩, 기존 골드275/반짝이24·솔라 빛방울·행성 고리·미수령 보상 유지. 설정→설치물 효과와 중첩 규칙 23표 행+별모빌 설명, 첫 수령·환산·중첩, 성장과 골드 안내 3,700/1,800·별모빌 강화 제외 확인. 실제 지급/합치기/강화/탐험 클릭 및 실기기 검증 잔여; 기존 저장 소비 없음. [가구 정책](room-furniture.md) · [재화 정책](currency-adventure.md).
+
 ## 2026-12-11 · 가구 보상 및 중첩 안내 개선 (테스트판)
 
 사용자 승인에 따라 태양 관측기 실제 첫 수령 기록, 합치기 정산 반짝이 합계, 달 착륙 포드 환산 전/강화 비교, 루미 조건부 예상 보상, 설정 24종 및 강화 비용 예외를 보완. 신규 정책 외 수치·비용·저장 유지. [52b7622](https://github.com/crazyjamy/dustgame/commit/52b762255c77eaf55575ccc521b109eb6fb8c1b4) Vercel success, npm test 641/641 (신규 468, 기존 173; 실패·스킵 0), 변경 31경로 캐시 키 furniture-rewards-1. Vercel 테스트 URL 브라우저 진입 시 인증 보호 로그인 표시, 실제 플레이/실기기 검증 미완료. 공개 main 6925dee 유지. [방과 가구](room-furniture.md) · [재화와 모험](currency-adventure.md).
