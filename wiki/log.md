@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 공개 후 언어 혼용 개선 및 다중 탭 회귀 (테스트판)
+
+설정 백업 안내·원본 내보내기 라벨·실패/복구 안내·처음 안내 및 성장과 골드 전체 문장을 중앙 번역 사전으로 처리. 즉시 KO→EN→KO 및 영어 상태에서 새로 생성한 노드 전환 모의 DOM 검사, 기존 다중 탭 충돌 판단 함수 추출 후 실제 상태 기반 배웅/초대 및 4개 보호 기록 충돌 검사. 첫 실행 170/171(기존 welcome 라벨 구현 방식에 묶인 정적 검사 실패), 검사 기준을 안정 원문/완전 번역으로 갱신 후 최종 npm test 171/171(실패·건너뜀 0). 캐시 관련 모듈 참조 일관 갱신 `copy-polish-1`. 테스트 [ec15819](https://github.com/crazyjamy/dustgame/commit/ec158197f65cd6a24f8819e050030fcd99df830e) Vercel success, 공개 main 6a4a242 미변경. 인증 보호로 실제 화면/실기기·다중 탭 미확인. 정책·재화·보상 및 디자인 변경 없음.
+
 ## 2026-12-11 · 배웅 선택·재초대/공통 카드/저장 보호 공개 반영
 
 사용자 공개 승인. 공개/테스트 공통 104개 경로 SHA 대조(82 일치/22 차이), public 전용 DEPLOY·desktop-layout·fixture·GA 유지, 테스트 모션 데모/네이티브 변경 제외. 첫 main 3df7ab939030679934cfbab0a46216d4a3da766c Pages success, 166/166. 실공개 새로고침에서 캐시 모듈 export 오류 발생 → 관련 모듈 29개 동일 캐시 버전, 캐시 검사 추가, 최종 main [6a4a242](https://github.com/crazyjamy/dustgame/commit/6a4a2425d6dea82514e47303abd2ca61df9f99f6) Pages run 48711976474 success · npm test 167/167. 실제 공개 주소 재접속 정상, 기존 골드275/반짝이24/솔라 빛방울/설치물·미수령 보상 보존, 설정의 업데이트 전 원본 내보내기 노출, 도감50 카드 및 솔라 상세 그룹, 한영 성장 완료 안내 확인. 영어 즉시 전환 시 일부 한영 혼용 잔여. 한국어 및 은하계 복귀. 실제 저장 변경 없음. 테스트 [9e0c5c1](https://github.com/crazyjamy/dustgame/commit/9e0c5c14f19c5eccb382f89f57623052a606989d) Vercel success/167통과. [상세](save-release.md#farewell-public-release). 실제 공개 성숙 개체 배웅/재초대·실기기·다중 탭 미검증.
