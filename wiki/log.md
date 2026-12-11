@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 배웅 선택·재초대/공통 카드/저장 보호 공개 반영
+
+사용자 공개 승인. 공개/테스트 공통 104개 경로 SHA 대조(82 일치/22 차이), public 전용 DEPLOY·desktop-layout·fixture·GA 유지, 테스트 모션 데모/네이티브 변경 제외. 첫 main 3df7ab939030679934cfbab0a46216d4a3da766c Pages success, 166/166. 실공개 새로고침에서 캐시 모듈 export 오류 발생 → 관련 모듈 29개 동일 캐시 버전, 캐시 검사 추가, 최종 main [6a4a242](https://github.com/crazyjamy/dustgame/commit/6a4a2425d6dea82514e47303abd2ca61df9f99f6) Pages run 48711976474 success · npm test 167/167. 실제 공개 주소 재접속 정상, 기존 골드275/반짝이24/솔라 빛방울/설치물·미수령 보상 보존, 설정의 업데이트 전 원본 내보내기 노출, 도감50 카드 및 솔라 상세 그룹, 한영 성장 완료 안내 확인. 영어 즉시 전환 시 일부 한영 혼용 잔여. 한국어 및 은하계 복귀. 실제 저장 변경 없음. 테스트 [9e0c5c1](https://github.com/crazyjamy/dustgame/commit/9e0c5c14f19c5eccb382f89f57623052a606989d) Vercel success/167통과. [상세](save-release.md#farewell-public-release). 실제 공개 성숙 개체 배웅/재초대·실기기·다중 탭 미검증.
+
 ## 2026-12-11 · 공개 전 저장 보호 및 안내 문구 보완
 
 사용자 최종 의견 진행. 테스트 [277ccf6](https://github.com/crazyjamy/dustgame/commit/277ccf6611300d9e8890abc3d7c50eee46c20f08) · Vercel success · npm test 166/166(실패/건너뜀 0). 구형 정상 기록 최초 이행 시 원본 별도 보관, quota 실패 시 자동 저장 중단 및 한영 안내/원본 다운로드, 기존 import 백업 보존. 신규 기록 v2 생성. 성장/골드 안내 및 DEV companions 장면명 한영 수정. [복구 브랜치 recovery/farewell-v2](https://github.com/crazyjamy/dustgame/tree/recovery/farewell-v2) 직전 안정 테스트 52700ec550cb450400ada3dbb6067eb26b1db8d0; 해당 엔진·save-files 비교 실행에서 신형 관측·0마리 내보내기·재초대·재저장 정상. 실제 테스트 사이트는 클라우드에서 Vercel 로그인 보호로 진입 못함; 브라우저/실기기·실제 다중 탭/동일 공개 주소 복구 리허설 및 공개 전용 변경 대조 잔여. [상세 정책](save-release.md#farewell-v2-recovery). 공개 main 1b7edad 미변경.
