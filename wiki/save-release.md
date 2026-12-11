@@ -6,6 +6,10 @@
 
 # 저장과 배포
 
+## 2026-12-11 · 후속 언어 보완 및 다중 탭 회귀 (테스트)
+
+설정/성장·골드/백업 실패의 혼용 문구를 공용 번역 사전의 완전한 문장으로 바꾸고 원문을 보존하여 재진입 없이 양방향 언어 전환. 기존 다중 탭 충돌 검사를 save-files의 `hasConcurrentProgress`로 모아 재사용 및 테스트 가능하도록 변경; 다른 탭의 별 배웅·초대, 선물·모험·하늘 기록이 변경된 경우 기존처럼 새로고침, 충돌 조건 자체는 동일. 실제 다중 탭/실기기 동작 검증 아님. 관련 모듈 참조 캐시 키 `copy-polish-1` 일관 갱신. 테스트 [ec15819](https://github.com/crazyjamy/dustgame/commit/ec158197f65cd6a24f8819e050030fcd99df830e) Vercel success, npm test 171/171. 브라우저 접속은 Vercel 인증 필요로 미완료. 공개 main 6a4a242 유지.
+
 <a id="farewell-public-release"></a>
 
 ## 2026-12-11 · 공개 배포 및 실화면 검증 (완료)
