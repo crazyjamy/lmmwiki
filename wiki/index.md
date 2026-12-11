@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
+
+- [공통 보상 칩](design/components.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 652/652. 테스트 인증 제한으로 실화면 미검증, 공개판 유지.
+
 ## 2026-12-11 · 하단 탭 2·3 정보 구조 공개 반영
 
 - [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [c8d54e3](https://github.com/crazyjamy/dustgame/commit/c8d54e35c94c351ddee2ce9f0baa53b72f5b0463), Pages success, 650/650. 공개 PC 도감·별자리·수집·보관함 확인; 모바일 실기기 미검증.
