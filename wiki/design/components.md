@@ -6,6 +6,16 @@
 
 # 컴포넌트와 패턴
 
+<a id="card-surface-roles"></a>
+
+## 2026-12-11 · 공통 카드 역할 구조 정리 (테스트판)
+
+새 카드 소유 요소에는 `data-card-surface` 역할을 명시한다. `card` 독립 raised, `group` 그룹 바깥 한 장, `muted` panel 미발견, `surface` 맥락 배경 유지(작성자 관측 노트), `row` 그룹 내부 무테두리. 공통 외곽 5% 1px inset 색상 토큰은 color-tokens.css `--color-card-edge`, 역할 스타일은 card-surfaces.css. 라운드 16px, 기존 패딩/레이아웃/행동 훅 유지. 기존 .needs-review/.progress-complete/.is-new/aria 선택 상태와 원화·엽서 아트는 예외 보존. recordGroup 네 번째 인자 group은 카드 소유 그룹에만 사용. 신규 화면에 화면별 선택자를 추가하지 않고 역할을 지정. 이전 선택자는 안전한 점진 이행을 위한 호환 어댑터로 남겨 두며, 전수 매핑/레거시 제거는 별도 후속 단계. 별 상세 star-link/favorite/news 및 나리 별 단서/은하계 진행도 누락 해결, 기존 역할·레이아웃 상태 유지.
+
+[테스트 커밋 c6b7e03](https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291) · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경.
+
+테스트 웹 실제 PC에서 도감 50종(2종 발견/48종 미발견), 별 상세의 이야기·성장 독립 카드, 좋아하는 설치물 그룹과 내부 행, 보관함 그룹/행·보유 설치물 3개, 상점 설치물 17개 및 재화·확장·모아, 생활 수첩, 나리 오늘/별 단서/은하계 성장, 루미 탐험/별자리 및 노트의 계산 스타일 확인. 외곽 1px inset rgba(163,175,188,.05), 독립/그룹 radius 16px, 내부 row edge none·투명. 390×844 CSS viewport에서 별 상세/나리 진행도 및 별 단서 확인(대표 카드 폭 358px, 확인한 별 상세·진행도 가로 넘침 없음), 원래 viewport 복원. 실제 iOS/Android 실기기, 영문/360·430px, 모든 하위 상태 및 나머지 레거시 화면은 미검증. 일반 저장 골드155·반짝이8 유지; 게임 규칙/저장 파일 변경 없음.
+
 2026-12-10 · [기록 탭 4개 상태](screens.md#record-tab-states): 없는 보상/이야기 그룹은 제목과 여백까지 제거, 일지와 더 보기 버튼은 공통 기록 행/버튼 사용. [감정 검증 화면](screens.md#gift-motion-preview)은 기존 별 초상·44px 조작 기준을 재사용한다. 표정 재생은 별 상세의 리스트/카드 레이아웃을 이동시키지 않도록 고정 무대에 한정; 실제 선물/장식 선택 컴포넌트는 [검토안](screens.md#gift-ornament-ui-review)이며 별도 승인 전 신규 공개 컴포넌트 아님.
 
 검토 중 · [선물 및 장식 선택 팝업의 상태/모바일 화면 가이드](screens.md#gift-ornament-ui-review). 기존 공통 팝업과 버튼 재사용, 인라인 부족 안내, 선택/보유/장착 상태 구분. 신규 컴포넌트 확정 아님.
