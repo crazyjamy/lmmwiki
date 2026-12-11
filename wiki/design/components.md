@@ -6,6 +6,21 @@
 
 # 컴포넌트와 패턴
 
+<a id="expedition-reward-chips-20261211"></a>
+
+## 2026-12-11 · 공통 보상 칩 (Reward Chip / Reward Group)
+
+혜린님 모바일 캡처 1·2번 루미의 탐험 수첩 기록/탐험 탭과 3번 귀환 결과를 동일 시각 언어로 통일한다.
+
+| 항목 | 확정 기준 |
+|---|---|
+| 구성 | 기존 `rewardAmount(symbol,label,amount,kind)` 재사용. 왼쪽 아이콘 16px, 이름 +수량, 가로 4px 간격, 패딩 2px 8px, `--radius-pill`, `--text-label`, 600, 숫자 고정폭. |
+| 색 | 기존 `--color-reward-surface` / `--color-reward` 사용. 반짝이 아이콘만 `--color-currency-sparkle`. 별도 화면 전용 색상·SVG 추가 금지. |
+| 아이콘 | 골드·반짝이는 `uiIcon`, 탐험 재료는 도안과 동일한 materialArt, 정수·그룹·희귀도는 기존 `icon(id)`. 랜덤 미확정 정수는 공용 recipe 아이콘, 알 수 없는 과거 재료는 bag 아이콘+원래 이름. 아이콘만 표시하지 않으며 스크린리더에는 레이블/수량을 읽히게 한다. |
+| 그룹 | `rewardGroup(chips,label)`와 기존 `trip-return-rewards` 스타일 공유. 좌측 정렬, 6px gap, 모바일 줄바꿈, 빈 그룹 미표시. 정보 칩이며 버튼/호버/클릭 효과를 추가하지 않는다. |
+| 상태 | 탐험 전·수령 전은 귀환 보상 안내: '오늘 첫 귀환 시', '새 엽서일 때' 조건 유지. 기록/귀환 결과는 실제 획득분만 표시. 예상치를 확정 보상으로 표시하지 않는다. |
+| 적용 | 루미 탐험 준비/진행 종료 대기·기록의 notificationRow·귀환 결과. 기존 카드, 탭, 액션 및 보상 계산/저장 그대로 유지. |
+
 <a id="mobile-story-window-20261211"></a>
 
 ## 2026-12-11 · 모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)
