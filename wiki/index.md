@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [반짝이와 골드 사용 구분](currency-adventure.md#currency-roles) · 공개판의 행동별 결제 기준
+
 ## 2026-12-11 · 골드 소비처 개선 공개 반영
 
 [재화 정책](currency-adventure.md) · [확장·장식 가격](room-furniture.md) · [배포 및 검증](log.md).
