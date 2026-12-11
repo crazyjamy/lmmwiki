@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+## 2026-12-11 종합 플레이 QA
+- [성장·선물·탐험·이야기 연계](dust-growth.md), [개체별 감정 순환](design/motion.md), [저장·회귀 검증](save-release.md), [변경 기록](log.md). 테스트 브랜치 1d82e8c; 공개판 미변경.
+
 **2026-12-11 이야기와 감정 연결** · [성장/후일담/배웅 표현](dust-growth.md#story-emotions-2026) · [QA 기록](log.md#dec11-story-emotions). 테스트 전용.
 
 **2026-12-11 P1 QA** · [선물 경제·개성·좁은 화면 점검](log.md#dec11-p1-qa). 테스트 비공개 유지, 138개 자동 테스트 통과.
