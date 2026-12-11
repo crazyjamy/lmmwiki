@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+**2026-12-11 P1 QA** · [선물 경제·개성·좁은 화면 점검](log.md#dec11-p1-qa). 테스트 비공개 유지, 138개 자동 테스트 통과.
+
 **2026-12-11 P0 코드 QA** · [생활 모션/저장 보완](log.md#dec11-p0-qa). 134개 자동 테스트 통과, 실기기 접근 인증 확인 필요. 공개 미반영.
 
 **2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth.md#live-emotion-policy) · [모션 충돌 정책](design/motion.md#live-motion-policy) · [선물 및 재료](currency-adventure.md#gift-live-test) · [장식 23종](room-furniture.md#variant-live-test) · [검증 및 배포](log.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
