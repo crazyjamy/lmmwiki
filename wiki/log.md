@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 공개 전 저장 보호 및 안내 문구 보완
+
+사용자 최종 의견 진행. 테스트 [277ccf6](https://github.com/crazyjamy/dustgame/commit/277ccf6611300d9e8890abc3d7c50eee46c20f08) · Vercel success · npm test 166/166(실패/건너뜀 0). 구형 정상 기록 최초 이행 시 원본 별도 보관, quota 실패 시 자동 저장 중단 및 한영 안내/원본 다운로드, 기존 import 백업 보존. 신규 기록 v2 생성. 성장/골드 안내 및 DEV companions 장면명 한영 수정. [복구 브랜치 recovery/farewell-v2](https://github.com/crazyjamy/dustgame/tree/recovery/farewell-v2) 직전 안정 테스트 52700ec550cb450400ada3dbb6067eb26b1db8d0; 해당 엔진·save-files 비교 실행에서 신형 관측·0마리 내보내기·재초대·재저장 정상. 실제 테스트 사이트는 클라우드에서 Vercel 로그인 보호로 진입 못함; 브라우저/실기기·실제 다중 탭/동일 공개 주소 복구 리허설 및 공개 전용 변경 대조 잔여. [상세 정책](save-release.md#farewell-v2-recovery). 공개 main 1b7edad 미변경.
+
 ## 2026-12-11 · 공개 전 최종 점검 (공개 보류 권고)
 
 테스트 52700ec, 공개 1b7edad 기준. npm test 163/163(실패·건너뜀 0). 실제 공개 커밋의 엔진/생명주기/저장 모듈과 의존 파일을 SHA 검증 후 비교 실행하여 구형 일반·후계 데이터의 신형 이행, 신형 마지막 배웅→빈 저장→내보내기/가져오기→동일 UID 재초대→재저장을 확인. 기존 공개 엔진은 신형 관측 완료 및 재초대 기록을 invalid final observation record, 0마리 기록을 invalid dusts로 거부. P0 롤백 호환 복구 빌드 및 백업/장애 안내 준비 필요. P1 안내 문구 및 콘텐츠 검토 잔여. 공개/테스트 코드와 배포 미변경. 이전 동일 테스트 커밋의 실제 브라우저 QA는 기존 결과 참조(이번에 재실행하지 않음). [저장 검증](save-release.md#final-release-gate-20261211) · [잔여 사항](open-questions.md).
