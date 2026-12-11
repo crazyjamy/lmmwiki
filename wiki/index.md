@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+## 2026-12-11 카드 내부 콘텐츠 구조 3단계 (테스트판)
+- [공통 카드 콘텐츠 역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 80bd5e4](https://github.com/crazyjamy/dustgame/commit/80bd5e44228548bc76715dcd55ef0f40dd355b7d) · Vercel success · npm test 160/160. 390px 및 PC 대표 화면 확인, 공개 main 미변경.
+
 ## 2026-12-11 공통 카드 역할 전환 2단계 (테스트판)
 - [공통 카드 5역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 117c9e8](https://github.com/crazyjamy/dustgame/commit/117c9e8fa1d3873a90464a58742fdd7404e923ba) · Vercel success · npm test 159/159. PC/390px 대표 화면 검증, 공개 main 미변경. 기존 ChatGPT Site가 아닌 Vercel 테스트 주소 기준.
 
