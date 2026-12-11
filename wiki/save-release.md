@@ -6,6 +6,15 @@
 
 # 저장과 배포
 
+<a id="farewell-public-release"></a>
+
+## 2026-12-11 · 공개 배포 및 실화면 검증 (완료)
+
+- 사용자 명시 승인(현재 개발 초기·사용자 적음)에 따라 공개 main 반영. 기존 공개 1b7edad와 테스트 277ccf6의 공통 변경 경로 104개 SHA 대조: 82개 일치, 22개 차이. 공개 전용 DEPLOY 안내/desktop-layout.css/테스트 fixture 및 main의 fixture 참조 테스트 보존, public index GA 유지, 테스트용 모션 데모와 네이티브 iOS 변경 제외. 실제 main 기준 27개 변경 파일, 첫 공개 커밋 `3df7ab939030679934cfbab0a46216d4a3da766c`, Pages run 48711707800 success, npm test 166/166. 실제 이전 공개 엔진의 후계 별 데이터 → 새 엔진·원본 백업 → 양쪽 개체 배웅·0마리 JSON 왕복·동일 UID 초대까지 통과.
+- 첫 배포 직후 동일 공개 브라우저 새로고침에서 캐시된 star-lifecycle (star-gifts-1) 모듈에 departedOf export가 없어 초기화 실패. 저장 코드 실행 전 오류로 관찰; 새 모듈과 이전 캐시 혼용이 원인. 강제 구형 다운그레이드 대신 즉시 수정: 관련 29개 module dependency closure 참조의 캐시 키를 public-farewell-2로 통일, star-detail CSS 버전 갱신 및 정적 캐시 일관성 회귀 추가.
+- 최종 [main `6a4a242`](https://github.com/crazyjamy/dustgame/commit/6a4a2425d6dea82514e47303abd2ca61df9f99f6) · Pages run 48711976474 success · [공개 게임](https://crazyjamy.github.io/dustgame/) · build 1.13.81-277ccf6-public.2. npm test 167/167(실패·건너뜀 0). 실제 공개 브라우저 이전 주소 그대로 새로고침: 신규 dust.mjs?v=public-farewell-2, 골드 275·반짝이 24·솔라 빛방울·행성 고리·미수령 골드 180·반짝이 드랍 2개 보존; 자동 저장 정상. 설정에 업데이트 전 원본 내보내기 동작 노출(다운로드 자체는 미실행). 도감 50 카드 card/muted, 솔라 상세 card/group/row 및 성장 1/5, 한국어 성장 안내 수정 확인, PC 1363×936에서 팝업 640×700·문서 가로 넘침 없음. English 전환 후 설정 재진입에서 원본 내보내기 안내/버튼 정상, 성장 완료 안내 영문 정상. 즉시 언어 전환과 기존 성장 설명 일부 한영 혼용 잔여. 한국어·은하계 화면 복귀 및 기록 동일 확인. 실제 사용자 저장에 초기화/배웅/소비/수령 없음.
+- 동일 캐시 수정 테스트판에도 동기화 [`9e0c5c1`](https://github.com/crazyjamy/dustgame/commit/9e0c5c14f19c5eccb382f89f57623052a606989d) Vercel success, npm test 167/167. 테스트 모션 fixture 및 공개 전용 파일은 각 브랜치 별도 유지. 실제 공개 성숙 개체 배웅/재초대, 실기기/다중 탭 및 복구 리허설은 미검증(자동 회귀/이전 DEV 결과 별도). 복구 배포 시에도 새 릴리스 캐시 키 적용 필수, 구형 공개판으로 되돌리지 않음.
+
 <a id="farewell-v2-recovery"></a>
 
 ## 2026-12-11 · 저장 보호 및 호환 복구 (테스트 적용)
