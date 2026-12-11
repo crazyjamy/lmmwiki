@@ -10,6 +10,8 @@
 
 ## 2026-12-11 · 공통 보상 칩 (Reward Chip / Reward Group)
 
+**공개 반영**: [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6) Pages success, 652/652. 공개 PC의 새 버전 및 탐험/기록 진입 확인; 실제 보상 칩 출력은 해당 저장에 상세 영수증과 보너스가 없어 미검증.
+
 혜린님 모바일 캡처 1·2번 루미의 탐험 수첩 기록/탐험 탭과 3번 귀환 결과를 동일 시각 언어로 통일한다.
 
 | 항목 | 확정 기준 |
