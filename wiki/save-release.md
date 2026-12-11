@@ -6,6 +6,15 @@
 
 # 저장과 배포
 
+<a id="farewell-migration-qa"></a>
+
+## 2026-12-11 · 성장 완료/배웅 분리 저장 및 QA 기준 (확정 · 미구현)
+
+- 코드 점검: `web/star-lifecycle.mjs`의 `initFinalObservations`는 살아 있는 newUid가 필수, `farewellStatus`는 finalStar 잠금, `replaceFirstStar`는 자동 교체. `web/dust-engine.mjs` restore는 일반 0마리 저장을 거부(DEV allowEmpty만 허용), checkMix는 전체 완료 이후 출생 불가. `web/dust.mjs`의 탭 동시 입력 차단용 저장 identity도 newUid 전제. 완료/개체 소유 데이터를 분리하는 이행 설계 없이 기존 값만 삭제하면 저장 검증 실패 가능.
+- 구버전 기록의 oldUid/newUid·기존 배웅/후계 이력과 새 관측/개별 배웅 레코드를 버전 구분하여 이행. 살아 있는 UID는 그대로, 과거 UID는 재사용하지 않고 현재 없는 개체의 기록을 허용하도록 검증. 종류 완료는 현재 살아 있는 개체 필요 없음. 일반 저장 및 내보내기/불러오기 0마리 허용 조건·검증과 되돌리기/손상 파일 보호 설계. 기존 세이브와 신형 세이브 각각 마이그레이션 반복 시에도 멱등, 기록·재화 보존.
+- 회귀 시나리오: 최초 관측 전 취소, 완료 후 함께/보관/배웅, 보관 만석, 기존 후계 별 및 작은 동종 별, 개별 배웅/중복 클릭/다중 탭/저장 실패 롤백, 탐험 귀환 미수령, 드랍·골드·일일 선물/부탁, 50종 완료·추가 탄생 제한, 빈 은하계(0마리/모두 보관/탐험), 0마리 재접속·백업/불러오기, 나리·도감·테마·설치물 해금 유지, 신규 종 추가·DEV 종료 후 일반 저장 유지. 한영 모바일 실제 경로 및 PC도 검증.
+- 기존 공개판과 테스트판은 미변경. [새 정책](dust-growth.md#player-choice-farewell)의 P0 빈 은하계 복귀 결정 및 위 테스트 통과 전 공개 금지.
+
 ## 2026-12-11 · 최종 QA 수정분 공개 배포
 
 - 혜린님 명시 승인으로 [공개 커밋 1b7edad](https://github.com/crazyjamy/dustgame/commit/1b7edad182f7f91baade5034fcd9c17fc31683c3) 적용. 이전 공개 779a61b 및 테스트 27633f0 비교, 스타일 보완 이후 변경 6개 파일만 반영(게임 3개, 테스트 3개). 공개 기존 파일·배포 설정·테스트 접근 보호 유지. Pages [workflow](https://github.com/crazyjamy/dustgame/actions/runs/48702860415) success.
