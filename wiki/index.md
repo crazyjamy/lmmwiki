@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+## 2026-12-11 모바일 입력 충돌 QA
+- [모션 가이드](design/motion.md), [릴리스 검증](save-release.md), [변경 기록](log.md). 테스트 d5cca0b, 146개 통과. 실제 모바일 인증 접근 미검증.
+
 ## 2026-12-11 종합 플레이 QA
 - [성장·선물·탐험·이야기 연계](dust-growth.md), [개체별 감정 순환](design/motion.md), [저장·회귀 검증](save-release.md), [변경 기록](log.md). 테스트 브랜치 1d82e8c; 공개판 미변경.
 
