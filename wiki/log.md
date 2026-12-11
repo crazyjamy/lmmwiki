@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+## 2026-12-11 · 이야기 타임라인 공통 카드 연결 (테스트판)
+
+독립 성장 이야기 타임라인은 `storyStep(available, options, extra)`를 통해 행 자체에 열린 편 `data-card-surface="card"`, 잠긴 편 `data-card-surface="muted"`를 자동 연결한다. 공통 1px inset 5% 외곽선 및 radius 16px, 잠긴 편 panel 면, 열린 편 raised 면, 미열람 보상 면과 기존 hover 상태를 유지한다. 진행점·연결선은 바깥 li에 남겨 카드 테두리와 겹치지 않는다. 별 성장/함께 쓴 이야기·후일담·가구·은하계 기억·별자리·탐험의 독립 이야기 단계에 동일 적용. 일반 `recordGroup` 내부 행 및 은하계 성장 지도 복합 아코디언은 기존 그룹 구조 유지(겹테두리 금지). 해금·읽음·저장·보상 변경 없음.
+
+테스트판 [4b5b2d4](https://github.com/crazyjamy/dustgame/commit/4b5b2d4c5fc3ba4bd1301a914eab1b45382666b2), Vercel success. `npm test` 643/643 통과(신규 2개, 실패/건너뜀 0). 열린/잠긴/미열람 역할 및 행동·그룹/복합 아코디언 예외 자동 검사. 32개 변경 파일(캐시 키 동기화 포함) 원격 후보 비교 일치. 로컬 Chromium 실행 파일 부재 및 Vercel 로그인 보호로 실제 모바일/PC 플레이 경로·시각 검증 미완료. 공개 main c2a6089 유지.
+
 ## 2026-12-11 · 가구 보상 개선 공개판 반영
 
 사용자 공개 승인에 따라 52b7622 변경 31개+공개 VERSION 1개를 기존 main 6925dee에 적용. 변경 전 31경로 main/preview 부모 blob 동일, 후보 [c2a6089](https://github.com/crazyjamy/dustgame/commit/c2a60899d8141b077b32fa1262c18d899346e8a9) 32개 blob 전부 원격 일치, main 바로 다음 1커밋. npm test 641/641(468 신규, 기존 173; 실패/스킵 0), Pages run 48741769215 success. 공개 브라우저 새로고침 후 furniture-rewards-1 로딩, 기존 골드275/반짝이24·솔라 빛방울·행성 고리·미수령 보상 유지. 설정→설치물 효과와 중첩 규칙 23표 행+별모빌 설명, 첫 수령·환산·중첩, 성장과 골드 안내 3,700/1,800·별모빌 강화 제외 확인. 실제 지급/합치기/강화/탐험 클릭 및 실기기 검증 잔여; 기존 저장 소비 없음. [가구 정책](room-furniture.md) · [재화 정책](currency-adventure.md).
