@@ -6,6 +6,12 @@
 
 # 컴포넌트와 패턴
 
+## 2026-12-11 · 이야기 타임라인 공통 카드 연결 (테스트판)
+
+독립 성장 이야기 타임라인은 `storyStep(available, options, extra)`를 통해 행 자체에 열린 편 `data-card-surface="card"`, 잠긴 편 `data-card-surface="muted"`를 자동 연결한다. 공통 1px inset 5% 외곽선 및 radius 16px, 잠긴 편 panel 면, 열린 편 raised 면, 미열람 보상 면과 기존 hover 상태를 유지한다. 진행점·연결선은 바깥 li에 남겨 카드 테두리와 겹치지 않는다. 별 성장/함께 쓴 이야기·후일담·가구·은하계 기억·별자리·탐험의 독립 이야기 단계에 동일 적용. 일반 `recordGroup` 내부 행 및 은하계 성장 지도 복합 아코디언은 기존 그룹 구조 유지(겹테두리 금지). 해금·읽음·저장·보상 변경 없음.
+
+테스트판 [4b5b2d4](https://github.com/crazyjamy/dustgame/commit/4b5b2d4c5fc3ba4bd1301a914eab1b45382666b2), Vercel success. `npm test` 643/643 통과(신규 2개, 실패/건너뜀 0). 열린/잠긴/미열람 역할 및 행동·그룹/복합 아코디언 예외 자동 검사. 32개 변경 파일(캐시 키 동기화 포함) 원격 후보 비교 일치. 로컬 Chromium 실행 파일 부재 및 Vercel 로그인 보호로 실제 모바일/PC 플레이 경로·시각 검증 미완료. 공개 main c2a6089 유지.
+
 <a id="card-surface-roles"></a>
 
 ## 2026-12-11 · 공통 컴포넌트 QA 4단계 (테스트판)
