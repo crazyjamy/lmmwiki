@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-11 · 별 상세 이야기 공통 호버 (테스트판)
+
+혜린님 제보: 공통 카드 역할이지만 별 상세 이야기와 회차/그룹 행의 hover가 다름. 원인: 기존 chapter-list-row 카드만 hover 토큰에 연결되고 profile star-link 및 그룹 행은 별도/투명 스타일 우선순위를 사용함. 공통 card-surfaces.css에서 독립 진입/회차 및 활성 그룹 행에 동일 `--color-surface-hover` 연결, 그룹 외곽·잠김·읽음·포커스 및 터치/저장/보상 유지. 캐시 키 story-hover-1, 회귀 검사 추가. `npm test` 648/648(실패·건너뜀 0), 원격/로컬 tree 일치, [2c351f2](https://github.com/crazyjamy/dustgame/commit/2c351f22e8bac796c063dae86a28c5b5b65fa154) Vercel success. 실제 테스트 URL 접속 시 Vercel 로그인 화면으로 이동해 마우스 호버 실화면·실기기 미검증. 공개 main 22f2946 변경 없음.
+
 
 
 ## 2026-12-11 · 이야기 공통 디자인 및 마지막 관측 공개 반영
