@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+## 2026-12-11 · 별 상세 이야기 공통 호버 공개 반영
+
+- [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [08b6d55](https://github.com/crazyjamy/dustgame/commit/08b6d55f216871104de49969db058c46f3e31395) Pages success, npm test 648/648. 공개 실제 진입·회차·그룹 행의 동일 Hover 색 확인.
+
 ## 2026-12-11 · 별 상세 이야기 공통 호버 (테스트판)
 
 - [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md). [2c351f2](https://github.com/crazyjamy/dustgame/commit/2c351f22e8bac796c063dae86a28c5b5b65fa154) Vercel success, npm test 648/648. 실제 포인터 검증 잔여, 공개판 유지.
