@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+## 2026-12-11 공통 컴포넌트 QA 4단계 (테스트판)
+- [컴포넌트 QA 및 보완](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 52700ec](https://github.com/crazyjamy/dustgame/commit/52700ec550cb450400ada3dbb6067eb26b1db8d0) · Vercel success · npm test 163/163. 360/390/430px·PC, 한영 및 DEV 배웅/재초대 확인. 공개 main 미변경; 실기기·미검증 분기·공개 전 저장 호환 검토 잔여.
+
 ## 2026-12-11 카드 내부 콘텐츠 구조 3단계 (테스트판)
 - [공통 카드 콘텐츠 역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 80bd5e4](https://github.com/crazyjamy/dustgame/commit/80bd5e44228548bc76715dcd55ef0f40dd355b7d) · Vercel success · npm test 160/160. 390px 및 PC 대표 화면 확인, 공개 main 미변경.
 
