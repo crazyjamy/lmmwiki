@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [별빛 공방·성장 지도 디자인](design/screens.md#studio42ui) · [테스트 결과](log.md#studio42ui)
+
 - [성장 지도와 별빛 공방](room-furniture.md#studio41) · [공방 구매 규칙](currency-adventure.md#studio41) · [검증](log.md#studio41) · 4-1·4-2 테스트판
 
 - [경제 1~3.5단계 공개 배포](log.md#public35) · [공개 게임](https://crazyjamy.github.io/dustgame/)

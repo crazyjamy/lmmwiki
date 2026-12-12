@@ -6,6 +6,15 @@
 
 # 변경 기록
 
+<a id="studio42ui"></a>
+
+## 2026-12-12 · 공방과 성장 지도 디자인 점검
+
+혜린님의 디자인 점검·업데이트 요청으로 [화면 기준](design/screens.md#studio42ui)을 수정했다. [테스트 5cc0e1deebe942de917e8f99c879a71ecdf521f2](https://github.com/crazyjamy/dustgame/commit/5cc0e1deebe942de917e8f99c879a71ecdf521f2) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/6fREFzdr7pjK21bknCLiDFa2JG5V) · 원격 36개 파일 일치. 공개판은 유지했다.
+
+- npm test 693 통과, 실패 0, 건너뜀 0. 한영 선택·장착 상태 구분, 구매 확인 단계, 지도 항목 분리 검사. 별도 HTML에서 여명의 은하수 구매 후 20만 → 10만 골드, 영어 전환과 지도 소장 수 1 및 공방 복귀를 모의 실행으로 확인했다. 행성 SVG를 렌더링해 확인했다.
+- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 화면까지 확인했다. 상점 → 공방 → 미리보기 → 구매 → 재접속, 성장 지도 진입 및 모바일·PC 한영 실화면은 미확인이다.
+
 <a id="studio41"></a>
 
 ## 2026-12-12 · 4-1 성장 지도 및 4-2 별빛 공방 테스트
