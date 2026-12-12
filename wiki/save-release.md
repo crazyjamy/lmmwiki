@@ -6,6 +6,13 @@
 
 # 저장과 배포
 
+<a id="sync52"></a>
+
+## 2026-12-12 · 다른 탭의 저장 보호 (테스트판)
+
+일부 진행 항목만 비교하던 방식을 바꿔 마지막 접속 시각만 제외하고 이전에 읽은 저장 전체를 비교한다. 변경을 감지하면 오래된 탭의 쓰기를 멈춘다. ‘최신 기록 불러오기’로 다시 열고 마지막 행동의 반영 여부를 확인한다. 두 탭의 행동을 자동으로 합치거나 결제를 재실행하지 않는다. [근거](sources.md#sync52) · [검증](log.md#sync52)
+
+
 ## 2026-12-12 · 경제 1~3.5단계 공개판 검증
 
 혜린님의 경제 구조 공개 요청으로 테스트 3ddbaa1의 경제 변경 45개 파일과 공개 VERSION을 반영했다. [공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48906129448) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 빌드 1.13.81-3ddbaa1-public.1. 기존 공개 전용 파일, 분석 설정, 네이티브 앱과 itch.io는 유지했다. 4단계 콘텐츠는 제안 중이다.

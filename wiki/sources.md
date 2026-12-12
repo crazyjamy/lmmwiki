@@ -6,6 +6,13 @@
 
 # 자료 목록과 출처
 
+<a id="sync52"></a>
+
+## 2026-12-12 · 5-1 후속 근거 (테스트판)
+
+프로젝트 담당자의 오류 3건 수정과 검토 4건 추천안 적용 요청 · [진단](open-questions.md#audit51) · [게임 변경](https://github.com/crazyjamy/dustgame/commit/2df306bb46552d8b0d48a6998ad2dd26a3e7096f) · [검증](log.md#sync52)
+
+
 <a id="audit51"></a>
 
 ## 2026-12-12 · 5-1 정책 대조 근거

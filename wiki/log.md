@@ -6,6 +6,18 @@
 
 # 변경 기록
 
+<a id="sync52"></a>
+
+## 2026-12-12 · 5-1 오류 3건 수정 및 검토 4건 확정 (테스트판)
+
+[근거](sources.md#sync52) · [코드 2df306bb](https://github.com/crazyjamy/dustgame/commit/2df306bb46552d8b0d48a6998ad2dd26a3e7096f) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · 공개 main b74f0dc 유지.
+
+- [저장 충돌](save-release.md#sync52), [친구 배치와 합치기](dust-growth.md#sync52), [미수령 반짝이](currency-adventure.md#sync52), [방문 공간과 시료 안내](room-furniture.md#sync52)를 반영했다.
+- npm test 722개 통과, 실패 0, 건너뜀 0. 신규 7개에 저장 비교, 친구 이동 순서, 합치기·배웅 후 반짝이 복원과 재수령 방지, 손님 기록·횟수와 유효성, 한영 시료 조건 포함.
+- 로컬 Chromium 375px 한국어, 이전 08960612의 Lv.20 장면으로 만든 저장 복사본. 일반 탭 A 솔라 골드 수령 → B 설정 누르면 충돌 안내 → 최신 기록 불러오기 → DEV 진입 및 종료 → 재접속. 200,000에서 200,010골드로 증가 후 유지, 반짝이 6개, 별 6마리와 재료 유지.
+- 앞선 로컬 확인에서 확장·재료 구매·개인 별자리 보존, 친구 부탁 첫 이동, 합치기 뒤 반짝이 1회 수령 확인. 실제 동시 쓰기의 원자성, 모바일 실기기와 영문 전체 화면은 미검증. Vercel 상태 success. 일반 URL은 SSO 인증으로 연결되어 원격 플레이 미확인.
+
+
 <a id="audit51"></a>
 
 ## 2026-12-12 · 5-1 정책 정합성 진단
