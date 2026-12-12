@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [5-11 반복 플레이와 저장 회귀](save-release.md#perf511) · [검증 결과](log.md#perf511) · [재실행 방법](sources.md#perf511)
+
 - [5-10 도감 필터와 나리 팝업](design/motion.md#perf510) · [테스트판 확인 및 측정](log.md#perf510)
 
 - [5-9 모바일 스크롤과 도감 전환](design/motion.md#perf59) · [측정 및 플레이 기록](log.md#perf59)

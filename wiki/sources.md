@@ -6,6 +6,21 @@
 
 # 자료 목록과 출처
 
+<a id="perf511"></a>
+
+## 2026-12-12 · 5-11 반복 플레이 검증 근거
+
+[게임 테스트 1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/DvEPoqKaAC2QWT16dnots8QqBpxF) · [공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0). 프로젝트 담당자의 다음 단계 요청에 따른 고양이 개발자 제니의 로컬 Chromium/Playwright 반복 검증 및 Vercel DEV 플레이 기록.
+
+재실행 스크립트: [play-session-511.py](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/play-session-511.py). Python Playwright와 Chromium, Node.js를 준비하고 게임 저장소의 테스트 커밋을 체크아웃한 뒤 실행한다. 별도 브라우저 컨텍스트에서 localhost만 연결하며 Lv.30 합성 저장(별 6개, 발견 40/50, 골드 3,210, 반짝이 300)을 생성한다. 일반 저장은 새 컨텍스트에만 존재한다. 아래는 스크립트의 재실행 예시이며 상황에 따라 브라우저 실행 파일을 지정한다.
+
+```sh
+python scripts/play-session-511.py --game ../dustgame --input pointer --rounds 4 --idle-seconds 5
+python scripts/play-session-511.py --game ../dustgame --input dom --rounds 20 --idle-seconds 35
+```
+
+위 스크립트는 같은 검사 절차를 재실행할 수 있게 정리한 것이다. 1회 포인터 실행으로 스크립트 자체의 동작을 확인했다. [검증 기록](log.md#perf511)
+
 <a id="perf510"></a>
 
 ## 2026-12-12 · 5-10 도감 필터와 팝업 비교
