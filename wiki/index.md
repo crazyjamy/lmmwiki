@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [은하계 성장 지도 표·목록 디자인 보완](design/screens.md#map56) · [검증 기록](log.md#map-layout-20261212)
+
 - [5-11 반복 플레이와 저장 회귀](save-release.md#perf511) · [검증 결과](log.md#perf511) · [재실행 방법](sources.md#perf511)
 
 - [5-10 도감 필터와 나리 팝업](design/motion.md#perf510) · [테스트판 확인 및 측정](log.md#perf510)
