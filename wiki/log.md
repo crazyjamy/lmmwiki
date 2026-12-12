@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="style47"></a>
+
+## 2026-12-12 · 공간별 꾸미기 (4-7 테스트판)
+
+프로젝트 담당자의 4-7 진행 요청에 따라 [공간별 꾸미기](room-furniture.md#style47)를 테스트판에 적용했다. [테스트 b867cace](https://github.com/crazyjamy/dustgame/commit/b867cace8d705052483c609896dbd62e77f1bf52) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/HwENTEqviLAYWAqnHyHdEPMgN1W2) · 공개판 b74f0dc 유지.
+
+- npm test 712개 통과, 실패 0, 건너뜀 0. 기존 공통 장식 복원, 네 분류 무료 재사용, 이름 저장과 충돌, 잘못된 저장 검증 4건 추가.
+- 로컬 Chromium 한국어 375px·영어 1280px에서 DEV 은하계 공간 Lv.20 → 공간 1 이름 변경 → 라일락 성운 구매(200,000 → 185,000) → 공간 2에서 무료 적용 → 얼음 결정 구매(182,000) → 새로고침 후 공간 2에만 얼음 결정 유지. 공간 1 이름과 배경 유지, DEV 종료 후 일반 Lv.1·60골드 복귀 확인. 영어에서 사용자 이름이 번역되는 문제를 수정하고 재확인했다.
+- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 보호로 배포본 플레이 미확인. 모바일 실기기와 실사용자 저장은 미검증.
+
 <a id="zone46"></a>
 
 ## 2026-12-12 · 4-6 은하계 공간

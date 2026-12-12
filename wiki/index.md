@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [4-7 공간별 꾸미기](room-furniture.md#style47) · [공방 구매](currency-adventure.md#style47) · [화면](design/screens.md#style47) · [검증](log.md#style47)
+
 - [4-6 은하계 공간](room-furniture.md#zone46) · [친구와 가구](dust-growth.md#zone46) · [화면](design/screens.md#zone46) · [검증](log.md#zone46)
 
 - [4-5 은하계 방문객](room-furniture.md#guest45) · [앨범](dust-growth.md#guest45) · [검증 기록](log.md#guest45)

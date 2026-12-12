@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="style47"></a>
+
+## 2026-12-12 · 공간별 꾸미기 구현 근거 (4-7 테스트판)
+
+프로젝트 담당자의 4-7 진행 및 이어서 작업 요청 · [테스트 b867cace](https://github.com/crazyjamy/dustgame/commit/b867cace8d705052483c609896dbd62e77f1bf52) · [정책](room-furniture.md#style47) · [검증 기록](log.md#style47)
+
 ## 2026-12-11 · 생활 감정/선물/장식 구현 근거
 
 - [테스트 커밋 c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94): web/star-emotion-policy.mjs, web/live-star-motion.mjs, web/star-gifts.mjs, web/star-gift-voices.mjs, web/ornament-variants.mjs, web/dust.mjs, tests/star-life-gifts-variants.test.mjs.
