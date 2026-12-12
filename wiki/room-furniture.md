@@ -6,6 +6,16 @@
 
 # 방과 가구
 
+<a id="studio41"></a>
+
+## 2026-12-12 · 성장 지도와 별빛 공방 (4-1·4-2 테스트판)
+
+[테스트 d5676245d1e0903fb79f8b82a3b3c4997cbc65e7](https://github.com/crazyjamy/dustgame/commit/d5676245d1e0903fb79f8b82a3b3c4997cbc65e7). 나리의 은하계 진행도는 다음 목표 한 단계, 설정의 은하계 성장 지도는 다음 두 단계와 구간별 일정을 보여준다. 새 가구 임무와 강화 조건, 가구 자리 증가, 기존 10레벨 단위 이야기와 보상, Lv.10 별빛 공방을 연결한다. 가구는 임무 조건까지 충족해야 획득한다. Lv.100 도달 후 다음 레벨 안내는 종료하고 기존 마지막 이야기와 보상은 유지한다.
+
+작은 상점 → 은하계 꾸미기 → 별빛 공방. Lv.10 미만이면 성장 지도로 연결하며 Lv.10부터 진행도·성장 지도에서도 들어간다. 네 분류에서 하나씩 조합한다. 미리보기에는 다른 분류의 현재 선택을 유지한다. 홈에서는 은하계 배경에 적용하며 동작 줄이기 또는 간소화 설정 시 정지 상태로 표시한다. [결제와 가격](currency-adventure.md#studio41) · [검증 기록](log.md#studio41)
+
+4-3 이후 친구 관계, 앨범, 방문객, 공간 분리, 별자리 제작과 완성 연출은 후속 제안이다.
+
 ## 2026-12-12 · 은하계와 가구 경제 공개 적용
 
 [공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48906129448). 아래 12월 12일 [가구 해금·강화](#balance35), [확장 가격](#galaxy-prices), [가구 자리](#furniture-slots)가 이전 공개 기록보다 우선한다. [재화 정산](currency-adventure.md#balance35) · [검증 기록](log.md#public35)

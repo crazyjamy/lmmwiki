@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="studio41"></a>
+
+## 2026-12-12 · 4-1 성장 지도 및 4-2 별빛 공방 테스트
+
+혜린님의 제안 순서 진행 요청에 따라 [성장 목표](room-furniture.md#studio41)와 [꾸미기 11종](currency-adventure.md#studio41)을 우선 구현했다. [테스트 d5676245d1e0903fb79f8b82a3b3c4997cbc65e7](https://github.com/crazyjamy/dustgame/commit/d5676245d1e0903fb79f8b82a3b3c4997cbc65e7) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/F8MuH4zZk5ocECLZoPu4eowDEZhx). 변경 35개 파일 일치. 공개판 b74f0dc 유지.
+
+- npm test 최초 674 통과·2 실패·0 건너뜀. 신규 스타일의 직접 지정한 시간과 모서리 값을 기존 토큰으로 교체했다. 최종 692 통과·실패 0·건너뜀 0.
+- 자동 검사로 Lv.9 → 10과 Lv.100, 기존 챕터 보상 중복 방지, 한영 목표 안내, 미리보기·취소·잔액 부족·구매와 재적용, 저장 실패 복구, 내보내기와 재불러오기, 효과 조합과 생산량 유지를 확인했다.
+- [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 단계에서 중단됐다. 모바일·PC 실제 시각 표현과 클릭 경로, DEV 종료 후 일반 기록은 미검증. DEV 장면 ‘꾸미기 상점 · Lv.10’과 ‘마지막 성장 지도 · Lv.100’을 추가했다.
+
 <a id="public35"></a>
 
 ## 2026-12-12 · 경제 1~3.5단계 공개 배포
