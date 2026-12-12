@@ -6,6 +6,13 @@
 
 # 자료 목록과 출처
 
+<a id="audit52"></a>
+
+## 2026-12-12 · 5-2 점검 근거
+
+프로젝트 담당자의 5-2 진행 요청 · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/9d82af1644a2fcc18d910c8b9b6d079bfff99cf8/wiki) · [저장 정책](save-release.md#sync52) · [테스트 대상](https://github.com/crazyjamy/dustgame/tree/2df306bb46552d8b0d48a6998ad2dd26a3e7096f/web) · [이전 저장 생성 코드](https://github.com/crazyjamy/dustgame/blob/0896061273b16f7d0932e0e740e7e4565054dd7f/web/dev-scenes.mjs) · 공개 main b74f0dc는 버전만 확인 · [판정](open-questions.md#audit52) · [검증](log.md#audit52)
+
+
 <a id="sync52"></a>
 
 ## 2026-12-12 · 5-1 후속 근거 (테스트판)

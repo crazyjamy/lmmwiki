@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+- [5-2 저장·보상 안정성 점검](open-questions.md#audit52) · [복구 및 수령 검증](log.md#audit52) · [기준 버전](sources.md#audit52)
+
+
 - [5-1 후속 수정과 공간 정책](log.md#sync52) · [저장 충돌](save-release.md#sync52) · [친구와 합치기](dust-growth.md#sync52) · [반짝이](currency-adventure.md#sync52) · [손님과 가구](room-furniture.md#sync52)
 
 
