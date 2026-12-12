@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="map56"></a>
+
+## 2026-12-12 · 5-6 성장 지도 디자인 연결 수정
+
+프로젝트 담당자가 지적한 [지도 컴포넌트·토큰 누락](design/screens.md#map56)을 [f789659a](https://github.com/crazyjamy/dustgame/commit/f789659a95e81d105cd2596c317a389f1848bb0f)에서 수정하고 [6b75c0da](https://github.com/crazyjamy/dustgame/commit/6b75c0dacd47bf7a8ff3deab33762cccb98faf88)에서 모바일 비용 표의 단어 줄바꿈을 보완했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/6G4TgLvW6bTeDeCo6WJaQakLSCRu) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개판과 게임 정책은 유지했다.
+
+- 초기 테스트에서 기존 목표 행 검사가 새 description 속성을 허용하지 않아 검사를 갱신했다. 최종 npm test 733개 통과, 실패 0, 건너뜀 0.
+- 로컬 Chromium 모의 저장으로 설정 → 성장 지도 → 구간 접기·펼치기와 나리 → 은하계 성장을 확인했다. 한국어 360px Lv.2, 390px Lv.10, 영어 375px Lv.9, 1280px Lv.100에서 가로 넘침과 나리 안쪽 그룹 중첩이 없었다. 360px에서 펼침 화살표와 단어 줄바꿈을 시각 확인했다.
+- 배포본은 Vercel 로그인 화면으로 이동해 실제 플레이 미확인. 모바일 실기기 미확인.
+
 <a id="audit55"></a>
 
 ## 2026-12-12 · 5-5 한영 화면·문구 검증
