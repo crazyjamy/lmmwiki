@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [4-6 은하계 공간](room-furniture.md#zone46) · [친구와 가구](dust-growth.md#zone46) · [화면](design/screens.md#zone46) · [검증](log.md#zone46)
+
 - [4-5 은하계 방문객](room-furniture.md#guest45) · [앨범](dust-growth.md#guest45) · [검증 기록](log.md#guest45)
 
 - [4-4 별들의 추억 앨범](dust-growth.md#album44) · [화면](design/screens.md#album44) · [테스트 기록](log.md#album44)

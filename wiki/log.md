@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="zone46"></a>
+
+## 2026-12-12 · 4-6 은하계 공간
+
+혜린님의 다음 단계 요청과 고레벨 화면 밀집 문제에 따라 [공간 분리](room-furniture.md#zone46)와 [거리 조건](dust-growth.md#zone46)을 테스트판에 적용했다. [테스트 30ca9a0d8804dd1301c95b843117e4afcd8e790e](https://github.com/crazyjamy/dustgame/commit/30ca9a0d8804dd1301c95b843117e4afcd8e790e) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/CkWejr3bLYWu1uz1HDvMUQfiuWtT) · 38개 파일 일치. 공개판 b74f0dc 유지.
+
+- npm test 최초 659 통과, 44 실패, 건너뜀 0. 합치기 후 남은 별의 공간을 찾는 변수명 오류 수정 후 703 통과. 회귀 테스트 5건 추가 후 최종 708 통과, 실패 및 건너뜀 0. 이전 저장, 해금 경계, 좌표 복원, 별별 30분 생산량 및 자리 한도, 거리, 드롭, 보관·제작 가구 검증.
+- 로컬 375px 한국어 DEV 은하계 공간 · Lv.20 → 홈 공간 1 → 솔라와 행성 고리 이동 → 공간 2에 별 1, 가구 1 확인 → 고르게 나누기 확인 → 새로고침 후 세 공간에 각각 별 2, 가구 1 유지.
+- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 화면까지 확인했다. 배포본 플레이, PC·영어 화면, 실제 레벨업과 DEV 종료 후 일반 저장 전환은 미검증.
+
 <a id="guest45"></a>
 
 ## 2026-12-12 · 4-5 은하계 방문객
