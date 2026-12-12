@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="guest45"></a>
+
+## 2026-12-12 · 4-5 은하계 방문객
+
+혜린님의 다음 단계 반영 요청에 따라 [오늘의 손님](room-furniture.md#guest45)과 [앨범](dust-growth.md#guest45)을 연결했다. [테스트 471a5b24f8abd085f9a6b00552787b1cd042a374](https://github.com/crazyjamy/dustgame/commit/471a5b24f8abd085f9a6b00552787b1cd042a374) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/43Suf1Ysuoj6Cr75uEuNYfpitxjV) · 변경 38개 파일 일치. 공개판 b74f0dc 유지.
+
+- npm test 첫 실행 697 통과, 1 실패, 0 건너뜀. 손님 보상에 기존 소형 팝업 옵션을 복원했다. 최종 703 통과, 실패 및 건너뜀 0. 자정 경계, 중복, 가구 23종, 가구 없는 장면, 한영 문구, 저장 실패 복구, 내보내기와 복원 검증.
+- 로컬 게임 DEV 오늘의 손님 · Lv.30, 375px에서 홈 → 손님 → 태양풍 감지기와 교감 및 잔불 +1 → 앨범 → 같은 기록 재열람. 두 화면이 탭 저장을 공유해 재접속 검증은 단일 화면으로 재실행했다. 새로고침 뒤 선물 버튼이 사라지고 모은 별 → 추억 앨범 → 손님에 한 건 유지됨을 확인했다.
+- [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 로그인 필요. 배포 주소의 실제 플레이, PC·영문 전체 화면, 실기기와 DEV 종료 후 일반 기록 복귀는 미검증.
+
 <a id="album44"></a>
 
 ## 2026-12-12 · 4-4 별들의 추억 앨범
