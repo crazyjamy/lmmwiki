@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [은하계 성장 지도 공통 UI](design/screens.md#map43) · [4-3 친구 관계](dust-growth.md#map43) · [검증](log.md#map43)
+
 - [별빛 공방·성장 지도 디자인](design/screens.md#studio42ui) · [테스트 결과](log.md#studio42ui)
 
 - [성장 지도와 별빛 공방](room-furniture.md#studio41) · [공방 구매 규칙](currency-adventure.md#studio41) · [검증](log.md#studio41) · 4-1·4-2 테스트판

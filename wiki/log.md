@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="map43"></a>
+
+## 2026-12-12 · 성장 지도 가이드 적용 및 4-3 친구 관계
+
+혜린님의 토큰·컴포넌트 재사용과 다음 단계 요청. [화면 기준](design/screens.md#map43) · [친구 기록](dust-growth.md#map43) · [테스트 e8c42c161444ee800160eac166b04b4e30003bf8](https://github.com/crazyjamy/dustgame/commit/e8c42c161444ee800160eac166b04b4e30003bf8) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BLGSqkZKKiapA4wuPWQdsenbkpKJ). 변경 35개 파일 일치. 공개판 b74f0dc 유지.
+
+- npm test 최종 695 통과, 실패 0, 건너뜀 0. 지도 공통 진행률·중첩 방지와 친구 UID·첫 만남 복원·중복 방지·부재 시 링크 숨김 포함.
+- 로컬 게임 브라우저 DEV 375px 나리 → 은하계 성장, 설정 → 은하계 성장 지도에서 현재·목표, 자리, 결제 안내와 영문 전환 확인. 920px Lv.100 → 미수령 Lv.10 이야기 진입 확인. 두 별의 첫 만남 → 친구와의 기록 → 솔라와 함께한 첫 순간 → 솔라 상세 이동 확인. 보상 수령은 실행하지 않음.
+- [Vercel](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 로그인 필요. 배포 주소에서 플레이, 실기기, DEV 종료 후 일반 저장 복귀는 미검증.
+
 <a id="studio42ui"></a>
 
 ## 2026-12-12 · 공방과 성장 지도 디자인 점검
