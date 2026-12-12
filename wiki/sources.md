@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="audit51"></a>
+
+## 2026-12-12 · 5-1 정책 대조 근거
+
+프로젝트 담당자의 5-1 진단 요청. [위키 기준본](https://github.com/crazyjamy/lmmwiki/tree/8aabc0163b6f37c7b3d055c12da585f18820619e/wiki) · [테스트 08960612](https://github.com/crazyjamy/dustgame/tree/0896061273b16f7d0932e0e740e7e4565054dd7f/web) · [공개 b74f0dc](https://github.com/crazyjamy/dustgame/tree/b74f0dcd884de6f6ab00447781eb52596a9c15a0/web) · [재현 조건과 판정](open-questions.md#audit51) · [검증 기록](log.md#audit51)
+
 <a id="style47"></a>
 
 ## 2026-12-12 · 공간별 꾸미기 구현 근거 (4-7 테스트판)

@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [5-1 정책 대조와 오류 재현](open-questions.md#audit51) · [검증 기록](log.md#audit51) · [기준 버전](sources.md#audit51)
+
 - [4-8 나만의 별자리](room-furniture.md#sky48) · [화면](design/screens.md#sky48) · [검증](log.md#sky48)
 
 - [4-7 공간별 꾸미기](room-furniture.md#style47) · [공방 구매](currency-adventure.md#style47) · [화면](design/screens.md#style47) · [검증](log.md#style47)
