@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [5-6 공통 컴포넌트·토큰 보완](design/components.md#shared56) · [화면별 적용](design/screens.md#shared56) · [검증](log.md#shared56)
+
 - [5-6 은하계 성장 지도 공통 컴포넌트](design/screens.md#map56) · [검증](log.md#map56)
 
 - [5-5 화면·문구 3건 수정 완료](open-questions.md#audit55) · [검증](log.md#audit55) · [근거](sources.md#audit55)

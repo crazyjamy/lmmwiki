@@ -6,6 +6,16 @@
 
 # 컴포넌트와 패턴
 
+<a id="shared56"></a>
+
+## 2026-12-12 · 5-6 공통 역할과 우선순위 (테스트판)
+
+[화면별 적용](screens.md#shared56) · [검증](../log.md#shared56)
+
+- 여러 항목을 묶는 구역 제목은 data-section-title과 --type-section-title(18px)을 사용한다. 항목 제목은 title(16px), 설명은 description(14px), 시간·분류·보유량은 meta(12px)로 구분한다.
+- 공통 action과 footer는 최소 44px이다. action-large가 함께 지정된 버튼은 --size-action-large(48px)를 유지한다. record-list-divided의 안쪽 행은 row로 배경을 제거해도 사이 구분선을 유지한다.
+- 별빛 공방 표지 최소 높이는 --size-cover-min(5.25rem)이다. 공방 선택·적용·잔액 부족 상태는 공통 행동·성공·오류 색을 쓴다. 하늘 그림과 원화의 색상, 장문 원고와 특수 상태의 기존 표현은 유지한다.
+
 <a id="expedition-reward-chips-20261211"></a>
 
 ## 2026-12-11 · 공통 보상 칩 (Reward Chip / Reward Group)

@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="shared56"></a>
+
+## 2026-12-12 · 5-6 지도 외 공통 컴포넌트 및 토큰 점검
+
+프로젝트 담당자의 후속 요청으로 [공통 기준](design/components.md#shared56)과 [화면별 적용](design/screens.md#shared56)을 갱신했다. [화면 수정](https://github.com/crazyjamy/dustgame/commit/5f853e793b2c5394cd20472018e2e7dbcbba0a5d) · [설치물 조건 보완](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/AjWZ84dp73XoBkHDiibjkKLXxV7J) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개 main b74f0dc, 저장·보상·경제 정책은 유지했다.
+
+- 로컬 Chromium의 한국어 360px Lv.2, 영어 390px·1280px Lv.30 모의 저장에서 주요 경로를 점검했다. 나리 오늘·단서·성장·설치물 조건, 루미 탐험·별자리·기록, 작은 기록과 설정, 별빛 창가, 생활 수첩, 조합·재료 가방, 도감·엽서·수집, 보관함 → 보유 설치물 → 강화 관리, 상점 → 조합·탐험 재료, 별빛 공방 등을 포함했다. Lv.2에서는 공방 대신 성장 지도로 이동했다.
+- 390px에서 재료 구매 버튼을 아래로 내려 Shimmering이 단어 중간에서 나뉘는 문제를 바로잡았다. 설치물 조건 설명을 13px로 덮는 규칙을 제거하고 세 너비에서 14px 적용을 재확인했다. 최종 변경 후 설치물 조건·루미·상점·공방 진입·재료를 다시 확인했다.
+- 기존 마크업에 고정된 검사와 공방 표지의 직접 지정 높이에서 실패해 역할 검사와 토큰을 보완했다. 최종 npm test 739개 통과, 실패 0, 건너뜀 0. 배포본은 로그인 화면으로 이동했다. 배포본 플레이, 모바일 실기기 및 모든 저장·해금 상태는 미확인이다.
+
 <a id="map56"></a>
 
 ## 2026-12-12 · 5-6 성장 지도 디자인 연결 수정
