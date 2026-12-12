@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-- [이야기 카드·목록 인터랙션 통일 · 테스트판](design/components.md#story-hover-20261212) · [검증](log.md#story-hover-20261212)
+- [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components.md#story-hover-20261212) · [공개 검증](log.md#story-hover-public-20261213) · [테스트 기록](log.md#story-hover-20261212)
 - [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation) · [공개 검증](log.md#map-reading-public-20261212) · [테스트 기록](log.md#map-reading-20261212)
 - [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens.md#map56) · [공개 검증](log.md#map-layout-public-20261212) · [테스트 기록](log.md#map-layout-20261212)
 

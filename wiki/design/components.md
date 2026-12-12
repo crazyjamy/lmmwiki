@@ -8,7 +8,7 @@
 
 <a id="story-hover-20261212"></a>
 
-## 2026-12-12 · 이야기 카드·목록 인터랙션 통일 (테스트판)
+## 2026-12-12 · 이야기 카드·목록 인터랙션 통일 (공개 반영)
 
 [12월 11일 공통 호버](#story-card-hover-20261211)의 후속 보완. 별 상세의 함께 쓴 이야기/새 이야기, 별 성장·가구·탐험의 회차 카드, 묶음 기록 및 별자리 관측/이야기 목록은 공통 chapter-list-row(storyRow)와 기존 profileRow를 재사용한다. 공통 인터랙션은 `card-surfaces.css` 한 곳에서 관리한다.
 
@@ -16,7 +16,9 @@
 - 잠김, 비활성, 선택/현재/눌린 상태는 호버/활성 색으로 덮지 않는다. 미열람 회차의 보상 배경과 텍스트는 기본 상태로 유지한다.
 - 회차만 포함한 그룹은 외곽 한 겹의 `--color-card-edge`와 `--radius-card`를 유지한다. 내부 행만 폭 전체에서 강조하고 최초/최후 행의 바깥 모서리만 카드와 같은 반경을 적용한다. 새 이야기 그룹 진입 행도 외곽 모서리에 맞춘다. 상위 그룹 배경·읽기 동작·저장·보상 정책은 변경하지 않는다.
 
-테스트 커밋 [554bddb](https://github.com/crazyjamy/dustgame/commit/554bddb03acae45ef04f0b1318b91962af977e14), Vercel success, npm test 746/746. [검증 및 범위](../log.md#story-hover-20261212). 공개판 미반영.
+테스트 커밋 [554bddb](https://github.com/crazyjamy/dustgame/commit/554bddb03acae45ef04f0b1318b91962af977e14), Vercel success, npm test 746/746. [테스트 검증 및 범위](../log.md#story-hover-20261212).
+
+**공개 반영 완료(2026-12-13):** [5f44247](https://github.com/crazyjamy/dustgame/commit/5f442476f2cd383de509cbb94ebb6d8dea210be4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48990098177) · npm test 746/746. 공개 PC에서 솔라 상세 → 함께 쓴 이야기로 진입해 진입 카드·열린 성장 회차·자리 후일담의 실제 hover 색이 `--color-surface-hover`(#2B3138)로 동일하고, 그룹 배경과 잠김 색은 변하지 않음을 확인했다. [공개 검증](../log.md#story-hover-public-20261213).
 
 <a id="shared56"></a>
 

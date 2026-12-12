@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="story-hover-public-20261213"></a>
+
+## 2026-12-13 · 이야기 hover 및 press 공통화 공개 배포
+
+혜린님의 공개 배포 승인에 따라 테스트 554bddb의 Hover 관련 수정만 공개 main 4b4c018에 적용했다. 공개 [5f44247](https://github.com/crazyjamy/dustgame/commit/5f442476f2cd383de509cbb94ebb6d8dea210be4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48990098177) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 빌드 1.13.81-554bddb-public.4. 변경 경로 10개는 공통 CSS/정본·분할 테마·성장 지도 CSS 6개, 회귀 검사 2개, index/VERSION이며 검증한 Blob SHA와 일치한다. 공개 GA 및 모듈 캐시 키 public-511-1 유지, CSS 캐시만 갱신. 게임 JS와 읽기·성장·보상·저장 정책은 변경하지 않았다.
+
+- 공개 후보 npm test 746/746(실패·건너뜀 0). 공개 페이지 재접속 후 CSS 최신 캐시 키 확인.
+- 실제 공개 PC 1363×936: 기존 솔라 선택 → 별 상세보기 → 함께 쓴 이야기. 진입 카드와 열린 성장 회차, 좋아하는 자리의 후일담을 실제 포인터로 가리켜 모두 rgb(43,49,56) (#2B3138) 확인. 잠긴 회차의 rgb(22,26,31) 및 그룹 배경 rgb(31,36,42)는 유지. 그룹 행과 외곽의 폭 580px 일치, radius 16px 확인. 뒤로가기로 별 상세에 정상 복귀.
+- 기존 골드 275·반짝이 24·솔라 Lv.2·성장 1/5·자리 1 유지 확인. 엽서·친구 보유 분기와 모바일 실기기 터치 동작의 실제 화면 검증은 미완료(자동 검사 통과). 테스트판 인증 보호 및 다른 배포 채널 유지.
+
 <a id="story-hover-20261212"></a>
 
 ## 2026-12-12 · 이야기 hover 및 press 공통화 (테스트판)
