@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [4-4 별들의 추억 앨범](dust-growth.md#album44) · [화면](design/screens.md#album44) · [테스트 기록](log.md#album44)
+
 - [은하계 성장 지도 공통 UI](design/screens.md#map43) · [4-3 친구 관계](dust-growth.md#map43) · [검증](log.md#map43)
 
 - [별빛 공방·성장 지도 디자인](design/screens.md#studio42ui) · [테스트 결과](log.md#studio42ui)

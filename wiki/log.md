@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="album44"></a>
+
+## 2026-12-12 · 4-4 별들의 추억 앨범
+
+혜린님의 다음 단계 진행 요청에 따라 [앨범](dust-growth.md#album44) 및 [화면 기준](design/screens.md#album44) 적용. [테스트 4024ff9b6e2e173526e411d0011d1ce8ace93957](https://github.com/crazyjamy/dustgame/commit/4024ff9b6e2e173526e411d0011d1ce8ace93957) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/2UNRCxrDq6jRATVrZ5VLrBNcfZUr). 원격 37개 파일 일치. 공개판 b74f0dc 유지.
+
+- npm test 698 통과, 실패 0, 건너뜀 0. 빈 기록, 안 읽은 편 제외, 보관·중복·저장 복원, 마지막 관측·배웅·재초대 후 수량과 조회 시 원본 보존 확인.
+- 로컬 게임 DEV 추억 앨범 장면에서 375px 모은 별 → 별 도감 → 추억 앨범 → 첫 만남 → 본문 → 뒤로가기 복귀, 성장 이야기 1화 → 다음 기록 → 2화, 새로고침 후 모험 엽서 본문과 날짜 유지 확인. 920px PC 모험 엽서 본문 확인 후 중복 제목 수정, 모바일 재확인.
+- [배포 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)는 Vercel 로그인까지만 확인했다. 실기기, 영문 전체 화면, 10개 초과 목록 이동 및 DEV 종료 후 일반 기록 복귀는 미검증.
+
 <a id="map43"></a>
 
 ## 2026-12-12 · 성장 지도 가이드 적용 및 4-3 친구 관계
