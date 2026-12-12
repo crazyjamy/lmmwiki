@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+- [5-3 경제 시뮬레이션](currency-adventure.md#audit53) · [제안](open-questions.md#audit53) · [검증](log.md#audit53)
+
+
 - [5-2 동시 저장과 보상 오류 수정](save-release.md#lock52) · [테스트판 검증](log.md#lock52) · [수정 근거](sources.md#lock52)
 
 

@@ -6,6 +6,15 @@
 
 # 자료 목록과 출처
 
+<a id="audit53"></a>
+
+## 2026-12-12 · 5-3 경제 분석 근거
+
+프로젝트 담당자의 다음 단계 진행 요청 · [게임 d5269b4d](https://github.com/crazyjamy/dustgame/tree/d5269b4dbb977e5240d25a03c9e4901404b7a433/web) · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/97146416989e8cb85335c9bb48e974fdd265ce86/wiki) · [기존 모형](log.md#balance35) · [재현 스크립트](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-53.mjs) · [시드별 110건 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-53.csv) · [분석](currency-adventure.md#audit53)
+
+게임과 위키 저장소가 같은 상위 폴더에 있을 때 위키 루트에서 Node 24로 `node scripts/economy-53.mjs ../dustgame`을 실행한다. 한 줄에 한 저장의 JSON이 출력된다. CSV의 레벨 도달 회차 공란은 기간 내 미도달, 영입 회차 공란은 미영입이다. Lv.100에 도달하면 이후 레벨은 100으로 집계한다.
+
+
 <a id="lock52"></a>
 
 ## 2026-12-12 · 5-2 저장 오류 수정 근거
