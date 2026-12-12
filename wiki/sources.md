@@ -6,6 +6,13 @@
 
 # 자료 목록과 출처
 
+<a id="lock52"></a>
+
+## 2026-12-12 · 5-2 저장 오류 수정 근거
+
+프로젝트 담당자의 진단 오류 우선 수정 요청 · [기존 진단](open-questions.md#audit52) · [테스트판 변경](https://github.com/crazyjamy/dustgame/commit/d5269b4dbb977e5240d25a03c9e4901404b7a433) · [잠금 구현](https://github.com/crazyjamy/dustgame/blob/d5269b4dbb977e5240d25a03c9e4901404b7a433/web/save-lock.mjs) · [회귀 검사](https://github.com/crazyjamy/dustgame/blob/d5269b4dbb977e5240d25a03c9e4901404b7a433/tests/save-lock.test.mjs) · [검증](log.md#lock52)
+
+
 <a id="audit52"></a>
 
 ## 2026-12-12 · 5-2 점검 근거

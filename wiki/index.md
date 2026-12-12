@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+- [5-2 동시 저장과 보상 오류 수정](save-release.md#lock52) · [테스트판 검증](log.md#lock52) · [수정 근거](sources.md#lock52)
+
+
 - [5-2 저장·보상 안정성 점검](open-questions.md#audit52) · [복구 및 수령 검증](log.md#audit52) · [기준 버전](sources.md#audit52)
 
 
