@@ -6,6 +6,20 @@
 
 # 저장과 배포
 
+<a id="current-preview"></a>
+
+## 현행 기준 · 2026-12-12
+
+| 채널 | 확인한 기준 |
+| --- | --- |
+| [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | `codex/vercel-preview` [`1e23873`](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd), [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DvEPoqKaAC2QWT16dnots8QqBpxF), 실제 페이지 모듈 키 `perf510` 확인 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [`b74f0dc`](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0), 공개 빌드 `1.13.81-3ddbaa1-public.1`, [이전 Pages 성공 기록](log.md#public35) |
+| 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현행 테스트 기준으로 사용하지 않는다. |
+
+테스트의 `web/VERSION.json`은 앱 1.13.81 / build 1.13.81-24499e50 / sourceCommit 24499e50을 그대로 담고 있으므로 해당 파일만으로 실제 최신 배포를 판정하지 않는다. 실제 커밋, 배포 체크와 로드된 모듈 키를 함께 확인한다. 이번 문서 점검에서는 테스트 소스에서 npm test 744/744 통과(실패·건너뜀 0), 일반 모드 한국어 PC 화면 진입을 확인했다. 공개 게임은 이전 배포 기록과 원격 main의 버전 파일을 대조했으며 이번에는 공개 라이브 플레이를 재실행하지 않았다.
+
+4단계 장기 콘텐츠와 5단계 저장·UI·성능 개선은 테스트판 범위다. [탭 잠금·수령 보호](#lock52) · [모듈 버전 정리](#perf58) · [5-10 모션](design/motion.md#perf510) · [5-11 반복 QA](#perf511). 공개 채택·배포는 별도 요청 및 검증 이후 진행한다.
+
 <a id="perf511"></a>
 
 ## 2026-12-12 · 5-11 반복 플레이와 저장 회귀 (테스트판)
@@ -435,7 +449,7 @@ itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. 
 2026-11-26 프로젝트 담당자 결정. 새 기능과 수정은 테스트 사이트에서 먼저 확인한다. 프로젝트 담당자가 해당 변경을 명시적으로 **최종**이라고 확정한 뒤에만 게임 저장소 `crazyjamy/dustgame`과 공개 GitHub Pages에 반영한다. 테스트 요청이나 위키 기록 요청은 공개 승인으로 취급하지 않는다. 위키에는 테스트 적용과 공개 적용을 구분해 기록한다.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-12-06
+- 최종 수정일: 2026-12-12
 - 출처: [버전 파일](../raw/v1.4.1/source/VERSION.json), [배포 안내](../raw/v1.4.1/source/DEPLOY.md), [화면·저장 처리](../raw/v1.4.1/source/dust.mjs), [기록 내보내기·불러오기](../raw/v1.4.1/source/save-files.mjs), [플레이어 설정](../raw/v1.4.1/source/player-settings.mjs)
 - 상태: 2026-11-24 테스트 배포와 공개 버전 확인. 저장 키와 내보내기 스키마는 v1.13.12 코드에서도 확인했습니다.
 
@@ -516,19 +530,20 @@ GitHub Pages용 빌드 식별자는 **1.13.81-d7b619b5**입니다. 기존 엽서
 
 ## 한눈에 보기
 
-- 비공개 테스트 사이트와 공개 GitHub Pages는 **v1.13.81**입니다.
+- 실제 테스트·공개 빌드 및 커밋은 [현행 기준](#current-preview)을 참조합니다. 앱 기본 버전 1.13.81은 배포 식별자와 다릅니다.
 - 게임 기록은 **브라우저에 저장**됩니다. 다른 기기로 옮기려면 JSON 내보내기·불러오기를 씁니다.
 - 테스트 사이트와 GitHub Pages는 서로 다른 주소이므로 기록이 자동으로 이어지지 않습니다.
 - 서버 계정 동기화는 확인되지 않았습니다.
 
-## 최신 배포 상태
+## 이전 배포 상태 · 2026-11-30 (역사 기록)
 
-| 채널 | 확인 결과 | 근거 |
+| 채널 | 당시 확인 결과 | 근거 |
 | --- | --- | --- |
-| 비공개 테스트 사이트 | **v1.13.81** · 2026-11-24 배포 성공 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
-| 공개 게임 저장소 `main` | **1.13.81-a2af2a36** · 2026-11-30 · 커밋 `048cca4` | [저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/048cca41bae3a05b69bb12f029effacb570ea262/web/VERSION.json) |
-| 공개 GitHub Pages | **1.13.81-a2af2a36** · 2026-11-30 · Actions 배포 | [라이브 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json) · [배포 기록](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) |
-| GitHub 업로드용 패키지 | **v1.13.81** · 압축과 참조 경로 검사 통과 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
+| 이전 비공개 테스트 사이트 | v1.13.81 · 2026-11-24 배포 성공 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
+| 당시 공개 저장소·Pages | 1.13.81-a2af2a36 · 2026-11-30 | [당시 빌드](../raw/2026-11-30-sky-calendar/live-VERSION.json) · [배포 기록](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) |
+| 당시 업로드용 ZIP | v1.13.81 · 압축과 경로 검사 | [S26 버전 파일](../raw/v1.13.81/VERSION.json) |
+
+현재 상태는 [현행 기준](#current-preview)을 우선한다.
 
 [전체 배포 이력](release-history.md)에서 배포 시각과 변경 사항을 볼 수 있습니다.
 
@@ -544,7 +559,7 @@ GitHub Pages용 빌드 식별자는 **1.13.81-d7b619b5**입니다. 기존 엽서
 | 안내에 적힌 게임 주소 | https://crazyjamy.github.io/dustgame/ |
 | 위키 저장소 | https://github.com/crazyjamy/lmmwiki |
 
-sourceCommit은 ZIP의 버전 파일에 적힌 값이며 원격 게임 저장소와 대조하지 않았습니다. 공개 GitHub Pages의 확인 결과는 위의 최신 배포 상태를 참고하세요.
+sourceCommit은 ZIP의 버전 파일에 적힌 값이며 원격 게임 저장소와 대조하지 않았습니다. 공개 GitHub Pages의 확인 결과는 [현재 배포 기준](#current-preview)를 참고하세요.
 
 ## 기록 저장
 

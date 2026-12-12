@@ -6,10 +6,26 @@
 
 # 기초 토큰
 
+<a id="current-preview"></a>
+
+## 역할 토큰 · 5-6 테스트판 기준
+
+[토큰 선언](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/color-tokens.css) · [공통 역할 스타일](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/card-surfaces.css) · [적용 화면](screens.md#shared56).
+
+| 역할 | 공통 토큰 |
+| --- | --- |
+| 독립 카드·그룹 외곽의 내부 경계 | `--color-card-edge: rgba(163, 175, 188, .05)` · 1px 내부 경계 |
+| 구역/항목/설명/메타 | `--type-section-title` 18px / `--type-item-title` 16px / `--text-body` 14px / `--type-metadata` 12px |
+| 기본/큰 행동 | `--size-reading-target` 2.75rem / `--size-action-large` 3rem |
+| 공방 표지 최소 높이 | `--size-cover-min` 5.25rem (84px) |
+| 그룹의 연속 행 | `--color-border-subtle` 1px 구분선; 개별 카드 경계와 겹치지 않음 |
+
+공통 표면과 반경은 [컴포넌트 역할](components.md#shared56)과 연결한다. 기존 토큰을 참조하며 원화·특수 상태·장문 읽기에는 적합한 전용 표현을 유지한다.
+
 색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-09
+- 최종 수정일: 2026-12-12
 - 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
 
 ## 기초 토큰

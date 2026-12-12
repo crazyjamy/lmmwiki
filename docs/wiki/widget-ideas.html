@@ -27,45 +27,45 @@
 <p>2026-12-02 프로젝트 담당자가 ‘오늘 밤 별자리’ 위젯을 최종 승인하며 함께 정한 운영 기준이다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>기준</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>역할</td>
 <td>게임 밖에서 소식을 보여 주고 게임으로 데려오는 입구. 위젯에서는 보상 수령·탐험 출발처럼 기록을 바꾸는 조작을 하지 않는다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>표시 범위</td>
 <td>게임 화면에 이미 있는 정보만 보여 준다. 오늘 밤 별자리 위젯은 별자리 달력의 ‘오늘 밤’ 카드와 같은 내용이다. 확인되지 않은 상태(예: 반짝이가 생겼다)를 단정하지 않는다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>넘기는 데이터</td>
 <td>앱이 게임 기록에서 필요한 값만 뽑아 기기 안의 앱 그룹 <code>group.io.github.crazyjamy.dustgame</code>에 쓴다. 별자리별 별빛 수, 이달과 다음 달의 월간 별자리(이름·공개 달·모은 별빛 수), 언어. 기록 전체나 별 이름은 넘기지 않고, 기기 밖으로 보내지 않는다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>갱신</td>
 <td>앱이 열려 있으면 실행할 때와 15초마다(화면이 보일 때), 백그라운드로 갈 때 요약을 다시 쓰고 값이 바뀐 경우에만 위젯 갱신을 요청한다. 위젯은 한국 자정마다 그날 별자리와 공개 회차를 스스로 계산한다(7일치 타임라인). 별빛 수는 앱을 연 뒤에 반영된다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>날짜 기준</td>
 <td>게임과 같은 한국 시간(UTC+9). 오늘 밤 별자리는 게임과 같은 서울 밤하늘 계산을 쓴다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>누르면</td>
 <td><code>dustgame://monthly-stories</code>로 앱을 열어 루미의 탐험 수첩 → 별자리 달력으로 이동한다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>언어</td>
 <td>게임 설정의 한국어·영어를 따른다. 위젯 목록의 이름과 설명은 한국어다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>지원 범위</td>
 <td>iOS 앱(iOS 17 이상)만. 웹 게임과 Android 앱에는 위젯이 없다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>바꿀 때</td>
 <td>문구·디자인은 <a href="design/screens.html#tonight-widget">화면별 기준</a>을 먼저 고치고, <a href="save-release.html#development-workflow">테스트·공개 절차</a>를 따른다. 넘기는 데이터를 늘릴 때는 이 표를 함께 고친다.</td>
 </tr>
@@ -81,33 +81,33 @@
 </ul>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인</th>
 <th>결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>자동 테스트 <code>npm test</code></td>
 <td>가구 꾸미기 커밋 위에 다시 얹은 뒤 38개 통과 (위젯 요약 테스트 4개 포함)</td>
 </tr>
-<tr>
+<tr class="even">
 <td>Xcode 27.2 · iPhone 18 Pro 시뮬레이터(iOS 27.2) Debug 빌드</td>
 <td>성공. 앱 안에 <code>TonightWidgetExtension.appex</code> 포함</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>앱 실행 후 앱 그룹 저장소</td>
 <td>새 게임 기록에서 요약 저장 확인(오리온자리·황소자리, 별빛 0)</td>
 </tr>
-<tr>
+<tr class="even">
 <td>별자리 선택 계산</td>
 <td>게임 코드와 7개 날짜에서 같은 결과</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>위젯 화면</td>
 <td>Mac에서 같은 화면 코드로 작은·중간 크기를 렌더링해 확인. 시뮬레이터 화면은 프로젝트 담당자가 확인 후 승인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>실기기 서명(앱 그룹 등록)·Android</td>
 <td>하지 않음</td>
 </tr>
@@ -126,44 +126,44 @@
 <p>위젯 설계에 영향을 주는 현재 구조다. 각 항목의 근거 문서를 따른다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>확인한 내용</th>
 <th>위젯에 주는 영향</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>앱 구조</td>
 <td>게임 저장소의 <code>ios/</code>는 Capacitor iOS 앱(Xcode), <code>android/</code>는 Capacitor Android 앱. 게임 수정은 <code>web/</code>에서 하고 앱으로 복사한다. <a href="save-release.html#platform-structure">저장과 배포</a></td>
 <td>위젯은 <code>ios/</code>·<code>android/</code> 쪽에 네이티브 코드로 추가한다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>기록 저장</td>
 <td>브라우저 localStorage의 <code>tiny-dust-club-v1</code> 키. 서버 계정 동기화는 확인되지 않았다. <a href="save-release.html#기록-저장">기록 저장</a></td>
 <td>위젯은 이 값을 직접 읽지 못한다. 앱이 공유 저장소(iOS App Group, Android SharedPreferences)에 요약을 써야 한다. 웹 버전에는 위젯이 없다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>루미의 귀환 알림</td>
 <td>별이 도착하면 은하계의 루미 옆에 받을 수 있는 귀환 건수를 표시하고, 탐험 중에는 남은 시간을 보여 준다. 게임 안 표시다. <a href="currency-adventure.html#2026-11-28--루미의-귀환-알림">루미의 귀환 알림</a></td>
 <td>출발 시각과 귀환 예정 시각을 알면 위젯이 앱 실행 없이 ‘돌아왔어요’로 바꿀 수 있다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>탐험 시간</td>
 <td>지정 탐험 확인에서 Lv.1 별이 20초 뒤 돌아왔다. <a href="currency-adventure.html#2026-11-30--목적지를-정하는-지정-탐험">지정 탐험</a></td>
 <td>시스템이 위젯을 갱신하는 간격보다 짧을 수 있다. 남은 초를 세기보다 ‘돌아온 별 n마리’ 중심이 맞다. 전체 탐험 시간 범위는 미확인.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>월간 별자리</td>
 <td>이달의 별자리는 한 달 동안 같고, 한국 시간 1·7·14·21·28일에 한 편씩 공개한다. 랜덤 탐험 귀환 보상을 받으면 별빛이 하나 쌓인다. <a href="monthly-constellations.html#읽는-방법">읽는 방법</a></td>
 <td>다음 공개일은 날짜만으로 계산할 수 있어 위젯 타임라인과 잘 맞는다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>골드 생산</td>
 <td>v1.13.27부터 Lv.1 솔라 기준 20초마다 1골드, 30분 최대 90골드. <a href="currency-adventure.html#골드-생산량-조정--v11327">골드 생산량 조정</a></td>
 <td>생산 속도와 마지막 수령 시각을 받으면 ‘가득 차는 시각’을 계산할 수 있다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>하루 반짝이</td>
 <td>v1.4.1 코드에서 반짝이는 게임 실행 중에 생성되며, 앱을 닫은 동안 서버가 만들지 않는다. <a href="currency-adventure.html#먼지가-흘리는-하루-반짝이--v141">하루 반짝이</a></td>
 <td>위젯이 ‘반짝이가 생겼어요’라고 단정하면 사실과 어긋난다. 현재 버전의 동작은 미확인.</td>
@@ -173,7 +173,7 @@
 <h2 id="위젯-후보">위젯 후보</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>후보</th>
 <th>보여 줄 것</th>
 <th>크기</th>
@@ -182,35 +182,35 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>오늘 밤 별자리</td>
 <td>이달의 별자리 이름, 열린 회차 n/5, 다음 공개일까지 남은 날</td>
 <td>작은·중간, 잠금 화면 한 줄</td>
 <td>날짜로 계산. 하루 한 번과 공개일 0시</td>
 <td>루미의 탐험 수첩 → 별자리 달력</td>
 </tr>
-<tr>
+<tr class="even">
 <td>루미의 귀환 소식</td>
 <td>탐험 중인 별과 목적지, 돌아온 별 수(받을 보상 건수)</td>
 <td>작은·중간</td>
 <td>출발·수령 때 앱이 갱신 요청. 귀환 예정 시각에 상태 전환</td>
 <td>루미의 귀환 결과</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>나의 별</td>
 <td>고른 별 하나의 원화·이름(별명)·Lv·성장 단계</td>
 <td>작은</td>
 <td>합치기·성장 때 앱이 갱신</td>
 <td>그 별의 상세</td>
 </tr>
-<tr>
+<tr class="even">
 <td>골드 저금통</td>
 <td>모인 골드와 가득 차는 시각</td>
 <td>작은, 잠금 화면 원형</td>
 <td>생산 속도와 마지막 수령 시각으로 계산</td>
 <td>은하계</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>생활 수첩 한 장</td>
 <td>아직 읽지 않은 소식 카드의 제목 한 줄</td>
 <td>중간</td>
@@ -231,39 +231,39 @@
 <p>위젯도 게임 디자인 가이드의 기준을 그대로 옮긴다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>기준</th>
 <th>근거</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>바탕</td>
 <td>화면 <code>#101216</code>, 카드 면 <code>#161A1F</code></td>
 <td><a href="design/tokens.html">기초 토큰</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>색의 역할</td>
 <td>선택·진행은 파랑 <code>#8DBDFF</code>, 받을 보상은 노랑 <code>#F1D397</code>, 반짝이는 <code>#8ECBFF</code></td>
 <td><a href="design/color.html#action-and-reward-colors">파랑과 노랑의 역할</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>글자 위계</td>
 <td>제목 하나 → 상태 한 줄 → 보조 정보(날짜·남은 시간). 작은 위젯은 두 줄 안에서 끝낸다.</td>
 <td><a href="design/type-spacing.html#hierarchy">화면의 읽는 순서</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>모서리와 여백</td>
 <td>시스템 위젯 모서리를 따르고, 안쪽 여백은 16px</td>
 <td><a href="design/tokens.html#radius-roles">역할별 모서리</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>문구</td>
 <td>게임 안 표현을 쓴다(예: ‘루미에게 돌아온 별이 있어요’). 확인되지 않은 상태를 단정하지 않는다.</td>
 <td><a href="design/principles.html#ui-copy">문구와 버튼이 약속하는 행동</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>언어</td>
 <td>한국어·영어. 게임의 언어 설정을 따른다.</td>
 <td><a href="save-release.html#2026-11-27--게임-전체-영어-지원과-언어-설정-위치">언어 설정</a></td>
@@ -275,34 +275,34 @@
 <li><p>게임(<code>web/</code>)이 위젯에 필요한 요약을 정한다. 기록 전체가 아니라 아래 같은 작은 값만 넘긴다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>값</th>
 <th>예</th>
 <th>쓰는 위젯</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>이달의 별자리·열린 회차</td>
 <td>오리온자리 · 2/5</td>
 <td>오늘 밤 별자리</td>
 </tr>
-<tr>
+<tr class="even">
 <td>탐험 중인 별·목적지·귀환 예정 시각</td>
 <td>솔라 · 작은 소행성 · 21:04</td>
 <td>루미의 귀환 소식</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>받을 귀환 보상 건수</td>
 <td>2</td>
 <td>루미의 귀환 소식</td>
 </tr>
-<tr>
+<tr class="even">
 <td>고른 별의 종류·별명·Lv</td>
 <td>솔라 · Lv.2</td>
 <td>나의 별</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>언어</td>
 <td>ko</td>
 <td>전체</td>

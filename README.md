@@ -2,12 +2,12 @@
 
 별을 수집하고 돌보는 게임의 기획, 코드에서 확인한 기능, 변경 요청과 확인할 사항을 정리합니다.
 
-- 기준 날짜: 2026-11-24
-- 최종 수정일: 2026-12-02
+- 기준 날짜: 2026-12-12
+- 최종 수정일: 2026-12-12
 - 출처: [자료 목록](wiki/sources.md), [위키 구성 요청](raw/2026-11-18-wiki-request.md)
-- 확인한 버전은 비공개 테스트 사이트와 공개 GitHub Pages **v1.13.81**입니다. [저장과 배포](wiki/save-release.md)
+- 현행 개발 기준: Vercel 테스트 브랜치 **1e23873 / perf510**(5-10 코드, 5-11 반복 QA). 공개 main **b74f0dc / 1.13.81-3ddbaa1-public.1**(경제 1~3.5단계). [저장과 배포](wiki/save-release.md#current-preview)
 
-가장 최근에 확인한 공개 웹 빌드는 **1.13.81-434e6564**입니다. [모험 엽서 한·영 제목 150장](wiki/currency-adventure.md#postcard-titles) · [공개 배포와 검증](wiki/save-release.md#postcard-release)
+테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [현행 플레이 구조](wiki/overview.md#current-preview) · [5-11 QA 기록](https://github.com/crazyjamy/lmmwiki/blob/c43b141705054e1f761d69467c70dd862f2f5869/wiki/log.md#perf511)
 
 ## 여기서 시작하세요
 

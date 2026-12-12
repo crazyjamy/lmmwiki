@@ -13,76 +13,87 @@
 <a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
 </nav></header>
 <div class="wiki-shell">
-<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../../index.html">전체 목차</a></li><li><a href="../overview.html">게임 개요</a></li><li><a href="../../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="../dust-growth.html">별 수집과 성장</a></li><li><a href="../../stories.html">캐릭터 이야기</a></li><li><a href="../monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="../room-furniture.html">방과 가구</a></li><li><a href="../nari-missions.html">나리의 미션 정책</a></li><li><a href="../currency-adventure.html">재화와 모험</a></li><li><a href="../widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="index.html" aria-current="page">디자인 가이드 개요</a><ul class="side-sections"><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#기초">기초</a></li><li><a href="#적용">적용</a></li><li><a href="#기록">기록</a></li><li><a href="#새-자료를-반영할-때">새 자료를 반영할 때</a></li></ul></li><li><a href="tokens.html">기초 토큰</a></li><li><a href="color.html">색상과 명도</a></li><li><a href="type-spacing.html">글자와 여백</a></li><li><a href="motion.html">모션과 접근성</a></li><li><a href="art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="principles.html">화면 원칙과 문구</a></li><li><a href="components.html">컴포넌트와 패턴</a></li><li><a href="screens.html">화면별 기준</a></li><li><a href="changelog.html">디자인 변경 기록</a></li><li><a href="examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="../save-release.html">저장과 배포</a></li><li><a href="../release-history.html">배포 이력</a></li><li><a href="../open-questions.html">확인이 필요한 사항</a></li><li><a href="../log.html">변경 기록</a></li><li><a href="../sources.html">자료 목록과 출처</a></li><li><a href="../../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../../index.html">전체 목차</a></li><li><a href="../overview.html">게임 개요</a></li><li><a href="../../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="../dust-growth.html">별 수집과 성장</a></li><li><a href="../../stories.html">캐릭터 이야기</a></li><li><a href="../monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="../room-furniture.html">방과 가구</a></li><li><a href="../nari-missions.html">나리의 미션 정책</a></li><li><a href="../currency-adventure.html">재화와 모험</a></li><li><a href="../widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="index.html" aria-current="page">디자인 가이드 개요</a><ul class="side-sections"><li><a href="#현행-테스트-적용-기준--2026-12-12">현행 테스트 적용 기준 · 2026-12-12</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#기초">기초</a></li><li><a href="#적용">적용</a></li><li><a href="#기록">기록</a></li><li><a href="#새-자료를-반영할-때">새 자료를 반영할 때</a></li></ul></li><li><a href="tokens.html">기초 토큰</a></li><li><a href="color.html">색상과 명도</a></li><li><a href="type-spacing.html">글자와 여백</a></li><li><a href="motion.html">모션과 접근성</a></li><li><a href="art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="principles.html">화면 원칙과 문구</a></li><li><a href="components.html">컴포넌트와 패턴</a></li><li><a href="screens.html">화면별 기준</a></li><li><a href="changelog.html">디자인 변경 기록</a></li><li><a href="examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="../save-release.html">저장과 배포</a></li><li><a href="../release-history.html">배포 이력</a></li><li><a href="../open-questions.html">확인이 필요한 사항</a></li><li><a href="../log.html">변경 기록</a></li><li><a href="../sources.html">자료 목록과 출처</a></li><li><a href="../../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="디자인-가이드">디자인 가이드</h1>
+<p><a id="current-preview"></a></p>
+<h2 id="현행-테스트-적용-기준--2026-12-12">현행 테스트 적용 기준 · 2026-12-12</h2>
+<ul>
+<li><a href="components.html#shared56">공통 표면과 콘텐츠 역할</a>: card/group/muted/surface/row의 공통 경계와 바탕, title/description/meta/media/actions/action/footer, 구역 제목 역할. 기능 화면 전용 CSS에서 카드 스타일을 중복 정의하지 않는다.</li>
+<li><a href="tokens.html#current-preview">기초 토큰</a>, <a href="type-spacing.html#current-preview">글자와 여백</a>: 구역 18·항목 16·설명 14·메타 12px. 기본 행동 44px, 주요 행동 48px. 공방 표지 최소 84px.</li>
+<li><a href="screens.html#map56">성장 지도·나리</a> 및 <a href="screens.html#shared56">지도 외 화면</a>: 공통 그룹·행·진행 표시의 재사용, 좁은 화면의 가격 및 영문 구매 버튼 규칙.</li>
+<li><a href="motion.html#perf510">5-9/5-10 모션과 렌더링</a>: 보이는 도감 카드만 등장 효과, 나리 첫 콘텐츠 구성 후 포커스, 닫힌 화면의 강조 작업 생략. 기존 모션 토큰과 감소 설정 유지.</li>
+<li>새 콘텐츠 화면은 <a href="screens.html#studio42ui">공방</a> · <a href="screens.html#album44">추억 앨범</a> · <a href="screens.html#zone46">공간</a> · <a href="screens.html#style47">공간 꾸미기</a> · <a href="screens.html#sky48">개인 별자리</a> 참고.</li>
+</ul>
+<p>기준은 <a href="../save-release.html#current-preview">현재 Vercel 테스트</a>이며 공개판과 구분한다. 이번 문서 정리는 게임 스타일을 변경하지 않는다.</p>
+<p>2026-12-10 추가 기준 · <a href="art-icons.html#emotion-library-32">별 감정 32종 원화 시트</a> · <a href="motion.html#star-emotion-motion">별 모션·접근성</a> · <a href="screens.html#record-tab-states">루미 기록 탭 4상태</a> · <a href="screens.html#gift-ornament-ui-review">선물 및 장식 모바일 검토안</a> · <a href="art-icons.html#ornament-design-sheet">설치물 장식 69개 외형</a>. 상태별로 공개/테스트/검토를 구분한다.</p>
 <p>「별이 머무는 곳」 게임 화면의 색상·글자·여백·모션 기준과 컴포넌트, 화면별 적용 기록을 주제별로 나눠 정리합니다.</p>
 <ul>
 <li>기준 날짜: 항목별 표기</li>
-<li>최종 수정일: 2026-12-02</li>
+<li>최종 수정일: 2026-12-12</li>
 <li>출처: 하위 문서의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>를 내용 변경 없이 주제별 문서로 나눴습니다.</li>
 </ul>
 <h2 id="한눈에-보기">한눈에 보기</h2>
 <p>아래 값은 하위 문서에 기록된 기준을 모은 것입니다. 바꿀 때는 해당 문서를 먼저 고칩니다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>기준</th>
 <th>문서</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>글꼴</td>
 <td>DM Sans → Noto Sans KR → sans-serif</td>
 <td><a href="tokens.html">기초 토큰</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>읽는 본문</td>
 <td>16px · <code>--type-reading</code></td>
 <td><a href="type-spacing.html#hierarchy">글자와 여백</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>간격 단계</td>
 <td>4 · 8 · 12 · 16 · 24px</td>
 <td><a href="type-spacing.html#contrast-spacing">글자와 여백</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>최소 터치 높이</td>
 <td>44px · <code>--size-reading-target</code></td>
 <td><a href="tokens.html">기초 토큰</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>본문 대비</td>
 <td>배경과 4.5:1 이상</td>
 <td><a href="type-spacing.html#contrast-spacing">글자와 여백</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>주요 행동</td>
 <td>파랑 <code>#265AA3</code></td>
 <td><a href="color.html#action-and-reward-colors">색상과 명도</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>지금 받기·새 소식</td>
 <td>노랑 <code>#F1D397</code></td>
 <td><a href="color.html#action-and-reward-colors">색상과 명도</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>지속 혜택</td>
 <td>연보라 <code>#D6C4FF</code></td>
 <td><a href="color.html#shop-benefits">색상과 명도</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>모서리</td>
 <td>버튼 12 · 카드·목록 그룹 16 · 팝업 24px</td>
 <td><a href="tokens.html#radius-roles">기초 토큰</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>모션</td>
 <td><code>motion-tokens.css</code>의 역할 토큰</td>
 <td><a href="motion.html#motion-tokens">모션과 접근성</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>행동별 모션</td>
 <td>컴포넌트와 사용자 행동마다 <code>--motion-*</code> 토큰 연결 (공개판)</td>
 <td><a href="motion.html#interaction-motion">모션과 접근성</a></td>
@@ -112,7 +123,7 @@
 <h2 id="새-자료를-반영할-때">새 자료를 반영할 때</h2>
 <p>같은 주제의 문서에서 기준을 고치고, 날짜와 근거를 함께 적습니다. 어느 문서에도 맞지 않는 화면 변경은 <a href="changelog.html">디자인 변경 기록</a>에 남깁니다. 문서를 추가하거나 옮기면 이 목록과 <a href="../../index.html">전체 목차</a>를 함께 갱신합니다.</p>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#기초">기초</a></li><li><a href="#적용">적용</a></li><li><a href="#기록">기록</a></li><li><a href="#새-자료를-반영할-때">새 자료를 반영할 때</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#현행-테스트-적용-기준--2026-12-12">현행 테스트 적용 기준 · 2026-12-12</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#기초">기초</a></li><li><a href="#적용">적용</a></li><li><a href="#기록">기록</a></li><li><a href="#새-자료를-반영할-때">새 자료를 반영할 때</a></li></ul></aside>
 </div>
 <script src="../../wiki.js" defer></script>
 </body></html>

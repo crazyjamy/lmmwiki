@@ -15,6 +15,215 @@
 <div class="wiki-shell">
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html" aria-current="page">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="저장과-배포">저장과 배포</h1>
+<p><a id="current-preview"></a></p>
+<h2 id="현행-기준--2026-12-12">현행 기준 · 2026-12-12</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>채널</th>
+<th>확인한 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">Vercel 일반 테스트</a></td>
+<td><code>codex/vercel-preview</code> <a href="https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd"><code>1e23873</code></a>, <a href="https://vercel.com/star-1fcf/dustgame-web/DvEPoqKaAC2QWT16dnots8QqBpxF">Vercel success</a>, 실제 페이지 모듈 키 <code>perf510</code> 확인</td>
+</tr>
+<tr class="even">
+<td><a href="https://crazyjamy.github.io/dustgame/">공개 게임</a></td>
+<td>main <a href="https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0"><code>b74f0dc</code></a>, 공개 빌드 <code>1.13.81-3ddbaa1-public.1</code>, <a href="log.html#public35">이전 Pages 성공 기록</a></td>
+</tr>
+<tr class="odd">
+<td>구형 ChatGPT Site·ZIP</td>
+<td>과거 배포 자료. 현행 테스트 기준으로 사용하지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>테스트의 <code>web/VERSION.json</code>은 앱 1.13.81 / build 1.13.81-24499e50 / sourceCommit 24499e50을 그대로 담고 있으므로 해당 파일만으로 실제 최신 배포를 판정하지 않는다. 실제 커밋, 배포 체크와 로드된 모듈 키를 함께 확인한다. 이번 문서 점검에서는 테스트 소스에서 npm test 744/744 통과(실패·건너뜀 0), 일반 모드 한국어 PC 화면 진입을 확인했다. 공개 게임은 이전 배포 기록과 원격 main의 버전 파일을 대조했으며 이번에는 공개 라이브 플레이를 재실행하지 않았다.</p>
+<p>4단계 장기 콘텐츠와 5단계 저장·UI·성능 개선은 테스트판 범위다. <a href="#lock52">탭 잠금·수령 보호</a> · <a href="#perf58">모듈 버전 정리</a> · <a href="design/motion.html#perf510">5-10 모션</a> · <a href="#perf511">5-11 반복 QA</a>. 공개 채택·배포는 별도 요청 및 검증 이후 진행한다.</p>
+<p><a id="perf511"></a></p>
+<h2 id="2026-12-12--5-11-반복-플레이와-저장-회귀-테스트판"><span class="heading-date">2026-12-12</span>5-11 반복 플레이와 저장 회귀 (테스트판)</h2>
+<p>5-10 이후 반복 화면 전환, 팝업 종료, 장시간 반복에 따른 DOM/리스너 보존, 재접속 및 재화 소비, 탐험 귀환 보상 중복을 점검했다. <a href="log.html#perf511">상세 검증</a> · <a href="sources.html#perf511">재실행 방법</a>.</p>
+<ul>
+<li>화면을 닫은 뒤 모달 내부가 비워지고 게임 영역의 inert가 해제되는지, 도감에서 다른 메뉴로 이동할 때 상단으로 돌아가는지, 스크롤 끝의 카드와 나리의 탭이 계속 동작하는지 확인한다.</li>
+<li>성능 비교는 동일한 장면·뷰포트, 워밍업 이후, 같은 화면 복귀 시점과 GC 후의 DOM·JS 이벤트 리스너·힙 수치로 구분한다. 측정 장치나 입력 방식이 다른 값은 직접 비교하지 않는다. 실제 클릭 측정의 추가 대기·계측이 DOM 결과를 왜곡할 수 있으므로 간단한 포인터 클릭 및 DOM 이벤트 실행을 각각 분리한다.</li>
+<li>저장 검증에서 사용자 실기록, 공개 게임의 진행도 및 보안 설정은 변경하지 않는다. 보상 수령·소비는 별도 일반 모드 합성 저장 또는 DEV에서만 실행한다.</li>
+<li>이번에는 게임 코드, 재화 정책과 배포 브랜치를 유지했다. 기기별 메모리 사용량과 30분 이상 실제 플레이는 미확인이다. 공개 준비 시 5-7의 파일·캐시 차이, 정확한 후보 커밋의 전체 테스트와 배포 검증 및 별도 공개 승인을 여전히 요구한다.</li>
+</ul>
+<p><a id="perf58"></a></p>
+<h2 id="2026-12-12--5-8-테스트판-모듈-캐시-정리"><span class="heading-date">2026-12-12</span>5-8 테스트판 모듈 캐시 정리</h2>
+<p>5-7에서 발견한 중복 요청과 구버전 혼용 위험을 줄이기 위해 웹 진입 스크립트와 하위 모듈 주소에 같은 버전 perf58을 적용했다. 이후 모듈 변경 시 버전 키도 함께 갱신한다. tests/release-cache.test.mjs에서 동적 불러오기와 DEV 장면까지 검사한다. 앱 전용 모듈 2개는 제외한다.</p>
+<p>게임 정책과 저장 형식은 유지했다. 공개 전에는 아래 5-7의 공개 전용 파일 및 버전 구분, 인증 후 플레이 확인과 별도 승인이 남아 있다. <a href="log.html#perf58">측정 결과</a></p>
+<p><a id="perf57"></a></p>
+<h2 id="2026-12-12--5-7-성능-및-공개-준비-점검--공개-보류"><span class="heading-date">2026-12-12</span>5-7 성능 및 공개 준비 점검 · 공개 보류</h2>
+<p><a href="log.html#perf57">측정 결과</a> · <a href="sources.html#perf57">비교 기준</a> · <a href="#development-workflow">배포 절차</a></p>
+<p>공개판과 테스트판의 web 경로 55개에 차이가 있다. 저장 복원은 통과했다. 아래 조치는 로컬에서만 검토했으며 게임 브랜치에는 적용하지 않았다.</p>
+<ol type="1">
+<li><strong>이전 캐시와 중복 요청</strong>. 일반 진입에서 같은 모듈 13종이 다른 주소로 중복 요청됐다. 특히 room-growth.mjs와 dust-life.mjs는 기존 공개판과 내용이 달라졌지만 버전 없는 주소가 남아 있었다. 이번 재현에서 초기화 오류는 없었다. 공개 후보에서는 진입 스크립트와 하위 모듈의 주소를 파일별로 하나씩만 사용하고 변경된 모듈을 참조하는 상위 경로까지 갱신한다. 매 변경마다 전체 캐시를 비우는 방식의 비용은 별도로 고려한다.</li>
+<li><strong>공개 파일 구분</strong>. 공개 main을 기준으로 공개 전용 desktop-layout.css, 배포 문서, tests/fixtures/gift-motion-preview.html 및 대응 star-eyes 테스트를 보존한다. 검토용 web/gift-motion-preview.html은 공개 파일에서 제외한다. web/VERSION.json의 테스트판 원본은 24499e50을 가리키므로 실제 채택한 소스와 공개 빌드 번호를 기록해야 한다. iOS·위젯 변경은 웹 배포와 분리한다.</li>
+<li><strong>남은 검증</strong>. 변경 채택 시 정확한 대상 커밋에서 전체 테스트와 Vercel 일반 모드 확인이 필요하다. 공개 승인 이후에만 Pages에 반영한다. 장시간 플레이, 저사양 실기기 스크롤과 메모리는 미측정이다.</li>
+</ol>
+<p><a id="lock52"></a></p>
+<h2 id="2026-12-12--5-2-탭-간-저장과-보상-보호-테스트판"><span class="heading-date">2026-12-12</span>5-2 탭 간 저장과 보상 보호 (테스트판)</h2>
+<p>여러 탭이 동시에 이전 기록을 확인하고 각각 덮어쓰던 문제를 수정했다. 일반 저장·자동 저장·불러오기·초기화는 같은 브라우저 저장 영역에서 한 번에 하나씩 처리한다. 쓰기 직전에 최신 기록을 다시 확인한다. 먼저 저장된 행동을 유지하고, 충돌한 탭에는 ‘최신 기록 불러오기’를 표시한다. 다시 열어 받지 않은 보상만 수령하면 된다. 결제나 수령을 자동 반복하지 않는다.</p>
+<p>골드·바닥 반짝이·생활 수첩 일괄 수령은 저장에 성공한 뒤 지갑과 수령 표시를 갱신한다. 저장 공간이 부족하면 받기 전 상태로 돌아간다. 별의 부탁과 은하계 이야기 보상에도 같은 검사를 적용했다. 보상량·해금 조건·기록 형식은 그대로다.</p>
+<p>Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션으로 순서를 정한다. 두 방식 모두 사용할 수 없으면 잠금 없이 덮어쓰지 않는다. 구버전 탭은 이 잠금에 참여하지 않으므로 업데이트 전 열어 둔 탭은 최신판으로 다시 연다. <a href="log.html#lock52">검증</a> · <a href="sources.html#lock52">근거</a></p>
+<p><a id="sync52"></a></p>
+<h2 id="2026-12-12--다른-탭의-저장-보호-테스트판"><span class="heading-date">2026-12-12</span>다른 탭의 저장 보호 (테스트판)</h2>
+<p>일부 진행 항목만 비교하던 방식을 바꿔 마지막 접속 시각만 제외하고 이전에 읽은 저장 전체를 비교한다. 변경을 감지하면 오래된 탭의 쓰기를 멈춘다. ‘최신 기록 불러오기’로 다시 열고 마지막 행동의 반영 여부를 확인한다. 두 탭의 행동을 자동으로 합치거나 결제를 재실행하지 않는다. <a href="sources.html#sync52">근거</a> · <a href="log.html#sync52">검증</a></p>
+<h2 id="2026-12-12--경제-135단계-공개판-검증"><span class="heading-date">2026-12-12</span>경제 1~3.5단계 공개판 검증</h2>
+<p>혜린님의 경제 구조 공개 요청으로 테스트 3ddbaa1의 경제 변경 45개 파일과 공개 VERSION을 반영했다. <a href="https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0">공개 b74f0dc</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48906129448">Pages 배포 성공</a> · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · 빌드 1.13.81-3ddbaa1-public.1. 기존 공개 전용 파일, 분석 설정, 네이티브 앱과 itch.io는 유지했다. 4단계 콘텐츠는 제안 중이다.</p>
+<ul>
+<li>공개 후보 npm test 첫 실행은 검증용 작업본에 모바일 위젯 모듈이 없어 실패했다. 해당 모듈을 포함해 재실행한 결과 676개 통과, 실패 0, 건너뜀 0. node scripts/simulate-economy.mjs에서 신규 게임 15회 결과가 <a href="log.html#balance35">테스트 기록</a>과 일치했다.</li>
+<li>공개판 한국어 화면에서 작은 상점 → 별 1/2, 가구 1/2, Lv.2 확장 시 240골드 차감 후 35골드 예상, 반짝이 56개 부족 및 버튼 비활성 확인. 설정 → 성장과 골드 안내에서 5분 단위 수신기와 일반 39,350골드·제작 900골드, Lv.6 확장 4,800골드를 확인했다. 보관함 → 보유 설치물 → 행성 고리 → 강화 관리에서 은하계 Lv.3 조건 확인. 새로고침 후 솔라 빛방울·행성 고리·275골드·반짝이 24개 유지.</li>
+<li>실제 사용자 재화 차감·보상 수령은 실행하지 않았다. 해당 계산·저장 복원은 자동 테스트로 확인했다. 공개판 영문 화면·모바일 실기기·장기 플레이는 미확인.</li>
+</ul>
+<h2 id="2026-12-11--후속-개선-공개판-검증-완료"><span class="heading-date">2026-12-11</span>후속 개선 공개판 검증 완료</h2>
+<ul>
+<li>사용자 공개 승인에 따라 테스트 ec15819의 변경 경로 28개와 공개 VERSION 갱신을 기존 공개 main 6a4a242에 적용. 공개 전용 파일·GA·네이티브 유지. <a href="https://github.com/crazyjamy/dustgame/commit/b9d655cdf581f77c1ebbcbeed35b97defae3a070">b9d655c</a>, Pages run 48723487594 success, npm test 171/171, 캐시 키 <code>copy-polish-1</code>.</li>
+<li>실제 공개 브라우저 새로고침 후 새 캐시 키 로딩 및 기존 골드 275·반짝이 24·솔라 빛방울·미수령 임무 보상·저장 완료 상태 유지. 설정을 닫지 않고 KO→EN→KO 전환, 원본 백업 안내/버튼과 성장 안내 완전 영문 확인(성장 안내 화면 한글 없음). 원래 한국어로 복원; 재화·보상 수령/소비·배웅·초대·초기화 미실행. 실제 충돌 유발·실기기·복구 실행은 미검증.</li>
+<li>다중 탭 보호는 기존 조건 유지 및 자동 회귀 검증; 실제 충돌 검증은 별도 테스트 기록에서 진행할 것.</li>
+</ul>
+<h2 id="2026-12-11--후속-언어-보완-및-다중-탭-회귀-테스트"><span class="heading-date">2026-12-11</span>후속 언어 보완 및 다중 탭 회귀 (테스트)</h2>
+<p>설정/성장·골드/백업 실패의 혼용 문구를 공용 번역 사전의 완전한 문장으로 바꾸고 원문을 보존하여 재진입 없이 양방향 언어 전환. 기존 다중 탭 충돌 검사를 save-files의 <code>hasConcurrentProgress</code>로 모아 재사용 및 테스트 가능하도록 변경; 다른 탭의 별 배웅·초대, 선물·모험·하늘 기록이 변경된 경우 기존처럼 새로고침, 충돌 조건 자체는 동일. 실제 다중 탭/실기기 동작 검증 아님. 관련 모듈 참조 캐시 키 <code>copy-polish-1</code> 일관 갱신. 테스트 <a href="https://github.com/crazyjamy/dustgame/commit/ec158197f65cd6a24f8819e050030fcd99df830e">ec15819</a> Vercel success, npm test 171/171. 브라우저 접속은 Vercel 인증 필요로 미완료. 공개 main 6a4a242 유지.</p>
+<p><a id="farewell-public-release"></a></p>
+<h2 id="2026-12-11--공개-배포-및-실화면-검증-완료"><span class="heading-date">2026-12-11</span>공개 배포 및 실화면 검증 (완료)</h2>
+<ul>
+<li>사용자 명시 승인(현재 개발 초기·사용자 적음)에 따라 공개 main 반영. 기존 공개 1b7edad와 테스트 277ccf6의 공통 변경 경로 104개 SHA 대조: 82개 일치, 22개 차이. 공개 전용 DEPLOY 안내/desktop-layout.css/테스트 fixture 및 main의 fixture 참조 테스트 보존, public index GA 유지, 테스트용 모션 데모와 네이티브 iOS 변경 제외. 실제 main 기준 27개 변경 파일, 첫 공개 커밋 <code>3df7ab939030679934cfbab0a46216d4a3da766c</code>, Pages run 48711707800 success, npm test 166/166. 실제 이전 공개 엔진의 후계 별 데이터 → 새 엔진·원본 백업 → 양쪽 개체 배웅·0마리 JSON 왕복·동일 UID 초대까지 통과.</li>
+<li>첫 배포 직후 동일 공개 브라우저 새로고침에서 캐시된 star-lifecycle (star-gifts-1) 모듈에 departedOf export가 없어 초기화 실패. 저장 코드 실행 전 오류로 관찰; 새 모듈과 이전 캐시 혼용이 원인. 강제 구형 다운그레이드 대신 즉시 수정: 관련 29개 module dependency closure 참조의 캐시 키를 public-farewell-2로 통일, star-detail CSS 버전 갱신 및 정적 캐시 일관성 회귀 추가.</li>
+<li>최종 <a href="https://github.com/crazyjamy/dustgame/commit/6a4a2425d6dea82514e47303abd2ca61df9f99f6">main <code>6a4a242</code></a> · Pages run 48711976474 success · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · build 1.13.81-277ccf6-public.2. npm test 167/167(실패·건너뜀 0). 실제 공개 브라우저 이전 주소 그대로 새로고침: 신규 dust.mjs?v=public-farewell-2, 골드 275·반짝이 24·솔라 빛방울·행성 고리·미수령 골드 180·반짝이 드랍 2개 보존; 자동 저장 정상. 설정에 업데이트 전 원본 내보내기 동작 노출(다운로드 자체는 미실행). 도감 50 카드 card/muted, 솔라 상세 card/group/row 및 성장 1/5, 한국어 성장 안내 수정 확인, PC 1363×936에서 팝업 640×700·문서 가로 넘침 없음. English 전환 후 설정 재진입에서 원본 내보내기 안내/버튼 정상, 성장 완료 안내 영문 정상. 즉시 언어 전환과 기존 성장 설명 일부 한영 혼용 잔여. 한국어·은하계 화면 복귀 및 기록 동일 확인. 실제 사용자 저장에 초기화/배웅/소비/수령 없음.</li>
+<li>동일 캐시 수정 테스트판에도 동기화 <a href="https://github.com/crazyjamy/dustgame/commit/9e0c5c14f19c5eccb382f89f57623052a606989d"><code>9e0c5c1</code></a> Vercel success, npm test 167/167. 테스트 모션 fixture 및 공개 전용 파일은 각 브랜치 별도 유지. 실제 공개 성숙 개체 배웅/재초대, 실기기/다중 탭 및 복구 리허설은 미검증(자동 회귀/이전 DEV 결과 별도). 복구 배포 시에도 새 릴리스 캐시 키 적용 필수, 구형 공개판으로 되돌리지 않음.</li>
+</ul>
+<p><a id="farewell-v2-recovery"></a></p>
+<h2 id="2026-12-11--저장-보호-및-호환-복구-테스트-적용"><span class="heading-date">2026-12-11</span>저장 보호 및 호환 복구 (테스트 적용)</h2>
+<ul>
+<li>사용자 최종 의견 진행 확정. 정상 구형 기록을 restore한 뒤 최초 v2 전환 전에 원본 문자열을 <code>tiny-dust-before-farewell-v2</code> 별도 키에 한 번 저장하며 읽기 확인. 기존 import/reset 복구 키 및 현재 게임 키를 덮어쓰지 않는다. 신규 게임은 farewellVersion=2로 생성되어 불필요한 백업 없음. DEV는 일반 기록/백업에 접근하지 않는다. 백업 쓰기 실패 시 자동 저장 중단, 원본 내보내기·저장 공간 확보·새로고침 안내. 손상/보호 중 일반 내보내기 역시 원본을 내보낸다. 설정의 업데이트 전 원본 내보내기는 과거 스냅샷이며 현재 기록 보관은 별도 일반 내보내기 사용.</li>
+<li><a href="https://github.com/crazyjamy/dustgame/tree/recovery/farewell-v2">호환 복구 브랜치 recovery/farewell-v2</a> = <code>52700ec550cb450400ada3dbb6067eb26b1db8d0</code> (직전 안정 테스트판, 구형 공개판 아님). 이 커밋의 엔진·save-files를 직접 받아 SHA 일치 확인 후 신규 관측 완료, 0마리 내보내기/불러오기, 동일 UID 재초대 및 신규 엔진 재복원을 성공 확인. 복구는 데이터를 다운그레이드하지 않고 v2 호환 번들을 <strong>동일 공개 주소</strong>에 재배포하는 방식. 다른 주소의 localStorage는 분리되어 있으므로 별도 복구 URL 접속만으로 기록은 복구되지 않는다.</li>
+<li>장애 대응: 사용자에게 현재 JSON 내보내기 및 다른 탭 종료 안내 → 기록 원본 보존 → 공개 전용 변경과 호환 복구 브랜치 대조 → 승인된 배포 작업에서 호환 web/ 번들을 새 커밋으로 동일 주소에 배포(강제 브랜치 되돌리기 금지) → 배웅/0마리/재초대/내보내기/재접속 및 재화 확인. 원본 백업을 임의로 복원·삭제하지 않는다. 이후 저장 호환 변경마다 복구 버전 갱신.</li>
+<li>테스트 커밋 <a href="https://github.com/crazyjamy/dustgame/commit/277ccf6611300d9e8890abc3d7c50eee46c20f08">277ccf6</a> Vercel success; npm test 166/166, 실패/건너뜀 0. 추가 자동 테스트 3개: 원본 및 기존 import 백업 유지, quota 예외 원본 유지, 신형 생성/0마리/재초대 왕복. 실제 Vercel 테스트 접속은 새 클라우드 브라우저에서 로그인 보호로 차단; 화면/실기기/일반 플레이 기록·실제 다중 탭 장애/복구 번들 동일 주소 배포 검증 미완료. 별도 명시적 공개 승인과 공개 전용 24개 변경 대조 필요. 공개 main 미변경.</li>
+</ul>
+<p><a id="final-release-gate-20261211"></a></p>
+<h2 id="2026-12-11--공개-전-최종-저장-호환-점검-검증-결과--공개-보류"><span class="heading-date">2026-12-11</span>공개 전 최종 저장 호환 점검 (검증 결과 · 공개 보류)</h2>
+<ul>
+<li>검증 대상: 테스트 <code>52700ec550cb450400ada3dbb6067eb26b1db8d0</code>, 공개 <code>1b7edad182f7f91baade5034fcd9c17fc31683c3</code>. 실제 공개 커밋에서 엔진·생명주기·저장 파일 및 재귀 import 의존 모듈 35개를 받아 Git blob SHA 일치 확인 후 별도 실행. 테스트 코드 npm test 163/163 통과.</li>
+<li>실제 공개 엔진 생성 일반 저장 → 신형 restore: 정상(UID 1, 골드 60). 공개 엔진의 실제 최초 배웅으로 생성한 후계 UID 2 → 신형 restore: 정상(UID 2 유지, UID 1 보관), UID 1 재초대 및 재저장 정상(UID 2,1).</li>
+<li>신형 관측 완료(동일 UID 유지) → 구형 restore/가져오기: <code>invalid final observation record</code>. 신형 마지막 개체 배웅(0마리) → 구형 restore/가져오기: <code>invalid dusts</code>. 신형 0마리 내보내기/가져오기 → 신형 정상, 동일 UID 재초대/재저장 정상. 신형 재초대 이후 구형 restore도 거부.</li>
+<li>P0 배포 조건: 신형 데이터를 생성한 사용자에게 구형 공개 번들을 그대로 롤백하지 않는다. 신형 읽기/쓰기 및 아카이브 정책을 유지하는 호환 복구 빌드를 별도로 준비하고 일반 저장·내보내기·재접속을 검증한다. 임의 다운그레이드 변환/기록 삭제 금지. 배포 전 백업 및 장애 시 기록 보호 안내를 준비한다. 공개 브랜치와 테스트 브랜치가 갈라져 있어 단순 덮어쓰기/병합 전 공개 전용 변경을 대조한다.</li>
+<li>위 조건의 구체적 복구 패키지와 실기기 일반 저장·실제 다중 탭/장애 상황 검증은 아직 미완료. 이번 점검은 코드 및 배포 변경 없이 수행했으며 공개 반영 승인 아님.</li>
+</ul>
+<p><a id="farewell-migration-qa"></a></p>
+<h2 id="2026-12-11--성장-완료배웅-분리-저장-및-qa-기준-확정--테스트-적용"><span class="heading-date">2026-12-11</span>성장 완료/배웅 분리 저장 및 QA 기준 (확정 · 테스트 적용)</h2>
+<ul>
+<li>변경 전 코드 점검: <code>web/star-lifecycle.mjs</code>의 <code>initFinalObservations</code>는 살아 있는 newUid가 필수, <code>farewellStatus</code>는 finalStar 잠금, <code>replaceFirstStar</code>는 자동 교체. <code>web/dust-engine.mjs</code> restore는 일반 0마리 저장을 거부(DEV allowEmpty만 허용), checkMix는 전체 완료 이후 출생 불가. <code>web/dust.mjs</code>의 탭 동시 입력 차단용 저장 identity도 newUid 전제. 완료/개체 소유 데이터를 분리하는 이행 설계 없이 기존 값만 삭제하면 저장 검증 실패 가능.</li>
+<li>구버전 기록의 oldUid/newUid·기존 배웅/후계 이력과 새 관측/개별 배웅 레코드를 버전 구분하여 이행. 살아 있는 UID는 그대로, 과거 UID는 새 탄생에 재사용하지 않고 명시적 재초대 시 동일 개체로만 복원. 종류 완료는 현재 살아 있는 개체 필요 없음. 일반 저장 및 내보내기/불러오기 0마리 허용 조건·검증과 되돌리기/손상 파일 보호 설계. 기존 세이브와 신형 세이브 각각 마이그레이션 반복 시에도 멱등, 기록·재화 보존.</li>
+<li>회귀 시나리오: 최초 관측 전 취소, 완료 후 함께/보관/배웅, 보관 만석, 기존 후계 별 및 작은 동종 별, 개별 배웅/중복 클릭/다중 탭/저장 실패 롤백, 탐험 귀환 미수령, 드랍·골드·일일 선물/부탁, 50종 완료·추가 탄생 제한, 빈 은하계(0마리/모두 보관/탐험), 0마리 재접속·백업/불러오기, 나리·도감·테마·설치물 해금 유지, 신규 종 추가·DEV 종료 후 일반 저장 유지. 한영 모바일 실제 경로 및 PC도 검증.</li>
+<li>구현: farewellVersion=2, departedStars UID별 스냅샷, 이전 기록 이행 및 동일 UID 재초대, 0마리 일반 저장/복원 보호. <a href="https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349">테스트 커밋 8b43458</a> · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.</li>
+<li>전체 50종 배웅 후 0마리 저장/복원·재초대, 이름/UID/엽서 불변, 기존 후계 별 및 옛 추억 이행, 만석 제한, 손상 저장 검증 자동 통과. 신규 관측 엽서 공통 한영 문구+종별 관측 문장; 50종 개별 원고 감수 남음.</li>
+</ul>
+<h2 id="2026-12-11--최종-qa-수정분-공개-배포"><span class="heading-date">2026-12-11</span>최종 QA 수정분 공개 배포</h2>
+<ul>
+<li>혜린님 명시 승인으로 <a href="https://github.com/crazyjamy/dustgame/commit/1b7edad182f7f91baade5034fcd9c17fc31683c3">공개 커밋 1b7edad</a> 적용. 이전 공개 779a61b 및 테스트 27633f0 비교, 스타일 보완 이후 변경 6개 파일만 반영(게임 3개, 테스트 3개). 공개 기존 파일·배포 설정·테스트 접근 보호 유지. Pages <a href="https://github.com/crazyjamy/dustgame/actions/runs/48702860415">workflow</a> success.</li>
+<li>가구 신규 디자인 구분 및 제작/구매 저장 실패 복구, 선물 재고/필요 재료 안내, 표정 투명도 복원. 비용·보상·해금·저장 형식 변경 없음. 테스트 자동 154/154, 390×844 실제 브라우저 기록 4상태·선물·장식·재접속 검증 통과 후 공개.</li>
+<li>실제 공개 브라우저 2560×1215 확인: 기존 저장 골드 10780·반짝이 317·솔라 성장 완료·별 6마리 및 설치물 유지, 선물 재고 암석 4개/나머지 0개, 선물 미선택 버튼 비활성. 루미 기록 탐험 6회·이전 5회·최근 30개 안내 유지, 직접 탐사 미노출. 공통 CSS 1,576 규칙 정상, 확인한 콘솔 오류 0. 보상·재료 소비 없음.</li>
+<li>공개 실기기 FPS, 전체 32종 감정 시각 검증 및 공개 4상태 전수 실화면은 미검증(테스트 브라우저 4상태 성공). 공개 후 모니터링 대상.</li>
+</ul>
+<h2 id="2026-12-11--최종-통합-qa-테스트판"><span class="heading-date">2026-12-11</span>최종 통합 QA (테스트판)</h2>
+<ul>
+<li>테스트 27633f060eab6dbbe8385960646180bf516dc9ac, Vercel Ready 확인. f0d9705 기준 변경 17개 파일을 복원하고 모두 Git blob 해시 일치 확인. npm test 154/154, 실패·건너뜀 0.</li>
+<li>승인된 Vercel 브라우저에서 비공개 배포 및 브랜치 연습 모드 실제 실행. 390×844 CSS viewport, 일반 저장과 분리된 DEV 탭 저장. 공통 CSS 467+530+450+129=1,576 규칙 로드 확인. 실제 iOS Safari/Android 실기기와는 구분.</li>
+<li>루미 기록의 4상태 실제 화면 확인: 둘 다 없음(탐험 일지만), 귀환 보상만, 첫 보상 수령 후 새 이야기만, 새 이야기를 읽기 전 두 번째 랜덤 탐험 귀환으로 둘 다 표시. 보상→이야기→탐험 일지 순. 1화 열람 후 새 이야기 제거, 남은 보상 유지. 직접 탐사 미노출, 마차부자리 달력·관측 비교 카드 정상. 첫 귀환 60→65골드와 암석 1개, 별빛 0→1, 탐험 일지 1회.</li>
+<li>가구: 보관함→보유 설치물→별빛 분광기 신규 결정 분광 프레임 제작. 감람석 9→6, 기본 복귀/신규 무료 재장착 후 재접속에도 6개 및 장착 상태 유지. Lv.2·골드 60·반짝이 6 유지. 기본/기존/신규 원화 차이 및 장식 Lv.1 잠금 확인.</li>
+<li>선물: 헬리아 Lv.5, 빈 재고 버튼 비활성 및 획득 안내; 상점에서 암석 1개를 6골드 구매(60→54), 선택 시 남은 수량 0 및 작은 돌의자 필요 3개 안내. 선물 반응 대사·선호 발견·오늘 선물 완료, 모션 중 쓰다듬기 잠금 후 활성 복귀 및 표정 레이어 0개 확인. 재접속 이후 Lv.5·골드54·반짝이6·일일 제한·선호 발견 유지. 확인한 콘솔 오류 0건.</li>
+<li>실제 화면 검증은 대표 개체/가구와 4상태이며 전체 별 및 가구는 기존 전수 엔진/정적 검사로 분리. 실기기 FPS/프레임 끊김, 32종 감정의 모든 시각 표현, OS 동작 감소 전환, 실제 구버전 보유 세이브 마이그레이션은 미검증(구버전 호환 시뮬레이션 및 자동 회귀 통과). 일반 저장·공개판·접근 설정 변경 없음. 이번 작업 게임 코드 수정 없음.</li>
+</ul>
+<h2 id="2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판"><span class="heading-date">2026-12-11</span>선물 50종 및 공유 재료 경제 집중 QA (테스트판)</h2>
+<p><a href="https://github.com/crazyjamy/dustgame/commit/8982563dfab9ae4ed2f8c76601655213fac872e1">테스트 커밋 8982563</a> · Vercel success. 공개판 779a61b 및 테스트 접근 정책 유지.</p>
+<ul>
+<li>50종 × 재료 3종 × XP 0/2/4/8/10 × 재고 0/1/3/4 = 3,000 독립 조건. 실제 선물 엔진으로 해금/재고/선호/대사 연결/재료 1 차감/골드·반짝이·성장·조합 재료 불변, 같은 한국 날짜 중복 방지 및 자정 이후 가능, 저장 복원 검사.</li>
+<li>3종 재료별 실제 구매 6개 + 지정 탐험 귀환 1개 − 선물 1개 − 신규 장식 3개 − 도안 가구 제작 3개 = 잔량 0. 탐험 중 선물 불가, 재제작·중복 차감 방지, 장식 기본 복귀/무료 재장착 및 재접속 소유권 정상.</li>
+<li>빈 재고 안내 추가(탐험·작은 상점), 소비 전 필요한 설치물명과 남은 수량을 한영 표시. 재료 부족으로 제작 불가한 경우 추가 경고 중복 제거. 제작·구매·배치·강화 workshop 저장 실패 시 상태 복원 및 실패 알림; 실제 UI 핸들러 VM 모의 실패 검사에서 제작/성공 렌더 미발생. 비용·해금·재료 수급·일일 제한 변화 없음.</li>
+<li>추가 테스트 3개, 전체 152/152 통과. 실제 모바일 클릭/저장 실패 재현/감정 모션 프레임은 미검증. 기존 7일 시뮬레이션은 가정 기반이며 실사용 데이터 아님.</li>
+</ul>
+<h2 id="2026-12-11--가구-꾸미기-23종-전수-qa-테스트판"><span class="heading-date">2026-12-11</span>가구 꾸미기 23종 전수 QA (테스트판)</h2>
+<p><a href="https://github.com/crazyjamy/dustgame/commit/c6c53ee541f4d903e248c0c3727acb7486fd3ca8">테스트 커밋 c6c53ee</a> · Vercel success. 공개 779a61b 유지, 접근 보호 변경 없음.</p>
+<ul>
+<li>23종의 기본/기존/신규 69외형을 실제 게임 SVG 원화 함수와 장식 레이어 함수로 Lv.2 80px, Lv.10 36px 각각 정적 렌더링(총 138개). 카드 배경 #1f242a, 원화 opacity .65 적용. 실제 브라우저의 non-scaling-stroke/배치/조명 및 터치 실화면과는 구분한다.</li>
+<li>별빛 분광기(prism): 기존 장식과 신형의 유사한 사선 프레임 → 세 꼭짓점의 결정으로 차별화, 중앙 분광선 유지. 궤도 실험실(workbench): 신규 트레이가 기존 계기판을 가림 → 하단 트레이로 이동하여 화면 노출. 나머지 21종 보존. 신규 장식의 이름·재료·비용·효과·좌표계 52×52 유지.</li>
+<li>23종 × Lv.1/2/10 × 재료 0/1/2/3/6 × 기존/신규 2종 = 690개 독립 상태 조합. 조건부 제작·재료 차감·실패 무변경 및 성공 시 재접속, 기본 복귀, 무료 재장착, 강화/배치/골드/반짝이 보존 검사. 추가 자동 테스트 2개, 전체 149/149 통과. 별모빌 제외.</li>
+<li>실제 모바일 장식 선택/제작/재접속 클릭 플레이 및 홈 배치·별과의 조화/실기기 스트로크 검증은 미완료. 본 작업은 정적 원화 렌더 및 엔진 테스트이며 실제 모바일 화면이라고 표기하지 않는다.</li>
+</ul>
+<h2 id="2026-12-11-공개판-공통-스타일-2차-회귀-qa">2026-12-11 공개판 공통 스타일 2차 회귀 QA</h2>
+<ul>
+<li>공개판 779a61b, 실제 공개 URL의 1363×936 브라우저에서 모은 별 → 솔라 Lv.2 → 좋아하는 설치물 → 설치물 보기 → 보유 설치물 → 가구 상세 및 복귀 정상. 별 상세 아이콘 16~20px, 가구 목록 10개 아이콘 모두 16px 및 grid 정상. Lv.2 선물 버튼 미노출, Lv.1 장식 해금 안내 유지.</li>
+<li>루미 → 기록: 보상/미열람 이야기 둘 다 없는 공개 저장에서 탐험 일지만 노출, 이전 탐험 1회 및 최근 30개 안내 유지. 직접 탐사 전용 기록 미노출. 탭 3열 grid, 공통 CSSOM 1,576개 정상.</li>
+<li>루미 → 별자리: 12/11 마차부자리, 12/10 카시오페이아자리 전환, 오늘 버튼 활성/비활성 및 복귀 정상. 관측/이야기 진행도와 비교 하늘 카드 정상 표시.</li>
+<li>공개 릴리스 코드로 관련 자동 회귀 19/19 통과(기록 4상태, 읽음 제거, 직접 탐사 비노출, 30개/5개 페이지, 스크롤, 모바일 팝업 CSS, 스타일 분할 등).</li>
+<li>공개 실제 화면의 나머지 3가지 보상/미열람 조합 및 모바일 실기기 렌더링은 미검증. 로컬 Chromium 실행 파일 부재 및 클라우드 브라우저 모바일 크기 조절 미지원. 플레이 보상 소비, 성장, 설정 및 배포 변경 없음.</li>
+</ul>
+<h2 id="2026-12-11-공개판-공통-스타일-복구-완료">2026-12-11 공개판 공통 스타일 복구 완료</h2>
+<ul>
+<li>테스트 수정 커밋 <code>9d672b2</code>의 스타일 전달 변경만 공개판 <code>779a61b</code>에 반영. GitHub Pages workflow #107 성공.</li>
+<li>원본 공통 CSS의 규칙 및 순서를 유지한 4개 파일로 분할. 회귀 테스트 147/147 통과.</li>
+<li>공개 URL 실제 브라우저 1363×936에서 은하계 → 행성 고리 → 이야기 읽기 확인. CSSOM 규칙 467+530+450+129=1,576개 정상 로드. 이전 0개.</li>
+<li>가구 이야기 목록: block/decimal 및 5,244px 높이 → grid/none 및 811.75px. 행 flex, 높이 70.375px. 잠금/책 아이콘 16×16px. 실제 캡처에서 모달 및 타임라인 정상.</li>
+<li>기존 보상·성장·재료·저장 로직은 수정하지 않았으며 QA 중 보상 수령/업그레이드를 하지 않음. 비공개 테스트 설정도 변경하지 않음.</li>
+<li>CSS 전달 실패의 근본 원인은 확정하지 않음. 실기기 모바일 및 전체 화면 전수 QA는 별도 검증 대상.</li>
+</ul>
+<h2 id="2026-12-11-공개-안정화-후속-테스트">2026-12-11 공개 안정화 후속 (테스트)</h2>
+<ul>
+<li>공통 스타일 전달 문제를 실제 공개 데스크톱 브라우저에서 관측. 테스트 9d672b21d5d7ee09e033dbde1575b84b9d8d3b5c, 147/147. 원본 galaxy-theme.css 변경 시 node scripts/split-galaxy-theme.mjs 실행, 분할 파일이 원본과 동일한지 테스트. 공개판 변경 전 별도 승인 및 브라우저 확인 필요.</li>
+</ul>
+<h2 id="2026-12-11-공개-반영-사용자-승인">2026-12-11 공개 반영 (사용자 승인)</h2>
+<ul>
+<li>혜린님 공개 배포 승인(2026-12-11). 공개 main <code>611d00745be6b88cc4a7722b7f5bea74cdfcd1ae</code>, 테스트 d5cca0b. 신규 선물(50종), 장식 23종, 32종 감정 라이브 정책 및 이야기 연계, 직접 탐사 비노출/기존 재개 보존, 일반 탐험 상세 최근 30개/5개씩 더 보기. 기존 보상·저장 호환 자동 검증 146/146, 실패·건너뜀 0. 실제 모바일 시각·프레임 QA 미완료 상태에서 사용자 명시 승인으로 공개 전환. 테스트 사이트 인증 보호 변경 없음.</li>
+<li>공개 주소: <a href="https://crazyjamy.github.io/dustgame/">https://crazyjamy.github.io/dustgame/</a> ; 테스트 브랜치와 접근 정책 유지. 배포 워크플로 106.</li>
+<li>GitHub Actions Pages 106 성공 확인(커밋 611d007). 공개 주소 실제 브라우저 접속 성공: 이전 저장의 솔라 Lv.2·골드 275·반짝이 24 확인, 루미 → 탐험/별자리/기록 중 기록 이동 성공, 기존 누적 1회 및 최근 30개 문구 확인, 직접 탐사 미노출, 보상·새 이야기 없는 상태에서 빈 섹션 미노출. 재화 수령/소비는 실행하지 않음. 실제 모바일 실기기·선물/장식 UI·FPS 미검증.</li>
+</ul>
+<h2 id="2026-12-11-모바일-최종-qa-진행-상태">2026-12-11 모바일 최종 QA 진행 상태</h2>
+<ul>
+<li>테스트 <code>d5cca0b1332344d16614eba4b59f1340f27adecf</code>, npm test 146/146, 실패·건너뜀 0. 입력 충돌 보완. 저장 형식, 보상, 공개판 변경 없음.</li>
+<li>로컬 Chromium 본체 누락 및 Vercel 인증 origin 권한 제한으로 실제 브라우저/실기기 QA 미완료. 일반 사용자 접근 제한 유지. 공개 배포 승인 전 실제 시각 검증 대기.</li>
+</ul>
+<h2 id="2026-12-11-종합-회귀-검증">2026-12-11 종합 회귀 검증</h2>
+<ul>
+<li>테스트판 커밋 <code>1d82e8c461ec6679a02d9dbb2acd3baa54e72112</code>, 자동 테스트 144/144. 신규 성장/탐험/선물 저장 재접속, 기존 장식 소유와 무료 재장착 확인. 기존 저장 형식 변경 없음.</li>
+<li>비공개 Vercel 접근 제한 유지; 실제 모바일 화면/프레임 및 사람이 직접 플레이하는 UX 검증은 인증 접근 환경에서 별도 확인. 공개 게임 미배포.</li>
+</ul>
+<h2 id="2026-12-11--테스트판-접근-정책-확정"><span class="heading-date">2026-12-11</span>테스트판 접근 정책 확정</h2>
+<p>혜린님 요청에 따라 Vercel 테스트 사이트는 일반 사용자 접근 금지, Vercel Authentication 등 배포 보호 유지. 공개 게임은 기존 공개 주소 유지. QA는 로컬 코드 및 승인된 세션을 이용하며 인증 보호를 우회하지 않는다. 실제 화면 미검증은 자동 검사 결과와 분리. <a href="log.html#dec11-p1-qa">P1 QA</a>.</p>
+<h2 id="2026-12-11--p0-저장모션-qa-후속"><span class="heading-date">2026-12-11</span>P0 저장/모션 QA 후속</h2>
+<p>테스트 <a href="https://github.com/crazyjamy/dustgame/commit/48abda99b47f9045a0da1643049c21b8b0de40db">48abda9</a>. 134개 자동 테스트 통과. 이전 필드 없는 저장 복원 및 재료 부족 실패 시 보유량/소유권 불변 확인. 기존 장식 경로 저장 실패 롤백 추가. Vercel 로그인 제한으로 실제 브라우저 재접속 및 모바일 시각 검증 미완료. 공개 main 유지.</p>
+<h2 id="2026-12-11--생활-감정선물장식-테스트-릴리스"><span class="heading-date">2026-12-11</span>생활 감정/선물/장식 테스트 릴리스</h2>
+<p>승인 범위는 테스트만. <a href="https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94">테스트 커밋 c181f61</a>. 공개 main 유지. 신규 선택 저장 필드 starGifts 및 starTrips.newOrnaments는 기존 필드를 덮어쓰지 않는다. 133개 자동 테스트 통과. 실제 모바일, 저장 재접속 플레이 및 Vercel 접근 검증과 감정 매끄러움 확인 후 별도 공개 승인.</p>
+<p><a id="dec10-release-matrix"></a></p>
+<h2 id="2026-12-10--공개테스트-분리-기준"><span class="heading-date">2026-12-10</span>공개/테스트 분리 기준</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>채널</th>
+<th>확인한 저장소 HEAD</th>
+<th>현재 범위</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>공개 main / GitHub Pages</td>
+<td><a href="https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7">9748788</a></td>
+<td>직접 탐사 신규 진입 없음, 기존 재개·귀환 보존; 통합 일지 전체 보관 및 5개씩 더 보기</td>
+</tr>
+<tr class="even">
+<td>Vercel 테스트 codex/vercel-preview</td>
+<td><a href="https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec">91d600a</a></td>
+<td>직접 탐사 기록 숨김, 30개 일반 귀환 상세, 32종 감정 독립 검증; Vercel success</td>
+</tr>
+<tr class="odd">
+<td>기획</td>
+<td>위키 상세안</td>
+<td>선물 소비·선호 기록·신규 장식·실제 일상 감정·걸음 센서 미구현</td>
+</tr>
+</tbody>
+</table></div>
+<p>2026-12-10 브랜치 HEAD 확인. 이 문서 통합 작업에서 게임 코드/공개 배포/저장 변경 없음. 공개판 반영 범위는 <a href="log.html#dec10-thread-policy">변경 기록</a> 기준이며 이전 날짜의 버전 표는 역사 기록으로 유지.</p>
 <p><a id="itch-launch"></a></p>
 <h2 id="itchio의-첫-실행-언어와-게임-실행-집계">itch.io의 첫 실행 언어와 게임 실행 집계</h2>
 <p>2026-12-04 · 테스트판 379와 itch.io 업로드용 <code>where-stars-stay-itch.zip</code>은 저장된 언어가 없을 때 첫 안내부터 영어로 연다. 언어를 이미 선택한 플레이어는 저장된 한국어 또는 영어로 시작한다. 언어 항목이 없는 예전 설정은 나머지 값을 유지하며 영어를 기본으로 사용한다. GitHub Pages 공개 빌드 1.13.81-4c38fe76의 기본 언어는 한국어다.</p>
@@ -54,33 +263,33 @@
 <p>프로젝트 담당자의 요청으로 <a href="#share-preview">공개 웹 빌드</a> <strong>1.13.81-5bcf25d8</strong>을 iOS 앱에 넣었다. <code>npm run ios:sync</code>로 <code>web/</code>을 <code>ios/App/App/public/</code>에 복사했고, 복사된 <code>VERSION.json</code>의 빌드가 같은 것을 확인했다. 복사본과 빌드 결과는 Git에서 제외되는 폴더라 게임 저장소 커밋은 없다. 이전 iOS 반영(1.13.81-40e8e832) 이후의 공개 변경이 함께 들어갔다. <a href="design/principles.html#copy-guard">복사 방지</a>도 이번에 처음 iOS 앱에 들어갔다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인</th>
 <th>결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>Xcode 27.2 · iPhone 18 Pro 시뮬레이터 Debug 빌드</td>
 <td>성공</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시뮬레이터 설치·실행</td>
 <td>첫 화면(은하계, 재화, 루미·나리, 은하계 생활 수첩 팝업) 표시. 기존 기록 없는 새 게임 상태</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>시뮬레이터 화면</td>
 <td>Xcode 27의 Device Hub로 열어 프로젝트 담당자가 직접 테스트하도록 준비</td>
 </tr>
-<tr>
+<tr class="even">
 <td>복사 방지·별명 입력칸·홈 설치물 길게 누르기</td>
 <td>미확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>실기기·TestFlight·App Store</td>
 <td>하지 않음</td>
 </tr>
-<tr>
+<tr class="even">
 <td>Android 반영</td>
 <td>하지 않음</td>
 </tr>
@@ -91,29 +300,29 @@
 <p>프로젝트 담당자의 공개 요청으로 웹 빌드 <strong>1.13.81-5bcf25d8</strong>을 공개했다. 게임 주소를 메신저나 SNS에 붙여 넣으면 제목 ‘별이 머무는 곳’, 소개 문장, 별 친구들이 있는 엽서 이미지가 미리보기로 나오도록 <code>web/index.html</code>에 Open Graph·Twitter 카드 태그를 넣었다. 공유 이미지는 <code>web/assets/share-cover.png</code>(1408×1117, 약 2.9MB)다. 게임 화면과 저장 방식은 바뀌지 않았다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인</th>
 <th>결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>자동 테스트</td>
 <td>26개 통과</td>
 </tr>
-<tr>
+<tr class="even">
 <td>Pages 배포</td>
 <td><a href="https://github.com/crazyjamy/dustgame/actions/runs/46557807018">GitHub Actions 성공</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>공개 주소</td>
 <td>버전 파일이 저장소와 바이트 단위로 일치. 페이지에 <code>og:image</code> 태그가 있고, 공유 이미지가 200 응답으로 저장소 파일과 바이트 단위로 일치</td>
 </tr>
-<tr>
+<tr class="even">
 <td>비공개 테스트 사이트</td>
 <td>거치지 않음. 공개 주소를 가리키는 공유 태그만 바뀌어 프로젝트 담당자의 요청으로 바로 공개했다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>실제 공유 미리보기</td>
 <td>카카오톡·SNS 등에서 미리보기가 어떻게 보이는지는 <strong>미확인</strong></td>
 </tr>
@@ -126,7 +335,7 @@
 <p><a href="#postcard-release">모험 엽서 공개</a>의 1.13.81-434e6564 이후 게임 저장소 <code>main</code>의 빌드 식별자는 아래 순서로 바뀌었다. 공개 주소에서 직접 확인한 빌드는 마지막 549dfa07뿐이다. 중간 빌드가 공개 주소에 올라갔는지는 따로 확인하지 않았다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>빌드</th>
 <th>소스 커밋</th>
 <th>변경</th>
@@ -134,25 +343,25 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>1.13.81-f72b4696</td>
 <td><code>f72b469</code></td>
 <td>게임 안 글자·이미지 복사 방지</td>
 <td><a href="design/principles.html#copy-guard">디자인 가이드</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>1.13.81-dc7cafe3</td>
 <td><code>dc7cafe</code></td>
 <td>별자리 달력 날짜 조작과 미발견 별 단서 간격</td>
 <td><a href="design/changelog.html#mobile-popup-spacing">디자인 가이드</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>1.13.81-1b9647fa</td>
 <td><code>1b9647f</code></td>
 <td>전체 기록 Menu V4와 별 생성 Infinity</td>
 <td><a href="design/changelog.html#reader-birth-icons">디자인 가이드</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>1.13.81-549dfa07</td>
 <td><code>549dfa0</code></td>
 <td>루미의 탐험 수첩과 나리의 임무·보상 화면</td>
@@ -165,21 +374,21 @@
 <p>프로젝트 담당자의 요청으로 웹 빌드 <strong>1.13.81-434e6564</strong>를 공개했다. 공개 주소의 버전 파일과 한·영 엽서 제목 파일은 저장소의 배포본과 바이트 단위로 일치했다. <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/9ee5015446ccfe1374f47c2719cd2e14631d6b64">배포 커밋</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/46371937747">Pages 실행</a></p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인 환경</th>
 <th>결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>자동 테스트</td>
 <td>26개 통과. 모험 엽서 150장의 한국어·영어 제목이 각 언어에서 고유하고 수신 기록과 일치했다. 이전 저장 파일을 다시 읽거나 가져오는 경우도 확인했다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>공개 웹 · Chrome 320px</td>
 <td>이전 제목이 같던 솔라와 시리온 엽서를 임시 저장 기록으로 열었다. 모은 별 목록, 엽서 상세, 별의 기록, 생활 수첩에서 새 제목을 한국어·영어로 확인했다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>로컬 웹 · Chrome 320·390·1080px</td>
 <td>필터와 포커스 복귀, 소개 펼치기, 새 엽서에서 귀환 결과로 이동하기, 수첩에서 제작한 가구의 보관함 반영을 확인했다.</td>
 </tr>
@@ -198,29 +407,29 @@
 <p>프로젝트 담당자의 요청으로 <a href="#public-comment-release">공개 웹 빌드</a> <strong>1.13.81-40e8e832</strong>를 iOS 앱에 넣었다. <code>npm run ios:sync</code>로 <code>web/</code>을 <code>ios/App/App/public/</code>에 복사했고, 복사된 <code>VERSION.json</code>의 빌드가 같은 것을 확인했다. 복사본과 빌드 결과는 Git에서 제외되는 폴더라 게임 저장소 커밋은 없다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인</th>
 <th>결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>Xcode 27.2 · iPhone 18 Pro 시뮬레이터(iOS 27.2) Debug 빌드</td>
 <td>성공</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시뮬레이터 설치·실행</td>
 <td>첫 화면(은하계, 루미·나리, 탭 바, 재화) 표시</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>앱 안의 상점 카드·나리 부탁 카드·지정 탐험 화면</td>
 <td>미확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>실기기·TestFlight·App Store</td>
 <td>하지 않음</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>Android 반영</td>
 <td>하지 않음</td>
 </tr>
@@ -256,25 +465,25 @@
 </ul>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>폴더</th>
 <th>내용</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td><code>web/</code></td>
 <td>웹 게임 원본. 파일 내용은 그대로 두고 위치만 옮겼다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td><code>ios/</code></td>
 <td>Capacitor iOS 앱(Xcode). 이전에는 <code>codex/ios-capacitor</code> 브랜치에만 있었다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td><code>android/</code></td>
 <td>Capacitor 8.6.3 Android 앱(Android Studio). 이번에 새로 만들었다. iOS 전용 탭 바 대신 웹의 하단 메뉴를 쓴다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td><code>mobile/</code></td>
 <td><code>web/</code>을 앱용 <code>www/</code>로 복사하는 빌드 스크립트와 앱 전용 기능</td>
 </tr>
@@ -288,33 +497,33 @@
 </ul>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인</th>
 <th>결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>자동 테스트 <code>npm test</code></td>
 <td>14개 통과</td>
 </tr>
-<tr>
+<tr class="even">
 <td>iOS 시뮬레이터용 빌드</td>
 <td>성공</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>Android 디버그 APK</td>
 <td>성공 (JDK 21)</td>
 </tr>
-<tr>
+<tr class="even">
 <td>앱에 들어간 게임 빌드</td>
 <td>1.13.81-notes-dec01</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>Actions Pages 배포</td>
 <td>성공 (<code>88f9a59</code>)</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시뮬레이터·에뮬레이터·실기기 실행</td>
 <td>미확인</td>
 </tr>
@@ -338,53 +547,57 @@
 <p>2026-11-26 프로젝트 담당자 결정. 새 기능과 수정은 테스트 사이트에서 먼저 확인한다. 프로젝트 담당자가 해당 변경을 명시적으로 <strong>최종</strong>이라고 확정한 뒤에만 게임 저장소 <code>crazyjamy/dustgame</code>과 공개 GitHub Pages에 반영한다. 테스트 요청이나 위키 기록 요청은 공개 승인으로 취급하지 않는다. 위키에는 테스트 적용과 공개 적용을 구분해 기록한다.</p>
 <ul>
 <li>기준 날짜: 2026-11-25 · v1.13.81</li>
-<li>최종 수정일: 2026-12-06</li>
+<li>최종 수정일: 2026-12-12</li>
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/VERSION.json">버전 파일</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/DEPLOY.md">배포 안내</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust.mjs">화면·저장 처리</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/save-files.mjs">기록 내보내기·불러오기</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/player-settings.mjs">플레이어 설정</a></li>
 <li>상태: 2026-11-24 테스트 배포와 공개 버전 확인. 저장 키와 내보내기 스키마는 v1.13.12 코드에서도 확인했습니다.</li>
 </ul>
 <p><a id="development-workflow"></a></p>
 <h2 id="개발-변경의-테스트공개-절차">개발 변경의 테스트·공개 절차</h2>
-<p>2026-11-26 프로젝트 담당자의 개발 위키 반영 요청으로 확정했다.</p>
+<p>2026-11-26 최초 확정, 2026-12-08 프로젝트 담당자의 요청으로 Vercel 기반 검증을 정식 개발 절차로 확정했다. 기존 ChatGPT 테스트 주소는 과거 기록으로 보존하고 신규 웹 변경의 기본 검증 환경은 Vercel Preview로 한다. 비공개 테스트 사이트의 Vercel 로그인 보호는 유지하며 검증 편의를 위해 임의 해제하지 않는다.</p>
 <ol type="1">
-<li>작업 전 위키 목차와 변경 기록에서 최신 확정 정책을 찾는다. 지난 작업 이후 바뀐 정책과 영향을 받는 화면을 프로젝트 담당자에게 먼저 알린다.</li>
-<li>변경은 비공개 테스트 사이트에 먼저 배포한다. 일반 테스트에서는 플레이어가 사용하는 진입 버튼부터 따라가 안내 문구, 튜토리얼, 해금과 보상을 확인한다.</li>
-<li>원하는 별이 없거나 긴 대기·최초 수령 때문에 재현이 어려우면 DEV의 장면 선택과 다시 시작을 사용한다. 이야기 연출은 미리보기로, 해금은 합치기 직전부터 직접 조작해 검증한다. 필요한 장면이 없으면 해당 변경을 재현하는 장면을 추가한다.</li>
-<li>저장·보상이 바뀌면 같은 탭을 새로고침해 진행과 수령 여부를 확인한다. DEV에서 보상을 받은 뒤 일반 테스트로 돌아가 기존 별과 재화가 유지되는지도 확인한다.</li>
-<li>관련 위키와 변경 기록에 테스트 적용일, 소스 버전, 확인한 플레이 경로와 미확인 범위를 남긴다. 프로젝트 담당자의 명시적인 최종 승인 후 승인된 게임 변경만 공개 저장소와 GitHub Pages에 반영한다. 공개 게임은 설정에서 DEV 모드를 켰을 때만 연습 장면을 연다. 테스트 사이트와 공개 게임의 배포 결과를 각각 기록한다.</li>
+<li>작업 전 위키 목차·변경 기록과 최신 확정 정책, 게임 저장소의 공개판 및 <code>codex/vercel-preview</code> 최신 커밋을 확인한다. 기존 미리보기 변경과 저장 데이터는 보존하고 정책 변경의 영향 화면·문구·보상을 함께 점검한다.</li>
+<li>기능 수정은 공개판과 분리된 <code>codex/vercel-preview</code>에서 진행한다. 변경 정책에 대응하는 회귀 테스트를 추가하거나 갱신하고, 배포할 정확한 변경분에서 <code>npm test</code> 전체를 실행한다. 실행 명령, 통과/실패/건너뜀 수와 실패 원인을 기록한다. 실패 시 수정 후 재실행하고 통과 전에는 배포하지 않는다.</li>
+<li>통과한 변경을 커밋·푸시하고 해당 커밋 SHA와 Vercel 상태(Ready 또는 GitHub의 Vercel success), 테스트 URL을 대조한다. 배포 실패 시 원인을 확인하고 재검증한다. 빌드 성공만으로 실제 UI나 기능 검증 완료를 선언하지 않는다.</li>
+<li><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">Vercel 일반 테스트</a>에서 실제 진입 버튼부터 플레이한다. 모바일 우선으로 확인하고 변경에 따라 PC·한영·공통 디자인 가이드도 검증한다. 재현이 어려우면 DEV 장면을 사용하며 필요한 장면은 추가한다. 원고 미리보기와 실제 해금·보상 수령은 구분한다.</li>
+<li>저장·해금·보상 변경 시 기존 저장의 데이터 유지, 새로고침 후 진행도·재화·수령 여부, 중복 수령 방지, DEV 종료 후 일반 기록 유지까지 관련 범위에서 확인한다. 테스트와 공개판은 주소별 저장이 분리되므로 실제 사용자 기록을 초기화하지 않는다.</li>
+<li>작업 결과는 위키와 사용자에게 변경 범위, 테스트 명령 및 수치, 커밋 SHA, 배포 상태와 링크, 실제 플레이 경로·기대/관측 결과, 미확인·실패 항목으로 나누어 보고한다. 인증 보호나 환경 제한으로 접속할 수 없으면 브라우저 검증을 미완료로 기록하고 성공으로 간주하지 않는다.</li>
+<li>공개 게임은 프로젝트 담당자의 별도 명시적 승인과 관련 검증 완료 후 승인 범위만 반영한다. 공개 배포 후 해당 커밋과 배포 상태, 변경 경로를 다시 확인하고 테스트판과 공개판 이력을 각각 기록한다. 문서만 수정하는 작업은 게임 플레이 변경·배포로 보고하지 않는다.</li>
 </ol>
+<p><a href="https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md">게임 개발 지침</a> · <a href="log.html#vercel-test-workflow">Vercel 검증 전환 기록</a></p>
 <p><a id="dev-scenes"></a></p>
 <h2 id="일반-플레이와-dev-장면-선택">일반 플레이와 DEV 장면 선택</h2>
+<p><strong>2026-12-08 변경 확정:</strong> DEV 모드·장면 선택·원고 미리보기는 Vercel 테스트 환경에만 제공한다. 공개 게임에서는 설정의 DEV 진입 버튼을 숨기고 <code>?dev=1</code>, <code>#dev-mode</code>, 이전 탭의 DEV 저장 플래그로도 연습 모드에 진입하지 않도록 한다. 일반 저장 기록을 유지한다. 아래 2026-12-06의 공개 DEV 경로는 이전 정책 기록이며, 2026-12-08 공개 소스에 반영했다. <a href="https://github.com/crazyjamy/dustgame/commit/84c57e468af0029d626c5564c0351f4deba7413a">공개 커밋 84c57e46</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48041748993">Pages 배포 실행</a>.</p>
 <p>설정에서 DEV 모드를 켠 뒤 ‘첫 두 번의 은하계 확장’, ‘첫 배웅 뒤에 남은 별’, ‘개별 배웅 직전’을 선택할 수 있다. 개별 배웅 직전 장면은 Lv.6과 성장 이야기 다섯 편 읽기를 충족한 일반 별의 상세에서 시작한다. <a href="https://github.com/crazyjamy/dustgame/commit/10d7c32d2dda987e4edfd02bdabef898c29309e1">공개 변경</a></p>
 <p>2026-12-06 · 고양이 개발자 제니. 공개 게임에서 별이나 이야기를 아직 얻지 않은 사람도 원하는 장면을 연습할 수 있다. 일반 플레이에서는 장면 선택 도구를 숨긴다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>공개 게임에서 하는 일</th>
 <th>화면과 저장 결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>팝업 열기</td>
 <td>설정에서 ‘새로운 은하계에서 시작’ 바로 아래의 ‘DEV 모드’ 버튼을 누른다. 버튼을 누르면 별도 팝업이 열리고 현재 모드를 유지한다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>DEV 켜기</td>
 <td>팝업 상단 스위치를 켜면 같은 팝업 안에 장면 선택과 엽서 미리보기가 나타난다. 끈 상태에서는 장면 선택 도구를 숨긴다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>장면 골라보기</td>
 <td>별 상세와 성장 단계, 첫인사·성장 이야기·후일담, 합치기 직전, 배웅 직전, 엽서 귀환, 장식 제작, 보유 별이 없는 상태나 모두 보관 중인 상태를 고를 수 있다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>엽서와 원고 읽기</td>
 <td>DEV 모드에서만 표시되는 ‘마지막 관측 엽서 미리보기’에서 50종의 한국어·영어 양면 원고를 읽는다. ‘월간 원고와 엽서 미리보기’에서 별자리 원고·완성 엽서·모험 엽서를 열 수 있다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>다시 열기</td>
 <td>연습 중에는 홈과 장면 화면의 ‘장면 선택’으로 같은 팝업을 열고, ‘다시 시작’으로 선택한 장면을 준비할 수 있다. 같은 탭에서 새로고침하면 진행 중인 장면과 연습 기록을 이어 간다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>원래 은하계로 돌아가기</td>
 <td>‘DEV 모드’ 팝업에서 스위치를 끄면 일반 기록으로 돌아가고 장면 선택 도구가 사라진다. 팝업을 닫으면 일반 은하계가 보인다. 일반 기록은 브라우저에, 연습 기록과 설정은 해당 탭에 저장한다. 연습에서 받은 별·엽서·재화는 일반 기록에 합산하지 않는다.</td>
 </tr>
@@ -395,32 +608,32 @@
 <p><a href="https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099">공개 변경 1.13.81-48f91ccf</a> · <a href="https://github.com/crazyjamy/dustgame/blob/48f91ccfff475e482ce435d755c6fc229890116e/web/dev-scenes.mjs">장면 준비 코드</a> · <a href="https://github.com/crazyjamy/dustgame/blob/48f91ccfff475e482ce435d755c6fc229890116e/tests/dev-scenes.test.mjs">장면 검증</a></p>
 <h3 id="테스트-사이트-진입과-장면별-확인-방법">테스트 사이트 진입과 장면별 확인 방법</h3>
 <p>일반 테스트는 기존 은하계를 불러오고, DEV 주소는 장면 선택을 먼저 연다. 일반 기록은 브라우저에, DEV 연습 기록은 해당 탭에 별도로 저장한다. 같은 DEV 탭에서 새로고침하면 진행한 장면이 이어진다.</p>
-<p><a href="https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1">DEV 장면 선택</a> · <a href="https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/">일반 테스트</a></p>
+<p><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1">DEV 장면 선택</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트</a> (2026-12-08부터 기본 경로; 과거 ChatGPT 테스트 링크는 변경 이력에 보존)</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>장면</th>
 <th>확인 방법</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>빈 은하계</td>
 <td>보유 별 0마리와 모든 별을 보관한 상태를 각각 확인한다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>별 상세</td>
 <td>50종에서 별과 Lv.1~6을 고른다. 헬리아와 유로파의 두 번째 손길은 바로 열 수 있다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>이야기 미리보기</td>
 <td>첫인사, 성장 이야기 5편, 후일담 4편을 바로 읽는다. 미리보기는 읽음이나 보상을 기록하지 않는다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>합치기 직전</td>
 <td>같은 종류 두 별을 준비한다. Lv.1~5 중 고른 별과 Lv.1 별을 직접 합쳐 다음 이야기의 해금과 읽음을 확인한다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>엽서 귀환</td>
 <td>첫 엽서와 이미 받은 엽서를 각각 준비한다. 귀환 보상 버튼으로 최초 자동 표시와 중복 수령을 확인한다.</td>
 </tr>
@@ -438,119 +651,115 @@
 <p>근거 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/VERSION.json">빌드 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/build-1974fe9c/ICON-GUIDE.md">아이콘 가이드</a></p>
 <h2 id="한눈에-보기">한눈에 보기</h2>
 <ul>
-<li>비공개 테스트 사이트와 공개 GitHub Pages는 <strong>v1.13.81</strong>입니다.</li>
+<li>실제 테스트·공개 빌드 및 커밋은 <a href="#current-preview">현행 기준</a>을 참조합니다. 앱 기본 버전 1.13.81은 배포 식별자와 다릅니다.</li>
 <li>게임 기록은 <strong>브라우저에 저장</strong>됩니다. 다른 기기로 옮기려면 JSON 내보내기·불러오기를 씁니다.</li>
 <li>테스트 사이트와 GitHub Pages는 서로 다른 주소이므로 기록이 자동으로 이어지지 않습니다.</li>
 <li>서버 계정 동기화는 확인되지 않았습니다.</li>
 </ul>
-<h2 id="최신-배포-상태">최신 배포 상태</h2>
+<h2 id="이전-배포-상태--2026-11-30-역사-기록">이전 배포 상태 · 2026-11-30 (역사 기록)</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>채널</th>
-<th>확인 결과</th>
+<th>당시 확인 결과</th>
 <th>근거</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>비공개 테스트 사이트</td>
-<td><strong>v1.13.81</strong> · 2026-11-24 배포 성공</td>
+<tr class="odd">
+<td>이전 비공개 테스트 사이트</td>
+<td>v1.13.81 · 2026-11-24 배포 성공</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">S26 버전 파일</a></td>
 </tr>
-<tr>
-<td>공개 게임 저장소 <code>main</code></td>
-<td><strong>1.13.81-a2af2a36</strong> · 2026-11-30 · 커밋 <code>048cca4</code></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/048cca41bae3a05b69bb12f029effacb570ea262/web/VERSION.json">저장소 버전 파일</a></td>
+<tr class="even">
+<td>당시 공개 저장소·Pages</td>
+<td>1.13.81-a2af2a36 · 2026-11-30</td>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-30-sky-calendar/live-VERSION.json">당시 빌드</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/46335050737">배포 기록</a></td>
 </tr>
-<tr>
-<td>공개 GitHub Pages</td>
-<td><strong>1.13.81-a2af2a36</strong> · 2026-11-30 · Actions 배포</td>
-<td><a href="https://crazyjamy.github.io/dustgame/VERSION.json">라이브 버전 파일</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-30-sky-calendar/live-VERSION.json">1.13.81-a2af2a36 버전 파일</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/46335050737">배포 기록</a></td>
-</tr>
-<tr>
-<td>GitHub 업로드용 패키지</td>
-<td><strong>v1.13.81</strong> · 압축과 참조 경로 검사 통과</td>
+<tr class="odd">
+<td>당시 업로드용 ZIP</td>
+<td>v1.13.81 · 압축과 경로 검사</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">S26 버전 파일</a></td>
 </tr>
 </tbody>
 </table></div>
+<p>현재 상태는 <a href="#current-preview">현행 기준</a>을 우선한다.</p>
 <p><a href="release-history.html">전체 배포 이력</a>에서 배포 시각과 변경 사항을 볼 수 있습니다.</p>
 <h2 id="이전에-확보한-v141-파일">이전에 확보한 v1.4.1 파일</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>제공 파일에 적힌 값</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>version</td>
 <td>1.4.1</td>
 </tr>
-<tr>
+<tr class="even">
 <td>build</td>
 <td>1.4.1-1d15f0c9</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>sourceCommit</td>
 <td>1d15f0c9da5057dbb3087e81420521fdcfca33c8</td>
 </tr>
-<tr>
+<tr class="even">
 <td>basePath</td>
 <td>/dustgame/</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>게임 저장소</td>
 <td><a href="https://github.com/crazyjamy/dustgame">https://github.com/crazyjamy/dustgame</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>안내에 적힌 게임 주소</td>
 <td><a href="https://crazyjamy.github.io/dustgame/">https://crazyjamy.github.io/dustgame/</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>위키 저장소</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki">https://github.com/crazyjamy/lmmwiki</a></td>
 </tr>
 </tbody>
 </table></div>
-<p>sourceCommit은 ZIP의 버전 파일에 적힌 값이며 원격 게임 저장소와 대조하지 않았습니다. 공개 GitHub Pages의 확인 결과는 위의 최신 배포 상태를 참고하세요.</p>
+<p>sourceCommit은 ZIP의 버전 파일에 적힌 값이며 원격 게임 저장소와 대조하지 않았습니다. 공개 GitHub Pages의 확인 결과는 <a href="#current-preview">현재 배포 기준</a>를 참고하세요.</p>
 <h2 id="기록-저장">기록 저장</h2>
 <h3 id="저장-방식">저장 방식</h3>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>확인한 내용</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>저장 위치</td>
 <td>브라우저 localStorage의 <code>tiny-dust-club-v1</code> 키</td>
 </tr>
-<tr>
+<tr class="even">
 <td>기기·브라우저 이동</td>
 <td>JSON 내보내기·불러오기 기능으로 안내</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>내보내기 형식</td>
 <td><code>tiny-dust-save</code>, schemaVersion 3</td>
 </tr>
-<tr>
+<tr class="even">
 <td>불러오기 지원</td>
 <td>해당 형식의 스키마 2·3과 기존 상태 JSON</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>파일 크기 제한</td>
 <td>UTF-8 기준 5MB 이하</td>
 </tr>
-<tr>
+<tr class="even">
 <td>안전장치</td>
 <td>불러오기 전 요약 확인, 불러오기·초기화 전 최근 기록 한 개를 복구용으로 보관</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>서버 계정 동기화</td>
 <td>이번 확인 범위에서 구현을 발견하지 못함. 도입 계획은 미확인</td>
 </tr>
@@ -566,19 +775,19 @@
 <h3 id="검증-범위">검증 범위</h3>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>버전</th>
 <th>확인한 내용</th>
 <th>확인하지 않은 내용</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>v1.13.35</td>
 <td>자동 테스트 155개 통과. 이전 저장 유지, 후일담·개체별 기록, 합치기와 읽음 상태 보존 검증. Chrome PC·390px 미리보기에서 기록 넘기기, 개인 기록 분리, 팝업과 단서 카드, 새 이름 확인</td>
 <td>iPhone Safari 실기기, 실제 저장 용량 초과 화면 등 전체 환경</td>
 </tr>
-<tr>
+<tr class="even">
 <td>v1.13.63</td>
 <td>소스 자동 테스트 156개 통과, ZIP 압축 검사 통과 (<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/verification.json">S23</a>)</td>
 <td>플레이어 테스트는 미실시</td>
@@ -596,7 +805,7 @@
 <p>프로젝트 담당자의 요청으로 설정의 ‘소리와 화면 효과’ 아래에서 한국어와 English를 선택한다. 당시 기본값은 한국어였고 선택은 브라우저와 내보낸 기록에 보관된다. <a href="#itch-launch">현재 배포처별 첫 실행 언어</a>를 참고한다. 언어 변경은 표시 문구에만 적용한다. 플레이어가 지은 별명과 플레이 기록은 보존한다.</p>
 <p>테스트판 224(<code>a4b6fe6e</code>)에서 화면·안내·보상·저장 메시지, 별 50종의 성장 이야기와 후일담, 가구 이야기, 모험 엽서, 별자리 88개의 월간 이야기·관측 노트·완성 엽서에 영어를 적용했다. 동일 빌드의 브라우저에서 한국어 → 영어, 새로고침 후 영어 유지, 별 도감·보관함·상점·유로파 상세·별자리 달력, 한국어 복귀를 확인했다. 자동 검사 177개 통과. 모바일 실기기 검수와 공개 배포는 남아 있다.</p>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#itchio의-첫-실행-언어와-게임-실행-집계">itch.io의 첫 실행 언어와 게임 실행 집계</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--설치물-효과표와-pc-팝업-너비">설치물 효과표와 PC 팝업 너비</a></li><li><a href="#2026-12-04--소리설치물-효과-팝업과-설정-복귀">소리·설치물 효과 팝업과 설정 복귀</a></li><li><a href="#2026-12-04--처음-안내-다시-보기와-설정-화면">처음 안내 다시 보기와 설정 화면</a></li><li><a href="#2026-12-04--별가구-팝업의-은청색-쉬머">별·가구 팝업의 은청색 쉬머</a></li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-03</li><li><a href="#2026-12-03--화면과-팝업의-순차-등장-공개">화면과 팝업의 순차 등장 공개</a></li><li class="nav-date">2026-12-02</li><li><a href="#2026-12-02--ios-오늘-밤-별자리-위젯-공개-게임-저장소">iOS ‘오늘 밤 별자리’ 위젯 공개 (게임 저장소)</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--엽서-개편-공개-배포">엽서 개편 공개 배포</a></li><li><a href="#2026-12-01--ios-앱에-11381-5bcf25d8-반영-시뮬레이터">iOS 앱에 1.13.81-5bcf25d8 반영 (시뮬레이터)</a></li><li><a href="#2026-12-01--링크-공유-미리보기-공개">링크 공유 미리보기 공개</a></li><li><a href="#2026-12-01--공개-웹-빌드-11381-549dfa07-확인">공개 웹 빌드 1.13.81-549dfa07 확인</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--모험-엽서와-공통-컴포넌트-공개">모험 엽서와 공통 컴포넌트 공개</a></li><li><a href="#2026-11-30--별-성장-디자인과-라이선스-메뉴-공개">별 성장 디자인과 라이선스 메뉴 공개</a></li><li><a href="#2026-11-30--ios-앱에-11381-40e8e832-반영-시뮬레이터">iOS 앱에 1.13.81-40e8e832 반영 (시뮬레이터)</a></li><li><a href="#2026-11-30--화면-코멘트-반영과-지정-탐험-공개">화면 코멘트 반영과 지정 탐험 공개</a></li><li><a href="#2026-11-30--별자리-달력-개선-공개">별자리 달력 개선 공개</a></li><li class="nav-date">2026-11-29</li><li><a href="#2026-11-29--게임-저장소의-웹iosandroid-구조-공개">게임 저장소의 웹·iOS·Android 구조 공개</a></li><li><a href="#2026-11-29--생활-수첩과-은하계-성장-지도-공개">생활 수첩과 은하계 성장 지도 공개</a></li><li><a href="#2026-11-29--시각-위계명도간격과-게임-안내-공개">시각 위계·명도·간격과 게임 안내 공개</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--탐험-수첩별-도감-공개-게임-반영">탐험 수첩·별 도감 공개 게임 반영</a></li><li><a href="#2026-11-27--공개-은하계-배경의-장식-연결선-제거">공개 은하계 배경의 장식 연결선 제거</a></li><li><a href="#2026-11-27--가구-이야기와-영어-설정-공개-배포">가구 이야기와 영어 설정 공개 배포</a></li><li><a href="#테스트와-공개-반영-기준--확정">테스트와 공개 반영 기준 · 확정</a></li><li><a href="#개발-변경의-테스트공개-절차">개발 변경의 테스트·공개 절차</a></li><li><a href="#일반-플레이와-dev-장면-선택">일반 플레이와 DEV 장면 선택</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#최신-배포-상태">최신 배포 상태</a></li><li><a href="#이전에-확보한-v141-파일">이전에 확보한 v1.4.1 파일</a></li><li><a href="#기록-저장">기록 저장</a></li><li><a href="#배포-안내의-범위">배포 안내의 범위</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--게임-전체-영어-지원과-언어-설정-위치">게임 전체 영어 지원과 언어 설정 위치</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#현행-기준--2026-12-12">현행 기준 · 2026-12-12</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--5-11-반복-플레이와-저장-회귀-테스트판">5-11 반복 플레이와 저장 회귀 (테스트판)</a></li><li><a href="#2026-12-12--5-8-테스트판-모듈-캐시-정리">5-8 테스트판 모듈 캐시 정리</a></li><li><a href="#2026-12-12--5-7-성능-및-공개-준비-점검--공개-보류">5-7 성능 및 공개 준비 점검 · 공개 보류</a></li><li><a href="#2026-12-12--5-2-탭-간-저장과-보상-보호-테스트판">5-2 탭 간 저장과 보상 보호 (테스트판)</a></li><li><a href="#2026-12-12--다른-탭의-저장-보호-테스트판">다른 탭의 저장 보호 (테스트판)</a></li><li><a href="#2026-12-12--경제-135단계-공개판-검증">경제 1~3.5단계 공개판 검증</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--후속-개선-공개판-검증-완료">후속 개선 공개판 검증 완료</a></li><li><a href="#2026-12-11--후속-언어-보완-및-다중-탭-회귀-테스트">후속 언어 보완 및 다중 탭 회귀 (테스트)</a></li><li><a href="#2026-12-11--공개-배포-및-실화면-검증-완료">공개 배포 및 실화면 검증 (완료)</a></li><li><a href="#2026-12-11--저장-보호-및-호환-복구-테스트-적용">저장 보호 및 호환 복구 (테스트 적용)</a></li><li><a href="#2026-12-11--공개-전-최종-저장-호환-점검-검증-결과--공개-보류">공개 전 최종 저장 호환 점검 (검증 결과 · 공개 보류)</a></li><li><a href="#2026-12-11--성장-완료배웅-분리-저장-및-qa-기준-확정--테스트-적용">성장 완료/배웅 분리 저장 및 QA 기준 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--최종-qa-수정분-공개-배포">최종 QA 수정분 공개 배포</a></li><li><a href="#2026-12-11--최종-통합-qa-테스트판">최종 통합 QA (테스트판)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11--가구-꾸미기-23종-전수-qa-테스트판">가구 꾸미기 23종 전수 QA (테스트판)</a></li><li><a href="#2026-12-11-공개판-공통-스타일-2차-회귀-qa">2026-12-11 공개판 공통 스타일 2차 회귀 QA</a></li><li><a href="#2026-12-11-공개판-공통-스타일-복구-완료">2026-12-11 공개판 공통 스타일 복구 완료</a></li><li><a href="#2026-12-11-공개-안정화-후속-테스트">2026-12-11 공개 안정화 후속 (테스트)</a></li><li><a href="#2026-12-11-공개-반영-사용자-승인">2026-12-11 공개 반영 (사용자 승인)</a></li><li><a href="#2026-12-11-모바일-최종-qa-진행-상태">2026-12-11 모바일 최종 QA 진행 상태</a></li><li><a href="#2026-12-11-종합-회귀-검증">2026-12-11 종합 회귀 검증</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--테스트판-접근-정책-확정">테스트판 접근 정책 확정</a></li><li><a href="#2026-12-11--p0-저장모션-qa-후속">P0 저장/모션 QA 후속</a></li><li><a href="#2026-12-11--생활-감정선물장식-테스트-릴리스">생활 감정/선물/장식 테스트 릴리스</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--공개테스트-분리-기준">공개/테스트 분리 기준</a></li><li><a href="#itchio의-첫-실행-언어와-게임-실행-집계">itch.io의 첫 실행 언어와 게임 실행 집계</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--설치물-효과표와-pc-팝업-너비">설치물 효과표와 PC 팝업 너비</a></li><li><a href="#2026-12-04--소리설치물-효과-팝업과-설정-복귀">소리·설치물 효과 팝업과 설정 복귀</a></li><li><a href="#2026-12-04--처음-안내-다시-보기와-설정-화면">처음 안내 다시 보기와 설정 화면</a></li><li><a href="#2026-12-04--별가구-팝업의-은청색-쉬머">별·가구 팝업의 은청색 쉬머</a></li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-03</li><li><a href="#2026-12-03--화면과-팝업의-순차-등장-공개">화면과 팝업의 순차 등장 공개</a></li><li class="nav-date">2026-12-02</li><li><a href="#2026-12-02--ios-오늘-밤-별자리-위젯-공개-게임-저장소">iOS ‘오늘 밤 별자리’ 위젯 공개 (게임 저장소)</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--엽서-개편-공개-배포">엽서 개편 공개 배포</a></li><li><a href="#2026-12-01--ios-앱에-11381-5bcf25d8-반영-시뮬레이터">iOS 앱에 1.13.81-5bcf25d8 반영 (시뮬레이터)</a></li><li><a href="#2026-12-01--링크-공유-미리보기-공개">링크 공유 미리보기 공개</a></li><li><a href="#2026-12-01--공개-웹-빌드-11381-549dfa07-확인">공개 웹 빌드 1.13.81-549dfa07 확인</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--모험-엽서와-공통-컴포넌트-공개">모험 엽서와 공통 컴포넌트 공개</a></li><li><a href="#2026-11-30--별-성장-디자인과-라이선스-메뉴-공개">별 성장 디자인과 라이선스 메뉴 공개</a></li><li><a href="#2026-11-30--ios-앱에-11381-40e8e832-반영-시뮬레이터">iOS 앱에 1.13.81-40e8e832 반영 (시뮬레이터)</a></li><li><a href="#2026-11-30--화면-코멘트-반영과-지정-탐험-공개">화면 코멘트 반영과 지정 탐험 공개</a></li><li><a href="#2026-11-30--별자리-달력-개선-공개">별자리 달력 개선 공개</a></li><li class="nav-date">2026-11-29</li><li><a href="#2026-11-29--게임-저장소의-웹iosandroid-구조-공개">게임 저장소의 웹·iOS·Android 구조 공개</a></li><li><a href="#2026-11-29--생활-수첩과-은하계-성장-지도-공개">생활 수첩과 은하계 성장 지도 공개</a></li><li><a href="#2026-11-29--시각-위계명도간격과-게임-안내-공개">시각 위계·명도·간격과 게임 안내 공개</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--탐험-수첩별-도감-공개-게임-반영">탐험 수첩·별 도감 공개 게임 반영</a></li><li><a href="#2026-11-27--공개-은하계-배경의-장식-연결선-제거">공개 은하계 배경의 장식 연결선 제거</a></li><li><a href="#2026-11-27--가구-이야기와-영어-설정-공개-배포">가구 이야기와 영어 설정 공개 배포</a></li><li><a href="#테스트와-공개-반영-기준--확정">테스트와 공개 반영 기준 · 확정</a></li><li><a href="#개발-변경의-테스트공개-절차">개발 변경의 테스트·공개 절차</a></li><li><a href="#일반-플레이와-dev-장면-선택">일반 플레이와 DEV 장면 선택</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#이전-배포-상태--2026-11-30-역사-기록">이전 배포 상태 · 2026-11-30 (역사 기록)</a></li><li><a href="#이전에-확보한-v141-파일">이전에 확보한 v1.4.1 파일</a></li><li><a href="#기록-저장">기록 저장</a></li><li><a href="#배포-안내의-범위">배포 안내의 범위</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--게임-전체-영어-지원과-언어-설정-위치">게임 전체 영어 지원과 언어 설정 위치</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
