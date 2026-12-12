@@ -6,6 +6,7 @@
 
 # 전체 목차
 
+- [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 테스트판](design/screens.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation) · [검증 기록](log.md#map-reading-20261212)
 - [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens.md#map56) · [공개 검증](log.md#map-layout-public-20261212) · [테스트 기록](log.md#map-layout-20261212)
 
 - [5-11 반복 플레이와 저장 회귀](save-release.md#perf511) · [검증 결과](log.md#perf511) · [재실행 방법](sources.md#perf511)

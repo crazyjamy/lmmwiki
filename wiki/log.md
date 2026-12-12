@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="map-reading-20261212"></a>
+
+## 2026-12-12 · 은하계 성장 지도 상단 가독성과 별빛 임무 이동 (테스트판)
+
+혜린님 공개판 캡처 기준: 본문 상단 가운데 정렬의 12px 이동 버튼과 모든 상태를 12px 메타 한 문단으로 묶었던 구성을 개선했다. [화면 기준](design/screens.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation). [0dee798](https://github.com/crazyjamy/dustgame/commit/0dee79833160bce89ce086dd15b96fd951a31553) · Vercel success, 공개 main cc21d56 유지. 변경 경로는 web/dust.mjs, web/galaxy-looks.css, web/index.html, tests/galaxy-looks.test.mjs, tests/release-cache.test.mjs 5개이며, 변경 Blob SHA 및 커밋 경로를 대조했다. UI 진입 파일 한정 캐시 suffix와 CSS 키를 갱신하되 공통 모듈 그래프 캐시 버전은 유지했다. 정책·재화·저장·나리 축약 지도 내용은 변경하지 않았다.
+
+- 정확한 preview 파일 목록 67개 테스트에 대해 npm test 746/746 통과, 실패·건너뜀 0. 첫 실행은 로컬 복사본에 기존 gift-motion-art.mjs 및 gift-motion-preview.html이 없어 2개 테스트 파일 실패, 별 자리 공통 함수 추출 범위에 보조 함수가 빠져 1건 실패했다. 원본 파일을 포함하고 보조 함수 위치를 정리하여 다시 실행했다.
+- 로컬 Chromium 한국어 1280/360px Lv.6 상점 → 잠긴 별빛 공방 → 성장 지도 → 별빛 임무로 돌아가기(나리 성장 탭 선택 확인), 영어 390px Lv.6·1280px Lv.100 및 한국어 390px Lv.1 설정 → 지도 → 헤더 뒤로가기 → 설정 확인. 현재 레벨·보관함·가구 및 별 자리 표시, Lv.6 비용 5,940골드/1,725반짝이, Lv.100 확장 카드 미노출, 100개 레벨 행·마지막 구간 비용표 스크롤과 닫기, 가로 넘침·페이지 JS 오류 0건. 44px 버튼·18px 구역 제목·20px 레벨·14px 라벨·16px 값 확인. 비용 버튼 클릭/보상 수령 미실행.
+- 실제 Vercel 배포본 Chrome 분리 DEV 기록에서 작은 상점 → 잠긴 별빛 공방 → 전체 지도 Lv.1, CSS 및 UI cache suffix map-reading-20261212, 본문 너비 628/628, 돌아가기 버튼 44px 및 시작선 일치, 요약/확장/목표 순서 확인. 별빛 임무 버튼 클릭으로 나리의 은하계 성장 탭 선택·60골드/6반짝이 유지 확인. 닫기 후 다시 성장 지도 열어 둠. 실기기 및 공개판 검증은 미실행, 테스트 주소 비공개 유지.
+
 <a id="map-layout-public-20261212"></a>
 
 ## 2026-12-12 · 은하계 성장 지도 디자인 공개 반영
