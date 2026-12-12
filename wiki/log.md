@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="map-layout-public-20261212"></a>
+
+## 2026-12-12 · 은하계 성장 지도 디자인 공개 반영
+
+혜린님의 공개 배포 요청에 따라 테스트 수정 ba463af의 성장 지도 스타일·회귀 검사만 기존 공개 main 2c63413에 이식했다. 공개 [cc21d56](https://github.com/crazyjamy/dustgame/commit/cc21d567c527f2abeb91ba1817b24267a6d0f010) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48973676146) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 빌드 1.13.81-ba463af-public.2. 변경 경로는 web/galaxy-looks.css, web/index.html(스타일 캐시 키만), tests/galaxy-looks.test.mjs, web/VERSION.json의 4개이며 원격 내용 일치 확인. 공개 분석 설정, 웹 모듈 캐시, 게임 규칙·재화·보상·저장 및 다른 배포 채널은 유지했다.
+
+- 정확한 공개 후보에서 npm test 745/745 통과, 실패·건너뜀 0. 최초 실행은 로컬 검증 복사본에 기존 tests/fixtures/gift-motion-preview.html이 누락되어 1건 실패했으나 원격 원본을 포함해 재실행했다. 게임 코드를 고쳐 통과시킨 것이 아니다.
+- 로컬 Chromium 한국어 1280·360px, 영어 390·1280px에서 100개 레벨 행, Lv.1–9·10–19·90–99·100 구간 접기·펼치기, 마지막까지 스크롤 및 팝업 닫기 확인. 가로 넘침·JS 오류 0건.
+- 실제 공개 Chrome에서 기존 기록 새로고침 → 작은 기록과 설정 → 은하계 성장 지도, CSS 키 map-layout-20261212, 현재 레벨 강조 및 1px 구분선, 표 524px(넘침 없음) 확인. 기존 Lv.6·별·가구·재화 유지, 결제·보상 수령 미실행. 공개 모바일 실기기는 미검증. 비공개 테스트 주소는 이번 기록에 추가하지 않았다. [디자인 기준](design/screens.md#map56)
+
 <a id="map-layout-20261212"></a>
 
 ## 2026-12-12 · 은하계 성장 지도 표와 목록 디자인 보완 (테스트판)

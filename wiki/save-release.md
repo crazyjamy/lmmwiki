@@ -12,13 +12,13 @@
 
 | 채널 | 확인한 기준 |
 | --- | --- |
-| [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | `codex/vercel-preview` [`1e23873`](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd), [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DvEPoqKaAC2QWT16dnots8QqBpxF), 실제 페이지 모듈 키 `perf510` 확인 |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [`b74f0dc`](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0), 공개 빌드 `1.13.81-3ddbaa1-public.1`, [이전 Pages 성공 기록](log.md#public35) |
+| 비공개 테스트 | `codex/vercel-preview` [ba463af](https://github.com/crazyjamy/dustgame/commit/ba463af16f231541e414cb260dc41d5e0a8369c8), Vercel success. CSS 키 `map-layout-20261212`, 모듈 키 `perf510`. |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [cc21d56](https://github.com/crazyjamy/dustgame/commit/cc21d567c527f2abeb91ba1817b24267a6d0f010), 공개 빌드 `1.13.81-ba463af-public.2`, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48973676146). 모듈 키 `public-511-1`, CSS 키 `map-layout-20261212`. [공개 검증](log.md#map-layout-public-20261212) |
 | 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현행 테스트 기준으로 사용하지 않는다. |
 
-테스트의 `web/VERSION.json`은 앱 1.13.81 / build 1.13.81-24499e50 / sourceCommit 24499e50을 그대로 담고 있으므로 해당 파일만으로 실제 최신 배포를 판정하지 않는다. 실제 커밋, 배포 체크와 로드된 모듈 키를 함께 확인한다. 이번 문서 점검에서는 테스트 소스에서 npm test 744/744 통과(실패·건너뜀 0), 일반 모드 한국어 PC 화면 진입을 확인했다. 공개 게임은 이전 배포 기록과 원격 main의 버전 파일을 대조했으며 이번에는 공개 라이브 플레이를 재실행하지 않았다.
+테스트의 `web/VERSION.json`은 앱 1.13.81 / build 1.13.81-24499e50 / sourceCommit 24499e50을 그대로 담고 있으므로 해당 파일만으로 실제 최신 배포를 판정하지 않는다. 실제 커밋, 배포 체크와 로드된 모듈 및 스타일 키를 함께 확인한다.
 
-4단계 장기 콘텐츠와 5단계 저장·UI·성능 개선은 테스트판 범위다. [탭 잠금·수령 보호](#lock52) · [모듈 버전 정리](#perf58) · [5-10 모션](design/motion.md#perf510) · [5-11 반복 QA](#perf511). 공개 채택·배포는 별도 요청 및 검증 이후 진행한다.
+공개 main은 앞선 통합 웹 릴리스 [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4)을 기준으로 성장 지도 디자인 수정만 추가했다. 공개 후보 npm test 745/745 통과, 공개 Chrome의 지도 및 기존 기록 유지 확인. 4·5단계의 이전 문서에 있는 테스트판 표기는 해당 작업 당시의 이력이며, 현행 코드와 공개 버전은 위 표를 우선한다. 이번 배포는 네이티브 앱·itch.io 및 비공개 테스트 브랜치를 변경하지 않았다.
 
 <a id="perf511"></a>
 
