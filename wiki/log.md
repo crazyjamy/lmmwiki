@@ -10,7 +10,15 @@
 
 ## 2026-12-12 · 5-5 한영 화면·문구 검증
 
-[수정 후보 3건](open-questions.md#audit55) · [근거](sources.md#audit55)
+프로젝트 담당자의 후속 수정 요청으로 [3건을 테스트판에 적용](open-questions.md#audit55)했다. [게임 defed1c3](https://github.com/crazyjamy/dustgame/commit/defed1c36bc51b01adb51283dc2bec18a019e044) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/7E58hYy2J28qLLUsg24cqEGF3Go2) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개판 b74f0dc와 재화·저장·보상 정책은 유지했다.
+
+- npm test 732개 통과, 실패 0, 건너뜀 0. 한영 안내와 수량 0·1·2·10 회귀 테스트를 추가했다.
+- 로컬 Chromium 375px 한영 모의 저장에서 나리 79/80, 설치물 효과·상점, 성장과 골드 안내, 게임 설명과 탐험 수첩 확인. 한국어 랜덤 선택 → 솔라 보내기 → 귀환 보상 보기 → 수령 후 탐험 2회, 새로고침 후 수첩에서 수령 버튼 사라짐 확인.
+- 배포본 일반 모드 한국어에서 루미 → 출발 직전 골드 안내, 작은 기록 → 자세한 게임 설명 → 두 출발 버튼 안내, 성장과 골드 안내 → 궤도 실험실 할인 대상 확인. 배포본 영어·모바일 실기기·지정 탐험 출발은 미확인.
+
+### 수정 전 진단
+
+[최초 발견 3건](open-questions.md#audit55) · [근거](sources.md#audit55)
 
 - 테스트 브랜치 f5e8463e를 로컬 Chromium 375px에서 모의 저장으로 실행했다. 한국어·영어로 나리 오늘, 목표 이동, 은하계 성장, 별 단서, 루미 탐험, 성장과 골드 안내, 자세한 게임 설명, 설치물 효과, 작은 상점을 확인했다.
 - 반짝이 79개에서 모아 영입 목표 80개와 부족분 1개가 일치했다. 별 쓰다듬기를 누르면 솔라 상세로 이동했다.
