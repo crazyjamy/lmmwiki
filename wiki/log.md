@@ -6,6 +6,13 @@
 
 # 변경 기록
 
+## 2026-12-12 · 경제 개선 3단계 은하계 확장 테스트
+
+3단계 진행 요청에 따라 [확장 가격과 별 자리](room-furniture.md#galaxy-prices) 및 [재화 결제](currency-adventure.md#galaxy-wallets)를 시험 적용했다. [테스트 dd960b731003181bf2db14023daf14c16a0ff876](https://github.com/crazyjamy/dustgame/commit/dd960b731003181bf2db14023daf14c16a0ff876) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/3Ct1G717T2hE8mLM2AZdBJumHJ65) · 공개판 미변경.
+
+- npm test 665개 통과, 실패 0, 건너뜀 0. 레벨별 가격·자리, 선택한 재화만 차감, 잔액 부족 및 같은 단계 중복 결제 방지, 저장 복원, 귀환 자리와 한영 결제 안내 렌더링 검증. 배포 커밋 변경 파일 33개 일치.
+- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인에서 멈췄다. 모바일·PC 상점과 성장 지도 → 결제 → 새로고침, DEV 종료 후 저장 복귀 및 장기 경제 영향은 미검증.
+
 ## 2026-12-12 · 경제 개선 2단계 가구 자리 테스트
 
 레벨에 비해 가구가 많다는 피드백과 다음 단계 진행 요청에 따라 [방과 가구](room-furniture.md#furniture-slots)에 시험 수치를 기록했다. [테스트 8d388931a1424880bd59c9844874e032f7b568bf](https://github.com/crazyjamy/dustgame/commit/8d388931a1424880bd59c9844874e032f7b568bf) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BRbzYhUeLXJ5ZdoPNZtwe3wx12JF) · 공개판 미변경.

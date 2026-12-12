@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [은하계 확장 가격과 별 자리 · 3단계 테스트](room-furniture.md#galaxy-prices) · [검증 기록](log.md)
+
 - [은하계 레벨별 가구 자리 · 테스트판](room-furniture.md#furniture-slots) · [검증 기록](log.md)
 
 - [탐험 중 골드 생산 일시정지 복구 · 테스트판](currency-adventure.md#trip-clock) · [검증 기록](log.md)
