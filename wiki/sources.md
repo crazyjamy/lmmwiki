@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="perf510"></a>
+
+## 2026-12-12 · 5-10 도감 필터와 팝업 비교
+
+[기존 0b90855](https://github.com/crazyjamy/dustgame/commit/0b908551394cfec80a5898c453bb09fa0a240694) · [수정 1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/DvEPoqKaAC2QWT16dnots8QqBpxF). 회귀 검사 tests/catalog-motion.test.mjs.
+
 <a id="perf59"></a>
 
 ## 2026-12-12 · 5-9 스크롤 비교 기준
