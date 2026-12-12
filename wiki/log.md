@@ -6,6 +6,13 @@
 
 # 변경 기록
 
+## 2026-12-12 · 경제 개선 2단계 가구 자리 테스트
+
+레벨에 비해 가구가 많다는 피드백과 다음 단계 진행 요청에 따라 [방과 가구](room-furniture.md#furniture-slots)에 시험 수치를 기록했다. [테스트 8d388931a1424880bd59c9844874e032f7b568bf](https://github.com/crazyjamy/dustgame/commit/8d388931a1424880bd59c9844874e032f7b568bf) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BRbzYhUeLXJ5ZdoPNZtwe3wx12JF) · 공개판 미변경.
+
+- npm test 663개 통과, 실패 0, 건너뜀 0. 한도 증가, 만석 수령 및 중복 방지, 제작·회수·재배치, 초과 저장 복원, 한영 버튼 렌더링을 자동 검증했다.
+- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 Vercel 로그인이 필요해 실제 나리 수령 → 보관함 → 회수 및 재배치 → 새로고침, 모바일·PC 화면, DEV 종료 후 일반 기록은 미검증.
+
 ## 2026-12-12 · 탐험 중 골드 생산 일시정지 복구 (테스트판)
 
 기존 탐험 중 생산 정지 정책과 경제 점검 결과를 근거로 [테스트 cbc5a84](https://github.com/crazyjamy/dustgame/commit/cbc5a84c696633e58d6ac25e8f75fd85aaa34b40)에서 귀환 시 탐험 시간이 생산량에 합산되던 오류를 수정했다. 공개판은 유지했다. [재화와 모험](currency-adventure.md#trip-clock) 참고.
