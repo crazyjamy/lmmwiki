@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현행 공개 은하계 디자인 · 2026-12-12 · 별이 머무는 곳</title>
+<link rel="stylesheet" href="../../wiki.css">
+</head>
+<body>
+<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
+<a href="../../index.html" class="wiki-brand">별이 머무는 곳</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
+<a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
+</nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../../index.html">전체 목차</a></li><li><a href="../overview.html">게임 개요</a></li><li><a href="../../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="../dust-growth.html">별 수집과 성장</a></li><li><a href="../../stories.html">캐릭터 이야기</a></li><li><a href="../monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="../room-furniture.html">방과 가구</a></li><li><a href="../nari-missions.html">나리의 미션 정책</a></li><li><a href="../currency-adventure.html">재화와 모험</a></li><li><a href="../widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="index.html">디자인 가이드 개요</a></li><li><a href="tokens.html">기초 토큰</a></li><li><a href="color.html">색상과 명도</a></li><li><a href="type-spacing.html">글자와 여백</a></li><li><a href="motion.html">모션과 접근성</a></li><li><a href="art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="public-galaxy-20261212.html" aria-current="page">현행 공개 은하계 디자인</a><ul class="side-sections"><li><a href="#은하계-디자인--확정된-공개-적용">은하계 디자인 · 확정된 공개 적용</a></li><li><a href="#공통-컴포넌트-및-디자인-토큰">공통 컴포넌트 및 디자인 토큰</a></li><li><a href="#연결-정책-최신화">연결 정책 최신화</a></li><li><a href="#공개-검증-및-변경-기록">공개 검증 및 변경 기록</a></li></ul></li><li><a href="principles.html">화면 원칙과 문구</a></li><li><a href="components.html">컴포넌트와 패턴</a></li><li><a href="screens.html">화면별 기준</a></li><li><a href="changelog.html">디자인 변경 기록</a></li><li><a href="examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="../save-release.html">저장과 배포</a></li><li><a href="../release-history.html">배포 이력</a></li><li><a href="../open-questions.html">확인이 필요한 사항</a></li><li><a href="../log.html">변경 기록</a></li><li><a href="../sources.html">자료 목록과 출처</a></li><li><a href="../../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<main><h1 id="현행-공개-은하계-디자인--2026-12-12">현행 공개 은하계 디자인 · 2026-12-12</h1>
+<ul>
+<li>기준 날짜 및 최종 수정일: 2026-12-12</li>
+<li>작성: 고양이 개발자 제니</li>
+<li>근거: 프로젝트 담당자의 공개 게임 기준 최신화 요청, <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a>, <a href="https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4">공개 main 커밋 2c63413</a>, <a href="https://github.com/crazyjamy/dustgame/actions/runs/48970925406">GitHub Pages 배포 성공</a>.</li>
+<li>상태: 공개 구현 확인. 이전 문서의 '테스트판' 표기는 당시 이력이며, 공개 여부는 이 문서를 우선 참고한다.</li>
+</ul>
+<h2 id="은하계-디자인--확정된-공개-적용">은하계 디자인 · 확정된 공개 적용</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>영역</th>
+<th>현재 공개 UI 및 게임 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>나리 → 은하계 성장</td>
+<td>현재 상태, 다음 목표 한 단계, 자리 수 변화, 해금 목표, 확장 비용·잔액·부족분, 이야기 및 작은 쉼터 기억. 상위 카드 안의 내용은 투명 행.</td>
+</tr>
+<tr class="even">
+<td>작은 기록 → 설정 → 은하계 성장 지도</td>
+<td>현황과 다음 두 목표, 다음 확장 선택, 1~9 및 10레벨 단위 여정, 마지막 100레벨.</td>
+</tr>
+<tr class="odd">
+<td>레벨 구간</td>
+<td>외곽 그룹 하나 및 공통 이야기 행·진행점·잠금 아이콘. 제목·본문·표 시작선을 맞추고 현재 구간은 기본 펼침. 잠긴 구간도 펼쳐 볼 수 있으며 잠긴 이야기는 비활성.</td>
+</tr>
+<tr class="even">
+<td>레벨표</td>
+<td>레벨 / 별·가구 자리 / 확장 비용 3열. 현재 레벨 표시. 골드 또는 반짝이 중 하나를 사용하고 비용·잔액 또는 부족분을 보여 준다. Lv.100은 다음 확장 없음.</td>
+</tr>
+<tr class="odd">
+<td>별빛 공방</td>
+<td>Lv.10 해금. 배경·별빛·빛 효과·테두리 선택, 선택·장착 상태, 공통 구매 확인과 잔액 표시.</td>
+</tr>
+<tr class="even">
+<td>은하계 공간</td>
+<td>Lv.10부터 10레벨마다 무료 공간 1개 추가, Lv.100 총 11공간. 이름 및 공간별 꾸미기, 별·가구 이동, 전체 자리·지갑 공유.</td>
+</tr>
+<tr class="odd">
+<td>장기 콘텐츠</td>
+<td>추억 앨범, Lv.30 손님, Lv.90 나만의 별자리(발견한 5종), Lv.100 기존 완성 이야기 및 기념 장식.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="공통-컴포넌트-및-디자인-토큰">공통 컴포넌트 및 디자인 토큰</h2>
+<ul>
+<li>성장 지도: 기존 진행 표시와 storyStep·storyRow를 재사용한다. <code>data-card-surface="group"</code> 외곽과 <code>row</code> 내부 행을 연결하고 카드의 중복 테두리를 만들지 않는다.</li>
+<li>나리 성장 탭: 별도 중첩 독립 카드 대신 콘텐츠 역할 <code>title</code>, <code>description</code>, <code>meta</code>, <code>actions</code>, <code>action</code>, <code>footer</code>를 적용한다. 간격은 <code>space-panel</code>, <code>space-related</code>, <code>space-action</code> 역할을 재사용한다.</li>
+<li>공통 카드/그룹 radius 16px, 버튼 12px, 내부 경계 색 <code>rgba(163,175,188,.05)</code>의 1px inset. 내부 행은 투명하고 개별 경계를 두지 않는다.</li>
+<li>구역/항목 제목 18/16px, 설명/메타 14/12px. 기본/큰 행동 44/48px, 공방 표지 최소 높이 84px를 유지한다. 배경·원화·특수 상태는 고유 표현을 유지한다.</li>
+<li>좁은 레벨표는 25% / 26% / 49%, 영문 상점 재료 내부 가로 폭 27rem 이하는 구매 버튼을 다음 줄에 둔다. 공방 430px 미만은 2열.</li>
+<li>기존 화면에 적용한 도감의 보이는 카드만 등장 효과, 나리 첫 콘텐츠 렌더 후 포커스, 닫힌 화면의 불필요한 강조 처리 생략도 공개 구현에 포함됐다.</li>
+</ul>
+<p>공개 코드 근거: <a href="https://github.com/crazyjamy/dustgame/blob/2c63413be229ecfb7e0f264bf6eb9913c749cec4/web/card-surfaces.css">공통 표면</a>, <a href="https://github.com/crazyjamy/dustgame/blob/2c63413be229ecfb7e0f264bf6eb9913c749cec4/web/color-tokens.css">색상·역할 토큰</a>, <a href="https://github.com/crazyjamy/dustgame/blob/2c63413be229ecfb7e0f264bf6eb9913c749cec4/web/dust.mjs">지도 및 나리</a>.</p>
+<h2 id="연결-정책-최신화">연결 정책 최신화</h2>
+<ul>
+<li>은하계는 Lv.1~100, 별 자리는 2~200, 기능 가구는 2~23자리 전체 공유.</li>
+<li>모아 영입가는 반짝이 80개로 공개 적용됨(기존 120개에서 인하, 차액 소급 없음).</li>
+<li>장기 콘텐츠 및 탭 간 저장·보상 보호와 공통 디자인 개선이 통합 공개 범위에 포함됐다.</li>
+<li>Lv.85/95 추가 단서, Lv.100 추가 기념 콘텐츠, 소수 배치 성장 개선은 별도 기획 검토로 구분한다.</li>
+</ul>
+<h2 id="공개-검증-및-변경-기록">공개 검증 및 변경 기록</h2>
+<ul>
+<li>공개 소스 npm test 744/744 통과, 실패·취소·건너뜀 0. Pages success. 실제 웹 로드 모듈 키 public-511-1 확인.</li>
+<li>공개 한국어 PC 2560px: 생활 수첩 닫기 → 나리 오늘 → 은하계 성장 → 닫기 → 작은 기록 → 설정의 은하계 성장 지도 → 잠긴 Lv.10–19 구간 펼침.</li>
+<li>현재/목표 표시, 3열 표, 가격과 상태, 공통 콘텐츠 역할, 독립 확장 카드의 16px 반경·1px inset 경계, 구간 summary 반경 0·shadow none을 확인했다. 게임에서 소비·수령·초기화는 실행하지 않았다.</li>
+<li>모바일 실기기, 공방·공간의 모든 해금 구간, 장시간 실플레이 및 실사용자 보상 수령 재검증은 이번 문서 점검에서 미확인이다.</li>
+<li>위키 최신화 작업이며 게임 소스·공개 게임 배포 자체는 변경하지 않았다.</li>
+</ul>
+<p>관련 기존 문서: <a href="screens.html#map56">화면 기준</a> · <a href="components.html#shared56">기존 공통 컴포넌트</a> · <a href="tokens.html#current-preview">기초 토큰</a> · <a href="../room-furniture.html#studio41">방과 가구</a> · <a href="changelog.html">디자인 변경 기록</a> · <a href="../release-history.html">배포 이력</a>.</p>
+</main>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#은하계-디자인--확정된-공개-적용">은하계 디자인 · 확정된 공개 적용</a></li><li><a href="#공통-컴포넌트-및-디자인-토큰">공통 컴포넌트 및 디자인 토큰</a></li><li><a href="#연결-정책-최신화">연결 정책 최신화</a></li><li><a href="#공개-검증-및-변경-기록">공개 검증 및 변경 기록</a></li></ul></aside>
+</div>
+<script src="../../wiki.js" defer></script>
+</body></html>
