@@ -30,11 +30,11 @@
 - 비용표는 본문 14px(`--text-body`), 헤더 12px(`--type-metadata`), 숫자 고정 폭과 행 구분선을 사용한다. 레벨 왼쪽, 별·가구 가운데, 확장 비용 오른쪽 정렬. PC 열 폭 23/25/52%, 좁은 화면은 기존 25/26/49% 유지. 행 안 상하 간격은 PC 12px, 모바일 8px. 현재 레벨은 `--color-surface-tag` 면과 `--color-action-primary` 메타 표시를 함께 적용하며 좁은 화면에서는 '현재'를 다음 줄로 배치한다.
 - 공통 모달 크기·스크롤·타임라인 진행점, 기존 잠금과 비용·보상·저장 정책은 변경하지 않는다. 열린 구간의 헤더는 호버 가능 환경에서 공통 호버면을 사용하며 키보드 초점도 기존 토큰을 쓴다. [테스트 기록](../log.md#map-layout-20261212) · [공개 검증](../log.md#map-layout-public-20261212)
 
-### 2026-12-12 후속 · 상단 가독성 및 이동 (테스트판)
+### 2026-12-12 후속 · 상단 가독성 및 이동 (공개 반영)
 
 - 전체 지도 상단은 별빛 임무로 이동(설정 진입 제외) → 현재 은하계 요약 → 다음 확장 → 다음 해금 목표·진행선 → 기존 구간 및 보상 순서로 읽는다. 나리의 축약 성장 탭은 기존 구성 유지. 현재 은하계 이름은 18px 구역 제목, 현재 Lv.는 20px 강조색, 별·가구·보관함은 세 열의 라벨 14px / 값 16px과 공통 구분선으로 표시한다. 빈자리·귀환 예약 자리·골드 보상은 14px 본문으로 유지한다. 보관함은 기존 총 수용량이고 가구는 배치 수/한도다.
 - 다음 확장은 제목 16px, 별 자리 증가와 재화 선택 설명 14px, 금액 16px, 잔액·부족 안내 12px로 구분한다. 부족한 버튼은 공통 비활성 면·색을 유지한다. 다음 목표 레벨은 14px 굵은 읽기 텍스트와 목표 목록의 8px 관련 간격을 쓴다. 구역 사이 16px, 요약 안쪽의 공통 여백과 구분선을 사용하며 추가 카드 중첩 없음. Lv.100에는 확장 카드 미노출.
-- 일반 지도 진입의 '별빛 임무로 돌아가기'는 44px 공통 터치 영역, 왼쪽 아이콘과 14px 문구를 사용하며 나리의 은하계 성장 탭으로 이동한다. 설정 진입은 기존 헤더 뒤로가기만 사용한다. [이동 버튼 기준](components.md#map-reading-navigation) · [검증](../log.md#map-reading-20261212). 가격·해금·보상·저장·공통 모달 크기는 변경하지 않음. [0dee798](https://github.com/crazyjamy/dustgame/commit/0dee79833160bce89ce086dd15b96fd951a31553); 공개판은 앞선 표/목록 보완 기준 유지.
+- 일반 지도 진입의 '별빛 임무로 돌아가기'는 44px 공통 터치 영역, 왼쪽 아이콘과 14px 문구를 사용하며 나리의 은하계 성장 탭으로 이동한다. 설정 진입은 기존 헤더 뒤로가기만 사용한다. [이동 버튼 기준](components.md#map-reading-navigation) · [검증](../log.md#map-reading-20261212). 가격·해금·보상·저장·공통 모달 크기는 변경하지 않음. [0dee798](https://github.com/crazyjamy/dustgame/commit/0dee79833160bce89ce086dd15b96fd951a31553); 공개 [4b4c018](https://github.com/crazyjamy/dustgame/commit/4b4c018d0d008f897038681c067b5f8e4d7e13dd), [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48987605461). [공개 검증](../log.md#map-reading-public-20261212).
 
 <a id="sky48"></a>
 
@@ -188,7 +188,7 @@
 
 ### 32종 감정 검증 화면 (독립 테스트판)
 
-별 50종, Lv.3~5, 일반/선호 재생 및 감정/컨디션 4개 분류 선택(32종), 모션 감소, 목표/관측 시간 표시. 136px 초상과 190px 무대 높이 유지, 별 실루엣·상세 목록을 이동시키지 않는다. 실제 선물 소비 버튼이 아니라 검증용이며 결과 문구도 공통 임시 문구다. 플레이어용 화면에 감정 선택기를 그대로 노출하는 정책은 아니다. [원화](art-icons.md#emotion-library-32) · [모션](motion.md#star-emotion-motion) · [검증 화면](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/gift-motion-preview.html).
+별 50종, Lv.3~5, 일반/선호 재생 및 감정/컨디션 4개 분류 선택(32종), 모션 감소, 목표/관측 시간 표시. 136px 초상과 190px 무대 높이 유지, 별 실루엣·상세 목록을 이동시키지 않는다. 실제 선물 소비 버튼이 아니라 검증용이며 결과 문구도 공통 임시 문구다. 플레이어용 화면에 감정 선택기를 그대로 노출하는 정책은 아니다. [원화](art-icons.md#emotion-library-32) · [모션](motion.md#star-emotion-motion) · 검증 화면 (주소 비공개).
 
 2026-12-10 테스트판 · 선물 모션과 기존 쓰다듬기의 눈 압축 제거. [공통 눈 표정 원화 기준](art-icons.md#star-eye-curves). 모션 소요 시간, 재화/성장/저장 정책 변경 없음. 실제 재생 시간·모바일 시각은 미검증.
 
@@ -196,7 +196,7 @@
 
 ## 2026-12-10 · 별 선물 반응 모션 검증용 프로토타입 (검토 중)
 
-[독립 테스트 화면](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/gift-motion-preview.html) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4). 기존 게임 렌더러 기반 50종, Lv.3~5 선택. 일반 1,100ms, 선호 1,450ms, 감소 설정 0ms(정적 표정). 관찰 lean / 꿈꾸미 rest / 수줍음 peek / 장난 hop / 호기심 look; 기존 5종 고유 동작 우선(knead/roll/peek/sway/rest). 시작 0%, 준비 28%, 반응 68%, 복귀 100%. 완료 시 실제 performance.now 관측값 표시, 재생 중 버튼 비활성, 선택 변경/감소 설정 시 취소. 검증용 공통 대사(100종 대사 미연결). 재료·성장·저장·기존 쓰다듬기와 분리. npm test 123개 통과(실패/건너뜀 0), 50종×2종×3레벨 마크업 및 시간 설정 검사. Vercel success 확인. 클라우드 브라우저 Vercel 인증 요구, 로컬 Chromium 실행 파일 부재로 실제 프레임 속도·재생 시간·모바일 시각 검증 미완료. 공개 미반영.
+독립 테스트 화면 (주소 비공개) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4). 기존 게임 렌더러 기반 50종, Lv.3~5 선택. 일반 1,100ms, 선호 1,450ms, 감소 설정 0ms(정적 표정). 관찰 lean / 꿈꾸미 rest / 수줍음 peek / 장난 hop / 호기심 look; 기존 5종 고유 동작 우선(knead/roll/peek/sway/rest). 시작 0%, 준비 28%, 반응 68%, 복귀 100%. 완료 시 실제 performance.now 관측값 표시, 재생 중 버튼 비활성, 선택 변경/감소 설정 시 취소. 검증용 공통 대사(100종 대사 미연결). 재료·성장·저장·기존 쓰다듬기와 분리. npm test 123개 통과(실패/건너뜀 0), 50종×2종×3레벨 마크업 및 시간 설정 검사. Vercel success 확인. 클라우드 브라우저 Vercel 인증 요구, 로컬 Chromium 실행 파일 부재로 실제 프레임 속도·재생 시간·모바일 시각 검증 미완료. 공개 미반영.
 
 <a id="gift-ornament-ui-review"></a>
 

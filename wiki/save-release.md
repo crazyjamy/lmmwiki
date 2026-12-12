@@ -12,13 +12,13 @@
 
 | 채널 | 확인한 기준 |
 | --- | --- |
-| 비공개 테스트 | `codex/vercel-preview` [ba463af](https://github.com/crazyjamy/dustgame/commit/ba463af16f231541e414cb260dc41d5e0a8369c8), Vercel success. CSS 키 `map-layout-20261212`, 모듈 키 `perf510`. |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [cc21d56](https://github.com/crazyjamy/dustgame/commit/cc21d567c527f2abeb91ba1817b24267a6d0f010), 공개 빌드 `1.13.81-ba463af-public.2`, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48973676146). 모듈 키 `public-511-1`, CSS 키 `map-layout-20261212`. [공개 검증](log.md#map-layout-public-20261212) |
+| 비공개 테스트 | `codex/vercel-preview` [0dee798](https://github.com/crazyjamy/dustgame/commit/0dee79833160bce89ce086dd15b96fd951a31553), Vercel success. CSS·UI 키 `map-reading-20261212`, 공통 모듈 키 `perf510`. |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [4b4c018](https://github.com/crazyjamy/dustgame/commit/4b4c018d0d008f897038681c067b5f8e4d7e13dd), 공개 빌드 `1.13.81-0dee798-public.3`, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48987605461). 공통 모듈 키 `public-511-1`, CSS·UI 키 `map-reading-20261212`. [공개 검증](log.md#map-reading-public-20261212) |
 | 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현행 테스트 기준으로 사용하지 않는다. |
 
 테스트의 `web/VERSION.json`은 앱 1.13.81 / build 1.13.81-24499e50 / sourceCommit 24499e50을 그대로 담고 있으므로 해당 파일만으로 실제 최신 배포를 판정하지 않는다. 실제 커밋, 배포 체크와 로드된 모듈 및 스타일 키를 함께 확인한다.
 
-공개 main은 앞선 통합 웹 릴리스 [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4)을 기준으로 성장 지도 디자인 수정만 추가했다. 공개 후보 npm test 745/745 통과, 공개 Chrome의 지도 및 기존 기록 유지 확인. 4·5단계의 이전 문서에 있는 테스트판 표기는 해당 작업 당시의 이력이며, 현행 코드와 공개 버전은 위 표를 우선한다. 이번 배포는 네이티브 앱·itch.io 및 비공개 테스트 브랜치를 변경하지 않았다.
+공개 main은 앞선 통합 웹 릴리스 [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4)을 기준으로 성장 지도 디자인 수정만 추가했다. 공개 후보 npm test 746/746 통과, 공개 브라우저의 성장 지도·별빛 임무·설정 복귀 및 기존 기록 유지 확인. 4·5단계의 이전 문서에 있는 테스트판 표기는 해당 작업 당시의 이력이며, 현행 코드와 공개 버전은 위 표를 우선한다. 이번 배포는 네이티브 앱·itch.io 및 비공개 테스트 브랜치를 변경하지 않았다.
 
 <a id="perf511"></a>
 
@@ -462,7 +462,7 @@ itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. 
 1. 작업 전 위키 목차·변경 기록과 최신 확정 정책, 게임 저장소의 공개판 및 `codex/vercel-preview` 최신 커밋을 확인한다. 기존 미리보기 변경과 저장 데이터는 보존하고 정책 변경의 영향 화면·문구·보상을 함께 점검한다.
 2. 기능 수정은 공개판과 분리된 `codex/vercel-preview`에서 진행한다. 변경 정책에 대응하는 회귀 테스트를 추가하거나 갱신하고, 배포할 정확한 변경분에서 `npm test` 전체를 실행한다. 실행 명령, 통과/실패/건너뜀 수와 실패 원인을 기록한다. 실패 시 수정 후 재실행하고 통과 전에는 배포하지 않는다.
 3. 통과한 변경을 커밋·푸시하고 해당 커밋 SHA와 Vercel 상태(Ready 또는 GitHub의 Vercel success), 테스트 URL을 대조한다. 배포 실패 시 원인을 확인하고 재검증한다. 빌드 성공만으로 실제 UI나 기능 검증 완료를 선언하지 않는다.
-4. [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 실제 진입 버튼부터 플레이한다. 모바일 우선으로 확인하고 변경에 따라 PC·한영·공통 디자인 가이드도 검증한다. 재현이 어려우면 DEV 장면을 사용하며 필요한 장면은 추가한다. 원고 미리보기와 실제 해금·보상 수령은 구분한다.
+4. Vercel 일반 테스트 (주소 비공개)에서 실제 진입 버튼부터 플레이한다. 모바일 우선으로 확인하고 변경에 따라 PC·한영·공통 디자인 가이드도 검증한다. 재현이 어려우면 DEV 장면을 사용하며 필요한 장면은 추가한다. 원고 미리보기와 실제 해금·보상 수령은 구분한다.
 5. 저장·해금·보상 변경 시 기존 저장의 데이터 유지, 새로고침 후 진행도·재화·수령 여부, 중복 수령 방지, DEV 종료 후 일반 기록 유지까지 관련 범위에서 확인한다. 테스트와 공개판은 주소별 저장이 분리되므로 실제 사용자 기록을 초기화하지 않는다.
 6. 작업 결과는 위키와 사용자에게 변경 범위, 테스트 명령 및 수치, 커밋 SHA, 배포 상태와 링크, 실제 플레이 경로·기대/관측 결과, 미확인·실패 항목으로 나누어 보고한다. 인증 보호나 환경 제한으로 접속할 수 없으면 브라우저 검증을 미완료로 기록하고 성공으로 간주하지 않는다.
 7. 공개 게임은 프로젝트 담당자의 별도 명시적 승인과 관련 검증 완료 후 승인 범위만 반영한다. 공개 배포 후 해당 커밋과 배포 상태, 변경 경로를 다시 확인하고 테스트판과 공개판 이력을 각각 기록한다. 문서만 수정하는 작업은 게임 플레이 변경·배포로 보고하지 않는다.
@@ -498,7 +498,7 @@ itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. 
 
 일반 테스트는 기존 은하계를 불러오고, DEV 주소는 장면 선택을 먼저 연다. 일반 기록은 브라우저에, DEV 연습 기록은 해당 탭에 별도로 저장한다. 같은 DEV 탭에서 새로고침하면 진행한 장면이 이어진다.
 
-[DEV 장면 선택](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) (2026-12-08부터 기본 경로; 과거 ChatGPT 테스트 링크는 변경 이력에 보존)
+DEV 장면 선택 (주소 비공개) · 일반 테스트 (주소 비공개) (2026-12-08부터 기본 경로; 과거 ChatGPT 테스트 링크는 변경 이력에 보존)
 
 | 장면 | 확인 방법 |
 | --- | --- |

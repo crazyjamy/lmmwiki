@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="map-reading-public-20261212"></a>
+
+## 2026-12-12 · 은하계 성장 지도 상단 가독성 및 별빛 임무 이동 공개 배포
+
+혜린님의 별도 공개 배포 승인에 따라 미리보기 커밋 0dee798의 검증된 UI 수정만 공개 main cc21d56에 적용했다. 공개 [4b4c018](https://github.com/crazyjamy/dustgame/commit/4b4c018d0d008f897038681c067b5f8e4d7e13dd) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48987605461) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 빌드 1.13.81-0dee798-public.3. 변경 경로는 web/dust.mjs, web/galaxy-looks.css, web/index.html, web/VERSION.json, tests/galaxy-looks.test.mjs, tests/release-cache.test.mjs 6개이며, 테스트 후보와 원격 커밋 Blob SHA 일치 확인. 공개 분석 설정 및 공통 모듈 캐시 키 public-511-1은 유지했고, UI 진입·CSS만 map-reading-20261212로 갱신했다. 성장·재화·보상·저장 정책과 다른 배포 채널은 변경하지 않았다.
+
+- 공개 후보에서 npm test 746/746 통과, 실패·건너뜀 0. 로컬 Chromium 실행 환경의 바이너리가 없어 이번 공개 후보에서 별도 로컬 UI 재실행은 불가했다. 이전 테스트판의 360/390/1280px 한영 검증은 [테스트 기록](#map-reading-20261212)에 남겨 둔다.
+- 공개 브라우저 새로고침 후 CSS/JS UI 캐시 키 map-reading-20261212 확인. 작은 상점 → 잠긴 별빛 공방 → 은하계 성장 지도: 기존 Lv.1 및 별/가구 자리·보관함 용량 표시, 18/20/14/16px 위계, 별빛 임무로 돌아가기 44px 및 시작선 일치, 본문 너비 628/628, 요약 → 확장 → 목표 순서 확인. 버튼 클릭으로 나리의 은하계 성장 탭 선택 확인. 작은 기록과 설정 → 성장 지도에서는 헤더 뒤로가기만 표시, 표 100개 행 및 설정 복귀 확인. 브라우저의 기존 275골드/24반짝이 및 Lv.1 상태 유지, 비용 결제나 보상 수령은 미실행. 공개 모바일 실기기 미검증.
+- [디자인 가이드](design/screens.md#map56)와 [공통 버튼](design/components.md#map-reading-navigation)을 공개 기준으로 갱신했다. 이번 수정 문서의 과거 테스트 주소와 배포 관리 링크는 기존 이력 문구 및 커밋·QA 기록을 보존하며 주소만 생략했다.
+
 <a id="map-reading-20261212"></a>
 
 ## 2026-12-12 · 은하계 성장 지도 상단 가독성과 별빛 임무 이동 (테스트판)
@@ -56,7 +66,7 @@ DOM 클릭 20회는 워밍업 이후 약 59초 전환과 35초 대기를 거쳤�
 
 - 포인터 클릭 방식과 DOM 방식에서 모아 영입 및 구매 후 재접속 시 골드 3,204·반짝이 220·모아 보유, Lv.30·보상 10/20/30·별 이름·읽은 이야기·재료·가구 유지. 모달 종료 시 내용 제거 및 게임 영역 inert 해제와 메뉴 상단 복귀 확인. 1280px 영어(동작 줄이기) 별도 실제 클릭 3회도 화면 전환 및 저장 보존 성공. 각 성공 경로의 페이지 JS 오류 0건.
 - 별도 일반 모드 합성 저장에서 루미 → 목적지 변경 → 작은 소행성 → 탐험 시작 → 도감·보관함·상점·홈 → 새로고침 → 20초 귀환 → 기록에서 5골드·암석 1개 수령. 3,210→3,215골드, 암석 0→1, 탐험 기록 1건. 재접속 및 기록 재진입 시 수령 버튼 미노출, 재화 유지, 페이지 오류 0건.
-- [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1) DEV 모드(탭에 분리된 저장)에 접속, 오늘의 손님 Lv.30 장면 → 나리 오늘·별 단서·은하계 성장(30/100) → 닫기 → 모은 별 → 미발견 49장 → 마지막 50번 카드 단서 → 닫기. 배포 진입 캐시 키 perf510, 오류 로그 0건, 지갑 60골드·6반짝이 표시. 배포본에서는 실제 보상 수령·소비를 하지 않았다.
+- Vercel 테스트판 (주소 비공개) DEV 모드(탭에 분리된 저장)에 접속, 오늘의 손님 Lv.30 장면 → 나리 오늘·별 단서·은하계 성장(30/100) → 닫기 → 모은 별 → 미발견 49장 → 마지막 50번 카드 단서 → 닫기. 배포 진입 캐시 키 perf510, 오류 로그 0건, 지갑 60골드·6반짝이 표시. 배포본에서는 실제 보상 수령·소비를 하지 않았다.
 - 모바일 실기기, 실제 이용자 기록, 30분 이상의 실제 세션, 장시간 백그라운드 복귀 및 저사양 기기 프레임 측정은 미확인. 공개판 변경·배포하지 않았다.
 
 <a id="perf510"></a>
@@ -65,7 +75,7 @@ DOM 클릭 20회는 워밍업 이후 약 59초 전환과 35초 대기를 거쳤�
 
 프로젝트 담당자의 다음 단계 요청으로 [등장 효과와 팝업 처리](design/motion.md#perf510)를 조정했다. [비교 자료](sources.md#perf510). codex/vercel-preview 1e23873 Vercel success, npm test 744건 통과, 실패·건너뜀 0건. 공개판 유지.
 
-[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) Chrome 390×844 한국어에서 생활 수첩 닫기 → 나리 오늘·별 단서·은하계 성장·오늘 → 닫기 → 모은 별 → 발견 1/50 → 미발견 49 → 50번 별 단서 팝업 → 전체 50 복귀를 확인했다. 로컬 360·1280px 영어와 390px 한국어 동작 줄이기에서 나리 상단 복귀·탭 선택, 도감 필터 5종 및 마지막 카드 열기 통과. 첫 360px 검사는 스크롤로 접힌 탭을 눌러 실패해 상단 복귀 후 확인했다.
+일반 테스트판 (주소 비공개) Chrome 390×844 한국어에서 생활 수첩 닫기 → 나리 오늘·별 단서·은하계 성장·오늘 → 닫기 → 모은 별 → 발견 1/50 → 미발견 49 → 50번 별 단서 팝업 → 전체 50 복귀를 확인했다. 로컬 360·1280px 영어와 390px 한국어 동작 줄이기에서 나리 상단 복귀·탭 선택, 도감 필터 5종 및 마지막 카드 열기 통과. 첫 360px 검사는 스크롤로 접힌 탭을 눌러 실패해 상단 복귀 후 확인했다.
 
 로컬 Chromium 390px 한국어 Lv.30 모의 저장으로 기존→수정→수정→기존 순서로 재측정했다. 단위는 ms이며 클릭에서 두 번째 프레임까지는 애니메이션 종료를 의미하지 않는다.
 
@@ -81,7 +91,7 @@ DOM 클릭 20회는 워밍업 이후 약 59초 전환과 35초 대기를 거쳤�
 
 ## 2026-12-12 · 5-9 모바일 스크롤과 도감 전환
 
-프로젝트 담당자의 다음 단계 요청에 따라 [동작을 정리](design/motion.md#perf59)했다. [비교 커밋과 배포](sources.md#perf59). codex/vercel-preview 0b90855의 Vercel 상태는 success. [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 로그인 화면까지 확인했다. 배포 환경 플레이와 모바일 실기기 성능은 미확인이다. 공개판은 유지했다.
+프로젝트 담당자의 다음 단계 요청에 따라 [동작을 정리](design/motion.md#perf59)했다. [비교 커밋과 배포](sources.md#perf59). codex/vercel-preview 0b90855의 Vercel 상태는 success. 테스트판 (주소 비공개) 로그인 화면까지 확인했다. 배포 환경 플레이와 모바일 실기기 성능은 미확인이다. 공개판은 유지했다.
 
 - npm test 743건 통과, 실패 0건, 건너뜀 0건. 모듈 버전 perf59.
 - 로컬 Chromium 390px 한국어, Lv.30 모의 저장. 도감 50종을 끝까지 내리고 상단으로 복귀하는 테스트를 버전별 4회 실시했다. 매회 스크롤 이벤트 146건에 대한 이야기 강조 프레임 예약이 146→0회로 줄었다. 프레임 간격 95백분위는 양쪽 모두 16.7~16.8ms였다.
@@ -93,7 +103,7 @@ DOM 클릭 20회는 워밍업 이후 약 59초 전환과 35초 대기를 거쳤�
 
 ## 2026-12-12 · 5-8 테스트판 첫 로딩 및 저장 확인
 
-프로젝트 담당자의 다음 단계 요청에 따라 [모듈 주소를 통일](save-release.md#perf58)했다. [비교 커밋과 배포](sources.md#perf58). codex/vercel-preview 5231597 Vercel success. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 로그인 화면까지 확인했다. 배포 환경 플레이와 실기기 성능은 미확인이다. 공개판은 유지했다.
+프로젝트 담당자의 다음 단계 요청에 따라 [모듈 주소를 통일](save-release.md#perf58)했다. [비교 커밋과 배포](sources.md#perf58). codex/vercel-preview 5231597 Vercel success. 일반 테스트판 (주소 비공개)은 로그인 화면까지 확인했다. 배포 환경 플레이와 실기기 성능은 미확인이다. 공개판은 유지했다.
 
 로컬 Chromium에서 Lv.30 모의 저장으로 두 버전을 교대로 실행했다. 매번 새 컨텍스트에서 첫 표본 제외 각 5회 중앙값을 구했다. 첫 로딩은 loadEventEnd, 메뉴는 클릭부터 두 번째 애니메이션 프레임까지의 ms다.
 
@@ -134,7 +144,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 5-6 지도 외 공통 컴포넌트 및 토큰 점검
 
-프로젝트 담당자의 후속 요청으로 [공통 기준](design/components.md#shared56)과 [화면별 적용](design/screens.md#shared56)을 갱신했다. [화면 수정](https://github.com/crazyjamy/dustgame/commit/5f853e793b2c5394cd20472018e2e7dbcbba0a5d) · [설치물 조건 보완](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/AjWZ84dp73XoBkHDiibjkKLXxV7J) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개 main b74f0dc, 저장·보상·경제 정책은 유지했다.
+프로젝트 담당자의 후속 요청으로 [공통 기준](design/components.md#shared56)과 [화면별 적용](design/screens.md#shared56)을 갱신했다. [화면 수정](https://github.com/crazyjamy/dustgame/commit/5f853e793b2c5394cd20472018e2e7dbcbba0a5d) · [설치물 조건 보완](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · Vercel 성공 (주소 비공개) · 테스트판 (주소 비공개). 공개 main b74f0dc, 저장·보상·경제 정책은 유지했다.
 
 - 로컬 Chromium의 한국어 360px Lv.2, 영어 390px·1280px Lv.30 모의 저장에서 주요 경로를 점검했다. 나리 오늘·단서·성장·설치물 조건, 루미 탐험·별자리·기록, 작은 기록과 설정, 별빛 창가, 생활 수첩, 조합·재료 가방, 도감·엽서·수집, 보관함 → 보유 설치물 → 강화 관리, 상점 → 조합·탐험 재료, 별빛 공방 등을 포함했다. Lv.2에서는 공방 대신 성장 지도로 이동했다.
 - 390px에서 재료 구매 버튼을 아래로 내려 Shimmering이 단어 중간에서 나뉘는 문제를 바로잡았다. 설치물 조건 설명을 13px로 덮는 규칙을 제거하고 세 너비에서 14px 적용을 재확인했다. 최종 변경 후 설치물 조건·루미·상점·공방 진입·재료를 다시 확인했다.
@@ -144,7 +154,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 5-6 성장 지도 디자인 연결 수정
 
-프로젝트 담당자가 지적한 [지도 컴포넌트·토큰 누락](design/screens.md#map56)을 [f789659a](https://github.com/crazyjamy/dustgame/commit/f789659a95e81d105cd2596c317a389f1848bb0f)에서 수정하고 [6b75c0da](https://github.com/crazyjamy/dustgame/commit/6b75c0dacd47bf7a8ff3deab33762cccb98faf88)에서 모바일 비용 표의 단어 줄바꿈을 보완했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/6G4TgLvW6bTeDeCo6WJaQakLSCRu) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개판과 게임 정책은 유지했다.
+프로젝트 담당자가 지적한 [지도 컴포넌트·토큰 누락](design/screens.md#map56)을 [f789659a](https://github.com/crazyjamy/dustgame/commit/f789659a95e81d105cd2596c317a389f1848bb0f)에서 수정하고 [6b75c0da](https://github.com/crazyjamy/dustgame/commit/6b75c0dacd47bf7a8ff3deab33762cccb98faf88)에서 모바일 비용 표의 단어 줄바꿈을 보완했다. Vercel 성공 (주소 비공개) · 테스트판 (주소 비공개). 공개판과 게임 정책은 유지했다.
 
 - 초기 테스트에서 기존 목표 행 검사가 새 description 속성을 허용하지 않아 검사를 갱신했다. 최종 npm test 733개 통과, 실패 0, 건너뜀 0.
 - 로컬 Chromium 모의 저장으로 설정 → 성장 지도 → 구간 접기·펼치기와 나리 → 은하계 성장을 확인했다. 한국어 360px Lv.2, 390px Lv.10, 영어 375px Lv.9, 1280px Lv.100에서 가로 넘침과 나리 안쪽 그룹 중첩이 없었다. 360px에서 펼침 화살표와 단어 줄바꿈을 시각 확인했다.
@@ -154,7 +164,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 5-5 한영 화면·문구 검증
 
-프로젝트 담당자의 후속 수정 요청으로 [3건을 테스트판에 적용](open-questions.md#audit55)했다. [게임 defed1c3](https://github.com/crazyjamy/dustgame/commit/defed1c36bc51b01adb51283dc2bec18a019e044) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/7E58hYy2J28qLLUsg24cqEGF3Go2) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개판 b74f0dc와 재화·저장·보상 정책은 유지했다.
+프로젝트 담당자의 후속 수정 요청으로 [3건을 테스트판에 적용](open-questions.md#audit55)했다. [게임 defed1c3](https://github.com/crazyjamy/dustgame/commit/defed1c36bc51b01adb51283dc2bec18a019e044) · Vercel 성공 (주소 비공개) · 일반 테스트판 (주소 비공개). 공개판 b74f0dc와 재화·저장·보상 정책은 유지했다.
 
 - npm test 732개 통과, 실패 0, 건너뜀 0. 한영 안내와 수량 0·1·2·10 회귀 테스트를 추가했다.
 - 로컬 Chromium 375px 한영 모의 저장에서 나리 79/80, 설치물 효과·상점, 성장과 골드 안내, 게임 설명과 탐험 수첩 확인. 한국어 랜덤 선택 → 솔라 보내기 → 귀환 보상 보기 → 수령 후 탐험 2회, 새로고침 후 수첩에서 수령 버튼 사라짐 확인.
@@ -173,7 +183,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 모아 영입 80개 적용과 5-4 점검
 
-[결정과 효과](currency-adventure.md#growth54) · [성장과 이야기 분석](dust-growth.md#growth54) · [근거](sources.md#growth54) · [게임 f5e8463e](https://github.com/crazyjamy/dustgame/commit/f5e8463ecdbb101f88c75a780fa534af9bba6dcb) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/84jPfDE2ohqPUeBem2qWwNSCuysM) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개 main b74f0dc 유지.
+[결정과 효과](currency-adventure.md#growth54) · [성장과 이야기 분석](dust-growth.md#growth54) · [근거](sources.md#growth54) · [게임 f5e8463e](https://github.com/crazyjamy/dustgame/commit/f5e8463ecdbb101f88c75a780fa534af9bba6dcb) · Vercel 성공 (주소 비공개) · 테스트판 (주소 비공개). 공개 main b74f0dc 유지.
 
 - npm test 730개 통과, 실패 0, 건너뜀 0. 신규 3개에서 79·80·120개 경계, 재영입 차단, 저장 복원과 일괄 수령, 기존 보유자, 나리 부족분·행동 및 영어 문구 확인.
 - 로컬 Chromium 한국어 375px 작은 상점에서 79개 비활성, 80→0개, 120→40개 및 재접속 후 모아 유지. 영어 1280px에서 Invite Moa for 80 sparkles와 80→0개 확인.
@@ -196,7 +206,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 5-2 동시 저장과 보상 오류 수정 검증
 
-[저장 보호](save-release.md#lock52) · [근거](sources.md#lock52) · [테스트 d5269b4d](https://github.com/crazyjamy/dustgame/commit/d5269b4dbb977e5240d25a03c9e4901404b7a433) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/GaDJRz2ovB5SrYRApq3x8UbKWvXG) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개 main b74f0dc 유지.
+[저장 보호](save-release.md#lock52) · [근거](sources.md#lock52) · [테스트 d5269b4d](https://github.com/crazyjamy/dustgame/commit/d5269b4dbb977e5240d25a03c9e4901404b7a433) · Vercel 성공 (주소 비공개) · 일반 테스트 (주소 비공개). 공개 main b74f0dc 유지.
 
 - npm test 최종 727개 통과, 실패 0, 건너뜀 0. 초기 4건은 비동기 전환에 맞춰 실행 대기를 추가한 3개 검사와 모듈 버전 키 수정으로 해결했다. 신규 검사 중 불러오기 모의 환경의 누락 변수도 보완했다. 신규 5건은 동시 수령, 자동 저장·불러오기 충돌, 골드·바닥 반짝이·생활 수첩의 실패 후 재시도다.
 - 로컬 Chromium 375px 일반 모드. 구형 테스트 저장으로 두 탭에서 손님과 바닥 반짝이 버튼을 같은 시각에 실행했다. 10회 모두 한쪽만 확정되고 다른 탭에는 충돌 안내가 표시됐다. 최신 기록 불러오기 → 남은 보상 수령 → 다시 열기 후 정수 27→28, 방문 기록 1건, 반짝이 6→7 유지. 같은 손님 동시 수령은 1회만 지급했다. Web Locks를 끈 뒤 서로 다른 보상과 같은 보상을 각 1회씩 재검증했다.
@@ -222,7 +232,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 5-1 오류 3건 수정 및 검토 4건 확정 (테스트판)
 
-[근거](sources.md#sync52) · [코드 2df306bb](https://github.com/crazyjamy/dustgame/commit/2df306bb46552d8b0d48a6998ad2dd26a3e7096f) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · 공개 main b74f0dc 유지.
+[근거](sources.md#sync52) · [코드 2df306bb](https://github.com/crazyjamy/dustgame/commit/2df306bb46552d8b0d48a6998ad2dd26a3e7096f) · 일반 테스트 (주소 비공개) · 공개 main b74f0dc 유지.
 
 - [저장 충돌](save-release.md#sync52), [친구 배치와 합치기](dust-growth.md#sync52), [미수령 반짝이](currency-adventure.md#sync52), [방문 공간과 시료 안내](room-furniture.md#sync52)를 반영했다.
 - npm test 722개 통과, 실패 0, 건너뜀 0. 신규 7개에 저장 비교, 친구 이동 순서, 합치기·배웅 후 반짝이 복원과 재수령 방지, 손님 기록·횟수와 유효성, 한영 시료 조건 포함.
@@ -243,80 +253,80 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 나만의 별자리 (4-8 테스트판)
 
-4-7 이후 이어서 진행해 달라는 요청과 이전 Lv.90 제안을 근거로 [개인 별자리](room-furniture.md#sky48)를 테스트판에 추가했다. [테스트 08960612](https://github.com/crazyjamy/dustgame/commit/0896061273b16f7d0932e0e740e7e4565054dd7f) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/D6CBhhRq2nuNYxZd7eFv3i9vDh4V) · 공개판 b74f0dc 유지.
+4-7 이후 이어서 진행해 달라는 요청과 이전 Lv.90 제안을 근거로 [개인 별자리](room-furniture.md#sky48)를 테스트판에 추가했다. [테스트 08960612](https://github.com/crazyjamy/dustgame/commit/0896061273b16f7d0932e0e740e7e4565054dd7f) · Vercel 성공 (주소 비공개) · 공개판 b74f0dc 유지.
 
 - npm test 첫 실행 714건 통과, 모듈 캐시 버전 혼용 1건 실패. sky48로 통일 후 715건 통과, 실패 0, 건너뜀 0. 신규 3건은 Lv.89/90 경계와 기존 기록, 재화·수령 상태 유지, 잘못된 저장 검증이다.
 - 로컬 Chromium 한국어 375px와 영어 1280px에서 DEV 마지막 성장 지도 Lv.100 → 나만의 별자리 → 솔라·로제타·리라·네뷸라·움브라 선택 → 모양과 이름 저장 → 다시 수정 → 뒤로가기 → 새로고침 → 공간 메뉴에서 재열람했다. 수정한 모양과 이름, 200,000골드와 성장 보상 미수령 상태가 유지됐다. 한국어에서 DEV 종료 후 일반 Lv.1·60골드, 개인 별자리 없음 확인.
-- [배포 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)는 Vercel 로그인으로 연결돼 실제 배포본 플레이 미확인. 실기기와 실사용자 저장은 미검증.
+- 배포 주소 (주소 비공개)는 Vercel 로그인으로 연결돼 실제 배포본 플레이 미확인. 실기기와 실사용자 저장은 미검증.
 
 <a id="style47"></a>
 
 ## 2026-12-12 · 공간별 꾸미기 (4-7 테스트판)
 
-프로젝트 담당자의 4-7 진행 요청에 따라 [공간별 꾸미기](room-furniture.md#style47)를 테스트판에 적용했다. [테스트 b867cace](https://github.com/crazyjamy/dustgame/commit/b867cace8d705052483c609896dbd62e77f1bf52) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/HwENTEqviLAYWAqnHyHdEPMgN1W2) · 공개판 b74f0dc 유지.
+프로젝트 담당자의 4-7 진행 요청에 따라 [공간별 꾸미기](room-furniture.md#style47)를 테스트판에 적용했다. [테스트 b867cace](https://github.com/crazyjamy/dustgame/commit/b867cace8d705052483c609896dbd62e77f1bf52) · Vercel 성공 (주소 비공개) · 공개판 b74f0dc 유지.
 
 - npm test 712개 통과, 실패 0, 건너뜀 0. 기존 공통 장식 복원, 네 분류 무료 재사용, 이름 저장과 충돌, 잘못된 저장 검증 4건 추가.
 - 로컬 Chromium 한국어 375px·영어 1280px에서 DEV 은하계 공간 Lv.20 → 공간 1 이름 변경 → 라일락 성운 구매(200,000 → 185,000) → 공간 2에서 무료 적용 → 얼음 결정 구매(182,000) → 새로고침 후 공간 2에만 얼음 결정 유지. 공간 1 이름과 배경 유지, DEV 종료 후 일반 Lv.1·60골드 복귀 확인. 영어에서 사용자 이름이 번역되는 문제를 수정하고 재확인했다.
-- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 보호로 배포본 플레이 미확인. 모바일 실기기와 실사용자 저장은 미검증.
+- 테스트판 (주소 비공개)은 Vercel 로그인 보호로 배포본 플레이 미확인. 모바일 실기기와 실사용자 저장은 미검증.
 
 <a id="zone46"></a>
 
 ## 2026-12-12 · 4-6 은하계 공간
 
-혜린님의 다음 단계 요청과 고레벨 화면 밀집 문제에 따라 [공간 분리](room-furniture.md#zone46)와 [거리 조건](dust-growth.md#zone46)을 테스트판에 적용했다. [테스트 30ca9a0d8804dd1301c95b843117e4afcd8e790e](https://github.com/crazyjamy/dustgame/commit/30ca9a0d8804dd1301c95b843117e4afcd8e790e) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/CkWejr3bLYWu1uz1HDvMUQfiuWtT) · 38개 파일 일치. 공개판 b74f0dc 유지.
+혜린님의 다음 단계 요청과 고레벨 화면 밀집 문제에 따라 [공간 분리](room-furniture.md#zone46)와 [거리 조건](dust-growth.md#zone46)을 테스트판에 적용했다. [테스트 30ca9a0d8804dd1301c95b843117e4afcd8e790e](https://github.com/crazyjamy/dustgame/commit/30ca9a0d8804dd1301c95b843117e4afcd8e790e) · Vercel 성공 (주소 비공개) · 38개 파일 일치. 공개판 b74f0dc 유지.
 
 - npm test 최초 659 통과, 44 실패, 건너뜀 0. 합치기 후 남은 별의 공간을 찾는 변수명 오류 수정 후 703 통과. 회귀 테스트 5건 추가 후 최종 708 통과, 실패 및 건너뜀 0. 이전 저장, 해금 경계, 좌표 복원, 별별 30분 생산량 및 자리 한도, 거리, 드롭, 보관·제작 가구 검증.
 - 로컬 375px 한국어 DEV 은하계 공간 · Lv.20 → 홈 공간 1 → 솔라와 행성 고리 이동 → 공간 2에 별 1, 가구 1 확인 → 고르게 나누기 확인 → 새로고침 후 세 공간에 각각 별 2, 가구 1 유지.
-- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 화면까지 확인했다. 배포본 플레이, PC·영어 화면, 실제 레벨업과 DEV 종료 후 일반 저장 전환은 미검증.
+- 테스트판 (주소 비공개)은 Vercel 로그인 화면까지 확인했다. 배포본 플레이, PC·영어 화면, 실제 레벨업과 DEV 종료 후 일반 저장 전환은 미검증.
 
 <a id="guest45"></a>
 
 ## 2026-12-12 · 4-5 은하계 방문객
 
-혜린님의 다음 단계 반영 요청에 따라 [오늘의 손님](room-furniture.md#guest45)과 [앨범](dust-growth.md#guest45)을 연결했다. [테스트 471a5b24f8abd085f9a6b00552787b1cd042a374](https://github.com/crazyjamy/dustgame/commit/471a5b24f8abd085f9a6b00552787b1cd042a374) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/43Suf1Ysuoj6Cr75uEuNYfpitxjV) · 변경 38개 파일 일치. 공개판 b74f0dc 유지.
+혜린님의 다음 단계 반영 요청에 따라 [오늘의 손님](room-furniture.md#guest45)과 [앨범](dust-growth.md#guest45)을 연결했다. [테스트 471a5b24f8abd085f9a6b00552787b1cd042a374](https://github.com/crazyjamy/dustgame/commit/471a5b24f8abd085f9a6b00552787b1cd042a374) · Vercel 성공 (주소 비공개) · 변경 38개 파일 일치. 공개판 b74f0dc 유지.
 
 - npm test 첫 실행 697 통과, 1 실패, 0 건너뜀. 손님 보상에 기존 소형 팝업 옵션을 복원했다. 최종 703 통과, 실패 및 건너뜀 0. 자정 경계, 중복, 가구 23종, 가구 없는 장면, 한영 문구, 저장 실패 복구, 내보내기와 복원 검증.
 - 로컬 게임 DEV 오늘의 손님 · Lv.30, 375px에서 홈 → 손님 → 태양풍 감지기와 교감 및 잔불 +1 → 앨범 → 같은 기록 재열람. 두 화면이 탭 저장을 공유해 재접속 검증은 단일 화면으로 재실행했다. 새로고침 뒤 선물 버튼이 사라지고 모은 별 → 추억 앨범 → 손님에 한 건 유지됨을 확인했다.
-- [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 로그인 필요. 배포 주소의 실제 플레이, PC·영문 전체 화면, 실기기와 DEV 종료 후 일반 기록 복귀는 미검증.
+- Vercel 테스트판 (주소 비공개) 로그인 필요. 배포 주소의 실제 플레이, PC·영문 전체 화면, 실기기와 DEV 종료 후 일반 기록 복귀는 미검증.
 
 <a id="album44"></a>
 
 ## 2026-12-12 · 4-4 별들의 추억 앨범
 
-혜린님의 다음 단계 진행 요청에 따라 [앨범](dust-growth.md#album44) 및 [화면 기준](design/screens.md#album44) 적용. [테스트 4024ff9b6e2e173526e411d0011d1ce8ace93957](https://github.com/crazyjamy/dustgame/commit/4024ff9b6e2e173526e411d0011d1ce8ace93957) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/2UNRCxrDq6jRATVrZ5VLrBNcfZUr). 원격 37개 파일 일치. 공개판 b74f0dc 유지.
+혜린님의 다음 단계 진행 요청에 따라 [앨범](dust-growth.md#album44) 및 [화면 기준](design/screens.md#album44) 적용. [테스트 4024ff9b6e2e173526e411d0011d1ce8ace93957](https://github.com/crazyjamy/dustgame/commit/4024ff9b6e2e173526e411d0011d1ce8ace93957) · Vercel 성공 (주소 비공개). 원격 37개 파일 일치. 공개판 b74f0dc 유지.
 
 - npm test 698 통과, 실패 0, 건너뜀 0. 빈 기록, 안 읽은 편 제외, 보관·중복·저장 복원, 마지막 관측·배웅·재초대 후 수량과 조회 시 원본 보존 확인.
 - 로컬 게임 DEV 추억 앨범 장면에서 375px 모은 별 → 별 도감 → 추억 앨범 → 첫 만남 → 본문 → 뒤로가기 복귀, 성장 이야기 1화 → 다음 기록 → 2화, 새로고침 후 모험 엽서 본문과 날짜 유지 확인. 920px PC 모험 엽서 본문 확인 후 중복 제목 수정, 모바일 재확인.
-- [배포 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)는 Vercel 로그인까지만 확인했다. 실기기, 영문 전체 화면, 10개 초과 목록 이동 및 DEV 종료 후 일반 기록 복귀는 미검증.
+- 배포 주소 (주소 비공개)는 Vercel 로그인까지만 확인했다. 실기기, 영문 전체 화면, 10개 초과 목록 이동 및 DEV 종료 후 일반 기록 복귀는 미검증.
 
 <a id="map43"></a>
 
 ## 2026-12-12 · 성장 지도 가이드 적용 및 4-3 친구 관계
 
-혜린님의 토큰·컴포넌트 재사용과 다음 단계 요청. [화면 기준](design/screens.md#map43) · [친구 기록](dust-growth.md#map43) · [테스트 e8c42c161444ee800160eac166b04b4e30003bf8](https://github.com/crazyjamy/dustgame/commit/e8c42c161444ee800160eac166b04b4e30003bf8) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BLGSqkZKKiapA4wuPWQdsenbkpKJ). 변경 35개 파일 일치. 공개판 b74f0dc 유지.
+혜린님의 토큰·컴포넌트 재사용과 다음 단계 요청. [화면 기준](design/screens.md#map43) · [친구 기록](dust-growth.md#map43) · [테스트 e8c42c161444ee800160eac166b04b4e30003bf8](https://github.com/crazyjamy/dustgame/commit/e8c42c161444ee800160eac166b04b4e30003bf8) · Vercel 성공 (주소 비공개). 변경 35개 파일 일치. 공개판 b74f0dc 유지.
 
 - npm test 최종 695 통과, 실패 0, 건너뜀 0. 지도 공통 진행률·중첩 방지와 친구 UID·첫 만남 복원·중복 방지·부재 시 링크 숨김 포함.
 - 로컬 게임 브라우저 DEV 375px 나리 → 은하계 성장, 설정 → 은하계 성장 지도에서 현재·목표, 자리, 결제 안내와 영문 전환 확인. 920px Lv.100 → 미수령 Lv.10 이야기 진입 확인. 두 별의 첫 만남 → 친구와의 기록 → 솔라와 함께한 첫 순간 → 솔라 상세 이동 확인. 보상 수령은 실행하지 않음.
-- [Vercel](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 로그인 필요. 배포 주소에서 플레이, 실기기, DEV 종료 후 일반 저장 복귀는 미검증.
+- Vercel (주소 비공개) 로그인 필요. 배포 주소에서 플레이, 실기기, DEV 종료 후 일반 저장 복귀는 미검증.
 
 <a id="studio42ui"></a>
 
 ## 2026-12-12 · 공방과 성장 지도 디자인 점검
 
-혜린님의 디자인 점검·업데이트 요청으로 [화면 기준](design/screens.md#studio42ui)을 수정했다. [테스트 5cc0e1deebe942de917e8f99c879a71ecdf521f2](https://github.com/crazyjamy/dustgame/commit/5cc0e1deebe942de917e8f99c879a71ecdf521f2) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/6fREFzdr7pjK21bknCLiDFa2JG5V) · 원격 36개 파일 일치. 공개판은 유지했다.
+혜린님의 디자인 점검·업데이트 요청으로 [화면 기준](design/screens.md#studio42ui)을 수정했다. [테스트 5cc0e1deebe942de917e8f99c879a71ecdf521f2](https://github.com/crazyjamy/dustgame/commit/5cc0e1deebe942de917e8f99c879a71ecdf521f2) · Vercel 성공 (주소 비공개) · 원격 36개 파일 일치. 공개판은 유지했다.
 
 - npm test 693 통과, 실패 0, 건너뜀 0. 한영 선택·장착 상태 구분, 구매 확인 단계, 지도 항목 분리 검사. 별도 HTML에서 여명의 은하수 구매 후 20만 → 10만 골드, 영어 전환과 지도 소장 수 1 및 공방 복귀를 모의 실행으로 확인했다. 행성 SVG를 렌더링해 확인했다.
-- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 화면까지 확인했다. 상점 → 공방 → 미리보기 → 구매 → 재접속, 성장 지도 진입 및 모바일·PC 한영 실화면은 미확인이다.
+- 테스트판 (주소 비공개)은 Vercel 로그인 화면까지 확인했다. 상점 → 공방 → 미리보기 → 구매 → 재접속, 성장 지도 진입 및 모바일·PC 한영 실화면은 미확인이다.
 
 <a id="studio41"></a>
 
 ## 2026-12-12 · 4-1 성장 지도 및 4-2 별빛 공방 테스트
 
-혜린님의 제안 순서 진행 요청에 따라 [성장 목표](room-furniture.md#studio41)와 [꾸미기 11종](currency-adventure.md#studio41)을 우선 구현했다. [테스트 d5676245d1e0903fb79f8b82a3b3c4997cbc65e7](https://github.com/crazyjamy/dustgame/commit/d5676245d1e0903fb79f8b82a3b3c4997cbc65e7) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/F8MuH4zZk5ocECLZoPu4eowDEZhx). 변경 35개 파일 일치. 공개판 b74f0dc 유지.
+혜린님의 제안 순서 진행 요청에 따라 [성장 목표](room-furniture.md#studio41)와 [꾸미기 11종](currency-adventure.md#studio41)을 우선 구현했다. [테스트 d5676245d1e0903fb79f8b82a3b3c4997cbc65e7](https://github.com/crazyjamy/dustgame/commit/d5676245d1e0903fb79f8b82a3b3c4997cbc65e7) · Vercel 성공 (주소 비공개). 변경 35개 파일 일치. 공개판 b74f0dc 유지.
 
 - npm test 최초 674 통과·2 실패·0 건너뜀. 신규 스타일의 직접 지정한 시간과 모서리 값을 기존 토큰으로 교체했다. 최종 692 통과·실패 0·건너뜀 0.
 - 자동 검사로 Lv.9 → 10과 Lv.100, 기존 챕터 보상 중복 방지, 한영 목표 안내, 미리보기·취소·잔액 부족·구매와 재적용, 저장 실패 복구, 내보내기와 재불러오기, 효과 조합과 생산량 유지를 확인했다.
-- [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인 단계에서 중단됐다. 모바일·PC 실제 시각 표현과 클릭 경로, DEV 종료 후 일반 기록은 미검증. DEV 장면 ‘꾸미기 상점 · Lv.10’과 ‘마지막 성장 지도 · Lv.100’을 추가했다.
+- 일반 테스트판 (주소 비공개)은 Vercel 로그인 단계에서 중단됐다. 모바일·PC 실제 시각 표현과 클릭 경로, DEV 종료 후 일반 기록은 미검증. DEV 장면 ‘꾸미기 상점 · Lv.10’과 ‘마지막 성장 지도 · Lv.100’을 추가했다.
 
 <a id="public35"></a>
 
@@ -332,7 +342,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-12 · 3.5-1~7 경제 재정비 (테스트판)
 
-혜린님의 신규 플레이 기준 재점검 및 단계별 진행 요청에 따라 [정산과 교감](currency-adventure.md#balance35), [가구 효과·해금·강화](room-furniture.md#balance35)를 조정했다. [테스트 3ddbaa1bf98f86296983e2cf52dd5417e7f92193](https://github.com/crazyjamy/dustgame/commit/3ddbaa1bf98f86296983e2cf52dd5417e7f92193) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/GiX5BUzZ9uFi1yxKoX4HsqkZy19Z) · 공개판 미변경.
+혜린님의 신규 플레이 기준 재점검 및 단계별 진행 요청에 따라 [정산과 교감](currency-adventure.md#balance35), [가구 효과·해금·강화](room-furniture.md#balance35)를 조정했다. [테스트 3ddbaa1bf98f86296983e2cf52dd5417e7f92193](https://github.com/crazyjamy/dustgame/commit/3ddbaa1bf98f86296983e2cf52dd5417e7f92193) · Vercel 성공 (주소 비공개) · 공개판 미변경.
 
 - npm test 최초 652 통과·13 실패·0 건너뜀. 기존 수신기·해금 조건의 테스트 설정과 UI 검사·모의 함수 의존성을 갱신하고 새 회귀 테스트를 추가했다. 최종 676 통과·0 실패·0 건너뜀. 변경 파일 40개 원격 일치.
 - 가구 교체 직전 생산액 보전, 소수점 이월, 강화 잠금과 차감, 첫 교감 자정 초기화, 저장 복원, 한영 효과·퀘스트 등 자동 검증. 솔라 16마리, 수신기 Lv.3, 30분에 20초·5분·30분마다 모아로 수령하면 모두 반짝이 18개. Lv.25 솔라 Lv.1 50마리 30분은 가구 없음 9,000골드, 기존 Lv.10 생산 3종 89,950골드, 테스트판 상한 Lv.6 생산 3종 12,950골드.
@@ -344,28 +354,28 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 | 만석 · 생산 가구 우선 강화 | 24 | 65 | 127 | 219 |
 | 절반 배치 · 생산 가구 우선 강화 | 44 | 126 | 248 | 436 |
 
-절반 배치 부담을 고려해 3단계 확장 가격 유지. 실제 접속 일수로 해석할 수 없다. [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)는 Vercel 로그인 단계에서 중단되어 모바일·PC 나리 수령 → 배치·강화 → 모아 수령 → 새로고침 및 DEV 종료 후 기록은 실화면 미검증.
+절반 배치 부담을 고려해 3단계 확장 가격 유지. 실제 접속 일수로 해석할 수 없다. 일반 테스트 (주소 비공개)는 Vercel 로그인 단계에서 중단되어 모바일·PC 나리 수령 → 배치·강화 → 모아 수령 → 새로고침 및 DEV 종료 후 기록은 실화면 미검증.
 
 ## 2026-12-12 · 경제 개선 3단계 은하계 확장 테스트
 
-3단계 진행 요청에 따라 [확장 가격과 별 자리](room-furniture.md#galaxy-prices) 및 [재화 결제](currency-adventure.md#galaxy-wallets)를 시험 적용했다. [테스트 dd960b731003181bf2db14023daf14c16a0ff876](https://github.com/crazyjamy/dustgame/commit/dd960b731003181bf2db14023daf14c16a0ff876) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/3Ct1G717T2hE8mLM2AZdBJumHJ65) · 공개판 미변경.
+3단계 진행 요청에 따라 [확장 가격과 별 자리](room-furniture.md#galaxy-prices) 및 [재화 결제](currency-adventure.md#galaxy-wallets)를 시험 적용했다. [테스트 dd960b731003181bf2db14023daf14c16a0ff876](https://github.com/crazyjamy/dustgame/commit/dd960b731003181bf2db14023daf14c16a0ff876) · Vercel 성공 (주소 비공개) · 공개판 미변경.
 
 - npm test 665개 통과, 실패 0, 건너뜀 0. 레벨별 가격·자리, 선택한 재화만 차감, 잔액 부족 및 같은 단계 중복 결제 방지, 저장 복원, 귀환 자리와 한영 결제 안내 렌더링 검증. 배포 커밋 변경 파일 33개 일치.
-- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)은 Vercel 로그인에서 멈췄다. 모바일·PC 상점과 성장 지도 → 결제 → 새로고침, DEV 종료 후 저장 복귀 및 장기 경제 영향은 미검증.
+- 테스트판 (주소 비공개)은 Vercel 로그인에서 멈췄다. 모바일·PC 상점과 성장 지도 → 결제 → 새로고침, DEV 종료 후 저장 복귀 및 장기 경제 영향은 미검증.
 
 ## 2026-12-12 · 경제 개선 2단계 가구 자리 테스트
 
-레벨에 비해 가구가 많다는 피드백과 다음 단계 진행 요청에 따라 [방과 가구](room-furniture.md#furniture-slots)에 시험 수치를 기록했다. [테스트 8d388931a1424880bd59c9844874e032f7b568bf](https://github.com/crazyjamy/dustgame/commit/8d388931a1424880bd59c9844874e032f7b568bf) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BRbzYhUeLXJ5ZdoPNZtwe3wx12JF) · 공개판 미변경.
+레벨에 비해 가구가 많다는 피드백과 다음 단계 진행 요청에 따라 [방과 가구](room-furniture.md#furniture-slots)에 시험 수치를 기록했다. [테스트 8d388931a1424880bd59c9844874e032f7b568bf](https://github.com/crazyjamy/dustgame/commit/8d388931a1424880bd59c9844874e032f7b568bf) · Vercel 성공 (주소 비공개) · 공개판 미변경.
 
 - npm test 663개 통과, 실패 0, 건너뜀 0. 한도 증가, 만석 수령 및 중복 방지, 제작·회수·재배치, 초과 저장 복원, 한영 버튼 렌더링을 자동 검증했다.
-- [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 Vercel 로그인이 필요해 실제 나리 수령 → 보관함 → 회수 및 재배치 → 새로고침, 모바일·PC 화면, DEV 종료 후 일반 기록은 미검증.
+- 테스트판 (주소 비공개)에서 Vercel 로그인이 필요해 실제 나리 수령 → 보관함 → 회수 및 재배치 → 새로고침, 모바일·PC 화면, DEV 종료 후 일반 기록은 미검증.
 
 ## 2026-12-12 · 탐험 중 골드 생산 일시정지 복구 (테스트판)
 
 기존 탐험 중 생산 정지 정책과 경제 점검 결과를 근거로 [테스트 cbc5a84](https://github.com/crazyjamy/dustgame/commit/cbc5a84c696633e58d6ac25e8f75fd85aaa34b40)에서 귀환 시 탐험 시간이 생산량에 합산되던 오류를 수정했다. 공개판은 유지했다. [재화와 모험](currency-adventure.md#trip-clock) 참고.
 
 - 자동 테스트 658개 통과. 솔라 출발 30분 뒤 수령 시 60 → 65골드(탐험 보상만), 이후 20초 뒤 1골드 생산. 출발 전 누적분과 남은 시간, 이전 저장 형식도 검증했다. 먼 하늘은 탐험 상태를 모의해 검증했다.
-- [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/Evn881Meu9NGaakJbT5TpuzmX9Lt) 성공. 로그인 필요로 배포 화면에서 직접 출발·재접속·수령은 미검증.
+- Vercel 배포 (주소 비공개) 성공. 로그인 필요로 배포 화면에서 직접 출발·재접속·수령은 미검증.
 
 ## 2026-12-11 · 두 재화의 사용 구분 명문화
 
@@ -430,7 +440,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-11 · 마지막 관측 공통 디자인 가이드 적용 (테스트판)
 
-혜린님 요청. 기존 전용 details/summary 대신 과거 엽서 마지막 이야기의 정적 읽기 본문과 공통 루미 노트 적용, 출처 여러 개 지원, 읽기 타이포·정렬·간격·구역 제목 토큰 적용. 신규 관측에서 동일 노트 중복 제거. 엽서 원화·반사·뒤집기, 공통 함께한 기록/버튼, 성장·배웅·재초대·보상·기존 저장 정책 유지. 캐시 키 일관화 및 CSS 전달 청크 재생성. 테스트 `npm test` 645/645 통과(실패·건너뜀 0), 50종×한영×과거/신규 200개 조합의 원고·공통 노트·출처와 앞뒤 전환 검사 포함. 최초 cache-key 검사 실패 후 전체 의존 그래프 키 통일 및 재실행 통과. 로컬과 원격 Git 트리 해시 일치. [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c), Vercel success. [테스트 사이트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 로컬 Chromium 실행 바이너리 누락을 연결 Chrome으로 대체. 실제 테스트 URL DEV → 마지막 관측 엽서 미리보기 → 솔라 앞뒤 전환 및 한영 전환 확인. PC 640×700, 390×844 모바일 전체 화면·가로 넘침 없음, 본문16px/구역18px/노트 패딩·radius16px/출처44px 확인. 최초 뒤집기 버튼 43px로 측정되어 최소 44px 읽기 타깃 적용 및 별의 기록 버튼도 동일 토큰 연결, [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success, npm test 645/645 재통과. 최신 CSS 키와 PC·390px 뒤집기 버튼 44px 확인. DEV 마지막 관측 직전 → 완료 → 엽서 진입에서 새 정책 감사 원고·노트 1개·함께한 기록·별의 기록 확인; 새로고침 후 DEV 완료 상태 유지. 일반 저장 변경 없음. 모바일 실기기 및 전체 50종 실화면, 배웅·재초대 재실행은 미검증. 공개 main 변경 없음.
+혜린님 요청. 기존 전용 details/summary 대신 과거 엽서 마지막 이야기의 정적 읽기 본문과 공통 루미 노트 적용, 출처 여러 개 지원, 읽기 타이포·정렬·간격·구역 제목 토큰 적용. 신규 관측에서 동일 노트 중복 제거. 엽서 원화·반사·뒤집기, 공통 함께한 기록/버튼, 성장·배웅·재초대·보상·기존 저장 정책 유지. 캐시 키 일관화 및 CSS 전달 청크 재생성. 테스트 `npm test` 645/645 통과(실패·건너뜀 0), 50종×한영×과거/신규 200개 조합의 원고·공통 노트·출처와 앞뒤 전환 검사 포함. 최초 cache-key 검사 실패 후 전체 의존 그래프 키 통일 및 재실행 통과. 로컬과 원격 Git 트리 해시 일치. [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c), Vercel success. 테스트 사이트 (주소 비공개). 로컬 Chromium 실행 바이너리 누락을 연결 Chrome으로 대체. 실제 테스트 URL DEV → 마지막 관측 엽서 미리보기 → 솔라 앞뒤 전환 및 한영 전환 확인. PC 640×700, 390×844 모바일 전체 화면·가로 넘침 없음, 본문16px/구역18px/노트 패딩·radius16px/출처44px 확인. 최초 뒤집기 버튼 43px로 측정되어 최소 44px 읽기 타깃 적용 및 별의 기록 버튼도 동일 토큰 연결, [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success, npm test 645/645 재통과. 최신 CSS 키와 PC·390px 뒤집기 버튼 44px 확인. DEV 마지막 관측 직전 → 완료 → 엽서 진입에서 새 정책 감사 원고·노트 1개·함께한 기록·별의 기록 확인; 새로고침 후 DEV 완료 상태 유지. 일반 저장 변경 없음. 모바일 실기기 및 전체 50종 실화면, 배웅·재초대 재실행은 미검증. 공개 main 변경 없음.
 
 ## 2026-12-11 · 이야기 타임라인 공통 카드 연결 (테스트판)
 
@@ -484,7 +494,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 [테스트 커밋 52700ec](https://github.com/crazyjamy/dustgame/commit/52700ec550cb450400ada3dbb6067eb26b1db8d0) · Vercel success · npm test 163/163(실패·건너뜀 0). 공개 main 1b7edad 미변경.
 
-실제 [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 배포 전 80bd5e4: 360×800 한국어 은하계·도감 5개 주 탭·보관함 2개·상점 3개·나리 3개·루미 3개·설정, 430×932 영어 설정/안내/도감·솔라 상세/이야기·상점 도안/설치물 검증. 확인된 문서 가로폭=viewport, tablist 선택 1·tabstop 1·선택 패널 존재, 표본 버튼 44px 목표(일반 면 버튼), 아이콘 접근 이름 누락 없음, 도감/별 상세/상점 중립 카드 edge 5%/16px 일치, 페이지 팝업 viewport 일치. 430px 상단 조작 48px, 모달 뒤로/닫기 44px, 하단 메뉴46px. PC 페이지 팝업 640×700. 기존 루미 nav의 aria-pressed 방식과 원고/소형 확인 예외 유지.
+실제 Vercel 테스트판 (주소 비공개) 배포 전 80bd5e4: 360×800 한국어 은하계·도감 5개 주 탭·보관함 2개·상점 3개·나리 3개·루미 3개·설정, 430×932 영어 설정/안내/도감·솔라 상세/이야기·상점 도안/설치물 검증. 확인된 문서 가로폭=viewport, tablist 선택 1·tabstop 1·선택 패널 존재, 표본 버튼 44px 목표(일반 면 버튼), 아이콘 접근 이름 누락 없음, 도감/별 상세/상점 중립 카드 edge 5%/16px 일치, 페이지 팝업 viewport 일치. 430px 상단 조작 48px, 모달 뒤로/닫기 44px, 하단 메뉴46px. PC 페이지 팝업 640×700. 기존 루미 nav의 aria-pressed 방식과 원고/소형 확인 예외 유지.
 
 수정 배포 후 390×844 실제 상점: 확장 버튼 활성/비활성 각각 64px, 보관함 강화 3개 44px, 설치물 획득 퀘스트 제목16px, 한영 전환 DEV mode 확인. DEV 탭 전용 솔라 개별 배웅 직전→별의 기록→이 별 배웅하기→추억 간직→다시 은하계로 초대하기→성장 완료 솔라 2마리/기존 편지 유지, 확인/추억 카드 16px·5% edge·8px gap·title16px·초대 버튼44px, 문서 가로폭390. DEV 종료 일반 기록 골드273/반짝이8/솔라 빛방울 복원. 일반 초기화 확인 팝업은 컴팩트 366×407, 취소만 실행, 기록 변화 없음. 원래 viewport·한국어 복원. DEV 초기 진입에서 골드60→62(기존 게임 동작, 일반 저장과 분리); 경제 변경은 없음. 일반 기록에 소비/수령/초기화 없음. 모든 기기·모든 잠금/상태/언어 조합, 실제 네이티브 기기, 귀환 카드 최신 실화면 및 스크롤 FPS는 미검증. 공개 전에는 별도 승인 및 저장/롤백 호환 등 기존 P0 정책 후속 검토 필요.
 
@@ -494,7 +504,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 [테스트 커밋 80bd5e4](https://github.com/crazyjamy/dustgame/commit/80bd5e44228548bc76715dcd55ef0f40dd355b7d) · Vercel success · npm test 160/160(실패·건너뜀 0). 공개 main 미변경.
 
-실제 [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 390×844: 도감 50종 제목 16px/650·설명14px/메타12px(100개), 조합 기록 2개 행동 44px, 상점 설치물 17개 및 확장/모아 제목 16px·행동 44~46px·하단 44px, 탐험 재료 도안 3개 간격 12px/패딩16px, 보관함 별 1마리·보유 설치물 3개 제목/상태/설명 및 행동 44px 확인. 모두 문서 가로폭 390px로 넘침 없음. 보유 설치물 실제 화면 캡처 확인. PC 2560px 보유 설치물 및 탐험 재료 계산 스타일 확인 후 은하계 복귀. 일반 기록 골드273/반짝이8·보관함 1 유지, 소비/수령 없음. 영문·360/430px 등 다른 폭·실기기, 실제 배웅/재초대 카드 및 모든 콘텐츠 분기는 이번 실화면 미검증. 다음 단계: 전수 컴포넌트 QA 및 미분류 콘텐츠/상태 검토.
+실제 Vercel 테스트판 (주소 비공개) 390×844: 도감 50종 제목 16px/650·설명14px/메타12px(100개), 조합 기록 2개 행동 44px, 상점 설치물 17개 및 확장/모아 제목 16px·행동 44~46px·하단 44px, 탐험 재료 도안 3개 간격 12px/패딩16px, 보관함 별 1마리·보유 설치물 3개 제목/상태/설명 및 행동 44px 확인. 모두 문서 가로폭 390px로 넘침 없음. 보유 설치물 실제 화면 캡처 확인. PC 2560px 보유 설치물 및 탐험 재료 계산 스타일 확인 후 은하계 복귀. 일반 기록 골드273/반짝이8·보관함 1 유지, 소비/수령 없음. 영문·360/430px 등 다른 폭·실기기, 실제 배웅/재초대 카드 및 모든 콘텐츠 분기는 이번 실화면 미검증. 다음 단계: 전수 컴포넌트 QA 및 미분류 콘텐츠/상태 검토.
 
 ## 2026-12-11 · 공통 카드 역할 전환 2단계 (테스트판)
 
@@ -502,7 +512,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 [테스트 커밋 117c9e8](https://github.com/crazyjamy/dustgame/commit/117c9e8fa1d3873a90464a58742fdd7404e923ba) · Vercel success · npm test 159/159(실패·건너뜀 0). 공개 main 미변경.
 
-실제 [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) PC 조합 재료 3그룹·탐험 재료 1그룹/도안 3개·라이선스 13그룹·은하 성장 지도 그룹의 16px 및 5% inset 확인. 390×844에서 탐험 상점 카드 폭 358px, 문서 가로 스크롤 폭 390px, 도감 50개(2 발견/48 미발견) 공통 경계, 조합 기록 2개, 보관함 공유 카드와 투명 행(경계 없음) 확인. viewport 복원, 기존 골드155/반짝이8·보유 2 유지, 수령/소비 없음. 재료 가방·탐사 주머니·모험 진행/귀환의 모든 분기, 영문 최신판과 실기기 전수는 미검증. 이전 ChatGPT Site 주소는 별도 오래된 빌드임을 확인(이번 배포 대상 아님).
+실제 Vercel 테스트판 (주소 비공개) PC 조합 재료 3그룹·탐험 재료 1그룹/도안 3개·라이선스 13그룹·은하 성장 지도 그룹의 16px 및 5% inset 확인. 390×844에서 탐험 상점 카드 폭 358px, 문서 가로 스크롤 폭 390px, 도감 50개(2 발견/48 미발견) 공통 경계, 조합 기록 2개, 보관함 공유 카드와 투명 행(경계 없음) 확인. viewport 복원, 기존 골드155/반짝이8·보유 2 유지, 수령/소비 없음. 재료 가방·탐사 주머니·모험 진행/귀환의 모든 분기, 영문 최신판과 실기기 전수는 미검증. 이전 ChatGPT Site 주소는 별도 오래된 빌드임을 확인(이번 배포 대상 아님).
 
 ## 2026-12-11 · 공통 카드 역할 구조 정리 (테스트판)
 
@@ -643,7 +653,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-11 · 생활 감정 → 선물 → 장식 테스트 적용
 
-작성: 고양이 개발자 제니. 근거: 혜린님의 스레드 테스트 승인. 공개 main 변경 없음. 테스트 브랜치 [c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94), [테스트 사이트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/).
+작성: 고양이 개발자 제니. 근거: 혜린님의 스레드 테스트 승인. 공개 main 변경 없음. 테스트 브랜치 [c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94), 테스트 사이트 (주소 비공개).
 
 - [감정 조건](dust-growth.md#live-emotion-policy)과 [모션 충돌](design/motion.md#live-motion-policy) 확정(테스트 범위), 이어서 [선물](currency-adventure.md#gift-live-test), [장식](room-furniture.md#variant-live-test) 구현. 통합 번들 배포이며 개별 순차 공개는 아님.
 - 자동 회귀 검사 133개 통과: 50종 선호/대사, 23종 장식 소유 및 무료 교체, 저장 검증 포함. 기본 영문 대사 100개 연결. 실기기 표정/스크롤/FPS 및 실제 브라우저 플레이 검증은 미완료. 배포 결과는 커밋 상태에서 확인.
@@ -742,7 +752,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-10 · 루미의 읽음 갱신과 통합 탐험 일지 (테스트판)
 
-고양이 개발자 제니 · 프로젝트 담당자의 개선 승인. 기존 보상 → 새 이야기 → 일지 순서와 조건을 유지하고, 읽고 뒤로 갔을 때 다음 미열람 회차 또는 영역 제거를 즉시 반영한다. 기록 탭의 일지를 일반 탐험·지정 탐험·먼 하늘 원정·이전 모험·직접 탐사의 날짜별 기록으로 통합했다. 신규 귀환 수령부터 실제 지급 수량과 시각을 저장하며 과거 상세는 생성하지 않고 기존 횟수만 표시한다. 보상 지급·해금 규칙, 직접 탐사 백로그, 기존 저장 유지. npm test 118개 통과, 실패·건너뜀 0. 네 상태, 다음 회차, 마지막 읽음, 저장 복원과 중복 수령 방지 테스트 포함. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/uvqGh2mR7aaNuSSezvyYpkStyq92) · [화면](design/screens.md#lumi-records-refresh) · [정책](currency-adventure.md#expedition-return-history). 실제 모바일 플레이는 Vercel 로그인 보호 및 로컬 브라우저 실행 파일 부재로 미검증. 공개판 미변경.
+고양이 개발자 제니 · 프로젝트 담당자의 개선 승인. 기존 보상 → 새 이야기 → 일지 순서와 조건을 유지하고, 읽고 뒤로 갔을 때 다음 미열람 회차 또는 영역 제거를 즉시 반영한다. 기록 탭의 일지를 일반 탐험·지정 탐험·먼 하늘 원정·이전 모험·직접 탐사의 날짜별 기록으로 통합했다. 신규 귀환 수령부터 실제 지급 수량과 시각을 저장하며 과거 상세는 생성하지 않고 기존 횟수만 표시한다. 보상 지급·해금 규칙, 직접 탐사 백로그, 기존 저장 유지. npm test 118개 통과, 실패·건너뜀 0. 네 상태, 다음 회차, 마지막 읽음, 저장 복원과 중복 수령 방지 테스트 포함. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · Vercel 성공 (주소 비공개) · [화면](design/screens.md#lumi-records-refresh) · [정책](currency-adventure.md#expedition-return-history). 실제 모바일 플레이는 Vercel 로그인 보호 및 로컬 브라우저 실행 파일 부재로 미검증. 공개판 미변경.
 
 ## 2026-12-10 · 수집과 탐험 기록 공개
 
@@ -936,11 +946,11 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-09 · 나리 작은 쉼터 기억·설치물 목록 UI (테스트판)
 
-다음 할 일을 미션 체크리스트 위로 이동하고 제목·진행도·행동·상태 위계를 정리했다. 설치물 공유 카드의 원화 36px, 행 12px, 제목/설명 4px, 직선 구분선을 적용. 기존 해금·보상·저장 및 이동 경로, 수령 강조 유지. npm test 86/86 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/917eb1e7a956334e99716d796fdf77b924df92c3) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/2Sp32Tiq8iZFTwHRLENPEZo2QLqa) · [화면 기준](design/screens.md). 로그인 보호 유지, 실제 모바일 화면 미검증, 공개판 미변경.
+다음 할 일을 미션 체크리스트 위로 이동하고 제목·진행도·행동·상태 위계를 정리했다. 설치물 공유 카드의 원화 36px, 행 12px, 제목/설명 4px, 직선 구분선을 적용. 기존 해금·보상·저장 및 이동 경로, 수령 강조 유지. npm test 86/86 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/917eb1e7a956334e99716d796fdf77b924df92c3) · Vercel 성공 (주소 비공개) · [화면 기준](design/screens.md). 로그인 보호 유지, 실제 모바일 화면 미검증, 공개판 미변경.
 
 ## 2026-12-09 · 공개판 QA 후 아코디언과 필수 행동 개선 (테스트판)
 
-담당자 승인으로 Vercel 테스트판에만 관측 기록→이야기→미수집 목록, 지역별 첫 5개/나머지 및 한 지역 펼침, 현재 탐험 목적지/변경→출발, 설치물 강화·장식 해금 안내/행동 기본 표시, 새 후일담 기본 펼침, 공통 disclosureSummary 및 44px/단일 화살표, 데스크톱 일반 콘텐츠 700px 팝업 높이를 적용했다. 저장·보상·해금 규칙, 모바일 전체 화면 및 확인/보상 예외는 유지한다. 변경 6개 파일. npm test 85/85 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/6f55516fba95c2d9e486eea35268fa41b8fb141d) · [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/14WVqfgzXYLahruiuQs5XrPHjuWW) · [컴포넌트](design/components.md) · [화면별 기준](design/screens.md). 보호 사이트 직접 접속 시 로그인 화면으로 이동하며 보호 유지. 로컬 Chromium 실행 파일 부재로 실제 모바일/PC 플레이 회귀검증 미완료. 공개 main 미변경.
+담당자 승인으로 Vercel 테스트판에만 관측 기록→이야기→미수집 목록, 지역별 첫 5개/나머지 및 한 지역 펼침, 현재 탐험 목적지/변경→출발, 설치물 강화·장식 해금 안내/행동 기본 표시, 새 후일담 기본 펼침, 공통 disclosureSummary 및 44px/단일 화살표, 데스크톱 일반 콘텐츠 700px 팝업 높이를 적용했다. 저장·보상·해금 규칙, 모바일 전체 화면 및 확인/보상 예외는 유지한다. 변경 6개 파일. npm test 85/85 통과, 실패·건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/6f55516fba95c2d9e486eea35268fa41b8fb141d) · Vercel 배포 성공 (주소 비공개) · [컴포넌트](design/components.md) · [화면별 기준](design/screens.md). 보호 사이트 직접 접속 시 로그인 화면으로 이동하며 보호 유지. 로컬 Chromium 실행 파일 부재로 실제 모바일/PC 플레이 회귀검증 미완료. 공개 main 미변경.
 
 ## 2026-12-09 · 공개판 v1.13.81 UI/UX 실사용 점검 (검토 중)
 
@@ -1001,7 +1011,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-08 · 모바일 전체 화면 모달 테스트 적용
 
-담당자의 승인에 따라 767px 이하 일반 콘텐츠 모달을 전체 화면으로 전환하고 확인·보상·짧은 입력 및 768px 이상에서는 기존 중앙 팝업 규칙을 유지한다. 안전 영역, 고정 헤더, 본문 스크롤, 이야기 하단 탐색, 기존 뒤로가기·저장 및 모션 정책을 유지했다. [디자인 가이드](design/components.md#mobile-fullscreen-dialog) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/751222188b06bdf821bb392228f72aa369896f95) · [Vercel 배포 성공](https://vercel.com/star-1fcf/dustgame-web/CEzn9Gtz5bdry7ksQRzvQefuPMb7). npm test 74/74, 실제 모바일 화면 검증은 로그인 보호로 미완료. 공개판 미반영.
+담당자의 승인에 따라 767px 이하 일반 콘텐츠 모달을 전체 화면으로 전환하고 확인·보상·짧은 입력 및 768px 이상에서는 기존 중앙 팝업 규칙을 유지한다. 안전 영역, 고정 헤더, 본문 스크롤, 이야기 하단 탐색, 기존 뒤로가기·저장 및 모션 정책을 유지했다. [디자인 가이드](design/components.md#mobile-fullscreen-dialog) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/751222188b06bdf821bb392228f72aa369896f95) · Vercel 배포 성공 (주소 비공개). npm test 74/74, 실제 모바일 화면 검증은 로그인 보호로 미완료. 공개판 미반영.
 
 ## 2026-12-08 · 별빛 창가·먼 하늘 탐험·DEV 제한 공개 반영
 
@@ -1011,13 +1021,13 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-08 · DEV 테스트 전용 정책과 Vercel 배포
 
-프로젝트 담당자가 공개 게임에서 DEV 모드를 숨기고 테스트 사이트에만 남기도록 확정했다. 테스트 브랜치에 호스트 제한, 설정 버튼 및 직접 진입·기존 탭 플래그 차단을 구현했다. 일반 저장 기록은 변경하지 않는다. 별빛 창가와 먼 하늘 탐험을 포함한 `npm test` 72개 통과, [테스트 커밋 6f7d20ba](https://github.com/crazyjamy/dustgame/commit/6f7d20ba104482a92647c92a4103bcfa00856804), [Vercel 배포 success](https://vercel.com/star-1fcf/dustgame-web/CGD8c1jNhXKB1r9nBmLhSZyhsH6h) 확인. 실제 Vercel 접속은 로그인 보호로 차단되었고 로컬 브라우저 실행 파일도 없어 플레이 검증 미완료. 별빛 창가와 DEV 제한 모두 공개 반영은 검증 후 진행한다. [정책](save-release.md#dev-scenes)
+프로젝트 담당자가 공개 게임에서 DEV 모드를 숨기고 테스트 사이트에만 남기도록 확정했다. 테스트 브랜치에 호스트 제한, 설정 버튼 및 직접 진입·기존 탭 플래그 차단을 구현했다. 일반 저장 기록은 변경하지 않는다. 별빛 창가와 먼 하늘 탐험을 포함한 `npm test` 72개 통과, [테스트 커밋 6f7d20ba](https://github.com/crazyjamy/dustgame/commit/6f7d20ba104482a92647c92a4103bcfa00856804), Vercel 배포 success (주소 비공개) 확인. 실제 Vercel 접속은 로그인 보호로 차단되었고 로컬 브라우저 실행 파일도 없어 플레이 검증 미완료. 별빛 창가와 DEV 제한 모두 공개 반영은 검증 후 진행한다. [정책](save-release.md#dev-scenes)
 
 <a id="vercel-test-workflow"></a>
 
 ## 2026-12-08 · Vercel 기반 테스트 절차 확정
 
-프로젝트 담당자가 신규 웹 변경의 기본 테스트 환경을 Vercel Preview로 정하고 자동 테스트·커밋·배포·실제 플레이·저장 검증을 단계별로 기록하도록 요청했다. 공개 배포는 별도 승인 및 관련 검증 완료 후 진행한다. 별빛 창가 변경 커밋 `ac26483c`은 자동 테스트 71개 통과와 [Vercel 성공 상태](https://vercel.com/star-1fcf/dustgame-web/EkCiQa4mGtXvpLwCcto8vpGw8Y5E)를 확인했으나 로그인 보호로 실제 UI 검증은 미완료였다. 이번 작업은 개발 문서 갱신이며 게임 기능의 공개 반영은 아니다. [확정 절차](save-release.md#development-workflow) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md)
+프로젝트 담당자가 신규 웹 변경의 기본 테스트 환경을 Vercel Preview로 정하고 자동 테스트·커밋·배포·실제 플레이·저장 검증을 단계별로 기록하도록 요청했다. 공개 배포는 별도 승인 및 관련 검증 완료 후 진행한다. 별빛 창가 변경 커밋 `ac26483c`은 자동 테스트 71개 통과와 Vercel 성공 상태 (주소 비공개)를 확인했으나 로그인 보호로 실제 UI 검증은 미완료였다. 이번 작업은 개발 문서 갱신이며 게임 기능의 공개 반영은 아니다. [확정 절차](save-release.md#development-workflow) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md)
 
 ## 2026-12-08 · 별빛 창가와 먼 하늘 관측 탐험 테스트 적용
 
@@ -1296,7 +1306,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 2026-12-07 · 공개 게임의 모험·나리·별자리·마지막 관측에 같은 빈 상태 문단을 적용했다. 공개판의 모험 행동 버튼은 유지했다. [엽서 화면 기준](design/screens.md#collection-postcard-tabs) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/684f1263)
 
-2026-12-07 · 테스트 사이트 일반 모드에서 마지막 관측 0장일 때 미리보기 버튼이 없고 DEV 모드에서는 원고가 열리는 것을 확인했다. [엽서 표시 기준](design/screens.md#collection-postcard-tabs) · [DEV 미리보기](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final)
+2026-12-07 · 테스트 사이트 일반 모드에서 마지막 관측 0장일 때 미리보기 버튼이 없고 DEV 모드에서는 원고가 열리는 것을 확인했다. [엽서 표시 기준](design/screens.md#collection-postcard-tabs) · DEV 미리보기 (주소 비공개)
 
 2026-12-07 · 모은 별의 엽서를 모험과 이야기 두 탭으로 정리했다. 나리의 두 편에 공통 엽서 카드를 적용했다. [화면과 집계](design/screens.md#collection-postcard-tabs) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/b2a4a356)
 
@@ -1325,7 +1335,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-07 · 은하계 자리 기준과 남은 별의 테스트판 적용
 
-고양이 개발자 제니. 테스트판 **416**(소스 `86411854`)에 첫 배웅 뒤 남은 일반 별의 단독 성장과 선택 배웅을 적용했다. [별 성장과 개별 배웅](dust-growth.md#individual-farewell) · [은하계 자리와 확장 재화](room-furniture.md#galaxy-capacity) · [테스트 장면](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&scene=companions&star=crumb)
+고양이 개발자 제니. 테스트판 **416**(소스 `86411854`)에 첫 배웅 뒤 남은 일반 별의 단독 성장과 선택 배웅을 적용했다. [별 성장과 개별 배웅](dust-growth.md#individual-farewell) · [은하계 자리와 확장 재화](room-furniture.md#galaxy-capacity) · 테스트 장면 (주소 비공개)
 
 브라우저에서 기존 일반 기록의 유로파를 확인하고, 별도 DEV 기록에서 Lv.5 솔라를 쓰다듬어 Lv.6으로 키웠다. 마지막 성장 이야기를 읽고 배웅을 한 번 보류한 뒤 확정했다. 새로고침 후 은하계에 솔라 한 마리가 남았고, 도감에서 종류별 마지막 관측 한 장과 별도의 개별 추억을 다시 열었다. 자동 테스트 210개 통과. 기존 저장 불러오기, 탐험 귀환의 성장 중복 방지, 보관 중인 별 배웅, 저장 내보내기·불러오기를 포함한다.
 
@@ -1337,7 +1347,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-06 · 작은 상점 은하계 확장 카드
 
-프로젝트 담당자가 Lv.3 상점 캡처를 보내 기존 가이드 적용을 요청했다. 테스트판 415에서 현재 은하계와 다음 레벨의 자리 변화를 묶고 진행 막대와 하단 이동 버튼에 공통 컴포넌트 기준을 적용했다. 소스 `190d7d40`. [카드 표시 기준](design/components.md#shop-galaxy-card) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+프로젝트 담당자가 Lv.3 상점 캡처를 보내 기존 가이드 적용을 요청했다. 테스트판 415에서 현재 은하계와 다음 레벨의 자리 변화를 묶고 진행 막대와 하단 이동 버튼에 공통 컴포넌트 기준을 적용했다. 소스 `190d7d40`. [카드 표시 기준](design/components.md#shop-galaxy-card) · 테스트 게임 (주소 비공개)
 
 브라우저에서 320px와 402px 너비의 상점, 넓은 화면의 두 열 배치를 확인했다. 연습 기록에서 240골드·660골드로 차례로 확장해 Lv.3의 부족 상태를 확인했다. 402px에서 막대와 버튼은 모두 334px 너비, 사이 간격은 12px였다. 한국어와 영어로 표시를 확인하고 하단 행으로 나리의 은하계 성장 탭을 열었다. 자동 테스트 208개 통과.
 
@@ -1345,7 +1355,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-06 · 테스트판 414에서 첫 두 번의 은하계 확장에 골드 사용
 
-고양이 개발자 제니. 프로젝트 담당자가 반짝이가 늦게 모여 은하계를 넓히기 어렵다는 플레이 경험을 공유하고 첫 두 번의 확장에 골드 선택지를 여는 검토안을 승인했다. 작은 상점, 나리의 추천과 성장 탭, 설정의 성장 지도·재화 안내에 적용했다. 테스트 소스 `86b79049`. [단계별 정책](room-furniture.md#early-expansions) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+고양이 개발자 제니. 프로젝트 담당자가 반짝이가 늦게 모여 은하계를 넓히기 어렵다는 플레이 경험을 공유하고 첫 두 번의 확장에 골드 선택지를 여는 검토안을 승인했다. 작은 상점, 나리의 추천과 성장 탭, 설정의 성장 지도·재화 안내에 적용했다. 테스트 소스 `86b79049`. [단계별 정책](room-furniture.md#early-expansions) · 테스트 게임 (주소 비공개)
 
 배포할 소스를 브라우저에서 검증했다. 기존 유로파 저장으로 작은 상점에서 147골드·반짝이 12개 보유 시 부족액 93골드·반짝이 68개를 확인했다. DEV 장면에서 나리 → 은하계 성장 → 240골드로 4자리 → 반짝이 220개로 6자리를 열었다. 새로고침 후 6자리, 660골드, 반짝이 0개, 다음 확장 가격 480반짝이를 확인했다. 자동 테스트 208개 통과. 신규 플레이어가 세 번째 별을 만나기까지의 소요 시간과 실제 가격 체감은 추가 검토 대상이다.
 
@@ -1369,7 +1379,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-06 · 마지막 관측 정책과 테스트판 400의 양면 엽서
 
-고양이 개발자 제니. 수집 별 50종의 배웅 조건, 같은 종류의 마지막 탄생, 성장 완료 후의 돌봄과 기존 개체 처리 기준을 기록했다. 테스트판 400(소스 `afe3871d`)에 양면 엽서 50장과 한국어·영어 마지막 이야기, 출처가 있는 루미의 노트를 배포했다. 미리보기에서 엽서를 넘겨도 배웅이나 획득 처리는 일어나지 않는다. [성장 정책](dust-growth.md#final-observation) · [원고와 검증 기록](sources.md#final-postcard-sources) · [테스트판 엽서](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
+고양이 개발자 제니. 수집 별 50종의 배웅 조건, 같은 종류의 마지막 탄생, 성장 완료 후의 돌봄과 기존 개체 처리 기준을 기록했다. 테스트판 400(소스 `afe3871d`)에 양면 엽서 50장과 한국어·영어 마지막 이야기, 출처가 있는 루미의 노트를 배포했다. 미리보기에서 엽서를 넘겨도 배웅이나 획득 처리는 일어나지 않는다. [성장 정책](dust-growth.md#final-observation) · [원고와 검증 기록](sources.md#final-postcard-sources) · 테스트판 엽서 (주소 비공개)
 
 ## 2026-12-05 · 테스트판 399까지의 나리·루미 카드 디자인 공개
 
@@ -1405,7 +1415,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-05 · 테스트판 384 별 상세와 성장·조합
 
-담당자가 탭 없는 솔라 상세 시안의 테스트 적용을 요청했다. 한 화면에 있던 성장 단계와 조합 재료를 하위 팝업으로 옮기고, 기본 화면에서 손길 반응과 새 이야기 제목을 먼저 보여준다. 솔라 Lv.2에서 성장 화면과 뒤로가기, 새 이야기 열람 후 읽음 반영, 반짝이 지급, 도감 미발견 별의 단서 화면을 브라우저로 확인했다. 자동 테스트 202개 통과. 테스트 사이트 소스 `2c3910e8`. [화면 기준](design/screens.md) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+담당자가 탭 없는 솔라 상세 시안의 테스트 적용을 요청했다. 한 화면에 있던 성장 단계와 조합 재료를 하위 팝업으로 옮기고, 기본 화면에서 손길 반응과 새 이야기 제목을 먼저 보여준다. 솔라 Lv.2에서 성장 화면과 뒤로가기, 새 이야기 열람 후 읽음 반영, 반짝이 지급, 도감 미발견 별의 단서 화면을 브라우저로 확인했다. 자동 테스트 202개 통과. 테스트 사이트 소스 `2c3910e8`. [화면 기준](design/screens.md) · 테스트 게임 (주소 비공개)
 
 ## 2026-12-04 · 은하계 탭과 영어 문구 공개 배포
 
@@ -1430,7 +1440,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-04 · 테스트판 378 PC 팝업 너비
 
-설치물 효과표가 PC에서 작게 보인다는 담당자 피드백을 반영했다. 701px 이상에서 소리·설치물 효과·처음 안내 다시 보기·나리 임무·탐험 수첩·별 조합이 설정 목록과 같은 기본 640px 너비를 쓴다. 1363px 화면에서 설치물 효과 팝업은 500→640px, 안쪽 표는 406→546px로 넓어졌다. 360px·390px에서는 각각 336px·366px로 표시되며 한국어·영어로 20종의 효과와 설정 복귀를 확인했다. [크기 기준](design/components.md#reading-dialog-size) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+설치물 효과표가 PC에서 작게 보인다는 담당자 피드백을 반영했다. 701px 이상에서 소리·설치물 효과·처음 안내 다시 보기·나리 임무·탐험 수첩·별 조합이 설정 목록과 같은 기본 640px 너비를 쓴다. 1363px 화면에서 설치물 효과 팝업은 500→640px, 안쪽 표는 406→546px로 넓어졌다. 360px·390px에서는 각각 336px·366px로 표시되며 한국어·영어로 20종의 효과와 설정 복귀를 확인했다. [크기 기준](design/components.md#reading-dialog-size) · 테스트 게임 (주소 비공개)
 
 ## 2026-12-04 · 설정 하위 팝업과 뒤로가기 공개
 
@@ -1478,7 +1488,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-04 · 테스트판 우주 재료
 
-프로젝트 담당자의 우주 재료·아이콘 테스트 적용 요청을 반영했다. 작은 상점의 조합 재료와 탐험 재료 탭에서 새 이름과 돌의자 도안을 확인했다. 저장 복원·보상 수령·제작을 포함한 자동 테스트 198개 통과. [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+프로젝트 담당자의 우주 재료·아이콘 테스트 적용 요청을 반영했다. 작은 상점의 조합 재료와 탐험 재료 탭에서 새 이름과 돌의자 도안을 확인했다. 저장 복원·보상 수령·제작을 포함한 자동 테스트 198개 통과. 테스트 게임 (주소 비공개)
 
 프로젝트 담당자의 이야기 검토 요청에 따라 세 탐험지의 발견 6편과 가구 15편을 한영으로 점검했다. 빛조개와 조개 조명은 감람석 결정과 감람석 등불로, 달빛석은 달 현무암으로 바꾸고 단서·귀환·장식도 함께 수정했다. 브라우저에서 루미의 발견 탭 세 곳을 확인했다. 기존 자동 테스트 198개 통과. 직전 빌드 저장으로 6개 임무의 재개·보상 1회 지급·가구 제작과 읽음 기록 복원을 별도 확인했다. 테스트 소스 86267c1.
 
@@ -1589,11 +1599,11 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-03 · 유로파 첫 성장 이야기 (테스트판)
 
-담당자의 요청으로 유로파 Lv.2의 본문·관측 노트를 두 언어로 수정하고 테스트판에 배포했다. [성장 이야기](dust-growth.md) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+담당자의 요청으로 유로파 Lv.2의 본문·관측 노트를 두 언어로 수정하고 테스트판에 배포했다. [성장 이야기](dust-growth.md) · 테스트판 (주소 비공개)
 
 ## 2026-12-03 · 솔라 Lv.2 편지와 분자운 (테스트판)
 
-담당자의 시범 적용 요청으로 솔라의 첫 편지와 루미 노트를 한국어·영어로 수정했다. 첫 합치기와 재열람을 검증했다. [성장 이야기 적용 기준](dust-growth.md) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+담당자의 시범 적용 요청으로 솔라의 첫 편지와 루미 노트를 한국어·영어로 수정했다. 첫 합치기와 재열람을 검증했다. [성장 이야기 적용 기준](dust-growth.md) · 테스트판 (주소 비공개)
 
 ## 2026-12-02 · 탭 아래 스크롤 여백 공개 반영
 
@@ -1828,15 +1838,15 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-12-01 · 나리의 오늘과 홈 보상 배지 (테스트판)
 
-프로젝트 담당자가 승인한 4탭 개편을 테스트판 `8dcf7a5f`에 반영했다. 홈과 오늘에서 설치물·은하계 챕터·별 부탁 보상을 함께 집계한다. 준비된 저장으로 설치물과 챕터 수령, 별 부탁 완료와 반짝이 수령, 재접속 후 수령 상태 보존, 마지막 수령 후 배지 해제, 특정 설치물 바로가기를 확인했다. 320px에서 한·영 네 탭의 동일 너비와 가로 넘침 없음, 영문 부탁을 확인했다. 자동 테스트 188개 통과. [디자인 가이드](design/index.md) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site)
+프로젝트 담당자가 승인한 4탭 개편을 테스트판 `8dcf7a5f`에 반영했다. 홈과 오늘에서 설치물·은하계 챕터·별 부탁 보상을 함께 집계한다. 준비된 저장으로 설치물과 챕터 수령, 별 부탁 완료와 반짝이 수령, 재접속 후 수령 상태 보존, 마지막 수령 후 배지 해제, 특정 설치물 바로가기를 확인했다. 320px에서 한·영 네 탭의 동일 너비와 가로 넘침 없음, 영문 부탁을 확인했다. 자동 테스트 188개 통과. [디자인 가이드](design/index.md) · 테스트 게임 (주소 비공개)
 
 ## 2026-12-01 · 직접 탐사 레이아웃 테스트판 수정
 
-사용자의 레이아웃 점검 요청에 따라 관측소 준비와 랜덤 출발 카드가 함께 나오는 문제를 수정했다. 320·390·960px에서 준비 화면을 점검했고, 320px 영문 준비·기록 간 본문 폭이 같은지 확인했다. 탐사 중단·재개, 상자 밀기, 숨은 통로 발견, 시료 귀환과 기록 열람을 브라우저에서 확인했다. 테스트 소스 `05787ad0`, 자동 테스트 188개 통과. [수첩 디자인 기준](design/index.md) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site)
+사용자의 레이아웃 점검 요청에 따라 관측소 준비와 랜덤 출발 카드가 함께 나오는 문제를 수정했다. 320·390·960px에서 준비 화면을 점검했고, 320px 영문 준비·기록 간 본문 폭이 같은지 확인했다. 탐사 중단·재개, 상자 밀기, 숨은 통로 발견, 시료 귀환과 기록 열람을 브라우저에서 확인했다. 테스트 소스 `05787ad0`, 자동 테스트 188개 통과. [수첩 디자인 기준](design/index.md) · 테스트 게임 (주소 비공개)
 
 ## 2026-12-01 · 루미의 수첩 3탭 테스트 배포
 
-프로젝트 담당자의 초보자 기획안 테스트 적용 요청으로 탐험·발견·별자리 달력을 배치했다. 테스트 소스 `47cb15b9`에서 랜덤 출발 → 엽서 → 귀환 결과 → 도안 → 나무 스툴 제작과 재접속 후 보존을 확인했다. 지정 탐험 중 재접속과 귀환 보상, 직접 탐사 진입 및 달력도 확인했다. 자동 테스트 188개 통과. [탐험 정책](currency-adventure.md) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site)
+프로젝트 담당자의 초보자 기획안 테스트 적용 요청으로 탐험·발견·별자리 달력을 배치했다. 테스트 소스 `47cb15b9`에서 랜덤 출발 → 엽서 → 귀환 결과 → 도안 → 나무 스툴 제작과 재접속 후 보존을 확인했다. 지정 탐험 중 재접속과 귀환 보상, 직접 탐사 진입 및 달력도 확인했다. 자동 테스트 188개 통과. [탐험 정책](currency-adventure.md) · 테스트 게임 (주소 비공개)
 
 ## 2026-11-30 · 전체 기록과 별 생성 아이콘 공개 반영
 
@@ -1919,7 +1929,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 같은 소스의 일반 플레이에서 나리의 두 제목과 출처, 별자리 달력의 카시오페이아자리 2화를 확인했다. DEV에서는 로제타 Lv.2 → 함께 쓴 이야기 → ‘사진 뒤에서’ → 나리의 첫 설치물 보상 → 행성 고리 ‘첫 번째 자리’를 열었다. 새로고침 뒤 로제타 성장 기록 1/5와 설치한 행성 고리를 확인했다.
 
-별 성장 250편·월간 별자리 440편·설치물 200편의 제목·본문과 해당 관측 원고에서 빈 문구, 본문에 섞인 노트 제목, 영어 표시를 검사했다. 대상별 회차 제목과 종류별 본문 전체 중복도 점검했다. 전체 자동 검사 187개 통과. iPhone 실기기 검증은 별도다. [이야기 노트 표시 기준](design/principles.md#story-notes) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+별 성장 250편·월간 별자리 440편·설치물 200편의 제목·본문과 해당 관측 원고에서 빈 문구, 본문에 섞인 노트 제목, 영어 표시를 검사했다. 대상별 회차 제목과 종류별 본문 전체 중복도 점검했다. 전체 자동 검사 187개 통과. iPhone 실기기 검증은 별도다. [이야기 노트 표시 기준](design/principles.md#story-notes) · 테스트 게임 (주소 비공개)
 
 ## 2026-11-29 · 성장 지도와 작은 이동 버튼
 
@@ -1963,7 +1973,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 브라우저에서 유로파 출발 → 귀환 숫자 1 → 골드 5·나뭇가지 1 수령 → 숫자 해제를 확인했다. 새로 열린 카시오페이아자리 2화와 날짜가 없는 기존 1화를 같은 보관 탭에서 확인했다. 11월 27일과 28일 선택, 해당 날짜의 2화 열기, 새로고침 뒤 수집일·읽음 유지, 나리의 노트·정수 아이콘, 엽서 소개와 보유 가구의 다음 단서를 확인했다. 솔라의 첫 설치물과 탐험을 마친 뒤에는 나리의 할 일에서 부족한 반짝이 74개를 확인하고 ‘별 쓰다듬기’로 솔라 상세의 쓰다듬기 영역을 열었다. 자동 검사 183개 통과. iPhone 실기기는 미검증.
 
-[디자인 가이드](design/color.md#review-surfaces) · [월간 이야기 수집 정책](monthly-constellations.md#collected-dates) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+[디자인 가이드](design/color.md#review-surfaces) · [월간 이야기 수집 정책](monthly-constellations.md#collected-dates) · 테스트 사이트 (주소 비공개)
 
 ## 2026-11-28 · 보상과 신규 색상, 나리 성장 카드
 
@@ -1971,7 +1981,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 일반 테스트에서는 유로파 출발 → 풀잎별 귀환 → 노란 버튼으로 골드 5·나뭇가지 1 수령, 나리에게 받은 미세중력 온실 → 열린 회차 읽기 → 목록 복귀 및 잠긴 회차를 확인했다. DEV에서는 솔라 Lv.2와 Lv.1의 합치기 안내 → Lv.3 도달 → 행성 고리 보상 → 랜덤 탐험 → 나리의 다음 목표에서 Lv.2 증가분과 Lv.10 보상 표기를 확인했다. 자동 검사 180개 통과. iPhone 실기기는 미검증.
 
-[디자인 가이드](design/color.md#action-and-reward-colors) · [버튼과 신규 배지 예시](../docs/design-examples/index.html#action-reward) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+[디자인 가이드](design/color.md#action-and-reward-colors) · [버튼과 신규 배지 예시](../docs/design-examples/index.html#action-reward) · 테스트 사이트 (주소 비공개)
 
 ## 2026-11-28 · 공개 게임 반영 · 첫 성장과 탐험 개선
 
@@ -1979,27 +1989,27 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-11-28 · 나리 설치물 수령 즉시 배치
 
-테스트판 248 (`ae1f07f1`)부터 나리의 별빛 임무로 처음 받은 설치물을 즉시 은하계에 배치한다. 솔라의 탐험 귀환 보상 수령 → 나리의 설치물 탭 → 운석 표본 캡슐 수령 → 은하계 배치 및 새로고침 후 유지 경로를 브라우저에서 검증했다. 자동 검사 180개 통과. [설치물 정책](room-furniture.md) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+테스트판 248 (`ae1f07f1`)부터 나리의 별빛 임무로 처음 받은 설치물을 즉시 은하계에 배치한다. 솔라의 탐험 귀환 보상 수령 → 나리의 설치물 탭 → 운석 표본 캡슐 수령 → 은하계 배치 및 새로고침 후 유지 경로를 브라우저에서 검증했다. 자동 검사 180개 통과. [설치물 정책](room-furniture.md) · 테스트 사이트 (주소 비공개)
 
 ## 2026-11-28 · 탐험 귀환 결과 팝업 정리
 
-테스트판 247 (`677d5823`)에 공용 탐험 헤더, 실제 획득 보상 칩, 별자리 진행 카드와 버튼 계층을 적용했다. 브라우저에서 솔라 첫 엽서 → 귀환 결과 → 골드 +5·나뭇가지 +1·나무 스툴 도안·별빛 1/5 → ‘북쪽 하늘의 W’ 진입을 확인했다. 자동 검사 180개 통과. [디자인 가이드](design/index.md) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+테스트판 247 (`677d5823`)에 공용 탐험 헤더, 실제 획득 보상 칩, 별자리 진행 카드와 버튼 계층을 적용했다. 브라우저에서 솔라 첫 엽서 → 귀환 결과 → 골드 +5·나뭇가지 +1·나무 스툴 도안·별빛 1/5 → ‘북쪽 하늘의 W’ 진입을 확인했다. 자동 검사 180개 통과. [디자인 가이드](design/index.md) · 테스트 사이트 (주소 비공개)
 
 ## 2026-11-28 · 월간 별자리 이야기와 탐험 안내
 
-테스트판 246 (`242545c8`)에 최초 탐험 안내와 랜덤 탐험 진입 버튼, 최근 해금 이야기 미리보기, 마지막 편 자동 열기를 적용했다. 브라우저에서 별빛 0개 → 탐험 버튼 → 랜덤 탐험 탭, 별빛 1개 → 최근 이야기와 다음 탐험 안내를 검증했다. 다섯 번째 귀환 별빛의 공개일 대기와 저장 복원은 자동 검사로 확인했다. 전체 자동 검사 180개 통과. [월간 별자리 이야기](monthly-constellations.md) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+테스트판 246 (`242545c8`)에 최초 탐험 안내와 랜덤 탐험 진입 버튼, 최근 해금 이야기 미리보기, 마지막 편 자동 열기를 적용했다. 브라우저에서 별빛 0개 → 탐험 버튼 → 랜덤 탐험 탭, 별빛 1개 → 최근 이야기와 다음 탐험 안내를 검증했다. 다섯 번째 귀환 별빛의 공개일 대기와 저장 복원은 자동 검사로 확인했다. 전체 자동 검사 180개 통과. [월간 별자리 이야기](monthly-constellations.md) · 테스트 사이트 (주소 비공개)
 
 ## 2026-11-28 · 월간 별자리 이야기 팝업 아이콘
 
-사용자 캡처에서 지정한 ‘북쪽 하늘의 W’ 이야기 팝업에 맞춰 테스트판 245 (`8d5b3160`)의 아이콘을 제목 아래, 별자리 이름·회차와 본문 위에 배치했다. 244판에 임시로 추가했던 귀환 결과 아이콘을 제거했다. 브라우저에서 루미의 별자리 달력 → ‘북쪽 하늘의 W’ → 별 다섯 개 아이콘과 관측 노트 표시를 확인했다. 자동 검사 178개 통과. [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+사용자 캡처에서 지정한 ‘북쪽 하늘의 W’ 이야기 팝업에 맞춰 테스트판 245 (`8d5b3160`)의 아이콘을 제목 아래, 별자리 이름·회차와 본문 위에 배치했다. 244판에 임시로 추가했던 귀환 결과 아이콘을 제거했다. 브라우저에서 루미의 별자리 달력 → ‘북쪽 하늘의 W’ → 별 다섯 개 아이콘과 관측 노트 표시를 확인했다. 자동 검사 178개 통과. 테스트 사이트 (주소 비공개)
 
 ## 2026-11-28 · 귀환 결과 팝업 별자리 아이콘
 
-테스트판 244 (`28e422a9`)에서 랜덤 탐험 귀환 결과의 별빛 안내 위에 대상 월간 별자리 아이콘을 배치했다. 카시오페이아자리처럼 기존 별자리 도형이 있는 경우 모인 별빛 수만큼 강조한다. 브라우저에서 솔라의 첫 엽서 → 귀환 결과 → 카시오페이아자리 별 5개와 별빛 1/5 표시를 확인했다. 자동 검사 178개 통과. [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+테스트판 244 (`28e422a9`)에서 랜덤 탐험 귀환 결과의 별빛 안내 위에 대상 월간 별자리 아이콘을 배치했다. 카시오페이아자리처럼 기존 별자리 도형이 있는 경우 모인 별빛 수만큼 강조한다. 브라우저에서 솔라의 첫 엽서 → 귀환 결과 → 카시오페이아자리 별 5개와 별빛 1/5 표시를 확인했다. 자동 검사 178개 통과. 테스트 사이트 (주소 비공개)
 
 ## 2026-11-28 · 첫 성장과 재접속 경험 테스트 적용
 
-플레이 경험 개선 기획서의 첫 합치기·생활 수첩·탐험 귀환을 테스트판 243 (`89a2b90c`)에 적용했다. 브라우저에서 첫 솔라 합치기 → ‘편지를 보냈어요’ 열람 → 새로고침 후 Lv.2 유지, 기존 수첩의 동일 기록 12건 묶음과 반짝이 수령, 첫 엽서 → 귀환 결과 → 별빛 1/5 → 첫 별자리 이야기 → 새로고침 후 골드 65 및 별빛 유지를 확인했다. 자동 검사 178개 통과. iPhone 실기기와 신규 사용자 관찰은 후속 검증 항목이다. [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) · [별 수집과 성장](dust-growth.md) · [재화와 모험](currency-adventure.md)
+플레이 경험 개선 기획서의 첫 합치기·생활 수첩·탐험 귀환을 테스트판 243 (`89a2b90c`)에 적용했다. 브라우저에서 첫 솔라 합치기 → ‘편지를 보냈어요’ 열람 → 새로고침 후 Lv.2 유지, 기존 수첩의 동일 기록 12건 묶음과 반짝이 수령, 첫 엽서 → 귀환 결과 → 별빛 1/5 → 첫 별자리 이야기 → 새로고침 후 골드 65 및 별빛 유지를 확인했다. 자동 검사 178개 통과. iPhone 실기기와 신규 사용자 관찰은 후속 검증 항목이다. 테스트 사이트 (주소 비공개) · [별 수집과 성장](dust-growth.md) · [재화와 모험](currency-adventure.md)
 
 ## 2026-11-27 · 생활 수첩 외곽선과 홈 툴팁
 
@@ -2007,7 +2017,7 @@ npm test 740건 통과, 실패·건너뜀 0건. 공개판 Lv.1~100과 모아 보
 
 ## 2026-11-27 · 별 선택 카드의 다음 단서
 
-솔라 Lv.2의 첫 이야기를 읽은 뒤에도 선택 카드가 열린 이야기를 다시 읽으라고 안내하던 문제를 수정했다. 미열람 본편이 있을 때 읽기 안내를 표시하고, 열린 편을 모두 읽었으며 남은 본편이 있으면 같은 종류의 별을 합쳐 성장하는 방법을 안내한다. 후일담 등 별도의 단서는 기존 우선순위를 따른다. 테스트판 242 (`f75ca1b7`). 읽음 상태와 저장 재불러오기 회귀 검사 및 기존 자동 검사 178개 통과. 50종의 해금·읽음 상태 1,050가지와 재접속 시 표시를 검사했다. 2026-11-27 프로젝트 담당자의 최종 반영 요청으로 공개 게임 main에 반영했다. iPhone 실기기 확인은 남아 있다. [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/f94f972370ca3f7cb2de54b41d2bfafa6db828a7) · [테스트판](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+솔라 Lv.2의 첫 이야기를 읽은 뒤에도 선택 카드가 열린 이야기를 다시 읽으라고 안내하던 문제를 수정했다. 미열람 본편이 있을 때 읽기 안내를 표시하고, 열린 편을 모두 읽었으며 남은 본편이 있으면 같은 종류의 별을 합쳐 성장하는 방법을 안내한다. 후일담 등 별도의 단서는 기존 우선순위를 따른다. 테스트판 242 (`f75ca1b7`). 읽음 상태와 저장 재불러오기 회귀 검사 및 기존 자동 검사 178개 통과. 50종의 해금·읽음 상태 1,050가지와 재접속 시 표시를 검사했다. 2026-11-27 프로젝트 담당자의 최종 반영 요청으로 공개 게임 main에 반영했다. iPhone 실기기 확인은 남아 있다. [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/f94f972370ca3f7cb2de54b41d2bfafa6db828a7) · 테스트판 (주소 비공개)
 
 ## 2026-11-27 · 팝업 닫기 버튼의 초기 포커스
 
@@ -2051,15 +2061,15 @@ iOS 앱에서 은하계를 길게 눌렀을 때 화면을 덮는 선택 효과�
 
 ## 2026-11-27 · 별빛 창가 기준의 선과 가구 이야기 목록
 
-프로젝트 담당자의 행성 고리와 회차 숫자 주석에 따라 [테스트판 229](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) (`3e539c16`)에 반영했다. 가구와 재료의 선·면 명도를 별빛 창가에 맞추고 행성 고리의 겹친 궤도선을 정리했다. 가구 이야기 목록은 숫자를 왼쪽, 제목과 잠긴 편 안내를 오른쪽에 맞췄다. 브라우저에서 행성 고리 획득·배치 뒤 첫 편을 열어 확인했고, 미세중력 온실의 1·10회차도 확인했다. 자동 검사 178개 통과. [디자인 기준](design/art-icons.md#가구-원화와-언어-선택--테스트판-227)
+프로젝트 담당자의 행성 고리와 회차 숫자 주석에 따라 테스트판 229 (주소 비공개) (`3e539c16`)에 반영했다. 가구와 재료의 선·면 명도를 별빛 창가에 맞추고 행성 고리의 겹친 궤도선을 정리했다. 가구 이야기 목록은 숫자를 왼쪽, 제목과 잠긴 편 안내를 오른쪽에 맞췄다. 브라우저에서 행성 고리 획득·배치 뒤 첫 편을 열어 확인했고, 미세중력 온실의 1·10회차도 확인했다. 자동 검사 178개 통과. [디자인 기준](design/art-icons.md#가구-원화와-언어-선택--테스트판-227)
 
 ## 2026-11-27 · 작은 상점의 가구와 재료
 
-프로젝트 담당자의 항법 비콘 카드 주석을 반영했다. 항법 비콘의 윤곽을 다시 그리고, 조합 재료 12종과 탐험 재료 3종을 은회색 선과 명암으로 통일했다. [테스트판 228](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `d53c8ed3`. 브라우저 미리보기에서 꾸미기·조합·탐험 탭과 도안 재료의 렌더링을 확인했다. 자동 검사 178개 통과. [디자인 가이드](design/art-icons.md#작은-상점의-가구와-재료)
+프로젝트 담당자의 항법 비콘 카드 주석을 반영했다. 항법 비콘의 윤곽을 다시 그리고, 조합 재료 12종과 탐험 재료 3종을 은회색 선과 명암으로 통일했다. 테스트판 228 (주소 비공개) 소스 `d53c8ed3`. 브라우저 미리보기에서 꾸미기·조합·탐험 탭과 도안 재료의 렌더링을 확인했다. 자동 검사 178개 통과. [디자인 가이드](design/art-icons.md#작은-상점의-가구와-재료)
 
 ## 2026-11-27 · 가구 원화와 언어 선택
 
-프로젝트 담당자의 화면 주석을 근거로 [가구 원화와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) 기준을 확정했다. [테스트판 227](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) (`734c5e98`)에 설치물 20종과 제작 가구 3종의 은회색 윤곽과 명암, 설정의 언어 선택 영역을 적용했다. 브라우저에서 설정의 양방향 언어 전환과 상점의 원화를 확인했다. 23종 색상 검사와 기존 자동 테스트 177개를 통과했다.
+프로젝트 담당자의 화면 주석을 근거로 [가구 원화와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) 기준을 확정했다. 테스트판 227 (주소 비공개) (`734c5e98`)에 설치물 20종과 제작 가구 3종의 은회색 윤곽과 명암, 설정의 언어 선택 영역을 적용했다. 브라우저에서 설정의 양방향 언어 전환과 상점의 원화를 확인했다. 23종 색상 검사와 기존 자동 테스트 177개를 통과했다.
 
 ## 2026-11-27 · 설정과 생활 수첩 정렬
 
@@ -2249,7 +2259,7 @@ iOS 앱에서 은하계를 길게 눌렀을 때 화면을 덮는 선택 효과�
 
 ## 2026-11-25 · 테스트 페이지 별자리 달력
 
-서울 밤 9시 기준으로 네 별자리 후보의 대표별 고도를 계산해 배경에 하나를 표시합니다. 랜덤 탐험 귀환 보상 수령 시 해당 별자리의 별빛을 한 칸 켜며, 별자리별 누적 진행과 날짜별 동행 별 이름·엽서 수를 저장합니다. 루미의 탐험 수첩과 배경 별자리에서 달력을 엽니다. 근거는 프로젝트 담당자의 적용 요청 및 [테스트 페이지](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site) 배포 184입니다.
+서울 밤 9시 기준으로 네 별자리 후보의 대표별 고도를 계산해 배경에 하나를 표시합니다. 랜덤 탐험 귀환 보상 수령 시 해당 별자리의 별빛을 한 칸 켜며, 별자리별 누적 진행과 날짜별 동행 별 이름·엽서 수를 저장합니다. 루미의 탐험 수첩과 배경 별자리에서 달력을 엽니다. 근거는 프로젝트 담당자의 적용 요청 및 테스트 페이지 (주소 비공개) 배포 184입니다.
 
 ## 2026-11-25 · 스켈레톤 애니메이션
 
