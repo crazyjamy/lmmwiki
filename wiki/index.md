@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [4-8 나만의 별자리](room-furniture.md#sky48) · [화면](design/screens.md#sky48) · [검증](log.md#sky48)
+
 - [4-7 공간별 꾸미기](room-furniture.md#style47) · [공방 구매](currency-adventure.md#style47) · [화면](design/screens.md#style47) · [검증](log.md#style47)
 
 - [4-6 은하계 공간](room-furniture.md#zone46) · [친구와 가구](dust-growth.md#zone46) · [화면](design/screens.md#zone46) · [검증](log.md#zone46)

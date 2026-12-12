@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="sky48"></a>
+
+## 2026-12-12 · 나만의 별자리 (4-8 테스트판)
+
+4-7 이후 이어서 진행해 달라는 요청과 이전 Lv.90 제안을 근거로 [개인 별자리](room-furniture.md#sky48)를 테스트판에 추가했다. [테스트 08960612](https://github.com/crazyjamy/dustgame/commit/0896061273b16f7d0932e0e740e7e4565054dd7f) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/D6CBhhRq2nuNYxZd7eFv3i9vDh4V) · 공개판 b74f0dc 유지.
+
+- npm test 첫 실행 714건 통과, 모듈 캐시 버전 혼용 1건 실패. sky48로 통일 후 715건 통과, 실패 0, 건너뜀 0. 신규 3건은 Lv.89/90 경계와 기존 기록, 재화·수령 상태 유지, 잘못된 저장 검증이다.
+- 로컬 Chromium 한국어 375px와 영어 1280px에서 DEV 마지막 성장 지도 Lv.100 → 나만의 별자리 → 솔라·로제타·리라·네뷸라·움브라 선택 → 모양과 이름 저장 → 다시 수정 → 뒤로가기 → 새로고침 → 공간 메뉴에서 재열람했다. 수정한 모양과 이름, 200,000골드와 성장 보상 미수령 상태가 유지됐다. 한국어에서 DEV 종료 후 일반 Lv.1·60골드, 개인 별자리 없음 확인.
+- [배포 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)는 Vercel 로그인으로 연결돼 실제 배포본 플레이 미확인. 실기기와 실사용자 저장은 미검증.
+
 <a id="style47"></a>
 
 ## 2026-12-12 · 공간별 꾸미기 (4-7 테스트판)
