@@ -6,6 +6,14 @@
 
 # 저장과 배포
 
+## 2026-12-12 · 경제 1~3.5단계 공개판 검증
+
+혜린님의 경제 구조 공개 요청으로 테스트 3ddbaa1의 경제 변경 45개 파일과 공개 VERSION을 반영했다. [공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48906129448) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 빌드 1.13.81-3ddbaa1-public.1. 기존 공개 전용 파일, 분석 설정, 네이티브 앱과 itch.io는 유지했다. 4단계 콘텐츠는 제안 중이다.
+
+- 공개 후보 npm test 첫 실행은 검증용 작업본에 모바일 위젯 모듈이 없어 실패했다. 해당 모듈을 포함해 재실행한 결과 676개 통과, 실패 0, 건너뜀 0. node scripts/simulate-economy.mjs에서 신규 게임 15회 결과가 [테스트 기록](log.md#balance35)과 일치했다.
+- 공개판 한국어 화면에서 작은 상점 → 별 1/2, 가구 1/2, Lv.2 확장 시 240골드 차감 후 35골드 예상, 반짝이 56개 부족 및 버튼 비활성 확인. 설정 → 성장과 골드 안내에서 5분 단위 수신기와 일반 39,350골드·제작 900골드, Lv.6 확장 4,800골드를 확인했다. 보관함 → 보유 설치물 → 행성 고리 → 강화 관리에서 은하계 Lv.3 조건 확인. 새로고침 후 솔라 빛방울·행성 고리·275골드·반짝이 24개 유지.
+- 실제 사용자 재화 차감·보상 수령은 실행하지 않았다. 해당 계산·저장 복원은 자동 테스트로 확인했다. 공개판 영문 화면·모바일 실기기·장기 플레이는 미확인.
+
 ## 2026-12-11 · 후속 개선 공개판 검증 완료
 
 - 사용자 공개 승인에 따라 테스트 ec15819의 변경 경로 28개와 공개 VERSION 갱신을 기존 공개 main 6a4a242에 적용. 공개 전용 파일·GA·네이티브 유지. [b9d655c](https://github.com/crazyjamy/dustgame/commit/b9d655cdf581f77c1ebbcbeed35b97defae3a070), Pages run 48723487594 success, npm test 171/171, 캐시 키 `copy-polish-1`.
