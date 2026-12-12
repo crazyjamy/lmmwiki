@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [가구 20종 해금·강화표](room-furniture.md#balance35) · [골드·교감·수신기](currency-adventure.md#balance35) · [3.5단계 시뮬레이션](log.md#balance35) · 테스트판
+
 - [은하계 확장 가격과 별 자리 · 3단계 테스트](room-furniture.md#galaxy-prices) · [검증 기록](log.md)
 
 - [은하계 레벨별 가구 자리 · 테스트판](room-furniture.md#furniture-slots) · [검증 기록](log.md)

@@ -6,6 +6,24 @@
 
 # 변경 기록
 
+<a id="balance35"></a>
+
+## 2026-12-12 · 3.5-1~7 경제 재정비 (테스트판)
+
+혜린님의 신규 플레이 기준 재점검 및 단계별 진행 요청에 따라 [정산과 교감](currency-adventure.md#balance35), [가구 효과·해금·강화](room-furniture.md#balance35)를 조정했다. [테스트 3ddbaa1bf98f86296983e2cf52dd5417e7f92193](https://github.com/crazyjamy/dustgame/commit/3ddbaa1bf98f86296983e2cf52dd5417e7f92193) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/GiX5BUzZ9uFi1yxKoX4HsqkZy19Z) · 공개판 미변경.
+
+- npm test 최초 652 통과·13 실패·0 건너뜀. 기존 수신기·해금 조건의 테스트 설정과 UI 검사·모의 함수 의존성을 갱신하고 새 회귀 테스트를 추가했다. 최종 676 통과·0 실패·0 건너뜀. 변경 파일 40개 원격 일치.
+- 가구 교체 직전 생산액 보전, 소수점 이월, 강화 잠금과 차감, 첫 교감 자정 초기화, 저장 복원, 한영 효과·퀘스트 등 자동 검증. 솔라 16마리, 수신기 Lv.3, 30분에 20초·5분·30분마다 모아로 수령하면 모두 반짝이 18개. Lv.25 솔라 Lv.1 50마리 30분은 가구 없음 9,000골드, 기존 Lv.10 생산 3종 89,950골드, 테스트판 상한 Lv.6 생산 3종 12,950골드.
+- node scripts/simulate-economy.mjs 로 신규 게임 3유형 × 시드 5개를 비교했다. 무료 랜덤 탄생으로 자리를 채우고 30분마다 일괄로 계산한 개별 수령 후 골드만 지출한다. 방문마다 최대 한 번 확장하고 저장을 복원한다. 교감·합치기·탐험·스토리 및 기타 소비는 제외했다. 성장에 필요한 수령 회차 중앙값은 다음과 같다.
+
+| 시나리오 | Lv.10 | Lv.25 | Lv.50 | Lv.100 |
+| --- | ---: | ---: | ---: | ---: |
+| 만석 · 가구 없음 | 25 | 77 | 168 | 321 |
+| 만석 · 생산 가구 우선 강화 | 24 | 65 | 127 | 219 |
+| 절반 배치 · 생산 가구 우선 강화 | 44 | 126 | 248 | 436 |
+
+절반 배치 부담을 고려해 3단계 확장 가격 유지. 실제 접속 일수로 해석할 수 없다. [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)는 Vercel 로그인 단계에서 중단되어 모바일·PC 나리 수령 → 배치·강화 → 모아 수령 → 새로고침 및 DEV 종료 후 기록은 실화면 미검증.
+
 ## 2026-12-12 · 경제 개선 3단계 은하계 확장 테스트
 
 3단계 진행 요청에 따라 [확장 가격과 별 자리](room-furniture.md#galaxy-prices) 및 [재화 결제](currency-adventure.md#galaxy-wallets)를 시험 적용했다. [테스트 dd960b731003181bf2db14023daf14c16a0ff876](https://github.com/crazyjamy/dustgame/commit/dd960b731003181bf2db14023daf14c16a0ff876) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/3Ct1G717T2hE8mLM2AZdBJumHJ65) · 공개판 미변경.
