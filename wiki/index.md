@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [5-5 화면·문구 정합성](open-questions.md#audit55) · [검증](log.md#audit55) · [근거](sources.md#audit55)
+
 - [모아 영입가 변경](currency-adventure.md#growth54) · [5-4 성장과 이야기 간격](dust-growth.md#growth54) · [검토 제안](open-questions.md#growth54) · [검증](log.md#growth54)
 
 

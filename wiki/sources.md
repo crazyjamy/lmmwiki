@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="audit55"></a>
+
+## 2026-12-12 · 5-5 화면 문구 비교 근거
+
+프로젝트 담당자의 다음 단계 진행 요청에 따라 [5-5 점검](log.md#audit55)을 진행했다. 기준은 [직전 위키](https://github.com/crazyjamy/lmmwiki/tree/e350e7b294a16bc0a9c3f431f1daaf6542ba8554/wiki)의 [경제·탐험](currency-adventure.md), [나리](nari-missions.md), [화면](design/screens.md) 문서다.
+
+게임 테스트판의 [게임 설명](https://github.com/crazyjamy/dustgame/blob/f5e8463ecdbb101f88c75a780fa534af9bba6dcb/web/dust.mjs#L1318), [성장 안내](https://github.com/crazyjamy/dustgame/blob/f5e8463ecdbb101f88c75a780fa534af9bba6dcb/web/dust.mjs#L3015), [탐험 선택과 출발](https://github.com/crazyjamy/dustgame/blob/f5e8463ecdbb101f88c75a780fa534af9bba6dcb/web/dust.mjs#L3961-L3979), [탐험 상태](https://github.com/crazyjamy/dustgame/blob/f5e8463ecdbb101f88c75a780fa534af9bba6dcb/web/star-trips.mjs#L40-L86), [영문 수량 문구](https://github.com/crazyjamy/dustgame/blob/f5e8463ecdbb101f88c75a780fa534af9bba6dcb/web/en-ui-patterns-b.mjs#L5)를 실제 화면과 대조했다.
+
 <a id="growth54"></a>
 
 ## 2026-12-12 · 모아 가격과 5-4 분석 근거
