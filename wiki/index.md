@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+- [모아 영입가 변경](currency-adventure.md#growth54) · [5-4 성장과 이야기 간격](dust-growth.md#growth54) · [검토 제안](open-questions.md#growth54) · [검증](log.md#growth54)
+
+
 - [5-3 경제 시뮬레이션](currency-adventure.md#audit53) · [제안](open-questions.md#audit53) · [검증](log.md#audit53)
 
 

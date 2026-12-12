@@ -4,11 +4,11 @@ import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
 const load=name=>import(pathToFileURL(resolve(process.argv[2],'web',name+'.mjs')));
-const {createState,mix,finishMix,restore,getDust,level,pet,mergeCandidates,mergeDust}=await load('dust-engine');
-const {ROOMS,collectGold,upgradeRoom,upgradeFurniture,buyFairy,collectAllGold}=await load('economy');
+const {createState,mix,finishMix,restore,getDust,level,pet,storeDust,mergeCandidates,mergeDust}=await load('dust-engine');
+const {FAIRY_PRICE,ROOMS,collectGold,upgradeRoom,upgradeFurniture,buyFairy,collectAllGold}=await load('economy');
 const {canUpgrade,upgradeCost}=await load('furniture');
 const {claimFurnitureQuest}=await load('furniture-quests');
-const {roomCapacity}=await load('rooms');
+const {roomCapacity,homeCount}=await load('rooms');
 const {depart,collectTrip}=await load('star-trips');
 const {dropDailySparkles,collectDailySparkle}=await load('daily-sparkles');
 const {changeLook}=await load('galaxy-looks');
@@ -22,13 +22,13 @@ const cases={
  fairy:{fairy:true},hybrid:{fairy:true,hybrid:true},daily:{rate:1,fairy:true,hybrid:true},
  frequent:{rate:6,fairy:true,hybrid:true},smallHybrid:{limit:12,fairy:true,hybrid:true}
 };
-function run(name,seed){
- const o=cases[name],rate=o.rate||3,draw=rng(seed),journey=rng(seed+1000);
+export function run(name,seed,o=cases[name],observe=()=>{}){
+ const rate=o.rate||3,draw=rng(seed),journey=rng(seed+1000);
  let s=createState(start),now=start,earned=0,spent=0,earnedS=0,spentS=0,clicks=0;
  const result={name,seed,rate,levels:{},thresholds:{},snap:{},alt:[]};
  function fill(){
-  const goal=Math.min(o.limit||200,Math.max(2,roomCapacity(s)*(o.fraction||1)),s.dusts.length+(o.add||200));
-  while(s.dusts.length<goal){
+  const goal=Math.min(o.limit||200,Math.max(2,roomCapacity(s)*(o.fraction||1)),homeCount(s)+(o.add||200));
+  while(homeCount(s)<goal){
    assert(mix(s,{},now,draw).ok);now+=1400;assert(finishMix(s,now));
   }
  }
@@ -47,7 +47,15 @@ function run(name,seed){
   for(let i=0;i<(o.care||0);i++){
    now+=1200;assert(pet(s,now,s.dusts[i%s.dusts.length].uid).ok);
   }
-  if(o.merge){
+  // Extra observation uses one free space. Keep the resident count fixed.
+  if(o.extra&&turn<=90*rate&&turn%rate===0&&homeCount(s)===o.limit&&roomCapacity(s)>o.limit){
+   assert(mix(s,{},now,draw).ok);now+=1400;
+   const newcomer=finishMix(s,now).dust;
+   const partner=mergeCandidates(s,newcomer.uid)[0];
+   if(partner)assert(mergeDust(s,partner.uid,newcomer.uid,now).ok);
+   else assert(storeDust(s,newcomer.uid,now).ok);
+   assert.equal(homeCount(s),o.limit);
+  }else if(o.merge){
    const d=s.dusts.find(d=>mergeCandidates(s,d.uid).length);
    if(d){
     const donor=mergeCandidates(s,d.uid)[0];
@@ -59,7 +67,7 @@ function run(name,seed){
   const gold=s.gold,sparkles=s.sparkles;
   for(const cost of [60,80,120])if(s.sparkles>=cost&&!result.thresholds[cost])
    result.thresholds[cost]={turn,clicks,lv:s.roomLevel};
-  if(o.fairy&&!s.fairyOwned&&s.sparkles>=120){assert(buyFairy(s).ok);result.fairy=turn;result.beforeFairy=clicks;}
+  if(o.fairy&&!s.fairyOwned&&s.sparkles>=FAIRY_PRICE){assert(buyFairy(s).ok);result.fairy=turn;result.beforeFairy=clicks;}
   const items=o.bare?[]:['lamp','cushion','hourglass'];
   if(o.hybrid)items.push('musicbox');
   for(const id of items){
@@ -83,14 +91,15 @@ function run(name,seed){
   if(s.roomLevel<100)fill();
   if(o.merge&&turn%10===0)s=restore(JSON.stringify(s),now);
   if([7,30,90,180,365].includes(turn/rate)||s.roomLevel===100){
-   result.snap[turn]={lv:s.roomLevel,n:s.dusts.length,g:s.gold,b:s.sparkles,clicks,earned,spent,earnedS,spentS};
+   result.snap[turn]={lv:s.roomLevel,n:homeCount(s),g:s.gold,b:s.sparkles,clicks,earned,spent,earnedS,spentS};
   }
+  observe(s,turn);
   if(s.roomLevel===100)break;
   if(o.trip)send();
  }
  return result;
 }
-for(const key of Object.keys(cases))for(let seed=1;seed<=5;seed++){
+if(import.meta.url===pathToFileURL(process.argv[1]).href)for(const key of Object.keys(cases))for(let seed=1;seed<=5;seed++){
  const result=run(key,seed);
  console.log(JSON.stringify(result));
 }

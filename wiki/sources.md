@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="growth54"></a>
+
+## 2026-12-12 · 모아 가격과 5-4 분석 근거
+
+프로젝트 담당자의 모아 영입 비용 80개 확정과 다음 단계 진행 요청 · [변경 전 d5269b4d](https://github.com/crazyjamy/dustgame/tree/d5269b4dbb977e5240d25a03c9e4901404b7a433/web) · [테스트판 f5e8463e](https://github.com/crazyjamy/dustgame/commit/f5e8463ecdbb101f88c75a780fa534af9bba6dcb) · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/064c4f2563c65ed618ec4e592212350c153f5676/wiki)
+
+[모형](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/content-54.mjs) · [120개 결과](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/content-54-before.csv) · [80개 결과](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/content-54.csv) · [검증](log.md#growth54)
+
+각 버전의 게임 저장소를 위키와 같은 상위 폴더의 dustgame으로 준비하고 위키 루트에서 Node 24로 `node scripts/content-54.mjs ../dustgame`을 실행한다. 결과는 표준 출력 CSV, 성장 지도는 표준 오류에 기록된다. 9가지 조건에 같은 무작위 시드 1~10을 사용했다. 8시간마다 한 번씩 최대 365일 또는 Lv.100 도달까지 계산했다. 100 도달 시 이후 성장 이야기 수는 종료 시점 값으로 고정한다. 표의 소수 편수는 중앙값이며 시점 단위는 회차다. 빈칸은 미도달이다.
+
+full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra는 90일까지 하루 최대 한 번 여유 자리를 이용한 추가 관측을 포함한다. care는 합치기 없이 5회씩 교감하고 noMerge는 교감과 합치기를 모두 생략한다. 모아를 영입하기 전 반짝이는 다른 곳에 쓰지 않는다. 생산 가구 3종을 우선 강화하고 골드로만 확장한다. 성장 이야기 수는 별 종류와 편 번호별로 한 번이라도 해금한 편수다. 실제 사용자 행동과 이탈률은 측정하지 않았다.
+
+
 <a id="audit53"></a>
 
 ## 2026-12-12 · 5-3 경제 분석 근거

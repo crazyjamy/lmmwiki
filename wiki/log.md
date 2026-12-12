@@ -6,6 +6,18 @@
 
 # 변경 기록
 
+<a id="growth54"></a>
+
+## 2026-12-12 · 모아 영입 80개 적용과 5-4 점검
+
+[결정과 효과](currency-adventure.md#growth54) · [성장과 이야기 분석](dust-growth.md#growth54) · [근거](sources.md#growth54) · [게임 f5e8463e](https://github.com/crazyjamy/dustgame/commit/f5e8463ecdbb101f88c75a780fa534af9bba6dcb) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/84jPfDE2ohqPUeBem2qWwNSCuysM) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 공개 main b74f0dc 유지.
+
+- npm test 730개 통과, 실패 0, 건너뜀 0. 신규 3개에서 79·80·120개 경계, 재영입 차단, 저장 복원과 일괄 수령, 기존 보유자, 나리 부족분·행동 및 영어 문구 확인.
+- 로컬 Chromium 한국어 375px 작은 상점에서 79개 비활성, 80→0개, 120→40개 및 재접속 후 모아 유지. 영어 1280px에서 Invite Moa for 80 sparkles와 80→0개 확인.
+- 배포본 일반 모드에서 6개 보유 시 80개 영입 버튼 비활성 확인. 별도 DEV 탭 → 은하계 확장 결제 → 작은 상점 → 요정 데려오기 → 220→140개, 900골드 유지. 새로고침 후 140개와 모아 확인. DEV 탭 종료 후 일반 탭 재접속 시 60골드와 6개 유지. 모바일 실기기는 미확인.
+- 5-4에서 변경 전후 90쌍, 총 180개 모형을 비교했다. 90쌍 모두 30일 은하계 레벨이 같았다. 기존 5-3 모형도 당시 코드로 재실행해 출력 일치를 확인했다. 추가 관측과 나리 안내, 이야기 추가 및 해금 제안은 미적용.
+
+
 <a id="audit53"></a>
 
 ## 2026-12-12 · 5-3 경제 시뮬레이션 완료
