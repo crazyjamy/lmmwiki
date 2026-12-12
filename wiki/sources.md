@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="perf57"></a>
+
+## 2026-12-12 · 5-7 비교 기준
+
+[공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [테스트 36f6b42](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · [기존 Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/AjWZ84dp73XoBkHDiibjkKLXxV7J) · [측정 기록](log.md#perf57)
+
+실험은 공개 작업본에 테스트 web·tests·scripts를 덧씌운 뒤 공개용 테스트 파일을 복원하고 검토용 HTML을 제외했다. 로컬 빌드 식별자를 지정하고 index.html의 모듈 진입점 및 웹 모듈 의존 경로와 dev-scenes의 해당 참조에 동일한 실험용 버전 rc58을 사용했다. 네이티브 전용 동적 모듈은 제외했다. 실험용 버전은 배포 이력이 아니다.
+
 <a id="audit55"></a>
 
 ## 2026-12-12 · 5-5 화면 문구 비교 근거
