@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="perf58"></a>
+
+## 2026-12-12 · 5-8 성능 비교 자료
+
+[이전 테스트판 36f6b42](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · [변경 5231597](https://github.com/crazyjamy/dustgame/commit/5231597f6c56742e52c858da1f8a66f7aa43dfd4) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/GcpFS9M7mxHyLtDAfAWLMnHkxy3m). 기존 저장 생성 기준은 아래 5-7의 공개판 b74f0dc다.
+
 <a id="perf57"></a>
 
 ## 2026-12-12 · 5-7 비교 기준

@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [5-8 모듈 캐시 정리](save-release.md#perf58) · [검증 결과](log.md#perf58)
+
 - [5-7 성능 및 공개 준비](save-release.md#perf57) · [검증 결과](log.md#perf57) · [비교 기준](sources.md#perf57)
 
 - [5-6 공통 컴포넌트·토큰 보완](design/components.md#shared56) · [화면별 적용](design/screens.md#shared56) · [검증](log.md#shared56)
