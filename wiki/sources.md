@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="perf59"></a>
+
+## 2026-12-12 · 5-9 스크롤 비교 기준
+
+[이전 5231597](https://github.com/crazyjamy/dustgame/commit/5231597f6c56742e52c858da1f8a66f7aa43dfd4) · [변경 0b90855](https://github.com/crazyjamy/dustgame/commit/0b908551394cfec80a5898c453bb09fa0a240694) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/AE7gUsk9UhGEmwxFiqQPTYLd8FE8). 회귀 검사는 tests/scroll-performance.test.mjs에 추가했다.
+
 <a id="perf58"></a>
 
 ## 2026-12-12 · 5-8 성능 비교 자료

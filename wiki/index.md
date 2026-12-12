@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [5-9 모바일 스크롤과 도감 전환](design/motion.md#perf59) · [측정 및 플레이 기록](log.md#perf59)
+
 - [5-8 모듈 캐시 정리](save-release.md#perf58) · [검증 결과](log.md#perf58)
 
 - [5-7 성능 및 공개 준비](save-release.md#perf57) · [검증 결과](log.md#perf57) · [비교 기준](sources.md#perf57)
