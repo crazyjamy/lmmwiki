@@ -6,6 +6,12 @@
 
 # 디자인 변경 기록
 
+## 2026-12-13 · 성장 지도 정보 우선순위 공개 적용
+
+- 전체 성장 지도에서 현재·지난 단계 및 바로 다음 단계의 반복 정보를 제거하고 현재 요약, 다음 확장, 미수령 보상, 향후 목표 순서로 배치했다.
+- 레벨별 비용과 지난 성장 기록은 공통 disclosure로 접고 단일 화살표·공통 구분선·간격 역할을 적용했다. 기존 성장 정책과 나리 축약형은 유지한다.
+- [화면 기준](screens.md#growth-map-focus-20261213) · [컴포넌트](components.md#growth-map-focus-components-20261213) · [배포와 실화면 검증](../log.md#growth-map-focus-public-20261213).
+
 ## 2026-12-12 · 공통 역할 및 새 화면 적용
 
 - [공통 카드 표면·콘텐츠 역할](components.md#shared56)과 [토큰](tokens.md#current-preview), [타이포·간격](type-spacing.md#current-preview)을 현행 기준에서 연결했다.

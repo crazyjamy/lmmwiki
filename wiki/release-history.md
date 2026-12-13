@@ -12,11 +12,12 @@
 
 | 공개 시점 | 확인한 공개 변경 | 근거 |
 | --- | --- | --- |
-| 2026-12-13 | 최신 공개: 빈 은하계 나리 추천 정합성(미완성 종 무료 관측, 50종 완료 재초대), 기존 기록 보존 | [d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871) · [검증](log.md#empty-galaxy-nari-20261213) |
+| 2026-12-13 | 최신 공개: 전체 은하계 성장 지도 중복 정보 정리 및 펼침 비용표, 기존 성장/저장 정책 유지 | [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997) · [검증](log.md#growth-map-focus-public-20261213) |
+| 2026-12-13 | 이전 공개: 빈 은하계 나리 추천 정합성(미완성 종 무료 관측, 50종 완료 재초대), 기존 기록 보존 | [d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871) · [검증](log.md#empty-galaxy-nari-20261213) |
 | 2026-12-13 | 함께한 별의 추억·성장 완료 별 상세 UI, 이전 공통 카드·스토리 상호작용 개선 포함 | [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745) · [검증](log.md#farewell-memories-public-20261213) |
 | 2026-12-12 | 5-12 통합 공개: 은하계 공간·꾸미기, 손님·개인 별자리·추억 앨범, 모아 80개, 저장·보상 보호, 공통 UI 및 모션 | [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · [검증](log.md#public-integrated-20261212) |
 
-현재 공개 빌드는 **1.13.81-e624eea-public.8**이다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일 나리 추천 변경은 [실화면 검증 후 공개](log.md#empty-galaxy-nari-20261213)했으며, 실제 웹 모듈 키는 `public-511-1-nari-empty-20261213`이다. 별도 테스트 전용 은하계 장면 및 검증 도구는 공개하지 않았다.
+현재 공개 빌드는 **1.13.81-262babc-public.9**이다. 직전 나리 공개 빌드 1.13.81-e624eea-public.8은 이력으로 남긴다. 성장 지도 공개 후보는 766/766 통과하고 실제 공개 게임의 새 화면을 확인했다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일 나리 추천 변경은 [실화면 검증 후 공개](log.md#empty-galaxy-nari-20261213)했으며, 실제 웹 모듈 키는 `public-511-1-nari-empty-20261213`이다. 별도 테스트 전용 은하계 장면 및 검증 도구는 공개하지 않았다.
 
 ## 2026-12-12 · 통합 전 채널별 이력 (과거)
 

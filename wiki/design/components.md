@@ -6,6 +6,18 @@
 
 # 컴포넌트와 패턴
 
+<a id="growth-map-focus-components-20261213"></a>
+
+## 2026-12-13 · 성장 지도 정보 계층과 선택적 상세 (공개 반영)
+
+- 현재 요약과 다음 확장 독립 카드는 기존 역할을 재사용한다. 변경 전후 값은 description, 다음 확장 제목 title, 결제는 기존 action 역할과 버튼 상태를 사용한다. 바뀌지 않는 값은 반복하지 않는다.
+- 성장 구간은 기존 storyStep·storyRow와 공통 외곽 group, 투명 row, 진행점과 잠금/이동 아이콘을 재사용한다. 구간 내 목표와 표를 별도 카드로 중첩하지 않는다.
+- 세부 비용·지난 성장 기록은 native details와 공통 disclosureSummary를 사용한다. 공통 chevron 1개, 좌측 시작선·44px 이상 터치 영역, 공통 hover/pressed/focus 규칙 및 --color-border-subtle 구분선, --space-panel/--space-related/--space-action 간격을 유지한다. 중복 pseudo 화살표는 성장 지도 해당 disclosure에만 비노출한다.
+- 미래 상세비용 3열 표는 기존 본문 14px/메타 12px 및 숫자 고정 폭, 레벨 왼쪽·별/가구 가운데·확장 비용 오른쪽, PC 23/25/52%, 모바일 25/26/49%를 유지한다. 현재·지난·바로 다음 레벨 행은 생성하지 않는다.
+- 정보만 변경하며 실제 해금·비용·보상·저장 처리나 나리 축약형은 변경하지 않는다. 새로운 색상/크기/카드를 별도 정의하지 않는다.
+
+기준/최종 수정일 2026-12-13 · [화면별 기준](screens.md#growth-map-focus-20261213) · [게임 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/COMPONENT-GUIDE.md) · [공개 검증](../log.md#growth-map-focus-public-20261213).
+
 <a id="farewell-memories-20261213"></a>
 
 ## 2026-12-13 · 배웅한 별의 추억과 재초대 카드 (공개 반영)

@@ -6,6 +6,15 @@
 
 # 자료 목록과 출처
 
+<a id="growth-map-focus-20261213"></a>
+
+## 2026-12-13 · 은하계 성장 지도 정보 우선순위 근거
+
+- 프로젝트 담당자 2026-12-13 스크린샷 제보(지난 단계·해금 문구·레벨별 비용 반복), 사용자에게 필요한 정보 우선 및 시험/공개 반영 승인.
+- 검증된 최종 테스트 [262babc](https://github.com/crazyjamy/dustgame/commit/262babcff5acae1f20073e5d86dda61e404e1093), 공개 [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad), [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997).
+- [공개 렌더러](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/dust.mjs) · [지도 CSS](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/galaxy-looks.css) · [회귀 테스트](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/tests/galaxy-looks.test.mjs) · [공통 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/COMPONENT-GUIDE.md) · [빌드 표기](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/VERSION.json).
+- [확정 화면 기준](design/screens.md#growth-map-focus-20261213)과 [검증 기록](log.md#growth-map-focus-public-20261213). 자동 검증, 테스트 브라우저 및 공개 브라우저 실화면, 미확인을 구분한다.
+
 <a id="empty-galaxy-nari-20261213"></a>
 
 ## 2026-12-13 · 빈 은하계 나리 추천 비교 근거

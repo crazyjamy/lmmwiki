@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
+
 - [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
 
 - [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [공개 검증](log.md#farewell-memories-public-20261213) · [테스트 기록](log.md#farewell-memories-20261213)
