@@ -20,6 +20,14 @@
 
 [테스트 적용 정책](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213).
 
+<a id="public-integrated-20261212"></a>
+
+## 2026-12-12 · 5-12 공개 통합 배포 근거
+
+프로젝트 담당자의 공개 승인 및 고양이 개발자 제니의 통합 검증. [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · [공개 VERSION.json](https://github.com/crazyjamy/dustgame/blob/2c63413be229ecfb7e0f264bf6eb9913c749cec4/web/VERSION.json). 기존 공개 b74f0dc 및 통합 결과의 전체 npm test, 격리 합성 저장 검증과 실제 공개 로딩 기록에 따른다. [검증 결과](log.md#public-integrated-20261212).
+
+2026-12-13 현행 공개: [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745) · [VERSION.json](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/VERSION.json) · [후속 공개 검증](log.md#farewell-memories-public-20261213). 앱 기본 버전은 1.13.81, 실제 빌드는 별도 식별자로 기록한다.
+
 <a id="perf511"></a>
 
 ## 2026-12-12 · 5-11 반복 플레이 검증 근거

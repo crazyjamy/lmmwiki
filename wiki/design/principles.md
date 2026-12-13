@@ -24,7 +24,7 @@
 | [명도와 간격](type-spacing.md#contrast-spacing) · v257 | 기록 면에서 본문 10.85:1, 날짜 6.74:1. 제목과 날짜 4px, 구역 제목과 기록 8px, 기록 사이 12px, 카드 안쪽 16px, 구역 사이 24px. | 생활 수첩과 달력에서 360·390·768px 검증 |
 | [문구와 행동](#ui-copy) · v258 | 실제 소비 재화, 지급 시점, 목적지를 안내한다. 확정 보상과 확률 획득을 구분하고, 이미 충족한 조건은 다시 요구하지 않는다. | 재료 가방의 구매 버튼, 나리의 설치물 퀘스트, 루미의 귀환, 날짜별 이야기 |
 
-[게임 UI 시각 예시](../../docs/design-examples/index.html#hierarchy) · [변경 기록](../log.md) · [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+[게임 UI 시각 예시](../../docs/design-examples/index.html#hierarchy) · [변경 기록](../log.md) · 테스트 게임(주소 비공개)
 
 <a id="ui-copy"></a>
 

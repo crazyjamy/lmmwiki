@@ -6,7 +6,18 @@
 
 # 배포 이력
 
-## 2026-12-12 · 현재 웹 채널 이력
+<a id="public-integrated-20261212"></a>
+
+## 2026-12-13 · 현행 웹 채널 및 공개 이력
+
+| 공개 시점 | 확인한 공개 변경 | 근거 |
+| --- | --- | --- |
+| 2026-12-13 | 최신 공개: 함께한 별의 추억·성장 완료 별 상세 UI, 이전 공통 카드·스토리 상호작용 개선 포함 | [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745) · [검증](log.md#farewell-memories-public-20261213) |
+| 2026-12-12 | 5-12 통합 공개: 은하계 공간·꾸미기, 손님·개인 별자리·추억 앨범, 모아 80개, 저장·보상 보호, 공통 UI 및 모션 | [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · [검증](log.md#public-integrated-20261212) |
+
+현재 공개 빌드는 **1.13.81-e624eea-public.8**이다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일의 나리 추천 변경은 [테스트 적용](log.md#empty-galaxy-nari-20261213)이며 공개 확정과 구분한다.
+
+## 2026-12-12 · 통합 전 채널별 이력 (과거)
 
 | 구분 | 확인된 변경 | 근거 |
 | --- | --- | --- |
@@ -17,8 +28,8 @@
 
 과거 사이트 번호·ZIP 및 11월 이력은 아래에 보존한다.
 
-- 기준 날짜: 2026-12-12 · 테스트 1e23873 / 공개 b74f0dc
-- 최종 수정일: 2026-12-12
+- 과거 이력 기준: 2026-12-12 · 통합 전 테스트 1e23873 / 공개 b74f0dc
+- 최종 수정일: 2026-12-13
 - 출처: [자료 목록 S5~S23](sources.md), [v1.9.4 릴리스 노트 발췌](../raw/v1.9.4/release-notes-excerpt.md)
 
 현재 테스트와 공개의 앱 기본 버전은 1.13.81이지만 실제 웹 커밋과 구현 범위는 다릅니다. [현행 배포 기준](save-release.md#current-preview).

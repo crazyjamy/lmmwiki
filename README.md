@@ -2,12 +2,12 @@
 
 별을 수집하고 돌보는 게임의 기획, 코드에서 확인한 기능, 변경 요청과 확인할 사항을 정리합니다.
 
-- 기준 날짜: 2026-12-12
-- 최종 수정일: 2026-12-12
+- 기준 날짜: 2026-12-13
+- 최종 수정일: 2026-12-13
 - 출처: [자료 목록](wiki/sources.md), [위키 구성 요청](raw/2026-11-18-wiki-request.md)
-- 현행 개발 기준: Vercel 테스트 브랜치 **1e23873 / perf510**(5-10 코드, 5-11 반복 QA). 공개 main **b74f0dc / 1.13.81-3ddbaa1-public.1**(경제 1~3.5단계). [저장과 배포](wiki/save-release.md#current-preview)
+- 현행 공개 기준: main **[f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) / 1.13.81-e624eea-public.8**. 비공개 테스트는 별도 채널로 유지합니다. [저장과 배포](wiki/save-release.md#current-preview)
 
-테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [현행 플레이 구조](wiki/overview.md#current-preview) · [5-11 QA 기록](https://github.com/crazyjamy/lmmwiki/blob/c43b141705054e1f761d69467c70dd862f2f5869/wiki/log.md#perf511)
+테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [현행 플레이 구조](wiki/overview.md#current-preview) · [5-12 공개 통합 검증](wiki/log.md#public-integrated-20261212)
 
 ## 여기서 시작하세요
 

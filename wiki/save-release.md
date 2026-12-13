@@ -8,17 +8,21 @@
 
 <a id="current-preview"></a>
 
-## 현행 기준 · 2026-12-12
+## 현행 기준 · 2026-12-13
 
 | 채널 | 확인한 기준 |
 | --- | --- |
-| 비공개 테스트 | `codex/vercel-preview` [0dee798](https://github.com/crazyjamy/dustgame/commit/0dee79833160bce89ce086dd15b96fd951a31553), Vercel success. CSS·UI 키 `map-reading-20261212`, 공통 모듈 키 `perf510`. |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [4b4c018](https://github.com/crazyjamy/dustgame/commit/4b4c018d0d008f897038681c067b5f8e4d7e13dd), 공개 빌드 `1.13.81-0dee798-public.3`, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48987605461). 공통 모듈 키 `public-511-1`, CSS·UI 키 `map-reading-20261212`. [공개 검증](log.md#map-reading-public-20261212) |
-| 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현행 테스트 기준으로 사용하지 않는다. |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907), 공개 빌드 `1.13.81-e624eea-public.8`, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745). [공개 검증](log.md#farewell-memories-public-20261213) |
+| 비공개 테스트 | 공개판과 분리한다. 나리 빈 은하계 추천 변경은 [별도 테스트 기록](log.md#empty-galaxy-nari-20261213)에 기록되어 있으며 현행 공개판에 반영된 것으로 간주하지 않는다. |
+| 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현재 배포 기준으로 사용하지 않는다. |
 
-테스트의 `web/VERSION.json`은 앱 1.13.81 / build 1.13.81-24499e50 / sourceCommit 24499e50을 그대로 담고 있으므로 해당 파일만으로 실제 최신 배포를 판정하지 않는다. 실제 커밋, 배포 체크와 로드된 모듈 및 스타일 키를 함께 확인한다.
+앱 기본 버전(1.13.81)만으로 웹 배포 상태를 판정하지 않는다. 실제 커밋, 배포 성공과 로드된 모듈/스타일 키를 확인한다. 12월 12일 5-12 통합 공개 릴리스 이후 성장 지도 가독성·공통 카드·스토리 인터랙션·배웅과 추억 UI가 별도 공개 반영되었다. 구체적인 검증 결과는 [배포 이력](release-history.md)과 [변경 기록](log.md)을 따른다.
 
-공개 main은 앞선 통합 웹 릴리스 [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4)을 기준으로 성장 지도 디자인 수정만 추가했다. 공개 후보 npm test 746/746 통과, 공개 브라우저의 성장 지도·별빛 임무·설정 복귀 및 기존 기록 유지 확인. 4·5단계의 이전 문서에 있는 테스트판 표기는 해당 작업 당시의 이력이며, 현행 코드와 공개 버전은 위 표를 우선한다. 이번 배포는 네이티브 앱·itch.io 및 비공개 테스트 브랜치를 변경하지 않았다.
+<a id="public-integrated-20261212"></a>
+
+## 2026-12-12 · 5-12 최종 통합 검증 및 공개 배포
+
+공개 [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · 빌드 `1.13.81-1e23873-public.1`. 기존 공개 설정을 유지한 99개 경로의 후보에서 자동 테스트 744개 및 기존 저장 200개 조합, 모바일·PC 합성 저장 플레이, 모듈 캐시 전환, 탐험·손님 보상 및 여러 탭 쓰기 충돌을 검증하고 프로젝트 담당자의 승인 후 공개 배포했다. 실제 공개 로딩의 새 모듈 키와 저장 표시를 확인했다. [상세 검증](log.md#public-integrated-20261212) · [근거](sources.md#public-integrated-20261212).
 
 <a id="perf511"></a>
 
