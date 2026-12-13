@@ -831,3 +831,6 @@ Lv.3 이상 보관/탐험 중이 아닌 별의 상세에서 탐험 재료 한 �
 ## 모아 영입 후 상점 표시 · 2026-12-13 확정
 
 작은 상점은 모아를 아직 영입하지 않은 플레이어에게만 영입 카드를 표시한다. 영입을 완료하는 즉시 상점 세 탭에서 카드와 골드 수령 버튼이 사라지고, 골드는 은하계의 모아를 눌러 한 번에 받는다. 기존에 영입한 저장에도 적용한다. [테스트 변경](https://github.com/crazyjamy/dustgame/commit/d86c536ab0cc3f82c6765142d7736ad7b5b1188d).
+
+
+2026-12-13 공개 적용 완료. 모아를 영입한 저장에서는 작은 상점 세 탭 모두 초대 카드와 수령 버튼을 숨긴다. [공개 변경](https://github.com/crazyjamy/dustgame/commit/9f6af66fc88b3fcc06f3ea1af24d03aea55df747) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/49100712269).
