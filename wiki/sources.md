@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="shelter-story-20261213"></a>
+
+## 2026-12-13 · 튜토리얼과 성장 이야기 원고 출처
+
+- 프로젝트 담당자의 기존 원고 보존 및 별도 문서 정리 요청, 제안 순서 진행 승인(2026-12-13).
+- 공개 코드 기준 [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad). [원본 rooms](../raw/2026-12-13-galaxy-story-originals/rooms.mjs), [room-memory](../raw/2026-12-13-galaxy-story-originals/room-memory.mjs), [field-book](../raw/2026-12-13-galaxy-story-originals/field-book.mjs), [star-observations](../raw/2026-12-13-galaxy-story-originals/star-observations.mjs).
+- [기존 성장 원고 및 신규 창작 구분](galaxy-stories.md) · [기존 튜토리얼 원고](shelter-tutorial.md). 기존 관측 노트가 연결한 천문학 출처는 원문대로 보존했으며 외부 출처의 현재 유효성은 재검증하지 않았다.
+- [로컬 후보 작업 및 검증 범위](log.md#shelter-story-20261213). 공개 코드와 로컬 후보를 혼동하지 않는다.
+
+
 <a id="growth-map-focus-20261213"></a>
 
 ## 2026-12-13 · 은하계 성장 지도 정보 우선순위 근거

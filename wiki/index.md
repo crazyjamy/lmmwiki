@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+- [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log.md#shelter-story-20261213)
+
+
 - [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
 
 - [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
