@@ -6,6 +6,17 @@
 
 # 변경 기록
 
+<a id="shared-card-feedback-public-20261213"></a>
+
+## 2026-12-13 · 공통 카드·그룹 행 인터랙션 공개 배포
+
+혜린님의 공개판 반영 요청에 따라 테스트 7a6d32b의 공통 카드 인터랙션만 공개 main에 반영했다. 공개 [4922dc6](https://github.com/crazyjamy/dustgame/commit/4922dc67a0bf067754d0a521559fdc2f7136c313) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49053970823) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-7a6d32b-public.6. 수정은 web/card-surfaces.css, web/card-feedback.mjs, tests/card-surfaces.test.mjs, tests/story-feedback.test.mjs, web/index.html, web/VERSION.json 6개 파일, 검증한 Blob SHA 일치. 기존 공통 캐시 키 public-511-1, 게임 로직·저장·보상과 공개 설정 유지. 별빛 공방 배너는 이번 공개 범위에 포함하지 않아 테스트판 유지.
+
+- 공개 후보 npm test 753/753(실패·건너뜀 0). 별빛 공방 테스트 1개 제외로 테스트판 754개와 차이.
+- 실제 공개 PC에서 재접속해 새 CSS와 card-feedback 모듈 로딩 및 모듈의 마우스 입력 상태 확인. 솔라 Lv.2 선택 → 별 상세보기에서 함께 쓴 이야기·성장/조합 보기·좋아하는 설치물에 실제 마우스 hover를 적용해 모두 #2B3138 확인. 독립 카드의 기본 #1F242A 및 그룹 행 투명 기본 면, 포인터 이탈 및 전환 후 기본 면 복귀 확인.
+- 성장·조합 진입 및 뒤로가기 → 함께 쓴 이야기 → 열린 성장 회차 hover #2B3138, 잠김 #161A1F 유지 → 스크롤 → 행성 고리 곁에서 hover #2B3138, 행/부모 너비 580px 및 scale 1 유지 → 읽은 후일담 → 돌아가기. 눌림 속성 0개 및 골드 275·반짝이 24·성장 1/5·자리 1 유지 확인.
+- 실제 PC에서 누르고 있는 도중의 .95 scale 및 pressed #313840, iPhone 실기기 터치/스크롤과 엽서·친구 보유 목록은 직접 측정하지 못했다. 버튼 클릭·복귀와 hover는 실화면 확인, 나머지 상태는 자동 회귀로 검증. [공통 컴포넌트](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213).
+
 <a id="shared-card-feedback-20261213"></a>
 
 ## 2026-12-13 · 이야기와 일반 카드의 포인터 인터랙션 통일 (테스트판)
