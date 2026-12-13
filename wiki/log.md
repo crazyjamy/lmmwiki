@@ -6,6 +6,18 @@
 
 # 변경 기록
 
+<a id="story-touch-public-20261213"></a>
+
+## 2026-12-13 · 모바일 이야기 행 눌림·스크롤 재수정 공개 배포
+
+혜린님의 공개 배포 요청에 따라 테스트 feb7d01의 이야기 입력 피드백 보완만 공개 main에 적용했다. 공개 [902b9f6](https://github.com/crazyjamy/dustgame/commit/902b9f639bac820c7c00f2266bde5bcf4aa87256) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49052575539) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-feb7d01-public.5. 변경은 web/card-surfaces.css, web/story-feedback.mjs, tests/card-surfaces.test.mjs, tests/story-feedback.test.mjs, index.html, VERSION.json 총 6개 파일에 한정했다. 공통 모듈 캐시 public-511-1 유지, CSS 캐시 갱신. 읽음·보상·성장·저장 정책 및 기타 버튼 모션 변경 없음.
+
+- 공개 후보 npm test 751/751(실패·건너뜀 0). 테스트판 수정 Blob 4개 일치 확인.
+- 실제 공개 PC 브라우저 1363×936에서 새 CSS 캐시와 story-feedback 모듈 로딩 확인. 솔라 빛방울 선택 → 별 상세보기 → 함께 쓴 이야기 → 스크롤 → 좋아하는 자리의 추억에서 행성 고리 곁에서 열기 → 뒤로가기 확인.
+- 그룹 행 너비 580px, hover 전·중·후 scale 1 유지. 마우스 hover의 공통 색 #2B3138, 포인터 이탈 시 투명면 복귀, 읽기 종료 후 눌림 속성 제거 확인. 잠긴 회차 색 유지.
+- 재접속 및 읽은 후일담 왕복 후 골드 275·반짝이 24와 성장 1/5·자리 1 기록 유지. 해당 저장의 엽서·친구 기록은 0편이므로 실제 항목 UI는 확인하지 못했다. 실제 iPhone 터치·스크롤은 미검증이며 터치 취소 및 잔류 방지는 자동화 회귀로 확인했다.
+- [공통 컴포넌트](design/components.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213).
+
 <a id="story-touch-20261213"></a>
 
 ## 2026-12-13 · iPhone 이야기 목록 행 눌림 크기/잔류 강조 재점검 (테스트판)
