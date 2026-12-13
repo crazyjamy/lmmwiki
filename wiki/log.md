@@ -6,6 +6,15 @@
 
 # 변경 기록
 
+<a id="shared-card-scale-20261213"></a>
+
+## 2026-12-13 · 이야기 목록과 공통 카드 누름 스케일 복원 (테스트판)
+
+혜린님의 공개 iPhone '함께 쓴 이야기' 친구 기록 캡처 및 스케일 누락 제보. 원인은 이전 공통 카드 규칙이 독립 카드만 95%로 축소하고, 묶음 행(친구·엽서·자리 등)은 scale 1로 고정했던 것. 일반 버튼 및 클릭 가능한 공통 카드/행의 동일한 95% pressed 스케일을 단일 `--motion-button-scale`로 연결했다. 단일 행 그룹은 외곽 면과 행이 함께 움직이고, 다중 행은 누른 행만 축소. Hover 100%, 기존 색상·시간·복귀, 입력 취소와 접근성 유지.
+
+- 테스트 [2804f90](https://github.com/crazyjamy/dustgame/commit/2804f9061015ae953dda75c6bde12e1add373d25) · Vercel success · npm test 754/754(실패·건너뜀 0). 공통 역할별 누름 상태, 단일 그룹의 중복 스케일 방지·다중 행, 감소 모션 게이트, 모션 토큰과 분할 CSS 일치·캐시 갱신 검사. 기존 포인터 및 저장 회귀 통과. 변경 7개 파일, Blob SHA 일치.
+- 실제 테스트 화면은 Vercel 로그인 제한과 로컬 브라우저 실행 파일 부재로 열지 못함. PC/iPhone 실화면 누름·복귀 검증 잔여. 공개판 main 4922dc6 유지(공방 배너도 테스트판 유지). 게임 기능·읽기·저장 정책 변경 없음. [공통 컴포넌트](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213).
+
 <a id="shared-card-feedback-public-20261213"></a>
 
 ## 2026-12-13 · 공통 카드·그룹 행 인터랙션 공개 배포
