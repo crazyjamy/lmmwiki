@@ -6,6 +6,16 @@
 
 # 컴포넌트와 패턴
 
+<a id="story-touch-20261213"></a>
+
+## 2026-12-13 · 모바일 이야기 행 눌림/스크롤 보완 (테스트판)
+
+공개 iPhone 캡처 2건에서 엽서 단일 행 및 친구 그룹 첫 행의 눌림 면이 안쪽으로 좁아짐과 강조 잔류가 관찰되었다. 공통 95% 버튼 축소 효과가 행에도 적용되는 문제를 수정하고, 터치의 native :active/:hover에 의존하지 않도록 한다. [기존 공개 규칙](#story-hover-20261212)의 후속 보완이며, 공개 배포 전까지 공개 상태는 기존 정책 기록을 참조한다.
+
+- 공통 chapter-list-row와 이야기 진입 star-link에는 scale 1을 유지한다. 묶음 행 너비·텍스트 시작선·구분선·외곽/첫/마지막 행 반경은 평상시와 누름 상태에서 동일하다. 카드/그룹 면과 잠김·미열람 상태 토큰은 그대로다.
+- 실제 마우스 hover는 hover:hover 및 pointer:fine 조건의 `--color-surface-hover`에 한정한다. 터치/펜 입력 후 잔류 hover는 제외하고, 실제 포인터 눌림은 같은 공통 색을 사용하며 취소·손 떼기·스크롤·8 CSS px 이상 이동·창 비활성화 시 즉시 해제한다. 이때 게임 클릭 및 스크롤 이벤트를 가로채지 않는다. 키보드 포커스 및 일반 버튼 모션은 유지한다.
+- `card-surfaces.css`의 공통 규칙과 `story-feedback.mjs`의 위임형 입력 상태를 재사용한다. [모션 가이드](motion.md#story-touch-20261213) · [검증](../log.md#story-touch-20261213). 테스트 [feb7d01](https://github.com/crazyjamy/dustgame/commit/feb7d01155ba20528c71951cdfad3ea1352fceb3), Vercel success, npm test 751/751. 공개 미반영.
+
 <a id="story-hover-20261212"></a>
 
 ## 2026-12-12 · 이야기 카드·목록 인터랙션 통일 (공개 반영)

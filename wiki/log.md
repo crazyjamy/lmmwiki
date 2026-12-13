@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="story-touch-20261213"></a>
+
+## 2026-12-13 · iPhone 이야기 목록 행 눌림 크기/잔류 강조 재점검 (테스트판)
+
+혜린님의 공개 iPhone 캡처 2건(도착한 엽서 1편 및 친구 기록 3편)에서 겹쳐 보이는 강조 면과 내부 텍스트 시작선 변화를 확인. 기존 `galaxy-theme-1.css` 공통 버튼 :active scale .95가 이야기 행에도 적용되고, native :active가 직접 터치 입력의 지속 여부를 확정하지 못하는 구조였다. 이전 공개 PC 호버 확인에서는 이 조건을 재현하지 못했다. 실제 모바일 OS 잔류의 정확한 이벤트 순서는 실기기 미검증이다.
+
+`card-surfaces.css`에서 이야기 카드/행 scale 1, 마우스 전용 hover 및 공통 색·모션 토큰을 적용하고, `story-feedback.mjs`에서 pointerdown/move/up/cancel·lost capture·touchend/cancel·scroll·click·창 비활성화 등의 입력 상태에 따라 눌림 속성을 제거한다. 일반 버튼 모션, 행·그룹 반경/면, 잠김·미열람·선택 상태, 게임 클릭/스크롤/저장/보상 및 공개 설정 유지. CSS 캐시 갱신과 독립 모듈 진입 추가.
+
+테스트 [feb7d01](https://github.com/crazyjamy/dustgame/commit/feb7d01155ba20528c71951cdfad3ea1352fceb3) · Vercel success · npm test 751/751(실패·건너뜀 0). 입력 수명주기 모의 DOM 회귀 5개 추가: 엽서/친구 행, 탭 종료 및 복귀, 스크롤 전환, 취소·창 비활성, 터치→마우스, 비활성/잠김/선택. 공통 CSS/JS 선택자, scale 1 및 캐시 검사 통과. 변경 경로 5개 및 업로드 Blob SHA 일치. 비공개 인증 화면과 로컬 Chromium 바이너리 부재로 실제 수정 화면/실기기 검증 미완료. 공개 main 5f44247 유지, 별도 승인 후 공개 반영.
+
 <a id="story-hover-public-20261213"></a>
 
 ## 2026-12-13 · 이야기 hover 및 press 공통화 공개 배포
