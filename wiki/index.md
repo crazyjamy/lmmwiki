@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+- [신규 성장 이야기 21편 보완 및 기존 보상 정정](galaxy-stories.md#revised-stories-20261213) · [전수 대조표](galaxy-story-review-20261213.md)
+
 - [Lv.1~100 해금·이야기 전수 검토](galaxy-story-review-20261213.md) · [테스트 실화면 검증](log.md#shelter-qa-20261213) (테스트 반영, 공개 게임 유지)
 
 - [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log.md#shelter-story-20261213)

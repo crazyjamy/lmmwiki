@@ -6,6 +6,13 @@
 
 # 자료 목록과 출처
 
+<a id="galaxy-story-copy-20261213"></a>
+
+## 2026-12-13 · 성장 이야기 보완 근거
+
+- 프로젝트 담당자의 전수 검토 후 보완 요청, [공개 기준](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad), [테스트 efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff290ccd463f3a29c38c411e1696bc8e6d44). [rooms 보상 문구](https://github.com/crazyjamy/dustgame/blob/efc9ff290ccd463f3a29c38c411e1696bc8e6d44/web/rooms.mjs), [성장 지도](https://github.com/crazyjamy/dustgame/blob/efc9ff290ccd463f3a29c38c411e1696bc8e6d44/web/galaxy-looks.mjs), [회귀 테스트](https://github.com/crazyjamy/dustgame/blob/efc9ff290ccd463f3a29c38c411e1696bc8e6d44/tests/galaxy-story-copy.test.mjs).
+- [NASA 심우주 통신망 현행 공식 링크](https://www.nasa.gov/communicating-with-missions/dsn/) (기존 원본 주소 및 관측 노트 본문 보존). [신규 원고 21편 보완본](galaxy-stories.md#revised-stories-20261213) · [보완 및 검증 기록](log.md#galaxy-story-copy-20261213).
+
 <a id="shelter-qa-20261213"></a>
 
 ## 2026-12-13 · 튜토리얼 테스트와 100레벨 검토의 근거

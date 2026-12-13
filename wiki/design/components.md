@@ -10,6 +10,8 @@
 
 ## 2026-12-13 · 스토리형 튜토리얼 카드 (테스트 반영)
 
+- 후속: 신규 시각 컴포넌트 없이 기존 mission/room/chapter 카드 재사용. 성장 지도와 오늘 행에서 실제 자동 해금과 이야기 보상 분리, 읽기 화면에는 이야기 보상 설명 역할과 기존 보상 버튼 사용. 초기 무료 관측 목표와 튜토리얼 CTA 중복 생략. [테스트 efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff290ccd463f3a29c38c411e1696bc8e6d44) · [검증](../log.md#galaxy-story-copy-20261213).
+
 기존 mission-section, card 표면·title/meta/action, storyStep, 공통 팝업과 별모빌 보유 설치물 카드의 footer action을 재사용. 카드 안에 카드 추가 금지. 오늘 탭 외부 여백만 공통 패널 토큰으로 조정하며 새 색상·글꼴·보상 버튼 스타일을 만들지 않는다. 동일 목표 CTA를 반복하지 않되, 미완료 조건과 읽기 진입은 유지한다. 완료 카드가 제거된 후에는 오늘 목표 그룹으로 포커스를 복원한다. 보관함의 기존 별모빌 설치/보관과 엽서 힌트 기능은 유지한다. 실제 PC 진행/완료 뒤 포커스와 배치/보관 중 다시 읽기 확인. 모바일·영문 실화면 잔여. [후속 QA](../log.md#shelter-qa-20261213). 공개 게임 미반영. [화면 기준](screens.md#shelter-story-20261213) · [검증](../log.md#shelter-story-20261213).
 
 
