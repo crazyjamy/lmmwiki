@@ -6,11 +6,25 @@
 
 # 자료 목록과 출처
 
+<a id="empty-galaxy-nari-20261213"></a>
+
+## 2026-12-13 · 빈 은하계 나리 추천 비교 근거
+
+프로젝트 담당자의 요청(2026-12-13): 공개 코드의 추천과 [기존 확정 정책](nari-missions.md#farewell-missions)을 일치시키고 승인 전에는 원격 반영·배포하지 않는다. 비교 기준 공개 main [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907), 정책 문서 기준 위키 커밋 64a7cda.
+
+- [추천 로직](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/progression.mjs): 기존 첫 분기에서 배웅 기록과 보유 0마리만 확인해 재초대를 추천한다.
+- [생명주기](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/star-lifecycle.mjs): 완료 종 및 미완성 종, 같은 UID 재초대.
+- [탄생 및 저장 엔진](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/dust-engine.mjs): 완료 종을 제외한 무료 관측, 50종 완료 시 탄생 제한, 예약/수령.
+- [화면 연결](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/dust.mjs): 나리 오늘의 목표 CTA, 홈 빈 은하계, 관측 팝업과 도감 재초대.
+- [테스트 반영 커밋 71c905e](https://github.com/crazyjamy/dustgame/commit/71c905e2bfa6ee1ae76a6965e174483689f96e8c)의 회귀 테스트 `tests/nari-empty-galaxy.test.mjs`. Vercel 상태 success. 새 테스트는 실제 엔진과 화면 함수/마크업을 호출하며 브라우저 실화면 검증과 구분한다.
+
+[테스트 적용 정책](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213).
+
 <a id="perf511"></a>
 
 ## 2026-12-12 · 5-11 반복 플레이 검증 근거
 
-[게임 테스트 1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/DvEPoqKaAC2QWT16dnots8QqBpxF) · [공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0). 프로젝트 담당자의 다음 단계 요청에 따른 고양이 개발자 제니의 로컬 Chromium/Playwright 반복 검증 및 Vercel DEV 플레이 기록.
+[게임 테스트 1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · Vercel 배포 (비공개 링크 제거) · [공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0). 프로젝트 담당자의 다음 단계 요청에 따른 고양이 개발자 제니의 로컬 Chromium/Playwright 반복 검증 및 Vercel DEV 플레이 기록.
 
 재실행 스크립트: [play-session-511.py](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/play-session-511.py). Python Playwright와 Chromium, Node.js를 준비하고 게임 저장소의 테스트 커밋을 체크아웃한 뒤 실행한다. 별도 브라우저 컨텍스트에서 localhost만 연결하며 Lv.30 합성 저장(별 6개, 발견 40/50, 골드 3,210, 반짝이 300)을 생성한다. 일반 저장은 새 컨텍스트에만 존재한다. 아래는 스크립트의 재실행 예시이며 상황에 따라 브라우저 실행 파일을 지정한다.
 
@@ -25,25 +39,25 @@ python scripts/play-session-511.py --game ../dustgame --input dom --rounds 20 --
 
 ## 2026-12-12 · 5-10 도감 필터와 팝업 비교
 
-[기존 0b90855](https://github.com/crazyjamy/dustgame/commit/0b908551394cfec80a5898c453bb09fa0a240694) · [수정 1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/DvEPoqKaAC2QWT16dnots8QqBpxF). 회귀 검사 tests/catalog-motion.test.mjs.
+[기존 0b90855](https://github.com/crazyjamy/dustgame/commit/0b908551394cfec80a5898c453bb09fa0a240694) · [수정 1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · Vercel 배포 (비공개 링크 제거). 회귀 검사 tests/catalog-motion.test.mjs.
 
 <a id="perf59"></a>
 
 ## 2026-12-12 · 5-9 스크롤 비교 기준
 
-[이전 5231597](https://github.com/crazyjamy/dustgame/commit/5231597f6c56742e52c858da1f8a66f7aa43dfd4) · [변경 0b90855](https://github.com/crazyjamy/dustgame/commit/0b908551394cfec80a5898c453bb09fa0a240694) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/AE7gUsk9UhGEmwxFiqQPTYLd8FE8). 회귀 검사는 tests/scroll-performance.test.mjs에 추가했다.
+[이전 5231597](https://github.com/crazyjamy/dustgame/commit/5231597f6c56742e52c858da1f8a66f7aa43dfd4) · [변경 0b90855](https://github.com/crazyjamy/dustgame/commit/0b908551394cfec80a5898c453bb09fa0a240694) · Vercel 배포 (비공개 링크 제거). 회귀 검사는 tests/scroll-performance.test.mjs에 추가했다.
 
 <a id="perf58"></a>
 
 ## 2026-12-12 · 5-8 성능 비교 자료
 
-[이전 테스트판 36f6b42](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · [변경 5231597](https://github.com/crazyjamy/dustgame/commit/5231597f6c56742e52c858da1f8a66f7aa43dfd4) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/GcpFS9M7mxHyLtDAfAWLMnHkxy3m). 기존 저장 생성 기준은 아래 5-7의 공개판 b74f0dc다.
+[이전 테스트판 36f6b42](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · [변경 5231597](https://github.com/crazyjamy/dustgame/commit/5231597f6c56742e52c858da1f8a66f7aa43dfd4) · Vercel 배포 (비공개 링크 제거). 기존 저장 생성 기준은 아래 5-7의 공개판 b74f0dc다.
 
 <a id="perf57"></a>
 
 ## 2026-12-12 · 5-7 비교 기준
 
-[공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [테스트 36f6b42](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · [기존 Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/AjWZ84dp73XoBkHDiibjkKLXxV7J) · [측정 기록](log.md#perf57)
+[공개 b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [테스트 36f6b42](https://github.com/crazyjamy/dustgame/commit/36f6b421a90adc82c25f53fbce385d1aa692c8d0) · 기존 Vercel 성공 (비공개 링크 제거) · [측정 기록](log.md#perf57)
 
 실험은 공개 작업본에 테스트 web·tests·scripts를 덧씌운 뒤 공개용 테스트 파일을 복원하고 검토용 HTML을 제외했다. 로컬 빌드 식별자를 지정하고 index.html의 모듈 진입점 및 웹 모듈 의존 경로와 dev-scenes의 해당 참조에 동일한 실험용 버전 rc58을 사용했다. 네이티브 전용 동적 모듈은 제외했다. 실험용 버전은 배포 이력이 아니다.
 
@@ -119,13 +133,13 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 2026-12-10 · [직접 탐사 정책과 루미 기록 공개 동기화](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/48519336134) · [실제 공개 검증 기록](log.md#public-lumi-survey-sync).
 
-2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · [Vercel 배포](https://vercel.com/star-1fcf/dustgame-web/uvqGh2mR7aaNuSSezvyYpkStyq92) · [기록 탭 변경](design/screens.md#lumi-records-refresh).
+2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · Vercel 배포 (비공개 링크 제거) · [기록 탭 변경](design/screens.md#lumi-records-refresh).
 
 2026-12-10 · [기록 탭 표시 순서와 조건](design/screens.md#lumi-records-order)은 [공개 게임 구현](https://github.com/crazyjamy/dustgame/blob/cf3dff3/web/dust.mjs#L3275-L3278)을 따른다.
 
 2026-12-10 · [공개 게임 배포](https://github.com/crazyjamy/dustgame/actions/runs/48514753374) · [프로젝트 담당자 요청 발췌](../raw/2026-12-10-collection-expedition/user-request-excerpts.md)와 [미리보기 소스](https://github.com/crazyjamy/dustgame/tree/4fc75bd/web)를 기준으로 수집 카드와 탐험 기록을 정리했다.
 
-2026-12-08 · 프로젝트 담당자의 Vercel 테스트 절차 정식화 요청과 [별빛 창가 테스트 커밋](https://github.com/crazyjamy/dustgame/commit/ac26483cdd611e3365f6ff8c5196cd4a51eae4f6), [Vercel 배포 결과](https://vercel.com/star-1fcf/dustgame-web/EkCiQa4mGtXvpLwCcto8vpGw8Y5E)를 근거로 [개발·검증 절차](save-release.md#development-workflow)를 확정했다. 자동 검사, 배포 성공과 실제 UI 확인은 별개로 기록한다.
+2026-12-08 · 프로젝트 담당자의 Vercel 테스트 절차 정식화 요청과 [별빛 창가 테스트 커밋](https://github.com/crazyjamy/dustgame/commit/ac26483cdd611e3365f6ff8c5196cd4a51eae4f6), Vercel 배포 결과 (비공개 링크 제거)를 근거로 [개발·검증 절차](save-release.md#development-workflow)를 확정했다. 자동 검사, 배포 성공과 실제 UI 확인은 별개로 기록한다.
 
 2026-12-08 · [공개 게임 모바일에서 후일담 네 편 역순 읽기](log.md#public-growth-afterword-fourth-return)로 네 번째 행의 포커스와 목록 펼침·스크롤 복원을 확인했다.
 
@@ -170,7 +184,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-07 · 은하계 자리와 남은 별의 테스트 기준
 
-프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture.md#early-expansions) · [테스트 장면](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&scene=companions&star=crumb) · [검증 기록](log.md#galaxy-companion-test)
+프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture.md#early-expansions) · 테스트 장면 (비공개 링크 제거) · [검증 기록](log.md#galaxy-companion-test)
 
 <a id="individual-farewell-source"></a>
 
@@ -201,7 +215,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 - 2026-12-06 프로젝트 담당자가 오늘 논의한 성장 정책 전체와 엽서의 5% 빛 반응, 글자 고정을 공개 게임에 반영하도록 확정했다. [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087) · [성장 완료와 저장 처리](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/star-lifecycle.mjs) · [50종 회귀 검증](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/tests/final-observation.test.mjs)
 - 기획 근거는 [전체 50종 공통 정책과 종류별 관측 소재](../raw/2026-12-06-final-observation/policy-ko.md)에 보관했다.
 - [한국어 원고](../raw/2026-12-06-final-observation/postcards-ko.md)와 [영어 원고](../raw/2026-12-06-final-observation/postcards-en.md)에 마지막 이야기, 이전 별의 앞면, 새 별의 뒷면, 루미의 천문 노트와 각 출처를 수록했다.
-- 게임의 50종 식별자와 양 언어 원고를 대조했다. 테스트판 400 소스에서 솔라의 한국어 엽서 앞뒷면과 관측 노트, 유로파의 영어 엽서 앞뒷면과 출처 링크를 브라우저에서 확인했다. 기존 자동 테스트 202개가 통과했다. [위키 정책](dust-growth.md#final-observation) · [테스트판 엽서](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/?dev=1&postcards=final&lang=ko)
+- 게임의 50종 식별자와 양 언어 원고를 대조했다. 테스트판 400 소스에서 솔라의 한국어 엽서 앞뒷면과 관측 노트, 유로파의 영어 엽서 앞뒷면과 출처 링크를 브라우저에서 확인했다. 기존 자동 테스트 202개가 통과했다. [위키 정책](dust-growth.md#final-observation) · 테스트판 엽서 (비공개 링크 제거)
 
 <a id="settings-navigation-public"></a>
 
@@ -253,7 +267,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 테스트판 372, 소스 `2fb15f5`. 일반 모드의 유로파 팝업을 닫았다 다시 열어 같은 단서의 재생을 확인했다. DEV 장면에서는 미세중력 온실의 ‘다음 레벨’에서 빛이 이동하는 동안 ‘장식 재료’는 정지했고, 순서가 넘어간 뒤 마지막에는 두 문장 모두 멈췄다. 기존 자동 테스트 198개 통과.
 
-프로젝트 담당자의 동시 재생·속도·색감 수정 요청. 테스트판 371, 소스 `7121a67`. 같은 소스의 브라우저 DEV ‘가구 장식 제작’ 장면에서 솔라와 미세중력 온실을 눌러 안내의 활성 문장, 재생 간격과 정지를 확인했다. [테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) · [디자인 기준](design/motion.md#popup-cue-shimmer)
+프로젝트 담당자의 동시 재생·속도·색감 수정 요청. 테스트판 371, 소스 `7121a67`. 같은 소스의 브라우저 DEV ‘가구 장식 제작’ 장면에서 솔라와 미세중력 온실을 눌러 안내의 활성 문장, 재생 간격과 정지를 확인했다. 테스트 게임 (비공개 링크 제거) · [디자인 기준](design/motion.md#popup-cue-shimmer)
 
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 
@@ -435,7 +449,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 
 ## 2026-11-28 · 보상 색상과 이야기 목록
 
-프로젝트 담당자가 테스트 화면에 남긴 코멘트 다섯 건과 기존 단서 카드·함께 쓴 이야기·나리의 탐험 보상 화면을 근거로 정리했다. [색상과 화면 기준](design/color.md#action-and-reward-colors) · [테스트 사이트](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/)
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 다섯 건과 기존 단서 카드·함께 쓴 이야기·나리의 탐험 보상 화면을 근거로 정리했다. [색상과 화면 기준](design/color.md#action-and-reward-colors) · 테스트 사이트 (비공개 링크 제거)
 
 ## 2026-11-27 · 공개 은하계 반복 배경
 
@@ -538,15 +552,15 @@ S27 · 2026-11-25 게임 빌드 1.13.81-1974fe9c. 빌드 식별자와 아이콘 
 
 ## 2026-11-26 · 루미·나리·모아
 
-[테스트 게임](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `cfa66303`의 `dist/dust.mjs`, `dist/field-book.mjs`, `dist/economy.mjs`를 확인했습니다. 세 요정의 화면 명칭, 행성 고리 부탁, 관측 이야기, 모아 구매와 일괄 수령 조건의 근거입니다. [정체성 정리](overview.md#루미나리모아의-정체성)
+테스트 게임 (비공개 링크 제거) 소스 `cfa66303`의 `dist/dust.mjs`, `dist/field-book.mjs`, `dist/economy.mjs`를 확인했습니다. 세 요정의 화면 명칭, 행성 고리 부탁, 관측 이야기, 모아 구매와 일괄 수령 조건의 근거입니다. [정체성 정리](overview.md#루미나리모아의-정체성)
 
 ## 디자인 가이드 출처
 
-- 2026-11-27 · 프로젝트 담당자의 행성 고리 및 가구 이야기 회차 주석. 별빛 창가의 밝기·선 두께, 숫자 왼쪽·제목 오른쪽 정렬의 근거. [테스트판 229](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `3e539c16`.
+- 2026-11-27 · 프로젝트 담당자의 행성 고리 및 가구 이야기 회차 주석. 별빛 창가의 밝기·선 두께, 숫자 왼쪽·제목 오른쪽 정렬의 근거. 테스트판 229 (비공개 링크 제거) 소스 `3e539c16`.
 
-- 2026-11-27 · 프로젝트 담당자가 작은 상점의 항법 비콘과 꾸미기 재료에 같은 원화 기준을 요청했다. [테스트판 228](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `d53c8ed3`. [상점 원화 기준](design/art-icons.md#작은-상점의-가구와-재료)
+- 2026-11-27 · 프로젝트 담당자가 작은 상점의 항법 비콘과 꾸미기 재료에 같은 원화 기준을 요청했다. 테스트판 228 (비공개 링크 제거) 소스 `d53c8ed3`. [상점 원화 기준](design/art-icons.md#작은-상점의-가구와-재료)
 
-- 2026-11-27 · 프로젝트 담당자의 화면 주석 2건. 언어 선택의 시각적 무게와 가구 전체의 채도·윤곽 기준을 조정했다. [테스트판 227](https://little-dragon-nest-hyerin.coursemos-3149.chatgpt.site/) 소스 `734c5e98`. [가구 원화와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227)
+- 2026-11-27 · 프로젝트 담당자의 화면 주석 2건. 언어 선택의 시각적 무게와 가구 전체의 채도·윤곽 기준을 조정했다. 테스트판 227 (비공개 링크 제거) 소스 `734c5e98`. [가구 원화와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227)
 
 - 2026-11-26 프로젝트 담당자가 첫 번째 캡처인 별 선택 카드의 디자인을 기준으로 지정했습니다. 테스트 사이트 소스 `ade256fb`. [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/b97408eff078c0323c56d015deee8badf2c74b2f).
 
