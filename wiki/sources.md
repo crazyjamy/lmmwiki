@@ -18,7 +18,10 @@
 - [화면 연결](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/dust.mjs): 나리 오늘의 목표 CTA, 홈 빈 은하계, 관측 팝업과 도감 재초대.
 - [테스트 반영 커밋 71c905e](https://github.com/crazyjamy/dustgame/commit/71c905e2bfa6ee1ae76a6965e174483689f96e8c)의 회귀 테스트 `tests/nari-empty-galaxy.test.mjs`. Vercel 상태 success. 새 테스트는 실제 엔진과 화면 함수/마크업을 호출하며 브라우저 실화면 검증과 구분한다.
 
-[테스트 적용 정책](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213).
+- [최종 테스트 검증 도구 d8a1f4c](https://github.com/crazyjamy/dustgame/commit/d8a1f4ca3ac73c54244b36d9b0042715a4279922)는 합성 테스트 기록과 반응형 뷰포트로 실제 게임 진입 경로를 확인한다. 공개 브랜치에는 포함하지 않는다.
+- [공개 구현 d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd) · [Pages 실행 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871). 실제 공개 진입 모듈의 캐시 키와 일반 나리 진입을 확인했다.
+
+[공개 적용 정책](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213).
 
 <a id="public-integrated-20261212"></a>
 

@@ -19,13 +19,15 @@
 <h2 id="2026-12-13--빈-은하계-나리-추천-비교-근거"><span class="heading-date">2026-12-13</span>빈 은하계 나리 추천 비교 근거</h2>
 <p>프로젝트 담당자의 요청(2026-12-13): 공개 코드의 추천과 <a href="nari-missions.html#farewell-missions">기존 확정 정책</a>을 일치시키고 승인 전에는 원격 반영·배포하지 않는다. 비교 기준 공개 main <a href="https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907">f2a0953</a>, 정책 문서 기준 위키 커밋 64a7cda.</p>
 <ul>
-<li><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/progression.mjs">추천 로직</a>: 기존 첫 분기에서 배웅 기록과 보유 0마리만 확인해 재초대를 추천한다.</li>
-<li><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/star-lifecycle.mjs">생명주기</a>: 완료 종 및 미완성 종, 같은 UID 재초대.</li>
-<li><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/dust-engine.mjs">탄생 및 저장 엔진</a>: 완료 종을 제외한 무료 관측, 50종 완료 시 탄생 제한, 예약/수령.</li>
-<li><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/dust.mjs">화면 연결</a>: 나리 오늘의 목표 CTA, 홈 빈 은하계, 관측 팝업과 도감 재초대.</li>
-<li><a href="https://github.com/crazyjamy/dustgame/commit/71c905e2bfa6ee1ae76a6965e174483689f96e8c">테스트 반영 커밋 71c905e</a>의 회귀 테스트 <code>tests/nari-empty-galaxy.test.mjs</code>. Vercel 상태 success. 새 테스트는 실제 엔진과 화면 함수/마크업을 호출하며 브라우저 실화면 검증과 구분한다.</li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/progression.mjs">추천 로직</a>: 기존 첫 분기에서 배웅 기록과 보유 0마리만 확인해 재초대를 추천한다.</p></li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/star-lifecycle.mjs">생명주기</a>: 완료 종 및 미완성 종, 같은 UID 재초대.</p></li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/dust-engine.mjs">탄생 및 저장 엔진</a>: 완료 종을 제외한 무료 관측, 50종 완료 시 탄생 제한, 예약/수령.</p></li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/dust.mjs">화면 연결</a>: 나리 오늘의 목표 CTA, 홈 빈 은하계, 관측 팝업과 도감 재초대.</p></li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/commit/71c905e2bfa6ee1ae76a6965e174483689f96e8c">테스트 반영 커밋 71c905e</a>의 회귀 테스트 <code>tests/nari-empty-galaxy.test.mjs</code>. Vercel 상태 success. 새 테스트는 실제 엔진과 화면 함수/마크업을 호출하며 브라우저 실화면 검증과 구분한다.</p></li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/commit/d8a1f4ca3ac73c54244b36d9b0042715a4279922">최종 테스트 검증 도구 d8a1f4c</a>는 합성 테스트 기록과 반응형 뷰포트로 실제 게임 진입 경로를 확인한다. 공개 브랜치에는 포함하지 않는다.</p></li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd">공개 구현 d0c2b71</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/49075098871">Pages 실행 성공</a>. 실제 공개 진입 모듈의 캐시 키와 일반 나리 진입을 확인했다.</p></li>
 </ul>
-<p><a href="nari-missions.html#empty-galaxy-nari-20261213">테스트 적용 정책</a> · <a href="log.html#empty-galaxy-nari-20261213">검증 기록</a>.</p>
+<p><a href="nari-missions.html#empty-galaxy-nari-20261213">공개 적용 정책</a> · <a href="log.html#empty-galaxy-nari-20261213">검증 기록</a>.</p>
 <p><a id="public-integrated-20261212"></a></p>
 <h2 id="2026-12-12--5-12-공개-통합-배포-근거"><span class="heading-date">2026-12-12</span>5-12 공개 통합 배포 근거</h2>
 <p>프로젝트 담당자의 공개 승인 및 고양이 개발자 제니의 통합 검증. <a href="https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4">2c63413</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48970925406">Pages 배포 성공</a> · <a href="https://github.com/crazyjamy/dustgame/blob/2c63413be229ecfb7e0f264bf6eb9913c749cec4/web/VERSION.json">공개 VERSION.json</a>. 기존 공개 b74f0dc 및 통합 결과의 전체 npm test, 격리 합성 저장 검증과 실제 공개 로딩 기록에 따른다. <a href="log.html#public-integrated-20261212">검증 결과</a>.</p>

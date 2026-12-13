@@ -12,8 +12,8 @@
 
 | 채널 | 확인한 기준 |
 | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907), 공개 빌드 `1.13.81-e624eea-public.8`, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745). [공개 검증](log.md#farewell-memories-public-20261213) |
-| 비공개 테스트 | 공개판과 분리한다. 나리 빈 은하계 추천 변경은 [별도 테스트 기록](log.md#empty-galaxy-nari-20261213)에 기록되어 있으며 현행 공개판에 반영된 것으로 간주하지 않는다. |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd), 공개 빌드 표기 `1.13.81-e624eea-public.8`, 모듈 키 `public-511-1-nari-empty-20261213`, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871). [공개 검증](log.md#empty-galaxy-nari-20261213) |
+| 비공개 테스트 | 공개판과 분리한다. 나리 빈 은하계 추천은 [잔여 검증 후 공개](log.md#empty-galaxy-nari-20261213)했으며 별도의 DEV 은하계 비교와 테스트 검증 도구는 공개판에 포함하지 않는다. |
 | 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현재 배포 기준으로 사용하지 않는다. |
 
 앱 기본 버전(1.13.81)만으로 웹 배포 상태를 판정하지 않는다. 실제 커밋, 배포 성공과 로드된 모듈/스타일 키를 확인한다. 12월 12일 5-12 통합 공개 릴리스 이후 성장 지도 가독성·공통 카드·스토리 인터랙션·배웅과 추억 UI가 별도 공개 반영되었다. 구체적인 검증 결과는 [배포 이력](release-history.md)과 [변경 기록](log.md)을 따른다.
