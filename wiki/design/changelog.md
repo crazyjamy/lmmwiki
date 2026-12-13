@@ -6,6 +6,10 @@
 
 # 디자인 변경 기록
 
+## 2026-12-14 · 모은 별의 별자리 탭 간격 공개 배포
+
+공개 게임의 모은 별 → 별자리에서 수집 중 1개, 관측 기록 0/88 상태로 확인했다. 앞 구역과 제목 24px, 제목과 집계 4px, 집계와 빈 상태 안내 8px을 실측했다. 첫 접속에서는 캐시된 이전 화면이 열렸고 최신 버전 주소로 재접속해 확인했다. iPhone 실기기의 3/88 상태는 미검증. `npm test` 767개 통과, 실패·건너뜀 0. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/cd74745ca6774b945c8b6d0436e121ac429b73d7) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49181388895).
+
 ## 2026-12-14 · 모은 별의 별자리 탭 간격 (테스트판)
 
 수집 구역과 관측 기록 사이에 24px, 관측 기록 제목과 집계 사이에 4px, 집계와 다음 내용 사이에 8px을 적용했다. 수집 중과 수집 완료가 함께 보일 때 두 구역 사이에는 24px을 한 번만 적용한다. [기존 간격 기준](type-spacing.md#contrast-spacing) · [게임 수정 7209434](https://github.com/crazyjamy/dustgame/commit/7209434e0436832c03845a5d8da1f4efa9b06ed4)
