@@ -6,6 +6,15 @@
 
 # 변경 기록
 
+<a id="studio-cover-20261213"></a>
+
+## 2026-12-13 · 별빛 공방 입구 테마 가림 개선 (테스트판)
+
+혜린님의 공개 iPhone 상점 캡처 및 다른 테마 적용 시 가림 제보. `gl-cover::after`의 큰 studio-orbit.svg가 장착 테마의 우측(최대 31%, 124px)에 겹치는 구조를 확인했다. 큰 행성 대신 공통 planet 아이콘을 제목 시작에 두고 텍스트/테마 영역/next 아이콘을 그리드로 분리했다. 왼쪽 어두운 그라데이션에 기존 유리 표면 토큰 사용, 실제 장착된 skyArt 합성, 라일락 기본 표지, 공통 84px 최소 높이 및 기존 게임 정책 유지.
+
+- 테스트 [62dcbe9](https://github.com/crazyjamy/dustgame/commit/62dcbe9079019c40fe0a742dcfb92d8afbd34d25) · Vercel success · npm test 752/752(실패·건너뜀 0). 한국어·영어 기본 및 11종 장착의 배너 생성, 장착 레이어/아이콘/읽기 전용 렌더링, 배너 CSS 오버레이 제거·캐시 키 검증 추가. 4개 변경 파일은 web/dust.mjs, web/galaxy-looks.css, web/index.html, tests/galaxy-looks.test.mjs. 검증한 Blob SHA 일치.
+- 실제 테스트 사이트는 비공개 로그인 제한, 로컬 브라우저 실행 파일 부재로 모바일/PC 육안 배치와 여러 테마 합성 화면을 직접 확인하지 못했다. 공개 main은 902b9f6 유지. 해금·구매·저장 데이터 변경 없음. [공통 컴포넌트](design/components.md#studio-cover-20261213) · [화면](design/screens.md#studio-cover-20261213).
+
 <a id="story-touch-public-20261213"></a>
 
 ## 2026-12-13 · 모바일 이야기 행 눌림·스크롤 재수정 공개 배포
