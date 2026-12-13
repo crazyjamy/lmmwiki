@@ -6,7 +6,9 @@
 
 # 변경 기록
 
-## 2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (테스트판)
+## 2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)
+
+[공개 변경](https://github.com/crazyjamy/dustgame/commit/4f1b0dc6175e81f61d11b70530ee011d1191aa5d) · [GitHub Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49102155933). 공개 후보 npm test 767개 통과. 360·440·1280px에서 설치물 행, 하단 행동, 나리 보조 버튼의 배경 크기 고정과 레이블 95%를 확인했다.
 
 담당자의 별 상세 화면 제보에 따라 보조 버튼의 고정 면과 레이블 호버를 정리했다. 360·440·1280px 브라우저에서 좋아하는 설치물·카드 하단·나리 보조 버튼 크기 고정, 레이블 95%, 호버 해제 및 동작 줄이기 확인. 전체 npm test 788개 통과. [테스트 변경](https://github.com/crazyjamy/dustgame/commit/90908fa0055efcb1ed8791a76225a3797180e3fe).
 
