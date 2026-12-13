@@ -8,17 +8,17 @@
 
 <a id="shared-card-scale-20261213"></a>
 
-## 2026-12-13 · 공통 누름 스케일 토큰과 이야기 목록 (테스트판)
+## 2026-12-13 · 공통 누름 스케일 토큰과 이야기 목록 (공개 반영)
 
 `--motion-button-scale: .95`를 정의해 일반 버튼과 공통 클릭 카드/행이 같은 값을 재사용한다. 기본 및 Hover는 100%, 누름 95%, 해제 시 100%로 복귀. 기존 `--motion-button-press`(80ms), `--motion-button-release`(160ms), `--motion-button-state` 및 색 토큰 그대로 사용한다. 단일 행 그룹은 그룹 면과 외곽 테두리만 스케일하며 내부 행은 중복 축소하지 않는다. 다중 행 그룹은 해당 행만 축소한다.
 
-이전 공통 색상/실제 포인터 입력 규칙은 유지하며 스크롤·8 CSS px 팬·취소/해제 시 누름 해제, 동작 줄이기/효과 끄기 시 스케일 없음. PC와 모바일에 동일하게 적용한다. [컴포넌트](components.md#shared-card-scale-20261213) · [검증](../log.md#shared-card-scale-20261213).
+이전 공통 색상/실제 포인터 입력 규칙은 유지하며 스크롤·8 CSS px 팬·취소/해제 시 누름 해제, 동작 줄이기/효과 끄기 시 스케일 없음. PC와 모바일에 동일하게 적용한다. [컴포넌트](components.md#shared-card-scale-20261213) · [공개 검증](../log.md#shared-card-scale-public-20261213) · [테스트 검증](../log.md#shared-card-scale-20261213).
 
 <a id="shared-card-feedback-20261213"></a>
 
 ## 2026-12-13 · 공통 카드 상태 모션 (공개 반영)
 
-현재 공개판 기준이다. 테스트판은 [공통 누름 스케일 토큰과 이야기 목록](#shared-card-scale-20261213)을 우선한다.
+아래는 이전 공개 배포의 기록이다. 현재 공개판과 테스트판은 [공통 누름 스케일 토큰과 이야기 목록](#shared-card-scale-20261213)을 우선한다.
 
 PC와 터치 입력은 같은 Hover/Pressed 상태 색 토큰, 기존 `--motion-button-hover`, `--motion-button-press`, `--motion-button-release`, `--motion-button-state`를 공유한다. 기기 구분은 실제 hover 입력을 식별할 때만 사용한다. 독립 카드만 기존 95% 눌림 모션을 적용하고, 묶음 행은 크기를 고정하며 같은 색 상태와 시간 토큰을 사용한다. 누름 종료·스크롤·취소 시 입력 속성을 즉시 제거하며 동작 줄이기에서는 색만 즉시 반영한다. 이야기 전용 모션 예외가 아닌 표면 역할 공통 규칙이다. [컴포넌트](components.md#shared-card-feedback-20261213) · [테스트 검증](../log.md#shared-card-feedback-20261213) · [공개 검증](../log.md#shared-card-feedback-public-20261213).
 

@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="shared-card-scale-public-20261213"></a>
+
+## 2026-12-13 · 이야기 행 및 공통 카드 눌림 스케일 공개 배포
+
+혜린님의 공개판 반영 요청에 따라 테스트 2804f90의 공통 스케일만 공개 main에 반영했다. 공개 [b10d808](https://github.com/crazyjamy/dustgame/commit/b10d808bddec7bcb842eeb364233e35df43a8428) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49055035502) · [공개 게임](https://crazyjamy.github.io/dustgame/) · 빌드 1.13.81-2804f90-public.7. 변경 8개 파일: 공통/분할 CSS 및 모션 토큰 4개, 자동 테스트 2개, index.html·VERSION.json. 원본 테스트 Blob 일치 및 공개 캐시 키 유지 확인. 공방 배너는 이번 공개 범위에 포함하지 않음.
+
+- 공개 후보 npm test 753/753(실패·건너뜀 0). 공방 테스트 1개 제외. 일반 버튼과 공통 행/카드의 95% 토큰, 단일 그룹의 테두리와 면 동시 스케일 및 이중 축소 방지, 다중 행, 잠김·선택·동작 줄이기, 포인터 해제·스크롤 취소, 캐시/분할 CSS 일치 검증.
+- 실제 공개 PC 다시 접속 후 motion-tokens.css, galaxy-theme-1.css, card-surfaces.css의 새 캐시 및 CSS 변수 `--motion-button-scale = .95` 로딩 확인. 솔라 Lv.2 → 별 상세 → 함께 쓴 이야기 → 자리 후일담 및 열린 성장 회차 각각 열람·뒤로가기 정상. 단일 자리 후일담 행과 부모 너비 580px, 기본 행 scale 1·그룹 기본 identity, 그룹 scale 160ms ease-out 복귀 설정 확인. 잠긴 회차 영역은 비활성 상태 유지. 골드 275·반짝이 24·성장 1/5·자리 1 유지, 복귀 뒤 눌림 속성 0개.
+- 실제 눌림 중 계산된 95% 스케일은 브라우저 입력/관측 동시 실행에서 포착하지 못했으며 iPhone 실기기, 엽서·친구 보유 항목과 다중 행 실제 모션은 미검증(자동 회귀만 검증). 게임 기능·정책·저장 변경 없음. [컴포넌트](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213).
+
 <a id="shared-card-scale-20261213"></a>
 
 ## 2026-12-13 · 이야기 목록과 공통 카드 누름 스케일 복원 (테스트판)

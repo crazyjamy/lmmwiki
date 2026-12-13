@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-- [이야기 행과 공통 카드 눌림 스케일 복원 · 테스트판](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [검증](log.md#shared-card-scale-20261213)
+- [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log.md#shared-card-scale-public-20261213) · [테스트 기록](log.md#shared-card-scale-20261213)
 
 - [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [공개 검증](log.md#shared-card-feedback-public-20261213) · [테스트 기록](log.md#shared-card-feedback-20261213)
 - [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens.md#studio-cover-20261213) · [공통 컴포넌트](design/components.md#studio-cover-20261213) · [검증](log.md#studio-cover-20261213)
