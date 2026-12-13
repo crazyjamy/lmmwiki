@@ -6,6 +6,7 @@
 
 # 전체 목차
 
+- [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 테스트판](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [검증](log.md#shared-card-feedback-20261213)
 - [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens.md#studio-cover-20261213) · [공통 컴포넌트](design/components.md#studio-cover-20261213) · [검증](log.md#studio-cover-20261213)
 - [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213) · [공개 검증](log.md#story-touch-public-20261213) · [테스트 기록](log.md#story-touch-20261213)
 - [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components.md#story-hover-20261212) · [공개 검증](log.md#story-hover-public-20261213) · [테스트 기록](log.md#story-hover-20261212)

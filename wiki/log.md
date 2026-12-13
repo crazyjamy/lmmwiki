@@ -6,6 +6,15 @@
 
 # 변경 기록
 
+<a id="shared-card-feedback-20261213"></a>
+
+## 2026-12-13 · 이야기와 일반 카드의 포인터 인터랙션 통일 (테스트판)
+
+혜린님의 별 상세 iPhone 캡처 및 이야기만 PC/모바일 분리하지 말고 다른 컴포넌트와 같은 색/상태 적용 요청. 이전 이야기 전용 고정 scale과 hover/press 동일 색을 독립 카드/그룹 행의 공통 역할에 따라 변경했다. `card-surfaces.css`의 공통 상태는 hover #2B3138, pressed #313840. 독립 카드 95%, 그룹 행 scale 1 및 전체 면/바깥 반경 유지. 기존 실제 입력 위임을 `card-feedback.mjs`로 일반화하고 새 HTML에만 로드한다. 실제 마우스 hover 구분은 잔류 강조 방지를 위한 입력 조건이며 색상이나 모션의 기기별 예외는 아니다.
+
+- 테스트 [7a6d32b](https://github.com/crazyjamy/dustgame/commit/7a6d32baf9f989e1a84a24150ffd569a40645b6e) · Vercel success · npm test 754/754(실패·건너뜀 0). 공통 카드/그룹 역할, 동일 Hover·Pressed 색 토큰, 독립 카드 spring과 행 geometry, 비활성/잠김/선택 상태, 터치 취소·이탈·스크롤·모드 전환, 캐시 일관성 검증. 초기 테스트에서 별도 모듈 캐시 키 및 이전 그룹 선택자에 실패하여 공통 module 경로/캐시 계약과 검사 갱신 후 전부 통과했다. 수정 5개 파일 및 Blob SHA 일치 확인.
+- 비공개 테스트 사이트 로그인 제한과 로컬 실행 브라우저 부재로 실제 모바일·PC 시각/포인터 검증 미완료. 공개 main 902b9f6 유지(별빛 공방 배너 수정도 테스트판에만 유지). 읽기·해금·보상·저장 정책 변경 없음. [컴포넌트](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213).
+
 <a id="studio-cover-20261213"></a>
 
 ## 2026-12-13 · 별빛 공방 입구 테마 가림 개선 (테스트판)
