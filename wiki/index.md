@@ -6,7 +6,7 @@
 
 # 전체 목차
 
-- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 테스트판](design/screens.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [검증](log.md#farewell-memories-20261213)
+- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [공개 검증](log.md#farewell-memories-public-20261213) · [테스트 기록](log.md#farewell-memories-20261213)
 
 - [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log.md#shared-card-scale-public-20261213) · [테스트 기록](log.md#shared-card-scale-20261213)
 

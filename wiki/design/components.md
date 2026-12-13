@@ -8,7 +8,7 @@
 
 <a id="farewell-memories-20261213"></a>
 
-## 2026-12-13 · 배웅한 별의 추억과 재초대 카드 (테스트판)
+## 2026-12-13 · 배웅한 별의 추억과 재초대 카드 (공개 반영)
 
 - 별의 식별 정보는 기존 `shared-book-profile`을 재사용한다. 왼쪽 아트(PC 64px, 모바일 52px), 오른쪽 이름(title 16px)·날짜/상태(meta 12px)로 시작선을 맞춘다. 배웅 직후·기록 다시 열기·성장 완료 확인·재초대 카드 모두 동일하다.
 - 기록 그룹은 `recordGroup(..., 'divided', 'group')` 하나에 넣고 각 기록은 `storyRow`의 native summary 및 row 역할을 사용한다. 외곽 5% 테두리/카드 반경, 행 구분선, 전체 행 폭과 첫·끝 모서리, 공통 chevron·Hover/Pressed·95% 눌림 스케일·포커스 규칙을 재사용한다. 안쪽 카드 중첩 금지.
@@ -16,7 +16,7 @@
 - 마지막 관측 진입은 별 상세의 `profileRow` 카드(날짜 meta, 이름·마지막 관측 제목, 우측 이동 아이콘)로 연결한다. 배웅하기와 재초대는 공통 secondary 버튼, 최소 44px 터치 영역, 관련 요소 8px / 액션 12px / 구역 24px 토큰을 적용한다. 빈 자리 부족·비활성 상태와 기존 안내를 유지한다.
 - 배웅·재초대 조건, 기록 원문, 보상, 보유 UID, 저장 형식은 변경하지 않는다. 독립 스타일이나 PC/모바일 전용 색상·모션을 만들지 않는다.
 
-[화면별 기준](screens.md#farewell-memories-20261213) · [검증](../log.md#farewell-memories-20261213).
+[화면별 기준](screens.md#farewell-memories-20261213) · [공개 검증](../log.md#farewell-memories-public-20261213) · [테스트 기록](../log.md#farewell-memories-20261213).
 
 <a id="shared-card-scale-20261213"></a>
 
