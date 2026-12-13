@@ -19,6 +19,8 @@
 - 기존 스토리 ID·본문·관측 노트·보상·저장 기록을 그대로 보존한다. Lv.10~100의 실제 읽기 화면은 field-book의 제목과 본문 및 관측 노트를 쓰며, rooms의 body는 대체 원고(fallback)다. 두 원고를 구분하여 아래에 보존한다.
 - [작은 쉼터의 기억(튜토리얼)](shelter-tutorial.md)은 별도 초반 행동 기반 이야기다. [나리 정책](nari-missions.md) · [성장 지도](design/screens.md#growth-map-focus-20261213).
 
+- 2026-12-13 후속: [Lv.1~100 해금·이야기 전수 검토](galaxy-story-review-20261213.md) 완료. 기존 11편과 신규 초안 89편은 그대로 보존하며, 수정을 권고한 21편은 별도 검토 문서에 정리한다. 신규 89편은 게임 미구현.
+
 <a id="original-galaxy-stories"></a>
 
 ## 기존 원고 11편 · 변경 금지 보존본

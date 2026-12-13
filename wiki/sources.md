@@ -6,6 +6,13 @@
 
 # 자료 목록과 출처
 
+<a id="shelter-qa-20261213"></a>
+
+## 2026-12-13 · 튜토리얼 테스트와 100레벨 검토의 근거
+
+- 프로젝트 담당자 요청 및 기존 원고 보존 승인. [공개 기준 23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad) · [테스트 58424fc](https://github.com/crazyjamy/dustgame/commit/58424fcdf39e4d958ec98c053b8173bdc1815090) · Vercel 배포 success(주소 비공개).
+- [Lv.1~100 해금·이야기 전수 검토](galaxy-story-review-20261213.md)에 정책 원본 모듈, 천문학 공식 출처, 개별 레벨의 검토 판단을 연결했다. 실제 웹 확인과 합성 DEV 사전 조건을 구분한다. [테스트 실화면 검증](log.md#shelter-qa-20261213).
+
 <a id="shelter-story-20261213"></a>
 
 ## 2026-12-13 · 튜토리얼과 성장 이야기 원고 출처
