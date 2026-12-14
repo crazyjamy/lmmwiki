@@ -6,6 +6,10 @@
 
 # 화면별 기준
 
+## 탐험 귀환 1-7 · 모바일 폭 QA (테스트판)
+
+360×844 및 390×844 CSS px의 격리 DEV 프레임으로 첫 엽서·귀환·이야기·제작·선물·다른 별 선택을 확인했다. 귀환/이야기 핵심 버튼 44px 이상, 재접속 후 재료/배치/일지 유지. iOS·Android 실기기 터치 및 시스템 안전 영역은 미확인으로 남긴다. 제작 완료 카드 표시 보완은 [컴포넌트](components.md#expedition-return-components-20261214) 및 [변경 기록](../log.md#expedition-return-mobile-qa-20261214) 참조.
+
 <a id="expedition-return-screen-20261214"></a>
 
 ## 탐험 귀환 연결 화면 (테스트판)
