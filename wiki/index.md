@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[2-2 탐험 목적지별 출발 시간·예상 보상과 별빛 안내](currency-adventure.md#expedition-departure-22) · 2026-12-14 테스트판
+
 [탐험 귀환·수집 연결 1-8 공개 반영 및 검증](log.md#expedition-return-public-20261214) · 2026-12-14
 
 [탐험 연결 UX 1-7 모바일 폭·저장 검증](log.md#expedition-return-mobile-qa-20261214) · 2026-12-14 테스트판
