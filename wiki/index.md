@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[2-3 목적지별 발견 임무와 도안 단서](currency-adventure.md#expedition-discoveries-23) · 테스트판 · [검증 기록](log.md#expedition-discoveries-23)
+
 [2-2 탐험 목적지별 출발 시간·예상 보상과 별빛 안내](currency-adventure.md#expedition-departure-22) · 2026-12-14 공개판 · [배포 및 검증](log.md#expedition-departure-public-22)
 
 [탐험 귀환·수집 연결 1-8 공개 반영 및 검증](log.md#expedition-return-public-20261214) · 2026-12-14
