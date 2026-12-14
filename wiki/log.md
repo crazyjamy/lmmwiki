@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="reader-position-20261214"></a>
+
+## 2026-12-14 · 이야기 읽기 위치와 마지막 편 (테스트판)
+
+[읽기 기준](design/components.md#reader-position-20261214)을 공통 읽기 화면에 적용했다. `npm test` 789개 통과, 실패 0, 건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/2f457b33a69f8257a905ceb498a726a474903ae1) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/GRjWSZRQnDuu37H8j5coWPQQMCPn) · [일반 테스트 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/).
+
+동일 커밋의 로컬 Chrome에서 390px 한국어와 1280px 영어로 ‘은하계로 가기 → 설정 → 은하계 성장 지도 → 첫 이야기’를 열었다. 두 화면에서 열린 1편 중 첫 편이라는 표시를 확인했고, 읽기를 마치자 성장 지도로 돌아왔다. 로컬 DEV의 Lv.4 솔라 상세에서 ‘함께 쓴 이야기’를 열어 성장 1→2→1→2→3편을 읽었다. 편마다 제목과 번호가 바뀌었고 3편에서 읽기를 마치자 원래 목록이 열렸다. 일반 테스트 주소는 Vercel 로그인으로 연결되어 배포 환경 플레이는 미확인이다. 공개판 배포와 실제 보상 수령은 이번 검증 범위에서 제외했다.
+
 ## 2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)
 
 [공개 변경](https://github.com/crazyjamy/dustgame/commit/4f1b0dc6175e81f61d11b70530ee011d1191aa5d) · [GitHub Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49102155933). 공개 후보 npm test 767개 통과. 360·440·1280px에서 설치물 행, 하단 행동, 나리 보조 버튼의 배경 크기 고정과 레이블 95%를 확인했다.

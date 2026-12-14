@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-14 · [이야기 읽기 테스트 변경](https://github.com/crazyjamy/dustgame/commit/2f457b33a69f8257a905ceb498a726a474903ae1) · [검증 기록](log.md#reader-position-20261214)
+
 <a id="galaxy-story-copy-20261213"></a>
 
 ## 2026-12-13 · 성장 이야기 보완 근거
