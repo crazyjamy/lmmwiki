@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[친구 기록 안내와 읽기 하단 바](design/components.md#reader-dock-20261214) · 테스트판, 2026-12-14
+
 2026-12-14 테스트판 · [이야기 버튼과 회차 표시](design/components.md#reader-controls-20261214)
 
 2026-12-14 테스트판 · [읽기 버튼의 현재 회차](log.md#reader-footer-20261214)
