@@ -6,9 +6,11 @@
 
 # 전체 목차
 
+[탐험 귀환·수집 연결 1-8 공개 반영 및 검증](log.md#expedition-return-public-20261214) · 2026-12-14
+
 [탐험 연결 UX 1-7 모바일 폭·저장 검증](log.md#expedition-return-mobile-qa-20261214) · 2026-12-14 테스트판
 
-[탐험 귀환 후 수집·제작·선물 연결](currency-adventure.md#expedition-return-ux-20261214) · 2026-12-14 테스트판 · [검증 기록](log.md#expedition-return-qa-20261214)
+[탐험 귀환 후 수집·제작·선물 연결](currency-adventure.md#expedition-return-ux-20261214) · 2026-12-14 공개판 · [검증 기록](log.md#expedition-return-public-20261214)
 
 [이야기 버튼 사용 기준과 적용 범위](design/components.md#story-buttons-guide) · 2026-12-14 테스트판
 

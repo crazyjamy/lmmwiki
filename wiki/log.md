@@ -6,6 +6,15 @@
 
 # 변경 기록
 
+<a id="expedition-return-public-20261214"></a>
+
+## 2026-12-14 · 탐험 연결 UX 1-8 공개 반영
+
+- 사용자 공개 승인 후 최신 공개 main `4c60304` 위에 탐험 연결 개선만 적용. 공개 커밋 [91f09a2](https://github.com/crazyjamy/dustgame/commit/91f09a2fc8a056092a1ffc7ff5cc1f230355b30c), GitHub Pages [배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49298749102), 빌드 `1.13.81-b6957b38-public.13`. 소스·스타일·테스트 5개 및 버전 메타데이터 1개만 변경. 기존 공개 이야기 내비게이션 및 다른 기능 유지; DEV 장면·별도 미승인 변경 미포함.
+- 공개 코드 기준 기존 771개 → 후보 777개 통과(실패·건너뜀 0). 탐험 귀환의 행동 우선순위, 첫 엽서→결과, 마지막 별자리 편, 제작 완료 카드, 선물·다른 별 조건 검증. 보상·비용·저장 구조 변경 없음.
+- 실제 공개 브라우저: 새로고침 후 골드 275·반짝이 24·솔라 Lv.2·기존 생활 기록 유지. 모은 별 → 수집 → 도안과 설치물 3종의 임무명·재료 보유/필요량·잠금 조건 노출 확인. 작은 소행성 탐험 준비 → 루미 탐험 수첩의 별·목적지·시작 버튼 확인, 출발하지 않고 종료. 공개 게임에서 귀환 보상 수령·제작·선물·마지막 이야기 전체 흐름은 기존 저레벨 저장을 보존하기 위해 재실행하지 않았으며, 테스트판의 실제 360/390px QA와 공개 자동 검사로 구분한다. iOS·Android 실기기 미검증.
+- [공개 게임](https://crazyjamy.github.io/dustgame/) · [재화와 모험](currency-adventure.md#expedition-return-ux-20261214) · [디자인](design/components.md#expedition-return-components-20261214) · [모바일 폭 QA](#expedition-return-mobile-qa-20261214).
+
 <a id="expedition-return-mobile-qa-20261214"></a>
 
 ## 2026-12-14 · 탐험 연결 UX 1-7 모바일 폭·통합 검증 (테스트판)
