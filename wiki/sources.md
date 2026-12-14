@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-14 · [이야기 읽기 공개 배포](https://github.com/crazyjamy/dustgame/actions/runs/49228717484) · [테스트판 및 공개판 플레이 기록](log.md#reader-public-20261214)
+
 2026-12-14 · [이야기 읽기 테스트 변경](https://github.com/crazyjamy/dustgame/commit/2f457b33a69f8257a905ceb498a726a474903ae1) · [검증 기록](log.md#reader-position-20261214)
 
 <a id="galaxy-story-copy-20261213"></a>

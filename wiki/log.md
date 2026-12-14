@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="reader-public-20261214"></a>
+
+## 2026-12-14 · 이야기 읽기 공개
+
+일반 [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)의 로그인된 세션에서 재검증했다. 솔라 상세 → 함께 쓴 이야기 → 〈잎에 남긴 동그라미〉는 열린 1편 중 1번째였고, 읽기 마치기로 목록에 복귀했다. 설정 → 은하계 성장 지도에서는 열린 두 편을 1→2→1→2 순서로 읽었다. 첫 편에는 다음 편, 마지막 편에는 이전 편과 읽기 마치기가 표시됐고 종료 후 지도에 읽은 이야기 2/2가 표시됐다. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/083e7e678d2b675b1329a944df70d7773a8d0ad0) Vercel success. 이야기 변경 당시 전체 테스트 789개 통과.
+
+공개판의 첫 은하계 이야기와 이후 10레벨 단위 이야기 순서에 맞춰 위치를 계산했다. 프로젝트 담당자의 조건부 승인에 따라 위 검증 후 읽기 변경만 배포했다. 공개 후보 `npm test` 768개 통과, 실패 0, 건너뜀 0. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/b84ac75b5aa1b3c9baac15d587dc506a823522aa) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49228717484).
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)에서 솔라 선택 → 별 상세보기 → 함께 쓴 이야기 → 〈편지를 보냈어요〉를 열었다. 〈검은 점은 그냥 두기로 했어요〉와 왕복하며 ‘열린 2편 중 1번째/2번째’와 각 경계의 버튼을 확인했다. 두 번째 편에서 읽기를 마치자 함께 쓴 이야기 목록이 열렸다. 이번 배포 후 직접 플레이는 한국어 웹에서 확인했다. 영어 공개 화면과 네이티브 실기기는 미확인이다.
+
 <a id="reader-position-20261214"></a>
 
 ## 2026-12-14 · 이야기 읽기 위치와 마지막 편 (테스트판)

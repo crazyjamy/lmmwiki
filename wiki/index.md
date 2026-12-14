@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-14 공개판 · [이야기 읽기 위치와 마지막 편 실플레이](log.md#reader-public-20261214)
+
 2026-12-14 테스트판 · [이야기 읽기 위치와 마지막 편](design/components.md#reader-position-20261214)
 
 - [신규 성장 이야기 21편 보완 및 기존 보상 정정](galaxy-stories.md#revised-stories-20261213) · [전수 대조표](galaxy-story-review-20261213.md)
