@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="reader-footer-20261214"></a>
+
+## 2026-12-14 · 읽기 위치를 하단 버튼에 표시 (테스트판)
+
+제목 위의 회차 안내를 하단 ‘다음 편’ 또는 ‘읽기 마치기’ 버튼의 두 번째 줄로 옮겼다. 분모는 열린 편수, 분자는 현재 회차다. 일반 테스트판에서 설정 → 은하계 성장 지도 → 성장 이야기 모아보기 → Lv.1–2 → 첫 편으로 진입했다. ‘다음 편 / 은하계 성장 이야기 · 현재 1/2’를 누르면 ‘읽기 마치기 / 은하계 성장 이야기 · 현재 2/2’가 표시됐고, 마치자 성장 지도로 돌아왔다. 한국어 웹 실플레이 확인. 영어 실화면 및 네이티브 실기기 미확인. `npm test` 792개 통과, 실패 0, 건너뜀 0. [커밋](https://github.com/crazyjamy/dustgame/commit/cc63290a19234e6c2793e41509f0f7498c3b20a7) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DYJW5BBNo3bK7akF6ued5nUNx7XU) · [테스트 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
 <a id="reader-public-20261214"></a>
 
 ## 2026-12-14 · 이야기 읽기 공개

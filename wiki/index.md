@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-14 테스트판 · [읽기 버튼의 현재 회차](log.md#reader-footer-20261214)
+
 2026-12-14 공개판 · [이야기 읽기 위치와 마지막 편 실플레이](log.md#reader-public-20261214)
 
 2026-12-14 테스트판 · [이야기 읽기 위치와 마지막 편](design/components.md#reader-position-20261214)
