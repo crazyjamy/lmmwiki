@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[탐험 귀환 후 수집·제작·선물 연결](currency-adventure.md#expedition-return-ux-20261214) · 2026-12-14 테스트판 · [검증 기록](log.md#expedition-return-qa-20261214)
+
 [이야기 버튼 사용 기준과 적용 범위](design/components.md#story-buttons-guide) · 2026-12-14 테스트판
 
 [이야기 하단 목록 캡슐과 비활성 화살표](design/components.md#reader-capsule) · 2026-12-14 테스트판

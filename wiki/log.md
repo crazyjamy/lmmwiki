@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="expedition-return-qa-20261214"></a>
+
+## 2026-12-14 · 탐험 연결 UX 1-6 검증 (테스트판)
+
+- 개선: 실제 도안 임무명 및 무작위 배정 안내, 제작 장식 이름 및 배치/보관·활성 탐험 골드 효과 표시, 세 가지 독립 DEV 예외 장면 추가. 보상·경제·저장 구조 변경 없음.
+- 테스트 커밋 `9217505aa4c5d98eb90e25afc1859ea68134c30e`, 빌드 성공. 로컬 자동 회귀 802개 통과, 실패 0. 공개 코드 `4c60304d8cdf351ea4947a4bd601e1337d9b4795` 유지.
+- PC 실제 확인: 첫 엽서 → 귀환 결과 → 백조자리 5/5·제작 동시 안내 → 5화 읽기 → 다음 편 비활성 → 뒤로 귀환 결과. 선물 추천 → 암석 1개 선택·확정 → 당일 선물 비활성. 감람석 능선 8골드·재료 1개 → 필요량 2개 표시 → 타이탄 Lv.4 선택 → 탐험 준비(자동 출발 없음). DEV 종료 후 기존 골드 60·반짝이 6 복귀 확인.
+- 미확인: 모바일 실제 터치·스크롤·안전 영역, 이번 수정의 도안명·제작 장식 효과 문구는 자동 테스트 확인으로 분류. 공개 배포는 별도 승인 전 보류.
+- 관련: [재화와 모험](currency-adventure.md#expedition-return-ux-20261214) · [공통 컴포넌트](design/components.md#expedition-return-components-20261214) · [화면별 기준](design/screens.md#expedition-return-screen-20261214) · [월간 이야기](monthly-constellations.md#expedition-return-story-20261214). 비공개 접속 주소 및 배포 관리 링크는 기록하지 않는다.
+
 <a id="public-reader-capsule"></a>
 
 ## 2026-12-14 · 이야기 버튼 공개 배포와 목록 복귀
@@ -46,13 +56,13 @@
 
 ## 2026-12-14 · 읽기 위치를 하단 버튼에 표시 (테스트판)
 
-제목 위의 회차 안내를 하단 ‘다음 편’ 또는 ‘읽기 마치기’ 버튼의 두 번째 줄로 옮겼다. 분모는 열린 편수, 분자는 현재 회차다. 일반 테스트판에서 설정 → 은하계 성장 지도 → 성장 이야기 모아보기 → Lv.1–2 → 첫 편으로 진입했다. ‘다음 편 / 은하계 성장 이야기 · 현재 1/2’를 누르면 ‘읽기 마치기 / 은하계 성장 이야기 · 현재 2/2’가 표시됐고, 마치자 성장 지도로 돌아왔다. 한국어 웹 실플레이 확인. 영어 실화면 및 네이티브 실기기 미확인. `npm test` 792개 통과, 실패 0, 건너뜀 0. [커밋](https://github.com/crazyjamy/dustgame/commit/cc63290a19234e6c2793e41509f0f7498c3b20a7) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DYJW5BBNo3bK7akF6ued5nUNx7XU) · [테스트 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+제목 위의 회차 안내를 하단 ‘다음 편’ 또는 ‘읽기 마치기’ 버튼의 두 번째 줄로 옮겼다. 분모는 열린 편수, 분자는 현재 회차다. 일반 테스트판에서 설정 → 은하계 성장 지도 → 성장 이야기 모아보기 → Lv.1–2 → 첫 편으로 진입했다. ‘다음 편 / 은하계 성장 이야기 · 현재 1/2’를 누르면 ‘읽기 마치기 / 은하계 성장 이야기 · 현재 2/2’가 표시됐고, 마치자 성장 지도로 돌아왔다. 한국어 웹 실플레이 확인. 영어 실화면 및 네이티브 실기기 미확인. `npm test` 792개 통과, 실패 0, 건너뜀 0. [커밋](https://github.com/crazyjamy/dustgame/commit/cc63290a19234e6c2793e41509f0f7498c3b20a7) · Vercel success · 테스트 주소
 
 <a id="reader-public-20261214"></a>
 
 ## 2026-12-14 · 이야기 읽기 공개
 
-일반 [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)의 로그인된 세션에서 재검증했다. 솔라 상세 → 함께 쓴 이야기 → 〈잎에 남긴 동그라미〉는 열린 1편 중 1번째였고, 읽기 마치기로 목록에 복귀했다. 설정 → 은하계 성장 지도에서는 열린 두 편을 1→2→1→2 순서로 읽었다. 첫 편에는 다음 편, 마지막 편에는 이전 편과 읽기 마치기가 표시됐고 종료 후 지도에 읽은 이야기 2/2가 표시됐다. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/083e7e678d2b675b1329a944df70d7773a8d0ad0) Vercel success. 이야기 변경 당시 전체 테스트 789개 통과.
+일반 Vercel 테스트판의 로그인된 세션에서 재검증했다. 솔라 상세 → 함께 쓴 이야기 → 〈잎에 남긴 동그라미〉는 열린 1편 중 1번째였고, 읽기 마치기로 목록에 복귀했다. 설정 → 은하계 성장 지도에서는 열린 두 편을 1→2→1→2 순서로 읽었다. 첫 편에는 다음 편, 마지막 편에는 이전 편과 읽기 마치기가 표시됐고 종료 후 지도에 읽은 이야기 2/2가 표시됐다. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/083e7e678d2b675b1329a944df70d7773a8d0ad0) Vercel success. 이야기 변경 당시 전체 테스트 789개 통과.
 
 공개판의 첫 은하계 이야기와 이후 10레벨 단위 이야기 순서에 맞춰 위치를 계산했다. 프로젝트 담당자의 조건부 승인에 따라 위 검증 후 읽기 변경만 배포했다. 공개 후보 `npm test` 768개 통과, 실패 0, 건너뜀 0. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/b84ac75b5aa1b3c9baac15d587dc506a823522aa) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49228717484).
 
@@ -62,7 +72,7 @@
 
 ## 2026-12-14 · 이야기 읽기 위치와 마지막 편 (테스트판)
 
-[읽기 기준](design/components.md#reader-position-20261214)을 공통 읽기 화면에 적용했다. `npm test` 789개 통과, 실패 0, 건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/2f457b33a69f8257a905ceb498a726a474903ae1) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/GRjWSZRQnDuu37H8j5coWPQQMCPn) · [일반 테스트 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/).
+[읽기 기준](design/components.md#reader-position-20261214)을 공통 읽기 화면에 적용했다. `npm test` 789개 통과, 실패 0, 건너뜀 0. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/2f457b33a69f8257a905ceb498a726a474903ae1) · Vercel success · 일반 테스트 주소.
 
 동일 커밋의 로컬 Chrome에서 390px 한국어와 1280px 영어로 ‘은하계로 가기 → 설정 → 은하계 성장 지도 → 첫 이야기’를 열었다. 두 화면에서 열린 1편 중 첫 편이라는 표시를 확인했고, 읽기를 마치자 성장 지도로 돌아왔다. 로컬 DEV의 Lv.4 솔라 상세에서 ‘함께 쓴 이야기’를 열어 성장 1→2→1→2→3편을 읽었다. 편마다 제목과 번호가 바뀌었고 3편에서 읽기를 마치자 원래 목록이 열렸다. 일반 테스트 주소는 Vercel 로그인으로 연결되어 배포 환경 플레이는 미확인이다. 공개판 배포와 실제 보상 수령은 이번 검증 범위에서 제외했다.
 
