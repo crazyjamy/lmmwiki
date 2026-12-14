@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[이야기 하단 목록 캡슐과 비활성 화살표](design/components.md#reader-capsule) · 2026-12-14 테스트판
+
 [친구 기록 안내와 읽기 하단 바](design/components.md#reader-dock-20261214) · 테스트판, 2026-12-14
 
 2026-12-14 테스트판 · [이야기 버튼과 회차 표시](design/components.md#reader-controls-20261214)
