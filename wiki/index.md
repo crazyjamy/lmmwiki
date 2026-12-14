@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[주간 UX 개선 로드맵과 2~7단계 현황](ux-roadmap.md) · [2-5 반복 탐험 경제 검토](currency-adventure.md#repeat-economy-25) · 2026-12-15
+
 [2-3 목적지별 발견 임무와 도안 단서](currency-adventure.md#expedition-discoveries-23) · 공개판 · [배포 및 검증](log.md#expedition-discoveries-public-25)
 
 [2-2 탐험 목적지별 출발 시간·예상 보상과 별빛 안내](currency-adventure.md#expedition-departure-22) · 2026-12-14 공개판 · [배포 및 검증](log.md#expedition-departure-public-22)
