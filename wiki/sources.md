@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-14 · [이야기 버튼과 친구 기록 간소화](https://github.com/crazyjamy/dustgame/commit/a75510de16e6a4b90f939607ca54bc0ef5b86436) · [검증](log.md#reader-controls-20261214)
+
 2026-12-14 · [이야기 하단 버튼 변경](https://github.com/crazyjamy/dustgame/commit/cc63290a19234e6c2793e41509f0f7498c3b20a7) · [검증 기록](log.md#reader-footer-20261214)
 
 2026-12-14 · [이야기 읽기 공개 배포](https://github.com/crazyjamy/dustgame/actions/runs/49228717484) · [테스트판 및 공개판 플레이 기록](log.md#reader-public-20261214)
