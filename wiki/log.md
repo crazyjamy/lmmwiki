@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="catalog-star-units"></a>
+
+## 2026-12-15 · 별 도감 카드 영어 마릿수
+
+별 도감 카드의 한 마리는 1 star, 그 밖의 마릿수는 숫자와 stars로 표시한다. [테스트 커밋 ed64b4f](https://github.com/crazyjamy/dustgame/commit/ed64b4f3bf475c2b2fee85689a4591b26afbefc1) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/H4NVQPpzSfx7G3XgJQWqfJ64fuDY). npm run build:web 성공, npm test 828 통과·실패 0·건너뜀 0.
+
+[테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 386×667 영어 화면에서 DEV 은하계 공간 Lv.20 → 모은 별 → 별 도감으로 들어가 솔라와 움브라 카드에 각각 1 star가 표시됨을 확인했다. DEV 종료 후 기존 일반 저장의 솔라 두 마리를 확인하고, 같은 영어 도감에서 솔라 카드의 2 stars를 확인했다. 언어는 한국어로 복원했다. 네이티브 실기기는 미확인.
+
 <a id="home-public26"></a>
 
 ## 2026-12-15 · 은하계 홈 상단과 설치물 터치 영역 공개 반영

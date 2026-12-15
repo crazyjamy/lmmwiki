@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+[별 도감 카드 영어 마릿수 · 테스트판](log.md#catalog-star-units)
+
 [별 도감 상단·조합 수첩 공개판 한영 확인](log.md#catalog-public25)
 
 [별 도감 한영 검증과 테스트 커밋](log.md#catalog-count15)
