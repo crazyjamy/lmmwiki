@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[5단계 공개 검증](log.md#public-stage5) · [설치물과 성장 이야기](ux-roadmap.md) · 2026-12-15
+
 [5단계 설치물·은하계 성장 통합 검증](log.md#integration-56) · [주간 UX 로드맵](ux-roadmap.md)
 
 [추억·이야기와 선물·보관 상세 공개 배포](log.md#reading-public31) · [이야기 컴포넌트](design/components.md#memory-reading-15) · [별 선택과 선물 화면](design/screens.md#star-gift-public31)

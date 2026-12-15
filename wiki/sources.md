@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-15 · [5단계 공개 검증](log.md#public-stage5) · [fbba7c1](https://github.com/crazyjamy/dustgame/commit/fbba7c1816a1db2fb17d6809612b4bd6421efb21) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/49543993138)
+
 2026-12-15 · [5단계 통합 검증](log.md#integration-56) · [탐험 골드 산정과 지급 코드](https://github.com/crazyjamy/dustgame/blob/5ff4deedb4ec407ad3b15fd05041f4e81d1303c0/web/star-trips.mjs) · 로컬 360px 터치 브라우저에서 귀환 2회 확인
 
 [별 도감 카드 영어 마릿수 공개 배포](log.md#units-public27)

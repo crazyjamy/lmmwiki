@@ -6,6 +6,17 @@
 
 # 변경 기록
 
+<a id="public-stage5"></a>
+
+## 2026-12-15 · 공개 32 · 설치물과 은하계 성장 5단계
+
+[공개판](https://crazyjamy.github.io/dustgame/) · [fbba7c1](https://github.com/crazyjamy/dustgame/commit/fbba7c1816a1db2fb17d6809612b4bd6421efb21) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49543993138) · 빌드 `1.13.81-5ff4deed-public.32`. [로드맵](ux-roadmap.md) · [테스트 통합 검증](#integration-56)
+
+- 공개 31에서 출발해 [보관·재설치](room-furniture.md#shelf-51), [강화 비교](room-furniture.md#upgrade-52), [장식](room-furniture.md#ornaments-53), [공간 이동](room-furniture.md#zones-54), [확장 결과](design/screens.md#growth-55)와 [성장 이야기 100편](galaxy-stories.md#growth-55)을 반영했다. 89편은 읽음만 저장한다. 기존 보상 수령 조건·금액은 유지했다. 별 대사 서체 변경과 테스트 도구는 제외했다.
+- npm test 최초 809개 통과, 3개 실패. 장식 번역 누락 관련 2건은 영어 명칭 5개를 보완했다. 별도 튜토리얼의 첫 무료 관측 순서 검사 1건은 해당 변경이 이번 배포에 포함되지 않아 테스트판에 남겼다. 공개 후보 최종 811개 통과, 실패·건너뜀 0. npm run build:web 성공.
+- 로컬 공개 빌드 360×740 터치 브라우저에서 신규 읽음 필드가 없는 모의 저장으로 작은 돌의자 제작·강화·보관·재접속·설치, 납작돌 발판 제작·무료 재장착, 솔라와 가구 공간 2 이동, Lv.20 확장 후 이야기 보상 수령을 확인했다. 재접속 후 176,670골드, 장식과 위치 유지, 재수령 불가 확인. 영문 Lv.11 새 이야기와 읽음 저장도 확인했다.
+- 실제 공개판에서 보관함 → 보유 설치물의 ‘적용 중 · 합치기 반짝이 +1’, 작은 상점 → 나리 → 전체 성장 이야기에서 읽음 0/1, Lv.2 별 자리 2→4·가구 자리 2→3·보관함 20→40과 ‘나란히 앉을 자리’ 예고를 확인했다. 공개 기록의 재화는 사용하지 않았다. 휴대전화 실기기와 공개 주소에서의 유료 강화·확장은 미확인이다.
+
 <a id="integration-56"></a>
 
 ## 2026-12-15 · 5-6 설치물과 은하계 성장 통합 검증
