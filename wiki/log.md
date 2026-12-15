@@ -6,13 +6,17 @@
 
 # 변경 기록
 
+## 2026-12-15 · 4-2 재접속 및 4-3 선호 재료 표시
+
+[4-2 일반 저장 재접속](dust-growth.md#bond-ux-42) 및 [4-3 개체별 선물 안내](dust-growth.md#bond-ux-43)를 확인했다. 테스트판 `501f234`, 회귀 테스트 823개 통과. 공개 배포 대기.
+
 <a id="home-targets15"></a>
 
 ## 2026-12-15 · 은하계 홈 상단과 설치물 터치 영역
 
-[테스트 커밋 cc91aa7](https://github.com/crazyjamy/dustgame/commit/cc91aa7070d29bd83e79b686060afb858778f453) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/FVFscPu76DyapQsi6F9zuPGhzfYd). 모바일의 숨겨진 생활 수첩 미열람 표시를 8px 점으로 표시하고, 701px 이상에서 골드 단위 중복을 제거했다. 상단 설정의 접근성 이름과 반짝이·수첩 설명을 보완했다. 설치물 그림과 저장 좌표는 유지한다. npm run build:web 성공, npm test 최초 825 통과, 선호 선물 변경 통합 후 최종 826 통과, 실패 0, 건너뜀 0.
+[테스트 커밋 cc91aa7](https://github.com/crazyjamy/dustgame/commit/cc91aa7070d29bd83e79b686060afb858778f453) · Vercel success. 모바일의 숨겨진 생활 수첩 미열람 표시를 8px 점으로 표시하고, 701px 이상에서 골드 단위 중복을 제거했다. 상단 설정의 접근성 이름과 반짝이·수첩 설명을 보완했다. 설치물 그림과 저장 좌표는 유지한다. npm run build:web 성공, npm test 최초 825 통과, 선호 선물 변경 통합 후 최종 826 통과, 실패 0, 건너뜀 0.
 
-[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 360px 자동 생활 수첩 → 닫기 → 홈. 상단 48px, 하단 탭 높이 46px 확인. 태양풍 감지기 폭 39px, 터치 폭 44px로 그림 왼쪽 바깥을 눌러 해당 설치물 패널을 열었다. 701px 한국어와 1024px 영어에서 상단 높이 44px, 설정 44×44px 확인. 한국어 복원 후 수첩 재열람 성공. 미열람 12건과 긴 잔액은 로컬 표시 시험으로 확인했다. 네이티브 실기기 미확인. 공개판 미반영.
+일반 테스트판 360px 자동 생활 수첩 → 닫기 → 홈. 상단 48px, 하단 탭 높이 46px 확인. 태양풍 감지기 폭 39px, 터치 폭 44px로 그림 왼쪽 바깥을 눌러 해당 설치물 패널을 열었다. 701px 한국어와 1024px 영어에서 상단 높이 44px, 설정 44×44px 확인. 한국어 복원 후 수첩 재열람 성공. 미열람 12건과 긴 잔액은 로컬 표시 시험으로 확인했다. 네이티브 실기기 미확인. 공개판 미반영.
 
 <a id="journal-public24"></a>
 
@@ -36,13 +40,13 @@
 
 받을 반짝이를 복귀 기록 위에 표시하고 48px 보상 버튼을 적용했다. 날짜와 첫 기록 사이 8px, 생활 기록 고딕 본문 16px, 보관 안내 12px로 정리했다. 분류 중복을 줄이고 지난 기록은 ‘이전 기록’으로 표시한다. 지급량과 읽음 저장 정책은 유지한다.
 
-[테스트 d554091](https://github.com/crazyjamy/dustgame/commit/d5540918df5807a09c27d731b1fa1a2abe68d884) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/9bZswdGfJhJaGv19K55Kkxmt1ajq) · npm run build:web 성공, npm test 822 통과, 실패 0, 건너뜀 0. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 360px에서 로딩 후 자동 수첩 → 자리를 비운 동안 → 닫기 → 새로고침 → 생활 수첩. 첫 기록 간격 20→8px, 본문 14→16px 확인. 재열람 때 부재 구역이 사라지고 이전 기록을 확인했다. PC 1024px 가로 넘침 없음. 격리된 로컬 Chrome 한국어 320px·영어 1024px에서 하루 뒤 복귀를 재현해 반짝이 수령 6→7, 새로고침 후 7 유지 및 수령 버튼 미노출 확인. 일반 테스트판에서는 미수령 반짝이가 없어 수령 자체는 미확인. 네이티브 실기기 미확인. 공개판 미반영.
+[테스트 d554091](https://github.com/crazyjamy/dustgame/commit/d5540918df5807a09c27d731b1fa1a2abe68d884) · Vercel success · npm run build:web 성공, npm test 822 통과, 실패 0, 건너뜀 0. 일반 테스트판 360px에서 로딩 후 자동 수첩 → 자리를 비운 동안 → 닫기 → 새로고침 → 생활 수첩. 첫 기록 간격 20→8px, 본문 14→16px 확인. 재열람 때 부재 구역이 사라지고 이전 기록을 확인했다. PC 1024px 가로 넘침 없음. 격리된 로컬 Chrome 한국어 320px·영어 1024px에서 하루 뒤 복귀를 재현해 반짝이 수령 6→7, 새로고침 후 7 유지 및 수령 버튼 미노출 확인. 일반 테스트판에서는 미수령 반짝이가 없어 수령 자체는 미확인. 네이티브 실기기 미확인. 공개판 미반영.
 
 <a id="story-scope15"></a>
 
 ## 2026-12-15 · 이야기와 엽서 명조 적용 범위
 
-생활 수첩·탐험 기록과 보관된 관측 설명을 기본 고딕으로 조정했다. npm run build:web 성공, npm test 820 통과, 실패 0, 건너뜀 0. [테스트 커밋 98f2f6c](https://github.com/crazyjamy/dustgame/commit/98f2f6ce32fd5f356a01a28cb9a01812a75ec038) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/5UaTStyR6NJDAC2LBNX3WyQ9ci9d). [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 모바일 360×740에서 생활 수첩의 솔라 기록은 Noto Sans KR, 솔라 → 별 상세보기 → 함께 쓴 이야기의 「편지를 보냈어요」와 엽서 「잎에 남긴 동그라미」 본문은 Noto Serif KR로 표시되었다. 이번 조정의 영어 화면·휴대폰 실기기·탐험 기록과 보관된 관측 설명은 직접 확인하지 않았다. 공개판은 이전 배포 기준이다.
+생활 수첩·탐험 기록과 보관된 관측 설명을 기본 고딕으로 조정했다. npm run build:web 성공, npm test 820 통과, 실패 0, 건너뜀 0. [테스트 커밋 98f2f6c](https://github.com/crazyjamy/dustgame/commit/98f2f6ce32fd5f356a01a28cb9a01812a75ec038) · Vercel success. 일반 테스트판 모바일 360×740에서 생활 수첩의 솔라 기록은 Noto Sans KR, 솔라 → 별 상세보기 → 함께 쓴 이야기의 「편지를 보냈어요」와 엽서 「잎에 남긴 동그라미」 본문은 Noto Serif KR로 표시되었다. 이번 조정의 영어 화면·휴대폰 실기기·탐험 기록과 보관된 관측 설명은 직접 확인하지 않았다. 공개판은 이전 배포 기준이다.
 
 <a id="public-fonts21"></a>
 
@@ -73,17 +77,17 @@
 
 ## 2026-12-15 · 로딩 화면과 재시도
 
-[테스트 커밋 f11fb24](https://github.com/crazyjamy/dustgame/commit/f11fb249bf5724bc8d417182ae30bf767968065f) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/7c4WrgmCaSL1jApqhnP9nkWEV8t1). 기존 별 아이콘, 공통 배경과 UI 서체, 18px 상태 제목, 14px 지연 안내와 48px 주 버튼을 적용했다. 게임에 저장된 언어를 우선하며 상태 안내와 재시도 버튼을 분리했다. 게임 준비 전 뒤쪽 버튼에 초점이 가지 않게 했다.
+[테스트 커밋 f11fb24](https://github.com/crazyjamy/dustgame/commit/f11fb249bf5724bc8d417182ae30bf767968065f) · Vercel success. 기존 별 아이콘, 공통 배경과 UI 서체, 18px 상태 제목, 14px 지연 안내와 48px 주 버튼을 적용했다. 게임에 저장된 언어를 우선하며 상태 안내와 재시도 버튼을 분리했다. 게임 준비 전 뒤쪽 버튼에 초점이 가지 않게 했다.
 
-npm run build:web 성공, npm test 816 통과, 실패 0, 건너뜀 0. 로컬 Chrome에서 한국어 320px와 영어 1024px로 모듈을 차단해 10초 전 버튼 숨김, 이후 Tab 초점 및 연결 복구 후 재시도 성공을 확인했다. [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 360px에서 생활 수첩 → 솔라 → 별 상세보기 → 함께 쓴 이야기로 진입해 성장 1/5와 엽서 1편을 확인했다. PC 재접속 후 홈 표시 정상. Vercel에서 10초 지연 재현 및 네이티브 실기기 미확인. 공개판 미반영.
+npm run build:web 성공, npm test 816 통과, 실패 0, 건너뜀 0. 로컬 Chrome에서 한국어 320px와 영어 1024px로 모듈을 차단해 10초 전 버튼 숨김, 이후 Tab 초점 및 연결 복구 후 재시도 성공을 확인했다. 일반 테스트 360px에서 생활 수첩 → 솔라 → 별 상세보기 → 함께 쓴 이야기로 진입해 성장 1/5와 엽서 1편을 확인했다. PC 재접속 후 홈 표시 정상. Vercel에서 10초 지연 재현 및 네이티브 실기기 미확인. 공개판 미반영.
 
 <a id="story-fonts-15"></a>
 
 ## 2026-12-15 · 한영 이야기 서체 테스트판
 
-DM Sans를 제거하고 기본 UI에는 Noto Sans KR, 이야기·편지 본문에는 Noto Serif KR을 적용했다. npm test 815개 통과, 실패 0, 건너뜀 0. [게임 변경 4e90536](https://github.com/crazyjamy/dustgame/commit/4e9053638b09023dcaf04d3bed57532777b82fc0) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/3g7Jaap348W4NFn79fSN88E3vw5m)
+DM Sans를 제거하고 기본 UI에는 Noto Sans KR, 이야기·편지 본문에는 Noto Serif KR을 적용했다. npm test 815개 통과, 실패 0, 건너뜀 0. [게임 변경 4e90536](https://github.com/crazyjamy/dustgame/commit/4e9053638b09023dcaf04d3bed57532777b82fc0) · Vercel success
 
-[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 기존 저장으로 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요를 열었다. 설정에서 English를 선택하고 같은 경로로 A letter sent를 열었다. 360×740에서 두 본문은 16px, 줄 높이 30.4px로 각각 7줄과 9줄이었다. 본문 가로 넘침 0px, 제목은 고딕, 본문은 명조로 확인했다. 1024px 영어 본문은 5줄이었고 확인 후 언어를 한국어로 복원했다. 휴대폰 실기기는 미확인.
+일반 테스트판 기존 저장으로 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요를 열었다. 설정에서 English를 선택하고 같은 경로로 A letter sent를 열었다. 360×740에서 두 본문은 16px, 줄 높이 30.4px로 각각 7줄과 9줄이었다. 본문 가로 넘침 0px, 제목은 고딕, 본문은 명조로 확인했다. 1024px 영어 본문은 5줄이었고 확인 후 언어를 한국어로 복원했다. 휴대폰 실기기는 미확인.
 
 <a id="webboot20"></a>
 
@@ -91,7 +95,7 @@ DM Sans를 제거하고 기본 UI에는 Noto Sans KR, 이야기·편지 본문�
 
 공개판은 처음에 자바스크립트 모듈 103개를 여러 단계로 요청했다. 4초가 지나면 초기화가 끝나지 않아도 빈 화면이 노출됐다. 웹 배포 시 esbuild로 진입 모듈을 하나로 묶고 파일명에 내용 해시를 붙였다. 준비가 끝날 때까지 진행 안내를 표시하고 10초부터 직접 다시 시도할 수 있다. 데이터와 보상 정책은 그대로다.
 
-- [테스트 317dd4d](https://github.com/crazyjamy/dustgame/commit/317dd4df5acee72629a26a4ff90d5448d17c21e2) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DMaVRXNaSQsvgKGpHfoEaGukY6xr) · npm run build:web 성공, npm test 814 통과, 실패 0, 건너뜀 0. [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요. 모바일 진입 후 PC에서 새로고침해 성장 1/5, 엽서 1편 유지 확인.
+- [테스트 317dd4d](https://github.com/crazyjamy/dustgame/commit/317dd4df5acee72629a26a4ff90d5448d17c21e2) · Vercel success · npm run build:web 성공, npm test 814 통과, 실패 0, 건너뜀 0. 일반 테스트에서 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요. 모바일 진입 후 PC에서 새로고침해 성장 1/5, 엽서 1편 유지 확인.
 - [공개 18e15ca](https://github.com/crazyjamy/dustgame/commit/18e15ca090b29a7676512296d0b06862ee5feb41) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49477413287) · npm run build:web 성공, npm test 786 통과, 실패 0, 건너뜀 0. [공개 게임](https://crazyjamy.github.io/dustgame/) 빌드 1.13.81-317dd4df-public.20과 game-1e03541f44f48061.mjs 확인. 모바일 생활 수첩 → 닫기 → 솔라 → 별 상세보기 → 함께 쓴 이야기에서 읽은 2편 확인. 새로고침 후 솔라와 아리아 유지.
 - 360×720 Chrome 신규 세션에서 홈 버튼 표시까지 배포 전 1.628초(1회), 배포 후 1.187·0.997·0.975초, 재방문 0.096~0.111초. 네트워크에 따라 달라진다. 공개 코드 로컬 비교에서 모듈별 150ms 지연 시 823~866ms → 259~265ms. 요청 차단 후 복구 시 다시 시도로 진입 확인. 최초 장시간 지연 자체의 원인은 단정할 수 없다. 네이티브 실기기와 영어 지연 화면은 미확인.
 
@@ -111,9 +115,9 @@ DM Sans를 제거하고 기본 UI에는 Noto Sans KR, 이야기·편지 본문�
 
 ## 2026-12-15 · 함께 쓴 이야기 목록
 
-첫 만남과 기록 구역 제목은 18px, 회차는 16px, 제목 아래 첫 행과 빈 안내까지는 8px로 통일했다. [간격 수정 ae8f3b9](https://github.com/crazyjamy/dustgame/commit/ae8f3b90bd728b00a9561d702d1bfc8706947d38) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/6rwthMDprtJmmBTZm2QEmHXbksuQ) · [영어 단수 수정 0e9bf41](https://github.com/crazyjamy/dustgame/commit/0e9bf416fa4688046dce6e1fc687009e56bd59b2) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/64MRaVULmadVVtUivASn2QcgcM9B). npm test 통과/실패/건너뜀은 812/0/0 → 811/1/0(추가한 검사의 따옴표 오류) → 수정 후 812/0/0.
+첫 만남과 기록 구역 제목은 18px, 회차는 16px, 제목 아래 첫 행과 빈 안내까지는 8px로 통일했다. [간격 수정 ae8f3b9](https://github.com/crazyjamy/dustgame/commit/ae8f3b90bd728b00a9561d702d1bfc8706947d38) · Vercel success · [영어 단수 수정 0e9bf41](https://github.com/crazyjamy/dustgame/commit/0e9bf416fa4688046dce6e1fc687009e56bd59b2) · Vercel success. npm test 통과/실패/건너뜀은 812/0/0 → 811/1/0(추가한 검사의 따옴표 오류) → 수정 후 812/0/0.
 
-[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요 → 이야기 목록으로 돌아왔다. 한국어 360px·PC 1024px에서 네 구역의 제목과 간격이 기준과 일치했고 열린 1편, 잠긴 4편과 조건을 확인했다. 영어 320px에서 1 chapter와 0 chapters를 확인하고 한국어로 복원했다. 네이티브 실기기 미확인. 저장·해금·보상 변경 및 공개 배포 없음.
+일반 테스트판에서 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요 → 이야기 목록으로 돌아왔다. 한국어 360px·PC 1024px에서 네 구역의 제목과 간격이 기준과 일치했고 열린 1편, 잠긴 4편과 조건을 확인했다. 영어 320px에서 1 chapter와 0 chapters를 확인하고 한국어로 복원했다. 네이티브 실기기 미확인. 저장·해금·보상 변경 및 공개 배포 없음.
 ## 2026-12-15 · 3-5 보관 중인 별의 성장 안내 공개 배포
 
 공개 커밋 `21d1a05`, 빌드 `1.13.81-67fb6dd5-public.18`. 공개판 자동 테스트 782개 통과 및 GitHub Pages 배포 성공. 공개 주소의 버전 파일·진입 HTML·성장 추천 모듈·화면 모듈이 검증한 파일과 일치했다. 기존 공개 저장으로 나리 → 별 단서에서 ‘다음에 만날 별’과 ‘단서 살펴보기’를 확인했다. 이 저장은 보관 중인 짝을 추천하는 조건에 해당하지 않았다. 솔라를 보관함에서 꺼낸 뒤 합치기 버튼까지 이어지는 경로는 테스트판 360px에서 확인했다. iOS·Android 실기기 검증은 대기한다. [성장 안내 기준](dust-growth.md#collection-growth-35)
@@ -122,7 +126,7 @@ DM Sans를 제거하고 기본 UI에는 Noto Sans KR, 이야기·편지 본문�
 
 ## 2026-12-15 · 이야기 읽기 간격
 
-공통 이전·목록·다음 버튼을 중앙에 8px 간격으로 모으고 본문 직후 버튼의 중복 여백을 제거해 12px로 맞췄다. 저장·보상과 공개판 변경 없음. [커밋 4d84ecb](https://github.com/crazyjamy/dustgame/commit/4d84ecbe254cb5e1bc71dfeac554142b3a12b065) · npm test 811 통과, 실패 0, 건너뜀 0 · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/H9Y5fu5tHCvYntEzF86cWFTcMLHm). [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 한국어 360×640에서 설정 → 은하계 성장 지도 → 성장 이야기 모아보기 → Lv.1–2 → 첫 편 → 다음 편으로 이동했다. 예상대로 첫 편 이전과 마지막 편 다음이 비활성화되고 1/2에서 2/2로 바뀌었다. 기본 폭에서 목록 복귀 확인. 로컬 모바일·PC 첫 편 진입 확인. 영어와 네이티브 실기기 미확인.
+공통 이전·목록·다음 버튼을 중앙에 8px 간격으로 모으고 본문 직후 버튼의 중복 여백을 제거해 12px로 맞췄다. 저장·보상과 공개판 변경 없음. [커밋 4d84ecb](https://github.com/crazyjamy/dustgame/commit/4d84ecbe254cb5e1bc71dfeac554142b3a12b065) · npm test 811 통과, 실패 0, 건너뜀 0 · Vercel success. 일반 테스트판 한국어 360×640에서 설정 → 은하계 성장 지도 → 성장 이야기 모아보기 → Lv.1–2 → 첫 편 → 다음 편으로 이동했다. 예상대로 첫 편 이전과 마지막 편 다음이 비활성화되고 1/2에서 2/2로 바뀌었다. 기본 폭에서 목록 복귀 확인. 로컬 모바일·PC 첫 편 진입 확인. 영어와 네이티브 실기기 미확인.
 
 ## 2026-12-15 · 3-5 보관 중인 별의 성장 안내 수정
 
