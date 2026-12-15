@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[홈 별 선택 팝업 · 테스트판](log.md#star-quick15)
+
 [별 도감 카드 영어 마릿수 · 테스트판](log.md#catalog-star-units)
 
 [은하계 홈 상단과 설치물 터치 영역 공개 반영](log.md#home-public26)

@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="star-quick15"></a>
+
+## 2026-12-15 · 홈에서 별을 누른 뒤 빠른 조작
+
+별 이름과 레벨, 성장 단계와 희귀도를 두 줄로 묶고 골드 타이머를 오른쪽에 두었다. 모바일은 아래에 별 상세보기·보관하기·별 합치기 버튼을 같은 폭으로 배치하고 아이콘에 한영 이름을 추가했다. PC에서는 한 줄 배치를 유지한다. 합치기 조건·저장·보상과 설치물 팝업은 변경하지 않았다.
+
+[테스트 dff8c5a](https://github.com/crazyjamy/dustgame/commit/dff8c5aa26a2aa3cde8d0ad5fa140e01bab2a358) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/53t4rKYBsUfobtDQvETCi3LJg7SM). npm run build:web 성공, npm test 831 통과, 실패 0, 건너뜀 0. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 한국어 생활 수첩 닫기 → 솔라 → 별 상세보기에서 솔라 상세와 성장 1/5를 확인했다. 360px에서 버튼 95×49px, 1024px에서 104×44px, 골드 안내 44×44px. 로컬 한영 320·360·390·430·768·1024px 확인. 격리 저장에서 골드 안내, 상세보기, 보관 실행과 합치기 진입을 확인했다. 실제 합치기, 네이티브 실기기는 미확인. 공개판 미반영.
+
 <a id="catalog-star-units"></a>
 
 ## 2026-12-15 · 별 도감 카드 영어 마릿수
