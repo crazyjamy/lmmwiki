@@ -13,6 +13,14 @@
 
 - 원문 근거: [rooms.mjs](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/rooms.mjs), [field-book.mjs](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/field-book.mjs). [원본 소스 보존](../raw/2026-12-13-galaxy-story-originals/rooms.mjs).
 
+<a id="growth-55"></a>
+
+## 2026-12-15 · 테스트판 성장 이야기 100편
+
+[공개판 18a3cc4](https://github.com/crazyjamy/dustgame/commit/18a3cc4fb97f3f2badf5a85e156ab183f34ec1bf)은 기존 11편이다. [테스트판 원고](https://github.com/crazyjamy/dustgame/blob/5ff4deedb4ec407ad3b15fd05041f4e81d1303c0/web/galaxy-stories.mjs)는 89편을 더해 Lv.1~100에 한 편씩 연결한다. 추가 89편은 읽음만 기록한다. 아래 미구현 표기는 공개판 및 작성 당시 기준이다.
+
+5-5에서는 확장 저장이 성공하면 해당 레벨의 **새 이야기 읽기** 버튼을 제공한다. 직접 열 때 읽음으로 기록하고, 10레벨마다 지급하는 보상은 기존처럼 별도로 한 번만 받는다. [검증 기록](log.md#growth-55)
+
 ## 현행 공개 정책
 
 - **후속 편집본:** [신규 원고 21편 보완본](#revised-stories-20261213). 기존 11편 및 기존 신규 초안 전체 보존. 공개에 신규 89편 미구현.

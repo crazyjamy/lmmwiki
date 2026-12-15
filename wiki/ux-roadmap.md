@@ -40,6 +40,7 @@
 | 5-2 · 설치물 강화 비용·효과·이야기 | 테스트판 DEV 및 로컬 360px 확인 | [표시 기준](room-furniture.md#upgrade-52) · [강화·재접속](log.md#upgrade-52) |
 | 5-3 · 장식 비교·제작·재장착 | 테스트판 DEV 및 로컬 360px 확인 | [장식 관리](room-furniture.md#ornaments-53) · [온실·행성 고리 검증](log.md#ornaments-53) |
 | 5-4 · 공간 이동·분산과 선호 가구 | 테스트판 DEV 및 로컬 브라우저 확인 | [배치 기준](room-furniture.md#zones-54) · [분산·재접속](log.md#zones-54) |
+| 5-5 · 은하계 확장과 성장 이야기 | 테스트판 DEV 및 로컬 브라우저 확인 | [확장 결과](design/screens.md#growth-55) · [이야기와 보상](log.md#growth-55) |
 | 6 · 장기 성장 및 경제 | 제안 | 성장 단계별 생산·소비·잉여와 선택지 |
 | 7 · 전체 UX·디자인 시스템·모바일 | 제안 | 공통 컴포넌트·토큰 및 iOS·Android 터치·스크롤·안전 영역 |
 
