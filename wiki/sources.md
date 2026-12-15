@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+[별 도감 한영 검증과 테스트 커밋](log.md#catalog-count15)
+
 [명조 적용 범위 공개 배포와 한영 모바일 확인](log.md#scope-public23)
 
 [이야기·엽서 명조 적용 범위 · 테스트판](log.md#story-scope15)

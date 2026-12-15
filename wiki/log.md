@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="catalog-count15"></a>
+
+## 2026-12-15 · 별 도감 상단과 조합 수첩
+
+[테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 생활 수첩 닫기 → 모은 별 → 별 도감으로 진입했다. 386×667 한국어와 영어의 같은 저장은 솔라 두 마리·발견 한 종류였다. 상단 ‘보유 중인 별 2마리’와 ‘2 stars owned’, 필터 ‘발견 1/50’과 ‘Found 1/50’을 확인했다. 조합 수첩과 Recipe journal 옆에는 화살표가 하나였고, 두 버튼 모두 조합 목록을 열었다. 영어 성장 완료 필터는 ‘Fully grown 0’, 빈 안내는 ‘No fully grown stars yet.’였다. 1024px 영어 상단 확인 후 한국어 복원. 네이티브 실기기는 미확인.
+
+[도감 수정](https://github.com/crazyjamy/dustgame/commit/78833308781a679168de9ee3ef7b4b131360db40) · [영어 필터 수정](https://github.com/crazyjamy/dustgame/commit/f25fe8e853925406638051269a0fb11baaf4b926) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DdmiukpjwobPvHR5UYpGMcyTU6Dv). 두 커밋 각각 npm run build:web 성공, npm test 827 통과, 실패 0, 건너뜀 0.
+
 ## 2026-12-15 · 4-2 재접속 및 4-3 선호 재료 표시
 
 [4-2 일반 저장 재접속](dust-growth.md#bond-ux-42) 및 [4-3 개체별 선물 안내](dust-growth.md#bond-ux-43)를 확인했다. 테스트판 `501f234`, 회귀 테스트 823개 통과. 공개 배포 대기.
