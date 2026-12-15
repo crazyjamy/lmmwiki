@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="scope-public23"></a>
+
+## 2026-12-15 · 이야기와 엽서 명조 적용 범위 공개 배포
+
+[테스트판의 서체 범위](#story-scope15)를 반영했다. [공개 커밋 54ade12](https://github.com/crazyjamy/dustgame/commit/54ade1229cfaf6cd079657dd886bb0032e6bbc6f) · npm run build:web 성공 · npm test 788 통과, 실패 0, 건너뜀 0 · [GitHub Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49483852220) · [공개 버전](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-98f2f6ce-public.23 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) 360×740에서 한국어·영어로 같은 기록을 열었다. 생활 수첩의 솔라와 아리아 그림자 놀이 기록은 Noto Sans KR, 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요(A letter sent)와 모은 별 → 엽서 → 이야기 엽서 → 어제의 별빛(Yesterday’s Starlight) 본문은 Noto Serif KR이었다. 여섯 본문 모두 서체 로드 확인, 가로 넘침 0px. 기존 공개 저장에서 다른 탭 변경 안내가 떠 최신 기록 불러오기로 진행했다. 확인 후 언어를 한국어로 복원했다. iOS·Android 실기기는 미확인.
+
 <a id="life-return15"></a>
 
 ## 2026-12-15 · 은하계 생활 수첩 복귀 화면

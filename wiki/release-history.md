@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+[명조 적용 범위 공개 배포와 한영 모바일 확인](log.md#scope-public23) · 1.13.81-98f2f6ce-public.23
+
 [한영 이야기 서체 공개 배포](log.md#public-fonts21) · 1.13.81-4e905363-public.21
 
 [2026-12-15 · 공개판 1.13.81-f11fb249-public.22 · 로딩 화면과 재시도](log.md#startup-public22)
