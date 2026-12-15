@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+[2026-12-15 · 공개판 1.13.81-d5540918-public.24 · 복귀 생활 수첩](log.md#journal-public24)
+
 [명조 적용 범위 공개 배포와 한영 모바일 확인](log.md#scope-public23) · 1.13.81-98f2f6ce-public.23
 
 [한영 이야기 서체 공개 배포](log.md#public-fonts21) · 1.13.81-4e905363-public.21

@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[은하계 생활 수첩 공개 반영과 수령 검증](log.md#journal-public24)
+
 [명조 적용 범위 공개 배포와 한영 모바일 확인](log.md#scope-public23)
 
 [복귀 생활 수첩과 반짝이 수령 · 테스트판](log.md#life-return15)

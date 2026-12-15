@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="journal-public24"></a>
+
+## 2026-12-15 · 은하계 생활 수첩 공개 반영
+
+[테스트판 d554091](log.md#life-return15)의 복귀 보상 우선 배치, 48px 보상 버튼, 16px 기록 본문과 날짜 간격, 이전 기록 구분을 [공개 커밋 10c1af8](https://github.com/crazyjamy/dustgame/commit/10c1af8a7cee4278449b76e9b5443a976ad3eac3)에 반영했다. npm run build:web 성공, npm test 790 통과, 실패 0, 건너뜀 0. [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49484340494) 및 [공개 빌드 1.13.81-d5540918-public.24](https://crazyjamy.github.io/dustgame/VERSION.json) 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)의 독립 Chrome 세션에서 은하계로 가기 → 하루 뒤 복귀 재현 → 생활 수첩 자동 열림 → 반짝이 1개 받기 → 새로고침 → 생활 수첩으로 확인했다. 한국어 320px와 영어 1024px 모두 반짝이가 6개에서 7개로 늘고 재접속 후 7개가 유지됐다. 기록은 이전 기록에 표시되고 수령 버튼은 다시 나타나지 않았다. 기존 사용자 저장과 지급 정책은 변경하지 않았다. 네이티브 실기기 미확인.
+
 <a id="scope-public23"></a>
 
 ## 2026-12-15 · 이야기와 엽서 명조 적용 범위 공개 배포
