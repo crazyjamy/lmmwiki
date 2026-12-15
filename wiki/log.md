@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="life-return15"></a>
+
+## 2026-12-15 · 은하계 생활 수첩 복귀 화면
+
+받을 반짝이를 복귀 기록 위에 표시하고 48px 보상 버튼을 적용했다. 날짜와 첫 기록 사이 8px, 생활 기록 고딕 본문 16px, 보관 안내 12px로 정리했다. 분류 중복을 줄이고 지난 기록은 ‘이전 기록’으로 표시한다. 지급량과 읽음 저장 정책은 유지한다.
+
+[테스트 d554091](https://github.com/crazyjamy/dustgame/commit/d5540918df5807a09c27d731b1fa1a2abe68d884) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/9bZswdGfJhJaGv19K55Kkxmt1ajq) · npm run build:web 성공, npm test 822 통과, 실패 0, 건너뜀 0. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 360px에서 로딩 후 자동 수첩 → 자리를 비운 동안 → 닫기 → 새로고침 → 생활 수첩. 첫 기록 간격 20→8px, 본문 14→16px 확인. 재열람 때 부재 구역이 사라지고 이전 기록을 확인했다. PC 1024px 가로 넘침 없음. 격리된 로컬 Chrome 한국어 320px·영어 1024px에서 하루 뒤 복귀를 재현해 반짝이 수령 6→7, 새로고침 후 7 유지 및 수령 버튼 미노출 확인. 일반 테스트판에서는 미수령 반짝이가 없어 수령 자체는 미확인. 네이티브 실기기 미확인. 공개판 미반영.
+
 <a id="story-scope15"></a>
 
 ## 2026-12-15 · 이야기와 엽서 명조 적용 범위

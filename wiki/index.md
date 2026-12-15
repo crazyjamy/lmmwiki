@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[복귀 생활 수첩과 반짝이 수령 · 테스트판](log.md#life-return15)
+
 [이야기·엽서 명조 적용 범위 · 테스트판](log.md#story-scope15)
 
 [한영 이야기 서체 공개 배포](log.md#public-fonts21)
