@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="public-fonts21"></a>
+
+## 2026-12-15 · 한영 이야기 서체 공개 배포
+
+[테스트판 서체 변경](#story-fonts-15)만 공개판에 반영했다. 한영 UI는 Noto Sans KR, 이야기 본문은 Noto Serif KR을 쓴다. npm run build:web 성공, npm test 787 통과, 실패 0, 건너뜀 0. [공개 커밋 1d82504](https://github.com/crazyjamy/dustgame/commit/1d8250478c2d70916a2643e881ef83042533e2f9) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49482254203) · [공개 버전](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-4e905363-public.21 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)에서 생활 수첩 닫기 → 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요로 진입하고 영어로 전환해 A letter sent를 열었다. 360×740에서 제목은 고딕, 본문은 명조 16px, 줄 높이는 30.4px였다. 한글 7줄, 영어 9줄로 테스트판과 같았고 가로 넘침은 0px였다. 1024px 영어는 5줄이었다. 설정은 한국어로 복원했다. 휴대폰 실기기는 미확인.
+
 <a id="startup-public22"></a>
 
 ## 2026-12-15 · 로딩 화면과 재시도 공개 반영

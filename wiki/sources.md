@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+[공개 커밋 1d82504](https://github.com/crazyjamy/dustgame/commit/1d8250478c2d70916a2643e881ef83042533e2f9) · [한영 이야기 서체 공개 배포](log.md#public-fonts21)
+
 <a id="bond-ux-42-source"></a>
 
 ## 2026-12-15 · 별 개성·선호 선물 UX 근거

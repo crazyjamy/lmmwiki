@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+[한영 이야기 서체 공개 배포](log.md#public-fonts21) · 1.13.81-4e905363-public.21
+
 [2026-12-15 · 공개판 1.13.81-f11fb249-public.22 · 로딩 화면과 재시도](log.md#startup-public22)
 
 [2026-12-15 · 공개판 1.13.81-317dd4df-public.20 · 웹 첫 접속](log.md#webboot20)

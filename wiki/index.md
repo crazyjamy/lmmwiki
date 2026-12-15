@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[한영 이야기 서체 공개 배포](log.md#public-fonts21)
+
 [로딩 화면과 재시도 공개 반영](log.md#startup-public22)
 
 [4-1 별 50종 개성·교감 대조](dust-growth.md#bond-ux-41-audit) · [4-2 선호 선물 기억 테스트판](dust-growth.md#bond-ux-42) · 2026-12-15
