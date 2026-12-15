@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[4-1 별 50종 개성·교감 대조](dust-growth.md#bond-ux-41-audit) · [4-2 선호 선물 기억 테스트판](dust-growth.md#bond-ux-42) · 2026-12-15
+
 [로딩 화면과 지연 시 재시도 · 테스트판](log.md#startupux15)
 
 [한영 이야기 서체와 모바일 편지 비교 · 테스트판](log.md#story-fonts-15)

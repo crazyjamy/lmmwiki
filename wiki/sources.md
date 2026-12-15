@@ -6,6 +6,15 @@
 
 # 자료 목록과 출처
 
+<a id="bond-ux-42-source"></a>
+
+## 2026-12-15 · 별 개성·선호 선물 UX 근거
+
+- 프로젝트 담당자 4-1 전수 검토 요청 및 4-2 개선 승인. 이전 저장의 일괄 이관은 요구하지 않으나 기록 삭제는 수행하지 않았다.
+- 공개 코드 기준 [18e15ca](https://github.com/crazyjamy/dustgame/commit/18e15ca090b29a7676512296d0b06862ee5feb41): [개성](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/dust-character.mjs), [생활·친구](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/dust-life.mjs), [선물](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/star-gifts.mjs), [반응](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/portrait-reactions.mjs), [이야기 감정](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/story-emotions.mjs).
+- 테스트 코드 [2dd8868](https://github.com/crazyjamy/dustgame/commit/2dd88685db769df8155c5247b3acbedf78f3271e): [선호 선물 기억](https://github.com/crazyjamy/dustgame/blob/2dd88685db769df8155c5247b3acbedf78f3271e/web/gift-memory.mjs), [50종 회귀 검사](https://github.com/crazyjamy/dustgame/blob/2dd88685db769df8155c5247b3acbedf78f3271e/tests/gift-memory.test.mjs). Vercel success 및 [확인 범위](dust-growth.md#bond-ux-42), 테스트 주소 비공개.
+
+
 2026-12-15 · [게임 변경 4e90536](https://github.com/crazyjamy/dustgame/commit/4e9053638b09023dcaf04d3bed57532777b82fc0) · [한영 서체 검증](log.md#story-fonts-15)
 
 [친구 기록 안내와 읽기 하단 바 변경](https://github.com/crazyjamy/dustgame/commit/747cd2e7c7eef78c6cc0e5740e9467468ca655b6) · [모바일 검증](log.md#reader-dock-20261214)
