@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[웹 첫 접속 로딩 개선 · 공개판](log.md#webboot20)
+
 [이야기 읽기·목록 공개 반영](log.md#public-story19)
 
 [함께 쓴 이야기 목록 · 테스트판](log.md#storylist15)

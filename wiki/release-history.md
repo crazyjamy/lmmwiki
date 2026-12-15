@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+[2026-12-15 · 공개판 1.13.81-317dd4df-public.20 · 웹 첫 접속](log.md#webboot20)
+
 [2026-12-15 · 공개판 1.13.81-0e9bf416-public.19 · 이야기 읽기와 목록 검증](log.md#public-story19)
 
 <a id="public-integrated-20261212"></a>

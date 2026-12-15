@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="webboot20"></a>
+
+## 2026-12-15 · 웹 첫 접속 지연 개선
+
+공개판은 처음에 자바스크립트 모듈 103개를 여러 단계로 요청했다. 4초가 지나면 초기화가 끝나지 않아도 빈 화면이 노출됐다. 웹 배포 시 esbuild로 진입 모듈을 하나로 묶고 파일명에 내용 해시를 붙였다. 준비가 끝날 때까지 진행 안내를 표시하고 10초부터 직접 다시 시도할 수 있다. 데이터와 보상 정책은 그대로다.
+
+- [테스트 317dd4d](https://github.com/crazyjamy/dustgame/commit/317dd4df5acee72629a26a4ff90d5448d17c21e2) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DMaVRXNaSQsvgKGpHfoEaGukY6xr) · npm run build:web 성공, npm test 814 통과, 실패 0, 건너뜀 0. [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요. 모바일 진입 후 PC에서 새로고침해 성장 1/5, 엽서 1편 유지 확인.
+- [공개 18e15ca](https://github.com/crazyjamy/dustgame/commit/18e15ca090b29a7676512296d0b06862ee5feb41) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49477413287) · npm run build:web 성공, npm test 786 통과, 실패 0, 건너뜀 0. [공개 게임](https://crazyjamy.github.io/dustgame/) 빌드 1.13.81-317dd4df-public.20과 game-1e03541f44f48061.mjs 확인. 모바일 생활 수첩 → 닫기 → 솔라 → 별 상세보기 → 함께 쓴 이야기에서 읽은 2편 확인. 새로고침 후 솔라와 아리아 유지.
+- 360×720 Chrome 신규 세션에서 홈 버튼 표시까지 배포 전 1.628초(1회), 배포 후 1.187·0.997·0.975초, 재방문 0.096~0.111초. 네트워크에 따라 달라진다. 공개 코드 로컬 비교에서 모듈별 150ms 지연 시 823~866ms → 259~265ms. 요청 차단 후 복구 시 다시 시도로 진입 확인. 최초 장시간 지연 자체의 원인은 단정할 수 없다. 네이티브 실기기와 영어 지연 화면은 미확인.
+
 ## 2026-12-15 · 4-1 솔라와 움브라의 선물 경험 점검
 
 두 별의 첫 선호 선물 대사, 개별 기록, 목록에서 다음 단서로 이동하는 경로를 테스트판 360px에서 확인했다. 4-2 후보는 발견한 재료와 고유 반응이 다시 보이도록 선물 기억 본문을 보완하는 것이다. [실화면 비교 및 검증 범위](dust-growth.md#bond-ux-41).
