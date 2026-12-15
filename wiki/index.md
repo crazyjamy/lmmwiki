@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[별 도감 상단·조합 수첩 공개판 한영 확인](log.md#catalog-public25)
+
 [별 도감 상단과 조합 수첩 · 테스트판](log.md#catalog-count15)
 
 [생활 수첩을 닫은 뒤 은하계 홈 · 테스트판](log.md#home-targets15)

@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="catalog-public25"></a>
+
+## 2026-12-15 · 별 도감 상단·조합 수첩 공개 반영
+
+[테스트판에서 검증한 도감 상단과 조합 수첩 및 영어 필터](#catalog-count15)를 [공개 커밋 5b63e50](https://github.com/crazyjamy/dustgame/commit/5b63e5071d789e56450aa7b5130abaa5783f97fa)에 반영했다. npm run build:web 성공, npm test 791 통과·실패 0·건너뜀 0. [GitHub Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49497996721) 및 [공개 버전](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-f25fe8e8-public.25 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) 386×667 브라우저에서 생활 수첩 닫기 → 모은 별 → 별 도감. 솔라와 아리아 각 1마리인 같은 저장에서 한국어 상단은 ‘보유 중인 별 2마리’, 영어는 ‘2 stars owned’였다. 발견 필터 2/50, 성장 완료 0을 확인했다. ‘조합 수첩’과 ‘Recipe journal’ 옆 화살표는 각각 하나였고 양쪽에서 두 별의 조합 목록이 열렸다. 영어 ‘Fully grown 0’과 ‘Farewells 0’의 빈 결과 안내도 영어로 표시됐다. 언어는 한국어로 복원했다. 기존 개별 별 카드에는 영어 단수 ‘1 stars’가 남아 있다. 휴대폰 실기기는 미확인.
+
 <a id="catalog-count15"></a>
 
 ## 2026-12-15 · 별 도감 상단과 조합 수첩
