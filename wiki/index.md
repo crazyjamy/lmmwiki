@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[이야기 읽기 화면 간격 · 테스트판](log.md#reader-spacing15)
+
 [주간 UX 개선 로드맵과 2~7단계 현황](ux-roadmap.md) · [2-5 반복 탐험 경제 검토](currency-adventure.md#repeat-economy-25) · 2026-12-15
 
 [2-3 목적지별 발견 임무와 도안 단서](currency-adventure.md#expedition-discoveries-23) · 공개판 · [배포 및 검증](log.md#expedition-discoveries-public-25)

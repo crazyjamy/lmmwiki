@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="reader-spacing15"></a>
+
+## 2026-12-15 · 이야기 읽기 간격
+
+공통 이전·목록·다음 버튼을 중앙에 8px 간격으로 모으고 본문 직후 버튼의 중복 여백을 제거해 12px로 맞췄다. 저장·보상과 공개판 변경 없음. [커밋 4d84ecb](https://github.com/crazyjamy/dustgame/commit/4d84ecbe254cb5e1bc71dfeac554142b3a12b065) · npm test 811 통과, 실패 0, 건너뜀 0 · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/H9Y5fu5tHCvYntEzF86cWFTcMLHm). [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 한국어 360×640에서 설정 → 은하계 성장 지도 → 성장 이야기 모아보기 → Lv.1–2 → 첫 편 → 다음 편으로 이동했다. 예상대로 첫 편 이전과 마지막 편 다음이 비활성화되고 1/2에서 2/2로 바뀌었다. 기본 폭에서 목록 복귀 확인. 로컬 모바일·PC 첫 편 진입 확인. 영어와 네이티브 실기기 미확인.
+
 ## 2026-12-15 · 3-5 보관 중인 별의 성장 안내 수정
 
 테스트판에서 합칠 짝이 이미 보관함에 있는데도 다시 조합하도록 안내하는 문제를 수정했다. [솔라 조합·보관·복귀 실화면 검증과 범위](dust-growth.md#collection-growth-35). 자동 테스트 810개 통과. 공개 배포 승인 대기.
