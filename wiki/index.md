@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[6단계 공개 검증](log.md#economy-65) · [최고 레벨의 설치물 관리](design/screens.md#economy-63) · 2026-12-15
+
 [5단계 공개 검증](log.md#public-stage5) · [설치물과 성장 이야기](ux-roadmap.md) · 2026-12-15
 
 [5단계 설치물·은하계 성장 통합 검증](log.md#integration-56) · [주간 UX 로드맵](ux-roadmap.md)
