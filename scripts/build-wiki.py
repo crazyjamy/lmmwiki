@@ -100,7 +100,8 @@ def headings(content, level='h2'):
     return found
 
 
-DATED = re.compile(r'^(\d{4}-\d{2}-\d{2}) · (.+)$', re.S)
+# 제목 앞 날짜는 'YYYY-MM-DD · 제목'과 'YYYY-MM-DD 제목' 두 형식을 같은 모양으로 보여 준다
+DATED = re.compile(r'^(\d{4}-\d{2}-\d{2})(?: · | )(.+)$', re.S)
 
 
 def section_links(items):
@@ -119,7 +120,7 @@ def section_links(items):
 def mark_dates(content):
     """본문 h2·h3 앞의 날짜를 보조 정보 줄로 나눈다."""
     return re.sub(
-        r'(<h([23]) id="[^"]+"[^>]*>)(\d{4}-\d{2}-\d{2}) · ',
+        r'(<h([23]) id="[^"]+"[^>]*>)(\d{4}-\d{2}-\d{2})(?: · | )',
         r'\1<span class="heading-date">\3</span>',
         content,
     )
@@ -137,6 +138,65 @@ def link_rows(content):
         return '<ul class="link-row">' + ''.join(f'<li>{a}</li>' for a in links) + '</ul>'
 
     return re.sub(r'<p>(.*?)</p>', row, head) + sep + rest
+
+
+# 첫 화면에서 맨 위에 보여 줄 최근 소식 수
+HOME_RECENT = 6
+# 첫 화면에서 길잡이로 먼저 보여 줄 구역(이 순서). 나머지 날짜별 구역은 '지난 소식'에 접어 둔다.
+HOME_LEAD = ['주제별-문서']
+HOME_TAIL = ['디자인-시스템', '관리-문서', '한눈에-보기']
+
+
+def top_level_blocks(fragment):
+    """HTML 조각을 맨 바깥 블록(문단·목록·표 등) 단위로 나눈다. 중첩 목록은 한 블록으로 둔다."""
+    blocks, depth, start = [], 0, None
+    for tag in re.finditer(r'<(/?)(ul|ol|p|div|table|blockquote|details)\b[^>]*>', fragment):
+        if not tag.group(1):
+            if depth == 0:
+                start = tag.start()
+            depth += 1
+        else:
+            depth -= 1
+            if depth == 0 and start is not None:
+                blocks.append(fragment[start:tag.end()] + '\n')
+                start = None
+    return blocks
+
+
+def home_layout(content):
+    """첫 화면: 주제별 문서 → 최근 소식 → 안내 구역 → 접힌 지난 소식 순으로 다시 놓는다.
+
+    wiki/index.md는 새 소식을 맨 위에 추가하는 방식 그대로 두고, 화면 배치만 바꾼다.
+    지난 소식의 제목은 h3로 낮춰 오른쪽 목차에서 빼고, id는 그대로 둔다.
+    """
+    title, sep, rest = content.partition('</h1>')
+    title += sep
+    head, _, rest = rest.partition('<h2')
+    sections = {}
+    order = []
+    for chunk in re.split(r'(?=<h2 )', '<h2' + rest if rest else ''):
+        anchor = re.match(r'<h2 id="([^"]+)"', chunk)
+        if anchor:
+            sections[anchor.group(1)] = chunk
+            order.append(anchor.group(1))
+    blocks = top_level_blocks(head)
+    recent, older = blocks[:HOME_RECENT], blocks[HOME_RECENT:]
+    log_href = 'wiki/log.html'
+    parts = [title, *(sections.pop(k) for k in HOME_LEAD if k in sections)]
+    parts.append(
+        '<h2 id="최근-소식">최근 소식</h2>\n' + ''.join(recent)
+        + f'<p class="more-link"><a href="{log_href}">전체 변경 기록 보기</a></p>\n'
+    )
+    parts += [sections.pop(k) for k in HOME_TAIL if k in sections]
+    archived = [sections[k] for k in order if k in sections]
+    if older or archived:
+        demoted = [re.sub(r'<(/?)h2\b', r'<\1h3', s) for s in archived]
+        parts.append(
+            '<h2 id="지난-소식">지난 소식</h2>\n'
+            '<details class="home-archive"><summary>지난 소식 펼치기</summary>\n'
+            + ''.join(older) + ''.join(demoted) + '</details>\n'
+        )
+    return ''.join(parts)
 
 
 def page_sidebar(destination, sections=()):
@@ -239,12 +299,12 @@ def render(source):
     if source.parent == Path('wiki/design'):
         for anchor in re.findall(r'id="([^"]+)"', content):
             DESIGN_ANCHORS.setdefault(anchor, destination)
+    if destination == OUTPUT / 'index.html':
+        content = home_layout(link_rows(content))
     sections = headings(content)
     content = mark_dates(content)
     # 표는 목록 그룹 면(가로 스크롤) 안에서 폭을 꽉 채워 행 구분선이 끊기지 않게 한다
     content = content.replace('<table>', '<div class="table-wrap"><table>').replace('</table>', '</table></div>')
-    if destination == OUTPUT / 'index.html':
-        content = link_rows(content)
     title = html.escape(markdown.splitlines()[0].removeprefix('# '))
     css = relative_url(destination, OUTPUT / 'wiki.css')
     main_class = ' class="wiki-home"' if destination == OUTPUT / 'index.html' else ''
