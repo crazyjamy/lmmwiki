@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[별 도감 카드 영어 마릿수 공개 배포](log.md#units-public27)
+
 [홈 별 선택 팝업 · 테스트판](log.md#star-quick15)
 
 [별 도감 카드 영어 마릿수 · 테스트판](log.md#catalog-star-units)

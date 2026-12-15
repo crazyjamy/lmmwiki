@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="units-public27"></a>
+
+## 2026-12-15 · 개별 별 카드 영어 마릿수 공개 배포
+
+[테스트판에서 확인한 단복수 변경](#catalog-star-units)을 [공개 커밋 fbe62ad](https://github.com/crazyjamy/dustgame/commit/fbe62ad00374d113efeb42f939094ecfcc22c36c)에 반영했다. npm run build:web 성공, npm test 795 통과·실패 0·건너뜀 0. [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49504113938) 및 [공개 버전](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-ed64b4f3-public.27 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)에서 독립 Chrome 모바일 영어 세션(386×667)에 솔라 1마리·움브라 2마리 샘플 저장을 사용했다. 모은 별 → 별 도감에서 같은 화면의 Sola 카드에 1 star, Umbra 카드에 2 stars가 표시되는 것을 카드 본문과 화면 캡처로 확인했다. 휴대폰 실기기는 미확인.
+
 <a id="star-quick15"></a>
 
 ## 2026-12-15 · 홈에서 별을 누른 뒤 빠른 조작
