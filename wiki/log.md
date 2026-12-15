@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="storylist15"></a>
+
+## 2026-12-15 · 함께 쓴 이야기 목록
+
+첫 만남과 기록 구역 제목은 18px, 회차는 16px, 제목 아래 첫 행과 빈 안내까지는 8px로 통일했다. [간격 수정 ae8f3b9](https://github.com/crazyjamy/dustgame/commit/ae8f3b90bd728b00a9561d702d1bfc8706947d38) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/6rwthMDprtJmmBTZm2QEmHXbksuQ) · [영어 단수 수정 0e9bf41](https://github.com/crazyjamy/dustgame/commit/0e9bf416fa4688046dce6e1fc687009e56bd59b2) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/64MRaVULmadVVtUivASn2QcgcM9B). npm test 통과/실패/건너뜀은 812/0/0 → 811/1/0(추가한 검사의 따옴표 오류) → 수정 후 812/0/0.
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요 → 이야기 목록으로 돌아왔다. 한국어 360px·PC 1024px에서 네 구역의 제목과 간격이 기준과 일치했고 열린 1편, 잠긴 4편과 조건을 확인했다. 영어 320px에서 1 chapter와 0 chapters를 확인하고 한국어로 복원했다. 네이티브 실기기 미확인. 저장·해금·보상 변경 및 공개 배포 없음.
+
 <a id="reader-spacing15"></a>
 
 ## 2026-12-15 · 이야기 읽기 간격
