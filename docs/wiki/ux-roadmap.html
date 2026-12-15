@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>별이 머무는 곳 · 주간 UX 개선 로드맵 · 별이 머무는 곳</title>
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
+<a href="../index.html" class="wiki-brand">별이 머무는 곳</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
+<a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
+</nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html" aria-current="page">주간 UX 로드맵</a><ul class="side-sections"><li><a href="#갱신-방법">갱신 방법</a></li></ul></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<main><h1 id="별이-머무는-곳--주간-ux-개선-로드맵">별이 머무는 곳 · 주간 UX 개선 로드맵</h1>
+<ul>
+<li>기준 날짜: 2026-12-15 (한국)</li>
+<li>최종 수정일: 2026-12-15</li>
+<li>출처: 단계별 근거는 아래 표의 링크, <a href="log.html">변경 기록</a></li>
+</ul>
+<p>수집·성장·탐험·제작·꾸미기·이야기를 연결하고 짧은 플레이에서도 다음 발견이나 성장 목표를 알아볼 수 있게 한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>현재 상태</th>
+<th>확인 근거 또는 다음 판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · 탐험·수집·제작·선물 연결</td>
+<td>공개 완료</td>
+<td><a href="log.html#expedition-return-public-20261214">1-8 공개 검증</a></td>
+</tr>
+<tr>
+<td>2-1 · 장소별 콘텐츠 전수 점검</td>
+<td>점검 완료</td>
+<td>세 장소의 발견 임무 6개·도안 3종·설치물 이야기 15편</td>
+</tr>
+<tr>
+<td>2-2 · 출발 시간·보상·별빛 안내</td>
+<td>공개 완료</td>
+<td><a href="log.html#expedition-departure-public-22">2-2 공개 검증</a></td>
+</tr>
+<tr>
+<td>2-3 · 발견 임무·도안 단서</td>
+<td>공개 완료</td>
+<td><a href="log.html#expedition-discoveries-public-25">공개 커밋과 배포</a></td>
+</tr>
+<tr>
+<td>2-4 · 발견 완료와 재접속</td>
+<td>세 장소 확인 완료</td>
+<td><a href="log.html#expedition-discoveries-24">작은 소행성</a> · <a href="log.html#expedition-discoveries-public-25">감람석 능선·달의 바다</a></td>
+</tr>
+<tr>
+<td>2-5 · 반복 탐험과 경제</td>
+<td>공개 코드 기준 검토 완료</td>
+<td><a href="currency-adventure.html#repeat-economy-25">150회 실행 결과 및 제안</a>. 보상 조정은 미확정</td>
+</tr>
+<tr>
+<td>2-6 · 발견 완료 후 다음 행동</td>
+<td>공개 완료</td>
+<td><a href="currency-adventure.html#repeat-ux-26">작은 소행성 세 상태와 귀환 경로</a>. 재료 소진은 2-7에서 확인</td>
+</tr>
+<tr>
+<td>2-7 · 재료를 모두 쓴 뒤의 반복 탐험</td>
+<td>공개 완료</td>
+<td><a href="currency-adventure.html#repeat-ux-27">2-7 재료 소진 검증</a>. 다음 검증 후보는 실기기 터치·스크롤·안전 영역</td>
+</tr>
+<tr>
+<td>2-8 · 공개판 탐험 실기기 점검</td>
+<td>실기기 검증 대기</td>
+<td><a href="log.html#expedition-physical-28">항목별 확인 상태</a>. 공개 코드 점검 완료, iOS·Android 실기기 0건</td>
+</tr>
+<tr>
+<td>3 · 별 수집·성장 동기</td>
+<td>제안</td>
+<td>다음 별과 성장 목표를 발견하는 경로</td>
+</tr>
+<tr>
+<td>3-1 · 다음 별과 성장 목표</td>
+<td>공개 코드 점검 완료</td>
+<td><a href="dust-growth.html#collection-growth-31">상태별 점검</a>. 3-2 후보는 전 종 발견 후 미완료 성장 안내</td>
+</tr>
+<tr>
+<td>3-2 · 전 종 발견 후 성장 목표</td>
+<td>공개 완료</td>
+<td><a href="dust-growth.html#collection-growth-32">합치기·마지막 관측 상세 진입 검증</a></td>
+</tr>
+<tr>
+<td>3-3 · 성장 확정 후 목표 갱신</td>
+<td>테스트판 실화면 확인</td>
+<td><a href="dust-growth.html#collection-growth-33">합치기·마지막 관측 확정 및 재접속</a></td>
+</tr>
+<tr>
+<td>3-4 · 게임 탭 종료 후 복원</td>
+<td>일반 저장 모드 실화면 확인</td>
+<td><a href="dust-growth.html#collection-growth-34">두 차례 새 탭에서 성장 기록과 나리 추천 확인</a></td>
+</tr>
+<tr>
+<td>3-5 · 보관한 별을 꺼내 합치기</td>
+<td>공개 배포 완료 · 테스트판 360px 경로 확인</td>
+<td><a href="dust-growth.html#collection-growth-35">솔라 복귀 후 나리 추천과 합치기 버튼 확인</a></td>
+</tr>
+<tr>
+<td>4 · 별의 개성·애착·이야기</td>
+<td>점검 진행</td>
+<td>취향과 개별 기록이 다음 교감에 이어지는 경로</td>
+</tr>
+<tr>
+<td>4-1 · 별 50종 개성·선호·교감 점검</td>
+<td>공개 코드 50종 대조 완료 · 두 별 테스트판 360px 확인</td>
+<td><a href="dust-growth.html#bond-ux-41-audit">전수 대조</a> · <a href="dust-growth.html#bond-ux-41">두 별 실화면</a></td>
+</tr>
+<tr>
+<td>4-2 · 선물 기억 본문</td>
+<td>테스트판 PC·360px 및 일반 저장 재접속 확인</td>
+<td><a href="dust-growth.html#bond-ux-42">한영 본문·재접속·820개 자동 검증</a>. 실기기 대기, 공개 미반영</td>
+</tr>
+<tr>
+<td>4-3 · 별 상세의 선호 선물 재료</td>
+<td>테스트판 360px 확인 · 공개 대기</td>
+<td><a href="dust-growth.html#bond-ux-43">발견 전후와 같은 종 개체 비교</a></td>
+</tr>
+<tr>
+<td>5 · 설치물·꾸미기·은하계 성장</td>
+<td>제안</td>
+<td>제작·배치·보관·강화가 공간과 별에 미치는 변화</td>
+</tr>
+<tr>
+<td>6 · 장기 성장 및 경제</td>
+<td>제안</td>
+<td>성장 단계별 생산·소비·잉여와 선택지</td>
+</tr>
+<tr>
+<td>7 · 전체 UX·디자인 시스템·모바일</td>
+<td>제안</td>
+<td>공통 컴포넌트·토큰 및 iOS·Android 터치·스크롤·안전 영역</td>
+</tr>
+</tbody>
+</table></div>
+<p>현재 공개판 <code>21d1a05</code>, 빌드 <code>1.13.81-67fb6dd5-public.18</code>, 회귀 782개 통과. 4-3 테스트판 <code>501f234</code>, 회귀 823개 통과. 두 수치는 각 배포 후보의 검증 결과다. 세 장소의 발견·재접속 검증과 현행 코드의 설치물 효과 검사는 완료했다. 실제 이용자 재방문·장소 선택 자료, 설치물 상태를 전환하는 모바일 전체 경로 및 휴대전화 실기기는 별도 검증 대상으로 둔다.</p>
+<h2 id="갱신-방법">갱신 방법</h2>
+<p>매주 월요일 UX 제안과 후속 작업에서 위키 목차·로그·관련 확정 정책, 공개·테스트 최신 변경 및 이 표를 함께 확인한다. 이번 주에 완료·진행 중인 항목과 이전 제안을 먼저 대조하고, 다른 플레이어 문제 또는 새 증거가 있을 때만 후속 실험으로 제안한다. 각 단계 종료 시 상태, 검증 환경, 미확인 범위와 근거를 이 표와 변경 기록에 반영한다. 3~7단계는 게임 상태와 확인된 문제에 따라 순서를 다시 정한다.</p>
+<p>변경 시 기존 저장과 기록을 보존하고 연결된 진입 버튼·안내·보상·도감도 함께 검토한다. 공통 컴포넌트와 디자인 토큰을 우선한다. 보상 정책은 근거·영향 확인과 결정 후 적용하며 공개 게임 배포는 별도 승인 후 진행한다. 비공개 테스트 주소는 기록하지 않는다.</p>
+</main>
+
+</div>
+<script src="../wiki.js" defer></script>
+</body></html>
