@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="startup-public22"></a>
+
+## 2026-12-15 · 로딩 화면과 재시도 공개 반영
+
+[테스트판 f11fb24](#startupux15)의 로딩 안내, 저장 언어 우선 표시, 키보드 초점과 48px 공통 주 버튼을 [공개 커밋 e930603](https://github.com/crazyjamy/dustgame/commit/e930603aab92a0cc9a5cbb015e84f2dba04f0906)에 반영했다. npm run build:web 성공, npm test 788 통과, 실패 0, 건너뜀 0. [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49482357939), [빌드 1.13.81-f11fb249-public.22](https://crazyjamy.github.io/dustgame/VERSION.json) 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)의 격리된 Chrome 세션에서 한국어 320px와 영어 1024px로 모듈 요청을 차단했다. 브라우저 언어보다 게임 설정을 우선했고 10초 뒤 Tab 키로 재시도를 선택할 수 있었다. 차단 해제 → 다시 시도 → 홈 표시 및 로딩 화면 종료 확인. 별도 정상 세션에서 은하계로 가기 → 홈 → 새로고침도 정상. 저장·보상 변경 없음. 네이티브 실기기 미확인.
+
 <a id="bond-ux-42-log"></a>
 
 ## 2026-12-15 · 4-1 전수 검토 및 4-2 선호 선물 기억
