@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="public-story19"></a>
+
+## 2026-12-15 · 이야기 읽기·목록 공개 반영
+
+[읽기](#reader-spacing15)와 [목록](#storylist15)의 승인된 변경을 [공개 커밋 26d38f2](https://github.com/crazyjamy/dustgame/commit/26d38f24c23d10582fee34280c197375ff0fe342)에 반영했다. npm test 784 통과, 실패 0, 건너뜀 0. [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49475563980) 및 [공개 빌드](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-0e9bf416-public.19 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) 최초 로딩에서 배경만 보여 새로고침 후 진입했고 재확인 때 정상 표시됐다. 모바일 360px 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요 → 다음 편 → 목록 복귀. 네 구역 제목 18px, 첫 행 간격 8px, 화살표 44px, 버튼 사이 8px, 1/2와 2/2 경계 비활성화가 기대와 일치했다. PC 1024px 영어 0 chapters, 1 chapter, 2 chapters와 Story list 확인 후 한국어 복원. 설정 → 은하계 성장 지도 → 첫 은하계의 이야기 읽기에서 본문과 복원 버튼 간격 12px 및 1/1 양쪽 비활성 확인. 저장·보상 정책 변경 없음. 네이티브 실기기 미확인.
+
 <a id="storylist15"></a>
 
 ## 2026-12-15 · 함께 쓴 이야기 목록
