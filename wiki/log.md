@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="public-star-speech"></a>
+
+## 2026-12-15 · 별 직접 대사 명조 공개 배포
+
+[공개 커밋 8de5d72](https://github.com/crazyjamy/dustgame/commit/8de5d72e2ab03a89290b715026fab3df2286ffd4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49562220726) · [서체 기준](design/type-spacing.md#star-speech). 공개판 기존 대사 요소에 Noto Serif KR 500을 연결했다. 변경 파일은 web/dust.css 한 개. 웹 빌드 성공, npm test 811개 통과(실패·건너뜀 0).
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) 360×740 한국어 모바일 Chromium에서 독립 QA 저장에 조합 재료를 준비하고, 새 별 만나기 → 아이손 재료 조합 → 첫인사 → 닫기 → 모은 별 → 아이손 상세로 진행했다. 첫인사는 “안녕! 지도 끝이 좀 구겨졌지?” 다음에 줄이 바뀌고 “여기까지 다녀왔어.”의 닫는 따옴표가 둘째 줄에 붙었다. 상세의 “뒤따라온 것도 빛이야.”는 한 줄, 쓰다듬기 안내는 고딕으로 약 13px 아래에 표시됐다. 두 장면 모두 명조 로드와 굵기 500, 가로 넘침 0px 확인. iOS·Android 실기기는 미확인.
+
 <a id="economy-64"></a>
 
 ## 2026-12-15 · 6-4 장기 성장·경제 통합 검증
