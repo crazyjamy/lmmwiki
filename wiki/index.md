@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[은하계 홈 상단과 설치물 터치 영역 공개 반영](log.md#home-public26)
+
 [별 도감 상단·조합 수첩 공개판 한영 확인](log.md#catalog-public25)
 
 [별 도감 상단과 조합 수첩 · 테스트판](log.md#catalog-count15)

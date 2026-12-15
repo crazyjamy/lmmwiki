@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+[2026-12-15 · 공개판 1.13.81-cc91aa70-public.26 · 은하계 홈](log.md#home-public26)
+
 [별 도감 상단·조합 수첩 공개판 한영 확인](log.md#catalog-public25) · 1.13.81-f25fe8e8-public.25
 
 [2026-12-15 · 공개판 1.13.81-d5540918-public.24 · 복귀 생활 수첩](log.md#journal-public24)

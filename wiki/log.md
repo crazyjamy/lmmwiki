@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="home-public26"></a>
+
+## 2026-12-15 · 은하계 홈 상단과 설치물 터치 영역 공개 반영
+
+[테스트판 cc91aa7](#home-targets15)의 상단 터치 영역, 모바일 미열람 점, 골드 단위 중복 제거와 접근성 설명, 설치물 터치 범위를 [공개 커밋 691fd4d](https://github.com/crazyjamy/dustgame/commit/691fd4da6a477034a322ae367906bc1babe21bc1)에 반영했다. npm run build:web 성공, npm test 794 통과, 실패 0, 건너뜀 0. [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/49498127491) 및 [공개 빌드 1.13.81-cc91aa70-public.26](https://crazyjamy.github.io/dustgame/VERSION.json) 확인.
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) 별도 Chrome 세션에서 은하계로 가기 → 90초 뒤 복귀 재현 → 자동 생활 수첩 닫기 → 홈. 360px 상단 버튼 48×48px, 701px 골드 단위 한 번 표시, 1024px 영어 상단 높이 44px와 설정 44×44px 확인. Journal에서 이전 기록을 열었다. 320px에서는 임시 화면 요소로 미열람 점 8px와 폭 32px 설치물의 터치 폭 44px 및 그림 바깥 입력 대상 확인. 공개 저장에서 실제 소형 설치물 조작과 네이티브 실기기는 미확인. 저장과 보상 정책 변경 없음.
+
 <a id="catalog-public25"></a>
 
 ## 2026-12-15 · 별 도감 상단·조합 수첩 공개 반영
