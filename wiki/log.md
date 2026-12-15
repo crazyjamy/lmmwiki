@@ -13,6 +13,9 @@
 첫 만남과 기록 구역 제목은 18px, 회차는 16px, 제목 아래 첫 행과 빈 안내까지는 8px로 통일했다. [간격 수정 ae8f3b9](https://github.com/crazyjamy/dustgame/commit/ae8f3b90bd728b00a9561d702d1bfc8706947d38) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/6rwthMDprtJmmBTZm2QEmHXbksuQ) · [영어 단수 수정 0e9bf41](https://github.com/crazyjamy/dustgame/commit/0e9bf416fa4688046dce6e1fc687009e56bd59b2) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/64MRaVULmadVVtUivASn2QcgcM9B). npm test 통과/실패/건너뜀은 812/0/0 → 811/1/0(추가한 검사의 따옴표 오류) → 수정 후 812/0/0.
 
 [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요 → 이야기 목록으로 돌아왔다. 한국어 360px·PC 1024px에서 네 구역의 제목과 간격이 기준과 일치했고 열린 1편, 잠긴 4편과 조건을 확인했다. 영어 320px에서 1 chapter와 0 chapters를 확인하고 한국어로 복원했다. 네이티브 실기기 미확인. 저장·해금·보상 변경 및 공개 배포 없음.
+## 2026-12-15 · 3-5 보관 중인 별의 성장 안내 공개 배포
+
+공개 커밋 `21d1a05`, 빌드 `1.13.81-67fb6dd5-public.18`. 공개판 자동 테스트 782개 통과 및 GitHub Pages 배포 성공. 공개 주소의 버전 파일·진입 HTML·성장 추천 모듈·화면 모듈이 검증한 파일과 일치했다. 기존 공개 저장으로 나리 → 별 단서에서 ‘다음에 만날 별’과 ‘단서 살펴보기’를 확인했다. 이 저장은 보관 중인 짝을 추천하는 조건에 해당하지 않았다. 솔라를 보관함에서 꺼낸 뒤 합치기 버튼까지 이어지는 경로는 테스트판 360px에서 확인했다. iOS·Android 실기기 검증은 대기한다. [성장 안내 기준](dust-growth.md#collection-growth-35)
 
 <a id="reader-spacing15"></a>
 
