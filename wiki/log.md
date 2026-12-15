@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="reading-public31"></a>
+
+## 2026-12-15 · 추억·이야기와 선물·보관 상세 공개 배포
+
+[18a3cc4](https://github.com/crazyjamy/dustgame/commit/18a3cc4fb97f3f2badf5a85e156ab183f34ec1bf) · 1.13.81-3fe9fe04-public.31 · Pages success. [컴포넌트](design/components.md#memory-reading-15) · [화면별 기준](design/screens.md#star-gift-public31)
+
+공개 게임에서 기존 Lv.2 솔라 선택 → 아이콘으로 별 상세보기 → 함께 쓴 이야기 → 좋아하는 자리의 추억 → 행성 고리 곁에서 → 이야기 목록 복귀를 확인했다. 카드 반경 16px, 본문 문단 구분, 1/1 양쪽 화살표 비활성을 확인했다. 홈 조작은 기존 공개판 아이콘 형태를 유지했다.
+
+공개 후보 npm run build:web 성공, npm test 803개 통과, 실패·건너뜀 0. 격리 저장으로 360·390px 한국어와 1024px 영어의 친구 상세와 회차 바 분리, 360px 보관 솔라의 선호 재료명과 설치물 카드 네 모서리 16px, 한영 선물 재고 5→4 및 재접속 후 당일 완료 유지를 확인했다. 공개 브라우저 저장은 친구 기록과 보관 별이 없어 이 경로와 선물은 후보에서 검증했다. iPhone 실기기 미확인.
+
 ## 2026-12-15 · 홈 별 선택 원복 및 선물·보관 상세 재점검 (테스트판)
 
 [3fe9fe0](https://github.com/crazyjamy/dustgame/commit/3fe9fe04ca02eeaf8eb2e3ada966ee983a672fda) Vercel success. 기존 dff8c5a의 홈 조작 변경을 원복하고 배포 화면에서 솔라 선택 → 상세·보관·합치기 아이콘을 확인했다. 공개판 0009bd2로 보관 중인 Lv.3 솔라를 360px에서 재현해 선호 재료명과 설치물 행 하단 반경 0을 확인했다. 수정판에서는 네 모서리 16px. 공개 사이트의 현재 브라우저 저장은 보관 별 0마리. 격리된 로컬 저장에서 한영 재료 선택, 0개 비활성, 제작 경고, 5→4개 소비, 오늘 선물 완료를 검증했다. npm test 831개 통과, 실패·건너뜀 0. 원복 대상 전용 테스트 3개 제거. iPhone 실기기 미검증. [화면 가이드](design/screens.md).
