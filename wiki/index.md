@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[생활 수첩을 닫은 뒤 은하계 홈 · 테스트판](log.md#home-targets15)
+
 [은하계 생활 수첩 공개 반영과 수령 검증](log.md#journal-public24)
 
 [명조 적용 범위 공개 배포와 한영 모바일 확인](log.md#scope-public23)

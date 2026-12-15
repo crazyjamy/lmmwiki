@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="home-targets15"></a>
+
+## 2026-12-15 · 은하계 홈 상단과 설치물 터치 영역
+
+[테스트 커밋 cc91aa7](https://github.com/crazyjamy/dustgame/commit/cc91aa7070d29bd83e79b686060afb858778f453) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/FVFscPu76DyapQsi6F9zuPGhzfYd). 모바일의 숨겨진 생활 수첩 미열람 표시를 8px 점으로 표시하고, 701px 이상에서 골드 단위 중복을 제거했다. 상단 설정의 접근성 이름과 반짝이·수첩 설명을 보완했다. 설치물 그림과 저장 좌표는 유지한다. npm run build:web 성공, npm test 최초 825 통과, 선호 선물 변경 통합 후 최종 826 통과, 실패 0, 건너뜀 0.
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 360px 자동 생활 수첩 → 닫기 → 홈. 상단 48px, 하단 탭 높이 46px 확인. 태양풍 감지기 폭 39px, 터치 폭 44px로 그림 왼쪽 바깥을 눌러 해당 설치물 패널을 열었다. 701px 한국어와 1024px 영어에서 상단 높이 44px, 설정 44×44px 확인. 한국어 복원 후 수첩 재열람 성공. 미열람 12건과 긴 잔액은 로컬 표시 시험으로 확인했다. 네이티브 실기기 미확인. 공개판 미반영.
+
 <a id="journal-public24"></a>
 
 ## 2026-12-15 · 은하계 생활 수첩 공개 반영
