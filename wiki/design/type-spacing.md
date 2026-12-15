@@ -6,6 +6,8 @@
 
 # 글자와 여백
 
+2026-12-15 테스트판은 이야기와 엽서 본문에 명조를 쓰고 생활·탐험 기록과 관측 설명에는 기본 고딕을 쓴다. [검증](../log.md#story-scope15)
+
 2026-12-15 공개판과 테스트판에서는 한영 제목·메뉴·버튼에 Noto Sans KR, 이야기와 편지 본문에 Noto Serif KR을 쓴다. 솔라 편지 본문은 16px, 줄 높이는 30.4px이다. [공개판 확인](../log.md#public-fonts21) · [테스트판 확인](../log.md#story-fonts-15)
 
 <a id="current-preview"></a>

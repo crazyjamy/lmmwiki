@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+[이야기·엽서 명조 적용 범위 · 테스트판](log.md#story-scope15)
+
 [공개 커밋 1d82504](https://github.com/crazyjamy/dustgame/commit/1d8250478c2d70916a2643e881ef83042533e2f9) · [한영 이야기 서체 공개 배포](log.md#public-fonts21)
 
 <a id="bond-ux-42-source"></a>

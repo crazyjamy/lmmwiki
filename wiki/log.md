@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="story-scope15"></a>
+
+## 2026-12-15 · 이야기와 엽서 명조 적용 범위
+
+생활 수첩·탐험 기록과 보관된 관측 설명을 기본 고딕으로 조정했다. npm run build:web 성공, npm test 820 통과, 실패 0, 건너뜀 0. [테스트 커밋 98f2f6c](https://github.com/crazyjamy/dustgame/commit/98f2f6ce32fd5f356a01a28cb9a01812a75ec038) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/5UaTStyR6NJDAC2LBNX3WyQ9ci9d). [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 모바일 360×740에서 생활 수첩의 솔라 기록은 Noto Sans KR, 솔라 → 별 상세보기 → 함께 쓴 이야기의 「편지를 보냈어요」와 엽서 「잎에 남긴 동그라미」 본문은 Noto Serif KR로 표시되었다. 이번 조정의 영어 화면·휴대폰 실기기·탐험 기록과 보관된 관측 설명은 직접 확인하지 않았다. 공개판은 이전 배포 기준이다.
+
 <a id="public-fonts21"></a>
 
 ## 2026-12-15 · 한영 이야기 서체 공개 배포

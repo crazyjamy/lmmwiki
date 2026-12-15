@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[이야기·엽서 명조 적용 범위 · 테스트판](log.md#story-scope15)
+
 [한영 이야기 서체 공개 배포](log.md#public-fonts21)
 
 [로딩 화면과 재시도 공개 반영](log.md#startup-public22)
