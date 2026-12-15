@@ -6,6 +6,10 @@
 
 # 변경 기록
 
+## 2026-12-15 · 4-4 영어 상세에서 선호 재료 다시 선물하기
+
+[영어 360px 테스트판에서 솔라 재선물과 움브라의 미발견 상태 확인](dust-growth.md#bond-ux-44). 게임 변경 및 공개 배포 없음.
+
 <a id="wiki-home-ux-20261215"></a>
 
 ## 2026-12-15 · 웹 위키 첫 화면과 목차 사용성 정리
@@ -26,15 +30,15 @@
 
 별 이름과 레벨, 성장 단계와 희귀도를 두 줄로 묶고 골드 타이머를 오른쪽에 두었다. 모바일은 아래에 별 상세보기·보관하기·별 합치기 버튼을 같은 폭으로 배치하고 아이콘에 한영 이름을 추가했다. PC에서는 한 줄 배치를 유지한다. 합치기 조건·저장·보상과 설치물 팝업은 변경하지 않았다.
 
-[테스트 dff8c5a](https://github.com/crazyjamy/dustgame/commit/dff8c5aa26a2aa3cde8d0ad5fa140e01bab2a358) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/53t4rKYBsUfobtDQvETCi3LJg7SM). npm run build:web 성공, npm test 831 통과, 실패 0, 건너뜀 0. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 한국어 생활 수첩 닫기 → 솔라 → 별 상세보기에서 솔라 상세와 성장 1/5를 확인했다. 360px에서 버튼 95×49px, 1024px에서 104×44px, 골드 안내 44×44px. 로컬 한영 320·360·390·430·768·1024px 확인. 격리 저장에서 골드 안내, 상세보기, 보관 실행과 합치기 진입을 확인했다. 실제 합치기, 네이티브 실기기는 미확인. 공개판 미반영.
+[테스트 dff8c5a](https://github.com/crazyjamy/dustgame/commit/dff8c5aa26a2aa3cde8d0ad5fa140e01bab2a358) · Vercel success. npm run build:web 성공, npm test 831 통과, 실패 0, 건너뜀 0. 일반 테스트판 한국어 생활 수첩 닫기 → 솔라 → 별 상세보기에서 솔라 상세와 성장 1/5를 확인했다. 360px에서 버튼 95×49px, 1024px에서 104×44px, 골드 안내 44×44px. 로컬 한영 320·360·390·430·768·1024px 확인. 격리 저장에서 골드 안내, 상세보기, 보관 실행과 합치기 진입을 확인했다. 실제 합치기, 네이티브 실기기는 미확인. 공개판 미반영.
 
 <a id="catalog-star-units"></a>
 
 ## 2026-12-15 · 별 도감 카드 영어 마릿수
 
-별 도감 카드의 한 마리는 1 star, 그 밖의 마릿수는 숫자와 stars로 표시한다. [테스트 커밋 ed64b4f](https://github.com/crazyjamy/dustgame/commit/ed64b4f3bf475c2b2fee85689a4591b26afbefc1) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/H4NVQPpzSfx7G3XgJQWqfJ64fuDY). npm run build:web 성공, npm test 828 통과·실패 0·건너뜀 0.
+별 도감 카드의 한 마리는 1 star, 그 밖의 마릿수는 숫자와 stars로 표시한다. [테스트 커밋 ed64b4f](https://github.com/crazyjamy/dustgame/commit/ed64b4f3bf475c2b2fee85689a4591b26afbefc1) · Vercel success. npm run build:web 성공, npm test 828 통과·실패 0·건너뜀 0.
 
-[테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 386×667 영어 화면에서 DEV 은하계 공간 Lv.20 → 모은 별 → 별 도감으로 들어가 솔라와 움브라 카드에 각각 1 star가 표시됨을 확인했다. DEV 종료 후 기존 일반 저장의 솔라 두 마리를 확인하고, 같은 영어 도감에서 솔라 카드의 2 stars를 확인했다. 언어는 한국어로 복원했다. 네이티브 실기기는 미확인.
+테스트판 386×667 영어 화면에서 DEV 은하계 공간 Lv.20 → 모은 별 → 별 도감으로 들어가 솔라와 움브라 카드에 각각 1 star가 표시됨을 확인했다. DEV 종료 후 기존 일반 저장의 솔라 두 마리를 확인하고, 같은 영어 도감에서 솔라 카드의 2 stars를 확인했다. 언어는 한국어로 복원했다. 네이티브 실기기는 미확인.
 
 <a id="home-public26"></a>
 
@@ -56,9 +60,9 @@
 
 ## 2026-12-15 · 별 도감 상단과 조합 수첩
 
-[테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 생활 수첩 닫기 → 모은 별 → 별 도감으로 진입했다. 386×667 한국어와 영어의 같은 저장은 솔라 두 마리·발견 한 종류였다. 상단 ‘보유 중인 별 2마리’와 ‘2 stars owned’, 필터 ‘발견 1/50’과 ‘Found 1/50’을 확인했다. 조합 수첩과 Recipe journal 옆에는 화살표가 하나였고, 두 버튼 모두 조합 목록을 열었다. 영어 성장 완료 필터는 ‘Fully grown 0’, 빈 안내는 ‘No fully grown stars yet.’였다. 1024px 영어 상단 확인 후 한국어 복원. 네이티브 실기기는 미확인.
+테스트판에서 생활 수첩 닫기 → 모은 별 → 별 도감으로 진입했다. 386×667 한국어와 영어의 같은 저장은 솔라 두 마리·발견 한 종류였다. 상단 ‘보유 중인 별 2마리’와 ‘2 stars owned’, 필터 ‘발견 1/50’과 ‘Found 1/50’을 확인했다. 조합 수첩과 Recipe journal 옆에는 화살표가 하나였고, 두 버튼 모두 조합 목록을 열었다. 영어 성장 완료 필터는 ‘Fully grown 0’, 빈 안내는 ‘No fully grown stars yet.’였다. 1024px 영어 상단 확인 후 한국어 복원. 네이티브 실기기는 미확인.
 
-[도감 수정](https://github.com/crazyjamy/dustgame/commit/78833308781a679168de9ee3ef7b4b131360db40) · [영어 필터 수정](https://github.com/crazyjamy/dustgame/commit/f25fe8e853925406638051269a0fb11baaf4b926) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DdmiukpjwobPvHR5UYpGMcyTU6Dv). 두 커밋 각각 npm run build:web 성공, npm test 827 통과, 실패 0, 건너뜀 0.
+[도감 수정](https://github.com/crazyjamy/dustgame/commit/78833308781a679168de9ee3ef7b4b131360db40) · [영어 필터 수정](https://github.com/crazyjamy/dustgame/commit/f25fe8e853925406638051269a0fb11baaf4b926) · Vercel success. 두 커밋 각각 npm run build:web 성공, npm test 827 통과, 실패 0, 건너뜀 0.
 
 ## 2026-12-15 · 4-2 재접속 및 4-3 선호 재료 표시
 
