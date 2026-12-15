@@ -8,7 +8,7 @@
 
 ## 2026-12-15 · 추억 카드와 이야기 읽기 영역 (테스트판)
 
-[da0a451](https://github.com/crazyjamy/dustgame/commit/da0a451960a2ccd341f1d18d35485c076650e89d) Vercel success. `npm test` 834개 통과, 실패·건너뜀 0. 로컬 Chromium에서 솔라 상세 → 함께 쓴 이야기 → 암흑성운과 함께한 첫 순간 → 목록 복귀 확인. 360·390px 한국어 및 1024px 영어에서 상세보기와 하단 이동 버튼 영역을 분리했다. 배포 주소는 로그인 보호 상태로 실화면 미검증. iPhone 실기기 미확인. [컴포넌트 기준](design/components.md#memory-reading-15)
+[da0a451](https://github.com/crazyjamy/dustgame/commit/da0a451960a2ccd341f1d18d35485c076650e89d) Vercel success. `npm test` 834개 통과, 실패·건너뜀 0. 로컬 Chromium에서 솔라 상세 → 함께 쓴 이야기 → 암흑성운과 함께한 첫 순간 → 목록 복귀 확인. 360·390px 한국어 및 1024px 영어에서 상세보기와 하단 이동 버튼 영역을 분리했다. 인증된 테스트판에서 솔라 선택 → 별 상세보기 → 함께 쓴 이야기로 진입해 추억·친구 0편 안내를 확인했다. 이 저장에는 암흑성운과의 기록이 없어 해당 상세 화면은 로컬 빌드에서 검증했다. iPhone 실기기 미확인. [컴포넌트 기준](design/components.md#memory-reading-15)
 
 ## 2026-12-15 · 4-2·4-3 선호 선물 UX 공개 배포
 
