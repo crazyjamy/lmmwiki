@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[로딩 화면과 지연 시 재시도 · 테스트판](log.md#startupux15)
+
 [한영 이야기 서체와 모바일 편지 비교 · 테스트판](log.md#story-fonts-15)
 
 [웹 첫 접속 로딩 개선 · 공개판](log.md#webboot20)

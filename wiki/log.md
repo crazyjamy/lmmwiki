@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="startupux15"></a>
+
+## 2026-12-15 · 로딩 화면과 재시도
+
+[테스트 커밋 f11fb24](https://github.com/crazyjamy/dustgame/commit/f11fb249bf5724bc8d417182ae30bf767968065f) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/7c4WrgmCaSL1jApqhnP9nkWEV8t1). 기존 별 아이콘, 공통 배경과 UI 서체, 18px 상태 제목, 14px 지연 안내와 48px 주 버튼을 적용했다. 게임에 저장된 언어를 우선하며 상태 안내와 재시도 버튼을 분리했다. 게임 준비 전 뒤쪽 버튼에 초점이 가지 않게 했다.
+
+npm run build:web 성공, npm test 816 통과, 실패 0, 건너뜀 0. 로컬 Chrome에서 한국어 320px와 영어 1024px로 모듈을 차단해 10초 전 버튼 숨김, 이후 Tab 초점 및 연결 복구 후 재시도 성공을 확인했다. [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 360px에서 생활 수첩 → 솔라 → 별 상세보기 → 함께 쓴 이야기로 진입해 성장 1/5와 엽서 1편을 확인했다. PC 재접속 후 홈 표시 정상. Vercel에서 10초 지연 재현 및 네이티브 실기기 미확인. 공개판 미반영.
+
 <a id="story-fonts-15"></a>
 
 ## 2026-12-15 · 한영 이야기 서체 테스트판
