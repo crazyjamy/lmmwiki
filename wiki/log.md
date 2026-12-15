@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="economy-61"></a>
+
+## 2026-12-15 · 6-1 성장 구간별 경제 점검
+
+[공개 32 코드](https://github.com/crazyjamy/dustgame/tree/fbba7c1816a1db2fb17d6809612b4bd6421efb21/web)로 8개 은하계 레벨과 3개 배치 조건에서 수령액과 다음 확장 비용을 비교했다. 확장 성공·부족·상한 및 일반 가구 첫 강화 차감을 확인했다. [조건과 결과표](currency-adventure.md#economy-61) · [로드맵](ux-roadmap.md). 다음 점검은 후반 소수 배치 및 최고 레벨의 소비 선택 경로다.
+
 <a id="public-stage5"></a>
 
 ## 2026-12-15 · 공개 32 · 설치물과 은하계 성장 5단계
