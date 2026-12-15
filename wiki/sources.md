@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-15 · [게임 변경 4e90536](https://github.com/crazyjamy/dustgame/commit/4e9053638b09023dcaf04d3bed57532777b82fc0) · [한영 서체 검증](log.md#story-fonts-15)
+
 [친구 기록 안내와 읽기 하단 바 변경](https://github.com/crazyjamy/dustgame/commit/747cd2e7c7eef78c6cc0e5740e9467468ca655b6) · [모바일 검증](log.md#reader-dock-20261214)
 
 2026-12-14 · [이야기 버튼과 친구 기록 간소화](https://github.com/crazyjamy/dustgame/commit/a75510de16e6a4b90f939607ca54bc0ef5b86436) · [검증](log.md#reader-controls-20261214)

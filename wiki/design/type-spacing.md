@@ -6,6 +6,8 @@
 
 # 글자와 여백
 
+2026-12-15 테스트판에서는 한영 제목·메뉴·버튼에 Noto Sans KR, 이야기와 편지 본문에 Noto Serif KR을 쓴다. 솔라 편지 본문은 16px, 줄 높이는 30.4px이다. [배포 및 한영 확인](../log.md#story-fonts-15)
+
 <a id="current-preview"></a>
 
 ## 5-6 테스트판 · 카드 내부 역할과 제목 연결

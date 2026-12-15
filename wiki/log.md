@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="story-fonts-15"></a>
+
+## 2026-12-15 · 한영 이야기 서체 테스트판
+
+DM Sans를 제거하고 기본 UI에는 Noto Sans KR, 이야기·편지 본문에는 Noto Serif KR을 적용했다. npm test 815개 통과, 실패 0, 건너뜀 0. [게임 변경 4e90536](https://github.com/crazyjamy/dustgame/commit/4e9053638b09023dcaf04d3bed57532777b82fc0) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/3g7Jaap348W4NFn79fSN88E3vw5m)
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 기존 저장으로 솔라 → 별 상세보기 → 함께 쓴 이야기 → 편지를 보냈어요를 열었다. 설정에서 English를 선택하고 같은 경로로 A letter sent를 열었다. 360×740에서 두 본문은 16px, 줄 높이 30.4px로 각각 7줄과 9줄이었다. 본문 가로 넘침 0px, 제목은 고딕, 본문은 명조로 확인했다. 1024px 영어 본문은 5줄이었고 확인 후 언어를 한국어로 복원했다. 휴대폰 실기기는 미확인.
+
 <a id="webboot20"></a>
 
 ## 2026-12-15 · 웹 첫 접속 지연 개선
