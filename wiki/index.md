@@ -6,9 +6,11 @@
 
 # 전체 목차
 
+[추억·이야기와 선물·보관 상세 공개 배포](log.md#reading-public31) · [이야기 컴포넌트](design/components.md#memory-reading-15) · [별 선택과 선물 화면](design/screens.md#star-gift-public31)
+
 [별 도감 카드 영어 마릿수 공개 배포](log.md#units-public27)
 
-[홈 별 선택 팝업 · 테스트판](log.md#star-quick15)
+[홈 별 선택 팝업 · 이전 테스트 이력 (원복 완료)](log.md#star-quick15)
 
 [별 도감 카드 영어 마릿수 · 테스트판](log.md#catalog-star-units)
 
