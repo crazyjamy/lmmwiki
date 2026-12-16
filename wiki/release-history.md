@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+[2026-12-16 · 7단계 생활 관찰 및 장시간 안정성 공개 배포](log.md#bond-public38) · [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570). 자동 테스트 1043/1043, 웹 빌드 및 실제 공개 번들 확인. [테스트판 50마리 10분 검증](log.md#bond-long-stage7), 공개 후보 50마리 390px 격리 보상/30초 반복 검증 및 재접속 통과. 실기기 30분·발열 미확인.
+
 [2026-12-16 · 6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포](log.md#bond-public37) · [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). 자동 테스트 1036/1036, 웹 빌드 성공·실제 공개 스타일 키 및 기존 저장 확인. 모바일 실기기/밀집 장시간 성능 미확인.
 
 [2026-12-16 · 별 50종 교감 확장 1~5단계 공개 배포](log.md#bond-public36) · `1.13.81-3e72aff1-public.36` · [66c0794](https://github.com/crazyjamy/dustgame/commit/66c07944d1602f7b97c8bb0404d430336fd4c3d4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49770034302). 자동 테스트 985/985, 웹 빌드 및 실제 공개 신규 번들, 솔라 Lv.2 성장·기존 기록·새로고침 유지 확인. 모바일 실기기·밀집 장시간 렌더링 미확인.
@@ -39,7 +41,7 @@
 | 2026-12-13 | 함께한 별의 추억·성장 완료 별 상세 UI, 이전 공통 카드·스토리 상호작용 개선 포함 | [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745) · [검증](log.md#farewell-memories-public-20261213) |
 | 2026-12-12 | 5-12 통합 공개: 은하계 공간·꾸미기, 손님·개인 별자리·추억 앨범, 모아 80개, 저장·보상 보호, 공통 UI 및 모션 | [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · [검증](log.md#public-integrated-20261212) |
 
-현재 공개 빌드는 **1.13.81-262babc-public.9**이다. 직전 나리 공개 빌드 1.13.81-e624eea-public.8은 이력으로 남긴다. 성장 지도 공개 후보는 766/766 통과하고 실제 공개 게임의 새 화면을 확인했다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일 나리 추천 변경은 [실화면 검증 후 공개](log.md#empty-galaxy-nari-20261213)했으며, 실제 웹 모듈 키는 `public-511-1-nari-empty-20261213`이다. 별도 테스트 전용 은하계 장면 및 검증 도구는 공개하지 않았다.
+2026-12-13 당시 공개 빌드는 **1.13.81-262babc-public.9**였다. 직전 나리 공개 빌드 1.13.81-e624eea-public.8은 이력으로 남긴다. 성장 지도 공개 후보는 766/766 통과하고 실제 공개 게임의 새 화면을 확인했다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일 나리 추천 변경은 [실화면 검증 후 공개](log.md#empty-galaxy-nari-20261213)했으며, 실제 웹 모듈 키는 `public-511-1-nari-empty-20261213`이다. 별도 테스트 전용 은하계 장면 및 검증 도구는 공개하지 않았다.
 
 ## 2026-12-12 · 통합 전 채널별 이력 (과거)
 

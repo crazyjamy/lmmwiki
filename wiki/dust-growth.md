@@ -6,6 +6,14 @@
 
 # 별 수집과 성장
 
+<a id="bond-public38"></a>
+
+## 2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)
+
+담당자 공개 승인에 따라 [7단계 테스트 검증](#bond-long-stage7)의 같은 동기 갱신에서 생활 장면을 공유하고 값이 바뀔 때만 상태 UI를 갱신하는 변경을 공개 적용했다. 별 50종의 취향, 성장·기억·친구·모션·날짜·보상·저장 형식과 1~6단계 정책은 유지한다. 위치·공간·탐험·보관·설치물 변경 후 지난 장면을 재사용하지 않는다.
+
+공개 [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570) · [모션 가이드](design/motion.md#bond-public38) · [공개 검증](log.md#bond-public38).
+
 <a id="bond-long-stage7"></a>
 
 ## 2026-12-16 · 7단계 생활 관찰·장시간 안정성 (테스트판)

@@ -6,6 +6,14 @@
 
 # 모션과 접근성
 
+<a id="bond-public38"></a>
+
+## 2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)
+
+6단계의 밀집 그림자 정지와 선택·직접 교감 표현, 동작 줄이기 설정을 그대로 유지하면서 중복 위치/생활 관찰 계산과 동일 값 DOM 기록만 제거한다. 사용자에게 기존 개별 반응을 줄이지 않는다. [테스트판 장시간 검증](#bond-long-stage7)의 모달 실제 종료 조건을 공개 회귀 검증에서도 사용한다. 프레임·발열과 30분 이상 실기기 검증은 별도 과제이다.
+
+공개 [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570) · [성장 정책](../dust-growth.md#bond-public38) · [공개 검증](../log.md#bond-public38).
+
 <a id="bond-long-stage7"></a>
 
 ## 2026-12-16 · 7단계 화면 갱신과 장시간 안정성 (테스트판)
