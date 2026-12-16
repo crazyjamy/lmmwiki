@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[별 50종 일상 교감과 기억 · 5단계 테스트판](dust-growth.md#daily-bond-stage5) · [모션 가이드](design/motion.md#daily-bond-stage5) · [검증 기록](log.md#daily-bond-stage5) · 2026-12-16
+
 [별 50종 성장 단계별 교감 표현 · 4단계 테스트판](dust-growth.md#growth-bond-stage4) · [모션 가이드](design/motion.md#growth-bond-stage4) · [배포 및 검증](log.md#growth-bond-stage4) · 2026-12-16
 
 [별 50종 배치 후 교감 개선 · 테스트판](dust-growth.md#relationship-care-followup-review) · [모션 가이드](design/motion.md#relationship-care-followup-test) · [배포 및 검증](log.md#relationship-care-followup-test) · 2026-12-16
