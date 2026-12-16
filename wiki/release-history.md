@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+[2026-12-16 · 6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포](log.md#bond-public37) · [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). 자동 테스트 1036/1036, 웹 빌드 성공·실제 공개 스타일 키 및 기존 저장 확인. 모바일 실기기/밀집 장시간 성능 미확인.
+
 [2026-12-16 · 별 50종 교감 확장 1~5단계 공개 배포](log.md#bond-public36) · `1.13.81-3e72aff1-public.36` · [66c0794](https://github.com/crazyjamy/dustgame/commit/66c07944d1602f7b97c8bb0404d430336fd4c3d4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49770034302). 자동 테스트 985/985, 웹 빌드 및 실제 공개 신규 번들, 솔라 Lv.2 성장·기존 기록·새로고침 유지 확인. 모바일 실기기·밀집 장시간 렌더링 미확인.
 
 [별 도감 카드 영어 마릿수 공개 배포](log.md#units-public27) · 1.13.81-ed64b4f3-public.27

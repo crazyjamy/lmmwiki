@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[별 50종 교감 최종 통합 · 6단계 공개 반영](dust-growth.md#bond-public37) · [모션 가이드](design/motion.md#bond-public37) · [배포 및 검증](log.md#bond-public37) · 2026-12-16
+
 [별 50종 교감 확장 1~5단계 공개 반영](dust-growth.md#bond-public36) · [모션 가이드](design/motion.md#bond-public36) · [배포 및 검증](log.md#bond-public36) · 2026-12-16
 
 [별 50종 교감 최종 통합 검증 · 6단계 테스트판](dust-growth.md#bond-final-stage6) · [모션 가이드](design/motion.md#bond-final-stage6) · [검증 기록](log.md#bond-final-stage6) · 2026-12-16
