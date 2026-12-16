@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[별 50종 배치 후 교감 개선 · 테스트판](dust-growth.md#relationship-care-followup-review) · [모션 가이드](design/motion.md#relationship-care-followup-test) · [배포 및 검증](log.md#relationship-care-followup-test) · 2026-12-16
+
 [별 50종 개별 교감 프로필 · 테스트판](dust-growth.md#bond-profile-50-test) · [검증 기록](log.md#bond-profile-50-test) · 2026-12-16
 
 [6단계 공개 검증](log.md#economy-65) · [최고 레벨의 설치물 관리](design/screens.md#economy-63) · 2026-12-15
