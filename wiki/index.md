@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+[별 50종 개별 교감 프로필 · 테스트판](dust-growth.md#bond-profile-50-test) · [검증 기록](log.md#bond-profile-50-test) · 2026-12-16
+
 [6단계 공개 검증](log.md#economy-65) · [최고 레벨의 설치물 관리](design/screens.md#economy-63) · 2026-12-15
 
 [5단계 공개 검증](log.md#public-stage5) · [설치물과 성장 이야기](ux-roadmap.md) · 2026-12-15
