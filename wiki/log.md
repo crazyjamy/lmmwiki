@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="nari-expansion-receipt-public39"></a>
+
+## 2026-12-17 · 나리 은하계 확장 완료 문구 정렬 공개 반영
+
+나리 → 은하계 성장에서 확장 직후 보이는 제목과 보상 문구에 카드 본문의 공통 좌우 여백을 적용했다. 공개 [63ca3d8](https://github.com/crazyjamy/dustgame/commit/63ca3d82f0f4e56038a7f4074bbbe13d2714b92a) · `1.13.81-45e498ee-public.39` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49827343669). 공개 후보 `npm test` 1,043개 통과(실패·건너뜀 0), `npm run build:web` 성공.
+
+공개 URL의 모바일 Chromium에서 격리된 Lv.6 저장으로 골드 확장 후 Lv.7을 확인했다. 배포 전 360px에서 진행도·완료 제목·보상·이야기 제목의 왼쪽 좌표는 각각 32·16·16·32px였다. 배포 후 360·390·402px에서 모두 32·32·32·32px였고 결과 영역에 가로 넘침이 없었다. 각 화면에서 ‘친구를 기다리는 불빛’ 행을 눌러 이야기를 열었다. iPhone Safari 실기기는 미검증.
+
 <a id="bond-public38"></a>
 
 ## 2026-12-16 · 별 50종 교감 7단계 장시간 안정성 공개 배포
