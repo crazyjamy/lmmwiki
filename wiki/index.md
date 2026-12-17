@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="sky-row-fit"></a>
+
+2026-12-17 · [별자리 기록 목록의 강조 여백](design/screens.md#sky-row-fit) · [테스트 결과](log.md#sky-row-fit)
+
 <a id="collection-spacing"></a>
 
 2026-12-17 · [모은 별 네 탭의 글자와 간격](design/screens.md#collection-spacing) · [테스트 결과](log.md#collection-spacing)

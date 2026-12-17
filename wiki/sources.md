@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+<a id="sky-row-fit"></a>
+
+2026-12-17 · 프로젝트 담당자의 별자리 목록 두 곳 비교 및 강조 여백 요청 · [게임 변경](https://github.com/crazyjamy/dustgame/commit/65ae1e3b5f88e804df0246836c4cbb7c58c80e09) · [화면 기준](design/screens.md#sky-row-fit)
+
 <a id="collection-spacing"></a>
 
 2026-12-17 · [모은 별 화면 변경](https://github.com/crazyjamy/dustgame/commit/1cbcdb2c5c6166cffd4ca60386dc68f9ccc197a9) · [글자와 여백](design/type-spacing.md#current-preview) · [검증 기록](log.md#collection-spacing)
