@@ -6,6 +6,9 @@
 
 # 배포 이력
 
+2026-12-17 · 서울 별자리 지정 원정과 진행 중 안내 공개. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [공개판 검증 기록](log.md#seoul-expedition-public43)
+
+
 2026-12-17 · 공방 입구·추억 앨범·조합 수첩·Lv.80 출처 · [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · `1.13.81-c589fd6c-public.42` · [공개 배포·검증](log.md#album-studio-public42)
 
 

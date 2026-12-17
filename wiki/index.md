@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log.md#seoul-expedition-public43)
+
+
 2026-12-17 · [공방 입구와 추억 앨범](design/screens.md#album-studio-public42) · [조합 수첩](dust-growth.md#album-studio-public42) · [공개 배포·검증](log.md#album-studio-public42)
 
 

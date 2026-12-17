@@ -6,6 +6,9 @@
 
 # 자료 목록과 출처
 
+2026-12-17 · 서울 지정 관측의 출발·보상·읽기 복귀 기준. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log.md#seoul-expedition-public43)
+
+
 2026-12-17 · 공방·앨범·조합 수첩과 Lv.80 전파 관측 원고 자료 링크 공개. [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · [NASA 심우주 통신망](https://www.nasa.gov/communicating-with-missions/dsn/) · [공개 배포·검증](log.md#album-studio-public42).
 
 
