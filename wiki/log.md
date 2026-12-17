@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="design-qa-20261217"></a>
+
+## 2026-12-17 · 디자인 가이드·공통 컴포넌트 자동 검사
+
+공개판 [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6)와 테스트판 [dd79f0e](https://github.com/crazyjamy/dustgame/commit/dd79f0e)를 기존 디자인 검사 도구로 검사했다. npm test 공개판 1,045건, 테스트판 1,077건 통과, 실패·건너뜀 0건. 테스트판 test:design 23건 통과, 한·영 320·375·390·430·1280px 브라우저 검사 양쪽 모두 통과. 신규 오류 0건. 기존 경고는 이야기 이동 버튼 3개의 `--size-reading-target` 미반영과 `collectionProgress` 문서 미등록이다. 이에 따라 [컴포넌트와 패턴](design/components.md#journal-components)에 `collectionProgress`를 등록했다. 게임 쪽 수정은 별도 작업 브랜치에만 커밋했고 공개·테스트판 배포는 하지 않았다. 다른 화면의 실제 플레이와 실기기는 미검증.
+
 <a id="sky-public40"></a>
 
 ## 2026-12-17 · 별자리 수집 목록 공개 배포

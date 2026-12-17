@@ -405,8 +405,9 @@
 | 조합·성장 단서 | 조합 목록은 첫 문장으로 훑고, 별 상세에서는 희귀도까지 포함한 단서를 읽는다. 설치물의 다음 효과는 **다음 레벨**로 표시한다. |
 | 도안 단서·가구 제작 | 수첩과 상점에서 같은 가구 그림, 발견 상태, 보유·필요 수량, 제작 버튼을 쓴다. 도안과 재료가 모두 준비되면 버튼이 열린다. |
 | 목록 필터 | 장소 Select와 **미수집 엽서 포함** 스위치를 독립적으로 조작한다. 결과만 갱신되어 조작한 입력에 포커스가 유지된다. |
+| 테마별 수집 진행 막대 | `collectionProgress(label, value, total, color)`로 표시 문구, 수집 수, 전체 수, 색상을 넘긴다. 막대 폭은 전체 수 대비 최대 100%이며 장식 막대는 `aria-hidden`으로 숨기고 문구로 진행을 읽는다. |
 
-2026-11-30 기준. [게임 공통 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/434e6564328c004b331f3bf77ba6dfb16444ef1c/COMPONENT-GUIDE.md) · [한·영 엽서 제목 전체 목록](../currency-adventure.md#postcard-titles) · [공개 빌드 확인](../save-release.md#postcard-release)
+2026-11-30 기준. [게임 공통 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/434e6564328c004b331f3bf77ba6dfb16444ef1c/COMPONENT-GUIDE.md) · `collectionProgress` 행은 2026-12-17 추가: [공개판 09daf2d](https://github.com/crazyjamy/dustgame/blob/09daf2db02455d4160fe7bc8c96911c124f716a6/web/journal-components.mjs)·테스트판 dd79f0e의 공통 렌더러 구현, [디자인 검사](../log.md#design-qa-20261217) · [한·영 엽서 제목 전체 목록](../currency-adventure.md#postcard-titles) · [공개 빌드 확인](../save-release.md#postcard-release)
 
 <a id="reading-dialog-size"></a>
 
