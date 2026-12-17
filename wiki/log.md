@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="theme-members-en4-preview"></a>
+
+## 2026-12-17 · 영어 좁은 화면 테마 멤버 4열 (테스트판)
+
+프로젝트 담당자가 [테마 수집 이름 끊김](#theme-next-public44)의 해결 방식으로 영어 좁은 화면 4열을 골랐다. 영어이고 460px 이하일 때만 멤버 격자를 5열에서 4열로 바꾼다. 한국어와 넓은 화면은 그대로이며 다섯 번째 별은 둘째 줄로 내려간다. 테스트 [e22cf53](https://github.com/crazyjamy/dustgame/commit/e22cf53)·[67e761a](https://github.com/crazyjamy/dustgame/commit/67e761a)(캐시 버전) · Vercel success.
+
+npm test 1,079건 통과, 실패·건너뜀 0건. test:design 23건, 브라우저 검사 10/10 통과. 로컬 Chrome에서 별 50종 영어 이름을 멤버 칸에 넣어 측정했다. 360·375·390·414·421·430·440·460·480·600·768px에서 단어 중간 끊김 0건(이전 320~421px에서 4종). 남은 문제: 320~340px에서는 4열 칸이 60~65px라 Gravitational이 여전히 끊긴다. 공개 반영은 별도 승인 대기.
+
 <a id="theme-next-public44"></a>
 
 ## 2026-12-17 · 테마 수집 추천 라벨 영어 줄바꿈 공개 수정
