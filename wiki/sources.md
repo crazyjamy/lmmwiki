@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+<a id="album-fit"></a>
+
+2026-12-17 · [도감과 앨범 가독성 수정](https://github.com/crazyjamy/dustgame/commit/c589fd6c740b78af8f9bbd2667fbc75bf20031a0) · [검증](log.md#album-fit)
+
 <a id="album-1217"></a>
 
 2026-12-17 · 프로젝트 담당자의 도감 바로가기 제거 및 추억 앨범 통합 최종안 테스트 적용 요청. [게임 변경분](https://github.com/crazyjamy/dustgame/commit/5a608d69eb9a1990d67194badaf415dd0372b022) · [테스트 검증](log.md#album-1217)

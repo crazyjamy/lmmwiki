@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="album-fit"></a>
+
+2026-12-17 · [도감과 앨범의 탭·문구 정리](design/screens.md#album-fit) · [테스트 검증](log.md#album-fit)
+
 <a id="album-1217"></a>
 
 2026-12-17 · [추억 앨범 통합과 조합 수첩 · 테스트판](dust-growth.md#album-1217) · [화면 기준](design/screens.md#album-1217) · [검증 기록](log.md#album-1217)
