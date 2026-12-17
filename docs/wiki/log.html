@@ -15,6 +15,15 @@
 <div class="wiki-shell">
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html" aria-current="page">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="변경-기록">변경 기록</h1>
+<p><a id="album-1217"></a></p>
+<h2 id="2026-12-17--별-도감추억-앨범조합-수첩-통합-테스트판"><span class="heading-date">2026-12-17</span>별 도감·추억 앨범·조합 수첩 통합 (테스트판)</h2>
+<p>프로젝트 담당자의 최종안 적용 요청으로 <a href="dust-growth.html#album-1217">기획</a>과 <a href="design/screens.html#album-1217">화면 가이드</a>를 갱신했다. <a href="https://github.com/crazyjamy/dustgame/commit/5a608d69eb9a1990d67194badaf415dd0372b022">테스트 커밋 5a608d6</a>의 Vercel 상태는 success다. 공개판은 별도 승인 대상이다.</p>
+<ul>
+<li>최초 검사에서 기존 카드·완료 안내, 조합 화면 테스트 의존성, 모서리 토큰과 빌드 도구 경로 문제 5건을 확인했다. 수정 후 npm test 1,071개 통과, 실패·건너뜀 0개. npm run build:web 성공(game-cd92fd375e1c5f8d.mjs).</li>
+<li>배포된 테스트판의 기존 저장에서 새 별 만나기 → 조합 수첩 1종, 모은 별 → 별 도감의 보유 수와 필터, 추억 앨범 → 모험 엽서 0/150 → 첫 만남 → 성장 이야기의 빈 목록 안내를 확인했다.</li>
+<li>로컬 Chromium 격리 저장으로 360·390px에서 성장 이야기 250편 중 3페이지 25번째를 열고 목록으로 돌아왔다. 두 폭 모두 21–30/250, 행 상단 292.5→292.5px, 25번째 행 초점 유지. 한국어 1280px·영어 1200px에서도 284.5→284.5px였다. 50종 완료 시 전체 조합 50개 열람, 별 조합 재료 3개 자동 선택, 손님 인사 → 손님 추억 1건을 확인했다. 모바일 실기기와 배포 서버의 50종 완료 저장은 미확인이다.</li>
+</ul>
+
 <p><a id="wiki-home-ux-20261215"></a></p>
 <h2 id="2026-12-15--웹-위키-첫-화면과-목차-사용성-정리"><span class="heading-date">2026-12-15</span>웹 위키 첫 화면과 목차 사용성 정리</h2>
 <p>프로젝트 담당자의 요청으로 웹 위키 화면 구성을 정리했다. <code>wiki/index.md</code>의 내용과 작성 순서는 그대로 두고, <code>scripts/build-wiki.py</code>가 첫 화면을 주제별 문서 → 최근 소식 6건과 전체 변경 기록 링크 → 디자인 시스템·관리 문서·한눈에 보기 → 접힌 ‘지난 소식’ 순서로 배치한다. 지난 소식의 날짜 제목은 h3로 낮춰 오른쪽 목차에서 빼고 기존 앵커는 유지했다. ‘YYYY-MM-DD 제목’ 형식의 제목도 ‘YYYY-MM-DD · 제목’과 같은 날짜 줄로 표시한다. <a href="ux-roadmap.html">주간 UX 개선 로드맵</a>에 정보 블록을 추가해 왼쪽 목차의 운영과 기록에 넣었다. 좁은 화면에서 목차를 열 때 첫 항목이 고정 머리글에 가려지던 문제를 <code>docs/wiki.css</code>에서 고쳤다. 빌드 링크 검사 0건. 로컬 미리보기 약 600px 폭에서 첫 화면 순서, 지난 소식 펼침, 목차 열기를 확인했다. 첫 화면 높이는 약 17,800px에서 접힌 상태 약 2,700px로 줄었다. 넓은 데스크톱 폭과 GitHub Pages 공개 주소는 미확인.</p>
@@ -2547,7 +2556,7 @@
 <p>테스트 사이트의 별 선택 카드에서 쓰다듬기 하트와 별명 연필을 제거했습니다. 이름과 레벨은 한 줄에 표시합니다. 은하계에 있는 별은 상세 화면에서 <code>쓰다듬기</code>를 눌러 반짝이를 받고, Lv.5부터 상세 제목 옆 연필로 별명을 수정합니다. 근거는 프로젝트 담당자의 변경 확정과 테스트 사이트 소스 <code>d7a789de</code>입니다.</p>
 <ul>
 <li>기준 날짜: 2026-11-25 · v1.13.81</li>
-<li>최종 수정일: 2026-12-01</li>
+<li>최종 수정일: 2026-12-17</li>
 <li>출처: <a href="sources.html">자료 목록</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-wiki-request.md">위키 구성 요청</a></li>
 </ul>
 <h2 id="2026-11-26--웹-위키-공통-디자인"><span class="heading-date">2026-11-26</span>웹 위키 공통 디자인</h2>

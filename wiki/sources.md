@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+<a id="album-1217"></a>
+
+2026-12-17 · 프로젝트 담당자의 도감 바로가기 제거 및 추억 앨범 통합 최종안 테스트 적용 요청. [게임 변경분](https://github.com/crazyjamy/dustgame/commit/5a608d69eb9a1990d67194badaf415dd0372b022) · [테스트 검증](log.md#album-1217)
+
 2026-12-15 · [5단계 공개 검증](log.md#public-stage5) · [fbba7c1](https://github.com/crazyjamy/dustgame/commit/fbba7c1816a1db2fb17d6809612b4bd6421efb21) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/49543993138)
 
 2026-12-15 · [5단계 통합 검증](log.md#integration-56) · [탐험 골드 산정과 지급 코드](https://github.com/crazyjamy/dustgame/blob/5ff4deedb4ec407ad3b15fd05041f4e81d1303c0/web/star-trips.mjs) · 로컬 360px 터치 브라우저에서 귀환 2회 확인
@@ -545,7 +549,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 2026-11-27 · 제니의 사진과 개발 위키 반영 요청을 바탕으로 공개 작성자명과 캐릭터 설정을 확정했다.
 
 - 기준 날짜: 2026-11-24 · v1.13.75
-- 최종 수정일: 2026-12-01
+- 최종 수정일: 2026-12-17
 - 출처: 아래 원본 자료. 문서에 날짜가 없으면 보관일과 작성일을 구분합니다.
 
 | ID | 자료 | 자료 작성일 | 보관일 | 성격과 확인 범위 |
