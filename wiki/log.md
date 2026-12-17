@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="branch-sync-20261217"></a>
+
+## 2026-12-17 · 공개판·테스트판 기준점 정리와 공개 반영 절차 8항
+
+12-08(aead3c6) 이후 공개판이 테스트판 기능을 별도 커밋으로 다시 적용해 와서 두 브랜치를 병합하면 85개 파일이 충돌했다. 공개판 고유 커밋 84개를 최종 내용과 blame으로 대조했다. 테스트판에 없던 공개판 전용 내용은 DEPLOY.md의 Vercel 안내뿐이어서 테스트판에 반영했다. 나머지는 테스트판에 같은 내용이나 더 새로운 구현이 있었다(예: 추억 앨범의 수집 화면 통합). 공개 배포용 VERSION.json, 캐시 버전 문자열, monthly-story-views.mjs, desktop-layout.css는 테스트판에 들이지 않았다.
+
+이후 `-s ours` 병합으로 테스트판 내용은 그대로 두고 공통 기준점만 공개판 e113081로 옮겼다(병합 전후 파일 동일, npm test 1,077건 통과, Vercel success). 프로젝트 담당자 요청으로 [개발 절차 8항](save-release.md#development-workflow)을 추가했다. 게임 저장소 AGENTS.md에도 테스트판 커밋 → 공개판 cherry-pick → 공개판→테스트판 일반 병합 순서로 처음 적용했고 충돌은 0건이었다. 테스트판 [380ccdc](https://github.com/crazyjamy/dustgame/commit/380ccdc), 공개판 [1cf9321](https://github.com/crazyjamy/dustgame/commit/1cf9321). 게임 화면 변경은 없다.
+
 <a id="design-qa-20261217"></a>
 
 ## 2026-12-17 · 디자인 가이드·공통 컴포넌트 자동 검사
