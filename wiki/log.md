@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="sky-archive-fit"></a>
+
+## 2026-12-17 · 별자리 수집 목록의 공통 행 (테스트판)
+
+담당자 요청에 따라 수집 중과 수집 완료의 [행 강조 여백](design/screens.md#sky-archive-fit)을 통일했다. [테스트 변경](https://github.com/crazyjamy/dustgame/commit/686d70fdeeb81ac272ab1beb4577072981703209) · npm test 1,075건 통과, 실패·건너뜀 0건. npm run build:web 및 Vercel 성공. 로컬 Chromium 360·390·1280px에서 모은 별 → 별자리 → 수집 중 3행의 사방 8px 여백과 쌍둥이자리 상세 진입을 확인했다. 테스트 사이트에서는 관측 0/88로 빈 화면만 확인했다. 수집 완료는 동일한 렌더링 경로를 쓰며 별도 실화면은 미확인. 공개판과 저장·보상 정책은 유지한다.
+
 <a id="sky-row-fit"></a>
 
 ## 2026-12-17 · 별자리 목록의 강조 여백 통일 (테스트판)
