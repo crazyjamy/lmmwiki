@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="collection-spacing"></a>
+
+2026-12-17 · [모은 별 네 탭의 글자와 간격](design/screens.md#collection-spacing) · [테스트 결과](log.md#collection-spacing)
+
 <a id="album-fit"></a>
 
 2026-12-17 · [도감과 앨범의 탭·문구 정리](design/screens.md#album-fit) · [테스트 검증](log.md#album-fit)

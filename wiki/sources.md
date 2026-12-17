@@ -6,6 +6,10 @@
 
 # 자료 목록과 출처
 
+<a id="collection-spacing"></a>
+
+2026-12-17 · [모은 별 화면 변경](https://github.com/crazyjamy/dustgame/commit/1cbcdb2c5c6166cffd4ca60386dc68f9ccc197a9) · [글자와 여백](design/type-spacing.md#current-preview) · [검증 기록](log.md#collection-spacing)
+
 <a id="album-fit"></a>
 
 2026-12-17 · [도감과 앨범 가독성 수정](https://github.com/crazyjamy/dustgame/commit/c589fd6c740b78af8f9bbd2667fbc75bf20031a0) · [검증](log.md#album-fit)
