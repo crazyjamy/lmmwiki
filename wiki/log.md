@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="story-target-public41"></a>
+
+## 2026-12-17 · 이야기 이동 버튼 누름 영역 토큰 공개 반영
+
+프로젝트 담당자 승인으로 테스트판 [9511d75](https://github.com/crazyjamy/dustgame/commit/9511d753dbec1b1164bdf33e0c6c5b0dba715e5e)를 [개발 절차 8항](save-release.md#development-workflow)대로 공개판에 cherry-pick했다. 이야기 이전·목차·다음 버튼의 44px 고정값 5곳이 `--size-reading-target`을 사용한다. 기본값이 44px라 화면 크기는 같다. 공개 [d599993](https://github.com/crazyjamy/dustgame/commit/d599993)(변경)·[af7247f](https://github.com/crazyjamy/dustgame/commit/af7247f)(배포 값) · `1.13.81-9511d753-public.41` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/50021194834).
+
+공개 후보에서 npm test 1,047건 통과, 실패·건너뜀 0건. test:design 23건, 한·영 320·375·390·430·1280px 브라우저 검사 통과, 이야기 버튼 52px 미반영 기존 경고 해소. 공개 주소에서 빌드 번호와 action-surfaces 캐시 버전을 확인했다. 새 Chrome 프로필로 390px 한·영, 1280px 한국어에서 이야기 버튼 44×44px, 토큰 52px 변경 시 52×52px로 따라가는 것을 실측했다. 이후 공개판을 테스트판에 병합했고([36c7b55](https://github.com/crazyjamy/dustgame/commit/36c7b55)), 충돌한 공개판 전용 값 3개 파일은 테스트판 값을 유지해 파일 변화 없음. 실제 이야기 화면 플레이와 실기기 터치는 미확인.
+
 <a id="branch-sync-20261217"></a>
 
 ## 2026-12-17 · 공개판·테스트판 기준점 정리와 공개 반영 절차 8항
