@@ -6,6 +6,17 @@
 
 # 변경 기록
 
+<a id="album-studio-public42"></a>
+
+## 2026-12-17 · 별빛 공방 입구·추억 앨범·조합 수첩 공개 반영
+
+프로젝트 담당자 승인으로 테스트판 공방 입구(62dcbe9), 앨범·조합 통합(5a608d6), 좁은 화면에서 탭과 중복 문구 정리(c589fd6), efc9ff2의 Lv.80 NASA 자료 주소를 공개했다. 버전 1.13.81-c589fd6c-public.42. [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/50031850397) · [테스트판 병합 9007cf5](https://github.com/crazyjamy/dustgame/commit/9007cf58845ccc16107ff9cb52d85c2f405120fb)(파일 트리 동일, npm test 1,077건 통과, Vercel 성공). 서울 지정 관측·기타 네 탭 전체 재배치는 이번 범위에서 제외했다.
+
+공개 후보 npm test 1,049건 통과(실패·건너뜀 0), 디자인 검사 23건 통과, 웹 빌드 성공. 최초 검사에서 배포용 캐시 문자열과 기존 검사 3건이 맞지 않아 기존 공개 모듈 키를 유지하고 루트 UI 캐시를 분리한 뒤 전체 재검증했다.
+
+공개 URL에서 격리 저장(8종·성장 기록 40편)으로 Chromium 모바일 터치 360×844·390×844를 확인했다. 작은 상점 → 공방 입구에 장착한 청록빛 물결이 표시되고 큰 행성 오버레이와 가로 넘침은 없었다. 모은 별 → 추억 앨범 → 성장 → 3페이지 → 25번째 기록 → 하단 이야기 목록을 눌러 두 폭에서 21–30/40, 25번째 행의 상단 344.5→344.5px, 페이지 스크롤 121→121px, 원래 행 초점 복귀를 확인했다. 새 별 만나기 → 조합 수첩에서도 8종과 조합 선택 시 재료 세 칸 자동 입력을 확인했다. 공개 서버의 Lv.80 자료 모듈에서 갱신된 NASA DSN 주소도 확인했다. iOS·Android 실기기 터치는 미검증. [화면](design/screens.md#album-studio-public42) · [성장·수집](dust-growth.md#album-studio-public42).
+
+
 <a id="story-target-public41"></a>
 
 ## 2026-12-17 · 이야기 이동 버튼 누름 영역 토큰 공개 반영

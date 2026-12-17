@@ -6,6 +6,9 @@
 
 # 자료 목록과 출처
 
+2026-12-17 · 공방·앨범·조합 수첩과 Lv.80 전파 관측 원고 자료 링크 공개. [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · [NASA 심우주 통신망](https://www.nasa.gov/communicating-with-missions/dsn/) · [공개 배포·검증](log.md#album-studio-public42).
+
+
 2026-12-17 · 프로젝트 담당자의 별자리 수집 목록 공개 승인 · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6) · `1.13.81-686d70fd-public.40` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49978750943) · [별자리 목록 공개 검증](log.md#sky-public40)
 
 <a id="sky-row-fit"></a>

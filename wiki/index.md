@@ -6,6 +6,9 @@
 
 # 전체 목차
 
+2026-12-17 · [공방 입구와 추억 앨범](design/screens.md#album-studio-public42) · [조합 수첩](dust-growth.md#album-studio-public42) · [공개 배포·검증](log.md#album-studio-public42)
+
+
 2026-12-17 · [별자리 네 목록의 공통 여백](design/screens.md#sky-public40) · [별자리 목록 공개 검증](log.md#sky-public40)
 
 <a id="sky-row-fit"></a>
