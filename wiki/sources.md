@@ -6,6 +6,8 @@
 
 # 자료 목록과 출처
 
+2026-12-17 · 프로젝트 담당자의 별자리 수집 목록 공개 승인 · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6) · `1.13.81-686d70fd-public.40` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49978750943) · [별자리 목록 공개 검증](log.md#sky-public40)
+
 <a id="sky-row-fit"></a>
 
 2026-12-17 · 프로젝트 담당자의 별자리 목록 두 곳 비교 및 강조 여백 요청 · [게임 변경](https://github.com/crazyjamy/dustgame/commit/65ae1e3b5f88e804df0246836c4cbb7c58c80e09) · [화면 기준](design/screens.md#sky-row-fit)

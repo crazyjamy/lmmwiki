@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="sky-public40"></a>
+
+## 2026-12-17 · 별자리 수집 목록 공개 배포
+
+프로젝트 담당자 승인으로 [수집 목록과 관측 기록의 공통 여백](design/screens.md#sky-public40)을 공개했다. [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6) · `1.13.81-686d70fd-public.40` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49978750943). 공개판의 수집 완료 조건과 보상·저장은 유지했다.
+
+공개 변경분에서 npm test 1,045건 통과, 실패·건너뜀 0건. npm run build:web 성공. 공개 주소에서 game-f83755ca34dd96c3.mjs와 sky-archive-fit-1 스타일을 확인했다. 별도 테스트 저장본으로 Chromium 360·390·1280px에서 모은 별 → 별자리 → 수집 중 쌍둥이자리(1/5) → 닫기 → 수집 완료 삼각형자리(5/5)를 열었다. 네 목록 모두 강조 여백 사방 8px, 가로 넘침 0px. 실기기 터치는 미확인.
+
 <a id="sky-archive-fit"></a>
 
 ## 2026-12-17 · 별자리 수집 목록의 공통 행 (테스트판)

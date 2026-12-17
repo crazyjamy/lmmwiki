@@ -6,6 +6,8 @@
 
 # 배포 이력
 
+2026-12-17 · [별자리 목록 공개 검증](log.md#sky-public40) · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6) · `1.13.81-686d70fd-public.40` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49978750943)
+
 [2026-12-16 · 7단계 생활 관찰 및 장시간 안정성 공개 배포](log.md#bond-public38) · [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570). 자동 테스트 1043/1043, 웹 빌드 및 실제 공개 번들 확인. [테스트판 50마리 10분 검증](log.md#bond-long-stage7), 공개 후보 50마리 390px 격리 보상/30초 반복 검증 및 재접속 통과. 실기기 30분·발열 미확인.
 
 [2026-12-16 · 6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포](log.md#bond-public37) · [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). 자동 테스트 1036/1036, 웹 빌드 성공·실제 공개 스타일 키 및 기존 저장 확인. 모바일 실기기/밀집 장시간 성능 미확인.

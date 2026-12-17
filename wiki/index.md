@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-17 · [별자리 네 목록의 공통 여백](design/screens.md#sky-public40) · [별자리 목록 공개 검증](log.md#sky-public40)
+
 <a id="sky-row-fit"></a>
 
 2026-12-17 · [별자리 기록 목록의 강조 여백](design/screens.md#sky-row-fit) · [테스트 결과](log.md#sky-row-fit)
