@@ -6,6 +6,16 @@
 
 # 변경 기록
 
+<a id="theme-next-public44"></a>
+
+## 2026-12-17 · 테마 수집 추천 라벨 영어 줄바꿈 공개 수정
+
+공개판 320px 영어 화면의 모은 별 → 수집 → 작은 이웃들 카드에서 추천 라벨 'Recommended'가 Recom/mende/d로 끊겼다(12-12 public.1부터 있던 문제). 테스트판 [1cbcdb2](https://github.com/crazyjamy/dustgame/commit/1cbcdb2c5c6166cffd4ca60386dc68f9ccc197a9)에서 이미 영어 라벨을 'Next'로 줄여 두었다. 프로젝트 담당자 승인으로 이 라벨 한 줄만 [개발 절차 8항](save-release.md#development-workflow)대로 공개판에 옮기고 회귀 테스트를 추가했다. 공개 [2fcf923](https://github.com/crazyjamy/dustgame/commit/2fcf923)(변경)·[e259e8c](https://github.com/crazyjamy/dustgame/commit/e259e8c)(배포 값) · `1.13.81-1cbcdb2c-public.44` · Pages 배포 성공.
+
+공개 후보에서 npm test 1,057건 통과, 실패·건너뜀 0건. test:design 23건과 브라우저 검사 10/10 통과, build:web 성공. 처음 시도한 코드가 작은따옴표 문자열 안에 들어가 빌드 테스트에서 실패했고, 테스트판과 같은 템플릿 문자열로 고친 뒤 통과했다. 새 Chrome 프로필로 공개 주소의 320·375px 영어는 'Next', 320px 한국어는 '추천'이 한 줄로 표시되는 것을 확인했다. 공개판을 테스트판에 병합했고([2abe5c3](https://github.com/crazyjamy/dustgame/commit/2abe5c3)), 배포 값 2개 파일은 테스트판 값을 유지했다. 테스트판 npm test 1,078건 통과.
+
+남은 문제(미수정): 테마 멤버 이름 칸이 46~60px라 320~390px 영어에서 Snowfield·Gravitational·Supernova·Interstellar가 글자 단위로 끊긴다. `hyphens: auto`는 Chrome에서 효과가 없어 적용하지 않았다. 영어 좁은 화면 4열, 이름 칸 수동 하이픈, 말줄임표 중 결정이 필요하다.
+
 <a id="seoul-expedition-public43"></a>
 
 ## 2026-12-17 · 서울 별자리 지정 원정 (공개 43)
