@@ -6,6 +6,14 @@
 
 # 변경 기록
 
+<a id="theme-members-en-public45"></a>
+
+## 2026-12-17 · 영어 테마 수집 멤버 4열·3열 공개 반영
+
+프로젝트 담당자 승인으로 [테스트판 4열](#theme-members-en4-preview)에 3열을 더해 공개했다. 영어이고 460px 이하에서는 4열, 359px 이하에서는 3열로 표시한다. 한국어와 넓은 화면은 기존 5열·8열·4열을 유지한다. 테스트 [e0b4033](https://github.com/crazyjamy/dustgame/commit/e0b4033)(3열)·[1ccb1f3](https://github.com/crazyjamy/dustgame/commit/1ccb1f3)(캐시) · Vercel success. 공개판에는 [개발 절차 8항](save-release.md#development-workflow)대로 e22cf53·e0b4033을 cherry-pick했다([948e0fc](https://github.com/crazyjamy/dustgame/commit/948e0fc)·[acaacd3](https://github.com/crazyjamy/dustgame/commit/acaacd3)). 배포 값은 [3285095](https://github.com/crazyjamy/dustgame/commit/3285095) · `1.13.81-e0b4033a-public.45` · Pages 배포 성공.
+
+테스트판 npm test 1,080건, 공개 후보 1,059건 통과, 실패·건너뜀 0건. test:design 23건과 브라우저 검사 10/10 통과, build:web 성공. 로컬에서 별 50종 영어 이름을 320~600px 11개 너비에 넣어 측정한 결과 단어 중간 끊김은 0건. 새 Chrome 프로필로 공개 주소에서도 확인했다. 영어 320·340px은 3열(칸 80·87px), 375·430px은 4열, 한국어 320·390px은 5열이었다. 모든 경우 50종 이름 끊김과 가로 넘침이 없었다. 공개판을 테스트판에 병합했고([72be6a7](https://github.com/crazyjamy/dustgame/commit/72be6a7)), 배포 값 2개 파일은 테스트판 값을 유지해 파일 변화 없음. 실기기 터치는 미확인.
+
 <a id="theme-members-en4-preview"></a>
 
 ## 2026-12-17 · 영어 좁은 화면 테마 멤버 4열 (테스트판)
