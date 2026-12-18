@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="qa002-gold"></a>
+
+## 2026-12-19 · QA-002-1 골드 생산과 수령
+
+[공개 54](https://github.com/crazyjamy/dustgame/tree/810dd63/web) · [테스트판](https://github.com/crazyjamy/dustgame/tree/1cb07af/web) · [생산 재개와 모아 혜택 변경](https://github.com/crazyjamy/dustgame/commit/009629f) · [한영 화면](qa.md#qa008)
+
+각 커밋 루트에서 [시각별 검사 스크립트](../raw/2026-12-19-qa-002/check.mjs)를 Node로 실행하고 `node --test tests/economy-rebalance.test.mjs tests/economy-support.test.mjs tests/trip-gold-clock.test.mjs`를 실행했다. [공개판](../raw/2026-12-19-qa-002/main.txt)과 [테스트판](../raw/2026-12-19-qa-002/vercel-preview.txt) 각각 시각 6개 일치, 관련 테스트 21건 통과, 실패·건너뜀 0건. 화면은 각 커밋의 web 폴더를 로컬에서 열어 확인했다.
+
 <a id="qa001"></a>
 
 ## 2026-12-18 · QA-001 모아 영입 가격

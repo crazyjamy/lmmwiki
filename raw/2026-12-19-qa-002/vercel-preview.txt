@@ -1,0 +1,35 @@
+19 60 60 0 OK
+20 60 61 1 OK
+1799 60 149 89 OK
+1800 60 150 90 OK
+1801 60 150 90 OK
+28800 60 150 90 OK
+✔ earned cycles keep their original value through placement, upgrades, removal, expansion and reload (1.762333ms)
+✔ a new galaxy bonus cannot reprice the previous 30 minutes (0.113917ms)
+✔ whole and fractional gold are independent of claim frequency (2.388209ms)
+✔ 16 stars, one receiver: same reward every 20 seconds, 5 minutes or half hour (5.225ms)
+✔ receiver pauses through a trip, storage and removal; no bonus for last-second placement (1.566417ms)
+✔ daily pet bonus is per star across reload and resets at Korean midnight (0.404875ms)
+✔ all furniture gates, cumulative counts and translated conditions (3.006834ms)
+✔ regular and crafted upgrade limits check before charging at each tier (0.987125ms)
+✔ fully grown legendary star keeps high-value production when bonuses are removed (0.181041ms)
+✔ companion growth credit accumulates without speeding up repeated petting (0.144084ms)
+✔ receiver upgrade does not increase time already earned (0.076083ms)
+✔ Moa first snapshot sums fractions across individual collections and reload (1.952625ms)
+✔ discount is atomic, expires at KST midnight and never credits spare change (0.445167ms)
+✔ gift suggestion respects discovery, stock and daily history (0.26975ms)
+✔ distant time uses reduced duration, old timer persists and idle clock only resumes once (1.416ms)
+✔ Distant sky preview and departure share exact millisecond durations across all wind levels (0.090292ms)
+✔ random resumes production at scheduled return and caps combined gold (2.977333ms)
+✔ chosen resumes production at scheduled return and caps combined gold (0.355584ms)
+✔ distant resumes production at scheduled return and caps combined gold (0.255917ms)
+✔ legacy resumes production at scheduled return and caps combined gold (0.25225ms)
+✔ only time after arrival earns new gold (0.137709ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 90.943416
