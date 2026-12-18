@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="economy109"></a>
+
+2026-12-18 · [10-9 선물 먼저와 장식 제작 검증](room-furniture.md#economy109) · [공개 전 확인 사항](ux-roadmap.md#economy109)
+
 <a id="economy108"></a>
 
 2026-12-18 · [10-8 테스트판 원정·재화 검증](currency-adventure.md#economy108) · [모바일과 저장 검증](sources.md#economy108) · [공개 전 판단](ux-roadmap.md#economy108)

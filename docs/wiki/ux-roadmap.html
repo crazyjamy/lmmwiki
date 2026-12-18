@@ -281,7 +281,7 @@
 <td>10 · 재화와 보상 균형</td>
 <td>3</td>
 <td>골드·반짝이·재료 수입/지출, 설치물, 지정 원정 및 반복 보상</td>
-<td><a href="#economy101">10-1 획득·소비 점검 완료</a> · <a href="#economy102">10-2 장기 수급 비교 완료</a> · <a href="#economy103">10-3 조정안 비교 완료</a> · <a href="#economy104">10-4 탐험 비교 완료</a> · <a href="#economy105">10-5 설치물 비용 비교 완료</a> · <a href="#economy106">10-6 원정 비교 완료</a> · <a href="#economy107">10-7 최종 제안</a> · <a href="#economy108">10-8 테스트 검증</a></td>
+<td><a href="#economy101">10-1 획득·소비 점검 완료</a> · <a href="#economy102">10-2 장기 수급 비교 완료</a> · <a href="#economy103">10-3 조정안 비교 완료</a> · <a href="#economy104">10-4 탐험 비교 완료</a> · <a href="#economy105">10-5 설치물 비용 비교 완료</a> · <a href="#economy106">10-6 원정 비교 완료</a> · <a href="#economy107">10-7 최종 제안</a> · <a href="#economy108">10-8 테스트 검증</a> · <a href="#economy109">10-9 공개 판단</a></td>
 </tr>
 <tr class="even">
 <td>11 · 교감 콘텐츠 반복성</td>
@@ -789,6 +789,10 @@
 <p><a id="economy108"></a></p>
 <h3 id="2026-12-18--10-8-테스트판-검증--공개-보류"><span class="heading-date">2026-12-18</span>10-8 테스트판 검증 · 공개 보류</h3>
 <p><a href="sources.html#economy108">원정·재접속·회귀 검증</a> · <a href="currency-adventure.html#economy108">경제 비교</a>. 지정 관측 부족과 저빈도 성장은 개선됐다. 공개 전에는 선물 우선과 제작 강행의 모바일 경로, 장식 감소와 후반 골드 누적을 검토한다. 공개 결정은 별도다.</p>
+<p><a id="economy109"></a></p>
+<h3 id="2026-12-18--10-9-선물장식-검증-완료--공개-승인-대기"><span class="heading-date">2026-12-18</span>10-9 선물·장식 검증 완료 · 공개 승인 대기</h3>
+<p><a href="room-furniture.html#economy109">두 선택과 재접속</a> · <a href="currency-adventure.html#economy108">장기 수급 비교</a>. 테스트판 771b401에서 npm test 1,096개 통과. 현재 수치로 10-8 두 커밋만 공개 후보로 권장한다. 180일 지정 관측 모델에서 영입 후 선호 선물은 355회 늘고 장식은 37회 줄었다. 하루 3회 이상 접속 시 후반 잔액도 늘어 추가 보상 확대는 보류한다.</p>
+<p>공개 47 da06a96 기준 로컬 사본에서 def525d와 771b401의 누적 변경을 3방향으로 비교했다. web/dust.mjs 첫 import 블록 충돌 한 곳은 공개 전용 가져오기와 버전 값을 유지하고 economy-support 모듈을 추가했다. 기존 귀환 테스트 5개는 수령 전까지 생산 정지를 기대해 실패했다. def525d에 포함된 tests/trip-gold-clock.test.mjs를 함께 적용해 예정 귀환부터 생산하는 기준으로 1,075개 통과, 실패·생략 0개를 확인했다. 빌드와 360px 두 선택·재접속도 통과했다. 실제 공개 시 승인 범위만 순서대로 적용하고 공개 빌드에서 다시 확인한다. 이번에는 게임 저장소와 배포를 변경하지 않았다.</p>
 </main>
 <aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#갱신-방법">갱신 방법</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18-후속-개선-로드맵--장기-플레이-균형과-완성도">후속 개선 로드맵 — 장기 플레이 균형과 완성도</a></li></ul></aside>
 </div>
