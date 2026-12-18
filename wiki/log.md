@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="readme-public53"></a>
+
+## 2026-12-18 · 저장소 안내의 현행 공개 기준 갱신
+
+프로젝트 담당자 요청. [저장소 안내](../README.md)의 현행 공개 기준을 12-13의 23fe526 / public.9에서 [저장과 배포의 현행 기준](save-release.md#current-preview)과 같은 [공개 53](release-history.md#notice53) · 7298f15 / 1.13.81-491ec203-public.53으로 고쳤다. 게임 코드와 배포 변경 없음.
+
 <a id="structure-20261218"></a>
 
 ## 2026-12-18 · 전체 목차와 변경 기록 구조 정리
