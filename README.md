@@ -7,7 +7,7 @@
 - 출처: [자료 목록](wiki/sources.md), [위키 구성 요청](raw/2026-11-18-wiki-request.md)
 - 현행 공개 기준: main **[공개 53 · 7298f15](https://github.com/crazyjamy/dustgame/commit/7298f1536c3a498f07bd527b543d4c235e6ca54c) / 1.13.81-491ec203-public.53** · [배포 및 검증](wiki/release-history.md#notice53). 비공개 테스트는 별도 채널로 유지합니다. [저장과 배포](wiki/save-release.md#current-preview)
 
-테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [현행 플레이 구조](wiki/overview.md#current-preview) · [5-12 공개 통합 검증](wiki/log.md#public-integrated-20261212)
+테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [현행 플레이 구조](wiki/overview.md#current-preview) · [공개 53 검증](wiki/sources.md#notice53)
 
 ## 여기서 시작하세요
 

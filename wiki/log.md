@@ -10,7 +10,7 @@
 
 ## 2026-12-18 · 저장소 안내의 현행 공개 기준 갱신
 
-프로젝트 담당자 요청. [저장소 안내](../README.md)의 현행 공개 기준을 12-13의 23fe526 / public.9에서 [저장과 배포의 현행 기준](save-release.md#current-preview)과 같은 [공개 53](release-history.md#notice53) · 7298f15 / 1.13.81-491ec203-public.53으로 고쳤다. 게임 코드와 배포 변경 없음.
+프로젝트 담당자 요청. [저장소 안내](../README.md)의 현행 공개 기준을 12-13의 23fe526 / public.9에서 [저장과 배포의 현행 기준](save-release.md#current-preview)과 같은 [공개 53](release-history.md#notice53) · 7298f15 / 1.13.81-491ec203-public.53으로 고쳤다. 첫 안내 아래의 검증 링크도 5-12 공개 통합 검증에서 [공개 53 재검증](sources.md#notice53)으로 바꿨다. 게임 코드와 배포 변경 없음.
 
 <a id="structure-20261218"></a>
 
