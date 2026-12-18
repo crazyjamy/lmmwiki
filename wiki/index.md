@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions.md#growth97) · [목록 복귀 기준](design/screens.md#growth97)
+
 2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions.md#growth96) · [테스트판 화면 기준](design/screens.md#growth96)
 
 2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth.md#growth95) · [나리 추천 설계안](nari-missions.md#growth95) · [분석 근거](sources.md#growth95)
