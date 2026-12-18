@@ -15,6 +15,291 @@
 <div class="wiki-shell">
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html" aria-current="page">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="재화와-모험">재화와 모험</h1>
+<p><a id="economy105"></a></p>
+<h2 id="10-5--은하계-확장-설치물-강화와-선물-재료-경쟁">10-5 · 은하계 확장, 설치물 강화와 선물 재료 경쟁</h2>
+<p>기준일·최종 수정일 2026-12-18 · <a href="sources.html#economy105">공개 47 검증 근거와 재실행 자료</a> · <a href="room-furniture.html#economy105">장식 제작 화면</a> · <a href="ux-roadmap.html#economy105">후속 점검</a></p>
+<p><strong>결론</strong> · 확장과 강화의 결제 순서보다 강화하는 설치물 범위에 따라 성장 차이가 컸다. 장식은 골드보다 선물과 공유하는 재료가 제약이었다. 하루 한 번 접속하는 경우 특히 차이가 컸다. 아래 비교는 공개판의 가격과 효과를 유지한 모의 플레이이며 변경안은 미확정이다.</p>
+<h3 id="전체-가격과-해금-구간">전체 가격과 해금 구간</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>목표</th>
+<th style="text-align: right;">골드</th>
+<th>추가 조건</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>은하계 Lv.1 → 100</td>
+<td style="text-align: right;">6,165,470</td>
+<td>99회 모두 골드로 결제한 경우. 전부 반짝이로는 1,148,805개</td>
+</tr>
+<tr class="even">
+<td>일반 설치물 20종 획득·최대 강화</td>
+<td style="text-align: right;">787,000</td>
+<td>임무로 획득, 한 종 강화 39,350골드</td>
+</tr>
+<tr class="odd">
+<td>탐험 설치물 3종 제작·최대 강화</td>
+<td style="text-align: right;">2,700</td>
+<td>도안과 해당 재료 3개씩. 최초 제작 골드 0, 한 종 강화 900골드</td>
+</tr>
+<tr class="even">
+<td>기존형 장식 23종</td>
+<td style="text-align: right;">2,760</td>
+<td>설치물 Lv.2부터 각 120골드, 암석 16·결정 9·현무암 6</td>
+</tr>
+<tr class="odd">
+<td>신규형 장식 23종</td>
+<td style="text-align: right;">5,520</td>
+<td>각 240골드, 암석 24·결정 27·현무암 18</td>
+</tr>
+<tr class="even">
+<td>합계</td>
+<td style="text-align: right;">6,963,450</td>
+<td>암석 43·결정 39·현무암 27. 상점 보충·별빛 공방·선물 제외</td>
+</tr>
+</tbody>
+</table></div>
+<p>은하계 확장이 합계의 88.5%를 차지한다. 장식 46종은 골드의 약 0.12%지만 설치물과 장식에 드는 탐험 재료 109개 중 100개를 쓴다. 재료를 전부 상점에서 사는 경우에만 258골드와 반짝이 159개가 추가된다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">목표 설치물 Lv.</th>
+<th style="text-align: right;">최소 은하계 Lv.</th>
+<th style="text-align: right;">다음 은하계 확장</th>
+<th style="text-align: right;">일반 1종 강화</th>
+<th style="text-align: right;">제작 1종 강화</th>
+<th style="text-align: right;">23종 같은 단계 강화</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2,400</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">2,060</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4,800</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">5,120</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10,940</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">10,180</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">17,470</td>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">20,240</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">32,200</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">40,300</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">44,450</td>
+<td style="text-align: right;">3,500</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">70,360</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">62,830</td>
+<td style="text-align: right;">6,000</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">120,420</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">87,330</td>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">200,480</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">99,580</td>
+<td style="text-align: right;">16,000</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">320,540</td>
+</tr>
+</tbody>
+</table></div>
+<p>단위는 골드다. 마지막 열은 23종을 보유했다고 가정한 가격 비교다. 각 설치물의 실제 획득 임무와 도안 해금 시점은 다르다. 은하계 Lv.80에서 23종의 마지막 강화 비용은 다음 확장의 약 3.22배다.</p>
+<p><strong>제작 설치물은 강화 비용이 낮아도 회수하려면 반복 탐험이 필요하다.</strong> 배치한 작은 돌의자·감람석 등불·달빛 선반은 대응 장소 귀환 골드를 강화 한 단계마다 1씩 올린다. Lv.1 대비 Lv.10은 900골드에 회당 9골드 추가라 최대 강화 후 100회가 필요하다. Lv.9에서 마지막 한 단계만 보면 180골드에 회당 1골드 추가라 180회다. 보관 중이거나 다른 장소로 가면 추가 골드는 없다. 기존 지출과 파견 생산 손실은 <a href="#economy104">10-4</a>와 구분했다. 일반 설치물은 효과가 달라 가격 차이만으로 상향할 근거가 약하다.</p>
+<h3 id="확장과-강화-중-무엇을-먼저-할까">확장과 강화 중 무엇을 먼저 할까</h3>
+<p>접속 1·3·6회와 하루 성장 시도 상한 1·2·4회를 교차했다. 각 칸은 접속 횟수별 15개 저장의 <strong>30일 → 90일 → 180일 은하계 레벨 중앙값</strong>이다. 장식은 제작하지 않았다. 전체 강화는 보유한 일반·제작 설치물을 가능한 만큼 강화하는 방식이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>방식</th>
+<th>하루 1회</th>
+<th>하루 3회</th>
+<th>하루 6회</th>
+<th style="text-align: right;">180일 내 Lv.100 도달</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>강화 생략</td>
+<td>11 → 29 → 55</td>
+<td>25 → 61 → 100</td>
+<td>35 → 87 → 100</td>
+<td style="text-align: right;">25/45</td>
+</tr>
+<tr class="even">
+<td>확장 후 생산 3종만 강화</td>
+<td>11 → 31 → 61</td>
+<td>26 → 67 → 100</td>
+<td>37 → 100 → 100</td>
+<td style="text-align: right;">30/45</td>
+</tr>
+<tr class="odd">
+<td>확장 후 전체 강화</td>
+<td>10 → 29 → 57</td>
+<td>25 → 65 → 100</td>
+<td>36 → 95 → 100</td>
+<td style="text-align: right;">25/45</td>
+</tr>
+<tr class="even">
+<td>전체 강화 후 확장</td>
+<td>10 → 29 → 57</td>
+<td>25 → 65 → 100</td>
+<td>36 → 95 → 100</td>
+<td style="text-align: right;">25/45</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>전체 강화 두 방식은 같은 시드 45쌍에서 180일 레벨이 모두 같았다. 지갑 잔액과 선물 횟수까지 같은 것은 아니다. 매 접속에 확장과 강화를 모두 시도했으며 다음 확장 비용을 미리 떼어 두지 않았다.</li>
+<li>생산 3종은 항법 비콘·달 착륙 포드·펄서 시계다. 하루 3회 접속하면서 성장 시도를 하루 1회만 하는 5개 저장은 생산 3종에 집중하면 177~180일에 Lv.100이 됐다. 전체 강화에서는 180일 레벨 중앙값이 96이었다. 하루 6회 그룹의 Lv.100 도달일 중앙값은 강화 생략 105일, 생산 3종 90일, 전체 강화 95일이었다.</li>
+<li>성장만 우선하면 생산 3종에 집중하는 편이 유리했다. 이 방식에서는 만들 수 있는 장식이 최대 6종이다. 전체 강화에서는 같은 기간에 최대 40종을 열었다. 꾸미기와 이야기 해금 가치까지 평가한 순위는 아니다.</li>
+</ul>
+<h3 id="장식을-만들-때-선물-재료가-얼마나-부족해지나">장식을 만들 때 선물 재료가 얼마나 부족해지나</h3>
+<p>확장 후 전체 강화 조건에서 장소를 순환하고 매일 마지막 귀환 뒤 선호 선물 한 번을 계획했다. 표는 방식별 45개 저장의 누적치다. 부족은 선물을 받을 수 있는 별이 있지만 선호 재료가 없는 경우다. 선물 대상이 없는 날은 따로 셌다. 다른 재료 선물과 상점 보충은 하지 않았다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>하루 마지막 행동 순서</th>
+<th style="text-align: right;">30일 부족</th>
+<th style="text-align: right;">90일 부족</th>
+<th style="text-align: right;">180일 부족</th>
+<th style="text-align: right;">180일 선물 성공</th>
+<th style="text-align: right;">대상 없음</th>
+<th style="text-align: right;">장식 제작 수</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>장식 생략</td>
+<td style="text-align: right;">118</td>
+<td style="text-align: right;">498</td>
+<td style="text-align: right;">637</td>
+<td style="text-align: right;">6,453</td>
+<td style="text-align: right;">1,010</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>장식 → 선물</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">758</td>
+<td style="text-align: right;">1,108</td>
+<td style="text-align: right;">5,962</td>
+<td style="text-align: right;">1,030</td>
+<td style="text-align: right;">1,652</td>
+</tr>
+<tr class="odd">
+<td>선물 → 장식</td>
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">622</td>
+<td style="text-align: right;">936</td>
+<td style="text-align: right;">6,134</td>
+<td style="text-align: right;">1,030</td>
+<td style="text-align: right;">1,630</td>
+</tr>
+<tr class="even">
+<td>선물 → 해당 재료 1개를 남길 수 있을 때 장식</td>
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">548</td>
+<td style="text-align: right;">785</td>
+<td style="text-align: right;">6,280</td>
+<td style="text-align: right;">1,035</td>
+<td style="text-align: right;">1,573</td>
+</tr>
+<tr class="odd">
+<td>선물 → 해당 재료 3개를 남길 수 있을 때 장식</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">540</td>
+<td style="text-align: right;">730</td>
+<td style="text-align: right;">6,341</td>
+<td style="text-align: right;">1,029</td>
+<td style="text-align: right;">1,513</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>장식부터 만들면 부족이 471건 늘었다. 이 가운데 <strong>176건은 당일 장식 직전에는 선호 재료가 있었고 직후 0개</strong>였다. 나머지 차이에는 과거 재고 소진뿐 아니라 골드 차감에 따른 성장·선물 대상 변화도 포함된다. <a href="#economy104">10-4</a>의 715건은 생산 3종 위주로 운용한 별도 조건이므로 여기서는 같은 전체 강화 기준 637건과 비교했다.</li>
+<li>먼저 선물하고 1개를 남기면 장식 우선 대비 부족이 323건(29.2%) 줄고 장식은 79개(4.8%) 줄었다. 3개까지 남기면 1개 안보다 부족은 55건 더 줄지만 장식도 60개 더 줄었다. 재료 보존은 장식에만 적용했다. 제작 설치물 3종을 모두 만든 저장은 장식 우선 43개, 1개와 3개 보존에서 각각 42개였다.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>재료</th>
+<th style="text-align: right;">장식 생략 시 부족</th>
+<th style="text-align: right;">장식 우선 시 부족</th>
+<th style="text-align: right;">증가</th>
+<th style="text-align: right;">선물 후 1개 보존 시 부족</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>암석</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">183</td>
+<td style="text-align: right;">+127</td>
+<td style="text-align: right;">162</td>
+</tr>
+<tr class="even">
+<td>결정</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">370</td>
+<td style="text-align: right;">+233</td>
+<td style="text-align: right;">189</td>
+</tr>
+<tr class="odd">
+<td>현무암</td>
+<td style="text-align: right;">444</td>
+<td style="text-align: right;">555</td>
+<td style="text-align: right;">+111</td>
+<td style="text-align: right;">434</td>
+</tr>
+</tbody>
+</table></div>
+<p>현무암은 원래 부족이 가장 많았고 장식으로 인한 증가 폭은 결정이 가장 컸다. 장식 우선에서 선물 후 1개 보존으로 바꾸면 하루 1회 그룹 부족은 728 → 508건, 3회는 199 → 138건, 6회는 181 → 139건이었다. 하루 1회 그룹에서 한 저장당 장식 수 중앙값은 31 → 26개였다. 하루 3회와 6회 그룹은 두 방식 모두 각 저장에서 40개를 만들었다.</p>
+<p><strong>검토 제안</strong> · 일괄 가격 변경은 보류한다. 오늘 선물할 수 있고 선호 재료를 발견한 별이 있을 때 마지막 1개를 쓰게 되는 장식에만 선물 우선 선택을 검토한다. 기존 제작 후 잔량과 <a href="room-furniture.html#economy105">설치물 제작용 3개 안내</a>를 함께 활용한다. 이 선택형 안내의 효과는 아직 측정하지 않았다. 위 수치는 모든 재료에 동일한 보존 규칙을 적용한 비교다.</p>
 <p><a id="economy104"></a></p>
 <h2 id="10-4--탐험-시간-파견-중-생산-손실과-선호-선물">10-4 · 탐험 시간, 파견 중 생산 손실과 선호 선물</h2>
 <p>기준일·최종 수정일 2026-12-18 · <a href="sources.html#economy104">공개 47 코드·실행 조건·원자료</a> · <a href="#economy103">10-3 후보</a> · <a href="ux-roadmap.html#economy104">로드맵</a></p>
@@ -3701,7 +3986,7 @@
 <p>작은 상점은 모아를 아직 영입하지 않은 플레이어에게만 영입 카드를 표시한다. 영입을 완료하는 즉시 상점 세 탭에서 카드와 골드 수령 버튼이 사라지고, 골드는 은하계의 모아를 눌러 한 번에 받는다. 기존에 영입한 저장에도 적용한다. <a href="https://github.com/crazyjamy/dustgame/commit/d86c536ab0cc3f82c6765142d7736ad7b5b1188d">테스트 변경</a>.</p>
 <p>2026-12-13 공개 적용 완료. 모아를 영입한 저장에서는 작은 상점 세 탭 모두 초대 카드와 수령 버튼을 숨긴다. <a href="https://github.com/crazyjamy/dustgame/commit/9f6af66fc88b3fcc06f3ea1af24d03aea55df747">공개 변경</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/49100712269">Pages 배포</a>.</p>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#10-4--탐험-시간-파견-중-생산-손실과-선호-선물">10-4 · 탐험 시간, 파견 중 생산 손실과 선호 선물</a></li><li><a href="#10-3--골드와-반짝이-조정안-비교">10-3 · 골드와 반짝이 조정안 비교</a></li><li><a href="#10-2--공개-47-장기-재화-수급-비교">10-2 · 공개 47 장기 재화 수급 비교</a></li><li><a href="#10-1--공개-47-재화-획득처와-소비처">10-1 · 공개 47 재화 획득처와 소비처</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-4-마지막-확장-이후의-강화공방-통합-검증">6-4 마지막 확장 이후의 강화·공방 통합 검증</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨의-골드-사용-경로">6-2 마지막 확장과 최고 레벨의 골드 사용 경로</a></li><li><a href="#2026-12-15--6-1-성장-구간별-골드-수입과-지출">6-1 성장 구간별 골드 수입과 지출</a></li><li><a href="#2026-12-15--발견-완료-후-재료-안내-공개-반영">발견 완료 후 재료 안내 공개 반영</a></li><li><a href="#2026-12-15--2-7-제작-후-재료를-모두-쓴-상태">2-7 제작 후 재료를 모두 쓴 상태</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-재료-사용처-안내">2-6 발견 완료 후 재료 사용처 안내</a></li><li><a href="#2026-12-15--2-5-발견-완료-후-반복-탐험-경제-검토">2-5 발견 완료 후 반복 탐험 경제 검토</a></li><li><a href="#지정-탐험의-발견-임무--2-3-공개판">지정 탐험의 발견 임무 · 2-3 공개판</a></li><li><a href="#지정-탐험-출발-전-안내--2026-12-14-공개판">지정 탐험 출발 전 안내 · 2026-12-14 공개판</a></li><li><a href="#제작-완료-카드-표시-보완--2026-12-14-공개판">제작 완료 카드 표시 보완 · 2026-12-14 (공개판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--귀환-후-다음-행동-연결-공개판">귀환 후 다음 행동 연결 (공개판)</a></li><li><a href="#현행-재화탐험-기준--2026-12-12">현행 재화·탐험 기준 · 2026-12-12</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--모아-영입가-80개-확정--테스트판">모아 영입가 80개 확정 · 테스트판</a></li><li><a href="#2026-12-12--5-3-접속-간격과-별-배치에-따른-성장-영입가-120개-당시">5-3 접속 간격과 별 배치에 따른 성장 (영입가 120개 당시)</a></li><li><a href="#2026-12-12--별이-떠난-뒤-남은-반짝이-테스트판">별이 떠난 뒤 남은 반짝이 (테스트판)</a></li><li><a href="#2026-12-12--공간-간-소장품-공유-4-7-테스트판">공간 간 소장품 공유 (4-7 테스트판)</a></li><li><a href="#2026-12-12--별빛-공방-구매-4-2-테스트판">별빛 공방 구매 (4-2 테스트판)</a></li><li><a href="#2026-12-12--경제-135단계-공개-적용">경제 1~3.5단계 공개 적용</a></li><li><a href="#2026-12-12--35단계-생산과-교감-정산-공개-적용">3.5단계 생산과 교감 정산 (공개 적용)</a></li><li><a href="#2026-12-12--은하계-확장-결제-3단계-공개-적용">은하계 확장 결제 (3단계 공개 적용)</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-공개-적용">탐험 중 골드 생산 일시정지 복구 (공개 적용)</a></li><li><a href="#반짝이와-골드-사용-구분--공개-및-테스트-차이">반짝이와 골드 사용 구분 · 공개 및 테스트 차이</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-공개-반영">가구 보상의 일일 제한 및 표시 공개 반영</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-확정--테스트판">가구 보상의 일일 제한 및 표시 (확정 · 테스트판)</a></li><li><a href="#2026-12-11--성장-완료와-배웅의-재화탐험-연계-확정--테스트-적용">성장 완료와 배웅의 재화·탐험 연계 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11-공개-반영">공개 반영</a></li><li><a href="#2026-12-11--p1-실제-게임-함수-기반-경제-검증">P1 실제 게임 함수 기반 경제 검증</a></li><li><a href="#2026-12-11--별에게-선물하기-테스트-적용-확정">별에게 선물하기 (테스트 적용 확정)</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--탐험-재료-경제-시뮬레이션-및-선물-콘텐츠-검토-중">탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-검토-중">잉여 탐험 재료 활용 (검토 중)</a></li><li><a href="#2026-12-10--전체-별-및-설치물-데이터-기반-재료-활용-상세안-검토-중">전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--탐험-귀환-기록-저장-확정-공개판">탐험 귀환 기록 저장 (확정, 공개판)</a></li><li><a href="#2026-12-10--루미의-탐험--별자리--발견과-보상-갱신-확정-테스트판">루미의 탐험 · 별자리 · 발견과 보상 (갱신 확정, 테스트판)</a></li><li><a href="#2026-12-10--루미의-탐험--발견과-보상-테스트판-승인">루미의 탐험 / 발견과 보상 (테스트판 승인)</a></li><li><a href="#2026-12-10--루미의-별빛-산책-기획-초안--미구현">루미의 별빛 산책 (기획 초안 · 미구현)</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-공개판-확정">직접 탐사 신규 진입 보류 (공개판 확정)</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--테스트판의-골드-사용처">테스트판의 골드 사용처</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--루미의-탐험-수첩-공개-기준">루미의 탐험 수첩 (공개 기준)</a></li><li><a href="#모험-엽서-제목-150장">모험 엽서 제목 150장</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--목적지를-정하는-지정-탐험">목적지를 정하는 지정 탐험</a></li><li><a href="#재료를-사는-곳과-귀환-보상--2026-11-29">재료를 사는 곳과 귀환 보상 · 2026-11-29</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--루미의-귀환-알림">루미의 귀환 알림</a></li><li><a href="#2026-11-28--랜덤-탐험-귀환-결과-테스트-적용">랜덤 탐험 귀환 결과 테스트 적용</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#이전-파견-방식--우주-테마-모험">이전 파견 방식 · 우주 테마 모험</a></li><li><a href="#재화의-역할">재화의 역할</a></li><li><a href="#먼지가-흘리는-하루-반짝이--v141">먼지가 흘리는 하루 반짝이 · v1.4.1</a></li><li><a href="#시간제-모험과-직접-탐험--v141">시간제 모험과 직접 탐험 · v1.4.1</a></li><li><a href="#모아-영입-후-상점-표시--2026-12-13-확정">모아 영입 후 상점 표시 · 2026-12-13 확정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#10-5--은하계-확장-설치물-강화와-선물-재료-경쟁">10-5 · 은하계 확장, 설치물 강화와 선물 재료 경쟁</a></li><li><a href="#10-4--탐험-시간-파견-중-생산-손실과-선호-선물">10-4 · 탐험 시간, 파견 중 생산 손실과 선호 선물</a></li><li><a href="#10-3--골드와-반짝이-조정안-비교">10-3 · 골드와 반짝이 조정안 비교</a></li><li><a href="#10-2--공개-47-장기-재화-수급-비교">10-2 · 공개 47 장기 재화 수급 비교</a></li><li><a href="#10-1--공개-47-재화-획득처와-소비처">10-1 · 공개 47 재화 획득처와 소비처</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-4-마지막-확장-이후의-강화공방-통합-검증">6-4 마지막 확장 이후의 강화·공방 통합 검증</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨의-골드-사용-경로">6-2 마지막 확장과 최고 레벨의 골드 사용 경로</a></li><li><a href="#2026-12-15--6-1-성장-구간별-골드-수입과-지출">6-1 성장 구간별 골드 수입과 지출</a></li><li><a href="#2026-12-15--발견-완료-후-재료-안내-공개-반영">발견 완료 후 재료 안내 공개 반영</a></li><li><a href="#2026-12-15--2-7-제작-후-재료를-모두-쓴-상태">2-7 제작 후 재료를 모두 쓴 상태</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-재료-사용처-안내">2-6 발견 완료 후 재료 사용처 안내</a></li><li><a href="#2026-12-15--2-5-발견-완료-후-반복-탐험-경제-검토">2-5 발견 완료 후 반복 탐험 경제 검토</a></li><li><a href="#지정-탐험의-발견-임무--2-3-공개판">지정 탐험의 발견 임무 · 2-3 공개판</a></li><li><a href="#지정-탐험-출발-전-안내--2026-12-14-공개판">지정 탐험 출발 전 안내 · 2026-12-14 공개판</a></li><li><a href="#제작-완료-카드-표시-보완--2026-12-14-공개판">제작 완료 카드 표시 보완 · 2026-12-14 (공개판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--귀환-후-다음-행동-연결-공개판">귀환 후 다음 행동 연결 (공개판)</a></li><li><a href="#현행-재화탐험-기준--2026-12-12">현행 재화·탐험 기준 · 2026-12-12</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--모아-영입가-80개-확정--테스트판">모아 영입가 80개 확정 · 테스트판</a></li><li><a href="#2026-12-12--5-3-접속-간격과-별-배치에-따른-성장-영입가-120개-당시">5-3 접속 간격과 별 배치에 따른 성장 (영입가 120개 당시)</a></li><li><a href="#2026-12-12--별이-떠난-뒤-남은-반짝이-테스트판">별이 떠난 뒤 남은 반짝이 (테스트판)</a></li><li><a href="#2026-12-12--공간-간-소장품-공유-4-7-테스트판">공간 간 소장품 공유 (4-7 테스트판)</a></li><li><a href="#2026-12-12--별빛-공방-구매-4-2-테스트판">별빛 공방 구매 (4-2 테스트판)</a></li><li><a href="#2026-12-12--경제-135단계-공개-적용">경제 1~3.5단계 공개 적용</a></li><li><a href="#2026-12-12--35단계-생산과-교감-정산-공개-적용">3.5단계 생산과 교감 정산 (공개 적용)</a></li><li><a href="#2026-12-12--은하계-확장-결제-3단계-공개-적용">은하계 확장 결제 (3단계 공개 적용)</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-공개-적용">탐험 중 골드 생산 일시정지 복구 (공개 적용)</a></li><li><a href="#반짝이와-골드-사용-구분--공개-및-테스트-차이">반짝이와 골드 사용 구분 · 공개 및 테스트 차이</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-공개-반영">가구 보상의 일일 제한 및 표시 공개 반영</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-확정--테스트판">가구 보상의 일일 제한 및 표시 (확정 · 테스트판)</a></li><li><a href="#2026-12-11--성장-완료와-배웅의-재화탐험-연계-확정--테스트-적용">성장 완료와 배웅의 재화·탐험 연계 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11-공개-반영">공개 반영</a></li><li><a href="#2026-12-11--p1-실제-게임-함수-기반-경제-검증">P1 실제 게임 함수 기반 경제 검증</a></li><li><a href="#2026-12-11--별에게-선물하기-테스트-적용-확정">별에게 선물하기 (테스트 적용 확정)</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--탐험-재료-경제-시뮬레이션-및-선물-콘텐츠-검토-중">탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-검토-중">잉여 탐험 재료 활용 (검토 중)</a></li><li><a href="#2026-12-10--전체-별-및-설치물-데이터-기반-재료-활용-상세안-검토-중">전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--탐험-귀환-기록-저장-확정-공개판">탐험 귀환 기록 저장 (확정, 공개판)</a></li><li><a href="#2026-12-10--루미의-탐험--별자리--발견과-보상-갱신-확정-테스트판">루미의 탐험 · 별자리 · 발견과 보상 (갱신 확정, 테스트판)</a></li><li><a href="#2026-12-10--루미의-탐험--발견과-보상-테스트판-승인">루미의 탐험 / 발견과 보상 (테스트판 승인)</a></li><li><a href="#2026-12-10--루미의-별빛-산책-기획-초안--미구현">루미의 별빛 산책 (기획 초안 · 미구현)</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-공개판-확정">직접 탐사 신규 진입 보류 (공개판 확정)</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--테스트판의-골드-사용처">테스트판의 골드 사용처</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--루미의-탐험-수첩-공개-기준">루미의 탐험 수첩 (공개 기준)</a></li><li><a href="#모험-엽서-제목-150장">모험 엽서 제목 150장</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--목적지를-정하는-지정-탐험">목적지를 정하는 지정 탐험</a></li><li><a href="#재료를-사는-곳과-귀환-보상--2026-11-29">재료를 사는 곳과 귀환 보상 · 2026-11-29</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--루미의-귀환-알림">루미의 귀환 알림</a></li><li><a href="#2026-11-28--랜덤-탐험-귀환-결과-테스트-적용">랜덤 탐험 귀환 결과 테스트 적용</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#이전-파견-방식--우주-테마-모험">이전 파견 방식 · 우주 테마 모험</a></li><li><a href="#재화의-역할">재화의 역할</a></li><li><a href="#먼지가-흘리는-하루-반짝이--v141">먼지가 흘리는 하루 반짝이 · v1.4.1</a></li><li><a href="#시간제-모험과-직접-탐험--v141">시간제 모험과 직접 탐험 · v1.4.1</a></li><li><a href="#모아-영입-후-상점-표시--2026-12-13-확정">모아 영입 후 상점 표시 · 2026-12-13 확정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
