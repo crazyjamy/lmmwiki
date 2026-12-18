@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens.md#sky-goal-public46) · [공개 46 검증](log.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap.md#ux-8-9)
+
 2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log.md#seoul-expedition-public43)
 
 

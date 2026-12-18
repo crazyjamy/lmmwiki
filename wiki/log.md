@@ -6,6 +6,20 @@
 
 # 변경 기록
 
+<a id="sky-goal-public46"></a>
+
+## 2026-12-18 · 별자리 첫 목표와 귀환 결과 복귀 (공개 46)
+
+프로젝트 담당자의 공개 배포 승인으로 [8-8 검증분](ux-roadmap.md#ux-8-8)을 선별 반영했다. [첫 목표·일정·완성 안내 7c2b98d](https://github.com/crazyjamy/dustgame/commit/7c2b98d5a54cabcb1679aff558444d62b89c017d) · [진행 버튼 통합 b40cbf6](https://github.com/crazyjamy/dustgame/commit/b40cbf616806ed3d6a19db79907abf0f9cb98c69) · [귀환 문구 갱신 2ed1638](https://github.com/crazyjamy/dustgame/commit/2ed163891d2b9c06592a7361d4ff2600670c8af8) · [공개 46 배포 값 31789a7](https://github.com/crazyjamy/dustgame/commit/31789a7c623a44fee90b96863ab39286d0dbc5a3).
+
+- 공개 빌드 `1.13.81-29963e58-public.46` · GitHub Pages 실행 50199429005의 build와 deploy 모두 성공. [공개 게임](https://crazyjamy.github.io/dustgame/)에서 받은 HTML·[버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json)과 실행 파일 `game-1cfa19bc0233ea81.mjs`가 검증한 빌드와 바이트 단위로 일치했다.
+- 첫 검사에서 모듈별 캐시 버전 불일치 1건을 발견해 공통 버전을 유지하고 진입 파일의 캐시 값만 갱신했다. 최종 `npm run build:web` 성공, `npm test` 공개판 1,064개 통과, 실패·건너뜀 0. 공개판을 테스트 브랜치에 병합한 [f38de08](https://github.com/crazyjamy/dustgame/commit/f38de08942f951b8607e11ffe0df44e3fceba085)은 테스트 전용 값을 보존했다. 해당 트리 1,085개 통과, 실패·건너뜀 0.
+- 공개 주소에서 Chromium 모바일 터치 에뮬레이션 360×740과 390×740으로 각각 확인했다. 별도 브라우저에 은하계 Lv.10, 용자리 별점 14/15·이야기 4/5인 기록을 준비했다. 일반 사용자의 저장은 건드리지 않았다.
+- 두 화면 모두 루미 → 별자리 → ‘한 종 먼저 완성하기 · 용자리’ → 새로고침 후 목표 유지 → 서울 관측 원정 출발 → 실제 귀환 대기 → ‘귀환 보상 보기’ 한 개 → 수령을 확인했다. 골드 60→65, 소행성 암석 조각 0→1, 별점 15/15, 이야기 5/5가 됐다.
+- 5화 「두 시대의 나침표」에서 ‘이야기 목록’을 누르면 같은 용자리 귀환 결과가 다시 열렸다. 새로고침 후에도 보상과 읽음 기록이 유지되고 목표와 수령 버튼은 사라졌다. 실제 iOS·Android 기기에서는 확인하지 않았다.
+
+[별자리 정책](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens.md#sky-goal-public46) · [로드맵](ux-roadmap.md#ux-8-9)
+
 <a id="theme-members-en-public45"></a>
 
 ## 2026-12-17 · 영어 테마 수집 멤버 4열·3열 공개 반영
