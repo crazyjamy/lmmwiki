@@ -12,6 +12,12 @@
 
 프로젝트 담당자가 [11단계 교감 개선](dust-growth.md#bond50) 공개를 승인했다. [배포 이력](release-history.md#bond50) · [한영 60장면 및 영어 320px 첫 안내 확인](sources.md#bond50)
 
+<a id="line-height-tokens-20261218"></a>
+
+## 2026-12-18 · 줄 높이 토큰 테스트판 배포
+
+프로젝트 담당자의 결정에 따라 [줄 높이 토큰](design/type-spacing.md#line-height-tokens)을 테스트판 `codex/vercel-preview` [089a707](https://github.com/crazyjamy/dustgame/commit/089a707)에 반영했다. 글자 굵기 토큰은 제외했다. 공개 게임은 변경하지 않았다. [검증 근거](sources.md#line-height-tokens-20261218)
+
 <a id="design-check-20261218"></a>
 
 ## 2026-12-18 · 디자인 자동 검사 기준 위키 반영

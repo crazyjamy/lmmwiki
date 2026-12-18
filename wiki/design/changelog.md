@@ -6,6 +6,10 @@
 
 # 디자인 변경 기록
 
+## 2026-12-18 · 줄 높이 토큰 도입 (테스트판)
+
+[줄 높이 토큰](type-spacing.md#line-height-tokens) 16단계를 정의하고 테스트판 CSS의 숫자 줄 높이 403곳을 같은 값의 토큰으로 옮겼다. 분할 테마 원본 90곳이 포함된 수다. 화면 변화는 없다. [게임 커밋 089a707](https://github.com/crazyjamy/dustgame/commit/089a707) · [검증](../log.md#line-height-tokens-20261218)
+
 ## 2026-12-18 · 디자인 자동 검사 기준 위키 반영
 
 테스트판 `COMPONENT-GUIDE.md`에만 있던 디자인 자동 검사 절을 [컴포넌트와 패턴](components.md#design-auto-check)에 옮기고, 같은 날 일일 검사 결과를 기록했다. 공개판 7fb3172와 테스트판 9f613df 모두 신규 오류 0건이다. 문서 정리이며 게임 스타일 변경은 없다.

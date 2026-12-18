@@ -1,0 +1,262 @@
+/* UI palette and semantic roles. Star, furniture and map artwork have their own colors. */
+:root {
+  color-scheme: dark;
+
+  --text-caption: 0.6875rem;
+  --text-meta: 0.75rem;
+  --text-label: 0.8125rem;
+  --text-body: 0.875rem;
+  --text-body-large: 1rem;
+  --text-title-small: 1.125rem;
+  --text-title: 1.25rem;
+  --text-title-large: 1.5rem;
+  --text-heading: 1.75rem;
+  --text-heading-large: 2rem;
+  --text-display: 2.5rem;
+  --text-display-large: 3rem;
+  --text-symbol-large: 3.75rem;
+  --text-symbol-display: 4.25rem;
+
+  --type-view-title: clamp(var(--text-title), 1.12rem + 0.65vw, var(--text-title-large));
+  --type-section-title: var(--text-title-small);
+  --type-item-title: var(--text-body-large);
+  --type-reading: var(--text-body-large);
+  --type-metadata: var(--text-meta);
+
+  /* Line heights keep the values already in use; the number is the ratio x100. */
+  --line-height-100: 1;
+  --line-height-120: 1.2;
+  --line-height-130: 1.3;
+  --line-height-135: 1.35;
+  --line-height-140: 1.4;
+  --line-height-145: 1.45;
+  --line-height-150: 1.5;
+  --line-height-155: 1.55;
+  --line-height-160: 1.6;
+  --line-height-165: 1.65;
+  --line-height-170: 1.7;
+  --line-height-175: 1.75;
+  --line-height-180: 1.8;
+  --line-height-185: 1.85;
+  --line-height-190: 1.9;
+  --line-height-200: 2;
+  --size-primary-touch-target: 48px;
+
+  /* Material 3 color roles use the galaxy's existing dark palette. */
+  --color-primary: #8dbdff;
+  --color-on-primary: #11243d;
+  --color-primary-container: #233b61;
+  --color-on-primary-container: var(--color-on-surface);
+  --color-secondary: #f1d397;
+  --color-on-secondary: #242a35;
+  --color-secondary-container: color-mix(in srgb, var(--color-secondary) 10%, var(--color-surface-container-low));
+  --color-on-secondary-container: var(--color-secondary);
+  --color-tertiary: #d6c4ff;
+  --color-on-tertiary: var(--color-tertiary-container);
+  --color-tertiary-container: #302a3f;
+  --color-on-tertiary-container: var(--color-tertiary);
+  --color-error: #ffd7e9;
+  --color-on-error: var(--color-error-container);
+  --color-error-container: #43283d;
+  --color-on-error-container: var(--color-error);
+
+  --color-primary-fixed: var(--color-action-primary-hover);
+  --color-primary-fixed-dim: var(--color-action-primary-pressed);
+  --color-on-primary-fixed: var(--color-on-primary);
+  --color-on-primary-fixed-variant: var(--color-primary-container);
+  --color-secondary-fixed: var(--color-currency-gold-hover);
+  --color-secondary-fixed-dim: var(--color-currency-gold-pressed);
+  --color-on-secondary-fixed: var(--color-on-secondary);
+  --color-on-secondary-fixed-variant: #3a424b;
+  --color-tertiary-fixed: var(--color-tertiary);
+  --color-tertiary-fixed-dim: #d8bafa;
+  --color-on-tertiary-fixed: var(--color-on-tertiary);
+  --color-on-tertiary-fixed-variant: #3e4853;
+
+  --color-surface: #101216;
+  --color-surface-dim: var(--color-surface);
+  --color-surface-bright: #313840;
+  --color-surface-container-lowest: #0a0c10;
+  --color-surface-container-low: #161a1f;
+  --color-surface-container: #1f242a;
+  --color-surface-container-high: #252a30;
+  --color-surface-container-highest: #2b3138;
+  --color-on-surface: #eef5fb;
+  --color-on-surface-variant: #a4abb4;
+  --color-outline: #707881;
+  --color-outline-variant: #363c43;
+  --color-inverse-surface: var(--color-on-surface);
+  --color-inverse-on-surface: var(--color-surface);
+  --color-inverse-primary: #265aa3;
+  --color-scrim: #090b105c;
+  --color-shadow: #080a0d80;
+
+  /* Game roles retain their names at the point of use. */
+  --color-brand-primary: var(--color-primary);
+  --color-brand-secondary: var(--color-secondary);
+
+  --color-surface-page: var(--color-surface);
+  --color-surface-panel: var(--color-surface-container-low);
+  --color-surface-raised: var(--color-surface-container);
+  --color-card-edge: rgba(163, 175, 188, .05);
+  --color-surface-inset: var(--color-surface);
+  --color-surface-tag: var(--color-surface-container-high);
+  --color-surface-hover: var(--color-surface-container-highest);
+  --color-surface-pressed: var(--color-surface-bright);
+  --color-surface-disabled: #20252b;
+  --color-text-primary: var(--color-on-surface);
+  --color-text-reading: #d0d8e0;
+  --color-progress-track: #636f7c;
+  --color-progress-fill: var(--color-action-primary-hover);
+  --color-text-secondary: var(--color-on-surface-variant);
+  --color-text-disabled: #8b939d;
+  --color-border-subtle: var(--color-outline-variant);
+  --color-border-control: var(--color-outline);
+  --color-focus: #a9d1ff;
+
+  --color-action-primary: var(--color-brand-primary);
+  --color-action-primary-hover: #b4d4ff;
+  --color-action-primary-pressed: #73a7eb;
+  --color-action-on-primary: var(--color-on-primary);
+  /* Flat action surfaces: importance is independent of size and layout. */
+  --color-button-neutral: #303740;
+  --color-button-neutral-hover: #39424d;
+  --color-button-neutral-pressed: #434e5b;
+  --color-button-on-neutral: #d0d8e0;
+  --color-button-accent: #293f5e;
+  --color-button-accent-hover: #324d72;
+  --color-button-accent-pressed: #3a5a83;
+  --color-button-on-accent: #a9d1ff;
+  --color-button-primary: var(--color-glass-action);
+  --color-button-primary-hover: var(--color-glass-action-hover);
+  --color-button-primary-pressed: #204b89;
+  --color-button-on-primary: var(--color-text-primary);
+  --color-button-disabled: var(--color-surface-container-highest);
+  --color-button-on-disabled: #a0aab5;
+  --color-button-disabled-detail: #929ca8;
+
+  /* Collectible rewards and new discoveries share one status palette. */
+  --color-benefit: var(--color-on-tertiary-container);
+  --color-benefit-surface: var(--color-tertiary-container);
+  --color-reward: var(--color-brand-secondary);
+  --color-reward-hover: var(--color-currency-gold-hover);
+  --color-reward-pressed: var(--color-currency-gold-pressed);
+  --color-on-reward: var(--color-currency-on-gold);
+  --color-reward-surface: var(--color-secondary-container);
+  --color-reward-border: color-mix(in srgb, var(--color-reward) 32%, var(--color-surface-panel));
+  --color-link: #d5dee7;
+  --color-currency-gold: var(--color-brand-secondary);
+  --color-currency-gold-hover: #f8e1ad;
+  --color-currency-gold-pressed: #e0bf7d;
+  --color-currency-on-gold: var(--color-on-secondary);
+  --color-income-background: var(--color-surface-container);
+  --color-income-border: #525b65;
+  --color-income-text: #efdcb7;
+  --color-currency-sparkle: #8ecbff;
+  --color-sparkle-fill: #c3e6ff;
+  --color-sparkle-edge: #568dcb;
+  --color-sparkle-core: #f3faff;
+  --color-sparkle-glow: #649fef80;
+  --color-success-surface: #1e3223;
+  --color-success-text: #b4dcb7;
+  --color-error-surface: var(--color-error-container);
+  --color-error-text: var(--color-on-error-container);
+  --color-page-glow: #292e34;
+  --color-art-glow: #c0cbd448;
+  --color-accent-highlight: #c9d1d9;
+  --color-glass-card: #161a1fb0;
+  --color-glass-surface: #1f242abf;
+  --color-glass-overlay: #161a1fed;
+  --color-glass-reading: #161a1ff5;
+  --color-glass-control: #bac5d018;
+  --color-glass-highlight: #e3eaf41c;
+  --color-glass-edge: #a3afbc38;
+  --color-glass-orbit-graphite: #383e467b;
+  --color-glass-orbit-slate: #30384260;
+  --color-glass-orbit-silver: #41485250;
+
+  --size-furniture-art: 2.25rem;
+  --size-cover-min: 5.25rem;
+  --space-caption: .25rem;
+  --space-related: .5rem;
+  --space-action: .75rem;
+  --space-panel: 1rem;
+  --space-action-row-outset: var(--space-related);
+  --space-section: 1.5rem;
+  --space-page: var(--space-panel);
+  --space-grid: var(--space-action);
+  --space-dialog: var(--space-panel);
+
+  --radius-flat: 0px;
+  --radius-circle: 50%;
+  --radius-level-badge: 5px;
+  --radius-brand-dust: 44% 48% 43% 50%;
+  --radius-dust-speck: 44% 50% 42% 48%;
+  --radius-seed: 46% 51% 43% 50%;
+  --radius-speech: 15px 15px 15px 3px;
+  --radius-keeper: 50% 50% 12px 12px;
+  --radius-glow: 45%;
+  --radius-window: 46% 46% 8px 8px;
+  --radius-window-bar: 3px;
+  --radius-attic: 0 0 40% 40%;
+  --radius-option: calc(var(--radius-field) - .25rem);
+  --radius-segment: max(0px, calc(var(--radius-field) - 3px));
+  --radius-tab: var(--radius-flat);
+  --radius-button: 12px;
+  --radius-field: 10px;
+  --radius-card: 16px;
+  --radius-popup: 24px;
+  --radius-pill: 999px;
+  --radius-glass-panel: var(--radius-popup);
+  --radius-glass-control: var(--radius-card);
+  --radius-glass-pill: var(--radius-pill);
+  --select-icon-inset: .5rem;
+  --size-switch-track: 2.5rem;
+  --size-switch-thumb: 1rem;
+  --color-switch-off: var(--color-surface-pressed);
+  --color-switch-on: var(--color-brand-primary);
+  --modal-scroll-fade: 16px;
+  --color-scroll-thumb: var(--color-border-control);
+  --color-scroll-track: transparent;
+  --color-tooltip-surface: var(--color-glass-reading);
+  --color-toast-surface: var(--color-glass-reading);
+  --size-radio-indicator: 1.125rem;
+  --dialog-desktop-width: 40rem;
+  --size-reading-target: 2.75rem;
+  --size-action-large: 3rem;
+  --color-story-shimmer: var(--color-sparkle-fill);
+  --glass-backdrop: blur(5px);
+  --glass-panel-sheen: radial-gradient(ellipse at 20% 0%, #d5dde614, transparent 52%),
+    radial-gradient(ellipse at 95% 105%, #b5c0cc0d, transparent 55%);
+  --glass-control-sheen: radial-gradient(ellipse at 28% 0%, #d5dde619, transparent 78%);
+  --color-glass-silver-light: #b6c1cd;
+  --color-glass-neutral-light: #d1d9e3;
+  --color-glass-action: var(--color-inverse-primary);
+  --color-glass-action-hover: #2d65b2;
+  --color-glass-active: var(--color-primary-container);
+  --glass-edge-light: radial-gradient(ellipse at 100% 0%, #d9e1ea1a, transparent 36%),
+    radial-gradient(ellipse at 0% 100%, #c0cbd410, transparent 32%);
+  --glass-edge-shadow: inset -3px 3px 12px #c0cbd410, inset 3px -3px 12px #c0cbd40a,
+    5px -4px 24px -15px var(--color-glass-silver-light),
+    -5px 4px 24px -15px var(--color-glass-neutral-light);
+  --glass-command: var(--glass-edge-light), var(--color-glass-action);
+  --glass-command-hover: var(--glass-edge-light), var(--color-glass-action-hover);
+  --glass-command-lit-rim: inset 0 1px 0 #d4e7ff66, inset 0 -1px 0 #a8cfff38,
+    0 0 14px -4px #8dbdff66;
+  --glass-command-reflection: linear-gradient(114deg, transparent 40%, #dcecff29 50%, transparent 60%);
+  --glass-selection: var(--glass-edge-light), var(--color-glass-active);
+  --glass-rim: inset 0 1px 0 var(--color-glass-highlight);
+  --glass-card-shadow: var(--glass-rim);
+  --glass-floating-shadow: var(--glass-rim), 0 12px 32px -16px var(--color-shadow);
+}
+
+@media (min-width: 701px) {
+  :root {
+    --space-page: var(--space-section);
+    --space-grid: var(--space-panel);
+    --space-dialog: var(--space-section);
+  }
+}
+@media (min-width: 1024px) {
+  :root { --space-page: 2rem; }
+}
