@@ -6,6 +6,14 @@
 
 # 배포 이력
 
+<a id="bond50"></a>
+
+## 2026-12-18 · 공개 50 · 별 50종 일상 교감과 친구 대화
+
+[공개 49](#economy1010)에 승인된 [bbb4c60](https://github.com/crazyjamy/dustgame/commit/bbb4c60)만 [ec67837](https://github.com/crazyjamy/dustgame/commit/ec67837)로 옮겼다. 장면 목록과 도구 모음 충돌은 공개판의 기존 범위를 유지하고 11단계 변경만 반영했다. [배포 커밋 d49ce56](https://github.com/crazyjamy/dustgame/commit/d49ce56940a16808a7e78fa52cf350b234a9304e) · 1.13.81-ec678374-public.50 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50259114928).
+
+[테스트판 병합 92632fa](https://github.com/crazyjamy/dustgame/commit/92632fa) 전후 파일 차이 없음. Vercel 성공. [검사 결과](sources.md#bond50)
+
 <a id="economy1010"></a>
 
 ## 2026-12-18 · 공개 49 · 선물과 장식 제작 선택

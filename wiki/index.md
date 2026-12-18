@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="bond50"></a>
+
+2026-12-18 · [공개 50 · 별 50종의 나흘간 교감과 친구 대화](release-history.md#bond50) · [공개 화면 확인](sources.md#bond50)
+
 <a id="bond11"></a>
 
 2026-12-18 · [11단계 · 별 50종 일상과 친구 대화 테스트](dust-growth.md#bond11) · [검증 기록](sources.md#bond11)
