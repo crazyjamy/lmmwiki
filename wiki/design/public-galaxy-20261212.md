@@ -11,6 +11,7 @@
 - 근거: 프로젝트 담당자의 공개 게임 기준 최신화 요청, [공개 게임](https://crazyjamy.github.io/dustgame/), [공개 main 커밋 2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4), [GitHub Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406).
 - 최신 성장 지도: 공개 [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997). 12월 12일 통합 공개의 나머지 기준은 유지.
 - 상태: 공개 구현 확인. 이전 문서의 '테스트판' 표기는 당시 이력이며, 공개 여부는 이 문서를 우선 참고한다.
+- 2026-12-18 확인: 이 문서는 2026-12-13 공개 기준의 기록이다. 이후 공개된 설치물 보관·공간 이동과 성장 이야기 100편(공개 32), 공방 입구(공개 42), 글자 굵기·줄 높이(공개 51~54) 등은 [게임 개요의 현행 공개 구조](../overview.md#current-preview)와 [화면별 기준](screens.md)을 따른다.
 
 ## 은하계 디자인 · 확정된 공개 적용
 
