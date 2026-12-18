@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions.md#growth96) · [테스트판 화면 기준](design/screens.md#growth96)
+
 2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth.md#growth95) · [나리 추천 설계안](nari-missions.md#growth95) · [분석 근거](sources.md#growth95)
 
 2026-12-18 · [9단계 장기 성장 비교](dust-growth.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap.md#growth9)
