@@ -6,6 +6,14 @@
 
 # 배포 이력
 
+<a id="economy1010"></a>
+
+## 2026-12-18 · 공개 49 · 선물과 장식 제작 선택
+
+공개 48 [ad51fff](https://github.com/crazyjamy/dustgame/commit/ad51fff)에서 [테스트 변경 a0f0a49](https://github.com/crazyjamy/dustgame/commit/a0f0a49)만 [76f6465](https://github.com/crazyjamy/dustgame/commit/76f6465)로 옮겼다. [배포 커밋 7fb3172](https://github.com/crazyjamy/dustgame/commit/7fb3172) · 1.13.81-76f6465b-public.49 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50255635344).
+
+[테스트판 병합 9f613df](https://github.com/crazyjamy/dustgame/commit/9f613df)에서 테스트판 버전과 캐시 값을 유지했다. 병합 전후 파일 차이는 없고 Vercel 배포는 성공했다. [한영 검증](sources.md#economy1010)
+
 <a id="growth98"></a>
 
 ## 2026-12-18 · 공개 47 · 보관한 두 별로 첫 이야기 열기

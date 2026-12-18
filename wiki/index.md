@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="economy1010"></a>
+
+2026-12-18 · [공개 49 · 마지막 선물 재료 선택](release-history.md#economy1010) · [한영 화면 검증](sources.md#economy1010)
+
 <a id="economy109"></a>
 
 2026-12-18 · [10-9 선물 먼저와 장식 제작 검증](room-furniture.md#economy109) · [공개 전 확인 사항](ux-roadmap.md#economy109)
