@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="growth95"></a>
+
+## 2026-12-18 · 9-5 보관함 추천 비교
+
+[공개 46 성장 추천](https://github.com/crazyjamy/dustgame/blob/31789a7c623a44fee90b96863ab39286d0dbc5a3/web/progression.mjs#L17-L40) · [보관함 동작](https://github.com/crazyjamy/dustgame/blob/31789a7c623a44fee90b96863ab39286d0dbc5a3/web/dust.mjs#L491-L506) · [분석 스크립트](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.mjs) · [480행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9-pairs.csv)
+
+[9단계 조건](#growth9)에서 Node 24로 `node scripts/growth-9.mjs ../dustgame --pairs` 실행. 4개 배치 × 4개 이용 방식 × 10개 시드 × 3시점이다. none은 보관한 별 활용 없음, gated는 collectionGrowthGoal이 반환될 때만 주 1회, weekly는 도감 50종 제한 없이 주 1회, daily는 매일 시도다. 31일부터 해당일 첫 방문에 배치 별 합치기가 없고 빈자리 2칸 이상인 경우에만 수행했다. 직접 목표 선택과 튜토리얼 조작은 모형에 없다. used는 누적 수행 수, before50은 그중 50종 발견 전 수행 수, firstDay가 0이면 미실행이다. 첫 화 판정은 매 방문 해금한 종·회차 집합으로 추적했다.
+
+공개 함수로 두 번 꺼내기, 합치기, 다시 보관을 실행하고 배치 수 복원과 보관 수 감소를 검사했다. 옵션 없이 재실행한 CSV는 이전 240행과 바이트 단위로 일치했다. 공개 46 로컬 빌드의 모바일 브라우저 360·390px에서 12마리 조건 시드 1, 90일째 보관 67마리로 기존 동선을 확인했다. 첫 별을 꺼내면 은하계로 이동했고 보관함에 다시 들어가 두 번째를 꺼내야 했다. 배치 수는 12→13→14였다. 신규 화면과 실제 기기 동작은 미검증이다.
+
 <a id="growth9"></a>
 
 ## 2026-12-18 · 9단계 장기 성장 분석 근거
