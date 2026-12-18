@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-18 · [10-2 접속·성장 속도별 30·90·180일 수급](currency-adventure.md#economy102) · [실행 조건·675행 자료](sources.md#economy102)
+
 2026-12-18 · [10-1 공개 47 골드·반짝이·재료 15종 획득과 소비](currency-adventure.md#economy101) · [검증 근거](sources.md#economy101)
 
 2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions.md#growth98) · [9-8 공개판 검증](log.md#growth98) · [배포 근거](release-history.md#growth98)

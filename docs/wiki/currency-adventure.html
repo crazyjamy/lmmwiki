@@ -15,6 +15,545 @@
 <div class="wiki-shell">
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html" aria-current="page">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="재화와-모험">재화와 모험</h1>
+<p><a id="economy102"></a></p>
+<h2 id="10-2--공개-47-장기-재화-수급-비교">10-2 · 공개 47 장기 재화 수급 비교</h2>
+<p>기준일·최종 수정일 2026-12-18 · <a href="#economy101">10-1 단가와 획득 조건</a> · <a href="sources.html#economy102">실행 조건과 원자료</a> · <a href="ux-roadmap.html#economy102">후속 검토</a></p>
+<p><strong>접속이 적으면 확장 골드가 부족하고, 자주 접속하면 최고 레벨 이후 골드가 쌓였다.</strong> 반짝이 부족은 지정 관측 빈도에 민감했다. 탐험 재료는 총량이 충분해도 선물하려는 날에 원하는 종류가 없는 경우가 있었다. 아래 결과는 공개판 함수로 실행한 가상 플레이이며 실제 이용자 분포나 확정된 밸런스 변경을 뜻하지 않는다.</p>
+<h3 id="어떻게-비교했나">어떻게 비교했나</h3>
+<p>하루 1·3·6회 접속을 각각 하루 최대 1·2·4회 관측하는 성장 방식과 교차했다. 첫 접속에만 관측하고 매 접속에 골드 수령, 쓰다듬기 3회, 장소 지정 탐험 1회를 했다. 기본 조건에서는 짝수 날 첫 관측만 재료를 지정하고, 생산 설치물 3종을 강화한 뒤 골드로 확장했다. 제작 재료를 먼저 쓰고 하루 한 번 선호 선물을 시도했다. 기본 45개와 비교 180개 저장을 만들었다.</p>
+<h3 id="3090180일-잔액">30·90·180일 잔액</h3>
+<p>5개 시드별로 각 시점까지 이어서 플레이했다. 각 열은 독립적인 중앙값이다. 재료 단위는 개이며 조합 12종과 탐험 3종의 재고를 따로 합산했다. 합계만으로 원하는 조합이나 선물이 가능한지는 판단할 수 없다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">접속/일</th>
+<th style="text-align: right;">관측 상한/일</th>
+<th style="text-align: right;">일차</th>
+<th style="text-align: right;">은하계 Lv.</th>
+<th style="text-align: right;">골드</th>
+<th style="text-align: right;">반짝이</th>
+<th style="text-align: right;">조합 재료</th>
+<th style="text-align: right;">탐험 재료</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">7,801</td>
+<td style="text-align: right;">118</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">27</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">27,423</td>
+<td style="text-align: right;">1,053</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">44</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">26,744</td>
+<td style="text-align: right;">3,925</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">54</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">3,211</td>
+<td style="text-align: right;">283</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">27</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">28,168</td>
+<td style="text-align: right;">1,652</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">37</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">38,771</td>
+<td style="text-align: right;">5,728</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">3,158</td>
+<td style="text-align: right;">322</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">27</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">28,481</td>
+<td style="text-align: right;">2,082</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">39</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">38,965</td>
+<td style="text-align: right;">8,739</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">47</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">16,954</td>
+<td style="text-align: right;">234</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">87</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">39,272</td>
+<td style="text-align: right;">1,773</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">208</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">1,837,913</td>
+<td style="text-align: right;">5,235</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">388</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">9,035</td>
+<td style="text-align: right;">458</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">79</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">36,632</td>
+<td style="text-align: right;">2,636</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">196</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">6,365,742</td>
+<td style="text-align: right;">7,704</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">376</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">23,460</td>
+<td style="text-align: right;">623</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">69</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">53,293</td>
+<td style="text-align: right;">3,612</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">189</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">15,044,446</td>
+<td style="text-align: right;">12,536</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">369</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">18,593</td>
+<td style="text-align: right;">504</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">177</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">65,052</td>
+<td style="text-align: right;">2,565</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">477</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">11,218,161</td>
+<td style="text-align: right;">6,882</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">927</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">30,281</td>
+<td style="text-align: right;">736</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">170</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">1,724,757</td>
+<td style="text-align: right;">3,479</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">467</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">20,300,589</td>
+<td style="text-align: right;">9,347</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">917</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">20,051</td>
+<td style="text-align: right;">1,031</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">154</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">6,352,149</td>
+<td style="text-align: right;">4,703</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">454</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">39,409,366</td>
+<td style="text-align: right;">14,632</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">904</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="수입과-지출은-어떻게-달라졌나">수입과 지출은 어떻게 달라졌나</h3>
+<p>하루 관측 상한 2회 기준 누적 유입·유출이다. 초기 60골드·반짝이 6개는 유입에서 제외했다. 각 저장에서는 시작량에 유입을 더하고 유출을 빼면 잔액과 일치한다. 열별 중앙값은 서로 다른 저장에서 나올 수 있다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">접속/일</th>
+<th style="text-align: right;">관측 상한/일</th>
+<th style="text-align: right;">일차</th>
+<th style="text-align: right;">골드 유입</th>
+<th style="text-align: right;">골드 지출</th>
+<th style="text-align: right;">반짝이 유입</th>
+<th style="text-align: right;">반짝이 지출</th>
+<th style="text-align: right;">지정 관측 보충비(반짝이)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">67,955</td>
+<td style="text-align: right;">67,730</td>
+<td style="text-align: right;">444</td>
+<td style="text-align: right;">168</td>
+<td style="text-align: right;">88</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">715,991</td>
+<td style="text-align: right;">696,380</td>
+<td style="text-align: right;">2,918</td>
+<td style="text-align: right;">1,355</td>
+<td style="text-align: right;">1,275</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">2,882,633</td>
+<td style="text-align: right;">2,881,840</td>
+<td style="text-align: right;">8,655</td>
+<td style="text-align: right;">2,877</td>
+<td style="text-align: right;">2,797</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">471,715</td>
+<td style="text-align: right;">462,740</td>
+<td style="text-align: right;">905</td>
+<td style="text-align: right;">438</td>
+<td style="text-align: right;">358</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">3,476,052</td>
+<td style="text-align: right;">3,439,480</td>
+<td style="text-align: right;">4,173</td>
+<td style="text-align: right;">1,579</td>
+<td style="text-align: right;">1,499</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">12,649,202</td>
+<td style="text-align: right;">6,283,520</td>
+<td style="text-align: right;">10,921</td>
+<td style="text-align: right;">3,182</td>
+<td style="text-align: right;">3,102</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">1,034,333</td>
+<td style="text-align: right;">984,620</td>
+<td style="text-align: right;">1,175</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">349</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">8,008,217</td>
+<td style="text-align: right;">6,283,520</td>
+<td style="text-align: right;">4,978</td>
+<td style="text-align: right;">1,551</td>
+<td style="text-align: right;">1,471</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">26,584,049</td>
+<td style="text-align: right;">6,283,520</td>
+<td style="text-align: right;">12,540</td>
+<td style="text-align: right;">3,149</td>
+<td style="text-align: right;">3,069</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="180일째-부족과-잉여-판정">180일째 부족과 잉여 판정</h3>
+<p>Lv.100 도달일은 시드별 범위다. 나머지는 중앙값이다. 확장 대기는 하루 중 한 번이라도 결제 시점에 골드가 모자란 날이다. 같은 날 뒤에 성공해도 포함하므로 종일 막힌 일수와 다르다. 선물 부족은 줄 수 있는 별이 있는데 선호 재료가 없던 횟수다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">접속/일</th>
+<th style="text-align: right;">관측 상한/일</th>
+<th>Lv.100 도달</th>
+<th style="text-align: right;">보유 별</th>
+<th style="text-align: right;">확장 대기 일수</th>
+<th style="text-align: right;">선물 부족</th>
+<th>암석 / 결정 / 현무암 잔량</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td>미도달</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">31</td>
+<td>39 / 17 / 7</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td>미도달</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">27</td>
+<td>31 / 10 / 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td>미도달</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">24</td>
+<td>38 / 7 / 11</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td>156~158일</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">7</td>
+<td>210 / 109 / 83</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td>123~125일</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">5</td>
+<td>154 / 110 / 110</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td>99일</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">5</td>
+<td>159 / 105 / 110</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1</td>
+<td>98~102일</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">6</td>
+<td>484 / 273 / 181</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td>79~80일</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">6</td>
+<td>387 / 275 / 257</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td>61~63일</td>
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">4</td>
+<td>345 / 290 / 277</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>골드</strong> · 하루 1회 15개 저장은 Lv.57~84에서 끝났다. 하루 3·6회 30개 저장은 전부 Lv.100에 도달했으며 최저 잔액도 1,669,946골드였다. 여기서 미강화 일반 17종 668,950골드, 제작 설치물 강화 2,700골드, 장식 8,280골드와 외형 221,000골드를 모두 가정해 빼도 최소 769,016골드가 남는다. 이 계산은 180일째 정가 비교이며 중간 구매 시점·재료 보충비·추가 효과는 반영하지 않았다.</li>
+<li><strong>반짝이</strong> · 기본 조건의 지정 관측 시도 3,922건 중 10건(0.25%)이 보충비 부족으로 무료 관측으로 바뀌었다. 모두 첫 30일에 발생했다. 180일 잔액은 3,833~14,778개였다. 골드가 모자랄 때 반짝이 확장을 허용해도 45개 저장 모두 결제 가능한 시점이 없었다. 최종 잔액만 보고 확장에 보탤 수 있었다고 해석하면 안 된다.</li>
+<li><strong>조합 재료</strong> · 180일에 기본 45개 모두 그룹 3종·희귀도 3종·별가루가 0개였다. 부족분만 즉시 사는 방식이므로 재고 0은 관측 실패를 뜻하지 않는다. 하루 3회 접속·관측 상한 2회에서는 누적 보충비 중앙값이 반짝이 3,102개였다.</li>
+<li><strong>탐험 재료</strong> · 기본 45개 저장에서 선물 대상이 없던 932일을 제외한 7,168회 중 715회(10.0%)가 막혔다. 현무암 449회, 결정 189회, 암석 77회였다. 제작 설치물 3종을 모두 만든 저장은 30일 9개, 90일 39개, 180일 45개였다. 해금 조건이나 도안이 없는 경우도 포함되므로 제작 지연 전체를 재료 부족으로 볼 수 없다.</li>
+</ul>
+<h3 id="기본-조건에서-한-가지씩-바꾼-결과">기본 조건에서 한 가지씩 바꾼 결과</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>비교 조건</th>
+<th>관측 결과</th>
+<th>해석</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>매번 지정 관측</td>
+<td>보충비 부족 누적 30일 1,148/2,379건, 90일 3,520/8,404건, 180일 5,228/17,854건(29.3%)</td>
+<td>특정 별을 자주 고르면 반짝이 제약이 커진다. 무료 관측으로 성장은 이어졌다</td>
+</tr>
+<tr class="even">
+<td>선물 재료가 없으면 1개 구매</td>
+<td>45개 저장 합산 462골드와 반짝이 1,725개로 715회 보충, 선물 부족 0회</td>
+<td>기존 상점을 이용하면 해소됐다. 선물 화면의 재고·가격·구매 경로를 먼저 점검할 근거다</td>
+</tr>
+<tr class="odd">
+<td>다음 접속에 귀환 수령</td>
+<td>하루 관측 상한 2회에서 1회 접속의 180일 레벨 중앙값 68 → 65, 3·6회 접속의 Lv.100 도달 중앙값 124 → 127일, 79 → 81일</td>
+<td>귀환 대기 중 생산 중단과 마지막 미수령 1건, 선물 대상 변화가 함께 포함된다</td>
+</tr>
+<tr class="even">
+<td>골드 부족 시 반짝이 대체</td>
+<td>대체 결제 0회</td>
+<td>이 소비 순서에서는 확장 지연을 해결하지 못했다</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>검토 제안</strong> · 10-3에서 초반 지정 관측 비용과 Lv.100 이후 골드 소비처를 분리해 검토한다. 하루 1회 접속의 성장 지연도 함께 확인한다. 아직 생산량·가격·보상 변경은 확정하지 않았다.</p>
 <p><a id="economy101"></a></p>
 <h2 id="10-1--공개-47-재화-획득처와-소비처">10-1 · 공개 47 재화 획득처와 소비처</h2>
 <p>기준일·최종 수정일 2026-12-18 · <a href="sources.html#economy101">코드와 검증 근거</a> · <a href="ux-roadmap.html#economy101">로드맵</a></p>
@@ -2723,7 +3262,7 @@
 <p>작은 상점은 모아를 아직 영입하지 않은 플레이어에게만 영입 카드를 표시한다. 영입을 완료하는 즉시 상점 세 탭에서 카드와 골드 수령 버튼이 사라지고, 골드는 은하계의 모아를 눌러 한 번에 받는다. 기존에 영입한 저장에도 적용한다. <a href="https://github.com/crazyjamy/dustgame/commit/d86c536ab0cc3f82c6765142d7736ad7b5b1188d">테스트 변경</a>.</p>
 <p>2026-12-13 공개 적용 완료. 모아를 영입한 저장에서는 작은 상점 세 탭 모두 초대 카드와 수령 버튼을 숨긴다. <a href="https://github.com/crazyjamy/dustgame/commit/9f6af66fc88b3fcc06f3ea1af24d03aea55df747">공개 변경</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/49100712269">Pages 배포</a>.</p>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#10-1--공개-47-재화-획득처와-소비처">10-1 · 공개 47 재화 획득처와 소비처</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-4-마지막-확장-이후의-강화공방-통합-검증">6-4 마지막 확장 이후의 강화·공방 통합 검증</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨의-골드-사용-경로">6-2 마지막 확장과 최고 레벨의 골드 사용 경로</a></li><li><a href="#2026-12-15--6-1-성장-구간별-골드-수입과-지출">6-1 성장 구간별 골드 수입과 지출</a></li><li><a href="#2026-12-15--발견-완료-후-재료-안내-공개-반영">발견 완료 후 재료 안내 공개 반영</a></li><li><a href="#2026-12-15--2-7-제작-후-재료를-모두-쓴-상태">2-7 제작 후 재료를 모두 쓴 상태</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-재료-사용처-안내">2-6 발견 완료 후 재료 사용처 안내</a></li><li><a href="#2026-12-15--2-5-발견-완료-후-반복-탐험-경제-검토">2-5 발견 완료 후 반복 탐험 경제 검토</a></li><li><a href="#지정-탐험의-발견-임무--2-3-공개판">지정 탐험의 발견 임무 · 2-3 공개판</a></li><li><a href="#지정-탐험-출발-전-안내--2026-12-14-공개판">지정 탐험 출발 전 안내 · 2026-12-14 공개판</a></li><li><a href="#제작-완료-카드-표시-보완--2026-12-14-공개판">제작 완료 카드 표시 보완 · 2026-12-14 (공개판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--귀환-후-다음-행동-연결-공개판">귀환 후 다음 행동 연결 (공개판)</a></li><li><a href="#현행-재화탐험-기준--2026-12-12">현행 재화·탐험 기준 · 2026-12-12</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--모아-영입가-80개-확정--테스트판">모아 영입가 80개 확정 · 테스트판</a></li><li><a href="#2026-12-12--5-3-접속-간격과-별-배치에-따른-성장-영입가-120개-당시">5-3 접속 간격과 별 배치에 따른 성장 (영입가 120개 당시)</a></li><li><a href="#2026-12-12--별이-떠난-뒤-남은-반짝이-테스트판">별이 떠난 뒤 남은 반짝이 (테스트판)</a></li><li><a href="#2026-12-12--공간-간-소장품-공유-4-7-테스트판">공간 간 소장품 공유 (4-7 테스트판)</a></li><li><a href="#2026-12-12--별빛-공방-구매-4-2-테스트판">별빛 공방 구매 (4-2 테스트판)</a></li><li><a href="#2026-12-12--경제-135단계-공개-적용">경제 1~3.5단계 공개 적용</a></li><li><a href="#2026-12-12--35단계-생산과-교감-정산-공개-적용">3.5단계 생산과 교감 정산 (공개 적용)</a></li><li><a href="#2026-12-12--은하계-확장-결제-3단계-공개-적용">은하계 확장 결제 (3단계 공개 적용)</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-공개-적용">탐험 중 골드 생산 일시정지 복구 (공개 적용)</a></li><li><a href="#반짝이와-골드-사용-구분--공개-및-테스트-차이">반짝이와 골드 사용 구분 · 공개 및 테스트 차이</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-공개-반영">가구 보상의 일일 제한 및 표시 공개 반영</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-확정--테스트판">가구 보상의 일일 제한 및 표시 (확정 · 테스트판)</a></li><li><a href="#2026-12-11--성장-완료와-배웅의-재화탐험-연계-확정--테스트-적용">성장 완료와 배웅의 재화·탐험 연계 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11-공개-반영">공개 반영</a></li><li><a href="#2026-12-11--p1-실제-게임-함수-기반-경제-검증">P1 실제 게임 함수 기반 경제 검증</a></li><li><a href="#2026-12-11--별에게-선물하기-테스트-적용-확정">별에게 선물하기 (테스트 적용 확정)</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--탐험-재료-경제-시뮬레이션-및-선물-콘텐츠-검토-중">탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-검토-중">잉여 탐험 재료 활용 (검토 중)</a></li><li><a href="#2026-12-10--전체-별-및-설치물-데이터-기반-재료-활용-상세안-검토-중">전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--탐험-귀환-기록-저장-확정-공개판">탐험 귀환 기록 저장 (확정, 공개판)</a></li><li><a href="#2026-12-10--루미의-탐험--별자리--발견과-보상-갱신-확정-테스트판">루미의 탐험 · 별자리 · 발견과 보상 (갱신 확정, 테스트판)</a></li><li><a href="#2026-12-10--루미의-탐험--발견과-보상-테스트판-승인">루미의 탐험 / 발견과 보상 (테스트판 승인)</a></li><li><a href="#2026-12-10--루미의-별빛-산책-기획-초안--미구현">루미의 별빛 산책 (기획 초안 · 미구현)</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-공개판-확정">직접 탐사 신규 진입 보류 (공개판 확정)</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--테스트판의-골드-사용처">테스트판의 골드 사용처</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--루미의-탐험-수첩-공개-기준">루미의 탐험 수첩 (공개 기준)</a></li><li><a href="#모험-엽서-제목-150장">모험 엽서 제목 150장</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--목적지를-정하는-지정-탐험">목적지를 정하는 지정 탐험</a></li><li><a href="#재료를-사는-곳과-귀환-보상--2026-11-29">재료를 사는 곳과 귀환 보상 · 2026-11-29</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--루미의-귀환-알림">루미의 귀환 알림</a></li><li><a href="#2026-11-28--랜덤-탐험-귀환-결과-테스트-적용">랜덤 탐험 귀환 결과 테스트 적용</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#이전-파견-방식--우주-테마-모험">이전 파견 방식 · 우주 테마 모험</a></li><li><a href="#재화의-역할">재화의 역할</a></li><li><a href="#먼지가-흘리는-하루-반짝이--v141">먼지가 흘리는 하루 반짝이 · v1.4.1</a></li><li><a href="#시간제-모험과-직접-탐험--v141">시간제 모험과 직접 탐험 · v1.4.1</a></li><li><a href="#모아-영입-후-상점-표시--2026-12-13-확정">모아 영입 후 상점 표시 · 2026-12-13 확정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#10-2--공개-47-장기-재화-수급-비교">10-2 · 공개 47 장기 재화 수급 비교</a></li><li><a href="#10-1--공개-47-재화-획득처와-소비처">10-1 · 공개 47 재화 획득처와 소비처</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-4-마지막-확장-이후의-강화공방-통합-검증">6-4 마지막 확장 이후의 강화·공방 통합 검증</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨의-골드-사용-경로">6-2 마지막 확장과 최고 레벨의 골드 사용 경로</a></li><li><a href="#2026-12-15--6-1-성장-구간별-골드-수입과-지출">6-1 성장 구간별 골드 수입과 지출</a></li><li><a href="#2026-12-15--발견-완료-후-재료-안내-공개-반영">발견 완료 후 재료 안내 공개 반영</a></li><li><a href="#2026-12-15--2-7-제작-후-재료를-모두-쓴-상태">2-7 제작 후 재료를 모두 쓴 상태</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-재료-사용처-안내">2-6 발견 완료 후 재료 사용처 안내</a></li><li><a href="#2026-12-15--2-5-발견-완료-후-반복-탐험-경제-검토">2-5 발견 완료 후 반복 탐험 경제 검토</a></li><li><a href="#지정-탐험의-발견-임무--2-3-공개판">지정 탐험의 발견 임무 · 2-3 공개판</a></li><li><a href="#지정-탐험-출발-전-안내--2026-12-14-공개판">지정 탐험 출발 전 안내 · 2026-12-14 공개판</a></li><li><a href="#제작-완료-카드-표시-보완--2026-12-14-공개판">제작 완료 카드 표시 보완 · 2026-12-14 (공개판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--귀환-후-다음-행동-연결-공개판">귀환 후 다음 행동 연결 (공개판)</a></li><li><a href="#현행-재화탐험-기준--2026-12-12">현행 재화·탐험 기준 · 2026-12-12</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--모아-영입가-80개-확정--테스트판">모아 영입가 80개 확정 · 테스트판</a></li><li><a href="#2026-12-12--5-3-접속-간격과-별-배치에-따른-성장-영입가-120개-당시">5-3 접속 간격과 별 배치에 따른 성장 (영입가 120개 당시)</a></li><li><a href="#2026-12-12--별이-떠난-뒤-남은-반짝이-테스트판">별이 떠난 뒤 남은 반짝이 (테스트판)</a></li><li><a href="#2026-12-12--공간-간-소장품-공유-4-7-테스트판">공간 간 소장품 공유 (4-7 테스트판)</a></li><li><a href="#2026-12-12--별빛-공방-구매-4-2-테스트판">별빛 공방 구매 (4-2 테스트판)</a></li><li><a href="#2026-12-12--경제-135단계-공개-적용">경제 1~3.5단계 공개 적용</a></li><li><a href="#2026-12-12--35단계-생산과-교감-정산-공개-적용">3.5단계 생산과 교감 정산 (공개 적용)</a></li><li><a href="#2026-12-12--은하계-확장-결제-3단계-공개-적용">은하계 확장 결제 (3단계 공개 적용)</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-공개-적용">탐험 중 골드 생산 일시정지 복구 (공개 적용)</a></li><li><a href="#반짝이와-골드-사용-구분--공개-및-테스트-차이">반짝이와 골드 사용 구분 · 공개 및 테스트 차이</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-공개-반영">가구 보상의 일일 제한 및 표시 공개 반영</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-확정--테스트판">가구 보상의 일일 제한 및 표시 (확정 · 테스트판)</a></li><li><a href="#2026-12-11--성장-완료와-배웅의-재화탐험-연계-확정--테스트-적용">성장 완료와 배웅의 재화·탐험 연계 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11-공개-반영">공개 반영</a></li><li><a href="#2026-12-11--p1-실제-게임-함수-기반-경제-검증">P1 실제 게임 함수 기반 경제 검증</a></li><li><a href="#2026-12-11--별에게-선물하기-테스트-적용-확정">별에게 선물하기 (테스트 적용 확정)</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--탐험-재료-경제-시뮬레이션-및-선물-콘텐츠-검토-중">탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-검토-중">잉여 탐험 재료 활용 (검토 중)</a></li><li><a href="#2026-12-10--전체-별-및-설치물-데이터-기반-재료-활용-상세안-검토-중">전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--탐험-귀환-기록-저장-확정-공개판">탐험 귀환 기록 저장 (확정, 공개판)</a></li><li><a href="#2026-12-10--루미의-탐험--별자리--발견과-보상-갱신-확정-테스트판">루미의 탐험 · 별자리 · 발견과 보상 (갱신 확정, 테스트판)</a></li><li><a href="#2026-12-10--루미의-탐험--발견과-보상-테스트판-승인">루미의 탐험 / 발견과 보상 (테스트판 승인)</a></li><li><a href="#2026-12-10--루미의-별빛-산책-기획-초안--미구현">루미의 별빛 산책 (기획 초안 · 미구현)</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-공개판-확정">직접 탐사 신규 진입 보류 (공개판 확정)</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--테스트판의-골드-사용처">테스트판의 골드 사용처</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--루미의-탐험-수첩-공개-기준">루미의 탐험 수첩 (공개 기준)</a></li><li><a href="#모험-엽서-제목-150장">모험 엽서 제목 150장</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--목적지를-정하는-지정-탐험">목적지를 정하는 지정 탐험</a></li><li><a href="#재료를-사는-곳과-귀환-보상--2026-11-29">재료를 사는 곳과 귀환 보상 · 2026-11-29</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--루미의-귀환-알림">루미의 귀환 알림</a></li><li><a href="#2026-11-28--랜덤-탐험-귀환-결과-테스트-적용">랜덤 탐험 귀환 결과 테스트 적용</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#이전-파견-방식--우주-테마-모험">이전 파견 방식 · 우주 테마 모험</a></li><li><a href="#재화의-역할">재화의 역할</a></li><li><a href="#먼지가-흘리는-하루-반짝이--v141">먼지가 흘리는 하루 반짝이 · v1.4.1</a></li><li><a href="#시간제-모험과-직접-탐험--v141">시간제 모험과 직접 탐험 · v1.4.1</a></li><li><a href="#모아-영입-후-상점-표시--2026-12-13-확정">모아 영입 후 상점 표시 · 2026-12-13 확정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
