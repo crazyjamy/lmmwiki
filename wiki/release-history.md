@@ -6,6 +6,14 @@
 
 # 배포 이력
 
+<a id="notice53"></a>
+
+## 2026-12-18 · 공개 53 · Lv.6 첫 안내 가림 개선
+
+공개 52 [ec99222](https://github.com/crazyjamy/dustgame/commit/ec99222)에 [테스트 변경 707fcbd](https://github.com/crazyjamy/dustgame/commit/707fcbd)만 [491ec20](https://github.com/crazyjamy/dustgame/commit/491ec20)으로 옮겼다. 공개판의 기존 카드와 글자 굵기 설정을 유지했다. [배포 커밋 7298f15](https://github.com/crazyjamy/dustgame/commit/7298f1536c3a498f07bd527b543d4c235e6ca54c) · 1.13.81-491ec203-public.53 · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50261376633).
+
+[테스트판 병합 d1ec888](https://github.com/crazyjamy/dustgame/commit/d1ec888)과 [저장 완료 확인 검사 a6e09dd](https://github.com/crazyjamy/dustgame/commit/a6e09dd)를 확인했다. [공개 주소 검증](sources.md#notice53)
+
 <a id="bond50"></a>
 
 ## 2026-12-18 · 공개 50 · 별 50종 일상 교감과 친구 대화

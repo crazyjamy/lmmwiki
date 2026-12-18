@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="notice53"></a>
+
+2026-12-18 · [공개 53 · Lv.6 첫 안내 가림 개선](release-history.md#notice53) · [공개 화면 검증](sources.md#notice53)
+
 <a id="mature-note"></a>
 
 2026-12-18 · [Lv.6 첫 안내와 말풍선 가림 개선](design/screens.md#mature-note) · [테스트판 검증](sources.md#mature-note)

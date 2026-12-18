@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="notice53"></a>
+
+## 2026-12-18 · 공개 53 첫 안내 개선
+
+프로젝트 담당자 승인으로 [Lv.6 첫 안내 개선](design/screens.md#notice53)을 공개했다. [배포 이력](release-history.md#notice53) · [한영 10개 환경 검증](sources.md#notice53)
+
 <a id="mature-note"></a>
 
 ## 2026-12-18 · Lv.6 첫 안내 가림 개선 테스트

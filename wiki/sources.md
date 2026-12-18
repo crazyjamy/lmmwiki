@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="notice53"></a>
+
+## 2026-12-18 · 공개 53 재검증
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)에서 [배포 버전](release-history.md#notice53)과 game-4fda6dee66851037.mjs를 확인했다. 서버 모듈과 로컬 빌드의 SHA-256이 일치했다. Chrome 독립 저장에 Gravitational Wave Lv.6을 준비하고 일반 진입 버튼에서 시작했다. 모바일 320×568·375×667·390×844·430×932와 PC 1440×900 한영 10개 환경에서 안내를 열어 둔 채 말풍선 전체 표시, 별빛 창가와 새 별 만나기 버튼 중심의 클릭 대상, 확인 버튼 크기, 가로 넘침 여부를 검사했다. 모두 통과했고 확인 기록 저장 후 새로고침해도 안내가 다시 나타나지 않았다. 휴대전화 실기기는 미확인이다.
+
+공개 후보 npm test 1,078개, npm run test:design:browser 10개 통과. npm run build:web 성공. 테스트판 병합 점검 중 저장 완료 전에 새로고침한 320px 한영 검사 두 건이 실패했다. 저장 완료를 기다리는 최신 테스트판 a6e09dd에서 npm test 1,099개와 브라우저 검사 10개 통과. 최종 실패·생략 0개. Vercel success.
+
 <a id="mature-note"></a>
 
 ## 2026-12-18 · Lv.6 첫 안내 검증
