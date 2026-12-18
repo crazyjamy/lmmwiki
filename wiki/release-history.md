@@ -14,6 +14,18 @@
 
 [테스트판 병합 d1ec888](https://github.com/crazyjamy/dustgame/commit/d1ec888)과 [저장 완료 확인 검사 a6e09dd](https://github.com/crazyjamy/dustgame/commit/a6e09dd)를 확인했다. [공개 주소 검증](sources.md#notice53)
 
+<a id="weight52"></a>
+
+## 2026-12-18 · 공개 52 · 공통 카드와 글자 굵기
+
+[카드 목록과 강조 역할](https://github.com/crazyjamy/dustgame/commit/0f6344a)에 500·600·650 토큰을 연결하고 [공개판 첫인사와 엽서 설명](https://github.com/crazyjamy/dustgame/commit/0a11828)에 500을 적용했다. [ec99222](https://github.com/crazyjamy/dustgame/commit/ec99222) · 1.13.81-0a118288-public.52 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50261035901). [공개 53](#notice53)이 이 기준을 이어받았다. [후속 전환은 테스트판에서 검증](sources.md#weight-tokens)했다.
+
+<a id="line51"></a>
+
+## 2026-12-18 · 공개 51 · 줄 높이
+
+[줄 높이 16단계](design/type-spacing.md#line-height-tokens)를 [b6664e2](https://github.com/crazyjamy/dustgame/commit/b6664e2)로 적용했다. [09a0429](https://github.com/crazyjamy/dustgame/commit/09a0429) · 1.13.81-b6664e25-public.51 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50260791724).
+
 <a id="bond50"></a>
 
 ## 2026-12-18 · 공개 50 · 별 50종 일상 교감과 친구 대화

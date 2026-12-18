@@ -1,0 +1,41 @@
+
+> test:design
+> node --test tests/design-guide.test.mjs tests/component-qa.test.mjs tests/action-surfaces.test.mjs tests/card-surfaces.test.mjs tests/motion-tokens.test.mjs tests/radius-tokens.test.mjs tests/line-height-tokens.test.mjs tests/font-weight-tokens.test.mjs
+
+✔ action importance uses shared flat surfaces without affecting text links (1.370791ms)
+✔ furniture shelf distinguishes upgrade, available ornament and placement (0.870375ms)
+✔ shop furniture story uses a separate full-width card footer after quest action (1.079ms)
+✔ disabled action surfaces and shortage metadata stay readable (1.844125ms)
+✔ shop artwork background has no elliptical lighting (0.760125ms)
+✔ neutral card roles share one token and a uniform inset edge without fading content (0.595792ms)
+✔ stored stars and profile groups have a single outer edge; embedded rows are flat (0.2655ms)
+✔ missing mission and farewell surfaces opt in explicitly without styling postcard art (0.266125ms)
+✔ phase 2 replaces legacy selector adapter with explicit roles (3.896834ms)
+✔ card content roles share typography, responsive spacing and touch targets without altering art (1.171459ms)
+✔ interactive cards and rows share state colors, input lifecycle and press scale (2.468792ms)
+✔ story groups paint full-width rows with outer corners and no parent hover (0.208083ms)
+✔ favorite and news grouped rows keep the same parent-card corners (0.058458ms)
+✔ locked starlight window is a flat notice while the calendar action remains intact (0.35825ms)
+✔ shared list markup supplies the same roles as card styles and feedback (0.284584ms)
+✔ shared type tokens preserve speech, card and table metrics (0.387583ms)
+✔ all literal UI icon references resolve to shared accessible 24-unit SVGs (5.573834ms)
+✔ all static card roles and content parts resolve; actions remain connected to original hooks (7.268625ms)
+✔ all expedition blueprint types preserve locked, insufficient and ready states (0.702958ms)
+✔ 디자인 가이드 등록, 토큰 정의와 신규 고정값 검사 (55.135ms)
+✔ 기존 선언을 다른 위치에 복제하거나 같은 곳에 추가해도 감지한다 (0.113166ms)
+✔ 글자 굵기 여섯 단계의 이름과 수치를 유지한다 (2.867916ms)
+✔ 테마 원본, 분할 CSS, HTML 스타일에서 숫자 굵기와 미정의 참조를 금지한다 (39.940417ms)
+✔ 디자인 검사가 숫자 굵기와 대체값이 있는 미정의 토큰도 보고한다 (4.7775ms)
+✔ game styles use declared line-height tokens for every value on the scale (6.447625ms)
+✔ motion declarations use defined timing tokens (8.965625ms)
+✔ each component-action recipe is defined once and used by a game stylesheet (5.061917ms)
+✔ JavaScript feedback timers and canvas effects resolve to tokens in the shipped stylesheet (7.889375ms)
+✔ game styles use declared radius tokens or inherit the parent shape (4.456875ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.695834

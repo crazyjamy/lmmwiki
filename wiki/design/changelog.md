@@ -6,6 +6,12 @@
 
 # 디자인 변경 기록
 
+<a id="weight-tokens"></a>
+
+## 2026-12-18 · 글자 굵기 여섯 단계
+
+[공개 51 줄 높이](../release-history.md#line51), [공개 52 카드와 글자 굵기](../release-history.md#weight52), [공개 53 첫 안내](../release-history.md#notice53)의 이력을 확인했다. 테스트판에서는 [글자 굵기 기준](type-spacing.md#weight-tokens)에 따라 남은 숫자 굵기를 전환했다. [검증](../sources.md#weight-tokens)
+
 ## 2026-12-18 · 줄 높이 토큰 도입 (테스트판)
 
 [줄 높이 토큰](type-spacing.md#line-height-tokens) 16단계를 정의하고 테스트판 CSS의 숫자 줄 높이 403곳을 같은 값의 토큰으로 옮겼다. 분할 테마 원본 90곳이 포함된 수다. 화면 변화는 없다. [게임 커밋 089a707](https://github.com/crazyjamy/dustgame/commit/089a707) · [검증](../log.md#line-height-tokens-20261218)

@@ -6,20 +6,39 @@
 
 # 글자와 여백
 
+<a id="weight-tokens"></a>
+
+## 글자 굵기 토큰 (2026-12-18)
+
+기준일·최종 수정일 2026-12-18 · [테스트판 기준표](../../raw/2026-12-18-font-weight/COLOR-TOKENS.md) · [토큰 정의](../../raw/2026-12-18-font-weight/color-tokens.css) · [검증 결과](../sources.md#weight-tokens)
+
+같은 역할의 컴포넌트가 쓰는 굵기를 유지한다. CSS와 HTML의 스타일에서 숫자를 직접 쓰지 않고 `font-weight: var(--type-weight-title)`처럼 참조한다. 아래 전환 수는 테스트판에서 실제로 불러오는 CSS 기준이다. 분할 전 원본과 HTML 내부 스타일은 제외했다.
+
+| 토큰 | 굵기 | 전환 수 | 처음 적용한 버전 |
+| --- | ---: | ---: | --- |
+| `--type-weight-regular` | 400 | 29 | 테스트판 1780ed2 |
+| `--type-weight-medium` | 500 | 72 | 공개 52 |
+| `--type-weight-semibold` | 600 | 21 | 공개 52 |
+| `--type-weight-title` | 650 | 16 | 공개 52 |
+| `--type-weight-bold` | 700 | 12 | 테스트판 1780ed2 |
+| `--type-weight-heavy` | 800 | 1 | 테스트판 1780ed2 |
+
+[공개 52](../release-history.md#weight52)에서 세 굵기를 먼저 적용했고 [공개 53](../release-history.md#notice53)에서도 유지했다. 여섯 굵기의 전면 적용은 [테스트판](../log.md#weight-tokens)에서 검증했고 공개 승인을 기다린다.
+
 <a id="line-height-tokens"></a>
 
-## 줄 높이 토큰 · 테스트판 (2026-12-18)
+## 줄 높이 토큰 · 공개 51 (2026-12-18)
 
 - 기준 날짜·최종 수정일: 2026-12-18
 - 출처: [테스트판 COLOR-TOKENS.md 089a707 사본](../../raw/2026-12-18-line-height-tokens/COLOR-TOKENS.md) · [color-tokens.css 사본](../../raw/2026-12-18-line-height-tokens/color-tokens.css) · [게임 커밋 089a707](https://github.com/crazyjamy/dustgame/commit/089a707)
 
-프로젝트 담당자가 줄 높이 토큰 도입을 결정했다. 글자 굵기 토큰은 이번 범위에서 제외했다.
+프로젝트 담당자가 줄 높이 토큰 도입을 결정했다. 당시 글자 굵기는 별도 작업으로 남겼다.
 
 - 줄 높이는 `--line-height-*` 토큰으로 지정한다. 이름의 숫자는 배율×100이다(예: `--line-height-160` = 1.6).
 - 16단계: 1, 1.2, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 2.
 - 이미 쓰던 값을 그대로 옮겼기 때문에 화면은 바뀌지 않는다. 중간 값(1.35·1.45·1.55·1.65·1.75·1.85)은 기존 화면 유지를 위한 전환용이고, 새 화면은 10 단위 토큰을 먼저 쓴다.
 - 토큰에 없는 값(1.25, 1.48, 2.1 이상, px 값)은 검토된 예외로만 남긴다.
-- 적용 상태: 테스트판에만 적용했다. 공개판은 숫자 값을 유지하고 있다.
+- 적용 상태: [공개 51](../release-history.md#line51)부터 공개판과 테스트판에 적용했다. 이번 굵기 전환에서는 줄 높이를 변경하지 않았다.
 
 <a id="star-speech"></a>
 

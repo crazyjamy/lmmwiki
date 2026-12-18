@@ -6,6 +6,24 @@
 
 # 자료 목록과 출처
 
+<a id="weight-tokens"></a>
+
+## 2026-12-18 · 글자 굵기 전환 검증
+
+[이전 a6e09dd](https://github.com/crazyjamy/dustgame/commit/a6e09dd) → [테스트판 1780ed2](https://github.com/crazyjamy/dustgame/commit/1780ed250d7dfedeb000ae62c7989f505497f90d) · Vercel success. 실제 CSS 151건, 분할 전 원본 46건, HTML 내부 스타일 5건을 변경했다. 기준선에서 숫자 굵기 151행을 제거했다. 줄 높이 선언과 토큰은 전후 동일하다. 정의 누락은 대체값이 있는 굵기 참조까지 검사한다.
+
+| 최종 검사 | 통과 | 실패 | 건너뜀 |
+| --- | ---: | ---: | ---: |
+| [npm test](../raw/2026-12-18-font-weight/test-summary.log) | 1,102 | 0 | 0 |
+| [test:design](../raw/2026-12-18-font-weight/design2.log) | 29 | 0 | 0 |
+| [test:design:browser](../raw/2026-12-18-font-weight/browser2.log) | 10 | 0 | 0 |
+| [build:web](../raw/2026-12-18-font-weight/build2.log) | 1 | 0 | 0 |
+| [화면별 계산값 비교](../raw/2026-12-18-font-weight/computed.json) | 60 | 0 | 0 |
+
+Chrome 375·1280px 한영에서 첫 안내, 홈, 도감, 보관함, 상점, DEV 8장면, 개인정보 처리방침, 선물 모션 검토 화면을 비교했다. 표시된 HTML 요소 10,100개와 그 앞뒤 가상 요소의 계산 굵기가 같았다. 원본 중복을 제외한 156개 선언도 네 조건에서 개별 대조해 624건 모두 일치했다. 로컬 Chrome 계산값을 비교했고 Vercel 실화면은 인증 제한으로 미확인이다.
+
+첫 검사에서 굵기 이외의 선택적 여백 참조까지 검사한 문제와 성장 지도 스타일 버전 검사의 실패를 확인했다. 대체값 검사를 굵기 참조에 한정하고 기존 버전 표기를 유지한 뒤 다시 검증했다. [공개 53](release-history.md#notice53)의 기존 선언은 공개 브랜치 자체 기준선으로 검사한다.
+
 <a id="notice53"></a>
 
 ## 2026-12-18 · 공개 53 재검증

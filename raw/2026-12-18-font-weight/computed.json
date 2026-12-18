@@ -1,0 +1,453 @@
+{
+  "stats": [
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "intro",
+      "count": 111,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "intro",
+      "count": 89,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "intro",
+      "count": 111,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "intro",
+      "count": 89,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "home",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "home",
+      "count": 63,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "home",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "home",
+      "count": 63,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "collection",
+      "count": 356,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "collection",
+      "count": 368,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "collection",
+      "count": 368,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "collection",
+      "count": 356,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "storage",
+      "count": 53,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "storage",
+      "count": 41,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "storage",
+      "count": 53,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "storage",
+      "count": 41,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "shop",
+      "count": 301,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "shop",
+      "count": 301,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "shop",
+      "count": 289,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "shop",
+      "count": 289,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "album",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "album",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "album",
+      "count": 74,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "album",
+      "count": 74,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "skyEnd",
+      "count": 630,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "skyEnd",
+      "count": 630,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "skyEnd",
+      "count": 661,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "skyEnd",
+      "count": 661,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "studio",
+      "count": 130,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "studio",
+      "count": 130,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "studio",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "studio",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "farewell",
+      "count": 104,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "farewell",
+      "count": 104,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "farewell",
+      "count": 125,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "farewell",
+      "count": 125,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "friends",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "friends",
+      "count": 175,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "friends",
+      "count": 175,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "friends",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "growthObserve",
+      "count": 99,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "growthObserve",
+      "count": 121,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "growthObserve",
+      "count": 99,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "growthObserve",
+      "count": 121,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "merge",
+      "count": 127,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "merge",
+      "count": 103,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "merge",
+      "count": 127,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "merge",
+      "count": 103,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "skyPlanner",
+      "count": 236,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "skyPlanner",
+      "count": 236,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "skyPlanner",
+      "count": 216,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "skyPlanner",
+      "count": 216,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "gift-motion-preview",
+      "count": 23,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "declarations",
+      "count": 156,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "gift-motion-preview",
+      "count": 23,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "gift-motion-preview",
+      "count": 23,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "declarations",
+      "count": 156,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "declarations",
+      "count": 156,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "gift-motion-preview",
+      "count": 23,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "declarations",
+      "count": 156,
+      "ok": true
+    }
+  ],
+  "diff": []
+}

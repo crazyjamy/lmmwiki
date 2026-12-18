@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="weight-tokens"></a>
+
+2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing.md#weight-tokens) · [계산값 비교](sources.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)
+
 <a id="notice53"></a>
 
 2026-12-18 · [공개 53 · Lv.6 첫 안내 가림 개선](release-history.md#notice53) · [공개 화면 검증](sources.md#notice53)

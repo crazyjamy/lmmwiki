@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="weight-tokens"></a>
+
+## 2026-12-18 · 글자 굵기 토큰 전환 테스트판 배포
+
+[공개 51](release-history.md#line51)의 줄 높이를 유지하고 [공개 52](release-history.md#weight52)의 글자 굵기 세 단계에 세 단계를 더했다. [전환 기준](design/type-spacing.md#weight-tokens) · [결정 기록](open-questions.md#design-type-weight-tokens) · [테스트와 화면 검증](sources.md#weight-tokens). 공개판은 53을 유지한다.
+
 <a id="notice53"></a>
 
 ## 2026-12-18 · 공개 53 첫 안내 개선
