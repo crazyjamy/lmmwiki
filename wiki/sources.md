@@ -6,6 +6,25 @@
 
 # 자료 목록과 출처
 
+<a id="economy107"></a>
+
+## 2026-12-18 · 10-7 경제 개선 최종 제안 근거
+
+[공개 47 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · 1.13.81-523ee6b3-public.47 · [분석과 한계](currency-adventure.md#economy107)
+
+Node 24에서 위키 루트를 기준으로 각 스크립트를 node scripts/파일명.mjs ../dustgame 형태로 실행한다. 두 번째 경로는 공개판 저장소 루트다. 헤더 제외 총 4,636행이다.
+
+| 실험 | 스크립트·출력 | 해석 |
+| --- | --- | --- |
+| 장기 비교 | [economy-107.mjs](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-107.mjs) · [1,890행](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-107.csv) | 현행, 두 혜택, 안내 결합, Lv.80 종료, 할인 20회 제한, 안내와 골드, 안내만 등 7안 |
+| 모아 영입 시점 | [moa-107.mjs](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/moa-107.mjs) · [810행](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/moa-107.csv) | 두 혜택 모두 또는 하나만 영입 이후로 연기. 권장안은 helpDelayBoth |
+| 귀환 대기 | [resume-107.mjs](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/resume-107.mjs) · [1,296행](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/resume-107.csv) | [10-4](#economy104) 파견·미파견 비교에 예정 귀환 시 생산 시계 재개 모형 추가. 대기 중 구성 고정 |
+| 먼 하늘 | [sky-107.mjs](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-107.mjs) · [640행](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-107.csv) | [10-6](#economy106)과 같은 5회·30분, 솔라·타이탄, 강화 전후, 20개 시드에 4개 시간안 적용 |
+
+장기 비교는 안별로 격일 첫 지정과 매번 지정 × 하루 1·3·6회 접속 × 하루 최대 1·2·4회 탄생 × 시드 1~5를 30·90·180일에 집계했다. [10-5](#economy105)처럼 접속마다 교감 3회, 골드 확장 우선, 가능한 설치물 강화, 탐험 1회 즉시 귀환 수령, 도안과 재료가 있으면 설치물 제작, 마지막 접속에 장식 후 선호 선물 1회를 시도한다. 탐험 재료 구매는 없다. 선물 성과는 취향 발견 여부와 무관하게 선호 일치로 측정했다. 안내 수용은 이미 발견한 대상에 한해 마지막 탐험을 필요 장소로 바꾸고 마지막 선호 재료를 쓰는 장식을 미루는 선택이다.
+
+골드는 첫 접속 수령 합계의 25% 내림, 할인은 그날 첫 유료 부족분 구매에 최대 20을 상계했다. 현행 대조군은 10-5의 장식 우선 135행과 먼 하늘 160행을 대조했고, 장기 두 실험은 시드 1, 단기 두 실험은 전체를 재실행했다. 플레이 로그나 실제 지급 내역은 아니다.
+
 <a id="economy106"></a>
 
 ## 2026-12-18 · 10-6 별자리 지정 원정과 반복 탐험 검증

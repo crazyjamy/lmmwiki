@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-18 · [10-7 경제 개선 최종 제안 · 검토 중](currency-adventure.md#economy107) · [실행 자료](sources.md#economy107) · [적용 전 확인 순서](ux-roadmap.md#economy107)
+
 2026-12-18 · [10-6 지정 원정·반복 탐험 보상 비교](currency-adventure.md#economy106) · [88종 완성 후 반복](monthly-constellations.md#economy106) · [실행 자료](sources.md#economy106)
 
 2026-12-18 · [10-5 확장·강화 비용과 장식·선물 재료](currency-adventure.md#economy105) · [가격 검산과 장기 비교 자료](sources.md#economy105)
