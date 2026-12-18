@@ -304,3 +304,9 @@
 [모바일 23쌍 처리와 배포판 3쌍 확인](nari-missions.md#growth97) · [목록 복귀 기준](design/screens.md#growth97)
 
 보관함으로 바로 돌아올 때의 위치를 복원했다. iOS·Android 실기기 점검은 남아 있다. 9-6과 9-7은 테스트판에만 적용했으며 공개 배포는 별도 승인 후 진행한다.
+
+<a id="growth98"></a>
+
+### 2026-12-18 · 9-8 공개 47 배포와 모바일 통합 검증 완료
+
+프로젝트 담당자 승인으로 [9-6~9-7 변경](nari-missions.md#growth98)을 공개했다. [배포와 테스트판 동기화](release-history.md#growth98) · [실행 결과와 미확인 범위](log.md#growth98). iOS·Android 실기기 확인은 남아 있다.

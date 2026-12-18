@@ -6,6 +6,23 @@
 
 # 배포 이력
 
+<a id="growth98"></a>
+
+## 2026-12-18 · 공개 47 · 보관한 두 별로 첫 이야기 열기
+
+프로젝트 담당자가 9-6~9-7 범위의 공개 배포를 승인했다. [공개 46](https://github.com/crazyjamy/dustgame/commit/31789a7c623a44fee90b96863ab39286d0dbc5a3)에서 확인된 세 변경만 순서대로 옮겼다.
+
+| 변경 | 테스트판 | 공개판 |
+|---|---|---|
+| 나리 추천, 합치기와 재보관 | [60b354e](https://github.com/crazyjamy/dustgame/commit/60b354ebf2b23313221602699a13df21f02441e8) | [6f5f016](https://github.com/crazyjamy/dustgame/commit/6f5f016d6306519bec123f84020343e417fb65eb) |
+| 별 번호 통일 | [29229ef](https://github.com/crazyjamy/dustgame/commit/29229ef4d3a9eb8c6492d401677fa30de00e82af) | [106d634](https://github.com/crazyjamy/dustgame/commit/106d6340bb82db560ff40a42631ab62f1af18ba2) |
+| 긴 보관 목록 위치 복원 | [1507767](https://github.com/crazyjamy/dustgame/commit/1507767e979050afd4a540ead726352311a8172d) | [eeacdee](https://github.com/crazyjamy/dustgame/commit/eeacdeeecbaa916d65bc8e3ad7f8008db102906e) |
+
+- 공개판 검증용 기본 별의 경험치는 8, 테스트판은 6이다. 첫 회귀 검사에서 6으로 고정한 비교 1건이 실패해 [합치기 전 경험치와 직접 비교](https://github.com/crazyjamy/dustgame/commit/523ee6b38edd4fb1b9dbbd87f67dc7480b165f2f)하도록 수정했다. 실제 경험치와 성장 규칙은 변경하지 않았다.
+- [공개 배포 커밋 da06a96](https://github.com/crazyjamy/dustgame/commit/da06a9676ac9e71f08af586e8e09e4ca65481c60)에 공개 전용 버전과 캐시 값을 분리했다. 최종 공개 코드에서 npm test 1,070건 통과, 실패·건너뜀 각 0건. npm run build:web 성공. GitHub Pages 실행 50208423570의 build와 deploy 작업 모두 성공했다.
+- [공개 게임](https://crazyjamy.github.io/dustgame/)의 HTML, [VERSION.json](https://crazyjamy.github.io/dustgame/VERSION.json), 게임 파일이 로컬 빌드와 바이트 단위로 일치했다. 빌드 1.13.81-523ee6b3-public.47, 게임 파일 game-b4a8fdce34b0afec.mjs.
+- [테스트판 동기화 64c76e8](https://github.com/crazyjamy/dustgame/commit/64c76e820848e2d8bf28f03687b80ab7f3511bd4)에서 테스트판 전용 값은 유지했다. npm test 1,091건 통과, 실패·건너뜀 각 0건, Vercel success 확인. [공개 모바일 검증 결과](log.md#growth98)
+
 2026-12-17 · 서울 별자리 지정 원정과 진행 중 안내 공개. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [공개판 검증 기록](log.md#seoul-expedition-public43)
 
 

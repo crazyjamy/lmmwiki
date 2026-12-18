@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions.md#growth98) · [9-8 공개판 검증](log.md#growth98) · [배포 근거](release-history.md#growth98)
+
 2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions.md#growth97) · [목록 복귀 기준](design/screens.md#growth97)
 
 2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions.md#growth96) · [테스트판 화면 기준](design/screens.md#growth96)
