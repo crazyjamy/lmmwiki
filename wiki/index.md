@@ -6,6 +6,152 @@
 
 # 전체 목차
 
+[고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
+
+- 기준 날짜: 2026-11-25 · v1.13.81
+- 최종 수정일: 2026-12-18
+- 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
+
+위키의 모든 문서를 분류별로 모았습니다. 날짜별 소식은 아래 [최근 업데이트](#recent-updates)에 있습니다.
+
+## 처음 읽는 순서
+
+- 게임 이름은 **별이 머무는 곳**입니다. 위키는 초기 이름인 「작고 소중한 먼지 키우기」로 시작했습니다.
+- 처음이라면 [게임 개요](overview.md) → [별 수집과 성장](dust-growth.md) → [확인이 필요한 사항](open-questions.md) 순서로 읽으세요.
+- 현재 공개·테스트 빌드는 [저장과 배포의 현행 기준](save-release.md#current-preview)에서 확인합니다.
+
+세 요정의 역할과 말투 예시는 [루미·나리·모아의 정체성](overview.md#루미나리모아의-정체성)에서 확인합니다.
+
+게임 변경 작업은 [Vercel 기반 개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다. · [2026-12-08 확정 기록](log.md#vercel-test-workflow)
+
+## 게임 기획
+
+- [게임 개요](overview.md)
+
+  게임의 기본 흐름, 자료별 상태
+
+- [별 수집과 성장](dust-growth.md)
+
+  첫 인사, 자리 교체, 합치기, 다섯 이야기·후일담, 함께 쓴 이야기, 개체별 기록
+
+- [캐릭터 이야기 개정본](../raw/2026-11-24-story-review/star-stories-revised.html)
+
+  별 50종의 첫인사, 성장 이야기, 후일담 원문 · 게임 반영
+
+- [은하계 성장 이야기](galaxy-stories.md)
+
+  은하계 Lv.1~100의 성장 이야기 공개 정책과 원고, 초기 원고와 검토 이력
+
+- [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md)
+
+  초반 스토리형 튜토리얼의 기억 3조각과 5편, 귀가의 별모빌
+
+- [은하계 Lv.1~100 해금·이야기 전수 검토](galaxy-story-review-20261213.md)
+
+  2026-12-13 전수 검토. 수정 권고는 승인 전 검토안
+
+- [별자리 월간 이야기](monthly-constellations.md)
+
+  별자리 88개의 이야기, 루미의 관측 노트, 완성 엽서, [공개 달력 사용법](monthly-constellations.md#sky-calendar-ui), [모은 이야기와 날짜별 기록](monthly-constellations.md#collected-dates)
+
+- [별빛 임무지기 나리의 미션 정책](nari-missions.md)
+
+  오늘의 추천 순서, 별의 부탁과 자정 갱신, 설치물 20종의 조건, 은하계 이야기 보상
+
+- [방과 가구](room-furniture.md) · [강화 후 꾸미기](room-furniture.md#furniture-customization)
+
+  방 100레벨, 수용 한도, 설치물 20종의 퀘스트 획득·10단계 강화, 이전 구성
+
+- [재화와 모험](currency-adventure.md)
+
+  골드, 반짝이, 하루 반짝이, 시간제 모험과 직접 탐험
+
+- [앱 위젯](widget-ideas.md) · [위젯 정책](widget-ideas.md#widget-policy) · [위젯 디자인](design/screens.md#tonight-widget)
+
+  iOS ‘오늘 밤 별자리’ 위젯(2026-12-02 공개)의 정책과 기록, 다른 위젯 후보
+
+## 디자인 가이드
+
+- [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#theme-clues) · [상점 혜택 색상](design/color.md#shop-benefits)
+
+  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) · [선택 카드와 별 상세의 이름 표시](design/screens.md#선택-카드와-별-상세의-이름-표시)
+
+- [기초 토큰](design/tokens.md)
+
+  색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준
+
+- [색상과 명도](design/color.md)
+
+  파랑·노랑·연보라의 역할, 카드별 명도, 목록 그룹의 면 밝기
+
+- [글자와 여백](design/type-spacing.md)
+
+  읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
+
+- [모션과 접근성](design/motion.md)
+
+  모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
+
+- [원화와 아이콘](design/art-icons.md)
+
+  별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스
+
+- [현행 공개 은하계 디자인](design/public-galaxy-20261212.md)
+
+  2026-12-13 기준 공개 은하계 화면의 디자인 기준
+
+- [화면 원칙과 문구](design/principles.md)
+
+  화면 점검 결과, 버튼 문구, 이야기 노트 순서, 도움 문구, 복사 방지
+
+- [컴포넌트와 패턴](design/components.md)
+
+  버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름
+
+- [화면별 기준](design/screens.md)
+
+  도감·나리·루미·별 상세 등 화면 단위의 표시 기준
+
+- [디자인 변경 기록](design/changelog.md)
+
+  2026-11-25 이후 화면별 디자인 변경과 테스트 적용 기록
+
+[탭 콘텐츠 여백](design/tokens.md#tab-content-spacing)
+
+[디자인 가이드](design/index.md)에서 색상·타이포그래피·여백·모션 토큰, 화면별 사용처와 코드 링크를 확인하세요. [컴포넌트 예시](../docs/design-examples/index.html)에서는 버튼·탭·도안·진행률·팝업·토스트의 상태를 직접 비교할 수 있습니다.
+
+## 운영과 기록
+
+- [저장과 배포](save-release.md)
+
+  브라우저 저장, 기록 이동, 버전과 배포 확인 범위 · [공개 게임과 테스트판의 DEV 진입 방법, 저장 범위](save-release.md#dev-scenes) · [게임 저장소의 웹·iOS·Android 구조](save-release.md#platform-structure)
+
+- [배포 이력](release-history.md)
+
+  v1.13.28~81 변경과 초기 90건 배포 이력
+
+- [주간 UX 로드맵](ux-roadmap.md)
+
+  단계별 UX 개선의 현재 상태와 확인 근거, 다음 판단
+
+- [확인이 필요한 사항](open-questions.md)
+
+  기획과 코드 차이, 확인한 변경과 미확인 항목
+
+- [자료 목록과 출처](sources.md)
+
+- [변경 기록](log.md)
+
+- [위키 관리 규칙](../AGENTS.md)
+
+- [저장소 안내](../README.md)
+
+<a id="recent-updates"></a>
+
+## 최근 업데이트
+
+날짜 역순으로 새 문서와 검증 기록을 연결합니다. 상세 내용은 [변경 기록](log.md)을 참고하세요.
+
 <a id="weight-tokens"></a>
 
 2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing.md#weight-tokens) · [계산값 비교](sources.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)
@@ -66,9 +212,7 @@
 
 2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log.md#seoul-expedition-public43)
 
-
 2026-12-17 · [공방 입구와 추억 앨범](design/screens.md#album-studio-public42) · [조합 수첩](dust-growth.md#album-studio-public42) · [공개 배포·검증](log.md#album-studio-public42)
-
 
 2026-12-17 · [별자리 네 목록의 공통 여백](design/screens.md#sky-public40) · [별자리 목록 공개 검증](log.md#sky-public40)
 
@@ -186,7 +330,6 @@
 
 - [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log.md#shelter-story-20261213)
 
-
 - [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
 
 - [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
@@ -222,18 +365,13 @@
 
 - [모아 영입가 변경](currency-adventure.md#growth54) · [5-4 성장과 이야기 간격](dust-growth.md#growth54) · [검토 제안](open-questions.md#growth54) · [검증](log.md#growth54)
 
-
 - [5-3 경제 시뮬레이션](currency-adventure.md#audit53) · [제안](open-questions.md#audit53) · [검증](log.md#audit53)
-
 
 - [5-2 동시 저장과 보상 오류 수정](save-release.md#lock52) · [테스트판 검증](log.md#lock52) · [수정 근거](sources.md#lock52)
 
-
 - [5-2 저장·보상 안정성 점검](open-questions.md#audit52) · [복구 및 수령 검증](log.md#audit52) · [기준 버전](sources.md#audit52)
 
-
 - [5-1 후속 수정과 공간 정책](log.md#sync52) · [저장 충돌](save-release.md#sync52) · [친구와 합치기](dust-growth.md#sync52) · [반짝이](currency-adventure.md#sync52) · [손님과 가구](room-furniture.md#sync52)
-
 
 - [5-1 정책 대조와 오류 재현](open-questions.md#audit51) · [검증 기록](log.md#audit51) · [기준 버전](sources.md#audit51)
 
@@ -265,124 +403,123 @@
 
 - [반짝이와 골드 사용 구분](currency-adventure.md#currency-roles) · 공개판의 행동별 결제 기준
 
-## 2026-12-11 · 골드 소비처 개선 공개 반영
+### 2026-12-11 · 골드 소비처 개선 공개 반영
 
 [재화 정책](currency-adventure.md) · [확장·장식 가격](room-furniture.md) · [배포 및 검증](log.md).
 
-## 2026-12-11 · 성장 단계별 골드 소비처 개선 (테스트판)
+### 2026-12-11 · 성장 단계별 골드 소비처 개선 (테스트판)
 
 [재화 정책](currency-adventure.md) · [확장 및 장식 비용](room-furniture.md) · [검증 기록](log.md).
 
-## 2026-12-11 · 탐험 보상 칩 공개 반영
+### 2026-12-11 · 탐험 보상 칩 공개 반영
 
 - [디자인 가이드](design/components.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6), Pages success, 652/652. 공개 PC 탐험·기록 진입 확인, 실제 칩 출력·모바일 미검증.
 
-## 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
+### 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
 
 - [공통 보상 칩](design/components.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 652/652. 테스트 인증 제한으로 실화면 미검증, 공개판 유지.
 
-## 2026-12-11 · 하단 탭 2·3 정보 구조 공개 반영
+### 2026-12-11 · 하단 탭 2·3 정보 구조 공개 반영
 
 - [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [c8d54e3](https://github.com/crazyjamy/dustgame/commit/c8d54e35c94c351ddee2ce9f0baa53b72f5b0463), Pages success, 650/650. 공개 PC 도감·별자리·수집·보관함 확인; 모바일 실기기 미검증.
 
-## 2026-12-11 · 하단 탭 2·3 정보 구조 정리 (확정)
+### 2026-12-11 · 하단 탭 2·3 정보 구조 정리 (확정)
 
 - [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md). 별 도감/별자리/엽서/수집, 쉬고 있는 별/보유 설치물. 테스트 브랜치 [5b3eb7f](https://github.com/crazyjamy/dustgame/commit/5b3eb7f71dc8c5335722b00913247ef9d5d296aa) 반영, 공개판 유지.
 
-## 2026-12-11 · 모바일 이야기 카드 및 별빛 창가 공개 반영
+### 2026-12-11 · 모바일 이야기 카드 및 별빛 창가 공개 반영
 
 - [공통 컴포넌트](design/components.md#mobile-story-window-20261211) · [변경 기록](log.md). [edc8afb](https://github.com/crazyjamy/dustgame/commit/edc8afbbe361da35f245485dd0309fd23a2ca080) Pages success, 650/650. 공개 PC 카드 전체 너비·라운드 및 별빛 창가 달력 이동 확인; iPhone 실기기 미검증.
 
-## 2026-12-11 · 모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)
+### 2026-12-11 · 모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)
 
 - [공통 컴포넌트](design/components.md#mobile-story-window-20261211) · [변경 기록](log.md). [ef79973](https://github.com/crazyjamy/dustgame/commit/ef79973c21bc0f63f2284474e9d94a479e4e112e) Vercel success, 650/650. 공개판 유지; 실제 모바일 검증 잔여.
 
-## 2026-12-11 · 별 상세 이야기 공통 호버 공개 반영
+### 2026-12-11 · 별 상세 이야기 공통 호버 공개 반영
 
 - [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [08b6d55](https://github.com/crazyjamy/dustgame/commit/08b6d55f216871104de49969db058c46f3e31395) Pages success, npm test 648/648. 공개 실제 진입·회차·그룹 행의 동일 Hover 색 확인.
 
-## 2026-12-11 · 별 상세 이야기 공통 호버 (테스트판)
+### 2026-12-11 · 별 상세 이야기 공통 호버 (테스트판)
 
 - [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md). [2c351f2](https://github.com/crazyjamy/dustgame/commit/2c351f22e8bac796c063dae86a28c5b5b65fa154) Vercel success, npm test 648/648. 실제 포인터 검증 잔여, 공개판 유지.
 
-
-## 2026-12-11 · 이야기 공통 디자인 및 마지막 관측 공개 반영
+### 2026-12-11 · 이야기 공통 디자인 및 마지막 관측 공개 반영
 
 - [공통 컴포넌트](design/components.md) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [22f2946](https://github.com/crazyjamy/dustgame/commit/22f29467b6d1a19230977ec50d52f5c69340bb7b) Pages success, 647/647. 공개 실제 솔라 기록·기존 저장 및 카드 경계 검증.
 
-## 2026-12-11 · 마지막 관측 공통 디자인 적용 (테스트판)
+### 2026-12-11 · 마지막 관측 공통 디자인 적용 (테스트판)
 
 - [화면 기준](design/screens.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. PC·390px 실제 화면 검증, 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success 및 44px 확인. 공개판 유지.
 
-## 2026-12-11 · 가구 보상 개선 공개 반영
+### 2026-12-11 · 가구 보상 개선 공개 반영
 
 - [가구 정책](room-furniture.md) · [재화 정책](currency-adventure.md) · [변경 기록](log.md). 공개 [c2a6089](https://github.com/crazyjamy/dustgame/commit/c2a60899d8141b077b32fa1262c18d899346e8a9) Pages success, 641/641. 공개 화면 24종 및 강화비 안내·기존 저장 유지 확인. 실제 보상 수령 및 실기기 검증 잔여.
 
-## 2026-12-11 · 가구 함께 쓴 이야기 스크롤 공개 반영
+### 2026-12-11 · 가구 함께 쓴 이야기 스크롤 공개 반영
 
 - [화면 기준](design/screens.md#shared-story-scroll-20261211) · [6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c) Pages success, 173/173. 공통 기록 스크롤 실화면 검증, 가구 전용·실기기 QA 잔여.
 
-## 2026-12-11 · 가구 함께 쓴 이야기 스크롤 보완 (테스트판)
+### 2026-12-11 · 가구 함께 쓴 이야기 스크롤 보완 (테스트판)
 
 - [화면 기준](design/screens.md#shared-story-scroll-20261211) · [변경 기록](log.md). [88ce24a](https://github.com/crazyjamy/dustgame/commit/88ce24a4af00d2a34ad88b960e1ad39743888c61) Vercel success, npm test 173/173. 수정 실화면 검증 잔여, 공개판 유지.
 
-## 2026-12-11 · 후속 개선 공개판 반영 완료
+### 2026-12-11 · 후속 개선 공개판 반영 완료
 
 - [공개 게임](https://crazyjamy.github.io/dustgame/) · [저장 QA](save-release.md) · [잔여 검토](open-questions.md) · [변경 이력](log.md). 사용자 공개 승인에 따라 테스트 ec15819의 변경 경로 28개와 공개 VERSION 갱신을 기존 공개 main 6a4a242에 적용. 공개 전용 파일·GA·네이티브 유지. [b9d655c](https://github.com/crazyjamy/dustgame/commit/b9d655cdf581f77c1ebbcbeed35b97defae3a070), Pages run 48723487594 success, npm test 171/171, 캐시 키 `copy-polish-1`. 실제 공개 한영 즉시 전환 및 기존 기록 유지 확인.
 
-## 2026-12-11 공개 후 후속 개선 (테스트판)
+### 2026-12-11 공개 후 후속 개선 (테스트판)
 
 - [잔여 검토](open-questions.md) · [저장 QA](save-release.md) · [변경 이력](log.md). 테스트 [ec15819](https://github.com/crazyjamy/dustgame/commit/ec158197f65cd6a24f8819e050030fcd99df830e) Vercel success, npm test 171/171. 설정·성장 안내 한영 혼용 보완 및 기존 다중 탭 충돌 회귀 추가. 실제 테스트판 인증 보호로 화면 검증 잔여, 공개 main 6a4a242 미변경.
 
-## 2026-12-11 공개판 반영 완료
+### 2026-12-11 공개판 반영 완료
 
 - [공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 배포·검증](save-release.md#farewell-public-release) · [변경 이력](log.md). 최종 main [6a4a242](https://github.com/crazyjamy/dustgame/commit/6a4a2425d6dea82514e47303abd2ca61df9f99f6), Pages success, npm test 167/167; 공개 브라우저 기존 기록과 원본 백업 메뉴·도감 및 안내 검증. 최초 캐시 오류 수정 후 정상. 테스트 9e0c5c1 Vercel success. 실기기·다중 탭 및 일부 언어 혼용 잔여.
 
-## 2026-12-11 저장 안정성 및 안내 문구 보완 (테스트판)
+### 2026-12-11 저장 안정성 및 안내 문구 보완 (테스트판)
 
 - [저장 보호·복구 절차](save-release.md#farewell-v2-recovery) · [추가 검토](open-questions.md) · [변경 이력](log.md). 테스트 [277ccf6](https://github.com/crazyjamy/dustgame/commit/277ccf6611300d9e8890abc3d7c50eee46c20f08) Vercel success, npm test 166/166. 구형 원본 별도 백업·실패 보호, 호환 복구 브랜치, 한영 안내 개선. 실제 테스트 사이트 인증 보호로 화면 검증 잔여, 공개판 미변경.
 
-## 2026-12-11 공개 전 최종 점검
+### 2026-12-11 공개 전 최종 점검
 
 - [저장 이행·롤백 검증](save-release.md#final-release-gate-20261211) · [잔여 검토](open-questions.md) · [변경 기록](log.md). 테스트 52700ec, 공개 1b7edad, npm test 163/163; 실제 구형→신형 이행 통과, 신형→구형 복원 실패 재현. 호환 복구 빌드 및 백업/장애 안내 준비 전 공개 보류 권고. 게임 코드/배포 미변경.
 
-## 2026-12-11 공통 컴포넌트 QA 4단계 (테스트판)
+### 2026-12-11 공통 컴포넌트 QA 4단계 (테스트판)
 - [컴포넌트 QA 및 보완](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 52700ec](https://github.com/crazyjamy/dustgame/commit/52700ec550cb450400ada3dbb6067eb26b1db8d0) · Vercel success · npm test 163/163. 360/390/430px·PC, 한영 및 DEV 배웅/재초대 확인. 공개 main 미변경; 실기기·미검증 분기·공개 전 저장 호환 검토 잔여.
 
-## 2026-12-11 카드 내부 콘텐츠 구조 3단계 (테스트판)
+### 2026-12-11 카드 내부 콘텐츠 구조 3단계 (테스트판)
 - [공통 카드 콘텐츠 역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 80bd5e4](https://github.com/crazyjamy/dustgame/commit/80bd5e44228548bc76715dcd55ef0f40dd355b7d) · Vercel success · npm test 160/160. 390px 및 PC 대표 화면 확인, 공개 main 미변경.
 
-## 2026-12-11 공통 카드 역할 전환 2단계 (테스트판)
+### 2026-12-11 공통 카드 역할 전환 2단계 (테스트판)
 - [공통 카드 5역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 117c9e8](https://github.com/crazyjamy/dustgame/commit/117c9e8fa1d3873a90464a58742fdd7404e923ba) · Vercel success · npm test 159/159. PC/390px 대표 화면 검증, 공개 main 미변경. 기존 ChatGPT Site가 아닌 Vercel 테스트 주소 기준.
 
-## 2026-12-11 공통 카드 역할 구조 정리 (테스트판)
+### 2026-12-11 공통 카드 역할 구조 정리 (테스트판)
 - [공통 카드 5역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 c6b7e03](https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291) · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경. 실제 PC 및 390px 대표 화면 확인; 전수 하위/실기기 미검증.
 
-## 2026-12-11 성장 완료와 배웅 선택 분리 (확정 · 테스트 적용)
+### 2026-12-11 성장 완료와 배웅 선택 분리 (확정 · 테스트 적용)
 - [핵심 정책](dust-growth.md#player-choice-farewell) · [화면·엽서](design/screens.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure.md#farewell-economy) · [저장 QA](save-release.md#farewell-migration-qa) · [추가 결정](open-questions.md#farewell-open-review). 도감에서 동일 개체 다시 초대 확정·테스트 적용. [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
 
-## 2026-12-11 배웅 뒤 이어받은 별의 구분 (테스트판)
+### 2026-12-11 배웅 뒤 이어받은 별의 구분 (테스트판)
 - [성장·배웅](dust-growth.md) · [변경 기록](log.md). 기존 정책 유지, 자동 155/155, 실제 화면 미검증. 공개 미변경.
 
-## 2026-12-11 최종 QA 수정분 공개 배포
+### 2026-12-11 최종 QA 수정분 공개 배포
 - [저장·배포](save-release.md) · [변경 기록](log.md). 공개 1b7edad, Pages 성공 및 기존 저장/선물/기록 화면 확인. 테스트 보호 유지.
 
-## 2026-12-11 최종 통합 QA
+### 2026-12-11 최종 통합 QA
 - [저장·배포 검증](save-release.md) · [변경 기록](log.md). 테스트 27633f0, 자동 154/154, 모바일 브라우저 390×844 기록 4상태·선물·장식 재접속 확인. 실기기 FPS 미검증; 공개 미변경.
 
-## 2026-12-11 감정 모션 수명주기 QA
+### 2026-12-11 감정 모션 수명주기 QA
 - [모션 가이드](design/motion.md) · [검증 기록](log.md). 테스트 27633f0, 154개 통과. 실제 모바일 시각·FPS 미검증, 공개 미변경.
 
-## 2026-12-11 선물 및 재료 경제 전수 QA
+### 2026-12-11 선물 및 재료 경제 전수 QA
 - [재료 정책·결과](currency-adventure.md) · [검증 기록](log.md). 테스트 8982563, 152개 통과. 공개 미변경.
 
-## 2026-12-11 가구 꾸미기 전수 QA
+### 2026-12-11 가구 꾸미기 전수 QA
 - [23종 장식 검증·개선](room-furniture.md#2026-12-11--가구-꾸미기-23종-전수-qa-테스트판) · [원화 가이드](design/art-icons.md), [검증 기록](log.md). 테스트 c6c53ee, 149개 통과. 공개 미변경.
 
-## 2026-12-11 공개판 공통 스타일 2차 회귀 QA
+### 2026-12-11 공개판 공통 스타일 2차 회귀 QA
 - [검증 결과](log.md#2026-12-11-공개판-공통-스타일-2차-회귀-qa) · 실제 PC 화면 별/가구/기록/별자리 정상, 관련 자동 검사 19/19. 모바일 실기기 및 나머지 3가지 기록 상태 실화면 미검증.
 
-## 2026-12-11 공개판 공통 스타일 복구 완료
+### 2026-12-11 공개판 공통 스타일 복구 완료
 
 - 테스트 수정 커밋 `9d672b2`의 스타일 전달 변경만 공개판 `779a61b`에 반영. GitHub Pages workflow #107 성공.
 - 원본 공통 CSS의 규칙 및 순서를 유지한 4개 파일로 분할. 회귀 테스트 147/147 통과.
@@ -391,16 +528,16 @@
 - 기존 보상·성장·재료·저장 로직은 수정하지 않았으며 QA 중 보상 수령/업그레이드를 하지 않음. 비공개 테스트 설정도 변경하지 않음.
 - CSS 전달 실패의 근본 원인은 확정하지 않음. 실기기 모바일 및 전체 화면 전수 QA는 별도 검증 대상.
 
-## 2026-12-11 공개 안정화 QA
+### 2026-12-11 공개 안정화 QA
 - [공통 스타일 전달 오류](log.md) · 테스트 9d672b2, 147개 테스트 통과. 공개 779a61b 적용 완료.
 
-## 2026-12-11 공개 게임 업데이트
+### 2026-12-11 공개 게임 업데이트
 - 공개 611d007 · [변경 기록](log.md) · [저장·배포](save-release.md). 생활 감정·선물·장식 및 탐험 기록 정책 공개 반영.
 
-## 2026-12-11 모바일 입력 충돌 QA
+### 2026-12-11 모바일 입력 충돌 QA
 - [모션 가이드](design/motion.md), [릴리스 검증](save-release.md), [변경 기록](log.md). 테스트 d5cca0b, 146개 통과. 실제 모바일 인증 접근 미검증.
 
-## 2026-12-11 종합 플레이 QA
+### 2026-12-11 종합 플레이 QA
 - [성장·선물·탐험·이야기 연계](dust-growth.md), [개체별 감정 순환](design/motion.md), [저장·회귀 검증](save-release.md), [변경 기록](log.md). 테스트 브랜치 1d82e8c; 공개판 미변경.
 
 **2026-12-11 이야기와 감정 연결** · [성장/후일담/배웅 표현](dust-growth.md#story-emotions-2026) · [QA 기록](log.md#dec11-story-emotions). 테스트 전용.
@@ -440,7 +577,6 @@
 검토 중 · [잉여 탐험 재료 활용: 선물과 설치물 꾸미기](currency-adventure.md#surplus-material-draft).
 
 2026-12-10 테스트판 · [직접 탐사 기록 비노출](currency-adventure.md#hide-survey-records) · [화면 기준](design/screens.md#hide-survey-records).
-
 
 2026-12-10 공개판 · [읽음 갱신과 통합 탐험 일지](design/screens.md#lumi-records-refresh) · [귀환 기록 저장 정책](currency-adventure.md#expedition-return-history).
 
@@ -530,17 +666,9 @@
 
 이전 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
 
-## 2026-12-04 · 공개판 탐험 재료와 이야기
+### 2026-12-04 · 공개판 탐험 재료와 이야기
 
 이전 공개 빌드 **1.13.81-0cd592f8**. [탐험 조건과 보상](currency-adventure.md#expedition-release) · [발견 6편과 가구 이야기 15편](room-furniture.md#expedition-stories) · [재료와 가구 원화](design/art-icons.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)
-
-[고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
-
-- 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-12-17
-- 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
-
-게임 변경 작업은 [Vercel 기반 개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다. · [2026-12-08 확정 기록](log.md#vercel-test-workflow)
 
 이전 공개 빌드 **1.13.81-17bf3a55** · [별 조합·가구 UI 변경 기록](log.md) · [가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture.md#furniture-customization)
 
@@ -552,101 +680,38 @@
 
 [루미의 탐험·발견 정책](currency-adventure.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design/screens.md#nari-lumi-tabs)
 
-## 주제별 문서
-
-- [게임 개요](overview.md)
-
-  게임의 기본 흐름, 자료별 상태
-
-- [별 수집과 성장](dust-growth.md)
-
-  첫 인사, 자리 교체, 합치기, 다섯 이야기·후일담, 함께 쓴 이야기, 개체별 기록
-
-- [캐릭터 이야기 개정본](../raw/2026-11-24-story-review/star-stories-revised.html)
-
-  별 50종의 첫인사, 성장 이야기, 후일담 원문 · 게임 반영
-
-- [별자리 월간 이야기](monthly-constellations.md)
-
-  별자리 88개의 이야기, 루미의 관측 노트, 완성 엽서, [공개 달력 사용법](monthly-constellations.md#sky-calendar-ui), [모은 이야기와 날짜별 기록](monthly-constellations.md#collected-dates)
-
-- [별빛 임무지기 나리의 미션 정책](nari-missions.md)
-
-  오늘의 추천 순서, 별의 부탁과 자정 갱신, 설치물 20종의 조건, 은하계 이야기 보상
-
-- [방과 가구](room-furniture.md) · [강화 후 꾸미기](room-furniture.md#furniture-customization)
-
-  방 100레벨, 수용 한도, 설치물 20종의 퀘스트 획득·10단계 강화, 이전 구성
-
-- [재화와 모험](currency-adventure.md)
-
-  골드, 반짝이, 하루 반짝이, 시간제 모험과 직접 탐험
-
-- [앱 위젯](widget-ideas.md) · [위젯 정책](widget-ideas.md#widget-policy) · [위젯 디자인](design/screens.md#tonight-widget)
-
-  iOS ‘오늘 밤 별자리’ 위젯(2026-12-02 공개)의 정책과 기록, 다른 위젯 후보
-
-- [배포 이력](release-history.md)
-
-  v1.13.28~81 변경과 초기 90건 배포 이력
-
-- [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#theme-clues) · [상점 혜택 색상](design/color.md#shop-benefits)
-
-  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) · [선택 카드와 별 상세의 이름 표시](design/screens.md#선택-카드와-별-상세의-이름-표시)
-
-- [저장과 배포](save-release.md)
-
-  브라우저 저장, 기록 이동, 버전과 배포 확인 범위 · [공개 게임과 테스트판의 DEV 진입 방법, 저장 범위](save-release.md#dev-scenes) · [게임 저장소의 웹·iOS·Android 구조](save-release.md#platform-structure)
-
-- [확인이 필요한 사항](open-questions.md)
-
-  기획과 코드 차이, 확인한 변경과 미확인 항목
-
-## 디자인 시스템
-
-[탭 콘텐츠 여백](design/tokens.md#tab-content-spacing)
-
-[디자인 가이드](design/index.md)에서 색상·타이포그래피·여백·모션 토큰, 화면별 사용처와 코드 링크를 확인하세요. [컴포넌트 예시](../docs/design-examples/index.html)에서는 버튼·탭·도안·진행률·팝업·토스트의 상태를 직접 비교할 수 있습니다.
-
-## 2026-11-26 · 88개 별자리 월간 이야기
+### 2026-11-26 · 88개 별자리 월간 이야기
 
 [월간 원고 88개 전체](monthly-constellations.md)에서 별자리를 고르면 5편의 이야기, 루미의 관측 노트, 완성 엽서를 함께 읽을 수 있습니다.
 
-## 2026-11-25 · 랜덤 탐험 엽서와 가구 도안
+### 2026-11-25 · 랜덤 탐험 엽서와 가구 도안
 
 [랜덤 탐험과 엽서 획득 조건](currency-adventure.md) · [도안과 제작 재료](room-furniture.md) · [배포 기록](save-release.md)
 
 근거 · [빌드 기록](../raw/build-d7b619b5/VERSION.json) · [탐험 구현](../raw/build-d7b619b5/star-trips.mjs)
 
-## 2026-11-25 · 나리의 수집 단서
+### 2026-11-25 · 나리의 수집 단서
 
 나리의 ‘다음 수집 단서’에서 위성 온실 바로가기를 제거했습니다. 정수의 필요 수량과 보유 수량은 이 카드에서 확인하고, ‘단서 살펴보기’로 별의 단서를 읽을 수 있습니다.
 
 근거 · [빌드 1.13.81-3dfe0d36](../raw/build-3dfe0d36/VERSION.json)
 
-## 2026-11-25 · 랜덤 탐험과 제작 가구
+### 2026-11-25 · 랜덤 탐험과 제작 가구
 
 빌드 **1.13.81-1974fe9c**의 [랜덤 탐험 조건과 보상](currency-adventure.md), [가구 제작·강화](room-furniture.md), [재료와 가구 아이콘](design/index.md)을 확인하세요.
 
 근거 · [빌드 기록](../raw/build-1974fe9c/VERSION.json) · [아이콘 가이드](../raw/build-1974fe9c/ICON-GUIDE.md)
 
-## 한눈에 보기
+## 이전 기준 기록
 
-- 게임 이름은 **별이 머무는 곳**입니다. 위키는 초기 이름인 「작고 소중한 먼지 키우기」로 시작했습니다.
+아래는 작성 당시의 확인 내용을 그대로 보존한 기록입니다. 현행 기준은 [저장과 배포](save-release.md#current-preview)를 우선합니다.
+
+### 한눈에 보기 · 작성 당시 기준
+
 - 비공개 테스트 사이트의 최신 확인 버전은 **v1.13.81**입니다.
 - 공개 게임 저장소와 GitHub Pages에서 확인한 최신 웹 빌드는 **1.13.81-5bcf25d8**입니다(2026-12-01). [링크 공유 미리보기 공개](save-release.md#share-preview)
-- 처음이라면 [게임 개요](overview.md) → [별 수집과 성장](dust-growth.md) → [확인이 필요한 사항](open-questions.md) 순서로 읽으세요.
 
-세 요정의 역할과 말투 예시는 [루미·나리·모아의 정체성](overview.md#루미나리모아의-정체성)에서 확인합니다.
-
-## 관리 문서
-
-- [자료 목록과 출처](sources.md)
-- [변경 기록](log.md)
-- [위키 관리 규칙](../AGENTS.md)
-- [저장소 안내](../README.md)
-
-## 2026-11-24 확인 범위
+### 2026-11-24 확인 범위
 
 | 채널 | 확인한 버전 | 근거 |
 | --- | --- | --- |
