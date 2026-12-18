@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="mature-note"></a>
+
+## 2026-12-18 · Lv.6 첫 안내 검증
+
+[707fcbd](https://github.com/crazyjamy/dustgame/commit/707fcbda04f16d5bc4b278691ae18d7a68656b7f) · Vercel success. [공개 50의 영어 320×568 문제](#bond50)를 기준으로 로컬 Chrome에서 Gravitational Wave Lv.6 독립 저장을 넣어 일반 시작 버튼부터 확인했다. 모바일 320·375·390·430px와 PC 1440px 한영 10개 환경에서 안내를 닫기 전에 말풍선 전체가 은하계 안에 표시되고 별빛 창가와 새 별 만나기 버튼 중심을 누를 수 있었다. 확인 후 새로고침해도 안내가 다시 나오지 않았다.
+
+첫 검사에서 통합 스타일과 분할 파일 불일치 및 재접속 시 시작 버튼을 거치지 않은 검사 오류를 수정했다. 최종 npm test 1,097개, npm run test:design 24개, npm run test:design:browser 10개 통과. 실패·생략 0개. npm run build:web 성공. 인증이 필요한 Vercel 실화면과 실기기는 미확인이다.
+
 <a id="bond50"></a>
 
 ## 2026-12-18 · 공개 50 확인

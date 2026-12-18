@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="mature-note"></a>
+
+## 2026-12-18 · Lv.6 첫 안내 가림 개선 테스트
+
+[공개 50에서 확인한 문제](sources.md#bond50)에 대응해 [첫 안내의 위치와 문구](design/screens.md#mature-note)를 변경했다. [한영 열 가지 화면 검증](sources.md#mature-note). 이번 수정은 테스트판에만 배포했다.
+
 <a id="bond50"></a>
 
 ## 2026-12-18 · 11단계 공개 50 배포

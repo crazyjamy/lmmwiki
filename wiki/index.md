@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="mature-note"></a>
+
+2026-12-18 · [Lv.6 첫 안내와 말풍선 가림 개선](design/screens.md#mature-note) · [테스트판 검증](sources.md#mature-note)
+
 <a id="bond50"></a>
 
 2026-12-18 · [공개 50 · 별 50종의 나흘간 교감과 친구 대화](release-history.md#bond50) · [공개 화면 확인](sources.md#bond50)
