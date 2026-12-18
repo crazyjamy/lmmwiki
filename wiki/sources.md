@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="qa001"></a>
+
+## 2026-12-18 · QA-001 모아 영입 가격
+
+[통합 공개](log.md#public-integrated-20261212) · [공개 54 구매 처리](https://github.com/crazyjamy/dustgame/blob/810dd63/web/economy.mjs#L129) · [테스트판 구매 처리](https://github.com/crazyjamy/dustgame/blob/1cb07af/web/economy.mjs#L129) · [검사 코드](https://github.com/crazyjamy/dustgame/blob/810dd63/tests/moa-price.test.mjs)
+
+두 버전에서 `node --test tests/moa-price.test.mjs`를 실행했다. [공개판 결과](../raw/2026-12-18-qa-001/main.txt)와 [테스트판 결과](../raw/2026-12-18-qa-001/vercel-preview.txt)는 각각 4건 통과, 실패·건너뜀 0건이다. 게임 실화면 검사는 포함하지 않았다.
+
 <a id="qa-history-20261218"></a>
 
 ## 2026-12-18 · QA 월별 해결 이력

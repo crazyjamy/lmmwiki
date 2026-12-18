@@ -1,0 +1,12 @@
+✔ Moa costs 80 once and keeps the wallet and collection action after reload (2.5665ms)
+✔ existing owners retain Moa without an extra debit or credit (0.201875ms)
+✔ Nari and the English invite button agree on the new price (1.432958ms)
+✔ the shop shows the invitation until purchase and hides the whole card for returning owners (1.960084ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 195.855917

@@ -34,7 +34,7 @@
 
 | 번호 | 우선순위 · 분류 | 상태 | 확인 내용과 다음 조치 |
 | --- | --- | --- | --- |
-| QA-001 | P0 · BAL | 문서 차이 확인 | 모아 영입은 [공개](https://github.com/crazyjamy/dustgame/blob/810dd63/web/economy.mjs#L32)와 [테스트](https://github.com/crazyjamy/dustgame/blob/1cb07af/web/economy.mjs#L32) 모두 반짝이 80개다. [개요](overview.md)·[재화](currency-adventure.md#growth54)·[나리](nari-missions.md)의 공개 120개 표기를 점검한다. 당시 가격을 쓴 비교 기록은 보존한다. |
+| QA-001 | P0 · BAL | 수정 완료·검증 대기 | 모아 영입은 [공개](https://github.com/crazyjamy/dustgame/blob/810dd63/web/economy.mjs#L32)와 [테스트](https://github.com/crazyjamy/dustgame/blob/1cb07af/web/economy.mjs#L32) 모두 반짝이 80개다. [개요](overview.md)·[재화](currency-adventure.md#growth54)·[나리](nari-missions.md)의 공개 120개 표기를 점검한다. 당시 가격을 쓴 비교 기록은 보존한다. |
 | QA-002 | P0 · BAL | 점검 예정 | 확장·강화·조합·선물·공방 가격과 교감·탐험·별자리·임무 보상을 대조한다. 승인 수치, 한영 화면 표시, 실제 증감, 재접속 잔액을 기록한다. |
 | QA-003 | P1 · RELEASE | 공개 범위 확인 | [작은 쉼터의 기억](shelter-tutorial.md)은 [공개판 성장 탭](https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L3607-L3640)과 [테스트판 오늘 탭](https://github.com/crazyjamy/dustgame/blob/1cb07af/web/dust.mjs#L3480)에 각각 있다. 공개 승인 여부와 신규·진행 중·완료 저장에서의 안내, 다시 읽기, 중복 지급 여부를 확인한다. |
 | QA-004 | P1 · LEGACY | 문구 확인 | [월간 순차 해금 폐지](monthly-constellations.md#observation-based-stories) 이후에도 [DEV 원고 미리보기](https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L5146-L5149)에 ‘월간 원고 읽기’가 남았다. 한영 명칭을 검토한다. 실제 해금 오류는 확인되지 않았다. |
