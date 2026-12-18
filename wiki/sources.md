@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="growth9"></a>
+
+## 2026-12-18 · 9단계 장기 성장 분석 근거
+
+- [공개 46 코드](https://github.com/crazyjamy/dustgame/tree/31789a7c623a44fee90b96863ab39286d0dbc5a3/web)에서 dust-engine.mjs의 관측·합치기·보관과 해금, economy.mjs의 생산·확장, rooms.mjs의 정원·보관 용량, galaxy-stories.mjs의 이야기 진행도, personal-sky.mjs의 해금 조건을 실행했다.
+- [실행 스크립트](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.mjs) · [시드별 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.csv) · [이전 5-4 조건](#growth54) · [비교표](dust-growth.md#growth9). 게임 저장소를 공개 46 커밋으로 맞추고 위키 루트에서 Node 24로 `node scripts/growth-9.mjs ../dustgame`을 실행한다. CSV는 표준 출력으로 나온다.
+- 이전 점검과 같은 2026-12-12 09시 한국 시각부터 시드 1~10으로 시작했다. 8시간 간격 540회 방문, 매번 골드·일일 반짝이 수령, 합치기 최대 1회, 모아 80 반짝이 우선 영입, lamp·cushion·hourglass 순 강화, 골드로 방문당 최대 1단계 확장 후 목표 인원까지 충원한다. 고정 상한 실험의 추가 관측은 여유가 생긴 날의 세 번째 방문에서 일반 합치기 대신 진행한다. 초과 관측을 하는 만석은 충원 후 자동 보관한다.
+- 기록별로 매 방문 배치 수와 관측·합치기 수지, 보관 수와 한도, 음수 잔액을 검사했다. 확장 및 10회 방문마다 저장을 다시 불러왔다. 80개 기록 × 3시점 = 240행. 별도 보관 짝 검사를 추가해 재실행한 뒤 원래 26개 열이 모두 일치했다. CSV의 lastStarDay가 0이면 미해금, 도달일 공란은 해당 시점까지 미도달이다.
+- 5-4와 고정 상한 30·90일 및 만석 30일의 개별 해금 수가 시드별로 일치했다. 과거 만석 90일 값 174.5편은 Lv.100에서 멈춘 기록을 사용했다. 이번에는 100 이후에도 합치기와 충원을 계속해 90일 234.5편이었다. 수치 차이를 패치 효과로 해석하지 않는다.
+- 관측은 무료 무작위 방식이다. 조합 지정, 실제 이야기 읽기와 보상 수령, 마지막 관측·배웅, 보관 별 재활용, 교감·탐험·선물, 나리 추천을 따라가는 행동은 기본 진행에서 제외했다. 사용자 로그나 실제 이탈률을 나타내지 않는다.
+
 2026-12-17 · 서울 지정 관측의 출발·보상·읽기 복귀 기준. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log.md#seoul-expedition-public43)
 
 
