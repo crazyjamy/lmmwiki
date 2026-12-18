@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="economy108"></a>
+
+2026-12-18 · [10-8 테스트판 원정·재화 검증](currency-adventure.md#economy108) · [모바일과 저장 검증](sources.md#economy108) · [공개 전 판단](ux-roadmap.md#economy108)
+
 2026-12-18 · [10-7 경제 개선 최종 제안 · 검토 중](currency-adventure.md#economy107) · [실행 자료](sources.md#economy107) · [적용 전 확인 순서](ux-roadmap.md#economy107)
 
 2026-12-18 · [10-6 지정 원정·반복 탐험 보상 비교](currency-adventure.md#economy106) · [88종 완성 후 반복](monthly-constellations.md#economy106) · [실행 자료](sources.md#economy106)
