@@ -6,6 +6,10 @@
 
 # 전체 목차
 
+<a id="bond11"></a>
+
+2026-12-18 · [11단계 · 별 50종 일상과 친구 대화 테스트](dust-growth.md#bond11) · [검증 기록](sources.md#bond11)
+
 <a id="economy1010"></a>
 
 2026-12-18 · [공개 49 · 마지막 선물 재료 선택](release-history.md#economy1010) · [한영 화면 검증](sources.md#economy1010)
