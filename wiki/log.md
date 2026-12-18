@@ -21,7 +21,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-18 · QA-001 모아 영입가 안내 정정
 
-[재화와 모험](currency-adventure.md#moa-price)·[게임 개요](overview.md)·[나리](nari-missions.md)에서 공개판과 테스트판의 영입가를 반짝이 80개로 안내한다. 통합 공개 전 가격과 비교 자료를 보존했다. [검증 근거](sources.md#qa001)
+[재화와 모험](currency-adventure.md#moa-price)·[게임 개요](overview.md)·[나리](nari-missions.md)에서 공개판과 테스트판의 영입가를 반짝이 80개로 안내한다. 통합 공개 전 가격과 비교 자료를 보존했다. [검증 근거](sources.md#qa001) · [QA-001 해결 기록](qa-2026-12.md#closed-qa-001-2026-12-18)
 
 <a id="qa-history-20261218"></a>
 
