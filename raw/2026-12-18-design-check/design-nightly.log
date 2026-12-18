@@ -1,0 +1,90 @@
+별이 머무는 곳 디자인 검사 Fri Dec 18 17:27:57 KST 2026
+위키 b158018fc3beba457e0c778262e861e74ede608c
+=== main 7fb31727efa4032d7ded72fa2da247f40c2b61a9 ===
+
+added 110 packages in 467ms
+ℹ tests 1075
+ℹ suites 0
+ℹ pass 1075
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1994.829375
+고정값 후보 2213 신규 오류 0 검토 항목 21
+검토 card-surfaces.css:24 화면 전용 선택자 검토
+검토 card-surfaces.css:29 화면 전용 선택자 검토
+검토 card-surfaces.css:32 화면 전용 선택자 검토
+검토 card-surfaces.css:37 화면 전용 선택자 검토
+검토 card-surfaces.css:41 화면 전용 선택자 검토
+검토 card-surfaces.css:64 화면 전용 선택자 검토
+검토 card-surfaces.css:68 화면 전용 선택자 검토
+검토 card-surfaces.css:72 화면 전용 선택자 검토
+검토 card-surfaces.css:77 화면 전용 선택자 검토
+검토 card-surfaces.css:82 화면 전용 선택자 검토
+검토 card-surfaces.css:87 화면 전용 선택자 검토
+검토 card-surfaces.css:91 화면 전용 선택자 검토
+검토 card-surfaces.css:96 화면 전용 선택자 검토
+검토 card-surfaces.css:99 화면 전용 선택자 검토
+검토 card-surfaces.css:103 화면 전용 선택자 검토
+검토 card-surfaces.css:107 화면 전용 선택자 검토
+검토 card-surfaces.css:182 화면 전용 선택자 검토
+검토 card-surfaces.css:186 화면 전용 선택자 검토
+검토 card-surfaces.css:192 화면 전용 선택자 검토
+검토 card-surfaces.css:194 화면 전용 선택자 검토
+검토 card-surfaces.css:201 화면 전용 선택자 검토
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+=== codex/vercel-preview 9f613df7be59a355def901cdee9222b46d022b7b ===
+
+added 110 packages in 456ms
+ℹ tests 1096
+ℹ suites 0
+ℹ pass 1096
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1796.858792
+고정값 후보 2223 신규 오류 0 검토 항목 21
+검토 card-surfaces.css:24 화면 전용 선택자 검토
+검토 card-surfaces.css:29 화면 전용 선택자 검토
+검토 card-surfaces.css:32 화면 전용 선택자 검토
+검토 card-surfaces.css:37 화면 전용 선택자 검토
+검토 card-surfaces.css:41 화면 전용 선택자 검토
+검토 card-surfaces.css:64 화면 전용 선택자 검토
+검토 card-surfaces.css:68 화면 전용 선택자 검토
+검토 card-surfaces.css:72 화면 전용 선택자 검토
+검토 card-surfaces.css:77 화면 전용 선택자 검토
+검토 card-surfaces.css:82 화면 전용 선택자 검토
+검토 card-surfaces.css:87 화면 전용 선택자 검토
+검토 card-surfaces.css:91 화면 전용 선택자 검토
+검토 card-surfaces.css:96 화면 전용 선택자 검토
+검토 card-surfaces.css:99 화면 전용 선택자 검토
+검토 card-surfaces.css:103 화면 전용 선택자 검토
+검토 card-surfaces.css:107 화면 전용 선택자 검토
+검토 card-surfaces.css:182 화면 전용 선택자 검토
+검토 card-surfaces.css:186 화면 전용 선택자 검토
+검토 card-surfaces.css:192 화면 전용 선택자 검토
+검토 card-surfaces.css:194 화면 전용 선택자 검토
+검토 card-surfaces.css:201 화면 전용 선택자 검토
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+신규 오류 없음
+종료 코드 0

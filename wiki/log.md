@@ -6,6 +6,11 @@
 
 # 변경 기록
 
+<a id="design-check-20261218"></a>
+
+## 2026-12-18 · 디자인 자동 검사 기준 위키 반영
+
+프로젝트 담당자의 개선 요청에 따라 테스트판 `COMPONENT-GUIDE.md`의 디자인 자동 검사 절을 [컴포넌트와 패턴](design/components.md#design-auto-check)에 반영했다. 공개판 7fb3172, 테스트판 9f613df의 검사 결과를 함께 기록했다. [글자 굵기·줄 높이 토큰 도입 여부](open-questions.md#design-type-weight-tokens)는 확인 필요 사항으로 남겼다. 게임 저장소와 배포는 변경하지 않았다. [근거](sources.md#design-check-20261218)
 <a id="bond11"></a>
 
 ## 2026-12-18 · 11단계 교감 표현 테스트판 배포
