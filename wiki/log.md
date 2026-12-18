@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="economy106"></a>
+
+## 2026-12-18 · 10-6 별자리 지정 원정과 반복 탐험 보상 점검
+
+프로젝트 담당자 요청으로 공개 47의 [4개 방식별 귀환·시간 효율](currency-adventure.md#economy106)과 [88종 완성 후 보상 상한](monthly-constellations.md#economy106)을 확인했다. [1,185행 재현 자료](sources.md#economy106)와 [10-7 검토 범위](ux-roadmap.md#economy106)를 기록했다. 게임 정책·코드·배포 변경은 없다.
+
 <a id="economy105"></a>
 
 ## 2026-12-18 · 10-5 설치물 비용과 선물 재료 경쟁

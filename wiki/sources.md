@@ -6,6 +6,20 @@
 
 # 자료 목록과 출처
 
+<a id="economy106"></a>
+
+## 2026-12-18 · 10-6 별자리 지정 원정과 반복 탐험 검증
+
+기준일·최종 수정일 2026-12-18 · [보상 분석](currency-adventure.md#economy106) · [88종 수집](monthly-constellations.md#economy106) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.mjs) · [1,185행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.csv)
+
+[공개 47 웹 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web)과 [출발 처리](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4729-L4748), [수령 처리](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4830-L4851)를 대조했다. Node.js 24.24.0에서 공개판을 옆 폴더 dustgame에 두고 위키 루트에서 `node scripts/sky-106.mjs ../dustgame > scripts/sky-106.csv`로 재실행한다.
+
+- star-trips, constellation, monthly-sky, sky-planning, economy의 게임 함수를 호출했다. 화면 모듈 안에 있는 먼 하늘 시간·해금 검사와 수령 분기는 소스 표식을 확인하고 스크립트에서 재현했다. 실제 브라우저 클릭, 실기기 조작, 사용자 통계는 포함하지 않았다.
+- once 24행은 방식 4개 × 장소 3개 × 배치 2개다. 랜덤의 새 엽서 추첨은 성공하도록 고정했다. roster 432행은 파견 가능한 108개 조합 × 4개 방식이며 엽서 추첨을 제외했다. 각 비교는 종료 전 거절, 정상 수령, 중복 수령 거절을 확인했다.
+- five와 budget 각 320행은 2027-01-01 솔라 Lv.1·타이탄 Lv.5 × 설치물 유무 × 20개 시드 × 4개 방식이다. 일반·서울·먼 하늘에 같은 회차의 장소 난수를 사용했다. 5회 또는 1,800초 이내 수령을 집계했다. 당일 가능 목록을 순서대로 진행하며 조작 시간은 제외했다. place는 소행성 고정, random은 일반 랜덤, seoul은 서울 지정, far는 먼 하늘 지정이다.
+- annual 88행은 2027년 한 저장에서 각 대상 완성 전후의 차액이고 after88은 이후 랜덤 10회의 증분이다. 대상별 출발 중과 완성 뒤 JSON 복원을 확인했다. loss는 해당 구간 시작 때 새 생산 주기를 가정한 미파견 생산량이며 net은 귀환 골드에서 이를 뺀 값이다. 반복 실험의 seconds는 마지막 수령까지의 시간이다. annual의 loss는 대상별 비교용이며 연간 실제 누적 손실이 아니다.
+- 별도 검사에서 네 방식의 지연 수령과 첫 귀환 보너스 초기화, 서울·먼 하늘·일반 랜덤의 자정 통과, 먼 하늘 Lv.9·10 조건을 확인했다. 1,185행을 재실행해 일치했다. 관련 자동 테스트 44개 통과, 이를 포함한 게임 저장소 npm test 전체 1,070개 통과, 실패·건너뜀 0개다.
+
 <a id="economy105"></a>
 
 ## 2026-12-18 · 10-5 비용과 재료 경쟁 검증 근거
