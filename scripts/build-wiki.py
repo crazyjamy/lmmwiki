@@ -63,6 +63,8 @@ def build_nav():
     for source in SOURCES:
         meta, _ = split_front_matter(source.read_text(encoding='utf-8'))
         key = source.relative_to(ROOT).as_posix()
+        if meta.get('목차') == '월별':
+            continue
         if {'분류', '메뉴'} <= meta.keys():
             entries.append((key, meta['분류'], float(meta.get('순서', 99)), meta['메뉴']))
         elif key not in {e[0] for e in EXTRA_NAV}:
@@ -254,6 +256,9 @@ DESIGN_ANCHORS = {}
 
 def render(source):
     _, markdown = split_front_matter((ROOT / source).read_text(encoding='utf-8'))
+    if source.parent == Path('wiki') and source.stem.split('-')[0] == 'qa':
+        from qa_history import render_qa
+        markdown = render_qa(ROOT / 'wiki', source.name, markdown)
     document = json.loads(subprocess.check_output(
         ['pandoc', '-f', 'gfm', '-t', 'json'], input=markdown, text=True
     ))

@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="qa-history-20261218"></a>
+
+## 2026-12-18 · QA 월별 해결 이력
+
+[프로젝트 담당자 요청 발췌](../raw/2026-12-18-qa-history/request.md) · [개편 전 목록](https://github.com/crazyjamy/lmmwiki/blob/11e8fc8/wiki/qa.md) · [12월 기록](qa-2026-12.md). 구조 변경만 반영했다.
+
 <a id="qa-20261218"></a>
 
 ## 2026-12-18 · QA 및 정합성 관리 분리
