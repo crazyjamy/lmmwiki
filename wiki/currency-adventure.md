@@ -1155,7 +1155,7 @@ Lv.3 이상 보관/탐험 중이 아닌 별의 상세에서 탐험 재료 한 �
 - 직접 탐사 채집 재료는 위성 온실·작은 소행성·감람석 능선에서 이미 얻을 수 있어 기존 경로를 유지한다. 운석 표본 캡슐 안내는 모험 주 정수 보너스로 간소화한다. 달력·엽서·월간 이야기 조건은 변경하지 않는다.
 - 백로그: 직접 탐사 재활용 여부, 만보기 기반 루미의 별빛 산책, 오늘 별자리 연계, iOS/Android 및 위젯. 산책은 선택 기능, 걷지 않아도 동일한 콘텐츠 접근, 중복 보상 방지, 위치 수집 없이 검토. 실제 센서 연동·걸음 보상은 미확정 및 미구현.
 
-[테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f65bcf104dc7c4ac8e7660ddcbc88529d7aade0f) · 자동 테스트 112개 통과. 12월 10일 [공개 커밋](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) 및 [배포 기록](log.md#public-lumi-survey-sync), 공개 후보 118개 통과.
+[테스트 커밋](https://github.com/crazyjamy/dustgame/commit/f65bcf104dc7c4ac8e7660ddcbc88529d7aade0f) · 자동 테스트 112개 통과. 12월 10일 [공개 커밋](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) 및 [배포 기록](log-2026-12-01.md#public-lumi-survey-sync), 공개 후보 118개 통과.
 
 ### 2026-12-06 · 테스트판의 골드 사용처
 

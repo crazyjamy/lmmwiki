@@ -219,7 +219,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 | Vercel 테스트 codex/vercel-preview | [91d600a](https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec) | 직접 탐사 기록 숨김, 30개 일반 귀환 상세, 32종 감정 독립 검증; Vercel success |
 | 기획 | 위키 상세안 | 선물 소비·선호 기록·신규 장식·실제 일상 감정·걸음 센서 미구현 |
 
-2026-12-10 브랜치 HEAD 확인. 이 문서 통합 작업에서 게임 코드/공개 배포/저장 변경 없음. 공개판 반영 범위는 [변경 기록](log.md#dec10-thread-policy) 기준이며 이전 날짜의 버전 표는 역사 기록으로 유지.
+2026-12-10 브랜치 HEAD 확인. 이 문서 통합 작업에서 게임 코드/공개 배포/저장 변경 없음. 공개판 반영 범위는 [변경 기록](log-2026-12-01.md#dec10-thread-policy) 기준이며 이전 날짜의 버전 표는 역사 기록으로 유지.
 
 <a id="itch-launch"></a>
 
@@ -442,7 +442,7 @@ itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. 
 
 공개 전후 Chrome의 모바일 너비 390px와 데스크톱 너비 1280px에서 첫 안내를 지나 은하계로 들어갔다. 반복 배경의 장식 연결선이 없고 별빛 점 183개가 유지되는지 확인했다. 오늘의 별자리를 눌러 달력을 연 뒤 닫고 새로고침해 별과 재화가 유지되는 것도 확인했다.
 
-[디자인 기준](design/changelog.md#2026-11-26--은하계-배경의-별자리) · [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/e98b003bfe7d2e5c58d6b3719433bca01d5dfd19) · [라이브 버전](https://crazyjamy.github.io/dustgame/VERSION.json)
+[디자인 기준](design/changelog-2026-11.md#2026-11-26--은하계-배경의-별자리) · [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/e98b003bfe7d2e5c58d6b3719433bca01d5dfd19) · [라이브 버전](https://crazyjamy.github.io/dustgame/VERSION.json)
 
 ## 2026-11-27 · 가구 이야기와 영어 설정 공개 배포
 
@@ -472,7 +472,7 @@ itch.io 배포 파일은 기존 Google 태그와 GA4 측정 ID를 사용한다. 
 7. 공개 게임은 프로젝트 담당자의 별도 명시적 승인과 관련 검증 완료 후 승인 범위만 반영한다. 공개 배포 후 해당 커밋과 배포 상태, 변경 경로를 다시 확인하고 테스트판과 공개판 이력을 각각 기록한다. 문서만 수정하는 작업은 게임 플레이 변경·배포로 보고하지 않는다.
 8. 공개 반영은 테스트판에서 검증된 커밋을 `git cherry-pick -x`로 `main`에 옮기고, 같은 기능을 공개판에서 다시 작성하지 않는다. 공개판 전용 배포 값(`web/VERSION.json`, 캐시 버전 문자열, 공개 전용 파일)은 별도 커밋으로 분리한다. 공개 반영 직후 `main`을 `codex/vercel-preview`에 일반 병합해 두 브랜치의 기준점을 맞춘다. 이때 공개판 전용 배포 값이 충돌하면 테스트판 값을 유지하고, 공개판에서 직접 고친 내용은 그대로 받는다. 미승인 기능이 섞이므로 `codex/vercel-preview` 전체를 `main`에 병합하지 않는다. (2026-12-17 프로젝트 담당자 요청으로 추가, [근거](log.md#branch-sync-20261217))
 
-[게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [Vercel 검증 전환 기록](log.md#vercel-test-workflow)
+[게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [Vercel 검증 전환 기록](log-2026-12-01.md#vercel-test-workflow)
 
 <a id="dev-scenes"></a>
 

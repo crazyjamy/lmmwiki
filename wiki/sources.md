@@ -497,7 +497,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 - [테스트 커밋 c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94): web/star-emotion-policy.mjs, web/live-star-motion.mjs, web/star-gifts.mjs, web/star-gift-voices.mjs, web/ornament-variants.mjs, web/dust.mjs, tests/star-life-gifts-variants.test.mjs.
 - 혜린님 스레드 테스트 적용 승인, 기존 디자인 시트/정책은 이전 기록 유지.
 
-2026-12-10 · [직접 탐사 정책과 루미 기록 공개 동기화](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/48519336134) · [실제 공개 검증 기록](log.md#public-lumi-survey-sync).
+2026-12-10 · [직접 탐사 정책과 루미 기록 공개 동기화](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/48519336134) · [실제 공개 검증 기록](log-2026-12-01.md#public-lumi-survey-sync).
 
 2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · Vercel 배포 (비공개 링크 제거) · [기록 탭 변경](design/screens.md#lumi-records-refresh).
 
@@ -507,17 +507,17 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 2026-12-08 · 프로젝트 담당자의 Vercel 테스트 절차 정식화 요청과 [별빛 창가 테스트 커밋](https://github.com/crazyjamy/dustgame/commit/ac26483cdd611e3365f6ff8c5196cd4a51eae4f6), Vercel 배포 결과 (비공개 링크 제거)를 근거로 [개발·검증 절차](save-release.md#development-workflow)를 확정했다. 자동 검사, 배포 성공과 실제 UI 확인은 별개로 기록한다.
 
-2026-12-08 · [공개 게임 모바일에서 후일담 네 편 역순 읽기](log.md#public-growth-afterword-fourth-return)로 네 번째 행의 포커스와 목록 펼침·스크롤 복원을 확인했다.
+2026-12-08 · [공개 게임 모바일에서 후일담 네 편 역순 읽기](log-2026-12-01.md#public-growth-afterword-fourth-return)로 네 번째 행의 포커스와 목록 펼침·스크롤 복원을 확인했다.
 
-2026-12-08 · [공개 게임 모바일 역순 읽기 검증](log.md#public-growth-afterword-reverse-return)에서 마지막 열린 후일담의 포커스와 목록 펼침·스크롤 복원을 확인했다.
+2026-12-08 · [공개 게임 모바일 역순 읽기 검증](log-2026-12-01.md#public-growth-afterword-reverse-return)에서 마지막 열린 후일담의 포커스와 목록 펼침·스크롤 복원을 확인했다.
 
-2026-12-08 · [성장 후일담 연속 읽기 변경](https://github.com/crazyjamy/dustgame/commit/24499e5032576bef796b8878764b2b8967d0ca8c)과 [공개판 모바일 검증](log.md#public-growth-afterword-sequence) 및 [두 번째 후일담에서 시작한 왕복 검증](log.md#public-growth-afterword-middle-return)에 열린 후일담 간 이동과 성장 이야기 복귀 결과를 기록했다.
+2026-12-08 · [성장 후일담 연속 읽기 변경](https://github.com/crazyjamy/dustgame/commit/24499e5032576bef796b8878764b2b8967d0ca8c)과 [공개판 모바일 검증](log-2026-12-01.md#public-growth-afterword-sequence) 및 [두 번째 후일담에서 시작한 왕복 검증](log-2026-12-01.md#public-growth-afterword-middle-return)에 열린 후일담 간 이동과 성장 이야기 복귀 결과를 기록했다.
 
-2026-12-08 · [후일담 스크롤 복귀 수정](https://github.com/crazyjamy/dustgame/commit/fee506df7bfc29f3fbc1309fdd9e2c5d96ab1597)과 [공개판 모바일 재검증](log.md#public-afterword-scroll-return)에 두 시작 위치의 측정값을 기록했다.
+2026-12-08 · [후일담 스크롤 복귀 수정](https://github.com/crazyjamy/dustgame/commit/fee506df7bfc29f3fbc1309fdd9e2c5d96ab1597)과 [공개판 모바일 재검증](log-2026-12-01.md#public-afterword-scroll-return)에 두 시작 위치의 측정값을 기록했다.
 
-2026-12-08 · [이야기 복귀 수정 소스](https://github.com/crazyjamy/dustgame/commit/9b4d652f5789617c074d18884b261e6fe5ad71d0)와 [공개판 모바일 재검증](log.md#public-story-return-fixed) 및 [세 편 연속 읽기 후 복귀](log.md#public-story-sequence-return)에 세 목록의 스크롤·포커스·펼침 복원 결과를 기록했다.
+2026-12-08 · [이야기 복귀 수정 소스](https://github.com/crazyjamy/dustgame/commit/9b4d652f5789617c074d18884b261e6fe5ad71d0)와 [공개판 모바일 재검증](log-2026-12-01.md#public-story-return-fixed) 및 [세 편 연속 읽기 후 복귀](log-2026-12-01.md#public-story-sequence-return)에 세 목록의 스크롤·포커스·펼침 복원 결과를 기록했다.
 
-2026-12-08 · [이야기 목록 공개 소스](https://github.com/crazyjamy/dustgame/commit/b0f402294ab2da0f2c5c530a77293bb34c371881)와 [테스트 게임 모바일 검증](log.md#story-list-mobile-check), [공개 게임 모바일 검증](log.md#public-story-list-mobile-check), [읽기 후 복귀 검증](log.md#public-story-list-mobile-return)을 근거로 이야기 행과 화면별 행동을 정리했다.
+2026-12-08 · [이야기 목록 공개 소스](https://github.com/crazyjamy/dustgame/commit/b0f402294ab2da0f2c5c530a77293bb34c371881)와 [테스트 게임 모바일 검증](log-2026-12-01.md#story-list-mobile-check), [공개 게임 모바일 검증](log-2026-12-01.md#public-story-list-mobile-check), [읽기 후 복귀 검증](log-2026-12-01.md#public-story-list-mobile-return)을 근거로 이야기 행과 화면별 행동을 정리했다.
 
 2026-12-08 · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/cfe851f)과 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/cfe851f/COMPONENT-GUIDE.md)를 기준으로 보유 설치물 카드의 글자, 버튼과 접이식 안내를 정리했다.
 
@@ -536,7 +536,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 2026-12-08 공개 빌드 **1.13.81-1ace3839**의 카드 문구와 조작 기준은 [게임 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/1ace3839/COMPONENT-GUIDE.md)에서 확인할 수 있다.
 
-공개판에서 확인한 좌표와 두 차례 귀환의 수집 수는 [검증 기록](log.md#homecoming-inventory-check)에 남겼다. 구현과 대조할 때는 [귀환 연출·기념 엽서 변경](https://github.com/crazyjamy/dustgame/commit/24e19493)과 [보유 설치물 카드 변경](https://github.com/crazyjamy/dustgame/commit/55eeb99f)을 참고한다.
+공개판에서 확인한 좌표와 두 차례 귀환의 수집 수는 [검증 기록](log-2026-12-01.md#homecoming-inventory-check)에 남겼다. 구현과 대조할 때는 [귀환 연출·기념 엽서 변경](https://github.com/crazyjamy/dustgame/commit/24e19493)과 [보유 설치물 카드 변경](https://github.com/crazyjamy/dustgame/commit/55eeb99f)을 참고한다.
 
 ## 2026-12-07 · 별빛 임무지기 나리의 미션 정책
 
@@ -550,7 +550,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-07 · 은하계 자리와 남은 별의 테스트 기준
 
-프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture.md#early-expansions) · 테스트 장면 (비공개 링크 제거) · [검증 기록](log.md#galaxy-companion-test)
+프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture.md#early-expansions) · 테스트 장면 (비공개 링크 제거) · [검증 기록](log-2026-12-01.md#galaxy-companion-test)
 
 <a id="individual-farewell-source"></a>
 
@@ -560,11 +560,11 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-06 · 작은 상점의 확장 카드
 
-프로젝트 담당자가 제공한 Lv.3 상점 화면과 기존 진행률·카드 하단 버튼 가이드, 테스트판 415의 브라우저 실측을 기준으로 정리했다. [표시 기준](design/components.md#shop-galaxy-card) · [확인 기록](log.md#shop-galaxy-ui-test)
+프로젝트 담당자가 제공한 Lv.3 상점 화면과 기존 진행률·카드 하단 버튼 가이드, 테스트판 415의 브라우저 실측을 기준으로 정리했다. [표시 기준](design/components.md#shop-galaxy-card) · [확인 기록](log-2026-12-01.md#shop-galaxy-ui-test)
 
 ## 2026-12-06 · 초반 은하계 확장 비용
 
-프로젝트 담당자가 제보한 재화 적립 속도 차이와 첫 두 확장에 대한 테스트 승인, 테스트판 414 소스 `86b79049`, 기존 저장과 DEV 장면의 재접속 확인을 근거로 기록했다. [정책과 가격표](room-furniture.md#early-expansions) · [검증 결과](log.md#early-expansion-test)
+프로젝트 담당자가 제보한 재화 적립 속도 차이와 첫 두 확장에 대한 테스트 승인, 테스트판 414 소스 `86b79049`, 기존 저장과 DEV 장면의 재접속 확인을 근거로 기록했다. [정책과 가격표](room-furniture.md#early-expansions) · [검증 결과](log-2026-12-01.md#early-expansion-test)
 
 ## 2026-12-06 · DEV 모드 전용 팝업
 

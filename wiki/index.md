@@ -22,7 +22,7 @@
 
 세 요정의 역할과 말투 예시는 [루미·나리·모아의 정체성](overview.md#루미나리모아의-정체성)에서 확인합니다.
 
-게임 변경 작업은 [Vercel 기반 개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다. · [2026-12-08 확정 기록](log.md#vercel-test-workflow)
+게임 변경 작업은 [Vercel 기반 개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다. · [2026-12-08 확정 기록](log-2026-12-01.md#vercel-test-workflow)
 
 ## 게임 기획
 
@@ -551,7 +551,7 @@
 
 **2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth.md#live-emotion-policy) · [모션 충돌 정책](design/motion.md#live-motion-policy) · [선물 및 재료](currency-adventure.md#gift-live-test) · [장식 23종](room-furniture.md#variant-live-test) · [검증 및 배포](log.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
 
-**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/motion.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
+**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/motion.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
 
 2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons.md#eye-expression-benchmark).
 
@@ -609,25 +609,25 @@
 
 2026-12-09 공개 브랜치 · [루미·모아·나리 공통 원화 및 이전·컨셉 비교](design/art-icons.md#fairy-portraits).
 
-2026-12-09 공개 브랜치 · [누락 UI 동기화](log.md#public-dec09-notebook-sync).
+2026-12-09 공개 브랜치 · [누락 UI 동기화](log-2026-12-01.md#public-dec09-notebook-sync).
 
-2026-12-09 공개 웹 · [마지막 관측 배웅 흐름과 카드 5%](log.md#public-dec09-farewell) · [성장 정책](dust-growth.md) · [색상 가이드](design/color.md).
+2026-12-09 공개 웹 · [마지막 관측 배웅 흐름과 카드 5%](log-2026-12-01.md#public-dec09-farewell) · [성장 정책](dust-growth.md) · [색상 가이드](design/color.md).
 
-2026-12-09 공개 웹 · [오늘의 UI 통합 배포](log.md#public-dec09-ui) · [공통 카드 5%](design/color.md#card-brightness) · [컴포넌트](design/components.md) · [화면 기준](design/screens.md). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
+2026-12-09 공개 웹 · [오늘의 UI 통합 배포](log-2026-12-01.md#public-dec09-ui) · [공통 카드 5%](design/color.md#card-brightness) · [컴포넌트](design/components.md) · [화면 기준](design/screens.md). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
 
 2026-12-08 공개 · [관측 기반 별자리 이야기 통합 정책](monthly-constellations.md#observation-based-stories)
 
-[후일담 4/4에서 네 번째 편으로 복귀](log.md#public-growth-afterword-fourth-return)
+[후일담 4/4에서 네 번째 편으로 복귀](log-2026-12-01.md#public-growth-afterword-fourth-return)
 
-[마지막 열린 후일담부터 역순으로 읽은 뒤 복귀](log.md#public-growth-afterword-reverse-return)
+[마지막 열린 후일담부터 역순으로 읽은 뒤 복귀](log-2026-12-01.md#public-growth-afterword-reverse-return)
 
-공개 빌드 **1.13.81-24499e50** · [성장 후일담 연속 읽기와 목록 복귀](log.md#public-growth-afterword-sequence) · [두 번째 후일담에서 시작한 왕복 검증](log.md#public-growth-afterword-middle-return)
+공개 빌드 **1.13.81-24499e50** · [성장 후일담 연속 읽기와 목록 복귀](log-2026-12-01.md#public-growth-afterword-sequence) · [두 번째 후일담에서 시작한 왕복 검증](log-2026-12-01.md#public-growth-afterword-middle-return)
 
-공개 빌드 **1.13.81-fee506df** · [후일담 세 편 연속 읽기 복귀 재검증](log.md#public-afterword-scroll-return)
+공개 빌드 **1.13.81-fee506df** · [후일담 세 편 연속 읽기 복귀 재검증](log-2026-12-01.md#public-afterword-scroll-return)
 
-공개 빌드 **1.13.81-9b4d652f** · [후일담·작은 쉼터의 기억·은하계 성장 복귀 재검증](log.md#public-story-return-fixed) · [세 편 연속 읽기 후 복귀](log.md#public-story-sequence-return)
+공개 빌드 **1.13.81-9b4d652f** · [후일담·작은 쉼터의 기억·은하계 성장 복귀 재검증](log-2026-12-01.md#public-story-return-fixed) · [세 편 연속 읽기 후 복귀](log-2026-12-01.md#public-story-sequence-return)
 
-공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens.md#story-chapter-list) · [테스트판 검증](log.md#story-list-mobile-check) · [공개판 모바일 검증](log.md#public-story-list-mobile-check) · [읽기 후 복귀 검증](log.md#public-story-list-mobile-return)
+공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens.md#story-chapter-list) · [테스트판 검증](log-2026-12-01.md#story-list-mobile-check) · [공개판 모바일 검증](log-2026-12-01.md#public-story-list-mobile-check) · [읽기 후 복귀 검증](log-2026-12-01.md#public-story-list-mobile-return)
 
 공개 빌드 **1.13.81-cfe851f3** · [보유 설치물 카드와 강화·장식 안내](room-furniture.md#owned-furniture-cards)
 
@@ -645,7 +645,7 @@
 
 테스트판 **415** · [작은 상점의 은하계 확장 카드](design/components.md#shop-galaxy-card)
 
-테스트판 **414** · [첫 두 번의 은하계 확장에 골드 사용](room-furniture.md#early-expansions) · [재화 선택과 재접속 확인](log.md#early-expansion-test)
+테스트판 **414** · [첫 두 번의 은하계 확장에 골드 사용](room-furniture.md#early-expansions) · [재화 선택과 재접속 확인](log-2026-12-01.md#early-expansion-test)
 
 공개 빌드 **1.13.81-ca18517a** · [DEV 모드 팝업의 전환과 장면 선택](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/949f9b02d0b565507783924ef19b8313be38c14d)
 

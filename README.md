@@ -19,7 +19,7 @@
 | [wiki/](wiki/) | 주제별 정리 문서 |
 | [wiki/design/](wiki/design/index.md) | 디자인 가이드. 기초 토큰·색상·글자와 여백·모션·원화, 컴포넌트·화면별 기준, 디자인 변경 기록 |
 | [wiki/index.md](wiki/index.md) | 전체 문서 목차 |
-| [wiki/log.md](wiki/log.md) | 자료 추가와 변경 기록 |
+| [wiki/log.md](wiki/log.md) | 자료 추가와 변경 기록. 현재 열흘 기간만 두고 지난 기간은 `wiki/log-*.md`에 보관 |
 | [AGENTS.md](AGENTS.md) | AI가 이 위키를 관리하는 규칙 |
 
 ## 웹에서 읽기
