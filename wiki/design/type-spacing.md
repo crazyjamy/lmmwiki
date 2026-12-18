@@ -23,7 +23,7 @@
 | `--type-weight-bold` | 700 | 12 | 테스트판 1780ed2 |
 | `--type-weight-heavy` | 800 | 1 | 테스트판 1780ed2 |
 
-[공개 52](../release-history.md#weight52)에서 세 굵기를 먼저 적용했고 [공개 53](../release-history.md#notice53)에서도 유지했다. 여섯 굵기의 전면 적용은 [테스트판](../log.md#weight-tokens)에서 검증했고 공개 승인을 기다린다.
+[공개 52](../release-history.md#weight52)에서 세 굵기를 먼저 적용했고 [공개 53](../release-history.md#notice53)에서도 유지했다. 여섯 굵기의 전면 적용은 [테스트판](../log.md#weight-tokens)에서 검증하고 [공개 54](../release-history.md#weight54)에 반영했다. 공개판에서 전환한 선언은 CSS 147개와 HTML 4개다.
 
 <a id="line-height-tokens"></a>
 

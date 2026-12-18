@@ -1,0 +1,201 @@
+{
+  "stats": [
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "intro",
+      "count": 89,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "intro",
+      "count": 111,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "intro",
+      "count": 111,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "intro",
+      "count": 89,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "home",
+      "count": 63,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "home",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "home",
+      "count": 63,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "home",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "collection",
+      "count": 356,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "collection",
+      "count": 356,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "collection",
+      "count": 368,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "collection",
+      "count": 368,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "storage",
+      "count": 41,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "storage",
+      "count": 41,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "storage",
+      "count": 53,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "storage",
+      "count": 53,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "shop",
+      "count": 289,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "shop",
+      "count": 289,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "shop",
+      "count": 301,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "shop",
+      "count": 301,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    }
+  ],
+  "diff": []
+}

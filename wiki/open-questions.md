@@ -12,7 +12,7 @@
 
 [최초 점검](../raw/2026-12-18-design-check/design-nightly.log) 당시 숫자로 남은 선언은 줄 높이 323행, 글자 굵기 156행이었다. 이후 공개 51에서 [줄 높이 16단계](design/type-spacing.md#line-height-tokens)를 적용했고, 공개 52에서 글자 굵기 500·600·650을 먼저 적용했다.
 
-프로젝트 담당자는 400·700·800을 추가해 [여섯 굵기](design/type-spacing.md#weight-tokens)를 사용하고 기존 값을 유지하기로 결정했다. [테스트판 전환과 검증](sources.md#weight-tokens)을 마쳤다. 도입 여부는 결정됐고 공개 반영은 별도 승인 대기 중이다.
+프로젝트 담당자는 400·700·800을 추가해 [여섯 굵기](design/type-spacing.md#weight-tokens)를 사용하고 기존 값을 유지하기로 결정했다. [테스트판 전환과 검증](sources.md#weight-tokens)을 마쳤다. 프로젝트 담당자의 승인으로 [공개 54](release-history.md#weight54)에 반영했다.
 
 <a id="current-preview"></a>
 

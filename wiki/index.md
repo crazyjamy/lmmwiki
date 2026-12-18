@@ -152,6 +152,8 @@
 
 날짜 역순으로 새 문서와 검증 기록을 연결합니다. 상세 내용은 [변경 기록](log.md)을 참고하세요.
 
+2026-12-18 · [공개 54 · 글자 굵기](release-history.md#weight54) · [실사이트 재검증](sources.md#weight54)
+
 <a id="weight-tokens"></a>
 
 2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing.md#weight-tokens) · [계산값 비교](sources.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)

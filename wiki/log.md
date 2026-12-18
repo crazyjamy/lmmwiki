@@ -6,6 +6,12 @@
 
 # 변경 기록
 
+<a id="weight54"></a>
+
+## 2026-12-18 · 공개 54 · 글자 굵기 여섯 단계
+
+프로젝트 담당자가 승인한 [굵기 전환](release-history.md#weight54)을 공개했다. [테스트판 병합 1cb07af](https://github.com/crazyjamy/dustgame/commit/1cb07af)에서 테스트 전용 화면과 빌드 설정을 유지했다. [검증 결과](sources.md#weight54) · [결정 기록](open-questions.md#design-type-weight-tokens)
+
 <a id="readme-public53"></a>
 
 ## 2026-12-18 · 저장소 안내의 현행 공개 기준 갱신

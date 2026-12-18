@@ -1,0 +1,599 @@
+{
+  "stats": [
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "intro",
+      "count": 111,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "intro",
+      "count": 89,
+      "ok": false
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "intro",
+      "count": 89,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "intro",
+      "count": 111,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "home",
+      "count": 63,
+      "ok": false
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "home",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "home",
+      "count": 63,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "home",
+      "count": 85,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "collection",
+      "count": 368,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "collection",
+      "count": 368,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "collection",
+      "count": 356,
+      "ok": false
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "collection",
+      "count": 356,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "storage",
+      "count": 41,
+      "ok": false
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "storage",
+      "count": 41,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "storage",
+      "count": 53,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "storage",
+      "count": 53,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "shop",
+      "count": 301,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "shop",
+      "count": 289,
+      "ok": false
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "shop",
+      "count": 289,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "shop",
+      "count": 301,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "privacy",
+      "count": 30,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "ko",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "name": "declarations",
+      "count": 151,
+      "ok": true
+    }
+  ],
+  "diff": [
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "intro",
+      "n": 89,
+      "m": 88,
+      "first": [
+        [
+          [
+            "SPAN",
+            "",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "SPAN",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "SPAN",
+            "",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "DIV",
+            "dustPopup",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "DIV",
+            "dustPopup",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "NAV",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "NAV",
+            "",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "I",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "I",
+            "",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "BUTTON",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ]
+      ]
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "home",
+      "n": 63,
+      "m": 62,
+      "first": [
+        [
+          [
+            "SPAN",
+            "",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "SPAN",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "SPAN",
+            "",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "DIV",
+            "dustPopup",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "DIV",
+            "dustPopup",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "NAV",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "NAV",
+            "",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "I",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "I",
+            "",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "BUTTON",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ]
+      ]
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "collection",
+      "n": 356,
+      "m": 356,
+      "first": [
+        [
+          [
+            "BUTTON",
+            "collection-tab-dust",
+            "700",
+            "700",
+            "700"
+          ],
+          [
+            "BUTTON",
+            "collection-tab-dust",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "SPAN",
+            "",
+            "700",
+            "700",
+            "700"
+          ],
+          [
+            "SPAN",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "BUTTON",
+            "collection-tab-sky",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "BUTTON",
+            "collection-tab-sky",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "SPAN",
+            "",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "SPAN",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "BUTTON",
+            "collection-tab-postcards",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "BUTTON",
+            "collection-tab-postcards",
+            "400",
+            "400",
+            "400"
+          ]
+        ]
+      ]
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "storage",
+      "n": 41,
+      "m": 41,
+      "first": [
+        [
+          [
+            "BUTTON",
+            "storage-tab-stars",
+            "700",
+            "700",
+            "700"
+          ],
+          [
+            "BUTTON",
+            "storage-tab-stars",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "BUTTON",
+            "storage-tab-furniture",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "BUTTON",
+            "storage-tab-furniture",
+            "400",
+            "400",
+            "400"
+          ]
+        ]
+      ]
+    },
+    {
+      "width": 375,
+      "language": "ko",
+      "name": "shop",
+      "n": 289,
+      "m": 289,
+      "first": [
+        [
+          [
+            "BUTTON",
+            "shop-tab-furniture",
+            "700",
+            "700",
+            "700"
+          ],
+          [
+            "BUTTON",
+            "shop-tab-furniture",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "BUTTON",
+            "shop-tab-materials",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "BUTTON",
+            "shop-tab-materials",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "BUTTON",
+            "shop-tab-trip",
+            "500",
+            "500",
+            "500"
+          ],
+          [
+            "BUTTON",
+            "shop-tab-trip",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "BUTTON",
+            "",
+            "650",
+            "650",
+            "650"
+          ],
+          [
+            "BUTTON",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ],
+        [
+          [
+            "SPAN",
+            "",
+            "650",
+            "650",
+            "650"
+          ],
+          [
+            "SPAN",
+            "",
+            "400",
+            "400",
+            "400"
+          ]
+        ]
+      ]
+    }
+  ]
+}
