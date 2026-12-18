@@ -6,6 +6,27 @@
 
 # 자료 목록과 출처
 
+<a id="economy104"></a>
+
+## 2026-12-18 · 10-4 탐험과 선호 선물 분석 근거
+
+기준일·최종 수정일 2026-12-18 · [결과](currency-adventure.md#economy104) · [공개 47 웹 모듈](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [앞 단계](#economy103)
+
+- [파견 비교 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/trips-104.mjs) · [1,296행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/trips-104.csv)
+- [선물 비교 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/gifts-104.mjs) · [1,620행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/gifts-104.csv)
+
+Node.js 24.24.0, 위키 루트에서 공개 47 저장소를 옆 폴더 dustgame에 두고 실행한다.
+
+```sh
+node scripts/trips-104.mjs ../dustgame > scripts/trips-104.csv
+node scripts/gifts-104.mjs ../dustgame > scripts/gifts-104.csv
+```
+
+1. star-trips, trip-duration, economy, gold-clock, gold-rates에서 지정 파견·귀환·생산 수령을 실행했다. 별 Lv.5의 소행성 50종·능선 8종·바다 50종에 생산 주기 진행률 0·50%, 은하계 Lv.1·50·100 무설치 및 Lv.100 강화 3종류를 적용했다. 레벨과 배치는 분리 실험용 설정이다. route 0·1·2는 소행성·능선·바다다. loss는 동일 별 미파견 생산량과의 차이, net은 보상에서 그 차이를 뺀 값이다. 출발 시 미수령 생산분은 없고 중간 수령은 하지 않았다. 매 조건에서 종료 직전 수령 거절·정시 또는 지연 수령·중복 차단·재료 1개·30분 상한을 확인했다.
+2. [10-2](#economy102)의 하루 접속 1·3·6회, 관측 상한 1·2·4회, 시드 1~5를 유지했다. 현행 기본·현행 매번 지정·10-3 후보 매번 지정의 세 경우에 순환(cycle), 목적지 우선(direct), 마지막 파견 뒤 제작 연기(reserve), 부족분 구매(shop)를 각각 적용했다. 540개 저장에서 30·90·180일 누적치를 기록했다. 순환 405행의 공통 지표가 10-3 원자료와 일치했다. 각 재료는 귀환 + 구매 = 선물 + 제작 3개씩 + 잔량으로 검산했고 10일마다 저장·복원했다.
+3. star-gifts의 실제 취향과 선물 처리를 사용했다. 기본 경로는 당일 마지막 귀환과 제작 후 Lv.3 이상 별 중 한 마리를 순환 선택한다. noRecipient는 대상 없음, need는 해당 재료 수요다. 부족 시 파견 가능 별 없음(locked), 가능하나 당일 제작과 겹침(sameCraft), 나머지(open) 순서로 한 번만 분류했다. other는 다른 재료 보유, noStock은 전 종류 0이다. 별도 복제본에서 대체 선물을 시도하고 본 기록을 보존했다. returns·spent·buy는 귀환·선물·상점 구매 수다. 접미사 0·1·2는 암석·결정·현무암이다.
+4. [선물 창과 안내 코드](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L1379-L1394)를 확인했다. 현행 게임 함수로 수행한 모의 실험이며 공개 주소와 실기기 조작, 실제 이용자 행동, 랜덤·별자리 원정의 추가 가치, 장식 제작에 따른 재료 소비는 이번 분석 범위 밖이다.
+
 <a id="economy103"></a>
 
 ## 2026-12-18 · 10-3 경제 조정안 비교 근거
