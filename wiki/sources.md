@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="qa-20261218"></a>
+
+## 2026-12-18 · QA 및 정합성 관리 분리
+
+[프로젝트 담당자 요청 발췌](../raw/2026-12-18-qa/request.md) · [위키 기준본](https://github.com/crazyjamy/lmmwiki/tree/f678d7f/wiki) · [공개 54](https://github.com/crazyjamy/dustgame/tree/810dd63/web) · [테스트판](https://github.com/crazyjamy/dustgame/tree/1cb07af/web). [초기 목록](qa.md#issues)은 문서와 코드 대조 결과 및 점검 계획이다. 우선순위와 금요일 점검은 제안이다.
+
 <a id="weight54"></a>
 
 ## 2026-12-18 · 공개 54 · 글자 굵기 여섯 단계
