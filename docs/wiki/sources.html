@@ -15,6 +15,33 @@
 <div class="wiki-shell">
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html" aria-current="page">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="자료-목록과-출처">자료 목록과 출처</h1>
+<p><a id="economy101"></a></p>
+<h2 id="2026-12-18--공개-47-재화-경로-검증"><span class="heading-date">2026-12-18</span>공개 47 재화 경로 검증</h2>
+<p><a href="currency-adventure.html#economy101">재화와 모험 10-1</a> · <a href="https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/VERSION.json">버전</a> · <a href="release-history.html#growth98">공개 배포 기록</a></p>
+<p>기준일·최종 수정일 2026-12-18. 공개 main <code>da06a9676ac9e71f08af586e8e09e4ca65481c60</code>, 빌드 <code>1.13.81-523ee6b3-public.47</code>. 테스트 브랜치 <code>64c76e8</code>는 비교 기준에서 제외했다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web">공개 웹 원본</a>에서 dust.mjs의 상점·관측·귀환·보상 버튼과 gold, sparkles, materials, starTrips.stock의 증감, 선택 지갑 차감, 선물 재고 참조를 추적했다.</li>
+<li>초기값·관측·합치기·배웅은 dust-engine, dust-data, star-lifecycle, 생산·확장은 economy, gold-rates, gold-clock, rooms, guest-memories에서 확인했다. 효과와 일일 제한은 furniture, daily-sparkles, receiver, dust-life에서 대조했다.</li>
+<li>탐험·제작·장식·선물·외형은 star-trips, trip-duration, furniture-designs, ornament-variants, star-gifts, galaxy-looks에서 확인했다. 과거 귀환은 adventures, desk-exploration으로 분리했다. 모두 위 원본의 mjs 모듈이다.</li>
+<li>Node.js 24.24.0에서 의존성 설치 전 postcss와 esbuild 누락으로 두 항목이 실패했다. 잠금 파일 기준 npm ci 후 npm test 전체 1,070개 통과, 실패·건너뜀 0개.</li>
+<li>별도 로컬 함수 실행에서 새 저장별로 조합 재료 12종과 탐험 재료 3종을 하나씩 구매해 JSON 저장·restore 후 단가와 재고를 확인했다. 50종 조합의 정수 차감량을 확인하고 두 지갑 각각 1천만에서 시작해 Lv.2~100까지 99회 연속 확장한 차액을 대조했다.</li>
+<li>모의 별 Lv.5, 이슬 속성으로 은하계 Lv.1·50·100, 장소 3곳, 설치물 미적용 및 차폐판·시료 Lv.10, 장소 지정·랜덤·서울 지정, 즉시·8시간 후 수령을 조합한 108건에서 재료와 중복 수령 차단, 반짝이 및 미파견 대비 골드 차이를 확인했다. 같은 날 5회 귀환 시 첫 귀환 효과는 한 번이었다. 먼 하늘 지정은 공통 정산 코드를 확인했다. 이번 점검에서 공개 주소의 실제 클릭, 실기기 및 장기 시뮬레이션은 수행하지 않았다.</li>
+</ul>
+<p><a id="growth95"></a></p>
+<h2 id="2026-12-18--9-5-보관함-추천-비교"><span class="heading-date">2026-12-18</span>9-5 보관함 추천 비교</h2>
+<p><a href="https://github.com/crazyjamy/dustgame/blob/31789a7c623a44fee90b96863ab39286d0dbc5a3/web/progression.mjs#L17-L40">공개 46 성장 추천</a> · <a href="https://github.com/crazyjamy/dustgame/blob/31789a7c623a44fee90b96863ab39286d0dbc5a3/web/dust.mjs#L491-L506">보관함 동작</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.mjs">분석 스크립트</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9-pairs.csv">480행 CSV</a></p>
+<p><a href="#growth9">9단계 조건</a>에서 Node 24로 <code>node scripts/growth-9.mjs ../dustgame --pairs</code> 실행. 4개 배치 × 4개 이용 방식 × 10개 시드 × 3시점이다. none은 보관한 별 활용 없음, gated는 collectionGrowthGoal이 반환될 때만 주 1회, weekly는 도감 50종 제한 없이 주 1회, daily는 매일 시도다. 31일부터 해당일 첫 방문에 배치 별 합치기가 없고 빈자리 2칸 이상인 경우에만 수행했다. 직접 목표 선택과 튜토리얼 조작은 모형에 없다. used는 누적 수행 수, before50은 그중 50종 발견 전 수행 수, firstDay가 0이면 미실행이다. 첫 화 판정은 매 방문 해금한 종·회차 집합으로 추적했다.</p>
+<p>공개 함수로 두 번 꺼내기, 합치기, 다시 보관을 실행하고 배치 수 복원과 보관 수 감소를 검사했다. 옵션 없이 재실행한 CSV는 이전 240행과 바이트 단위로 일치했다. 공개 46 로컬 빌드의 모바일 브라우저 360·390px에서 12마리 조건 시드 1, 90일째 보관 67마리로 기존 동선을 확인했다. 첫 별을 꺼내면 은하계로 이동했고 보관함에 다시 들어가 두 번째를 꺼내야 했다. 배치 수는 12→13→14였다. 신규 화면과 실제 기기 동작은 미검증이다.</p>
+<p><a id="growth9"></a></p>
+<h2 id="2026-12-18--9단계-장기-성장-분석-근거"><span class="heading-date">2026-12-18</span>9단계 장기 성장 분석 근거</h2>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/tree/31789a7c623a44fee90b96863ab39286d0dbc5a3/web">공개 46 코드</a>에서 dust-engine.mjs의 관측·합치기·보관과 해금, economy.mjs의 생산·확장, rooms.mjs의 정원·보관 용량, galaxy-stories.mjs의 이야기 진행도, personal-sky.mjs의 해금 조건을 실행했다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.mjs">실행 스크립트</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.csv">시드별 CSV</a> · <a href="#growth54">이전 5-4 조건</a> · <a href="dust-growth.html#growth9">비교표</a>. 게임 저장소를 공개 46 커밋으로 맞추고 위키 루트에서 Node 24로 <code>node scripts/growth-9.mjs ../dustgame</code>을 실행한다. CSV는 표준 출력으로 나온다.</li>
+<li>이전 점검과 같은 2026-12-12 09시 한국 시각부터 시드 1~10으로 시작했다. 8시간 간격 540회 방문, 매번 골드·일일 반짝이 수령, 합치기 최대 1회, 모아 80 반짝이 우선 영입, lamp·cushion·hourglass 순 강화, 골드로 방문당 최대 1단계 확장 후 목표 인원까지 충원한다. 고정 상한 실험의 추가 관측은 여유가 생긴 날의 세 번째 방문에서 일반 합치기 대신 진행한다. 초과 관측을 하는 만석은 충원 후 자동 보관한다.</li>
+<li>기록별로 매 방문 배치 수와 관측·합치기 수지, 보관 수와 한도, 음수 잔액을 검사했다. 확장 및 10회 방문마다 저장을 다시 불러왔다. 80개 기록 × 3시점 = 240행. 별도 보관 짝 검사를 추가해 재실행한 뒤 원래 26개 열이 모두 일치했다. CSV의 lastStarDay가 0이면 미해금, 도달일 공란은 해당 시점까지 미도달이다.</li>
+<li>5-4와 고정 상한 30·90일 및 만석 30일의 개별 해금 수가 시드별로 일치했다. 과거 만석 90일 값 174.5편은 Lv.100에서 멈춘 기록을 사용했다. 이번에는 100 이후에도 합치기와 충원을 계속해 90일 234.5편이었다. 수치 차이를 패치 효과로 해석하지 않는다.</li>
+<li>관측은 무료 무작위 방식이다. 조합 지정, 실제 이야기 읽기와 보상 수령, 마지막 관측·배웅, 보관 별 재활용, 교감·탐험·선물, 나리 추천을 따라가는 행동은 기본 진행에서 제외했다. 사용자 로그나 실제 이탈률을 나타내지 않는다.</li>
+</ul>
 <p>2026-12-17 · 서울 지정 관측의 출발·보상·읽기 복귀 기준. <a href="https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5">공개 커밋 9666570</a> · <a href="monthly-constellations.html#seoul-expedition-public43">서울 지정 원정</a> · <a href="log.html#seoul-expedition-public43">공개판 검증 기록</a></p>
 <p>2026-12-17 · 공방·앨범·조합 수첩과 Lv.80 전파 관측 원고 자료 링크 공개. <a href="https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651">공개 커밋 fedeee0</a> · <a href="https://www.nasa.gov/communicating-with-missions/dsn/">NASA 심우주 통신망</a> · <a href="log.html#album-studio-public42">공개 배포·검증</a>.</p>
 <p>2026-12-17 · 프로젝트 담당자의 별자리 수집 목록 공개 승인 · <a href="https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6">09daf2d</a> · <code>1.13.81-686d70fd-public.40</code> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/49978750943">Pages 배포 성공</a> · <a href="log.html#sky-public40">별자리 목록 공개 검증</a></p>
@@ -323,7 +350,7 @@
 </ul>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>ID</th>
 <th>자료</th>
 <th>자료 작성일</th>
@@ -332,203 +359,203 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>S1</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/earlier-plan/README.md">기존 기획 README</a></td>
 <td>미상</td>
 <td>2026-11-18</td>
 <td>이전에 생성한 기획 문서. 목표·계획을 포함하므로 확정된 결정이나 구현 완료의 근거로 취급하지 않음</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S2</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/dustgame-github-pages-v1.4.1.zip">v1.4.1 ZIP</a></td>
 <td>미상</td>
 <td>2026-11-18</td>
 <td>전달받은 게임 파일. 실제 서비스의 최신 버전인지는 미확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S2-R</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/README.md">ZIP 내부 README</a></td>
 <td>미상</td>
 <td>2026-11-18</td>
 <td>v1.4.1 설명 문서. S2를 바이트 변경 없이 압축 해제</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S2-C</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/tree/main/raw/v1.4.1/source">ZIP 내부 코드</a></td>
 <td>미상</td>
 <td>2026-11-18</td>
 <td>기능의 구현 근거. 실제 플레이 검증과 구분</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S2-V</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/VERSION.json">VERSION.json</a></td>
 <td>미상</td>
 <td>2026-11-18</td>
 <td>version 1.4.1, build 1.4.1-1d15f0c9</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S3</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-wiki-request.md">위키 구성 요청 발췌</a></td>
 <td>2026-11-18</td>
 <td>2026-11-18</td>
 <td>이번 대화의 사용자 메시지</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S4</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-context-excerpt.md">가구 확장 요청 맥락 발췌</a></td>
 <td>미상</td>
 <td>2026-11-18</td>
 <td>별도 대화 요약에서 전달된 요청. 전체 원문·이후 답변·반영 코드 미확보</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S5</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.9.4/release-notes-excerpt.md">v1.9.4 릴리스 노트 발췌</a></td>
 <td>2026-11-19 기준</td>
 <td>2026-11-19</td>
 <td>게임 배포 소스의 <code>release-docs/README.md</code> 중 v1.5.1~v1.9.4 변경 이력을 원문 그대로 발췌. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.9.4/COLOR-TOKENS.md">색상·글자 크기 토큰 문서</a>도 함께 보관</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S6</td>
 <td>비공개 테스트 사이트 배포 소스 및 배포 기록</td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>사이트 배포 성공 55건 및 소스 버전 상수 대조. 최신 코드의 별·이야기·가구·파견 수치 확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S7</td>
 <td><a href="https://github.com/crazyjamy/dustgame/blob/b82ecef95cccbb7289069ddd18ecfdd92406b/VERSION.json">공개 게임 저장소 버전 파일</a></td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>공개 저장소 <code>main</code>의 v1.7.1 표기. 라이브 Pages 버전은 미확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S8</td>
 <td>GitHub Pages용 v1.9.4 ZIP 생성 로그</td>
 <td>2026-11-19</td>
 <td>2026-11-19</td>
 <td>생성 및 압축 무결성 검사 성공. <a href="save-release.html">저장과 배포</a>에 요약</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S9</td>
 <td>비공개 테스트 사이트 배포 기록과 해당 소스</td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>사이트 56~75번 배포 성공 및 소스의 앱 버전 확인. 최신 v1.13.12</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S10</td>
 <td><a href="https://github.com/crazyjamy/dustgame/blob/b940e28fc44a8c5bda2b2c8c17a007111b053a50/VERSION.json">공개 저장소 버전 파일</a>, <a href="https://crazyjamy.github.io/dustgame/VERSION.json">서비스 버전 파일</a></td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>두 채널 모두 v1.11.0 확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S11</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.12/VERSION.json">v1.13.12 버전 파일</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.12/COLOR-TOKENS.md">디자인 가이드</a></td>
 <td>2026-11-19</td>
 <td>2026-11-19</td>
 <td>GitHub Pages 업로드용 패키지의 버전 파일과 배포 소스의 원본 디자인 가이드. ZIP 압축 검사 및 소스 테스트 122개 통과</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S12</td>
 <td>비공개 테스트 사이트 배포 기록과 해당 소스</td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>사이트 버전 76~80번 배포 성공과 앱 버전 확인. 최신 v1.13.17</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S13</td>
 <td><a href="https://github.com/crazyjamy/dustgame/blob/4641c1ccd1c5eea623206b4ed6e5cbe610e0b868/VERSION.json">공개 저장소 버전 파일</a>, <a href="https://crazyjamy.github.io/dustgame/VERSION.json">서비스 버전 파일</a></td>
 <td>2026-11-19 조회</td>
 <td>2026-11-19</td>
 <td>두 채널에서 v1.13.12 확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S14</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.17/VERSION.json">v1.13.17 버전 파일</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.17/COLOR-TOKENS.md">디자인 가이드</a></td>
 <td>2026-11-19</td>
 <td>2026-11-19</td>
 <td>GitHub Pages 업로드용 패키지의 버전 및 디자인 가이드 원본. 압축 검사와 소스 테스트 122개 통과</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S15</td>
 <td>비공개 사이트 배포 기록 81~87 및 각 소스 버전</td>
 <td>2026-11-20 조회</td>
 <td>2026-11-20</td>
 <td>배포 성공 7건을 확인. 최신 소스 커밋은 <code>19494e89bedb1ba58d35f19cbab05a38ac1e9d28</code></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S16</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.24/ICON-GUIDE.md">아이콘 가이드</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.24/VERSION.json">패키지 버전 파일</a></td>
 <td>2026-11-20</td>
 <td>2026-11-20</td>
 <td>가이드와 버전 파일을 원본 그대로 보관. 소스 자동 테스트 123개와 Chrome 모바일 너비 점검 확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S17</td>
 <td><a href="https://github.com/crazyjamy/dustgame/blob/558d2ad37bd7fefbac694e690d037898eded65d7/VERSION.json">공개 저장소 버전 파일</a>, <a href="https://crazyjamy.github.io/dustgame/VERSION.json">라이브 Pages 버전</a></td>
 <td>2026-11-20 조회</td>
 <td>2026-11-20</td>
 <td>업데이트 전 두 채널은 v1.13.12</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S18</td>
 <td><a href="https://github.com/crazyjamy/dustgame/blob/7c80480e3f8519a4b72e81032a6d96644fd96686/VERSION.json">공개 저장소 버전</a>, <a href="https://github.com/crazyjamy/dustgame/actions/runs/44656398886">Pages 배포</a>, <a href="https://crazyjamy.github.io/dustgame/VERSION.json">운영 버전 파일</a></td>
 <td>2026-11-20 조회</td>
 <td>2026-11-20</td>
 <td>공개 main 및 Pages v1.13.24 확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S19</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.27/VERSION.json">v1.13.27 패키지 버전</a>, 비공개 사이트 88~90번 배포 기록 및 해당 소스</td>
 <td>2026-11-23 조회</td>
 <td>2026-11-23</td>
 <td>v1.13.25~27 비공개 배포 성공, 자동 테스트 125개 통과 및 ZIP 검사 확인. 2026-11-23 공개 <code>main</code> 재조회 결과 v1.13.24</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S20</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/user-request-excerpts.md">사용자 요청 발췌</a></td>
 <td>2026-11-23</td>
 <td>2026-11-23</td>
 <td>이번 대화의 명시적 이름 변경·이야기·기록·산출물 요청과 사용자 제공 프로젝트 목표. 전체 대화 원문과 구분</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S21</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/RELEASE-NOTES.md">v1.13.35 릴리스 노트</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/VERSION.json">버전 파일</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/package-manifest.json">패키지 명세</a></td>
 <td>2026-11-23</td>
 <td>2026-11-23</td>
 <td>전달용 ZIP의 버전·체크섬과 변경 내용. ZIP·전체 게임 소스는 공개 위키에 추가하지 않으며 사용자에게 별도 다운로드 제공</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S22</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/verification.json">검증·배포 결과 전사</a></td>
 <td>2026-11-23</td>
 <td>2026-11-23</td>
 <td>도구 결과를 필드별로 전사한 검증 기록. 자동 테스트 155개, Chrome 미리보기와 비공개 배포 성공. 게임 저장소 버전 파일 v1.13.27. iPhone Safari 실기기·이번 ZIP의 Pages 배포는 미확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S23</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/VERSION.json">v1.13.63 패키지 버전 파일</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/package-manifest.json">패키지 명세</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/verification.json">검증 기록</a></td>
 <td>2026-11-23</td>
 <td>2026-11-23</td>
 <td>v1.13.36~63 소스 변경 이력과 최신 비공개 배포, 자동 테스트 156개, 공개 저장소 및 성공한 Pages 실행의 소스 확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S24</td>
 <td><a href="../stories.html">별 캐릭터 이야기 개정본</a></td>
 <td>2026-11-24</td>
 <td>2026-11-24</td>
 <td>검토용 HTML 원본. 별 50종 · 성장 이야기 250편 · 후일담 200편</td>
 </tr>
-<tr>
+<tr class="even">
 <td>S25</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.75/VERSION.json">v1.13.75 버전 파일</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.75/COLOR-TOKENS.md">색상과 인터랙션 가이드</a></td>
 <td>2026-11-24</td>
 <td>2026-11-24</td>
 <td>배포 버전 및 표·골드 안내·공통 토큰 원문</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S26</td>
 <td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.81/VERSION.json">v1.13.81 버전 파일</a></td>
 <td>2026-11-24</td>
@@ -552,25 +579,25 @@
 <h2 id="원본-무결성">원본 무결성</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>자료</th>
 <th>SHA-256</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>S21 전달용 v1.13.35 ZIP (위키 미포함)</td>
 <td><code>a7c4933624c94bacb1fec01c5da61f9c81f8e5c6488630c503cb95d2d5bbd0f4</code></td>
 </tr>
-<tr>
+<tr class="even">
 <td>S1 README</td>
 <td><code>cbc3775912923d350fb22be2fd603d411b3ff5ade18acb6cd98c5a4f2ee5c320</code></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>S14 v1.13.17 배포용 ZIP</td>
 <td><code>58b2c2d0e6787aff4326108e18a92592db69064f718827ef447f9b368b1fbb72</code></td>
 </tr>
-<tr>
+<tr class="even">
 <td>S2 ZIP</td>
 <td><code>8aa9caf10af2bf99ce3337518ddee0ec4fc9890297a08b91b6ff6ae1f079a6b8</code></td>
 </tr>
@@ -580,33 +607,33 @@
 <h2 id="상태-표기">상태 표기</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>표기</th>
 <th>의미</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>확정</td>
 <td>명시적인 사용자 결정·승인 근거가 있음</td>
 </tr>
-<tr>
+<tr class="even">
 <td>코드 확인</td>
 <td>제공된 버전의 코드에서 근거를 확인함</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>변경 요청</td>
 <td>변경을 요청한 근거는 있으나 구현·반영은 별도로 확인해야 함</td>
 </tr>
-<tr>
+<tr class="even">
 <td>검토 중</td>
 <td>선택이나 구체적인 설계가 남아 있음</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>미확인</td>
 <td>자료 부족 또는 실제 동작·배포 상태를 확인하지 못함</td>
 </tr>
-<tr>
+<tr class="even">
 <td>AI 해석</td>
 <td>자료를 연결한 설명. 승인된 기획과 구분</td>
 </tr>
@@ -632,7 +659,7 @@
 <li>2026-11-26 · 프로젝트 담당자의 상시 개발 절차 기록 요청에 따라 <a href="save-release.html#development-workflow">개발 변경의 테스트·공개 절차</a>를 확정했다.</li>
 </ul>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--별-개성선호-선물-ux-근거">별 개성·선호 선물 UX 근거</a></li><li class="nav-date">2026-12-13</li><li><a href="#2026-12-13--성장-이야기-보완-근거">성장 이야기 보완 근거</a></li><li><a href="#2026-12-13--튜토리얼-테스트와-100레벨-검토의-근거">튜토리얼 테스트와 100레벨 검토의 근거</a></li><li><a href="#2026-12-13--튜토리얼과-성장-이야기-원고-출처">튜토리얼과 성장 이야기 원고 출처</a></li><li><a href="#2026-12-13--은하계-성장-지도-정보-우선순위-근거">은하계 성장 지도 정보 우선순위 근거</a></li><li><a href="#2026-12-13--빈-은하계-나리-추천-비교-근거">빈 은하계 나리 추천 비교 근거</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--5-12-공개-통합-배포-근거">5-12 공개 통합 배포 근거</a></li><li><a href="#2026-12-12--5-11-반복-플레이-검증-근거">5-11 반복 플레이 검증 근거</a></li><li><a href="#2026-12-12--5-10-도감-필터와-팝업-비교">5-10 도감 필터와 팝업 비교</a></li><li><a href="#2026-12-12--5-9-스크롤-비교-기준">5-9 스크롤 비교 기준</a></li><li><a href="#2026-12-12--5-8-성능-비교-자료">5-8 성능 비교 자료</a></li><li><a href="#2026-12-12--5-7-비교-기준">5-7 비교 기준</a></li><li><a href="#2026-12-12--5-5-화면-문구-비교-근거">5-5 화면 문구 비교 근거</a></li><li><a href="#2026-12-12--모아-가격과-5-4-분석-근거">모아 가격과 5-4 분석 근거</a></li><li><a href="#2026-12-12--5-3-경제-분석-근거">5-3 경제 분석 근거</a></li><li><a href="#2026-12-12--5-2-저장-오류-수정-근거">5-2 저장 오류 수정 근거</a></li><li><a href="#2026-12-12--5-2-점검-근거">5-2 점검 근거</a></li><li><a href="#2026-12-12--5-1-후속-근거-테스트판">5-1 후속 근거 (테스트판)</a></li><li><a href="#2026-12-12--5-1-정책-대조-근거">5-1 정책 대조 근거</a></li><li><a href="#2026-12-12--공간별-꾸미기-구현-근거-4-7-테스트판">공간별 꾸미기 구현 근거 (4-7 테스트판)</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--생활-감정선물장식-구현-근거">생활 감정/선물/장식 구현 근거</a></li><li class="nav-date">2026-12-07</li><li><a href="#2026-12-07--귀가의-별모빌-보유-카드와-귀환">귀가의 별모빌 보유 카드와 귀환</a></li><li><a href="#2026-12-07--별빛-임무지기-나리의-미션-정책">별빛 임무지기 나리의 미션 정책</a></li><li><a href="#2026-12-07--은하계-자리와-남은-별의-테스트-기준">은하계 자리와 남은 별의 테스트 기준</a></li><li><a href="#2026-12-07--남은-별의-성장과-배웅-결정-근거">남은 별의 성장과 배웅 결정 근거</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--작은-상점의-확장-카드">작은 상점의 확장 카드</a></li><li><a href="#2026-12-06--초반-은하계-확장-비용">초반 은하계 확장 비용</a></li><li><a href="#2026-12-06--dev-모드-전용-팝업">DEV 모드 전용 팝업</a></li><li><a href="#2026-12-06--공개판-dev-장면-선택-근거">공개판 DEV 장면 선택 근거</a></li><li><a href="#2026-12-06--마지막-관측-정책과-엽서-원고">마지막 관측 정책과 엽서 원고</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-설정-탐색과-설치물-효과표-확인">공개판 설정 탐색과 설치물 효과표 확인</a></li><li><a href="#2026-12-04--테스트판-377-설치물-효과-팝업-검증">테스트판 377 설치물 효과 팝업 검증</a></li><li><a href="#2026-12-04--설정-하위-팝업-탐색-검증">설정 하위 팝업 탐색 검증</a></li><li><a href="#2026-12-04--처음-안내와-설정-공개판-확인">처음 안내와 설정 공개판 확인</a></li><li><a href="#2026-12-04--테스트판-375-설정과-안내-검증">테스트판 375 설정과 안내 검증</a></li><li><a href="#2026-12-04--처음-안내-다시-보기-검증">처음 안내 다시 보기 검증</a></li><li><a href="#2026-12-04--별가구-안내-모션-테스트">별·가구 안내 모션 테스트</a></li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-03</li><li><a href="#2026-12-03--가구-장식-단서와-버튼-배치">가구 장식 단서와 버튼 배치</a></li><li><a href="#2026-12-03--메인-화면과-탭-전환">메인 화면과 탭 전환</a></li><li><a href="#2026-12-03--팝업-섹션-모션-토큰">팝업 섹션 모션 토큰</a></li><li><a href="#2026-12-03--공개-게임-라이선스">공개 게임 라이선스</a></li><li class="nav-date">2026-12-02</li><li><a href="#2026-12-02--탭-스크롤-여백-승인">탭 스크롤 여백 승인</a></li><li><a href="#2026-12-02--오늘-밤-별자리-위젯-최종-승인">오늘 밤 별자리 위젯 최종 승인</a></li><li><a href="#2026-12-02--앱-위젯-아이디어-요청">앱 위젯 아이디어 요청</a></li><li><a href="#2026-12-02--가구-꾸미기-요청과-확인-범위">가구 꾸미기 요청과 확인 범위</a></li><li><a href="#2026-12-02--목록-그룹과-면의-밝기-검토-근거">목록 그룹과 면의 밝기 검토 근거</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--공통-모션-토큰">공통 모션 토큰</a></li><li><a href="#2026-12-01--엽서와-아이콘-터치-반응-공개">엽서와 아이콘 터치 반응 공개</a></li><li><a href="#2026-12-01--엽서-개편-공개판">엽서 개편 공개판</a></li><li><a href="#2026-12-01--엽서-필터-배치-검토-비공개-테스트판">엽서 필터 배치 검토 (비공개 테스트판)</a></li><li><a href="#2026-12-01--도감의-엽서-탭과-공통-카드">도감의 엽서 탭과 공통 카드</a></li><li><a href="#2026-12-01--링크-공유-미리보기-공개-빌드">링크 공유 미리보기 공개 빌드</a></li><li><a href="#2026-12-01--공개-빌드-11381-549dfa07-버전-파일">공개 빌드 1.13.81-549dfa07 버전 파일</a></li><li><a href="#2026-12-01--탐험-수첩과-별빛-임무">탐험 수첩과 별빛 임무</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--모험-엽서-제목과-공통-ui">모험 엽서 제목과 공통 UI</a></li><li><a href="#2026-11-30--디자인라이선스-공개-빌드">디자인·라이선스 공개 빌드</a></li><li><a href="#2026-11-30--로컬-테스트판-라이선스와-출처">로컬 테스트판 라이선스와 출처</a></li><li><a href="#2026-11-30--게임-조작-아이콘">게임 조작 아이콘</a></li><li><a href="#2026-11-30--로컬-테스트판의-화면-간격과-별-성장-원화">로컬 테스트판의 화면 간격과 별 성장 원화</a></li><li><a href="#2026-11-30--화면-코멘트-반영-공개-배포">화면 코멘트 반영 공개 배포</a></li><li><a href="#2026-11-30--로컬-화면-코멘트">로컬 화면 코멘트</a></li><li><a href="#2026-11-30--별자리-달력-공개-배포">별자리 달력 공개 배포</a></li><li class="nav-date">2026-11-29</li><li><a href="#2026-11-29--공개-빌드-표기">공개 빌드 표기</a></li><li><a href="#2026-11-29--게임-공개-배포">게임 공개 배포</a></li><li><a href="#2026-11-29--게임-저장소-구조-정리">게임 저장소 구조 정리</a></li><li><a href="#2026-11-29--두-필자의-이야기-노트">두 필자의 이야기 노트</a></li><li><a href="#2026-11-29--문구와-행동-대조">문구와 행동 대조</a></li><li><a href="#2026-11-29--화면-위계-점검">화면 위계 점검</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--작은-상점의-혜택과-배경">작은 상점의 혜택과 배경</a></li><li><a href="#2026-11-28--정보-카드와-추천-별">정보 카드와 추천 별</a></li><li><a href="#2026-11-28--귀환-알림과-수집-날짜">귀환 알림과 수집 날짜</a></li><li><a href="#2026-11-28--보상-색상과-이야기-목록">보상 색상과 이야기 목록</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--공개-은하계-반복-배경">공개 은하계 반복 배경</a></li><li><a href="#제니의-캐릭터-설정">제니의 캐릭터 설정</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#원본-무결성">원본 무결성</a></li><li><a href="#상태-표기">상태 표기</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--루미나리모아">루미·나리·모아</a></li><li><a href="#디자인-가이드-출처">디자인 가이드 출처</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--일반-테스트와-dev-장면">일반 테스트와 DEV 장면</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--공개-47-재화-경로-검증">공개 47 재화 경로 검증</a></li><li><a href="#2026-12-18--9-5-보관함-추천-비교">9-5 보관함 추천 비교</a></li><li><a href="#2026-12-18--9단계-장기-성장-분석-근거">9단계 장기 성장 분석 근거</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--별-개성선호-선물-ux-근거">별 개성·선호 선물 UX 근거</a></li><li class="nav-date">2026-12-13</li><li><a href="#2026-12-13--성장-이야기-보완-근거">성장 이야기 보완 근거</a></li><li><a href="#2026-12-13--튜토리얼-테스트와-100레벨-검토의-근거">튜토리얼 테스트와 100레벨 검토의 근거</a></li><li><a href="#2026-12-13--튜토리얼과-성장-이야기-원고-출처">튜토리얼과 성장 이야기 원고 출처</a></li><li><a href="#2026-12-13--은하계-성장-지도-정보-우선순위-근거">은하계 성장 지도 정보 우선순위 근거</a></li><li><a href="#2026-12-13--빈-은하계-나리-추천-비교-근거">빈 은하계 나리 추천 비교 근거</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--5-12-공개-통합-배포-근거">5-12 공개 통합 배포 근거</a></li><li><a href="#2026-12-12--5-11-반복-플레이-검증-근거">5-11 반복 플레이 검증 근거</a></li><li><a href="#2026-12-12--5-10-도감-필터와-팝업-비교">5-10 도감 필터와 팝업 비교</a></li><li><a href="#2026-12-12--5-9-스크롤-비교-기준">5-9 스크롤 비교 기준</a></li><li><a href="#2026-12-12--5-8-성능-비교-자료">5-8 성능 비교 자료</a></li><li><a href="#2026-12-12--5-7-비교-기준">5-7 비교 기준</a></li><li><a href="#2026-12-12--5-5-화면-문구-비교-근거">5-5 화면 문구 비교 근거</a></li><li><a href="#2026-12-12--모아-가격과-5-4-분석-근거">모아 가격과 5-4 분석 근거</a></li><li><a href="#2026-12-12--5-3-경제-분석-근거">5-3 경제 분석 근거</a></li><li><a href="#2026-12-12--5-2-저장-오류-수정-근거">5-2 저장 오류 수정 근거</a></li><li><a href="#2026-12-12--5-2-점검-근거">5-2 점검 근거</a></li><li><a href="#2026-12-12--5-1-후속-근거-테스트판">5-1 후속 근거 (테스트판)</a></li><li><a href="#2026-12-12--5-1-정책-대조-근거">5-1 정책 대조 근거</a></li><li><a href="#2026-12-12--공간별-꾸미기-구현-근거-4-7-테스트판">공간별 꾸미기 구현 근거 (4-7 테스트판)</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--생활-감정선물장식-구현-근거">생활 감정/선물/장식 구현 근거</a></li><li class="nav-date">2026-12-07</li><li><a href="#2026-12-07--귀가의-별모빌-보유-카드와-귀환">귀가의 별모빌 보유 카드와 귀환</a></li><li><a href="#2026-12-07--별빛-임무지기-나리의-미션-정책">별빛 임무지기 나리의 미션 정책</a></li><li><a href="#2026-12-07--은하계-자리와-남은-별의-테스트-기준">은하계 자리와 남은 별의 테스트 기준</a></li><li><a href="#2026-12-07--남은-별의-성장과-배웅-결정-근거">남은 별의 성장과 배웅 결정 근거</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--작은-상점의-확장-카드">작은 상점의 확장 카드</a></li><li><a href="#2026-12-06--초반-은하계-확장-비용">초반 은하계 확장 비용</a></li><li><a href="#2026-12-06--dev-모드-전용-팝업">DEV 모드 전용 팝업</a></li><li><a href="#2026-12-06--공개판-dev-장면-선택-근거">공개판 DEV 장면 선택 근거</a></li><li><a href="#2026-12-06--마지막-관측-정책과-엽서-원고">마지막 관측 정책과 엽서 원고</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-설정-탐색과-설치물-효과표-확인">공개판 설정 탐색과 설치물 효과표 확인</a></li><li><a href="#2026-12-04--테스트판-377-설치물-효과-팝업-검증">테스트판 377 설치물 효과 팝업 검증</a></li><li><a href="#2026-12-04--설정-하위-팝업-탐색-검증">설정 하위 팝업 탐색 검증</a></li><li><a href="#2026-12-04--처음-안내와-설정-공개판-확인">처음 안내와 설정 공개판 확인</a></li><li><a href="#2026-12-04--테스트판-375-설정과-안내-검증">테스트판 375 설정과 안내 검증</a></li><li><a href="#2026-12-04--처음-안내-다시-보기-검증">처음 안내 다시 보기 검증</a></li><li><a href="#2026-12-04--별가구-안내-모션-테스트">별·가구 안내 모션 테스트</a></li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-03</li><li><a href="#2026-12-03--가구-장식-단서와-버튼-배치">가구 장식 단서와 버튼 배치</a></li><li><a href="#2026-12-03--메인-화면과-탭-전환">메인 화면과 탭 전환</a></li><li><a href="#2026-12-03--팝업-섹션-모션-토큰">팝업 섹션 모션 토큰</a></li><li><a href="#2026-12-03--공개-게임-라이선스">공개 게임 라이선스</a></li><li class="nav-date">2026-12-02</li><li><a href="#2026-12-02--탭-스크롤-여백-승인">탭 스크롤 여백 승인</a></li><li><a href="#2026-12-02--오늘-밤-별자리-위젯-최종-승인">오늘 밤 별자리 위젯 최종 승인</a></li><li><a href="#2026-12-02--앱-위젯-아이디어-요청">앱 위젯 아이디어 요청</a></li><li><a href="#2026-12-02--가구-꾸미기-요청과-확인-범위">가구 꾸미기 요청과 확인 범위</a></li><li><a href="#2026-12-02--목록-그룹과-면의-밝기-검토-근거">목록 그룹과 면의 밝기 검토 근거</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--공통-모션-토큰">공통 모션 토큰</a></li><li><a href="#2026-12-01--엽서와-아이콘-터치-반응-공개">엽서와 아이콘 터치 반응 공개</a></li><li><a href="#2026-12-01--엽서-개편-공개판">엽서 개편 공개판</a></li><li><a href="#2026-12-01--엽서-필터-배치-검토-비공개-테스트판">엽서 필터 배치 검토 (비공개 테스트판)</a></li><li><a href="#2026-12-01--도감의-엽서-탭과-공통-카드">도감의 엽서 탭과 공통 카드</a></li><li><a href="#2026-12-01--링크-공유-미리보기-공개-빌드">링크 공유 미리보기 공개 빌드</a></li><li><a href="#2026-12-01--공개-빌드-11381-549dfa07-버전-파일">공개 빌드 1.13.81-549dfa07 버전 파일</a></li><li><a href="#2026-12-01--탐험-수첩과-별빛-임무">탐험 수첩과 별빛 임무</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--모험-엽서-제목과-공통-ui">모험 엽서 제목과 공통 UI</a></li><li><a href="#2026-11-30--디자인라이선스-공개-빌드">디자인·라이선스 공개 빌드</a></li><li><a href="#2026-11-30--로컬-테스트판-라이선스와-출처">로컬 테스트판 라이선스와 출처</a></li><li><a href="#2026-11-30--게임-조작-아이콘">게임 조작 아이콘</a></li><li><a href="#2026-11-30--로컬-테스트판의-화면-간격과-별-성장-원화">로컬 테스트판의 화면 간격과 별 성장 원화</a></li><li><a href="#2026-11-30--화면-코멘트-반영-공개-배포">화면 코멘트 반영 공개 배포</a></li><li><a href="#2026-11-30--로컬-화면-코멘트">로컬 화면 코멘트</a></li><li><a href="#2026-11-30--별자리-달력-공개-배포">별자리 달력 공개 배포</a></li><li class="nav-date">2026-11-29</li><li><a href="#2026-11-29--공개-빌드-표기">공개 빌드 표기</a></li><li><a href="#2026-11-29--게임-공개-배포">게임 공개 배포</a></li><li><a href="#2026-11-29--게임-저장소-구조-정리">게임 저장소 구조 정리</a></li><li><a href="#2026-11-29--두-필자의-이야기-노트">두 필자의 이야기 노트</a></li><li><a href="#2026-11-29--문구와-행동-대조">문구와 행동 대조</a></li><li><a href="#2026-11-29--화면-위계-점검">화면 위계 점검</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--작은-상점의-혜택과-배경">작은 상점의 혜택과 배경</a></li><li><a href="#2026-11-28--정보-카드와-추천-별">정보 카드와 추천 별</a></li><li><a href="#2026-11-28--귀환-알림과-수집-날짜">귀환 알림과 수집 날짜</a></li><li><a href="#2026-11-28--보상-색상과-이야기-목록">보상 색상과 이야기 목록</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--공개-은하계-반복-배경">공개 은하계 반복 배경</a></li><li><a href="#제니의-캐릭터-설정">제니의 캐릭터 설정</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#원본-무결성">원본 무결성</a></li><li><a href="#상태-표기">상태 표기</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--루미나리모아">루미·나리·모아</a></li><li><a href="#디자인-가이드-출처">디자인 가이드 출처</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--일반-테스트와-dev-장면">일반 테스트와 DEV 장면</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>

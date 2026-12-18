@@ -15,22 +15,247 @@
 <div class="wiki-shell">
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html" aria-current="page">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="재화와-모험">재화와 모험</h1>
+<p><a id="economy101"></a></p>
+<h2 id="10-1--공개-47-재화-획득처와-소비처">10-1 · 공개 47 재화 획득처와 소비처</h2>
+<p>기준일·최종 수정일 2026-12-18 · <a href="sources.html#economy101">코드와 검증 근거</a> · <a href="ux-roadmap.html#economy101">로드맵</a></p>
+<p>공개판 구현을 기준으로 집계했다. 아래 수치는 결제·수령이 성공했을 때의 증감량이다. 과거 버전의 실험 수치와 구분한다. 별자리 관측 별빛, 경험치, 도안, 엽서 자체는 반짝이나 재료 잔액에 더하지 않는다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>구분</th>
+<th>새 게임</th>
+<th>늘어나는 경로</th>
+<th>줄어드는 경로</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>골드</td>
+<td>60</td>
+<td>별의 생산, 탐험 귀환</td>
+<td>은하계 확장, 일반·제작 설치물 강화, 장식 제작, 별빛 공방, 암석 구매</td>
+</tr>
+<tr class="even">
+<td>반짝이</td>
+<td>6</td>
+<td>쓰다듬기, 하루 드롭, 작은 부탁, 설치물 보너스</td>
+<td>모아 영입, 은하계 확장, 조합 재료 12종과 탐험 재료 2종 구매</td>
+</tr>
+<tr class="odd">
+<td>조합 재료</td>
+<td>그룹 9 · 희귀도 7 · 정수 27</td>
+<td>상점, 성장 이야기, 손님, 탐험 시 설치물 효과</td>
+<td>재료 지정 관측</td>
+</tr>
+<tr class="even">
+<td>탐험 재료</td>
+<td>세 종류 모두 0</td>
+<td>탐험 귀환, 상점</td>
+<td>설치물 제작, 장식 제작, 별 선물</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="골드-생산과-탐험-귀환">골드 생산과 탐험 귀환</h3>
+<ul>
+<li>은하계에 있는 별마다 보통 20초, 특별 30초, 희귀 40초에 도감 배열 순서에 따라 0·3·6초가 더해진다. 항법 비콘은 레벨당 2% 단축한다. 별마다 최대 30분 안에 끝나는 주기만 쌓인다. 보관·파견 중에는 생산이 멈추며 탐험 시간이 끝나도 수령해야 재개된다.</li>
+<li>주기당 기본량은 보통 6·특별 10·희귀 16에 별 레벨에서 1을 뺀 값을 더하고 은하계 보너스를 곱해 내림한 뒤 6으로 나눠 올린다. 달 착륙 포드는 레벨당 3%, 펄서 시계는 레벨 × 1.5를 올림한 %만큼 가산한다. 수령 시 정수 골드를 주고 소수 잔량은 이월한다.</li>
+<li>개별 수령과 모아 일괄 수령은 같은 생산분을 걷는다. 합치기는 두 별의 기존 생산분을 먼저 수령하고 배웅은 해당 별의 미정산 골드만 더한다. 별도의 합치기·배웅 골드 보상은 없다.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>탐험 장소와 파견 별 조건</th>
+<th style="text-align: right;">기본 시간</th>
+<th style="text-align: right;">골드</th>
+<th>귀환 재료 1개</th>
+<th>상점 1개 가격</th>
+<th>표본 캡슐 추가 정수</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>작은 소행성 · Lv.1 이상</td>
+<td style="text-align: right;">20초</td>
+<td style="text-align: right;">5</td>
+<td>소행성 암석 조각</td>
+<td>골드 6</td>
+<td>혜성 얼음</td>
+</tr>
+<tr class="even">
+<td>감람석 능선 · Lv.3 이상 이슬 속성</td>
+<td style="text-align: right;">45초</td>
+<td style="text-align: right;">8</td>
+<td>감람석 결정</td>
+<td>반짝이 2</td>
+<td>이슬</td>
+</tr>
+<tr class="odd">
+<td>달의 바다 · Lv.5 이상</td>
+<td style="text-align: right;">90초</td>
+<td style="text-align: right;">10</td>
+<td>달 현무암</td>
+<td>반짝이 3</td>
+<td>달빛</td>
+</tr>
+</tbody>
+</table></div>
+<p>일반 랜덤·장소 지정·서울 및 먼 하늘 지정 원정은 실제 방문한 장소로 한 번 정산한다. 출발 시 재화 차감은 없다. 장소별 두 발견 임무를 끝내도 반복 보상은 같다. 태양풍 감지기는 레벨 × 2.5를 올림한 %만큼 시간을 줄인다. 작은 돌의자·감람석 등불·달빛 선반을 배치하면 대응 장소 골드에 해당 설치물 레벨에서 1을 뺀 만큼 더한다. 운석 표본 캡슐을 배치하면 표의 정수를 Lv.1~5에서 1개, Lv.6~10에서 2개 더 준다.</p>
+<h3 id="반짝이-발생-조건">반짝이 발생 조건</h3>
+<p>날짜 경계는 한국 시간 자정이다. 각 효과는 해당 설치물을 배치해야 생긴다. 아래 L은 각 설치물의 레벨이며 나눗셈과 30% 계산은 올림한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>경로</th>
+<th>기본 지급과 제한</th>
+<th>설치물 추가 지급</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>쓰다듬기</td>
+<td>성공마다 1개, 공통 대기 1.1초</td>
+<td>별마다 하루 첫 교감에 미세중력 온실 L/2, 희귀 별은 별빛 분광기 L의 30% 추가</td>
+</tr>
+<tr class="even">
+<td>하루 반짝이</td>
+<td>생성일 다음 날부터 은하계에 있는 별마다 하루 1개. 미수령 드롭이 남으면 추가 생성하지 않는다</td>
+<td>생성 시 태양광 집광기 L/5 추가. 바닥·수첩·우주 먼지 포집기는 같은 드롭을 수령한다</td>
+</tr>
+<tr class="odd">
+<td>작은 부탁</td>
+<td>별마다 조건 충족 후 하루 한 번 3개</td>
+<td>심우주 송신기 L/2</td>
+</tr>
+<tr class="even">
+<td>골드 수령</td>
+<td>자체 지급 0</td>
+<td>오늘 첫 성공에 태양 관측기 2L. 우주 전파 수신기는 생산 가능한 별이 있을 때 은하계 전체에 5분당 L, 최대 30분 누적 후 수령</td>
+</tr>
+<tr class="odd">
+<td>같은 종류 합치기</td>
+<td>자체 지급 0. 선행 골드 수령 효과와 별도</td>
+<td>행성 고리 L/2, 결과가 Lv.3 이상이면 쌍성 관측기 L의 30% 추가</td>
+</tr>
+<tr class="even">
+<td>개별 별 성장 이야기</td>
+<td>해당 개체가 해당 화를 처음 읽을 때만</td>
+<td>궤도 기록 장치 L/2</td>
+</tr>
+<tr class="odd">
+<td>탐험 귀환</td>
+<td>현재 세 장소 기본 0</td>
+<td>재진입 열 차폐판 L의 30%, 오늘 첫 귀환은 혜성 얼음 시료 L 추가</td>
+</tr>
+<tr class="even">
+<td>새 엽서</td>
+<td>랜덤 탐험에서 해당 종의 열린 미수집 노선이 있으면 30% 추첨. 장소·별자리 지정은 제외</td>
+<td>새 엽서를 처음 저장할 때 데이터 회수 캡슐 L</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="조합-재료-12종">조합 재료 12종</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>재료</th>
+<th>새 게임 보유량</th>
+<th>상점 반짝이 단가</th>
+<th>지정 관측 1회</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>포근·몽글·반짝</td>
+<td>각 3</td>
+<td>각 8</td>
+<td>선택 그룹 1</td>
+</tr>
+<tr class="even">
+<td>보통·특별·희귀</td>
+<td>4·2·1</td>
+<td>10·18·30</td>
+<td>선택 희귀도 1</td>
+</tr>
+<tr class="odd">
+<td>혜성 얼음·햇살·달빛·이슬·잔불·별가루</td>
+<td>5·5·8·3·3·3</td>
+<td>각 3</td>
+<td>선택 정수 보통 3·특별 5·희귀 8</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>궤도 실험실은 희귀도 재료만 레벨당 2% 할인하고 가격을 올림한다. 미할인 상태에서 모든 재료를 사면 관측 한 번에 반짝이 27·41·62개가 든다. 조합이 성립해 관측을 시작할 때 차감한다. 무료 관측은 재료를 쓰지 않는다.</li>
+<li>은하계 Lv.10 성장 이야기 보상은 읽고 수령하면 햇살 3개를 한 번 준다. Lv.30부터 방문 손님 보상은 하루 한 번 혜성 얼음·햇살·달빛·이슬·잔불 중 당일 지정 정수 1개다. 별가루는 손님 순환에 없다.</li>
+<li>현행 탐험의 추가 정수는 위 표의 세 종류다. 새 게임에서 초기 지급분을 쓴 뒤 그룹·희귀도 재료와 별가루를 계속 보충하는 경로는 상점이다.</li>
+</ul>
+<h3 id="지출과-재고-경쟁">지출과 재고 경쟁</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>소비처</th>
+<th>조건과 비용</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>은하계 확장</td>
+<td>Lv.2~100 각 단계에서 골드 또는 반짝이 중 하나만 결제한다. 혼합 결제 불가. Lv.2는 240골드 또는 반짝이 80개, Lv.100은 122,850골드 또는 22,650개. 99회 모두 한 재화로 낼 때 각각 6,165,470골드 또는 1,148,805개</td>
+</tr>
+<tr class="even">
+<td>모아 영입</td>
+<td>반짝이 80개, 한 번. 영입 뒤 일괄 수령은 무료</td>
+</tr>
+<tr class="odd">
+<td>일반 설치물 20종</td>
+<td>임무로 획득. Lv.2~10 순서로 100·250·500·1,000·2,000·3,500·6,000·10,000·16,000골드. 한 종 39,350, 전체 787,000골드</td>
+</tr>
+<tr class="even">
+<td>제작 설치물 3종</td>
+<td>도안과 대응 재료 3개로 각 1회 제작. 강화는 현재 레벨 × 20골드. 한 종 900, 전체 2,700골드</td>
+</tr>
+<tr class="odd">
+<td>두 종류의 강화 조건</td>
+<td>목표 Lv.2~10에 필요한 은하계 레벨은 차례로 3·5·10·15·25·35·50·70·80. 배치·보관·재배치는 무료</td>
+</tr>
+<tr class="even">
+<td>설치물 장식</td>
+<td>설치물 Lv.2부터 23종별 첫 제작 시 기존형 120골드와 암석 2개 또는 결정·현무암 중 지정 재료 1개, 신규형 240골드와 지정 재료 3개. 두 종류 모두 만들면 총 8,280골드와 암석 40·결정 36·현무암 24개. 다시 적용할 때 무료</td>
+</tr>
+<tr class="odd">
+<td>별빛 공방</td>
+<td>은하계 Lv.10부터 배경 4종 15,000·15,000·50,000·100,000, 별빛 3종 각 3,000, 빛 효과 2종과 테두리 2종 각 8,000골드. 총 221,000골드. 소유한 외형은 재적용 무료</td>
+</tr>
+<tr class="even">
+<td>별에게 선물</td>
+<td>은하계에 있는 Lv.3 이상 별마다 하루 한 번, 선택한 탐험 재료 1개. 취향 일치 여부와 무관하게 같은 양을 쓰며 재화 환급은 없다</td>
+</tr>
+</tbody>
+</table></div>
+<p>제작 설치물과 장식을 전부 처음 만들 때 암석 43·결정 39·현무암 27개가 든다. 선물도 이 재고를 함께 쓴다. 상점 보충비는 실제 구매분에만 붙는다.</p>
+<h3 id="과거-저장에서만-이어지는-경로">과거 저장에서만 이어지는 경로</h3>
+<ul>
+<li>구 모험 귀환은 위성 온실에서 포근·보통 각 1, 혜성 얼음 2, 이슬 1, 반짝이 2를 준다. 태양풍 항로는 몽글·특별 각 1, 햇살 3, 잔불 1, 반짝이 3이다. 달 뒤편 성운은 반짝·희귀 각 1, 달빛 5, 별가루 1, 반짝이 5다. 첫 정수에 표본 캡슐 효과가 붙고 반짝이에는 파견 수와 별 레벨의 합에서 2를 뺀 값 및 해당 귀환·엽서 효과가 붙는다.</li>
+<li>기존 직접 탐사 기록의 귀환은 실제 주운 포근 1, 혜성 얼음 1, 이슬 2만 정산한다. 각 정수에 표본 캡슐 효과가 붙고 완료 시 혜성 얼음 시료 레벨만큼 반짝이를 준다.</li>
+<li>골드 필드가 없는 구 저장의 기본 보정값 180은 새 게임 지급액과 다르다. 구 저장에 이슬·잔불·별가루 필드가 빠져 있으면 각 누락분을 3개로 초기화한다. 고양이 저장 이관 시 반짝이는 기존 먹이 값(없거나 0이면 24, 음수는 0)을 따른다. 구 저장 변환, 가져오기, 개발용 데이터는 반복 수입에서 제외한다.</li>
+</ul>
+<p><strong>10-2 검토 항목</strong> · 접속 간격과 수령 횟수, 파견 별의 생산 중단, 쓰다듬기 횟수, 확장 결제 선택, 선물과 제작의 재료 경쟁을 분리해 비교한다. 위 집계만으로 과잉·부족을 판정하거나 비용을 바꾸지 않는다.</p>
 <p><a id="economy-64"></a></p>
 <h2 id="2026-12-15--6-4-마지막-확장-이후의-강화공방-통합-검증"><span class="heading-date">2026-12-15</span>6-4 마지막 확장 이후의 강화·공방 통합 검증</h2>
 <p><a href="#economy-62">6-2의 마지막 확장</a>과 <a href="design/screens.html#economy-63">6-3의 보유 설치물 진입</a>을 같은 저장에서 이어서 확인했다. 은하계 Lv.99, 별 12마리, 반짝이 22,650개, 보관한 행성 고리와 설치한 작은 돌의자 각각 Lv.9로 시작했다. 두 결제 방식은 별도 저장에서 실행했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>결제 경로</th>
 <th>Lv.100에서 확인한 선택과 잔액</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>한국어 · 반짝이 22,650개</td>
 <td>골드가 1개 부족해 반짝이로 확장했다. 남은 122,849골드에서 행성 고리 강화에 16,000, 작은 돌의자 강화에 180을 썼다. 첫 강화 뒤에는 지도에서 보유 설치물을 다시 열 수 있었고, 둘 다 Lv.10이 되자 버튼이 사라졌다. 지도에서 별빛 공방을 열어 라일락 성운을 구입한 뒤 골드 91,669, 반짝이 0, 소유 1건과 적용 상태를 확인했다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>영어 · 골드 122,850개</td>
 <td>정확한 비용으로 확장해 골드 0, 반짝이 22,650개가 남았다. 지도에서 보유 설치물 탭을 열 수 있었고 행성 고리의 강화 버튼에는 16,000골드 부족이 표시됐다. 새 탭에서도 잔액과 두 가구의 Lv.9가 유지됐다.</td>
 </tr>
@@ -42,25 +267,25 @@
 <p><a href="https://github.com/crazyjamy/dustgame/tree/fbba7c1816a1db2fb17d6809612b4bd6421efb21/web">공개 32 코드</a>를 로컬 Chromium 360×740 터치 환경에서 실행했다. 별 12마리, Lv.1 행성 고리를 보관한 격리 저장 하나로 확인했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>진입 경로</th>
 <th>화면에서 확인한 결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>Lv.99 설정 → 은하계 성장 지도</td>
 <td>골드 버튼에 비용 122,850, 보유 122,849, 1 부족이 표시되고 비활성화됐다. 반짝이 버튼에 22,650개와 확장 후 0이 표시됐다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>반짝이로 확장 → 새로고침 → 성장 지도</td>
 <td>Lv.100, 별 자리 12/200, 확장 버튼 0개. 반짝이는 0개, 골드는 122,849개였다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>성장 지도 → 별빛 공방 열기 → 라일락 성운 → 구매 확인</td>
 <td>15,000골드를 사용했다. 새로고침 후에도 소유와 현재 공간 적용이 유지됐다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>공방 닫기 → 보관함 → 보유 설치물 → 행성 고리 → 강화 관리</td>
 <td>100골드로 Lv.1에서 2로 강화했다. 최종 새로고침 후 107,749골드, 반짝이 0개, 별 12마리, 가구 Lv.2를 확인했다.</td>
 </tr>
@@ -72,7 +297,7 @@
 <p><a href="https://github.com/crazyjamy/dustgame/tree/fbba7c1816a1db2fb17d6809612b4bd6421efb21/web">공개 32 코드</a>의 골드 수령·은하계 확장·일반 가구 강화 함수를 로컬에서 실행했다. 각 행은 그 레벨에서 시작한 독립 상태다. 초기 잔액 0, 생산 가구 없음, 경험치 0, 도감 데이터 순서대로 서로 다른 별을 최대 2·12·50마리 배치했다. 자리보다 많으면 자릿수까지만 채웠다. 8시간마다 3회 별별 수령했으며 회당 적립 상한은 30분이다. 탐험이나 이야기 보상은 더하지 않았다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th style="text-align: right;">현재 레벨</th>
 <th style="text-align: right;">2마리 한도 일수입</th>
 <th style="text-align: right;">12마리 한도 일수입</th>
@@ -83,7 +308,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">594</td>
 <td style="text-align: right;">594</td>
@@ -92,7 +317,7 @@
 <td style="text-align: right;">80</td>
 <td style="text-align: right;">354</td>
 </tr>
-<tr>
+<tr class="even">
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">1,026</td>
 <td style="text-align: right;">4,932</td>
@@ -101,7 +326,7 @@
 <td style="text-align: right;">1,500</td>
 <td style="text-align: right;">132</td>
 </tr>
-<tr>
+<tr class="odd">
 <td style="text-align: right;">10</td>
 <td style="text-align: right;">1,026</td>
 <td style="text-align: right;">6,213</td>
@@ -110,7 +335,7 @@
 <td style="text-align: right;">2,625</td>
 <td style="text-align: right;">-4,727</td>
 </tr>
-<tr>
+<tr class="even">
 <td style="text-align: right;">25</td>
 <td style="text-align: right;">1,026</td>
 <td style="text-align: right;">6,213</td>
@@ -119,7 +344,7 @@
 <td style="text-align: right;">6,000</td>
 <td style="text-align: right;">-25,987</td>
 </tr>
-<tr>
+<tr class="odd">
 <td style="text-align: right;">50</td>
 <td style="text-align: right;">1,188</td>
 <td style="text-align: right;">6,867</td>
@@ -128,7 +353,7 @@
 <td style="text-align: right;">11,625</td>
 <td style="text-align: right;">-55,963</td>
 </tr>
-<tr>
+<tr class="even">
 <td style="text-align: right;">90</td>
 <td style="text-align: right;">1,188</td>
 <td style="text-align: right;">7,242</td>
@@ -137,7 +362,7 @@
 <td style="text-align: right;">20,625</td>
 <td style="text-align: right;">-104,588</td>
 </tr>
-<tr>
+<tr class="odd">
 <td style="text-align: right;">99</td>
 <td style="text-align: right;">1,458</td>
 <td style="text-align: right;">8,430</td>
@@ -146,7 +371,7 @@
 <td style="text-align: right;">22,650</td>
 <td style="text-align: right;">-114,420</td>
 </tr>
-<tr>
+<tr class="even">
 <td style="text-align: right;">100</td>
 <td style="text-align: right;">1,458</td>
 <td style="text-align: right;">8,430</td>
@@ -175,24 +400,24 @@
 <p>테스트판에서 지정 목적지의 두 발견 임무를 모두 마치면 출발 전에 보유 재료로 할 수 있는 일을 기존 설명 스타일로 표시한다. 행동 버튼은 귀환 결과의 기존 추천을 사용한다. 보상량과 제작·선물 비용은 그대로다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>작은 소행성 2/2 검증 상태</th>
 <th>출발 전 안내</th>
 <th>보상 수령 후 실제 도착 화면</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>작은 돌의자 미제작, 암석 조각 2개</td>
 <td>제작까지 1개 남음</td>
 <td>조각 1개를 받아 3/3. ‘제작하러 가기’로 돌의자의 ‘제작하고 놓기’에 도착</td>
 </tr>
-<tr>
+<tr class="even">
 <td>작은 돌의자 장식 제작 가능</td>
 <td>돌의자 장식을 만들 수 있음</td>
 <td>‘장식 살펴보기’로 장식 변경 화면에 도착. 납작돌 발판은 조각 2개·120골드로 제작 가능, 골드가 부족한 암석 표면 패턴은 비활성</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>현재 선물 가능한 별 모두 당일 수령 완료</td>
 <td>남은 재료는 내일 선물에 사용 가능</td>
 <td>‘기록으로’만 표시. 탐험 일지에서 지정 탐험과 골드 +5·암석 조각 +1 확인</td>
@@ -205,7 +430,7 @@
 <p>공개 <code>dd2dc04</code>의 파견·수령 함수로 세 장소 × 다섯 설치 상태 × 10회를 실행했다. 서로 다른 두 발견을 마친 타이탄 Lv.5, 은하계 Lv.1, 동일 목적지 지정, 즉시 수령·재출발 가정이다. 고강화 상태는 효과 비교를 위해 설정했다. 150회 모두 재료가 1개씩 늘었고 두 번째 수령 시도는 거절됐다. 실제 이용 통계와 별개다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>장소</th>
 <th>기본 시간 / 골드</th>
 <th>분당 골드 / 재료</th>
@@ -215,7 +440,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>작은 소행성</td>
 <td>20초 / 5</td>
 <td>15 / 3</td>
@@ -223,7 +448,7 @@
 <td>5</td>
 <td>15초</td>
 </tr>
-<tr>
+<tr class="even">
 <td>감람석 능선</td>
 <td>45초 / 8</td>
 <td>10.67 / 1.33</td>
@@ -231,7 +456,7 @@
 <td>8</td>
 <td>33.75초</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>달의 바다</td>
 <td>90초 / 10</td>
 <td>6.67 / 0.67</td>
@@ -280,29 +505,29 @@
 <p>하루 3회, 만석, 가능할 때마다 한 번 합치고 빈자리 보충, 바닥 반짝이 수령, 다른 반짝이 소비 없음으로 비교했다. 시드 10개의 중앙값이다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th style="text-align: right;">변경 전</th>
 <th style="text-align: right;">변경 후</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>모아 영입 회차</td>
 <td style="text-align: right;">29</td>
 <td style="text-align: right;">23</td>
 </tr>
-<tr>
+<tr class="even">
 <td>영입까지 개별 골드 수령 입력</td>
 <td style="text-align: right;">354</td>
 <td style="text-align: right;">232</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>첫 30일 골드 수령 입력</td>
 <td style="text-align: right;">415</td>
 <td style="text-align: right;">299</td>
 </tr>
-<tr>
+<tr class="even">
 <td>30일 은하계 레벨</td>
 <td style="text-align: right;">36</td>
 <td style="text-align: right;">36</td>
@@ -317,7 +542,7 @@
 <p>무료 무작위 탄생으로 빈자리를 채우고 항법 비콘·달 착륙 포드·펄서 시계를 조건에 맞춰 획득해 우선 강화했다. 모든 생산 골드를 받고 방문당 한 번까지 골드로 확장했다. 기본 조건은 8시간 간격이다. 각 행은 시드 5개 중앙값이다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>조건</th>
 <th style="text-align: right;">7일 레벨</th>
 <th style="text-align: right;">30일 레벨</th>
@@ -326,56 +551,56 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>하루 1회</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">12</td>
 <td style="text-align: right;">34</td>
 <td style="text-align: right;">202</td>
 </tr>
-<tr>
+<tr class="even">
 <td>하루 3회</td>
 <td style="text-align: right;">9</td>
 <td style="text-align: right;">34</td>
 <td style="text-align: right;">100</td>
 <td style="text-align: right;">202</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>하루 6회</td>
 <td style="text-align: right;">16</td>
 <td style="text-align: right;">77</td>
 <td style="text-align: right;">100</td>
 <td style="text-align: right;">202</td>
 </tr>
-<tr>
+<tr class="even">
 <td>하루 3회, 5분 간격으로 몰아서</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">16</td>
 <td style="text-align: right;">47</td>
 <td style="text-align: right;">455</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>하루 3회, 절반만 배치</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">18</td>
 <td style="text-align: right;">55</td>
 <td style="text-align: right;">402</td>
 </tr>
-<tr>
+<tr class="even">
 <td>하루 3회, 최대 12마리</td>
 <td style="text-align: right;">8</td>
 <td style="text-align: right;">19</td>
 <td style="text-align: right;">35</td>
 <td style="text-align: right;">365일 이내 미도달</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>하루 3회, 최대 24마리</td>
 <td style="text-align: right;">9</td>
 <td style="text-align: right;">26</td>
 <td style="text-align: right;">49</td>
 <td style="text-align: right;">705</td>
 </tr>
-<tr>
+<tr class="even">
 <td>하루 3회, 최대 50마리</td>
 <td style="text-align: right;">9</td>
 <td style="text-align: right;">33</td>
@@ -389,7 +614,7 @@
 <p>하루 3회 만석에서 다른 반짝이 지출 없이 바닥 드롭을 매일 전부 받았다. 영입 전에는 별 한 마리마다 성공한 수령 1회, 영입 다음 회차부터 모아 일괄 수령 1회로 센다. 화면 이동·교감·조합·반짝이 줍기는 제외했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>조건</th>
 <th style="text-align: right;">모아 영입 회차</th>
 <th style="text-align: right;">영입까지 골드 수령 입력</th>
@@ -397,19 +622,19 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>모아 없음</td>
 <td style="text-align: right;">—</td>
 <td style="text-align: right;">—</td>
 <td style="text-align: right;">3,098</td>
 </tr>
-<tr>
+<tr class="even">
 <td>120개 모이는 즉시 영입</td>
 <td style="text-align: right;">29</td>
 <td style="text-align: right;">354</td>
 <td style="text-align: right;">415</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>방문마다 5번 쓰다듬고 영입</td>
 <td style="text-align: right;">16</td>
 <td style="text-align: right;">120</td>
@@ -436,39 +661,39 @@
 <p><a href="https://github.com/crazyjamy/dustgame/commit/d5676245d1e0903fb79f8b82a3b3c4997cbc65e7">테스트 d5676245d1e0903fb79f8b82a3b3c4997cbc65e7</a> · <a href="room-furniture.html#studio41">성장 지도와 이용 경로</a>. 은하계 Lv.10부터 골드로 구매한다. 반짝이, 생산량, 별·가구 자리, 장식 제작 재료에는 영향이 없다. 소장·사용 내역은 게임 기록 및 내보내기에 포함된다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>분류</th>
 <th>품목</th>
 <th style="text-align: right;">개당 골드</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>별빛</td>
 <td>꿀빛 별가루, 얼음 결정, 장밋빛 별</td>
 <td style="text-align: right;">3,000</td>
 </tr>
-<tr>
+<tr class="even">
 <td>빛 효과</td>
 <td>한밤의 유성우, 반딧불의 춤</td>
 <td style="text-align: right;">8,000</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>외곽 장식</td>
 <td>금빛 궤도, 초승달 화관</td>
 <td style="text-align: right;">8,000</td>
 </tr>
-<tr>
+<tr class="even">
 <td>배경</td>
 <td>라일락 성운, 청록빛 물결</td>
 <td style="text-align: right;">15,000</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>특별 배경</td>
 <td>푸른 일식</td>
 <td style="text-align: right;">50,000</td>
 </tr>
-<tr>
+<tr class="even">
 <td>전설 테마</td>
 <td>여명의 은하수</td>
 <td style="text-align: right;">100,000</td>
@@ -497,29 +722,29 @@
 <h2 id="반짝이와-골드-사용-구분--공개-및-테스트-차이">반짝이와 골드 사용 구분 · 공개 및 테스트 차이</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>골드</th>
 <th>반짝이</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td><strong>은하계를 발전시키는 재화</strong></td>
 <td><strong>별을 만나고 교감하는 재화</strong></td>
 </tr>
-<tr>
+<tr class="even">
 <td>은하계 확장</td>
 <td>별 조합 재료</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>설치물 강화</td>
 <td>희귀 재료 획득</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장식 제작</td>
 <td>요정 획득</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>탐험 재료 구매</td>
 <td>선택형 성장 지원</td>
 </tr>
@@ -529,44 +754,44 @@
 <p>골드는 은하계와 설치물을 키우고 꾸미는 데 쓰고, 반짝이는 원하는 별의 조합 재료를 준비하거나 골드 수집 요정 모아를 데려오는 데 쓴다. 상점의 탐험 재료와 은하계 확장에는 아래 결제 규칙을 적용한다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>플레이어 행동</th>
 <th>사용하는 재화</th>
 <th>결제 기준</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>설치물 강화</td>
 <td>골드</td>
 <td>일반 설치물과 제작 가구는 각 강화 가격표를 따른다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장식 최초 제작</td>
 <td>지정 재료 + 골드</td>
 <td>기존형 120골드, 추가형 240골드. 보유 장식 재장착과 기본 모습 복귀는 무료다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>별 조합 재료 구매</td>
 <td>반짝이</td>
 <td>그룹·희귀도·정수를 구매한다. 조합할 때는 보유 재료를 사용한다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>골드 수집 요정 모아 영입</td>
 <td>반짝이</td>
 <td>테스트 80개, 공개 120개로 한 번 영입한다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>별빛 공방 소장품 구매</td>
 <td>골드</td>
 <td>테스트판 Lv.10부터. 한 번 구매 후 다른 공간에서도 무료 적용한다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>탐험 재료 구매</td>
 <td>품목별 지정 재화</td>
 <td>소행성 암석 조각은 6골드, 감람석 결정은 반짝이 2개, 달 현무암은 반짝이 3개다(각 1개 기준).</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하계 확장</td>
 <td>골드 또는 반짝이</td>
 <td>모든 확장에서 플레이어가 한 종류를 골라 전액 결제한다. 두 잔액을 합산하거나 부족분을 자동 대체하지 않는다.</td>
@@ -621,7 +846,7 @@
 <h3 id="재료-경제">재료 경제</h3>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>재료</th>
 <th style="text-align: right;">기본 시간</th>
 <th>진입</th>
@@ -632,7 +857,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>소행성 암석</td>
 <td style="text-align: right;">20초</td>
 <td>Lv.1, 50종</td>
@@ -641,7 +866,7 @@
 <td style="text-align: right;">24</td>
 <td style="text-align: right;">43</td>
 </tr>
-<tr>
+<tr class="even">
 <td>감람석</td>
 <td style="text-align: right;">45초</td>
 <td>Lv.3 이슬 정수 8종</td>
@@ -650,7 +875,7 @@
 <td style="text-align: right;">27</td>
 <td style="text-align: right;">39</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>달 현무암</td>
 <td style="text-align: right;">90초</td>
 <td>Lv.5 50종</td>
@@ -659,7 +884,7 @@
 <td style="text-align: right;">18</td>
 <td style="text-align: right;">27</td>
 </tr>
-<tr>
+<tr class="even">
 <td>합계</td>
 <td style="text-align: right;"></td>
 <td></td>
@@ -682,7 +907,7 @@
 <p>기존 이름·ID·성격·대표 대사와 <a href="#surplus-material-audit">선호 재료 분류</a>를 대조했다. 아래 두 선물 대사는 신규 초안(일반/선호 각 50개). 기존 개별 전용 모션이 있는 5종은 우선 재사용하되, 별 자체의 공통 움직임과 표정만 쓰고 쓰다듬기/설치물 판정은 발동하지 않는다. 나머지 45종은 실제 성격 5개 유형의 공통 반응을 사용. 로제타·아이오·베가의 전용 쓰다듬기 반응은 선물 보상과 분리. 일반 선물은 부드러운 고마움, 선호는 같은 행동의 강도/눈빛 차이 및 취향 발견 안내. 대사는 실제 선물 재료와 관계없이 일반 대사가 맞아야 하며, 선호 대사는 해당 재료 고정. 손발 추가 금지, 1~1.5초 모션 제안, reduced motion은 정적 표정·문구. 한영 현지화 및 실제 모션 구현은 승인 후 별도.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>별/ID</th>
 <th>기존 성격 · 대표 대사</th>
 <th>선호 재료</th>
@@ -692,7 +917,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>솔라 (<code>crumb</code>)</td>
 <td>조용한 관찰자 · 나 여기 있어.</td>
 <td>소행성 암석</td>
@@ -700,7 +925,7 @@
 <td>고마워. 여기 같이 있자.</td>
 <td>이 작은 돌, 내 옆에 놓아도 돼?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>움브라 (<code>soot</code>)</td>
 <td>느긋한 꿈꾸미 · 같이 뒹굴자.</td>
 <td>소행성 암석</td>
@@ -708,7 +933,7 @@
 <td>오, 나한테? 고마워!</td>
 <td>이 돌이랑 한 바퀴 굴러볼래!</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>로제타 (<code>pink</code>)</td>
 <td>수줍은 다정함 · 조금 부끄러워.</td>
 <td>감람석</td>
@@ -716,7 +941,7 @@
 <td>나한테 주는 거야? 고마워.</td>
 <td>이 빛도… 우리 이야기에 넣어도 돼?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>네뷸라 (<code>puff</code>)</td>
 <td>장난꾸러기 · 기분이 포포해!</td>
 <td>달 현무암</td>
@@ -724,7 +949,7 @@
 <td>와! 같이 발견한 기분이야.</td>
 <td>딩동! 이 돌에도 바람 소리가 숨어 있을까?</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>리라 (<code>violet</code>)</td>
 <td>호기심 수집가 · 좋은 꿈 꿨어?</td>
 <td>감람석</td>
@@ -732,7 +957,7 @@
 <td>조용히 곁에 둘게.</td>
 <td>이 빛이면 좋은 꿈을 꾸겠어.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시리온 (<code>star</code>)</td>
 <td>조용한 관찰자 · 너도 반짝여.</td>
 <td>달 현무암</td>
@@ -740,7 +965,7 @@
 <td>네가 발견한 곳도 들려줘.</td>
 <td>이 돌에 작은 길을 그려볼까?</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아이오 (<code>milk</code>)</td>
 <td>느긋한 꿈꾸미 · 조금만 더 누울래.</td>
 <td>달 현무암</td>
@@ -748,7 +973,7 @@
 <td>고마워. 여기서 같이 쉬자.</td>
 <td>돌이 식기 전에 옆에 누워볼래.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>베가 (<code>toast</code>)</td>
 <td>수줍은 다정함 · 오늘도 바삭한 기분!</td>
 <td>달 현무암</td>
@@ -756,7 +981,7 @@
 <td>오늘 좋은 일이 하나 더 생겼네.</td>
 <td>내일 아침에도 이 돌을 보고 인사할래!</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>청휘성 (<code>sprout</code>)</td>
 <td>장난꾸러기 · 나도 조금씩 자라.</td>
 <td>소행성 암석</td>
@@ -764,7 +989,7 @@
 <td>새로운 친구가 생겼다!</td>
 <td>이 돌 옆에서 나도 조금 더 자랄래!</td>
 </tr>
-<tr>
+<tr class="even">
 <td>미라 (<code>moss</code>)</td>
 <td>호기심 수집가 · 서두르지 않아도 돼.</td>
 <td>소행성 암석</td>
@@ -772,7 +997,7 @@
 <td>서두르지 않고 들여다볼게.</td>
 <td>오래된 돌이네. 천천히 살펴볼게.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>구상성단 (<code>cloud</code>)</td>
 <td>조용한 관찰자 · 잠깐 쉬어 갈까?</td>
 <td>소행성 암석</td>
@@ -780,7 +1005,7 @@
 <td>너도 잠깐 쉬었다 가.</td>
 <td>이 돌에도 편히 쉴 자리를 내줄래.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장밋빛성 (<code>peach</code>)</td>
 <td>느긋한 꿈꾸미 · 좋아하는 마음이야.</td>
 <td>감람석</td>
@@ -788,7 +1013,7 @@
 <td>좋아하는 마음을 나눠줘서 고마워.</td>
 <td>이 빛을 나누니까 마음이 말랑해져.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>루나 (<code>mint</code>)</td>
 <td>수줍은 다정함 · 살랑, 기분 전환!</td>
 <td>소행성 암석</td>
@@ -796,7 +1021,7 @@
 <td>살랑, 새로운 기분이야.</td>
 <td>돌이 가리키는 쪽으로 가볼까?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>적색거성 (<code>coral</code>)</td>
 <td>장난꾸러기 · 작은 소리도 들려.</td>
 <td>감람석</td>
@@ -804,7 +1029,7 @@
 <td>우와, 재미있는 발견이다!</td>
 <td>이 결정에 웃음소리를 담아볼까?</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>카펠라 (<code>clover</code>)</td>
 <td>호기심 수집가 · 행운 하나 나눠줄게.</td>
 <td>소행성 암석</td>
@@ -812,7 +1037,7 @@
 <td>좋은 일이 하나 더 생겼어.</td>
 <td>오늘의 작은 행운은 이 돌이네.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>설원성 (<code>snow</code>)</td>
 <td>조용한 관찰자 · 차가워도 마음은 포근.</td>
 <td>감람석</td>
@@ -820,7 +1045,7 @@
 <td>내 곁에 조용히 둘게.</td>
 <td>차가운 빛인데 마음은 포근해.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>셀레네 (<code>dew</code>)</td>
 <td>느긋한 꿈꾸미 · 또르르, 여기까지 왔어.</td>
 <td>소행성 암석</td>
@@ -828,7 +1053,7 @@
 <td>어디에서 왔는지 궁금해.</td>
 <td>또르르, 돌 옆에 도착했어!</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양핵 (<code>tangerine</code>)</td>
 <td>수줍은 다정함 · 오늘은 상큼한 하루.</td>
 <td>달 현무암</td>
@@ -836,7 +1061,7 @@
 <td>오늘 기분이 한결 상큼해.</td>
 <td>검은 돌 옆에 있으니 내가 더 노랗네!</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>해왕성 (<code>night</code>)</td>
 <td>장난꾸러기 · 불 꺼도 괜찮아.</td>
 <td>달 현무암</td>
@@ -844,7 +1069,7 @@
 <td>불을 끄기 전에 네 선물을 봤어.</td>
 <td>어두운 돌이라 더 잘 보여. 같이 밤을 보낼래?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>백색왜성 (<code>opal</code>)</td>
 <td>호기심 수집가 · 다른 빛도 나답지.</td>
 <td>감람석</td>
@@ -852,7 +1077,7 @@
 <td>오늘은 이런 빛도 좋아.</td>
 <td>결정의 다른 빛도 전부 나답네.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>타이탄 (<code>linen</code>)</td>
 <td>조용한 관찰자 · 조금 구겨져도 괜찮아.</td>
 <td>소행성 암석</td>
@@ -860,7 +1085,7 @@
 <td>조금 구겨져도 함께 둘게.</td>
 <td>이 돌은 모양이 달라도 편안해 보여.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>목성 (<code>cookie</code>)</td>
 <td>느긋한 꿈꾸미 · 남은 조각도 소중해.</td>
 <td>소행성 암석</td>
@@ -868,7 +1093,7 @@
 <td>남겨둔 조각을 나눠줘서 고마워.</td>
 <td>작은 부스러기 같은 돌도 소중하지.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하수 (<code>puddle</code>)</td>
 <td>수줍은 다정함 · 빠져도 다시 둥실.</td>
 <td>달 현무암</td>
@@ -876,7 +1101,7 @@
 <td>고마워… 함께 둥실 떠볼까?</td>
 <td>이 돌도 물결 위로 둥실 떠올랐으면.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양풍 (<code>breeze</code>)</td>
 <td>장난꾸러기 · 천천히 와도 돼.</td>
 <td>감람석</td>
@@ -884,7 +1109,7 @@
 <td>천천히 와도 반가운 선물이야.</td>
 <td>결정 사이로 바람이 지나갈 것 같아!</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>황금성 (<code>honey</code>)</td>
 <td>호기심 수집가 · 마음은 천천히 녹아.</td>
 <td>감람석</td>
@@ -892,7 +1117,7 @@
 <td>오래오래 바라볼게.</td>
 <td>결정 안에 따뜻한 빛이 천천히 녹는 것 같아.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중성자별 (<code>ash</code>)</td>
 <td>조용한 관찰자 · 지워져도 남는 게 있어.</td>
 <td>달 현무암</td>
@@ -900,7 +1125,7 @@
 <td>작은 흔적을 기억할게.</td>
 <td>검은 돌에도 오래 남은 흔적이 있네.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>코마 (<code>bubble</code>)</td>
 <td>느긋한 꿈꾸미 · 작은 기쁨도 보글보글.</td>
 <td>달 현무암</td>
@@ -908,7 +1133,7 @@
 <td>작은 기쁨을 하나 더 모았어.</td>
 <td>보글보글! 검은 돌 위에 기쁨이 솟아.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장미성운 (<code>petal</code>)</td>
 <td>수줍은 다정함 · 계절이 달라도 피어.</td>
 <td>소행성 암석</td>
@@ -916,7 +1141,7 @@
 <td>어느 계절에도 곁에 둘게.</td>
 <td>이 돌에 작은 꽃을 피우고 싶어.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>왜행성 (<code>sesame</code>)</td>
 <td>장난꾸러기 · 작아도 잘 보여.</td>
 <td>감람석</td>
@@ -924,7 +1149,7 @@
 <td>작아도 반짝이는 선물이야.</td>
 <td>작은 결정도 이렇게 잘 보이네!</td>
 </tr>
-<tr>
+<tr class="even">
 <td>유로파 (<code>cocoa</code>)</td>
 <td>호기심 수집가 · 오늘도 따뜻하게.</td>
 <td>소행성 암석</td>
@@ -932,7 +1157,7 @@
 <td>따뜻한 마음이 전해졌어.</td>
 <td>이 돌은 먼 곳에서 따뜻한 이야기를 품고 왔을까?</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>헬리아 (<code>lemon</code>)</td>
 <td>조용한 관찰자 · 조금 새콤해도 좋아.</td>
 <td>소행성 암석</td>
@@ -940,7 +1165,7 @@
 <td>조금 새콤한 기쁨이야.</td>
 <td>돌 위에 햇살이 앉았으면 좋겠다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스텔라 (<code>lavender</code>)</td>
 <td>느긋한 꿈꾸미 · 쉬어가도 노래야.</td>
 <td>소행성 암석</td>
@@ -948,7 +1173,7 @@
 <td>조용히 쉬면서 바라볼래.</td>
 <td>이 돌 옆에서 잠깐 쉬어도 노래는 이어져.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>트리톤 (<code>seafoam</code>)</td>
 <td>수줍은 다정함 · 왔다 갔다 해도 괜찮아.</td>
 <td>달 현무암</td>
@@ -956,7 +1181,7 @@
 <td>왔다 갔다 해도 여기 놓아둘게.</td>
 <td>검은 돌에도 먼 바다의 소리가 있을까?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>소행성 (<code>chestnut</code>)</td>
 <td>장난꾸러기 · 가시 안에도 온기가 있어.</td>
 <td>감람석</td>
@@ -964,7 +1189,7 @@
 <td>겉이 달라도 속은 따뜻하네.</td>
 <td>결정 속 빛이 가시 사이로 들어왔어!</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아리아 (<code>lily</code>)</td>
 <td>호기심 수집가 · 작은 소리로 불러줘.</td>
 <td>감람석</td>
@@ -972,7 +1197,7 @@
 <td>작은 목소리로 고마워.</td>
 <td>결정이 작은 종소리를 내는 것 같아.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>나비성운 (<code>butterfly</code>)</td>
 <td>조용한 관찰자 · 다르게 접혀도 날아.</td>
 <td>달 현무암</td>
@@ -980,7 +1205,7 @@
 <td>다른 모양도 함께 간직할게.</td>
 <td>검은 돌 위에 쉬었다가 다시 날아갈래.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>얼음위성 (<code>sugar</code>)</td>
 <td>느긋한 꿈꾸미 · 모서리도 내 모습이야.</td>
 <td>달 현무암</td>
@@ -988,7 +1213,7 @@
 <td>이 모양 그대로 좋아.</td>
 <td>돌의 모서리도 내 모양처럼 예뻐.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>전파별 (<code>mushroom</code>)</td>
 <td>수줍은 다정함 · 비 오는 날도 놀자.</td>
 <td>소행성 암석</td>
@@ -996,7 +1221,7 @@
 <td>비 오는 날에도 함께 놀자.</td>
 <td>돌 아래 작은 쉼터가 생겼으면 좋겠다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>오로라 (<code>aurora</code>)</td>
 <td>장난꾸러기 · 한 가지로 정하지 않아도 돼.</td>
 <td>감람석</td>
@@ -1004,7 +1229,7 @@
 <td>오늘은 새로운 색이 생겼어!</td>
 <td>결정을 돌리면 또 다른 빛이 나올까?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>아이손 (<code>comet</code>)</td>
 <td>호기심 수집가 · 뒤따라온 것도 빛이야.</td>
 <td>소행성 암석</td>
@@ -1012,7 +1237,7 @@
 <td>뒤따라온 작은 빛도 고마워.</td>
 <td>이 돌에도 지나온 길이 남아 있겠지?</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>펄서 (<code>lullaby</code>)</td>
 <td>조용한 관찰자 · 졸리면 기대도 돼.</td>
 <td>소행성 암석</td>
@@ -1020,7 +1245,7 @@
 <td>졸리면 내 곁에 기대도 돼.</td>
 <td>이 돌 옆에서 조용히 콧노래를 부를게.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중력파 (<code>ripple</code>)</td>
 <td>느긋한 꿈꾸미 · 흔들려도 이어져.</td>
 <td>소행성 암석</td>
@@ -1028,7 +1253,7 @@
 <td>조금 흔들려도 함께 있을게.</td>
 <td>돌 옆에 작은 물결이 번지는 기분이야.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>초신성 (<code>flame</code>)</td>
 <td>수줍은 다정함 · 작게 타도 따뜻해.</td>
 <td>달 현무암</td>
@@ -1036,7 +1261,7 @@
 <td>따뜻한 마음을 받았어.</td>
 <td>검은 돌에도 작은 온기가 남았을까?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스피카 (<code>pearl</code>)</td>
 <td>장난꾸러기 · 천천히 반짝여도 돼.</td>
 <td>감람석</td>
@@ -1044,7 +1269,7 @@
 <td>서두르지 않고 반짝여볼래.</td>
 <td>결정도 천천히 반짝이면 더 예쁘겠다!</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>산개성단 (<code>dandelion</code>)</td>
 <td>호기심 수집가 · 어디에 내려도 시작이야.</td>
 <td>감람석</td>
@@ -1052,7 +1277,7 @@
 <td>어디에서 왔든 반가워.</td>
 <td>이 결정 옆에 내려앉은 빛부터 살펴볼래.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>암흑성운 (<code>mist</code>)</td>
 <td>조용한 관찰자 · 선명하지 않아도 여기 있어.</td>
 <td>달 현무암</td>
@@ -1060,7 +1285,7 @@
 <td>선명하지 않아도 내게는 소중해.</td>
 <td>검은 돌의 흐린 무늬도 오래 바라보고 싶어.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>성간운 (<code>ribbon</code>)</td>
 <td>느긋한 꿈꾸미 · 묶지 않아도 이어져.</td>
 <td>달 현무암</td>
@@ -1068,7 +1293,7 @@
 <td>마음이 이어진 기분이야.</td>
 <td>이 돌과 나란히 있으면 매듭 없이도 이어져.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>칼리스토 (<code>acorn</code>)</td>
 <td>수줍은 다정함 · 딱 맞지 않아도 내 모자야.</td>
 <td>소행성 암석</td>
@@ -1076,7 +1301,7 @@
 <td>딱 맞지 않아도 고마워.</td>
 <td>이 돌을 내 모자 옆에 두면 딱 좋겠다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>우주전파 (<code>echo</code>)</td>
 <td>장난꾸러기 · 대답이 늦어도 듣고 있어.</td>
 <td>감람석</td>
@@ -1084,7 +1309,7 @@
 <td>대답이 늦어도 고맙다고 말할래.</td>
 <td>이 결정이 내 소리를 멀리 보낼까?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>프리즘성 (<code>rainbow</code>)</td>
 <td>호기심 수집가 · 함께 있으면 색이 늘어.</td>
 <td>소행성 암석</td>
@@ -1114,59 +1339,59 @@
 <p>기존 선호 설치물 및 성격을 바탕으로 선호 재료를 명시적인 species ID별 설정으로 확정할 예정. 아래는 제안이며 기존 선호 설치물 변경 없음. 암석 20종, 감람석 15종, 현무암 15종.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>기존 선호 설치물</th>
 <th>별 전체</th>
 <th>제안 선호 재료</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>행성 고리</td>
 <td>솔라, 목성, 스텔라, 중력파</td>
 <td>소행성 암석</td>
 </tr>
-<tr>
+<tr class="even">
 <td>달 착륙 포드</td>
 <td>움브라, 구상성단, 타이탄, 헬리아, 펄서</td>
 <td>소행성 암석</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>미세중력 온실</td>
 <td>청휘성, 미라, 카펠라, 장미성운, 전파별, 칼리스토</td>
 <td>소행성 암석</td>
 </tr>
-<tr>
+<tr class="even">
 <td>운석 표본 캡슐</td>
 <td>루나, 셀레네, 유로파, 아이손, 프리즘성</td>
 <td>소행성 암석</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>궤도 기록 장치</td>
 <td>로제타, 장밋빛성, 황금성, 아리아, 산개성단</td>
 <td>감람석</td>
 </tr>
-<tr>
+<tr class="even">
 <td>항법 비콘</td>
 <td>리라, 설원성, 태양풍, 소행성, 스피카</td>
 <td>감람석</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>우주 전파 수신기</td>
 <td>적색거성, 백색왜성, 왜행성, 오로라, 우주전파</td>
 <td>감람석</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양풍 감지기</td>
 <td>네뷸라, 은하수, 트리톤, 초신성</td>
 <td>달 현무암</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>펄서 시계</td>
 <td>시리온, 해왕성, 중성자별, 나비성운, 암흑성운</td>
 <td>달 현무암</td>
 </tr>
-<tr>
+<tr class="even">
 <td>열 제어 모듈</td>
 <td>아이오, 베가, 태양핵, 코마, 얼음위성, 성간운</td>
 <td>달 현무암</td>
@@ -1178,124 +1403,124 @@
 <p>기존 Lv.2 해금 유지(소유 직후 해금 제안 수정). 기존 장식 비용 16 암석/9 감람석/6 현무암 총 31개, 제작 설치물 3종 각 재료 3개 추가하면 총 40개. 신규 외형은 종류당 1개, 해당 재료 3개 총 69개(암석24/감람석27/현무암18), 특별 외형은 후속 검토. 기존 외형은 owned 상태이면 무료 선택, 새 외형도 영구 소유·무료 교체·기본 복귀. 하나만 적용, 원화 기본 실루엣과 클릭 및 배치 영역, 효과, 선호, 이야기 조건 유지. 현재 UI와 엔진 둘 다 Lv.2 제한. 기존 equipped/stored 상태를 신규 외형 ID/선택 상태로 손실 없이 이관.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>설치물</th>
 <th>기존 장식</th>
 <th>신규 외형 제안</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>행성 고리</td>
 <td>잎새 고리</td>
 <td>암석 입자 고리</td>
 </tr>
-<tr>
+<tr class="even">
 <td>미세중력 온실</td>
 <td>새싹 지지대</td>
 <td>암석 표본 받침</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>항법 비콘</td>
 <td>결정 등갓</td>
 <td>감람석 빛의 띠</td>
 </tr>
-<tr>
+<tr class="even">
 <td>달 착륙 포드</td>
 <td>암석 착륙발</td>
 <td>암석 외장 패널</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>궤도 기록 장치</td>
 <td>잎갈피</td>
 <td>암석 기록 명판</td>
 </tr>
-<tr>
+<tr class="even">
 <td>열 제어 모듈</td>
 <td>물결 테두리</td>
 <td>결정 열 차폐 테두리</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>운석 표본 캡슐</td>
 <td>표본 이름표</td>
 <td>암석 표본 프레임</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양풍 감지기</td>
 <td>바람 방울</td>
 <td>결정 센서</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>펄서 시계</td>
 <td>초승달 시곗바늘</td>
 <td>현무암 시계 테두리</td>
 </tr>
-<tr>
+<tr class="even">
 <td>우주 전파 수신기</td>
 <td>결정 다이얼</td>
 <td>결정 안테나</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>태양광 집광기</td>
 <td>감람석 날개</td>
 <td>결정 집광 패널</td>
 </tr>
-<tr>
+<tr class="even">
 <td>우주 먼지 포집기</td>
 <td>결정 마개</td>
 <td>결정 포집 링</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>심우주 송신기</td>
 <td>메아리 접시</td>
 <td>결정 송신 안테나</td>
 </tr>
-<tr>
+<tr class="even">
 <td>데이터 회수 캡슐</td>
 <td>엽서 표찰</td>
 <td>암석 보호 프레임</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>별빛 분광기</td>
 <td>감람석 모서리</td>
 <td>결정 분광 프레임</td>
 </tr>
-<tr>
+<tr class="even">
 <td>쌍성 관측기</td>
 <td>쌍둥이 달</td>
 <td>현무암 쌍성 받침</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>궤도 실험실</td>
 <td>표본 받침</td>
 <td>암석 표본 트레이</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양 관측기</td>
 <td>일식 고리</td>
 <td>현무암 차광판</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>재진입 열 차폐판</td>
 <td>은빛 방패 테두리</td>
 <td>현무암 차폐 타일</td>
 </tr>
-<tr>
+<tr class="even">
 <td>혜성 얼음 시료</td>
 <td>위성 결정</td>
 <td>현무암 표본 받침</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>작은 돌의자</td>
 <td>납작돌 발판</td>
 <td>암석 표면 패턴</td>
 </tr>
-<tr>
+<tr class="even">
 <td>감람석 등불</td>
 <td>작은 쌍결정</td>
 <td>결정 갓</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>달빛 선반</td>
 <td>그믐달 받침</td>
 <td>현무암 받침대</td>
@@ -1334,25 +1559,25 @@
 <p>목표: 일상 걸음에서 오늘의 별자리와 작은 발견을 연결하되 게임 플레이를 강제하지 않는다. 별도 탭/재화/도감은 만들지 않고 탐험의 별빛 산책 카드와 발견과 보상 수령 경로를 사용한다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>누적 걸음 (검토안)</th>
 <th>일일 보상</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>1,000</td>
 <td>기존 조합 재료 1개</td>
 </tr>
-<tr>
+<tr class="even">
 <td>3,000</td>
 <td>루미 관측 메모</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>5,000</td>
 <td>해당 한국 날짜의 오늘 별자리 이야기 별빛 1개</td>
 </tr>
-<tr>
+<tr class="even">
 <td>이후</td>
 <td>추가 경제 보상 없음</td>
 </tr>
@@ -1382,7 +1607,7 @@
 <p>조합 정수 풀잎은 혜성 얼음으로 표시한다. 이전 탐험 재료 나뭇가지·빛조개·달빛석은 각각 소행성 암석 조각·감람석 결정·달 현무암으로 이어진다. 직접 탐사의 온실 얼음 표본도 혜성 얼음 정수를 지급한다. 탐험의 출발 조건·기본 시간·재료 수량·가격과 도안 획득 임무 순서는 이전 공개판과 같다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>목적지 (이전 → 현재)</th>
 <th>출발 조건</th>
 <th>기본 시간</th>
@@ -1392,7 +1617,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>풀잎별 → 작은 소행성</td>
 <td>Lv.1 이상</td>
 <td>20초</td>
@@ -1400,7 +1625,7 @@
 <td>6골드</td>
 <td>분화구의 암석 조각 모으기</td>
 </tr>
-<tr>
+<tr class="even">
 <td>물방울별 → 감람석 능선</td>
 <td>Lv.3 이상 · 이슬 정수 별</td>
 <td>45초</td>
@@ -1408,7 +1633,7 @@
 <td>2반짝이</td>
 <td>바위 틈의 감람석 찾기</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>달빛별 → 달의 바다</td>
 <td>Lv.5 이상</td>
 <td>90초</td>
@@ -1434,259 +1659,259 @@
 
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>보낸 별</th>
 <th>한국어 제목</th>
 <th>영어 제목</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>솔라</td>
 <td>잎에 남긴 동그라미</td>
 <td>A Little Circle in the Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>움브라</td>
 <td>잎맥에 걸려 멈춘 날</td>
 <td>Where a Leaf Vein Stopped My Roll</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>로제타</td>
 <td>잎 뒤에서 둘이 빼꼼</td>
 <td>Two Faces Peeking Out</td>
 </tr>
-<tr>
+<tr class="even">
 <td>네뷸라</td>
 <td>바람 종에 가르쳐 줄 박자</td>
 <td>A Beat to Teach the Wind Chime</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>리라</td>
 <td>잎 그늘에서 깜박</td>
 <td>I Nodded Off in the Shade</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시리온</td>
 <td>사각, 한 걸음 더</td>
 <td>One More Step, One More Rustle</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아이오</td>
 <td>조금만 더, 이 잎에서</td>
 <td>Just a Little Longer on This Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>베가</td>
 <td>아침 인사의 답은 풀잎</td>
 <td>A Leaf for My Good Morning</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>청휘성</td>
 <td>내 옆에서 자란 그림자</td>
 <td>The Shadow Growing Beside Me</td>
 </tr>
-<tr>
+<tr class="even">
 <td>미라</td>
 <td>아직 비워 둔 모퉁이</td>
 <td>A Corner Left Blank</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>구상성단</td>
 <td>잠깐 쉬어 간 잎맥</td>
 <td>A Rest Along the Leaf Vein</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장밋빛성</td>
 <td>나뭇잎이 흔들어 준 낮잠</td>
 <td>Rocked to Sleep by a Leaf</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>루나</td>
 <td>잎 아래 먼저 건넨 손</td>
 <td>A Hand Held Out Under a Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>적색거성</td>
 <td>숲에서 새어 나온 웃음</td>
 <td>I Heard the Forest Laugh</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>카펠라</td>
 <td>잎을 뒤집어 찾은 행운</td>
 <td>Luck on the Underside of a Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>설원성</td>
 <td>발밑에서 난 사각 소리</td>
 <td>The Rustle Underfoot</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>셀레네</td>
 <td>이슬이 쉬어 간 잎</td>
 <td>Where a Dewdrop Took a Nap</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양핵</td>
 <td>말 대신 내민 초록 한 장</td>
 <td>One Green Leaf Instead of Words</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>해왕성</td>
 <td>숨은 곳을 아는 그림자</td>
 <td>The Shadow That Knew My Hiding Place</td>
 </tr>
-<tr>
+<tr class="even">
 <td>백색왜성</td>
 <td>무늬가 바뀌는 모퉁이</td>
 <td>A New Pattern at Every Turn</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>타이탄</td>
 <td>담요의 올을 닮은 길</td>
 <td>A Path Like Threads in a Blanket</td>
 </tr>
-<tr>
+<tr class="even">
 <td>목성</td>
 <td>짧은 낮잠 한 조각</td>
 <td>A Crumb of a Nap</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하수</td>
 <td>풀잎 한 장이 건너왔어</td>
 <td>A Little Leaf Came My Way</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양풍</td>
 <td>그림자보다 늦게 숨었어</td>
 <td>My Shadow Beat Me to It</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>황금성</td>
 <td>다음 산책을 위한 빈칸</td>
 <td>A Blank Space for Our Next Walk</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중성자별</td>
 <td>길은 끝나도 사각사각</td>
 <td>The Path Ends, the Rustle Stays</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>코마</td>
 <td>잎사귀에 둥실 누워</td>
 <td>Floating on a Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장미성운</td>
 <td>인사를 접어 둔 풀잎</td>
 <td>A Greeting Tucked into a Leaf</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>왜행성</td>
 <td>깨알만 한 숨바꼭질</td>
 <td>Hide-and-Seek, Sesame-Sized</td>
 </tr>
-<tr>
+<tr class="even">
 <td>유로파</td>
 <td>돌아가는 길은 잎 뒷면에</td>
 <td>Home Is on the Back of the Leaf</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>헬리아</td>
 <td>잎 위에 귀를 기울이면</td>
 <td>Listen Closely to a Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스텔라</td>
 <td>바람이 재워 준 오후</td>
 <td>An Afternoon Lulled by the Wind</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>트리톤</td>
 <td>잎 한 장의 답례</td>
 <td>A Leaf in Return</td>
 </tr>
-<tr>
+<tr class="even">
 <td>소행성</td>
 <td>내 가시까지 숨었을까?</td>
 <td>Did I Hide My Prickles Too?</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아리아</td>
 <td>잎 뒷면에 그린 갈림길</td>
 <td>A Fork in the Road on a Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>나비성운</td>
 <td>날개를 접고 걸은 길</td>
 <td>The Path I Walked with Folded Wings</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>얼음위성</td>
 <td>모서리까지 받쳐 준 잎</td>
 <td>A Leaf That Held All My Corners</td>
 </tr>
-<tr>
+<tr class="even">
 <td>전파별</td>
 <td>흙 위에서 받은 첫인사</td>
 <td>A Hello Above the Soil</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>오로라</td>
 <td>잎에 가려도 보이는 것</td>
 <td>What a Leaf Couldn’t Hide</td>
 </tr>
-<tr>
+<tr class="even">
 <td>아이손</td>
 <td>꼬리처럼 이어 그린 길</td>
 <td>A Trail Drawn Long as My Tail</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>펄서</td>
 <td>잎맥을 따라 들린 자장가</td>
 <td>A Lullaby Along the Leaf Veins</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중력파</td>
 <td>흔들리는 잎에 몸을 맡겨</td>
 <td>Swaying with the Leaf</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>초신성</td>
 <td>내 손에 건네준 이파리</td>
 <td>The Leaf You Put in My Hand</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스피카</td>
 <td>숲이 먼저 웃은 날</td>
 <td>The Day the Forest Laughed First</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>산개성단</td>
 <td>다음에 내려앉을 빈칸</td>
 <td>An Empty Space for My Next Landing</td>
 </tr>
-<tr>
+<tr class="even">
 <td>암흑성운</td>
 <td>안개 속에서도 들리는 길</td>
 <td>A Path You Can Hear Through the Mist</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>성간운</td>
 <td>잎사귀에 풀어 놓은 낮잠</td>
 <td>A Nap Unfurled on a Leaf</td>
 </tr>
-<tr>
+<tr class="even">
 <td>칼리스토</td>
 <td>도토리 모자 아래서 인사</td>
 <td>A Hello from Under My Acorn Cap</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>우주전파</td>
 <td>사각사각, 숲의 웃음소리</td>
 <td>Rustle, Rustle, the Forest Laughs</td>
 </tr>
-<tr>
+<tr class="even">
 <td>프리즘성</td>
 <td>잎 뒷면의 무늬 수첩</td>
 <td>A Pattern Book on the Back of a Leaf</td>
@@ -1700,259 +1925,259 @@
 
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>보낸 별</th>
 <th>한국어 제목</th>
 <th>영어 제목</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>솔라</td>
 <td>러그에 가져갈 온기</td>
 <td>A Little Warmth for the Rug</td>
 </tr>
-<tr>
+<tr class="even">
 <td>움브라</td>
 <td>한 바퀴는 집에서</td>
 <td>One Last Roll for Home</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>로제타</td>
 <td>볼까지는 못 가렸어</td>
 <td>My Blush Gave Me Away</td>
 </tr>
-<tr>
+<tr class="even">
 <td>네뷸라</td>
 <td>창틀을 두드리는 바람</td>
 <td>The Wind Taps on the Sill</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>리라</td>
 <td>세 번만 숨을 쉬려다가</td>
 <td>I Only Meant to Take Three Breaths</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시리온</td>
 <td>빛이 지나간 뒤의 바닥</td>
 <td>After the Light Moved On</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아이오</td>
 <td>눈꺼풀에 덮은 햇살</td>
 <td>A Quilt of Sunlight</td>
 </tr>
-<tr>
+<tr class="even">
 <td>베가</td>
 <td>새도 내 인사를 봤어</td>
 <td>The Bird Saw Me Wave</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>청휘성</td>
 <td>햇살이 한 칸 앞서</td>
 <td>One Square Behind the Sun</td>
 </tr>
-<tr>
+<tr class="even">
 <td>미라</td>
 <td>주머니를 열면 창가 냄새</td>
 <td>Open My Pocket and Smell the Window Air</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>구상성단</td>
 <td>기대앉아 보던 빛</td>
 <td>Leaning Back to Watch the Light</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장밋빛성</td>
 <td>복숭앗빛 눈꺼풀</td>
 <td>Peach-Pink Eyelids</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>루나</td>
 <td>창 안에서 먼저 손을 흔들면</td>
 <td>A Wave from Inside the Window</td>
 </tr>
-<tr>
+<tr class="even">
 <td>적색거성</td>
 <td>햇살을 놓칠 때마다</td>
 <td>Every Time the Sunlight Slipped Away</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>카펠라</td>
 <td>바람 대신 챙긴 향기</td>
 <td>A Scent to Take Home</td>
 </tr>
-<tr>
+<tr class="even">
 <td>설원성</td>
 <td>겨울 창가에 번진 빛</td>
 <td>Light Across the Winter Sill</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>셀레네</td>
 <td>눈 뜨면 다른 풍경</td>
 <td>Another View When I Wake</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양핵</td>
 <td>고개를 갸웃한 내 관객</td>
 <td>My Audience Tilted Its Head</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>해왕성</td>
 <td>집 앞까지 마중 나온 햇살</td>
 <td>Sunlight Walked Me Home</td>
 </tr>
-<tr>
+<tr class="even">
 <td>백색왜성</td>
 <td>모양 없는 기념품</td>
 <td>A Souvenir Without a Shape</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>타이탄</td>
 <td>햇살 한 폭을 펼치면</td>
 <td>When a Length of Sunlight Unfolds</td>
 </tr>
-<tr>
+<tr class="even">
 <td>목성</td>
 <td>눈 감고 다녀온 먼 길</td>
 <td>A Long Trip with My Eyes Shut</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하수</td>
 <td>유리에 뜬 내 얼굴</td>
 <td>My Face Afloat in the Glass</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양풍</td>
 <td>한 칸쯤 앞서 가도 돼</td>
 <td>Go On, Sunlight, Take the Lead</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>황금성</td>
 <td>담아 오고 싶던 바람</td>
 <td>The Breeze I Wanted to Bring You</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중성자별</td>
 <td>빛이 지운 바닥색</td>
 <td>The Color the Light Erased</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>코마</td>
 <td>창가에서 떠난 꿈 여행</td>
 <td>A Dream Trip from the Sill</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장미성운</td>
 <td>창에 비친 분홍빛 인사</td>
 <td>A Pink Hello in the Glass</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>왜행성</td>
 <td>작은 발로 쫓은 햇살</td>
 <td>Tiny Feet After the Sun</td>
 </tr>
-<tr>
+<tr class="even">
 <td>유로파</td>
 <td>창가 향 한 모금</td>
 <td>A Sip of Windowsill Air</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>헬리아</td>
 <td>레몬빛이 옮겨 간 자리</td>
 <td>Where the Lemon Light Landed</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스텔라</td>
 <td>눈꺼풀에 내려앉은 오후</td>
 <td>An Afternoon Resting on My Eyelids</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>트리톤</td>
 <td>창 너머에서 고개를 갸웃</td>
 <td>A Head Tilt Beyond the Glass</td>
 </tr>
-<tr>
+<tr class="even">
 <td>소행성</td>
 <td>잡으려면 또 한 칸</td>
 <td>One More Square Out of Reach</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아리아</td>
 <td>주머니에 남은 창가 내음</td>
 <td>Windowsill Air in My Pocket</td>
 </tr>
-<tr>
+<tr class="even">
 <td>나비성운</td>
 <td>리본처럼 길어진 햇살</td>
 <td>Sunlight Unfurling Like a Ribbon</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>얼음위성</td>
 <td>설탕별의 달콤한 낮잠</td>
 <td>A Sugar Star’s Sweet Nap</td>
 </tr>
-<tr>
+<tr class="even">
 <td>전파별</td>
 <td>유리 한 장 사이의 우리</td>
 <td>A Pane of Glass Between Us</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>오로라</td>
 <td>잡을 때마다 달라지는 빛</td>
 <td>A Different Light at Every Catch</td>
 </tr>
-<tr>
+<tr class="even">
 <td>아이손</td>
 <td>빈 주머니를 따라온 향기</td>
 <td>The Scent That Followed My Empty Pocket</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>펄서</td>
 <td>빛이 움직이는 동안</td>
 <td>While the Light Was Moving</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중력파</td>
 <td>눈 감으면 퍼지는 꿈</td>
 <td>A Dream Rippling Outward</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>초신성</td>
 <td>집에 가면 네게 먼저</td>
 <td>You Get My First Hello at Home</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스피카</td>
 <td>쫓다 보니 집 앞이야</td>
 <td>The Chase Ended at My Door</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>산개성단</td>
 <td>씨앗은 바람을 담고 싶어</td>
 <td>Can a Seed Carry the Wind?</td>
 </tr>
-<tr>
+<tr class="even">
 <td>암흑성운</td>
 <td>흐린 유리 너머 바닥빛</td>
 <td>Floor Colors Through Misted Glass</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>성간운</td>
 <td>매듭도 느슨해지는 햇살</td>
 <td>Sunlight to Loosen a Knot</td>
 </tr>
-<tr>
+<tr class="even">
 <td>칼리스토</td>
 <td>유리에 비친 모자에게</td>
 <td>To the Cap I Saw in the Glass</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>우주전파</td>
 <td>끝까지 따라온 햇살</td>
 <td>The Sunbeam That Followed Me Home</td>
 </tr>
-<tr>
+<tr class="even">
 <td>프리즘성</td>
 <td>비 갠 창가의 냄새</td>
 <td>The Scent of a Window After Rain</td>
@@ -1966,259 +2191,259 @@
 
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>보낸 별</th>
 <th>한국어 제목</th>
 <th>영어 제목</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>솔라</td>
 <td>두 번 꾹, 별 하나</td>
 <td>Two Pats and Out Popped a Star</td>
 </tr>
-<tr>
+<tr class="even">
 <td>움브라</td>
 <td>이번 판은 달이 이겼어</td>
 <td>The Moon Won This Round</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>로제타</td>
 <td>달 뒤에 비워 둔 자리</td>
 <td>A Seat Saved Behind the Moon</td>
 </tr>
-<tr>
+<tr class="even">
 <td>네뷸라</td>
 <td>눈으로 듣는 합주</td>
 <td>A Duet You Can See</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>리라</td>
 <td>별 하나로 눈을 가리고</td>
 <td>A Little Star for a Sleep Mask</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시리온</td>
 <td>한참을 마주 본 별</td>
 <td>The Star I Stayed to Watch</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아이오</td>
 <td>구름 담요 한 귀퉁이</td>
 <td>A Corner of the Cloud Blanket</td>
 </tr>
-<tr>
+<tr class="even">
 <td>베가</td>
 <td>달에게 맡긴 아침 인사</td>
 <td>A Good Morning for the Moon to Deliver</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>청휘성</td>
 <td>눈을 깜박여도 선물</td>
 <td>A Gift Even If You Blink</td>
 </tr>
-<tr>
+<tr class="even">
 <td>미라</td>
 <td>천천히 이은 귀갓길</td>
 <td>Home, One Star at a Time</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>구상성단</td>
 <td>묻고 싶은 말도 잠깐 쉬어</td>
 <td>Even Questions Need a Rest</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장밋빛성</td>
 <td>구름 한 장을 나눠 덮자</td>
 <td>Room for Two Under One Cloud</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>루나</td>
 <td>달빛으로 돌아올 안부</td>
 <td>Come Back to Me by Moonlight</td>
 </tr>
-<tr>
+<tr class="even">
 <td>적색거성</td>
 <td>별이랑 눈싸움한 얘기</td>
 <td>About My Staring Contest with a Star</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>카펠라</td>
 <td>별을 이으니 우리 집</td>
 <td>Join the Stars and There’s Home</td>
 </tr>
-<tr>
+<tr class="even">
 <td>설원성</td>
 <td>찬 밤에 가벼워진 마음</td>
 <td>A Lighter Heart on a Cold Night</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>셀레네</td>
 <td>달구름에 또르르</td>
 <td>Rolling onto a Moon Cloud</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양핵</td>
 <td>달이 웃은 걸까?</td>
 <td>Did the Moon Just Smile?</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>해왕성</td>
 <td>불 꺼진 뒤의 눈싸움</td>
 <td>A Staring Contest After Lights Out</td>
 </tr>
-<tr>
+<tr class="even">
 <td>백색왜성</td>
 <td>아직 이름을 붙이지 마</td>
 <td>Let’s Leave It Unnamed</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>타이탄</td>
 <td>마음의 주름이 펴지는 밤</td>
 <td>A Night to Smooth Out the Creases</td>
 </tr>
-<tr>
+<tr class="even">
 <td>목성</td>
 <td>쿠션을 닮은 달구름</td>
 <td>A Moon Cloud Just Like My Cushion</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하수</td>
 <td>달에 띄운 한 줄</td>
 <td>A Line for the Moon to Carry</td>
 </tr>
-<tr>
+<tr class="even">
 <td>태양풍</td>
 <td>눈싸움은 딱 한 번만 더</td>
 <td>Just One More Staring Contest</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>황금성</td>
 <td>별 사이로 난 우리 집 길</td>
 <td>Our Way Home Between the Stars</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중성자별</td>
 <td>대답 없이도 가벼워</td>
 <td>Lighter Without an Answer</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>코마</td>
 <td>손에 안 잡히는 이불</td>
 <td>The Quilt I Couldn’t Catch</td>
 </tr>
-<tr>
+<tr class="even">
 <td>장미성운</td>
 <td>꽃갈피 사이에 끼울 답장</td>
 <td>A Reply to Slip Beside My Flower Bookmark</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>왜행성</td>
 <td>지고 나서 받은 반짝이</td>
 <td>A Sparkle for Second Place</td>
 </tr>
-<tr>
+<tr class="even">
 <td>유로파</td>
 <td>컵받침 곁으로 가는 지도</td>
 <td>A Map Back to My Coaster</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>헬리아</td>
 <td>별 하나에 건넨 물음</td>
 <td>A Question for One Star</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스텔라</td>
 <td>달구름 위의 쉼표</td>
 <td>A Rest on the Moon Clouds</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>트리톤</td>
 <td>달을 거쳐 네 창까지</td>
 <td>By Way of the Moon to Your Window</td>
 </tr>
-<tr>
+<tr class="even">
 <td>소행성</td>
 <td>눈을 깜박인 건 나였어</td>
 <td>I Was the One Who Blinked</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>아리아</td>
 <td>별을 작게 불러 본 밤</td>
 <td>A Night of Calling Softly to the Stars</td>
 </tr>
-<tr>
+<tr class="even">
 <td>나비성운</td>
 <td>날개가 가벼워진 밤</td>
 <td>A Night of Lighter Wings</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>얼음위성</td>
 <td>달구름은 모서리도 포근해</td>
 <td>A Soft Landing for Every Corner</td>
 </tr>
-<tr>
+<tr class="even">
 <td>전파별</td>
 <td>답장은 창가에서 기다릴게</td>
 <td>I’ll Wait at the Window for Your Reply</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>오로라</td>
 <td>이번엔 별이 더 오래 봤어</td>
 <td>This Time the Star Held My Gaze</td>
 </tr>
-<tr>
+<tr class="even">
 <td>아이손</td>
 <td>별 끝에서 우리 집까지</td>
 <td>From the Tip of a Star to Home</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>펄서</td>
 <td>조용히 곁을 내준 별</td>
 <td>The Star That Kept Me Company</td>
 </tr>
-<tr>
+<tr class="even">
 <td>중력파</td>
 <td>구름 담요 끝이 닿는 곳</td>
 <td>Where the Cloud Blanket Reaches</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>초신성</td>
 <td>안부를 듣고 밝아진 달</td>
 <td>The Moon Lit Up at Your Hello</td>
 </tr>
-<tr>
+<tr class="even">
 <td>스피카</td>
 <td>별이 나눠 준 한 톨</td>
 <td>One Little Sparkle from a Star</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>산개성단</td>
 <td>떠돌다 찾아낸 집 모양</td>
 <td>A Familiar Shape After Wandering</td>
 </tr>
-<tr>
+<tr class="even">
 <td>암흑성운</td>
 <td>안개처럼 풀린 물음</td>
 <td>A Question Lifting Like Mist</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>성간운</td>
 <td>함께 덮을 만큼 긴 구름</td>
 <td>A Cloud Long Enough for Two</td>
 </tr>
-<tr>
+<tr class="even">
 <td>칼리스토</td>
 <td>오늘 달에게 네 얘길 했어</td>
 <td>I Told the Moon About You Today</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>우주전파</td>
 <td>다음 판에 대답할게</td>
 <td>My Answer Will Come in the Rematch</td>
 </tr>
-<tr>
+<tr class="even">
 <td>프리즘성</td>
 <td>우리 은하계를 닮은 점들</td>
 <td>A Few Dots That Look Like Our Galaxy</td>
@@ -2232,21 +2457,21 @@
 <p>프로젝트 담당자의 화면 코멘트(‘랜덤 탐험 말고 정해서 갈 수 있는 탐험도 만들어줘’)에 따라 적용하고 같은 날 <strong>1.13.81-40e8e832</strong>로 <a href="save-release.html#public-comment-release">공개 배포</a>했다. 아래 세 가지 규칙은 같은 날 프로젝트 담당자가 선택지 중에서 정했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>결정</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>위치</td>
 <td>탐험 수첩의 ‘탐험’ 탭에서 목적지를 고른다(랜덤 · 작은 소행성 · 감람석 능선 · 달의 바다). 별의 조건에 맞지 않는 목적지는 잠금 아이콘과 조건(예: Lv.3 이상 · 이슬 별)을 표시하고 고를 수 없다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>보상</td>
 <td>골드·탐험 재료·정수 보너스·도안 해금·귀환 횟수는 랜덤 탐험과 같다. 엽서 추첨(30%), 별자리 달력의 별빛, 월간 별빛은 랜덤 탐험에서만 받는다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>임무</td>
 <td>목적지만 고르고, 목적지 안의 두 임무는 기존 규칙대로 뽑는다(아직 하지 않은 임무가 2배 확률).</td>
 </tr>
@@ -2297,17 +2522,17 @@
 <p><strong>이름 변경 (v1.8.7~)</strong></p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>구분</th>
 <th>현재 이름</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>루미의 시간제 파견</td>
 <td><strong>위성 온실</strong>, <strong>태양풍 항로</strong>, <strong>달 뒤편 성운</strong></td>
 </tr>
-<tr>
+<tr class="even">
 <td>직접 걷는 탐험</td>
 <td><strong>외곽 관측소</strong> (v1.4.1의 <strong>책상 아래</strong>)</td>
 </tr>
@@ -2317,21 +2542,21 @@
 <p><strong>버전별 변경</strong></p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>버전</th>
 <th>변경 내용</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>v1.11.0</td>
 <td>루미에게 별을 드래그하거나 탐험 수첩에서 골라 한 번에 1~3마리 파견. 인원과 별 레벨에 따라 보상 증가. 외곽 관측소는 홈의 <strong>탐사 구역</strong>에서 입장 (<a href="https://github.com/crazyjamy/dustgame/commit/b940e28fc44a8c5bda2b2c8c17a007111b053a50">공개 커밋</a>)</td>
 </tr>
-<tr>
+<tr class="even">
 <td>v1.13.53</td>
 <td>탐험과 직접 탐사의 정수 보상, 채집 바구니 보너스 조정</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>v1.13.55</td>
 <td>은하계 수령 연출: 획득 숫자는 누른 자리에 표시하고, 골드·반짝이 아이콘은 상단 잔액 쪽으로 이동</td>
 </tr>
@@ -2342,19 +2567,19 @@
 <p>별 골드 생산 계산의 나눗수를 3에서 6으로 조정했습니다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>시작 은하계 Lv.1 솔라 기준</th>
 <th style="text-align: right;">조정 전</th>
 <th style="text-align: right;">조정 후</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>20초마다</td>
 <td style="text-align: right;">2골드</td>
 <td style="text-align: right;">1골드</td>
 </tr>
-<tr>
+<tr class="even">
 <td>30분 최대</td>
 <td style="text-align: right;">180골드</td>
 <td style="text-align: right;">90골드</td>
@@ -2370,19 +2595,19 @@
 <h3 id="재화별-획득과-사용--v141">재화별 획득과 사용 · v1.4.1</h3>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>재화</th>
 <th>확인한 획득 경로</th>
 <th>확인한 사용처</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>골드</td>
 <td>방에 있는 먼지의 생산·수령</td>
 <td>가구 구매·업그레이드</td>
 </tr>
-<tr>
+<tr class="even">
 <td>반짝이</td>
 <td>쓰다듬기, 하루 바닥 반짝이, 시간제 모험 보상, 일부 가구 효과 등</td>
 <td>조합 재료 구매, 방 업그레이드, 요정 모아 구매</td>
@@ -2397,49 +2622,49 @@
 <h2 id="먼지가-흘리는-하루-반짝이--v141">먼지가 흘리는 하루 반짝이 · v1.4.1</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>항목</th>
 <th>v1.4.1에서 확인한 규칙</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>하루 기준</td>
 <td>한국 시간 자정(UTC+9)</td>
 </tr>
-<tr>
+<tr class="even">
 <td>대상</td>
 <td>방에 있으며 보관·모험 중이 아닌 먼지</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>수량</td>
 <td>먼지 한 마리당 반짝이 1개</td>
 </tr>
-<tr>
+<tr class="even">
 <td>획득 행동</td>
 <td>바닥의 별을 선택해 수령</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>새 먼지</td>
 <td>태어난 날의 날짜를 기록하여 다음 날부터 생성</td>
 </tr>
-<tr>
+<tr class="even">
 <td>기존 기록</td>
 <td>날짜 필드가 없는 먼지는 초기화 시 전날로 설정하여 첫 방문에 생성 가능</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>미수령 누적</td>
 <td>먼지 식별자별 최대 1개. 여러 날 치를 누적하지 않음</td>
 </tr>
-<tr>
+<tr class="even">
 <td>늦게 수령한 날</td>
 <td>해당 먼지가 남아 있으면 그날 새 반짝이를 다시 만들지 않도록 날짜 갱신</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>이동·보관·합치기</td>
 <td>이미 생성한 반짝이 데이터는 별도로 유지하며 수령 가능</td>
 </tr>
-<tr>
+<tr class="even">
 <td>배치 모드</td>
 <td>선택 처리에서 수령하지 않음</td>
 </tr>
@@ -2452,7 +2677,7 @@
 <h2 id="시간제-모험과-직접-탐험--v141">시간제 모험과 직접 탐험 · v1.4.1</h2>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>구분</th>
 <th>경로</th>
 <th>기본 시간 / 진행 방식</th>
@@ -2460,25 +2685,25 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>시간제 모험</td>
 <td>책장 아래 숲</td>
 <td>20초, 기본 해금</td>
 <td>재료·반짝이 2개</td>
 </tr>
-<tr>
+<tr class="even">
 <td>시간제 모험</td>
 <td>햇살 창가</td>
 <td>45초, 방 Lv.20</td>
 <td>재료·반짝이 3개</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>시간제 모험</td>
 <td>달빛 다락길</td>
 <td>90초, 방 Lv.70</td>
 <td>재료·반짝이 5개</td>
 </tr>
-<tr>
+<tr class="even">
 <td>직접 탐험</td>
 <td>책상 아래</td>
 <td>이동하며 시야 확장, 수집, 지우개 밀기, 출구로 귀환</td>
@@ -2498,7 +2723,7 @@
 <p>작은 상점은 모아를 아직 영입하지 않은 플레이어에게만 영입 카드를 표시한다. 영입을 완료하는 즉시 상점 세 탭에서 카드와 골드 수령 버튼이 사라지고, 골드는 은하계의 모아를 눌러 한 번에 받는다. 기존에 영입한 저장에도 적용한다. <a href="https://github.com/crazyjamy/dustgame/commit/d86c536ab0cc3f82c6765142d7736ad7b5b1188d">테스트 변경</a>.</p>
 <p>2026-12-13 공개 적용 완료. 모아를 영입한 저장에서는 작은 상점 세 탭 모두 초대 카드와 수령 버튼을 숨긴다. <a href="https://github.com/crazyjamy/dustgame/commit/9f6af66fc88b3fcc06f3ea1af24d03aea55df747">공개 변경</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/49100712269">Pages 배포</a>.</p>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-4-마지막-확장-이후의-강화공방-통합-검증">6-4 마지막 확장 이후의 강화·공방 통합 검증</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨의-골드-사용-경로">6-2 마지막 확장과 최고 레벨의 골드 사용 경로</a></li><li><a href="#2026-12-15--6-1-성장-구간별-골드-수입과-지출">6-1 성장 구간별 골드 수입과 지출</a></li><li><a href="#2026-12-15--발견-완료-후-재료-안내-공개-반영">발견 완료 후 재료 안내 공개 반영</a></li><li><a href="#2026-12-15--2-7-제작-후-재료를-모두-쓴-상태">2-7 제작 후 재료를 모두 쓴 상태</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-재료-사용처-안내">2-6 발견 완료 후 재료 사용처 안내</a></li><li><a href="#2026-12-15--2-5-발견-완료-후-반복-탐험-경제-검토">2-5 발견 완료 후 반복 탐험 경제 검토</a></li><li><a href="#지정-탐험의-발견-임무--2-3-공개판">지정 탐험의 발견 임무 · 2-3 공개판</a></li><li><a href="#지정-탐험-출발-전-안내--2026-12-14-공개판">지정 탐험 출발 전 안내 · 2026-12-14 공개판</a></li><li><a href="#제작-완료-카드-표시-보완--2026-12-14-공개판">제작 완료 카드 표시 보완 · 2026-12-14 (공개판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--귀환-후-다음-행동-연결-공개판">귀환 후 다음 행동 연결 (공개판)</a></li><li><a href="#현행-재화탐험-기준--2026-12-12">현행 재화·탐험 기준 · 2026-12-12</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--모아-영입가-80개-확정--테스트판">모아 영입가 80개 확정 · 테스트판</a></li><li><a href="#2026-12-12--5-3-접속-간격과-별-배치에-따른-성장-영입가-120개-당시">5-3 접속 간격과 별 배치에 따른 성장 (영입가 120개 당시)</a></li><li><a href="#2026-12-12--별이-떠난-뒤-남은-반짝이-테스트판">별이 떠난 뒤 남은 반짝이 (테스트판)</a></li><li><a href="#2026-12-12--공간-간-소장품-공유-4-7-테스트판">공간 간 소장품 공유 (4-7 테스트판)</a></li><li><a href="#2026-12-12--별빛-공방-구매-4-2-테스트판">별빛 공방 구매 (4-2 테스트판)</a></li><li><a href="#2026-12-12--경제-135단계-공개-적용">경제 1~3.5단계 공개 적용</a></li><li><a href="#2026-12-12--35단계-생산과-교감-정산-공개-적용">3.5단계 생산과 교감 정산 (공개 적용)</a></li><li><a href="#2026-12-12--은하계-확장-결제-3단계-공개-적용">은하계 확장 결제 (3단계 공개 적용)</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-공개-적용">탐험 중 골드 생산 일시정지 복구 (공개 적용)</a></li><li><a href="#반짝이와-골드-사용-구분--공개-및-테스트-차이">반짝이와 골드 사용 구분 · 공개 및 테스트 차이</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-공개-반영">가구 보상의 일일 제한 및 표시 공개 반영</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-확정--테스트판">가구 보상의 일일 제한 및 표시 (확정 · 테스트판)</a></li><li><a href="#2026-12-11--성장-완료와-배웅의-재화탐험-연계-확정--테스트-적용">성장 완료와 배웅의 재화·탐험 연계 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11-공개-반영">공개 반영</a></li><li><a href="#2026-12-11--p1-실제-게임-함수-기반-경제-검증">P1 실제 게임 함수 기반 경제 검증</a></li><li><a href="#2026-12-11--별에게-선물하기-테스트-적용-확정">별에게 선물하기 (테스트 적용 확정)</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--탐험-재료-경제-시뮬레이션-및-선물-콘텐츠-검토-중">탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-검토-중">잉여 탐험 재료 활용 (검토 중)</a></li><li><a href="#2026-12-10--전체-별-및-설치물-데이터-기반-재료-활용-상세안-검토-중">전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--탐험-귀환-기록-저장-확정-공개판">탐험 귀환 기록 저장 (확정, 공개판)</a></li><li><a href="#2026-12-10--루미의-탐험--별자리--발견과-보상-갱신-확정-테스트판">루미의 탐험 · 별자리 · 발견과 보상 (갱신 확정, 테스트판)</a></li><li><a href="#2026-12-10--루미의-탐험--발견과-보상-테스트판-승인">루미의 탐험 / 발견과 보상 (테스트판 승인)</a></li><li><a href="#2026-12-10--루미의-별빛-산책-기획-초안--미구현">루미의 별빛 산책 (기획 초안 · 미구현)</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-공개판-확정">직접 탐사 신규 진입 보류 (공개판 확정)</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--테스트판의-골드-사용처">테스트판의 골드 사용처</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--루미의-탐험-수첩-공개-기준">루미의 탐험 수첩 (공개 기준)</a></li><li><a href="#모험-엽서-제목-150장">모험 엽서 제목 150장</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--목적지를-정하는-지정-탐험">목적지를 정하는 지정 탐험</a></li><li><a href="#재료를-사는-곳과-귀환-보상--2026-11-29">재료를 사는 곳과 귀환 보상 · 2026-11-29</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--루미의-귀환-알림">루미의 귀환 알림</a></li><li><a href="#2026-11-28--랜덤-탐험-귀환-결과-테스트-적용">랜덤 탐험 귀환 결과 테스트 적용</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#이전-파견-방식--우주-테마-모험">이전 파견 방식 · 우주 테마 모험</a></li><li><a href="#재화의-역할">재화의 역할</a></li><li><a href="#먼지가-흘리는-하루-반짝이--v141">먼지가 흘리는 하루 반짝이 · v1.4.1</a></li><li><a href="#시간제-모험과-직접-탐험--v141">시간제 모험과 직접 탐험 · v1.4.1</a></li><li><a href="#모아-영입-후-상점-표시--2026-12-13-확정">모아 영입 후 상점 표시 · 2026-12-13 확정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#10-1--공개-47-재화-획득처와-소비처">10-1 · 공개 47 재화 획득처와 소비처</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-4-마지막-확장-이후의-강화공방-통합-검증">6-4 마지막 확장 이후의 강화·공방 통합 검증</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨의-골드-사용-경로">6-2 마지막 확장과 최고 레벨의 골드 사용 경로</a></li><li><a href="#2026-12-15--6-1-성장-구간별-골드-수입과-지출">6-1 성장 구간별 골드 수입과 지출</a></li><li><a href="#2026-12-15--발견-완료-후-재료-안내-공개-반영">발견 완료 후 재료 안내 공개 반영</a></li><li><a href="#2026-12-15--2-7-제작-후-재료를-모두-쓴-상태">2-7 제작 후 재료를 모두 쓴 상태</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-재료-사용처-안내">2-6 발견 완료 후 재료 사용처 안내</a></li><li><a href="#2026-12-15--2-5-발견-완료-후-반복-탐험-경제-검토">2-5 발견 완료 후 반복 탐험 경제 검토</a></li><li><a href="#지정-탐험의-발견-임무--2-3-공개판">지정 탐험의 발견 임무 · 2-3 공개판</a></li><li><a href="#지정-탐험-출발-전-안내--2026-12-14-공개판">지정 탐험 출발 전 안내 · 2026-12-14 공개판</a></li><li><a href="#제작-완료-카드-표시-보완--2026-12-14-공개판">제작 완료 카드 표시 보완 · 2026-12-14 (공개판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--귀환-후-다음-행동-연결-공개판">귀환 후 다음 행동 연결 (공개판)</a></li><li><a href="#현행-재화탐험-기준--2026-12-12">현행 재화·탐험 기준 · 2026-12-12</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--모아-영입가-80개-확정--테스트판">모아 영입가 80개 확정 · 테스트판</a></li><li><a href="#2026-12-12--5-3-접속-간격과-별-배치에-따른-성장-영입가-120개-당시">5-3 접속 간격과 별 배치에 따른 성장 (영입가 120개 당시)</a></li><li><a href="#2026-12-12--별이-떠난-뒤-남은-반짝이-테스트판">별이 떠난 뒤 남은 반짝이 (테스트판)</a></li><li><a href="#2026-12-12--공간-간-소장품-공유-4-7-테스트판">공간 간 소장품 공유 (4-7 테스트판)</a></li><li><a href="#2026-12-12--별빛-공방-구매-4-2-테스트판">별빛 공방 구매 (4-2 테스트판)</a></li><li><a href="#2026-12-12--경제-135단계-공개-적용">경제 1~3.5단계 공개 적용</a></li><li><a href="#2026-12-12--35단계-생산과-교감-정산-공개-적용">3.5단계 생산과 교감 정산 (공개 적용)</a></li><li><a href="#2026-12-12--은하계-확장-결제-3단계-공개-적용">은하계 확장 결제 (3단계 공개 적용)</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-공개-적용">탐험 중 골드 생산 일시정지 복구 (공개 적용)</a></li><li><a href="#반짝이와-골드-사용-구분--공개-및-테스트-차이">반짝이와 골드 사용 구분 · 공개 및 테스트 차이</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-공개-반영">가구 보상의 일일 제한 및 표시 공개 반영</a></li><li><a href="#2026-12-11--가구-보상의-일일-제한-및-표시-확정--테스트판">가구 보상의 일일 제한 및 표시 (확정 · 테스트판)</a></li><li><a href="#2026-12-11--성장-완료와-배웅의-재화탐험-연계-확정--테스트-적용">성장 완료와 배웅의 재화·탐험 연계 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11-공개-반영">공개 반영</a></li><li><a href="#2026-12-11--p1-실제-게임-함수-기반-경제-검증">P1 실제 게임 함수 기반 경제 검증</a></li><li><a href="#2026-12-11--별에게-선물하기-테스트-적용-확정">별에게 선물하기 (테스트 적용 확정)</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--탐험-재료-경제-시뮬레이션-및-선물-콘텐츠-검토-중">탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-검토-중">잉여 탐험 재료 활용 (검토 중)</a></li><li><a href="#2026-12-10--전체-별-및-설치물-데이터-기반-재료-활용-상세안-검토-중">전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--탐험-귀환-기록-저장-확정-공개판">탐험 귀환 기록 저장 (확정, 공개판)</a></li><li><a href="#2026-12-10--루미의-탐험--별자리--발견과-보상-갱신-확정-테스트판">루미의 탐험 · 별자리 · 발견과 보상 (갱신 확정, 테스트판)</a></li><li><a href="#2026-12-10--루미의-탐험--발견과-보상-테스트판-승인">루미의 탐험 / 발견과 보상 (테스트판 승인)</a></li><li><a href="#2026-12-10--루미의-별빛-산책-기획-초안--미구현">루미의 별빛 산책 (기획 초안 · 미구현)</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-공개판-확정">직접 탐사 신규 진입 보류 (공개판 확정)</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--테스트판의-골드-사용처">테스트판의 골드 사용처</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--루미의-탐험-수첩-공개-기준">루미의 탐험 수첩 (공개 기준)</a></li><li><a href="#모험-엽서-제목-150장">모험 엽서 제목 150장</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--목적지를-정하는-지정-탐험">목적지를 정하는 지정 탐험</a></li><li><a href="#재료를-사는-곳과-귀환-보상--2026-11-29">재료를 사는 곳과 귀환 보상 · 2026-11-29</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--루미의-귀환-알림">루미의 귀환 알림</a></li><li><a href="#2026-11-28--랜덤-탐험-귀환-결과-테스트-적용">랜덤 탐험 귀환 결과 테스트 적용</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li><a href="#한눈에-보기">한눈에 보기</a></li><li><a href="#이전-파견-방식--우주-테마-모험">이전 파견 방식 · 우주 테마 모험</a></li><li><a href="#재화의-역할">재화의 역할</a></li><li><a href="#먼지가-흘리는-하루-반짝이--v141">먼지가 흘리는 하루 반짝이 · v1.4.1</a></li><li><a href="#시간제-모험과-직접-탐험--v141">시간제 모험과 직접 탐험 · v1.4.1</a></li><li><a href="#모아-영입-후-상점-표시--2026-12-13-확정">모아 영입 후 상점 표시 · 2026-12-13 확정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>

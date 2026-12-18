@@ -6,6 +6,21 @@
 
 # 자료 목록과 출처
 
+<a id="economy101"></a>
+
+## 2026-12-18 · 공개 47 재화 경로 검증
+
+[재화와 모험 10-1](currency-adventure.md#economy101) · [버전](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/VERSION.json) · [공개 배포 기록](release-history.md#growth98)
+
+기준일·최종 수정일 2026-12-18. 공개 main `da06a9676ac9e71f08af586e8e09e4ca65481c60`, 빌드 `1.13.81-523ee6b3-public.47`. 테스트 브랜치 `64c76e8`는 비교 기준에서 제외했다.
+
+- [공개 웹 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web)에서 dust.mjs의 상점·관측·귀환·보상 버튼과 gold, sparkles, materials, starTrips.stock의 증감, 선택 지갑 차감, 선물 재고 참조를 추적했다.
+- 초기값·관측·합치기·배웅은 dust-engine, dust-data, star-lifecycle, 생산·확장은 economy, gold-rates, gold-clock, rooms, guest-memories에서 확인했다. 효과와 일일 제한은 furniture, daily-sparkles, receiver, dust-life에서 대조했다.
+- 탐험·제작·장식·선물·외형은 star-trips, trip-duration, furniture-designs, ornament-variants, star-gifts, galaxy-looks에서 확인했다. 과거 귀환은 adventures, desk-exploration으로 분리했다. 모두 위 원본의 mjs 모듈이다.
+- Node.js 24.24.0에서 의존성 설치 전 postcss와 esbuild 누락으로 두 항목이 실패했다. 잠금 파일 기준 npm ci 후 npm test 전체 1,070개 통과, 실패·건너뜀 0개.
+- 별도 로컬 함수 실행에서 새 저장별로 조합 재료 12종과 탐험 재료 3종을 하나씩 구매해 JSON 저장·restore 후 단가와 재고를 확인했다. 50종 조합의 정수 차감량을 확인하고 두 지갑 각각 1천만에서 시작해 Lv.2~100까지 99회 연속 확장한 차액을 대조했다.
+- 모의 별 Lv.5, 이슬 속성으로 은하계 Lv.1·50·100, 장소 3곳, 설치물 미적용 및 차폐판·시료 Lv.10, 장소 지정·랜덤·서울 지정, 즉시·8시간 후 수령을 조합한 108건에서 재료와 중복 수령 차단, 반짝이 및 미파견 대비 골드 차이를 확인했다. 같은 날 5회 귀환 시 첫 귀환 효과는 한 번이었다. 먼 하늘 지정은 공통 정산 코드를 확인했다. 이번 점검에서 공개 주소의 실제 클릭, 실기기 및 장기 시뮬레이션은 수행하지 않았다.
+
 <a id="growth95"></a>
 
 ## 2026-12-18 · 9-5 보관함 추천 비교

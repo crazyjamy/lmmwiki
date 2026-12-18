@@ -15,6 +15,106 @@
 <div class="wiki-shell">
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html" aria-current="page">변경 기록</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="변경-기록">변경 기록</h1>
+<p><a id="economy101"></a></p>
+<h2 id="2026-12-18--10-1-공개-47-재화-경로-점검"><span class="heading-date">2026-12-18</span>10-1 공개 47 재화 경로 점검</h2>
+<p><a href="currency-adventure.html#economy101">획득·소비표</a> · <a href="sources.html#economy101">코드와 실행 결과</a> · <a href="ux-roadmap.html#economy101">후속 검토</a></p>
+<p>프로젝트 담당자의 요청으로 새 게임 지급량, 반복 생산, 수령 방식, 조건부 보너스, 15종 재료의 상점 단가와 사용처를 대조했다. 구 저장 귀환과 모아·포집기의 중복 집계를 방지하도록 구분했다. 공개 코드에서 구매 후 복원, 조합, 확장과 탐험 정산을 실행했다. 이번에는 실서비스 화면과 실기기를 조작하지 않았다. 게임 코드·경제 정책·저장 형식 변경이나 게임 배포는 없다.</p>
+<p><a id="growth98"></a></p>
+<h2 id="2026-12-18--9-8-나리-추천과-보관함-합치기-공개-검증"><span class="heading-date">2026-12-18</span>9-8 나리 추천과 보관함 합치기 공개 검증</h2>
+<p><a href="release-history.html#growth98">공개 47 배포 근거</a> · <a href="nari-missions.html#growth98">나리 추천 조건</a> · <a href="design/screens.html#growth98">화면 기준</a> · <a href="ux-roadmap.html#growth98">로드맵</a></p>
+<ul>
+<li><strong>게임 시스템</strong> — 기존에 보관한 별을 한 마리씩 꺼내던 경로에 추천된 두 마리를 함께 꺼내는 선택지를 추가했다. 합치기는 별도 확정하며 취소 시 두 별을 다시 보관할 수 있다. 기존 성장·보상 규칙은 유지했다.</li>
+<li><strong>UI/UX</strong> — 나리 별 단서에서 보관함의 추천 한 쌍으로 이어진다. 첫 화를 읽고 목록을 누르면 재보관 또는 은하계에 두기를 고를 수 있다.</li>
+<li><strong>신규 콘텐츠</strong> — 추가 원고와 보상은 없다. 기존 성장 이야기의 첫 화를 찾는 경로가 늘었다.</li>
+<li><strong>버그 수정</strong> — 보관함과 상세창에서 같은 별의 번호가 달라 보이던 문제, 개별 꺼내기 후 보관함 맨 위로 이동하던 문제와 복귀 모션의 3px 밀림을 수정했다.</li>
+</ul>
+<h3 id="공개-사이트에서-확인한-경로">공개 사이트에서 확인한 경로</h3>
+<p><a href="https://crazyjamy.github.io/dustgame/">공개 게임</a>의 일반 화면에서 직접 실행했다. 별도 Chromium 모바일 터치 환경에 <a href="nari-missions.html#growth97">9-7 모의 기록</a>을 넣고, 첫 단계 완료 상태와 합쳐질 별의 선물 이력을 준비했다. 게임 시각은 모의 기록에 맞춰 2027-03-12 정오로 고정했다. 실제 사용자 저장은 변경하지 않았다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>단계</th>
+<th>확인 결과</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>나리 → 별 단서 → 보관함에서 보기</td>
+<td>셀레네 #19·#34를 추천했다. 진입만으로 배치 12·보관 67은 변하지 않았다.</td>
+</tr>
+<tr class="even">
+<td>두 별 꺼내기 → 합치기 취소 → 두 별 다시 보관</td>
+<td>배치 12·보관 67로 복구되고 같은 두 별을 다시 추천했다.</td>
+</tr>
+<tr class="odd">
+<td>합치기 → 첫 이야기 읽기 → 이야기 목록 → 다시 보관</td>
+<td>「물방울 너머」, 「빛을 통과시켰어요」, 「긴 곡선」을 차례로 읽었다. 매번 배치 12로 돌아오고 보관은 66 → 65 → 64로 줄었다.</td>
+</tr>
+<tr class="even">
+<td>새로고침 → 보관함</td>
+<td>세 별의 첫 화 읽음과 보관 상태, #34에서 #19로 이어진 검증용 선물 이력, 다음 추천 #20·#46이 유지됐다.</td>
+</tr>
+<tr class="odd">
+<td>35번째 별 #63 상세 열기 → 닫기 → 한 마리 꺼내기 → 하단 보관함</td>
+<td>‘쉬고 있는 별’ 탭에서 다음 별 #64가 같은 위치에 보였다. 이 별을 꺼낸 뒤 최종 수량은 배치 13·보관 63이다.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>공개 모바일 화면</th>
+<th>전체 경로</th>
+<th>개별 꺼내기 전 → 복귀 스크롤</th>
+<th>버튼 위치 차이</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>360×740 한국어</td>
+<td>통과</td>
+<td>4,926 → 4,926px</td>
+<td>0px</td>
+</tr>
+<tr class="even">
+<td>390×740 한국어</td>
+<td>통과</td>
+<td>4,926 → 4,926px</td>
+<td>0px</td>
+</tr>
+<tr class="odd">
+<td>390×740 영어</td>
+<td>통과</td>
+<td>4,948 → 4,948px</td>
+<td>0px</td>
+</tr>
+</tbody>
+</table></div>
+<p>공개 전 로컬 통합 검증은 360px 한국어·390px 영어에서 통과했다. 테스트판 DEV의 별 67마리 장면과 23쌍 반복 결과는 <a href="nari-missions.html#growth97">9-7</a>에 구분해 두었다. 공개판에서는 위 세 쌍을 확인했다. 실제 iOS·Android 기기의 터치, 브라우저별 안전 영역과 장기 이용자의 자연 진행은 미확인이다.</p>
+<p><a id="growth97"></a></p>
+<h2 id="2026-12-18--9-7-보관함-위치-복원과-추천-검증"><span class="heading-date">2026-12-18</span>9-7 보관함 위치 복원과 추천 검증</h2>
+<p>별을 꺼낸 다음 하단 보관함으로 바로 돌아오면 맨 위로 이동하던 문제를 테스트판에서 수정했다. <a href="nari-missions.html#growth97">67마리 보관 상태의 반복 합치기와 저장 검증</a> 및 <a href="design/screens.html#growth97">화면별 기준</a>을 기록했다. 공개판은 그대로 유지했다.</p>
+<p><a id="growth96"></a></p>
+<h2 id="2026-12-18--9-6-나리와-보관함-연결-테스트-배포"><span class="heading-date">2026-12-18</span>9-6 나리와 보관함 연결 테스트 배포</h2>
+<p><a href="nari-missions.html#growth96">나리 추천 조건과 모바일 검증</a> 및 <a href="design/screens.html#growth96">개체 번호 기준</a>을 기록했다. 합치기 취소, 첫 이야기 읽기, 재보관과 새로고침을 확인했다. 공개 배포는 보류했다.</p>
+<p><a id="growth95"></a></p>
+<h2 id="2026-12-18--9-5-나리와-보관함-연결-검토"><span class="heading-date">2026-12-18</span>9-5 나리와 보관함 연결 검토</h2>
+<p><a href="dust-growth.html#growth95">장기 성장 비교</a>와 <a href="nari-missions.html#growth95">나리 별 단서 설계</a>를 기록했다. 50종 발견 전에 보관된 같은 종 두 별을 찾아 첫 화로 연결하는 선택형 안내를 제안한다. <a href="sources.html#growth95">모의 저장 160개와 모바일 동선</a>을 확인했다. 게임 변경·배포 없음.</p>
+<p><a id="growth9"></a></p>
+<h2 id="2026-12-18--9단계-장기-성장-점검"><span class="heading-date">2026-12-18</span>9단계 장기 성장 점검</h2>
+<p><a href="https://github.com/crazyjamy/dustgame/commit/31789a7c623a44fee90b96863ab39286d0dbc5a3">공개 46</a> 기준으로 네 가지 배치 상한과 추가 관측 여부를 조합해 80개 모의 저장을 180일까지 실행했다. 12·24마리에서 추가 관측을 멈추면 30일 이후 개별 이야기 공백이 계속됐다. 추가 관측 시 보관한 별로 첫 화를 여는 경로도 검증했다. 분석과 개선 제안만 기록했으며 정책·원고·게임 코드 변경 및 배포는 없었다.</p>
+<p><a href="dust-growth.html#growth9">결과</a> · <a href="sources.html#growth9">검증 근거</a> · <a href="ux-roadmap.html#growth9">로드맵</a></p>
+<p><a id="sky-goal-public46"></a></p>
+<h2 id="2026-12-18--별자리-첫-목표와-귀환-결과-복귀-공개-46"><span class="heading-date">2026-12-18</span>별자리 첫 목표와 귀환 결과 복귀 (공개 46)</h2>
+<p>프로젝트 담당자의 공개 배포 승인으로 <a href="ux-roadmap.html#ux-8-8">8-8 검증분</a>을 선별 반영했다. <a href="https://github.com/crazyjamy/dustgame/commit/7c2b98d5a54cabcb1679aff558444d62b89c017d">첫 목표·일정·완성 안내 7c2b98d</a> · <a href="https://github.com/crazyjamy/dustgame/commit/b40cbf616806ed3d6a19db79907abf0f9cb98c69">진행 버튼 통합 b40cbf6</a> · <a href="https://github.com/crazyjamy/dustgame/commit/2ed163891d2b9c06592a7361d4ff2600670c8af8">귀환 문구 갱신 2ed1638</a> · <a href="https://github.com/crazyjamy/dustgame/commit/31789a7c623a44fee90b96863ab39286d0dbc5a3">공개 46 배포 값 31789a7</a>.</p>
+<ul>
+<li>공개 빌드 <code>1.13.81-29963e58-public.46</code> · GitHub Pages 실행 50199429005의 build와 deploy 모두 성공. <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a>에서 받은 HTML·<a href="https://crazyjamy.github.io/dustgame/VERSION.json">버전 파일</a>과 실행 파일 <code>game-1cfa19bc0233ea81.mjs</code>가 검증한 빌드와 바이트 단위로 일치했다.</li>
+<li>첫 검사에서 모듈별 캐시 버전 불일치 1건을 발견해 공통 버전을 유지하고 진입 파일의 캐시 값만 갱신했다. 최종 <code>npm run build:web</code> 성공, <code>npm test</code> 공개판 1,064개 통과, 실패·건너뜀 0. 공개판을 테스트 브랜치에 병합한 <a href="https://github.com/crazyjamy/dustgame/commit/f38de08942f951b8607e11ffe0df44e3fceba085">f38de08</a>은 테스트 전용 값을 보존했다. 해당 트리 1,085개 통과, 실패·건너뜀 0.</li>
+<li>공개 주소에서 Chromium 모바일 터치 에뮬레이션 360×740과 390×740으로 각각 확인했다. 별도 브라우저에 은하계 Lv.10, 용자리 별점 14/15·이야기 4/5인 기록을 준비했다. 일반 사용자의 저장은 건드리지 않았다.</li>
+<li>두 화면 모두 루미 → 별자리 → ‘한 종 먼저 완성하기 · 용자리’ → 새로고침 후 목표 유지 → 서울 관측 원정 출발 → 실제 귀환 대기 → ‘귀환 보상 보기’ 한 개 → 수령을 확인했다. 골드 60→65, 소행성 암석 조각 0→1, 별점 15/15, 이야기 5/5가 됐다.</li>
+<li>5화 「두 시대의 나침표」에서 ‘이야기 목록’을 누르면 같은 용자리 귀환 결과가 다시 열렸다. 새로고침 후에도 보상과 읽음 기록이 유지되고 목표와 수령 버튼은 사라졌다. 실제 iOS·Android 기기에서는 확인하지 않았다.</li>
+</ul>
+<p><a href="monthly-constellations.html#sky-goal-public46">별자리 정책</a> · <a href="design/screens.html#sky-goal-public46">화면 기준</a> · <a href="ux-roadmap.html#ux-8-9">로드맵</a></p>
 <p><a id="theme-members-en-public45"></a></p>
 <h2 id="2026-12-17--영어-테마-수집-멤버-4열3열-공개-반영"><span class="heading-date">2026-12-17</span>영어 테마 수집 멤버 4열·3열 공개 반영</h2>
 <p>프로젝트 담당자 승인으로 <a href="#theme-members-en4-preview">테스트판 4열</a>에 3열을 더해 공개했다. 영어이고 460px 이하에서는 4열, 359px 이하에서는 3열로 표시한다. 한국어와 넓은 화면은 기존 5열·8열·4열을 유지한다. 테스트 <a href="https://github.com/crazyjamy/dustgame/commit/e0b4033">e0b4033</a>(3열)·<a href="https://github.com/crazyjamy/dustgame/commit/1ccb1f3">1ccb1f3</a>(캐시) · Vercel success. 공개판에는 <a href="save-release.html#development-workflow">개발 절차 8항</a>대로 e22cf53·e0b4033을 cherry-pick했다(<a href="https://github.com/crazyjamy/dustgame/commit/948e0fc">948e0fc</a>·<a href="https://github.com/crazyjamy/dustgame/commit/acaacd3">acaacd3</a>). 배포 값은 <a href="https://github.com/crazyjamy/dustgame/commit/3285095">3285095</a> · <code>1.13.81-e0b4033a-public.45</code> · Pages 배포 성공.</p>
@@ -130,7 +230,7 @@
 </ul>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>마릿수/버전</th>
 <th>공간 DOM(시작→대기→5회 전환)</th>
 <th style="text-align: right;">대기 애니메이션</th>
@@ -139,35 +239,35 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>9 기존 60s</td>
 <td>708→708→708</td>
 <td style="text-align: right;">78→78</td>
 <td style="text-align: right;">16.7/150</td>
 <td>5.57→5.80→6.64</td>
 </tr>
-<tr>
+<tr class="even">
 <td>24 기존 60s</td>
 <td>1510→1510→1510</td>
 <td style="text-align: right;">50→50</td>
 <td style="text-align: right;">83.3/233.3</td>
 <td>5.66→5.88→6.72</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>50 기존 60s</td>
 <td>2905→2905→2905</td>
 <td style="text-align: right;">80→80</td>
 <td style="text-align: right;">100/366.6</td>
 <td>5.75→5.98→6.76</td>
 </tr>
-<tr>
+<tr class="even">
 <td>24 수정 30s</td>
 <td>1510→1510→1510</td>
 <td style="text-align: right;">27→27</td>
 <td style="text-align: right;">50/233.3</td>
 <td>5.63→5.91→6.77</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>50 수정 30s</td>
 <td>2905→2905→2905</td>
 <td style="text-align: right;">31→31</td>
@@ -307,7 +407,7 @@
 <p><a href="https://github.com/crazyjamy/dustgame/commit/9e54171769ef1829dad93db453987a203c7be9d9">공개 소스 9e54171</a>의 로컬 빌드에서 독립 QA 저장(탐험 기록 12건)을 사용했다. 터치 Chromium에 전달하는 CSS에서 안전 영역 환경값을 아래 수치로 치환했다. 실제 시스템이 전달하는 값과 기기별 관성은 미검증이다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>화면 크기</th>
 <th>가정한 안전 영역(px)</th>
 <th>닫기 버튼 상단</th>
@@ -315,25 +415,25 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>360×740</td>
 <td>위·아래 24</td>
 <td>36px</td>
 <td>48px</td>
 </tr>
-<tr>
+<tr class="even">
 <td>390×844</td>
 <td>위 47 · 아래 34</td>
 <td>59px</td>
 <td>58px</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>740×360</td>
 <td>좌우 44 · 아래 21</td>
 <td>12px</td>
 <td>45px</td>
 </tr>
-<tr>
+<tr class="even">
 <td>844×390</td>
 <td>좌우 47 · 아래 21</td>
 <td>25px</td>
@@ -579,24 +679,24 @@
 </ul>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>실기기 확인 경로와 통과 기준</th>
 <th>iOS Safari</th>
 <th>Android Chrome</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>루미 → 탐험 → 목적지 변경 → 출발 → 귀환 수령. 한 번 누르면 한 번만 실행되고 스크롤 중 버튼이 눌리지 않는지</td>
 <td>미확인</td>
 <td>미확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>탐험 기록을 빠르게 밀고 끝까지 내린 뒤 방향을 바꾼다. 마지막 보상을 읽을 수 있고 뒤쪽 은하계 화면이 함께 움직이지 않는지</td>
 <td>미확인</td>
 <td>미확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>세로·가로 전환 및 브라우저 주소창 접기·펼치기. 상단 닫기와 하단 출발·수령·기록 버튼이 화면 잘림, 홈 표시줄 또는 시스템 내비게이션 영역을 피하는지</td>
 <td>미확인</td>
 <td>미확인</td>
@@ -617,7 +717,7 @@
 <p>테스트판 <code>e6adc9b</code>의 390px 한국어 격리 프레임에서 타이탄 Lv.5로 두 장소를 연속 지정 파견했다. 각 귀환에서 보상을 수령했고, 발견 수는 같은 임무가 반복된 동안 1/2에 머물렀다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>장소</th>
 <th>실제 귀환과 임무</th>
 <th>지급 합계</th>
@@ -625,13 +725,13 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>달의 바다</td>
 <td>분화구의 현무암 모으기 3회, 평원의 검은 돌 찾기 1회</td>
 <td>달 현무암 4개 · 40골드</td>
 <td>달빛 선반</td>
 </tr>
-<tr>
+<tr class="even">
 <td>감람석 능선</td>
 <td>비탈에서 결정 줍기 2회, 바위 틈의 감람석 찾기 1회</td>
 <td>감람석 결정 3개 · 24골드</td>
@@ -663,7 +763,7 @@
 <p>담당자의 조건부 승인에 따라 테스트판 <code>0a07933</code>의 390px 한국어 격리 프레임에서 타이탄 Lv.5를 같은 저장으로 연속 파견했다. 각 목적지의 출발 전 안내, 진행 타이머, 귀환 보상 보기, 수령 버튼, 결과 카드, 지갑을 대조했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>목적지</th>
 <th>안내 및 실제 파견 시간</th>
 <th>실제 수령</th>
@@ -671,13 +771,13 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>감람석 능선</td>
 <td>45초</td>
 <td>감람석 결정 1개 · 8골드</td>
 <td>60 → 68</td>
 </tr>
-<tr>
+<tr class="even">
 <td>달의 바다</td>
 <td>90초</td>
 <td>달 현무암 1개 · 10골드</td>
@@ -949,7 +1049,7 @@
 <p>로컬 Chromium(390×844 한국어, 동작 켜짐)에서 Lv.30 합성 저장으로 모아 영입(300→220 반짝이), 소행성 암석 구매(3,210→3,204골드) 후 나리의 세 탭과 스크롤, 루미의 세 탭, 도감 미발견 10개·발견 40개·전체 50개, 50번째 카드 열기, 보관함 두 탭, 상점 분류 전환 및 은하계 복귀를 반복했다. 워밍업 회차 및 구매 포함 조작 수이며 같은 홈에서 강제 GC 두 번 뒤 JS 힙·DOM 카운터를 읽었다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>검사 방식</th>
 <th style="text-align: right;">반복 회수(워밍업 별도)</th>
 <th style="text-align: right;">조작 수</th>
@@ -959,7 +1059,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>포인터 클릭·간단 계측</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">115</td>
@@ -967,7 +1067,7 @@
 <td>116→116</td>
 <td>6.13→6.42</td>
 </tr>
-<tr>
+<tr class="even">
 <td>DOM 클릭·두 프레임 측정</td>
 <td style="text-align: right;">20</td>
 <td style="text-align: right;">467</td>
@@ -975,7 +1075,7 @@
 <td>116→116</td>
 <td>6.00→6.60</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>위 20회 후 35초 대기</td>
 <td style="text-align: right;">—</td>
 <td style="text-align: right;">—</td>
@@ -1000,7 +1100,7 @@
 <p>로컬 Chromium 390px 한국어 Lv.30 모의 저장으로 기존→수정→수정→기존 순서로 재측정했다. 단위는 ms이며 클릭에서 두 번째 프레임까지는 애니메이션 종료를 의미하지 않는다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>동작</th>
 <th style="text-align: right;">버전별 횟수</th>
 <th style="text-align: right;">동기 처리 중앙값</th>
@@ -1009,21 +1109,21 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>나리 열기</td>
 <td style="text-align: right;">8</td>
 <td style="text-align: right;">16.5→13</td>
 <td style="text-align: right;">33→33</td>
 <td style="text-align: right;">47→49</td>
 </tr>
-<tr>
+<tr class="even">
 <td>도감 진입</td>
 <td style="text-align: right;">10</td>
 <td style="text-align: right;">21→15.5</td>
 <td style="text-align: right;">33→33</td>
 <td style="text-align: right;">55→37</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>발견 → 미발견</td>
 <td style="text-align: right;">10</td>
 <td style="text-align: right;">26→12</td>
@@ -1049,7 +1149,7 @@
 <p>로컬 Chromium에서 Lv.30 모의 저장으로 두 버전을 교대로 실행했다. 매번 새 컨텍스트에서 첫 표본 제외 각 5회 중앙값을 구했다. 첫 로딩은 loadEventEnd, 메뉴는 클릭부터 두 번째 애니메이션 프레임까지의 ms다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>화면</th>
 <th style="text-align: right;">요청 수</th>
 <th style="text-align: right;">첫 로딩</th>
@@ -1063,7 +1163,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>390 한국어 이전</td>
 <td style="text-align: right;">139</td>
 <td style="text-align: right;">1104</td>
@@ -1075,7 +1175,7 @@
 <td style="text-align: right;">27</td>
 <td style="text-align: right;">36</td>
 </tr>
-<tr>
+<tr class="even">
 <td>390 한국어 변경</td>
 <td style="text-align: right;">123</td>
 <td style="text-align: right;">987</td>
@@ -1087,7 +1187,7 @@
 <td style="text-align: right;">26</td>
 <td style="text-align: right;">40</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>1280 영어 이전</td>
 <td style="text-align: right;">140</td>
 <td style="text-align: right;">1137</td>
@@ -1099,7 +1199,7 @@
 <td style="text-align: right;">26</td>
 <td style="text-align: right;">40</td>
 </tr>
-<tr>
+<tr class="even">
 <td>1280 영어 변경</td>
 <td style="text-align: right;">124</td>
 <td style="text-align: right;">1024</td>
@@ -1121,7 +1221,7 @@
 <p>로컬 Chromium, /dustgame/ 경로, Lv.30 모의 저장, 모션 켜짐. 매회 새 브라우저 컨텍스트로 실행하고 첫 회 제외 5회 중앙값을 사용했다. 공개판과 테스트판은 교대로, 실험본은 따로 측정했다. 첫 로딩은 loadEventEnd, 나머지는 클릭부터 두 번째 애니메이션 프레임까지의 ms다. 연출 종료나 실제 인터넷 속도를 뜻하지 않는다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>환경</th>
 <th style="text-align: right;">첫 로딩</th>
 <th style="text-align: right;">나리</th>
@@ -1134,7 +1234,7 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>한국어 390px 공개</td>
 <td style="text-align: right;">1045</td>
 <td style="text-align: right;">43</td>
@@ -1145,7 +1245,7 @@
 <td style="text-align: right;">27</td>
 <td style="text-align: right;">39</td>
 </tr>
-<tr>
+<tr class="even">
 <td>한국어 390px 테스트</td>
 <td style="text-align: right;">1106</td>
 <td style="text-align: right;">42</td>
@@ -1156,7 +1256,7 @@
 <td style="text-align: right;">27</td>
 <td style="text-align: right;">41</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>한국어 390px 실험</td>
 <td style="text-align: right;">1009</td>
 <td style="text-align: right;">44</td>
@@ -1167,7 +1267,7 @@
 <td style="text-align: right;">27</td>
 <td style="text-align: right;">33</td>
 </tr>
-<tr>
+<tr class="even">
 <td>영어 1280px 공개</td>
 <td style="text-align: right;">1051</td>
 <td style="text-align: right;">44</td>
@@ -1178,7 +1278,7 @@
 <td style="text-align: right;">25</td>
 <td style="text-align: right;">40</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>영어 1280px 테스트</td>
 <td style="text-align: right;">1115</td>
 <td style="text-align: right;">52</td>
@@ -1364,7 +1464,7 @@
 </ul>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>시나리오</th>
 <th style="text-align: right;">Lv.10</th>
 <th style="text-align: right;">Lv.25</th>
@@ -1373,21 +1473,21 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>만석 · 가구 없음</td>
 <td style="text-align: right;">25</td>
 <td style="text-align: right;">77</td>
 <td style="text-align: right;">168</td>
 <td style="text-align: right;">321</td>
 </tr>
-<tr>
+<tr class="even">
 <td>만석 · 생산 가구 우선 강화</td>
 <td style="text-align: right;">24</td>
 <td style="text-align: right;">65</td>
 <td style="text-align: right;">127</td>
 <td style="text-align: right;">219</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>절반 배치 · 생산 가구 우선 강화</td>
 <td style="text-align: right;">44</td>
 <td style="text-align: right;">126</td>
@@ -1612,44 +1712,44 @@
 <p>현재 확인한 브랜치: <a href="https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7">공개 main 9748788</a>, <a href="https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec">테스트 91d600a</a>, Vercel success. 이번 작업은 문서 정합성·설계 가이드 보완이며 게임 코드와 배포를 변경하지 않는다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>주제</th>
 <th>상태</th>
 <th>최신 기준</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>루미 기록·별자리</td>
 <td>공개</td>
 <td><a href="design/screens.html#record-tab-states">받을 보상/새 이야기 4상태, 읽음 즉시 갱신 및 별자리 화면</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>직접 탐사 신규 시작</td>
 <td>공개</td>
 <td><a href="currency-adventure.html#survey-backlog">신규 진입 중지, 기존 재개/귀환 및 혜성 얼음 시료 대체</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>직접 탐사 기록 비노출</td>
 <td>테스트 승인</td>
 <td><a href="currency-adventure.html#hide-survey-records">기록·별 상세에서 숨김, 원본 보존</a>. 공개는 아직 통합 일지</td>
 </tr>
-<tr>
+<tr class="even">
 <td>탐험 일지</td>
 <td>테스트 승인/일부 공개</td>
 <td><a href="currency-adventure.html#expedition-journal-limit">테스트 최신 30개 보관</a>, <a href="design/screens.html#public-expedition-scroll">공개는 상한 없이 5개 단위 더 보기 및 스크롤 안정화</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>잉여 재료 선물/꾸미기</td>
 <td>기획 검토</td>
 <td><a href="currency-adventure.html#gift-economy-simulation">50종 선호·100개 대사·23종 장식·경제 시뮬레이션</a>, <a href="design/screens.html#gift-ornament-ui-review">화면</a>, <a href="design/art-icons.html#ornament-design-sheet">외형</a></td>
 </tr>
-<tr>
+<tr class="even">
 <td>선물 및 32종 감정</td>
 <td>독립 테스트판 적용</td>
 <td><a href="design/art-icons.html#emotion-library-32">감정 원화</a>, <a href="design/motion.html#star-emotion-motion">모션 및 접근성</a>, <a href="dust-growth.html#star-emotion-policy">게임 적용 범위</a></td>
 </tr>
-<tr>
+<tr class="odd">
 <td>실제 게임의 모든 일상 감정</td>
 <td>후속 검토</td>
 <td>상황별 트리거·Lv.6·저장·언어·접근성·실기기 검증 후 승인</td>
@@ -1901,24 +2001,24 @@
 <p>네 번째 행을 먼저 열고 ‘이전 기록’을 세 번 눌렀다. 본문 제목은 ‘솔라의 다음 날’ → ‘솔라와 솔라’ → ‘태양풍 항로에 다녀왔어요’ → ‘행성 고리 곁에서’ 순서였다. 첫 편에서 게임 안의 ‘뒤로가기’를 한 번 눌렀다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인 항목</th>
 <th>네 번째 편을 열기 직전</th>
 <th>첫 편에서 돌아온 뒤</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>포커스</td>
 <td>네 번째 행 ‘솔라의 다음 날’</td>
 <td>같은 네 번째 행 ‘솔라의 다음 날’</td>
 </tr>
-<tr>
+<tr class="even">
 <td>함께 남긴 후일담</td>
 <td>펼침</td>
 <td>펼침</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>목록 상단에서의 스크롤 거리</td>
 <td>625px</td>
 <td>625px</td>
@@ -1932,24 +2032,24 @@
 <p>‘이전 기록’을 두 번 눌러 ‘솔라와 솔라’ → ‘태양풍 항로에 다녀왔어요’ → ‘행성 고리 곁에서’ 순서로 본문 제목을 확인했다. 첫 편에서 게임 안의 ‘뒤로가기’를 한 번 누른 결과는 다음과 같다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인 항목</th>
 <th>마지막 열린 편을 누르기 직전</th>
 <th>첫 편에서 목록으로 돌아온 뒤</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>포커스</td>
 <td>솔라와 솔라 · 새 장면</td>
 <td>솔라와 솔라 · 다시 읽기</td>
 </tr>
-<tr>
+<tr class="even">
 <td>함께 남긴 후일담</td>
 <td>펼침</td>
 <td>펼침</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>목록 상단에서의 스크롤 거리</td>
 <td>465px</td>
 <td>465px</td>
@@ -1963,24 +2063,24 @@
 <p>‘이전 기록’으로 첫째 편 ‘행성 고리 곁에서’, ‘다음 기록’으로 둘째 편 ‘태양풍 항로에 다녀왔어요’, 다시 ‘다음 기록’으로 셋째 편 ‘솔라와 솔라’가 열리는 것을 본문 제목으로 확인했다. 셋째 편에서 게임 안의 ‘뒤로가기’를 한 번 눌렀다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인 항목</th>
 <th>둘째 편을 열기 직전</th>
 <th>셋째 편에서 뒤로간 뒤</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>포커스</td>
 <td>태양풍 항로에 다녀왔어요 · 새 장면</td>
 <td>태양풍 항로에 다녀왔어요 · 다시 읽기</td>
 </tr>
-<tr>
+<tr class="even">
 <td>함께 남긴 후일담</td>
 <td>펼침</td>
 <td>펼침</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>목록 상단에서의 스크롤 거리</td>
 <td>465px</td>
 <td>465px</td>
@@ -1993,24 +2093,24 @@
 <p>공개 빌드 <strong>1.13.81-24499e50</strong>의 431 × 690px 모바일 브라우저 화면에서 탭 전용 DEV 연습 기록으로 확인했다. 솔라의 성장 이야기 ‘검은 점은 그냥 두기로 했어요’에서 ‘함께 남긴 후일담’을 펼쳤다. 전체 네 편 중 세 편이 열려 있었다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>읽은 순서</th>
 <th>후일담 본문</th>
 <th>본문에 표시된 기록 이동 버튼</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>1</td>
 <td>행성 고리 곁에서</td>
 <td>다음 기록</td>
 </tr>
-<tr>
+<tr class="even">
 <td>2</td>
 <td>태양풍 항로에 다녀왔어요</td>
 <td>이전 기록, 다음 기록</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>3</td>
 <td>솔라와 솔라</td>
 <td>이전 기록</td>
@@ -2023,7 +2123,7 @@
 <p>공개 빌드 <strong>1.13.81-fee506df</strong>를 431 × 690px 모바일 브라우저 화면에서 확인했다. 탭 전용 DEV 연습 기록으로 ‘함께 쓴 이야기’에서 ‘태양풍 항로에 다녀왔어요’를 열고 ‘다음 기록’을 두 번 눌러 ‘행성 고리 곁에서’와 ‘솔라와 솔라’를 읽었다. 마지막 본문에서 게임 안의 ‘뒤로가기’를 한 번 눌렀다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인한 경로</th>
 <th style="text-align: right;">읽기 직전</th>
 <th style="text-align: right;">목록 복귀 후</th>
@@ -2031,13 +2131,13 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>이전 빌드에서 5px 위로 이동했던 위치</td>
 <td style="text-align: right;">562px</td>
 <td style="text-align: right;">562px</td>
 <td>‘태양풍 항로에 다녀왔어요’</td>
 </tr>
-<tr>
+<tr class="even">
 <td>같은 연습 기록을 다시 불러와 40px 더 내린 위치</td>
 <td style="text-align: right;">602px</td>
 <td style="text-align: right;">602px</td>
@@ -2052,7 +2152,7 @@
 <p>공개 빌드 <strong>1.13.81-9b4d652f</strong>, 431 × 690px 브라우저 화면에서 여러 편이 열린 탭 전용 DEV 연습 기록을 사용했다. 각 행의 첫 제목을 목록에서 누르고, 본문의 ‘다음 기록’을 두 번 누른 뒤 게임 안의 ‘뒤로가기’를 한 번 눌렀다. 다섯 경로 모두 처음 눌렀던 항목에 포커스가 돌아왔다. 스크롤은 목록 맨 위에서부터의 거리(CSS px)다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>목록</th>
 <th>실제로 읽은 세 편 (순서대로)</th>
 <th>스크롤 전 → 후</th>
@@ -2060,31 +2160,31 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>탐험·제작 가구</td>
 <td>세 조각의 자리 → 돌에 그린 지도 → 발끝이 닿는 높이</td>
 <td>138 → 138</td>
 <td>작은 돌의자의 ‘세 조각의 자리’ 행</td>
 </tr>
-<tr>
+<tr class="even">
 <td>작은 쉼터의 기억</td>
 <td>아무도 읽지 못한 별무늬 → 같은 구름에서 태어난 별 → 고리의 작은 조각들</td>
 <td>80 → 80</td>
 <td>읽음 표시로 바뀐 프롤로그 행</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하계 성장</td>
 <td>태양 둘레의 왕관 → 태양풍이 가리킨 길 → 고리 곁의 방문자</td>
 <td>451 → 451</td>
 <td>Lv.10–19 안의 ‘이야기와 보상 보기’ 버튼. Lv.10–19, 20–29, 30–39 세 구간 모두 펼침 유지</td>
 </tr>
-<tr>
+<tr class="even">
 <td>월간 별자리</td>
 <td>거꾸로 앉은 왕비 → 왕비 곁에 있던 사람들 → 낮에도 보인 별</td>
 <td>847 → 847</td>
 <td>11월 카시오페이아자리 둘째 편 ‘거꾸로 앉은 왕비’ 행. 월간 별자리 이야기 펼침 유지</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>함께 쓴 이야기의 후일담</td>
 <td>태양풍 항로에 다녀왔어요 → 행성 고리 곁에서 → 솔라와 솔라</td>
 <td>562 → 557</td>
@@ -2099,29 +2199,29 @@
 <p>공개 빌드 <strong>1.13.81-9b4d652f</strong>를 431 × 690px 모바일 브라우저 화면에서 열었다. 탭 전용 DEV 연습 기록으로 목록을 스크롤한 뒤 화면에 보이는 항목과 게임 안의 ‘뒤로가기’를 직접 눌렀다. 아래 수치는 목록 맨 위에서부터의 거리(CSS px)다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>목록과 읽은 이야기</th>
 <th>읽기 전 → 복귀 후</th>
 <th>돌아온 포커스와 펼침 상태</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>후일담 · ‘행성 고리 곁에서’</td>
 <td>429 → 429</td>
 <td>‘함께 남긴 후일담’이 펼쳐진 채로 ‘다시 읽기’로 바뀐 같은 행에 포커스가 돌아왔다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>작은 쉼터의 기억 · ‘아무도 읽지 못한 별무늬’</td>
 <td>80 → 80</td>
 <td>‘읽음 · 다시 읽기’로 바뀐 프롤로그 행으로 돌아왔다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>작은 쉼터의 기억 · ‘같은 구름에서 태어난 별’</td>
 <td>87 → 87</td>
 <td>‘읽음 · 다시 읽기’로 바뀐 둘째 편 행으로 돌아왔다. 쉼터 목록은 항상 펼쳐져 있다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>은하계 성장 · ‘태양 둘레의 왕관’</td>
 <td>348 → 348</td>
 <td>Lv.10–19 안에서 눌렀던 ‘이야기와 보상 보기’ 버튼으로 돌아왔다. 함께 펼쳐 둔 Lv.10–19와 Lv.20–29가 모두 열린 채였다.</td>
@@ -2135,7 +2235,7 @@
 <p>공개 게임의 431 × 690px 브라우저 화면에서 탭 전용 DEV 연습 기록으로 검증했다. 열린 항목을 눌러 본문을 읽고 게임 안의 ‘뒤로가기’를 눌렀다. 표의 스크롤은 목록 안에서 위쪽으로부터의 거리이며, 읽기 직전과 복귀 후의 값을 CSS 픽셀로 측정했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>목록과 읽은 편</th>
 <th>스크롤 전 → 후</th>
 <th>복귀 후 포커스</th>
@@ -2143,31 +2243,31 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>탐험·제작 가구 · ‘세 조각의 자리’</td>
 <td>138 → 138</td>
 <td>같은 행. ‘새 이야기’가 ‘읽은 이야기’로 바뀌었다.</td>
 <td>항상 표시되는 목록</td>
 </tr>
-<tr>
+<tr class="even">
 <td>후일담 · ‘행성 고리 곁에서’</td>
 <td>429 → 108</td>
 <td>이야기 대화상자 자체로 이동했다.</td>
 <td>‘함께 남긴 후일담’이 접혔다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>작은 쉼터의 기억 · ‘아무도 읽지 못한 별무늬’, ‘같은 구름에서 태어난 별’</td>
 <td>첫 편 80 → 0, 둘째 편 87 → 7</td>
 <td>두 번 모두 읽은 편의 행으로 돌아왔다.</td>
 <td>항상 표시되는 목록</td>
 </tr>
-<tr>
+<tr class="even">
 <td>월간 별자리 · ‘나란한 단추’</td>
 <td>809 → 809</td>
 <td>같은 1화 행으로 돌아왔다.</td>
 <td>‘월간 별자리 이야기’가 열린 채로 유지됐다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하계 성장 · ‘태양 둘레의 왕관’</td>
 <td>348 → 348</td>
 <td>Lv.10–19 안에서 누른 ‘이야기와 보상 보기’ 대신 상단의 ‘Lv.10 · 태양 둘레의 왕관’ 바로가기에 포커스가 갔다.</td>
@@ -2181,29 +2281,29 @@
 <p>공개 게임을 477 × 790px 브라우저 화면으로 열고 DEV 모드의 탭 전용 연습 기록으로 확인했다. 다섯 목록 모두 열린 편에는 파란색 채운 점, 잠긴 편에는 회색 테두리의 빈 점이 표시됐다. 두 상태 모두 행의 안쪽 여백은 상하 12px, 좌우 16px였다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>목록</th>
 <th>직접 조작한 결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>탐험·제작 가구 이야기</td>
 <td>탐험 기록 1/2편, 작은 돌의자 기록 1/5편이 열려 있었다. ‘분화구의 암석 조각 모으기’를 누른 뒤 ‘다음 기록’으로 ‘세 조각의 자리’를 읽었다. 잠긴 행에는 필요한 탐험이나 가구 레벨이 표시됐다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>후일담</td>
 <td>‘함께 남긴 후일담’을 펼쳐 열린 장면 1편과 잠긴 조건 3개를 확인했다. ‘행성 고리 곁에서’를 읽고 ‘은하계에서 만나기’를 누르자 솔라가 선택됐다. 잠긴 항로의 ‘은하계 Lv.20’ 버튼은 해금 레벨을, ‘곁에 놓기’는 다른 종류의 친구가 필요하다는 안내를 표시했다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>작은 쉼터의 기억</td>
 <td>프롤로그 한 편이 열려 있었고, 잠긴 네 편에는 선행 이야기 또는 행동 조건이 표시됐다. ‘아무도 읽지 못한 별무늬’를 읽은 뒤 ‘다음 기록’으로 ‘같은 구름에서 태어난 별’ 본문이 열렸다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>월간 별자리</td>
 <td>달력에서 목록을 펼치자 오리온자리 1화는 ‘읽기’, 2화는 ‘별빛 대기’, 3~5화는 ‘공개 예정’으로 표시됐다. ‘나란한 단추’를 열어 본문을 읽었다. 11월의 ‘카시오페이아자리 별빛을 모으러 탐험하기’를 누르자 루미의 탐험 수첩에서 ‘탐험’ 탭이 선택됐다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>은하계 성장</td>
 <td>Lv.10–19 구간을 접었다가 다시 펼쳐 ‘태양 둘레의 왕관’을 읽었다. 보상을 받자 ‘✓ 보상 받음’ 버튼이 비활성화됐다. 잠긴 Lv.20–29 구간도 펼쳐 조건을 볼 수 있었고, 이야기·보상 버튼은 비활성 상태였다.</td>
 </tr>
@@ -2227,19 +2327,19 @@
 <p>공개 게임을 브라우저의 431 × 790px 모바일 화면으로 열고 DEV 모드의 ‘가구 장식 제작’ 연습 데이터를 사용했다. ‘보관함 → 보유 설치물’에서 카드마다 ‘가구 상세’ 버튼의 위치와 크기를 측정한 뒤 직접 눌러 카드 이름과 열린 화면의 제목을 대조했다. <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/de769ba">하단 버튼 너비 수정</a></p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인한 카드</th>
 <th>하단 전체 폭</th>
 <th>버튼을 눌러 확인한 화면</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>일반 설치물 20종</td>
 <td>20/20</td>
 <td>모두 ‘설치물 이름의 작은 이야기’가 열렸다. 예를 들어 ‘행성 고리’에서는 ‘행성 고리의 작은 이야기’가 열렸다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>탐험 제작 가구 3종</td>
 <td>3/3</td>
 <td>‘작은 돌의자’, ‘감람석 등불’, ‘달빛 선반’에서 각각 같은 이름의 상세가 열렸다.</td>
@@ -2253,7 +2353,7 @@
 <p>‘보관함 → 보유 설치물’에서 각 카드의 ‘가구 상세’를 눌러 열린 화면의 제목을 확인하고 ‘닫기’를 눌렀다. <strong>23종 모두</strong> 열기 직전과 닫은 직후의 목록 스크롤 차이가 0px였고, 포커스는 해당 카드에서 눌렀던 ‘가구 상세’ 버튼으로 돌아왔다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>종류</th>
 <th>카드</th>
 <th style="text-align: right;">열기 직전 스크롤</th>
@@ -2262,161 +2362,161 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>행성 고리</td>
 <td style="text-align: right;">33px</td>
 <td style="text-align: right;">33px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>미세중력 온실</td>
 <td style="text-align: right;">304px</td>
 <td style="text-align: right;">304px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>항법 비콘</td>
 <td style="text-align: right;">895px</td>
 <td style="text-align: right;">895px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>달 착륙 포드</td>
 <td style="text-align: right;">1,189px</td>
 <td style="text-align: right;">1,189px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>궤도 기록 장치</td>
 <td style="text-align: right;">1,483px</td>
 <td style="text-align: right;">1,483px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>열 제어 모듈</td>
 <td style="text-align: right;">1,777px</td>
 <td style="text-align: right;">1,777px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>운석 표본 캡슐</td>
 <td style="text-align: right;">2,071px</td>
 <td style="text-align: right;">2,071px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>태양풍 감지기</td>
 <td style="text-align: right;">2,365px</td>
 <td style="text-align: right;">2,365px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>펄서 시계</td>
 <td style="text-align: right;">2,659px</td>
 <td style="text-align: right;">2,659px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>우주 전파 수신기</td>
 <td style="text-align: right;">2,953px</td>
 <td style="text-align: right;">2,953px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>태양광 집광기</td>
 <td style="text-align: right;">3,247px</td>
 <td style="text-align: right;">3,247px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>우주 먼지 포집기</td>
 <td style="text-align: right;">3,541px</td>
 <td style="text-align: right;">3,541px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>심우주 송신기</td>
 <td style="text-align: right;">3,835px</td>
 <td style="text-align: right;">3,835px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>데이터 회수 캡슐</td>
 <td style="text-align: right;">4,129px</td>
 <td style="text-align: right;">4,129px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>별빛 분광기</td>
 <td style="text-align: right;">4,422px</td>
 <td style="text-align: right;">4,422px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>쌍성 관측기</td>
 <td style="text-align: right;">4,716px</td>
 <td style="text-align: right;">4,716px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>궤도 실험실</td>
 <td style="text-align: right;">5,010px</td>
 <td style="text-align: right;">5,010px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>태양 관측기</td>
 <td style="text-align: right;">5,304px</td>
 <td style="text-align: right;">5,304px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>일반 설치물</td>
 <td>재진입 열 차폐판</td>
 <td style="text-align: right;">5,598px</td>
 <td style="text-align: right;">5,598px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>일반 설치물</td>
 <td>혜성 얼음 시료</td>
 <td style="text-align: right;">5,892px</td>
 <td style="text-align: right;">5,892px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>탐험 제작 가구</td>
 <td>작은 돌의자</td>
 <td style="text-align: right;">548px</td>
 <td style="text-align: right;">548px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="even">
 <td>탐험 제작 가구</td>
 <td>감람석 등불</td>
 <td style="text-align: right;">6,160px</td>
 <td style="text-align: right;">6,160px</td>
 <td>확인</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>탐험 제작 가구</td>
 <td>달빛 선반</td>
 <td style="text-align: right;">6,161px</td>
@@ -2442,25 +2542,25 @@
 <p>공개 게임의 독립 DEV 기록에서 헬리아로 두 차례 탐험했다. 위치와 귀환은 빌드 1.13.81-24e19493에서, 보유 설치물 카드는 빌드 1.13.81-55eeb99f에서 확인했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인 항목</th>
 <th>공개 화면에서 관찰한 결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>위치 유지</td>
 <td>431×790 브라우저 화면의 배치 모드에서 모빌 중심을 (215.50, 182.19)에서 (125.41, 275.33)으로 옮겼다. 새로고침 후 화면이 안정되자 중심이 다시 (125.41, 275.33)이었다. 단위는 CSS 픽셀이다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>첫 귀환</td>
 <td>보상 수령 시 〈불을 켜 둔 자리〉 지급 안내가 한 번 떴다. 보상 창을 닫자 별 세 개가 각각 회전한 뒤 멈췄다. ‘첫 귀환 기념 엽서’에 한 장이 생겼고 모험 엽서 수는 0/150이었다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>두 번째 귀환과 재열람</td>
 <td>일반 엽서 〈잎 위에 귀를 기울이면〉을 받아 모험 엽서만 1/150으로 늘었다. 기념 엽서는 한 장이었고, 다시 열었을 때 첫 귀환 때와 같은 본문, ‘헬리아 보냄’ 서명, 수령 시각이 표시됐다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>카드에서 회수·재설치</td>
 <td>보유 설치물에서 ‘회수하기’를 누르자 카드 상태가 ‘보관 중’으로 바뀌었다. ‘은하계에 설치’를 누르자 ‘우리 은하계에 있어요’로 돌아왔고 두 상태 모두 같은 설명을 표시했다.</td>
 </tr>
@@ -2471,21 +2571,21 @@
 <p>2026-12-07 공개 게임의 독립 DEV 기록에서 헬리아로 확인했다. 2026-12-08에 결과를 추가했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인 항목</th>
 <th>공개 화면에서 관찰한 결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>회수 중 귀환</td>
 <td>기념 엽서가 없는 상태에서 별모빌을 회수하고 귀환 보상을 받았다. 골드 6개와 소행성 암석 조각 1개를 받았고, 〈불을 켜 둔 자리〉는 0장이었다. 다시 설치하고 다음 귀환 보상을 받자 기념 엽서가 처음으로 1장 생겼다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>재설치 위치</td>
 <td>431×790 화면에서 모빌을 옮긴 직후와 보유 설치물에서 회수했다가 다시 설치한 뒤의 중심 좌표가 모두 (131.45, 269.08) CSS 픽셀이었다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>기존 엽서 유지</td>
 <td>회수 전, 보관 중, 재설치 후에 〈불을 켜 둔 자리〉를 각각 열었다. 세 번 모두 1장이었고 본문, ‘헬리아 보냄’ 서명, 최초 수령 시각(12월 7일 오후 5시 57분)이 같았다.</td>
 </tr>
@@ -2496,21 +2596,21 @@
 <p>공개 게임의 독립 DEV 탭에서 〈불을 켜 둔 자리〉 한 장을 보유한 기록으로 확인했다.</p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>확인 항목</th>
 <th>공개 화면에서 관찰한 결과</th>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>새로고침 후 보관 상태</td>
 <td>별모빌을 회수한 채 새로고침했다. 은하계에는 모빌이 보이지 않았고, ‘보관함 → 보유 설치물’의 귀가의 별모빌 카드에는 ‘보관 중’과 ‘은하계에 설치’ 버튼이 표시됐다.</td>
 </tr>
-<tr>
+<tr class="even">
 <td>재설치 위치</td>
 <td>‘은하계에 설치’를 누르자 모빌이 마지막으로 옮겨둔 자리에 돌아왔다. 431×790 화면에서 드래그 직후와 재설치 후의 중심 좌표는 모두 (145.67, 251.28) CSS 픽셀이었다.</td>
 </tr>
-<tr>
+<tr class="odd">
 <td>기존 기념 엽서</td>
 <td>회수 전과 재설치 후 모두 〈불을 켜 둔 자리〉는 한 장이었다. 다시 연 엽서의 본문, ‘솔라 보냄’ 서명, 수령 시각(12월 8일 오전 9시 44분)이 회수 전과 같았다.</td>
 </tr>
@@ -2526,7 +2626,7 @@
 <p>공개 웹판 빌드 <code>1.13.81-cb523dae</code>의 별도 탭에서 DEV 연습 기록으로 확인했다. 두 경로 모두 마지막 편을 읽기 직전의 기록으로 시작했다. 은하계 성장 탭을 맨 아래로 내린 뒤 ‘다음 할 일’에서 〈다시 돌아오는 길〉을 열었다. <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a></p>
 <div class="table-wrap"><table>
 <thead>
-<tr>
+<tr class="header">
 <th>복귀 경로</th>
 <th>읽기 전 위치 / 최댓값</th>
 <th>복귀 후 위치 / 최댓값</th>
@@ -2534,13 +2634,13 @@
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr class="odd">
 <td>게임 안의 뒤로가기</td>
 <td>75 / 75px</td>
 <td>23 / 23px</td>
 <td>‘작은 쉼터의 기억’ 카드 본문</td>
 </tr>
-<tr>
+<tr class="even">
 <td>브라우저 뒤로가기</td>
 <td>75 / 75px</td>
 <td>23 / 23px</td>
@@ -3132,7 +3232,7 @@
 <h2 id="2026-12-13--모아-영입-후-상점-비노출-공개-배포"><span class="heading-date">2026-12-13</span>모아 영입 후 상점 비노출 공개 배포</h2>
 <p>공개 요청에 따라 적용. 공개 후보 npm test 767개 통과, 실패·건너뜀 0. 360·440·1280px에서 초대 → 세 탭 비노출 → 새로고침 → 은하계 골드 일괄 수령 확인. 배포 후 공개 440px 화면에서 모아 보유 저장의 은하계 수령 버튼과 상점 세 탭 모두 초대·수령 카드 비노출을 확인하고 새로고침 후 재검증했다. <a href="https://github.com/crazyjamy/dustgame/commit/9f6af66fc88b3fcc06f3ea1af24d03aea55df747">공개 변경</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/49100712269">Pages 배포</a>.</p>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-17</li><li><a href="#2026-12-17--영어-테마-수집-멤버-4열3열-공개-반영">영어 테마 수집 멤버 4열·3열 공개 반영</a></li><li><a href="#2026-12-17--영어-좁은-화면-테마-멤버-4열-테스트판">영어 좁은 화면 테마 멤버 4열 (테스트판)</a></li><li><a href="#2026-12-17--테마-수집-추천-라벨-영어-줄바꿈-공개-수정">테마 수집 추천 라벨 영어 줄바꿈 공개 수정</a></li><li><a href="#2026-12-17--서울-별자리-지정-원정-공개-43">서울 별자리 지정 원정 (공개 43)</a></li><li><a href="#2026-12-17--별빛-공방-입구추억-앨범조합-수첩-공개-반영">별빛 공방 입구·추억 앨범·조합 수첩 공개 반영</a></li><li><a href="#2026-12-17--이야기-이동-버튼-누름-영역-토큰-공개-반영">이야기 이동 버튼 누름 영역 토큰 공개 반영</a></li><li><a href="#2026-12-17--공개판테스트판-기준점-정리와-공개-반영-절차-8항">공개판·테스트판 기준점 정리와 공개 반영 절차 8항</a></li><li><a href="#2026-12-17--디자인-가이드공통-컴포넌트-자동-검사">디자인 가이드·공통 컴포넌트 자동 검사</a></li><li><a href="#2026-12-17--별자리-수집-목록-공개-배포">별자리 수집 목록 공개 배포</a></li><li><a href="#2026-12-17--별자리-수집-목록의-공통-행-테스트판">별자리 수집 목록의 공통 행 (테스트판)</a></li><li><a href="#2026-12-17--별자리-목록의-강조-여백-통일-테스트판">별자리 목록의 강조 여백 통일 (테스트판)</a></li><li><a href="#2026-12-17--도감별자리추억-앨범수집-글자와-여백-테스트판">도감·별자리·추억 앨범·수집 글자와 여백 (테스트판)</a></li><li><a href="#2026-12-17--도감과-앨범의-글자-넘침-및-중복-안내-정리-테스트판">도감과 앨범의 글자 넘침 및 중복 안내 정리 (테스트판)</a></li><li><a href="#2026-12-17--별-도감추억-앨범조합-수첩-통합-테스트판">별 도감·추억 앨범·조합 수첩 통합 (테스트판)</a></li><li><a href="#2026-12-17--나리-은하계-확장-완료-문구-정렬-공개-반영">나리 은하계 확장 완료 문구 정렬 공개 반영</a></li><li class="nav-date">2026-12-16</li><li><a href="#2026-12-16--별-50종-교감-7단계-장시간-안정성-공개-배포">별 50종 교감 7단계 장시간 안정성 공개 배포</a></li><li><a href="#2026-12-16--7단계-교감-장시간-안정성-개선-테스트판">7단계 교감 장시간 안정성 개선 (테스트판)</a></li><li><a href="#2026-12-16--6단계-교감-최종-통합-및-밀집-그림자-최적화-공개-배포">6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포</a></li><li><a href="#2026-12-16--별-50종-교감-확장-15단계-공개-배포">별 50종 교감 확장 1~5단계 공개 배포</a></li><li><a href="#2026-12-16--6단계-교감-최종-통합-검증-및-그림자-최적화">6단계 교감 최종 통합 검증 및 그림자 최적화</a></li><li><a href="#2026-12-16--5단계-일상-교감기억-테스트-적용-및-검증">5단계 일상 교감·기억 테스트 적용 및 검증</a></li><li><a href="#2026-12-16--4단계-성장별-교감-테스트-적용-및-검증">4단계 성장별 교감 테스트 적용 및 검증</a></li><li><a href="#2026-12-16--교감-배치-후속-13순위-테스트-배포-및-실제-확인">교감 배치 후속 1~3순위 테스트 배포 및 실제 확인</a></li><li><a href="#2026-12-16--배치-후-교감-13순위-로컬-개선-검증-테스트-배포-대기">배치 후 교감 1~3순위 로컬 개선 검증 (테스트 배포 대기)</a></li><li><a href="#2026-12-16--50종-교감-밀집-선택보상배치-개선-테스트판">50종 교감 밀집 선택·보상·배치 개선 (테스트판)</a></li><li><a href="#2026-12-16--50마리-밀집-선택-영역보상-표시장시간-관찰-후속-검토-검토-중">50마리 밀집 선택 영역·보상 표시·장시간 관찰 후속 검토 (검토 중)</a></li><li><a href="#2026-12-16--교감-성능과-모션-충돌-점검-및-테스트판-적용">교감 성능과 모션 충돌 점검 및 테스트판 적용</a></li><li><a href="#2026-12-16--별-50종-개별-교감-프로필-테스트판-반영">별 50종 개별 교감 프로필 테스트판 반영</a></li><li><a href="#2026-12-16--7-57-8-추억-앨범과-나리-성장-이야기-공개-배포">7-5~7-8 추억 앨범과 나리 성장 이야기 공개 배포</a></li><li><a href="#2026-12-16--7-8-추억-앨범-목록-위치-복원-수정-테스트판">7-8 추억 앨범 목록 위치 복원 수정 (테스트판)</a></li><li><a href="#2026-12-16--7-8-배포-테스트판-통합-검증-실기기-대기">7-8 배포 테스트판 통합 검증 (실기기 대기)</a></li><li><a href="#2026-12-16--7-7-성장-지도-첫-미열람-이야기-버튼-중복-테스트판">7-7 성장 지도 첫 미열람 이야기 버튼 중복 (테스트판)</a></li><li><a href="#2026-12-16--7-6-나리-전체-성장-이야기-진입과-복귀-테스트판">7-6 나리 전체 성장 이야기 진입과 복귀 (테스트판)</a></li><li><a href="#2026-12-16--나리-은하계-성장-탭의-이야기-카드-정렬">나리 은하계 성장 탭의 이야기 카드 정렬</a></li><li><a href="#2026-12-16--7-5-추억-앨범-페이지-유지와-목록-복귀">7-5 추억 앨범 페이지 유지와 목록 복귀</a></li><li><a href="#2026-12-16--7-4-나리-설치물-조건-목록과-복귀-공개-검증">7-4 나리 설치물 조건 목록과 복귀 공개 검증</a></li><li><a href="#2026-12-16--7-4-나리의-설치물-획득-조건-스크롤">7-4 나리의 설치물 획득 조건 스크롤</a></li><li><a href="#2026-12-16--7-3-후일담-목록-및-친구-상세보기-공개-검증">7-3 후일담 목록 및 친구 상세보기 공개 검증</a></li><li><a href="#2026-12-16--7-3-이야기-하단-조작과-중복-버튼">7-3 이야기 하단 조작과 중복 버튼</a></li><li><a href="#2026-12-16--7-2-탐험-기록의-안전-영역과-터치-스크롤">7-2 탐험 기록의 안전 영역과 터치 스크롤</a></li><li><a href="#2026-12-16--7-1-루미의-탐험-수첩-모바일-점검">7-1 루미의 탐험 수첩 모바일 점검</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-5-장기-성장경제-공개-배포">6-5 장기 성장·경제 공개 배포</a></li><li><a href="#2026-12-15--별-직접-대사-명조-공개-배포">별 직접 대사 명조 공개 배포</a></li><li><a href="#2026-12-15--6-4-장기-성장경제-통합-검증">6-4 장기 성장·경제 통합 검증</a></li><li><a href="#2026-12-15--6-3-최고-레벨-지도에서-보유-설치물로-이동-테스트판">6-3 최고 레벨 지도에서 보유 설치물로 이동 (테스트판)</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨-소비-경로-점검">6-2 마지막 확장과 최고 레벨 소비 경로 점검</a></li><li><a href="#2026-12-15--6-1-성장-구간별-경제-점검">6-1 성장 구간별 경제 점검</a></li><li><a href="#2026-12-15--공개-32--설치물과-은하계-성장-5단계">공개 32 · 설치물과 은하계 성장 5단계</a></li><li><a href="#2026-12-15--5-6-설치물과-은하계-성장-통합-검증">5-6 설치물과 은하계 성장 통합 검증</a></li><li><a href="#2026-12-15--5-5-은하계-확장과-성장-이야기-테스트판">5-5 은하계 확장과 성장 이야기 (테스트판)</a></li><li><a href="#2026-12-15--5-4-은하계-공간-이동분산-테스트판">5-4 은하계 공간 이동·분산 (테스트판)</a></li><li><a href="#2026-12-15--5-3-설치물-장식-비교와-무료-교체-테스트판">5-3 설치물 장식 비교와 무료 교체 (테스트판)</a></li><li><a href="#2026-12-15--별의-직접-대사-서체-테스트판">별의 직접 대사 서체 (테스트판)</a></li><li><a href="#2026-12-15--5-2-설치물-강화-전후-비교-테스트판">5-2 설치물 강화 전후 비교 (테스트판)</a></li><li><a href="#2026-12-15--5-1-설치물-보관과-효과-안내-테스트판">5-1 설치물 보관과 효과 안내 (테스트판)</a></li><li><a href="#2026-12-15--추억이야기와-선물보관-상세-공개-배포">추억·이야기와 선물·보관 상세 공개 배포</a></li><li><a href="#2026-12-15--홈-별-선택-원복-및-선물보관-상세-재점검-테스트판">홈 별 선택 원복 및 선물·보관 상세 재점검 (테스트판)</a></li><li><a href="#2026-12-15--추억-카드와-이야기-읽기-영역-테스트판">추억 카드와 이야기 읽기 영역 (테스트판)</a></li><li><a href="#2026-12-15--4-24-3-선호-선물-ux-공개-배포">4-2·4-3 선호 선물 UX 공개 배포</a></li><li><a href="#2026-12-15--4-5-선호-선물-공개-후보-통합-검증">4-5 선호 선물 공개 후보 통합 검증</a></li><li><a href="#2026-12-15--4-4-영어-상세에서-선호-재료-다시-선물하기">4-4 영어 상세에서 선호 재료 다시 선물하기</a></li><li><a href="#2026-12-15--웹-위키-첫-화면과-목차-사용성-정리">웹 위키 첫 화면과 목차 사용성 정리</a></li><li><a href="#2026-12-15--개별-별-카드-영어-마릿수-공개-배포">개별 별 카드 영어 마릿수 공개 배포</a></li><li><a href="#2026-12-15--홈에서-별을-누른-뒤-빠른-조작">홈에서 별을 누른 뒤 빠른 조작</a></li><li><a href="#2026-12-15--별-도감-카드-영어-마릿수">별 도감 카드 영어 마릿수</a></li><li><a href="#2026-12-15--은하계-홈-상단과-설치물-터치-영역-공개-반영">은하계 홈 상단과 설치물 터치 영역 공개 반영</a></li><li><a href="#2026-12-15--별-도감-상단조합-수첩-공개-반영">별 도감 상단·조합 수첩 공개 반영</a></li><li><a href="#2026-12-15--별-도감-상단과-조합-수첩">별 도감 상단과 조합 수첩</a></li><li><a href="#2026-12-15--4-2-재접속-및-4-3-선호-재료-표시">4-2 재접속 및 4-3 선호 재료 표시</a></li><li><a href="#2026-12-15--은하계-홈-상단과-설치물-터치-영역">은하계 홈 상단과 설치물 터치 영역</a></li><li><a href="#2026-12-15--공개-생활-수첩-중복-표시와-기존-저장-검증">공개 생활 수첩 중복 표시와 기존 저장 검증</a></li><li><a href="#2026-12-15--생활-수첩-중복-표시-개선--테스트판">생활 수첩 중복 표시 개선 · 테스트판</a></li><li><a href="#2026-12-15--생활-수첩-새-소식-이어-읽기--테스트판">생활 수첩 새 소식 이어 읽기 · 테스트판</a></li><li><a href="#2026-12-15--은하계-생활-수첩-공개-반영">은하계 생활 수첩 공개 반영</a></li><li><a href="#2026-12-15--이야기와-엽서-명조-적용-범위-공개-배포">이야기와 엽서 명조 적용 범위 공개 배포</a></li><li><a href="#2026-12-15--은하계-생활-수첩-복귀-화면">은하계 생활 수첩 복귀 화면</a></li><li><a href="#2026-12-15--이야기와-엽서-명조-적용-범위">이야기와 엽서 명조 적용 범위</a></li><li><a href="#2026-12-15--한영-이야기-서체-공개-배포">한영 이야기 서체 공개 배포</a></li><li><a href="#2026-12-15--로딩-화면과-재시도-공개-반영">로딩 화면과 재시도 공개 반영</a></li><li><a href="#2026-12-15--4-1-전수-검토-및-4-2-선호-선물-기억">4-1 전수 검토 및 4-2 선호 선물 기억</a></li><li><a href="#2026-12-15--로딩-화면과-재시도">로딩 화면과 재시도</a></li><li><a href="#2026-12-15--한영-이야기-서체-테스트판">한영 이야기 서체 테스트판</a></li><li><a href="#2026-12-15--웹-첫-접속-지연-개선">웹 첫 접속 지연 개선</a></li><li><a href="#2026-12-15--4-1-솔라와-움브라의-선물-경험-점검">4-1 솔라와 움브라의 선물 경험 점검</a></li><li><a href="#2026-12-15--이야기-읽기목록-공개-반영">이야기 읽기·목록 공개 반영</a></li><li><a href="#2026-12-15--함께-쓴-이야기-목록">함께 쓴 이야기 목록</a></li><li><a href="#2026-12-15--3-5-보관-중인-별의-성장-안내-공개-배포">3-5 보관 중인 별의 성장 안내 공개 배포</a></li><li><a href="#2026-12-15--이야기-읽기-간격">이야기 읽기 간격</a></li><li><a href="#2026-12-15--3-5-보관-중인-별의-성장-안내-수정">3-5 보관 중인 별의 성장 안내 수정</a></li><li><a href="#2026-12-15--3-4-게임-탭-완전-종료-후-복원-확인">3-4 게임 탭 완전 종료 후 복원 확인</a></li><li><a href="#2026-12-15--3-3-성장-확정-후-재접속-검증">3-3 성장 확정 후 재접속 검증</a></li><li><a href="#2026-12-15--3-2-성장-목표-공개-배포">3-2 성장 목표 공개 배포</a></li><li><a href="#2026-12-15--3-2-전-종-발견-후-성장-목표-테스트판-반영">3-2 전 종 발견 후 성장 목표 테스트판 반영</a></li><li><a href="#2026-12-15--3-1-수집성장-목표-점검">3-1 수집·성장 목표 점검</a></li><li><a href="#2026-12-15--2-8-공개판-탐험-실기기-점검-현황">2-8 공개판 탐험 실기기 점검 현황</a></li><li><a href="#2026-12-15--2-62-7-공개-배포">2-6·2-7 공개 배포</a></li><li><a href="#2026-12-15--2-7-재료-소진-후-귀환-경로-검증">2-7 재료 소진 후 귀환 경로 검증</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-다음-행동-테스트판-검증">2-6 발견 완료 후 다음 행동 테스트판 검증</a></li><li><a href="#2026-12-15--주간-ux-로드맵-인수인계와-2-5-경제-검토">주간 UX 로드맵 인수인계와 2-5 경제 검토</a></li><li><a href="#2026-12-15--탐험-ux-2-3-공개-배포와-두-장소-발견-완료-검증">탐험 UX 2-3 공개 배포와 두 장소 발견 완료 검증</a></li><li><a href="#2026-12-15--탐험-ux-2-4-발견-완료와-재접속-테스트판">탐험 UX 2-4 발견 완료와 재접속 (테스트판)</a></li><li><a href="#탐험-ux-2-3--장소별-발견-임무와-도안-단서-테스트판">탐험 UX 2-3 · 장소별 발견 임무와 도안 단서 (테스트판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--탐험-ux-2-2-두-목적지-귀환-검증-및-공개-반영">탐험 UX 2-2 두 목적지 귀환 검증 및 공개 반영</a></li><li><a href="#2026-12-14--탐험-ux-2-2-출발-전-시간과-보상-테스트판">탐험 UX 2-2 출발 전 시간과 보상 (테스트판)</a></li><li><a href="#2026-12-14--탐험-연결-ux-1-8-공개-반영">탐험 연결 UX 1-8 공개 반영</a></li><li><a href="#2026-12-14--탐험-연결-ux-1-7-모바일-폭통합-검증-테스트판">탐험 연결 UX 1-7 모바일 폭·통합 검증 (테스트판)</a></li><li><a href="#2026-12-14--탐험-연결-ux-1-6-검증-테스트판">탐험 연결 UX 1-6 검증 (테스트판)</a></li><li><a href="#2026-12-14--이야기-버튼-공개-배포와-목록-복귀">이야기 버튼 공개 배포와 목록 복귀</a></li><li><a href="#2026-12-14--이야기-버튼과-목록-복귀-공통화">이야기 버튼과 목록 복귀 공통화</a></li><li><a href="#2026-12-14--분리형-이야기-목록-캡슐">분리형 이야기 목록 캡슐</a></li><li><a href="#2026-12-14--이야기-하단-바-배경-블러">이야기 하단 바 배경 블러</a></li><li><a href="#2026-12-14--친구-기록-안내와-읽기-하단-바">친구 기록 안내와 읽기 하단 바</a></li><li><a href="#2026-12-14--이야기-버튼-간소화-테스트판">이야기 버튼 간소화 (테스트판)</a></li><li><a href="#2026-12-14--읽기-위치를-하단-버튼에-표시-테스트판">읽기 위치를 하단 버튼에 표시 (테스트판)</a></li><li><a href="#2026-12-14--이야기-읽기-공개">이야기 읽기 공개</a></li><li><a href="#2026-12-14--이야기-읽기-위치와-마지막-편-테스트판">이야기 읽기 위치와 마지막 편 (테스트판)</a></li><li class="nav-date">2026-12-13</li><li><a href="#2026-12-13--보조-버튼-고정-면과-레이블-호버-공개판">보조 버튼 고정 면과 레이블 호버 (공개판)</a></li><li><a href="#2026-12-13--성장-이야기-21편-보완-및-안내-정정">성장 이야기 21편 보완 및 안내 정정</a></li><li><a href="#2026-12-13--튜토리얼-테스트-배포-및-성장-이야기-전수-검토">튜토리얼 테스트 배포 및 성장 이야기 전수 검토</a></li><li><a href="#2026-12-13--튜토리얼-분리와-성장-이야기-원고-보존">튜토리얼 분리와 성장 이야기 원고 보존</a></li><li><a href="#2026-12-13--은하계-성장-지도-정보-우선순위-테스트-및-공개-반영">은하계 성장 지도 정보 우선순위 (테스트 및 공개 반영)</a></li><li><a href="#2026-12-13--빈-은하계-나리-추천-정합성-테스트-및-공개-반영--실화면-검증">빈 은하계 나리 추천 정합성 (테스트 및 공개 반영 · 실화면 검증)</a></li><li><a href="#2026-12-13--함께한-별의-추억과-성장-완료-별-상세-공개-배포">함께한 별의 추억과 성장 완료 별 상세 공개 배포</a></li><li><a href="#2026-12-13--함께한-별의-추억과-성장-완료-별-상세-디자인-개선-테스트판">함께한 별의 추억과 성장 완료 별 상세 디자인 개선 (테스트판)</a></li><li><a href="#2026-12-13--이야기-행-및-공통-카드-눌림-스케일-공개-배포">이야기 행 및 공통 카드 눌림 스케일 공개 배포</a></li><li><a href="#2026-12-13--이야기-목록과-공통-카드-누름-스케일-복원-테스트판">이야기 목록과 공통 카드 누름 스케일 복원 (테스트판)</a></li><li><a href="#2026-12-13--공통-카드그룹-행-인터랙션-공개-배포">공통 카드·그룹 행 인터랙션 공개 배포</a></li><li><a href="#2026-12-13--이야기와-일반-카드의-포인터-인터랙션-통일-테스트판">이야기와 일반 카드의 포인터 인터랙션 통일 (테스트판)</a></li><li><a href="#2026-12-13--별빛-공방-입구-테마-가림-개선-테스트판">별빛 공방 입구 테마 가림 개선 (테스트판)</a></li><li><a href="#2026-12-13--모바일-이야기-행-눌림스크롤-재수정-공개-배포">모바일 이야기 행 눌림·스크롤 재수정 공개 배포</a></li><li><a href="#2026-12-13--iphone-이야기-목록-행-눌림-크기잔류-강조-재점검-테스트판">iPhone 이야기 목록 행 눌림 크기/잔류 강조 재점검 (테스트판)</a></li><li><a href="#2026-12-13--이야기-hover-및-press-공통화-공개-배포">이야기 hover 및 press 공통화 공개 배포</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--이야기-hover-및-press-공통화-테스트판">이야기 hover 및 press 공통화 (테스트판)</a></li><li><a href="#2026-12-12--은하계-성장-지도-상단-가독성-및-별빛-임무-이동-공개-배포">은하계 성장 지도 상단 가독성 및 별빛 임무 이동 공개 배포</a></li><li><a href="#2026-12-12--은하계-성장-지도-상단-가독성과-별빛-임무-이동-테스트판">은하계 성장 지도 상단 가독성과 별빛 임무 이동 (테스트판)</a></li><li><a href="#2026-12-12--은하계-성장-지도-디자인-공개-반영">은하계 성장 지도 디자인 공개 반영</a></li><li><a href="#2026-12-12--은하계-성장-지도-표와-목록-디자인-보완-테스트판">은하계 성장 지도 표와 목록 디자인 보완 (테스트판)</a></li><li><a href="#2026-12-12--5-12-최종-통합-및-공개-웹-배포">5-12 최종 통합 및 공개 웹 배포</a></li><li><a href="#2026-12-12--5-11-반복-플레이와-저장-회귀">5-11 반복 플레이와 저장 회귀</a></li><li><a href="#2026-12-12--5-10-도감나리-렌더링-확인">5-10 도감·나리 렌더링 확인</a></li><li><a href="#2026-12-12--5-9-모바일-스크롤과-도감-전환">5-9 모바일 스크롤과 도감 전환</a></li><li><a href="#2026-12-12--5-8-테스트판-첫-로딩-및-저장-확인">5-8 테스트판 첫 로딩 및 저장 확인</a></li><li><a href="#2026-12-12--5-7-성능저장-호환성-및-공개-준비">5-7 성능·저장 호환성 및 공개 준비</a></li><li><a href="#2026-12-12--5-6-지도-외-공통-컴포넌트-및-토큰-점검">5-6 지도 외 공통 컴포넌트 및 토큰 점검</a></li><li><a href="#2026-12-12--5-6-성장-지도-디자인-연결-수정">5-6 성장 지도 디자인 연결 수정</a></li><li><a href="#2026-12-12--5-5-한영-화면문구-검증">5-5 한영 화면·문구 검증</a></li><li><a href="#2026-12-12--모아-영입-80개-적용과-5-4-점검">모아 영입 80개 적용과 5-4 점검</a></li><li><a href="#2026-12-12--5-3-경제-시뮬레이션-완료">5-3 경제 시뮬레이션 완료</a></li><li><a href="#2026-12-12--5-2-동시-저장과-보상-오류-수정-검증">5-2 동시 저장과 보상 오류 수정 검증</a></li><li><a href="#2026-12-12--5-2-저장과-보상-검증">5-2 저장과 보상 검증</a></li><li><a href="#2026-12-12--5-1-오류-3건-수정-및-검토-4건-확정-테스트판">5-1 오류 3건 수정 및 검토 4건 확정 (테스트판)</a></li><li><a href="#2026-12-12--5-1-정책-정합성-진단">5-1 정책 정합성 진단</a></li><li><a href="#2026-12-12--나만의-별자리-4-8-테스트판">나만의 별자리 (4-8 테스트판)</a></li><li><a href="#2026-12-12--공간별-꾸미기-4-7-테스트판">공간별 꾸미기 (4-7 테스트판)</a></li><li><a href="#2026-12-12--4-6-은하계-공간">4-6 은하계 공간</a></li><li><a href="#2026-12-12--4-5-은하계-방문객">4-5 은하계 방문객</a></li><li><a href="#2026-12-12--4-4-별들의-추억-앨범">4-4 별들의 추억 앨범</a></li><li><a href="#2026-12-12--성장-지도-가이드-적용-및-4-3-친구-관계">성장 지도 가이드 적용 및 4-3 친구 관계</a></li><li><a href="#2026-12-12--공방과-성장-지도-디자인-점검">공방과 성장 지도 디자인 점검</a></li><li><a href="#2026-12-12--4-1-성장-지도-및-4-2-별빛-공방-테스트">4-1 성장 지도 및 4-2 별빛 공방 테스트</a></li><li><a href="#2026-12-12--경제-135단계-공개-배포">경제 1~3.5단계 공개 배포</a></li><li><a href="#2026-12-12--35-17-경제-재정비-테스트판">3.5-1~7 경제 재정비 (테스트판)</a></li><li><a href="#2026-12-12--경제-개선-3단계-은하계-확장-테스트">경제 개선 3단계 은하계 확장 테스트</a></li><li><a href="#2026-12-12--경제-개선-2단계-가구-자리-테스트">경제 개선 2단계 가구 자리 테스트</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-테스트판">탐험 중 골드 생산 일시정지 복구 (테스트판)</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--두-재화의-사용-구분-명문화">두 재화의 사용 구분 명문화</a></li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--탐험-보상-칩-공개-반영">탐험 보상 칩 공개 반영</a></li><li><a href="#2026-12-11--탐험-기록보상-안내-공통-보상-칩-테스트판">탐험 기록·보상 안내 공통 보상 칩 (테스트판)</a></li><li><a href="#2026-12-11--하단-탭-23-정보-구조-공개-반영">하단 탭 2·3 정보 구조 공개 반영</a></li><li><a href="#2026-12-11--하단-탭-23-정보-구조-정리-확정">하단 탭 2·3 정보 구조 정리 (확정)</a></li><li><a href="#2026-12-11--모바일-이야기-카드-및-별빛-창가-공개-반영">모바일 이야기 카드 및 별빛 창가 공개 반영</a></li><li><a href="#2026-12-11--모바일-이야기-행-및-별빛-창가-잠금-안내-보완-테스트판">모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)</a></li><li><a href="#2026-12-11--별-상세-이야기-공통-호버-공개-반영">별 상세 이야기 공통 호버 공개 반영</a></li><li><a href="#2026-12-11--별-상세-이야기-공통-호버-테스트판">별 상세 이야기 공통 호버 (테스트판)</a></li><li><a href="#2026-12-11--이야기-공통-디자인-및-마지막-관측-공개-반영">이야기 공통 디자인 및 마지막 관측 공개 반영</a></li><li><a href="#2026-12-11--함께-쓴-이야기-보유-기록-회귀-검증-테스트판">함께 쓴 이야기 보유 기록 회귀 검증 (테스트판)</a></li><li><a href="#2026-12-11--함께-쓴-이야기-일반-기록-그룹-공통-카드-연결-테스트판">함께 쓴 이야기 일반 기록 그룹 공통 카드 연결 (테스트판)</a></li><li><a href="#2026-12-11--마지막-관측-공통-디자인-가이드-적용-테스트판">마지막 관측 공통 디자인 가이드 적용 (테스트판)</a></li><li><a href="#2026-12-11--이야기-타임라인-공통-카드-연결-테스트판">이야기 타임라인 공통 카드 연결 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상-개선-공개판-반영">가구 보상 개선 공개판 반영</a></li><li><a href="#2026-12-11--가구-보상-및-중첩-안내-개선-테스트판">가구 보상 및 중첩 안내 개선 (테스트판)</a></li><li><a href="#2026-12-11--공개판-가구-보상-지급-감사">공개판 가구 보상 지급 감사</a></li><li><a href="#2026-12-11--가구-함께-쓴-이야기-스크롤-공개-반영">가구 함께 쓴 이야기 스크롤 공개 반영</a></li><li><a href="#2026-12-11--가구-함께-쓴-이야기-스크롤-보완-테스트판">가구 함께 쓴 이야기 스크롤 보완 (테스트판)</a></li><li><a href="#2026-12-11--언어-혼용-개선-및-다중-탭-회귀-공개-완료">언어 혼용 개선 및 다중 탭 회귀 공개 완료</a></li><li><a href="#2026-12-11--공개-후-언어-혼용-개선-및-다중-탭-회귀-테스트판">공개 후 언어 혼용 개선 및 다중 탭 회귀 (테스트판)</a></li><li><a href="#2026-12-11--배웅-선택재초대공통-카드저장-보호-공개-반영">배웅 선택·재초대/공통 카드/저장 보호 공개 반영</a></li><li><a href="#2026-12-11--공개-전-저장-보호-및-안내-문구-보완">공개 전 저장 보호 및 안내 문구 보완</a></li><li><a href="#2026-12-11--공개-전-최종-점검-공개-보류-권고">공개 전 최종 점검 (공개 보류 권고)</a></li><li><a href="#2026-12-11--공통-컴포넌트-qa-4단계-테스트판">공통 컴포넌트 QA 4단계 (테스트판)</a></li><li><a href="#2026-12-11--카드-내부-콘텐츠-구조-3단계-테스트판">카드 내부 콘텐츠 구조 3단계 (테스트판)</a></li><li><a href="#2026-12-11--공통-카드-역할-전환-2단계-테스트판">공통 카드 역할 전환 2단계 (테스트판)</a></li><li><a href="#2026-12-11--공통-카드-역할-구조-정리-테스트판">공통 카드 역할 구조 정리 (테스트판)</a></li><li><a href="#2026-12-11--배웅재초대-후속-qa-검토">배웅/재초대 후속 QA (검토)</a></li><li><a href="#2026-12-11--카드-경계공통-컴포넌트-qa-검토-미수정">카드 경계·공통 컴포넌트 QA (검토, 미수정)</a></li><li><a href="#2026-12-11--배웅한-별-다시-초대-확정--테스트-적용">배웅한 별 다시 초대 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--성장-완료와-배웅-선택-분리-최종-기획-확정">성장 완료와 배웅 선택 분리 (최종 기획 확정)</a></li><li><a href="#2026-12-11--배웅-뒤-이어받은-별의-구분-테스트판">배웅 뒤 이어받은 별의 구분 (테스트판)</a></li><li><a href="#2026-12-11--최종-qa-수정분-공개-배포">최종 QA 수정분 공개 배포</a></li><li><a href="#2026-12-11--최종-통합-qa-테스트판">최종 통합 QA (테스트판)</a></li><li><a href="#2026-12-11--32종-감정-모션-수명주기-qa-테스트판">32종 감정 모션 수명주기 QA (테스트판)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11--가구-꾸미기-23종-전수-qa-테스트판">가구 꾸미기 23종 전수 QA (테스트판)</a></li><li><a href="#2026-12-11-공개판-공통-스타일-2차-회귀-qa">공개판 공통 스타일 2차 회귀 QA</a></li><li><a href="#2026-12-11-공개판-공통-스타일-복구-완료">공개판 공통 스타일 복구 완료</a></li><li><a href="#2026-12-11-공개-안정화-qa--스타일-누락">공개 안정화 QA · 스타일 누락</a></li><li><a href="#2026-12-11-공개-게임-출시">공개 게임 출시</a></li><li><a href="#2026-12-11-모바일-입력-충돌-보완">모바일 입력 충돌 보완</a></li><li><a href="#2026-12-11-종합-플레이-회귀-qa-테스트판">종합 플레이 회귀 QA (테스트판)</a></li><li><a href="#2026-12-11--성장-이야기와-감정-연결-테스트">성장 이야기와 감정 연결 (테스트)</a></li><li><a href="#2026-12-11--p1-선물-경제캐릭터모바일-코드-qa">P1 선물 경제·캐릭터·모바일 코드 QA</a></li><li><a href="#2026-12-11--p0-생활-감정-및-저장-qa">P0 생활 감정 및 저장 QA</a></li><li><a href="#2026-12-11--생활-감정--선물--장식-테스트-적용">생활 감정 → 선물 → 장식 테스트 적용</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--오늘-스레드-정책-통합-정리">오늘 스레드 정책 통합 정리</a></li><li><a href="#2026-12-10--32종-감정컨디션-표정-확대-테스트판">32종 감정·컨디션 표정 확대 (테스트판)</a></li><li><a href="#2026-12-10--반달-눈-라운딩과-성격별-5감정-테스트판">반달 눈 라운딩과 성격별 5감정 (테스트판)</a></li><li><a href="#2026-12-10--선물-표정-연속-모션-개선-테스트판">선물 표정 연속 모션 개선 (테스트판)</a></li><li><a href="#2026-12-10--성격별-선물-표정-개선-테스트판">성격별 선물 표정 개선 (테스트판)</a></li><li><a href="#2026-12-10--눈-표정-벤치마킹-및-감정별-시안-검토-중">눈 표정 벤치마킹 및 감정별 시안 (검토 중)</a></li><li><a href="#2026-12-10--별-눈-표정-곡선-개선-테스트판">별 눈 표정 곡선 개선 (테스트판)</a></li><li><a href="#2026-12-10--선물-반응-모션-프로토타입-테스트판-검토-중">선물 반응 모션 프로토타입 (테스트판 검토 중)</a></li><li><a href="#2026-12-10--탐험-기록-스크롤-공개-배포">탐험 기록 스크롤 공개 배포</a></li><li><a href="#2026-12-10--탐험-기록-스크롤-안정화-테스트판">탐험 기록 스크롤 안정화 (테스트판)</a></li><li><a href="#2026-12-10--선물장식-모바일-ui-검토-검토-중">선물·장식 모바일 UI 검토 (검토 중)</a></li><li><a href="#2026-12-10--재료-경제-및-별-선물-콘텐츠-전수-검토-검토-중">재료 경제 및 별 선물 콘텐츠 전수 검토 (검토 중)</a></li><li><a href="#2026-12-10--설치물-장식-디자인-시트-및-가이드-검토용">설치물 장식 디자인 시트 및 가이드 (검토용)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-데이터-전수-점검-검토-중">잉여 탐험 재료 활용 데이터 전수 점검 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--직접-탐사-정책-및-루미-기록-공개-동기화">직접 탐사 정책 및 루미 기록 공개 동기화</a></li><li><a href="#2026-12-10--루미의-읽음-갱신과-통합-탐험-일지-테스트판">루미의 읽음 갱신과 통합 탐험 일지 (테스트판)</a></li><li><a href="#2026-12-10--수집과-탐험-기록-공개">수집과 탐험 기록 공개</a></li><li><a href="#2026-12-10--루미-관측-날짜-및-발견-기록-버튼">루미 관측 날짜 및 발견 기록 버튼</a></li><li><a href="#2026-12-10--루미-3탭-ux-재정비">루미 3탭 UX 재정비</a></li><li><a href="#2026-12-10--루미-2탭과-별빛-산책-기획-초안">루미 2탭과 별빛 산책 기획 초안</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-테스트판">직접 탐사 신규 진입 보류 (테스트판)</a></li><li><a href="#2026-12-10--비활성-버튼-및-상점-원화-공개-반영">비활성 버튼 및 상점 원화 공개 반영</a></li><li><a href="#2026-12-10--비활성-버튼-가독성-및-상점-설치물-원화-테스트판">비활성 버튼 가독성 및 상점 설치물 원화 (테스트판)</a></li><li><a href="#2026-12-10--별-위-수령용-골드-24px-공개-반영">별 위 수령용 골드 24px 공개 반영</a></li><li><a href="#2026-12-10--별-위-수령용-골드-크기-조정-테스트판">별 위 수령용 골드 크기 조정 (테스트판)</a></li><li><a href="#2026-12-10--면-버튼상점-이야기-하단획득-퀘스트-공개-반영">면 버튼·상점 이야기 하단·획득 퀘스트 공개 반영</a></li><li><a href="#2026-12-10--설치물-획득-퀘스트-개별-팝업-테스트판">설치물 획득 퀘스트 개별 팝업 (테스트판)</a></li><li><a href="#2026-12-10--상점-이야기-카드-하단-a안-테스트판">상점 이야기 카드 하단 A안 (테스트판)</a></li><li><a href="#2026-12-10--중요도별-면-버튼-테스트판">중요도별 면 버튼 (테스트판)</a></li><li class="nav-date">2026-12-09</li><li><a href="#2026-12-09--모아-태양-불꽃과-게임-사용법-공개-배포">모아 태양 불꽃과 게임 사용법 공개 배포</a></li><li><a href="#2026-12-09--게임-사용법-디자인-가이드-정렬-vercel-테스트판">게임 사용법 디자인 가이드 정렬 (Vercel 테스트판)</a></li><li><a href="#2026-12-09--게임-사용법-ux-전반-개선-vercel-테스트판">게임 사용법 UX 전반 개선 (Vercel 테스트판)</a></li><li><a href="#2026-12-09--모아-태양-불꽃형-및-처음-안내-ux-테스트판">모아 태양 불꽃형 및 처음 안내 UX (테스트판)</a></li><li><a href="#2026-12-09--별-위-수령용-골드-공개-배포">별 위 수령용 골드 공개 배포</a></li><li><a href="#2026-12-09--수령용-골드-회전-복원-테스트판">수령용 골드 회전 복원 (테스트판)</a></li><li><a href="#2026-12-09--별-위-수령용-골드-디자인-테스트판">별 위 수령용 골드 디자인 (테스트판)</a></li><li><a href="#2026-12-09--요정-공통-원화-공개-브랜치-반영">요정 공통 원화 공개 브랜치 반영</a></li><li><a href="#2026-12-09--요정-소품-제거-테스트판">요정 소품 제거 (테스트판)</a></li><li><a href="#2026-12-09--루미모아나리-원화-통일-테스트판">루미·모아·나리 원화 통일 (테스트판)</a></li><li><a href="#2026-12-09--누락-ui-공개-동기화">누락 UI 공개 동기화</a></li><li><a href="#2026-12-09--마지막-관측-및-카드-테두리-공개-반영">마지막 관측 및 카드 테두리 공개 반영</a></li><li><a href="#2026-12-09--pc-반응형-레이아웃과-성장-지도">PC 반응형 레이아웃과 성장 지도</a></li><li><a href="#2026-12-09--보관함-중복-카드-외곽선-수정-테스트판">보관함 중복 카드 외곽선 수정 (테스트판)</a></li><li><a href="#2026-12-09--모바일-수첩-탭-및-여백-테스트판">모바일 수첩 탭 및 여백 (테스트판)</a></li><li><a href="#2026-12-09--부재중-알림-zz-크기-조정-테스트판">부재중 알림 zZ 크기 조정 (테스트판)</a></li><li><a href="#2026-12-09--부재중-알림-zz-테스트판">부재중 알림 zZ (테스트판)</a></li><li><a href="#2026-12-09--ui-통합-공개-배포">UI 통합 공개 배포</a></li><li><a href="#2026-12-09--공통-카드-외곽선-5-테스트판">공통 카드 외곽선 5% (테스트판)</a></li><li><a href="#2026-12-09--공통-카드-외곽선-명도-조정-테스트판">공통 카드 외곽선 명도 조정 (테스트판)</a></li><li><a href="#2026-12-09--공통-카드-경계-안정화-테스트판">공통 카드 경계 안정화 (테스트판)</a></li><li><a href="#2026-12-09--미발견-별-스크롤-명도-안정화-테스트판">미발견 별 스크롤 명도 안정화 (테스트판)</a></li><li><a href="#2026-12-09--나리-3탭과-생활-수첩-알림-행-테스트판">나리 3탭과 생활 수첩 알림 행 (테스트판)</a></li><li><a href="#2026-12-09--나리-작은-쉼터-기억설치물-목록-ui-테스트판">나리 작은 쉼터 기억·설치물 목록 UI (테스트판)</a></li><li><a href="#2026-12-09--공개판-qa-후-아코디언과-필수-행동-개선-테스트판">공개판 QA 후 아코디언과 필수 행동 개선 (테스트판)</a></li><li><a href="#2026-12-09--공개판-v11381-uiux-실사용-점검-검토-중">공개판 v1.13.81 UI/UX 실사용 점검 (검토 중)</a></li><li><a href="#2026-12-09--오늘-논의한-달력-ux-및-전역-공통-ui-공개-배포">오늘 논의한 달력 UX 및 전역 공통 UI 공개 배포</a></li><li><a href="#2026-12-09--전체-ui-공통-기록-컴포넌트-검수-테스트판">전체 UI 공통 기록 컴포넌트 검수 (테스트판)</a></li><li><a href="#2026-12-09--달력-카드-간격-추가-보완-테스트판">달력 카드 간격 추가 보완 (테스트판)</a></li><li><a href="#2026-12-09--23단계-카드-구조와-간격-개선-테스트판">2–3단계 카드 구조와 간격 개선 (테스트판)</a></li><li><a href="#2026-12-09--1단계-버튼-시스템-개선-테스트판">1단계 버튼 시스템 개선 (테스트판)</a></li><li><a href="#2026-12-09--별자리-달력-공통-루미-관측-노트-적용-테스트판">별자리 달력 공통 루미 관측 노트 적용 (테스트판)</a></li><li><a href="#2026-12-09--달력-상세-링크-모바일-깨짐-수정-테스트판">달력 상세 링크 모바일 깨짐 수정 (테스트판)</a></li><li><a href="#2026-12-09--달력과-수집-기록-분리-및-별자리-상세-테스트판">달력과 수집 기록 분리 및 별자리 상세 테스트판</a></li><li><a href="#2026-12-09--별자리-달력-ux-테스트판">별자리 달력 UX 테스트판</a></li><li class="nav-date">2026-12-08</li><li><a href="#2026-12-08--관측-기반-별자리-이야기-공개-배포">관측 기반 별자리 이야기 공개 배포</a></li><li><a href="#2026-12-08--관측-기반-별자리-이야기-통합-테스트">관측 기반 별자리 이야기 통합 테스트</a></li><li><a href="#2026-12-08--날짜별-하늘-비교-카드-통합-및-이야기-정책-점검">날짜별 하늘 비교 카드 통합 및 이야기 정책 점검</a></li><li><a href="#2026-12-08--모바일-전체-화면-모달-공개-배포">모바일 전체 화면 모달 공개 배포</a></li><li><a href="#2026-12-08--모바일-전체-화면-모달-테스트-적용">모바일 전체 화면 모달 테스트 적용</a></li><li><a href="#2026-12-08--별빛-창가먼-하늘-탐험dev-제한-공개-반영">별빛 창가·먼 하늘 탐험·DEV 제한 공개 반영</a></li><li><a href="#2026-12-08--dev-테스트-전용-정책과-vercel-배포">DEV 테스트 전용 정책과 Vercel 배포</a></li><li><a href="#2026-12-08--vercel-기반-테스트-절차-확정">Vercel 기반 테스트 절차 확정</a></li><li><a href="#2026-12-08--별빛-창가와-먼-하늘-관측-탐험-테스트-적용">별빛 창가와 먼 하늘 관측 탐험 테스트 적용</a></li><li><a href="#2026-12-08--네-편이-모두-열린-후일담에서-네-번째-편으로-복귀">네 편이 모두 열린 후일담에서 네 번째 편으로 복귀</a></li><li><a href="#2026-12-08--마지막-열린-후일담에서-첫-편까지-역순으로-읽고-복귀">마지막 열린 후일담에서 첫 편까지 역순으로 읽고 복귀</a></li><li><a href="#2026-12-08--두-번째-후일담에서-이전다음-기록을-오간-뒤-복귀">두 번째 후일담에서 이전·다음 기록을 오간 뒤 복귀</a></li><li><a href="#2026-12-08--성장-이야기의-함께-남긴-후일담-연속-읽기">성장 이야기의 ‘함께 남긴 후일담’ 연속 읽기</a></li><li><a href="#2026-12-08--함께-쓴-이야기-후일담-세-편-연속-읽기-복귀-재검증">‘함께 쓴 이야기’ 후일담 세 편 연속 읽기 복귀 재검증</a></li><li><a href="#2026-12-08--공개판에서-세-편을-이어-읽은-뒤-복귀">공개판에서 세 편을 이어 읽은 뒤 복귀</a></li><li><a href="#2026-12-08--공개판-이야기-뒤로가기-수정-후-재검증">공개판 이야기 뒤로가기 수정 후 재검증</a></li><li><a href="#2026-12-08--공개-게임-모바일-이야기-읽기-후-복귀">공개 게임 모바일 이야기 읽기 후 복귀</a></li><li><a href="#2026-12-08--공개-게임-모바일-이야기-목록-검증">공개 게임 모바일 이야기 목록 검증</a></li><li><a href="#2026-12-08--이야기-목록-모바일-검증">이야기 목록 모바일 검증</a></li><li><a href="#2026-12-08--공개-게임-모바일-보유-설치물-23종-검증">공개 게임 모바일 보유 설치물 23종 검증</a></li><li><a href="#2026-12-08--보유-설치물-카드-개편">보유 설치물 카드 개편</a></li><li><a href="#2026-12-08--별모빌-보유-카드의-글자와-조작-기준">별모빌 보유 카드의 글자와 조작 기준</a></li><li class="nav-date">2026-12-07</li><li><a href="#2026-12-07--최고-성장-안내와-세-별의-관측-한-줄">최고 성장 안내와 세 별의 관측 한 줄</a></li><li><a href="#2026-12-07--최고-성장-별의-홈-크기-공개-반영">최고 성장 별의 홈 크기 공개 반영</a></li><li><a href="#2026-12-07--최고-성장-별의-홈-표시">최고 성장 별의 홈 표시</a></li><li><a href="#2026-12-07--홈-별-크기-75-추가">홈 별 크기 75% 추가</a></li><li><a href="#2026-12-07--귀가의-별모빌-공개판-검증">귀가의 별모빌 공개판 검증</a></li><li><a href="#2026-12-07--공개-게임에서-마지막-기억을-읽고-돌아오기">공개 게임에서 마지막 기억을 읽고 돌아오기</a></li><li><a href="#2026-12-07--나리-미션-정책-정리">나리 미션 정책 정리</a></li><li><a href="#2026-12-07--은하계-자리-기준과-남은-별의-테스트판-적용">은하계 자리 기준과 남은 별의 테스트판 적용</a></li><li><a href="#2026-12-07--첫-배웅-뒤에-남은-일반-별의-개별-성장과-배웅">첫 배웅 뒤에 남은 일반 별의 개별 성장과 배웅</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--작은-상점-은하계-확장-카드">작은 상점 은하계 확장 카드</a></li><li><a href="#2026-12-06--테스트판-414에서-첫-두-번의-은하계-확장에-골드-사용">테스트판 414에서 첫 두 번의 은하계 확장에 골드 사용</a></li><li><a href="#2026-12-06--dev-모드-전용-팝업">DEV 모드 전용 팝업</a></li><li><a href="#2026-12-06--공개-게임-설정의-dev-모드">공개 게임 설정의 DEV 모드</a></li><li><a href="#2026-12-06--별-50종의-마지막-관측과-최종-별-공개">별 50종의 마지막 관측과 최종 별 공개</a></li><li><a href="#2026-12-06--마지막-관측-정책과-테스트판-400의-양면-엽서">마지막 관측 정책과 테스트판 400의 양면 엽서</a></li><li class="nav-date">2026-12-05</li><li><a href="#2026-12-05--테스트판-399까지의-나리루미-카드-디자인-공개">테스트판 399까지의 나리·루미 카드 디자인 공개</a></li><li><a href="#2026-12-05--설치물-카드-하단-보조-버튼-공개">설치물 카드 하단 보조 버튼 공개</a></li><li><a href="#2026-12-05--별-상세-카드-배경-수정">별 상세 카드 배경 수정</a></li><li><a href="#2026-12-05--별-상세-공개-반영">별 상세 공개 반영</a></li><li><a href="#2026-12-05--테스트판-별-소개-위치-조정">테스트판 별 소개 위치 조정</a></li><li><a href="#2026-12-05--테스트판-별-상세-가독성-재점검">테스트판 별 상세 가독성 재점검</a></li><li><a href="#2026-12-05--테스트판-별-상세-읽기-순서">테스트판 별 상세 읽기 순서</a></li><li><a href="#2026-12-05--테스트판-388-별-상세-간격-검증">테스트판 388 별 상세 간격 검증</a></li><li><a href="#2026-12-05--테스트판-384-별-상세와-성장조합">테스트판 384 별 상세와 성장·조합</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--은하계-탭과-영어-문구-공개-배포">은하계 탭과 영어 문구 공개 배포</a></li><li><a href="#2026-12-04--영어판-수첩과-게임-안내-문구">영어판 수첩과 게임 안내 문구</a></li><li><a href="#2026-12-04--itchio-영어-첫-실행과-실행-횟수">itch.io 영어 첫 실행과 실행 횟수</a></li><li><a href="#2026-12-04--pc-공통-팝업-너비-공개">PC 공통 팝업 너비 공개</a></li><li><a href="#2026-12-04--테스트판-378-pc-팝업-너비">테스트판 378 PC 팝업 너비</a></li><li><a href="#2026-12-04--설정-하위-팝업과-뒤로가기-공개">설정 하위 팝업과 뒤로가기 공개</a></li><li><a href="#2026-12-04--테스트판-377-설치물-효과표-팝업">테스트판 377 설치물 효과표 팝업</a></li><li><a href="#2026-12-04--테스트판-376-설정-하위-팝업과-뒤로가기">테스트판 376 설정 하위 팝업과 뒤로가기</a></li><li><a href="#2026-12-04--처음-안내와-설정-공통-행-공개">처음 안내와 설정 공통 행 공개</a></li><li><a href="#2026-12-04--처음-안내의-원형-점과-설정-목록-행">처음 안내의 원형 점과 설정 목록 행</a></li><li><a href="#2026-12-04--처음-안내-다시-보기-팝업-정리">처음 안내 다시 보기 팝업 정리</a></li><li><a href="#2026-12-04--별가구-팝업의-은청색-쉬머-공개">별·가구 팝업의 은청색 쉬머 공개</a></li><li><a href="#2026-12-04--테스트판-373-단서와-장식-재료의-쉬머-밝기">테스트판 373 단서와 장식 재료의 쉬머 밝기</a></li><li><a href="#2026-12-04--테스트판-372-별가구-쉬머-가시성">테스트판 372 별·가구 쉬머 가시성</a></li><li><a href="#2026-12-04--테스트판-371-별가구-안내-강조">테스트판 371 별·가구 안내 강조</a></li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li><a href="#2026-12-04--테스트판-우주-재료">테스트판 우주 재료</a></li><li><a href="#2026-12-04--별-조합과-가구-장식-공개">별 조합과 가구 장식 공개</a></li><li><a href="#2026-12-04--테스트판-361-별-조합-팝업">테스트판 361 별 조합 팝업</a></li><li><a href="#2026-12-04--테스트판-360-장식-재료-안내">테스트판 360 장식 재료 안내</a></li><li><a href="#2026-12-04--테스트판-358-장식-버튼-문구">테스트판 358 장식 버튼 문구</a></li><li><a href="#2026-12-04--테스트판-357-가구-장식-제작관리-경로">테스트판 357 가구 장식 제작·관리 경로</a></li><li><a href="#2026-12-04--가구-장식-버튼-배치-테스트판-356">가구 장식 버튼 배치 (테스트판 356)</a></li><li><a href="#2026-12-04--팝업-등장-모션-공개판-반영">팝업 등장 모션 공개판 반영</a></li><li><a href="#2026-12-04--테스트판-355-팝업-확대-조정">테스트판 355 팝업 확대 조정</a></li><li><a href="#2026-12-04--팝업-등장-모션-테스트판-354">팝업 등장 모션 테스트판 354</a></li><li><a href="#2026-12-04--은하계-성장루미-달력-카드-공개">은하계 성장·루미 달력 카드 공개</a></li><li><a href="#2026-12-04--나리-성장-카드와-별자리-달력-회차-카드">나리 성장 카드와 별자리 달력 회차 카드</a></li><li><a href="#2026-12-04--은하계-성장과-이야기-탐색-테스트판-점검">은하계 성장과 이야기 탐색 테스트판 점검</a></li><li class="nav-date">2026-12-03</li><li><a href="#2026-12-03--이야기-탐색과-보관함-탐험-가구-버튼">이야기 탐색과 보관함 탐험 가구 버튼</a></li><li><a href="#2026-12-03--나리의-오늘-탭-스크롤-개선-공개">나리의 오늘 탭 스크롤 개선 공개</a></li><li><a href="#2026-12-03--생활-수첩가구-강화별의-부탁-공개-배포">생활 수첩·가구 강화·별의 부탁 공개 배포</a></li><li><a href="#2026-12-03--가구-강화-화면-유지와-별의-부탁-전체-표시">가구 강화 화면 유지와 별의 부탁 전체 표시</a></li><li><a href="#2026-12-03--생활-수첩-부재-중-반짝이-일괄-수령">생활 수첩 부재 중 반짝이 일괄 수령</a></li><li><a href="#2026-12-03--두-버전의-장식-해금-기준-통일">두 버전의 장식 해금 기준 통일</a></li><li><a href="#2026-12-03--장식-미리보기와-제작-조건-대조">장식 미리보기와 제작 조건 대조</a></li><li><a href="#2026-12-03--가구-장식-단서와-버튼-배치-공개">가구 장식 단서와 버튼 배치 공개</a></li><li><a href="#2026-12-03--섹션-모션-공개">섹션 모션 공개</a></li><li><a href="#2026-12-03--화면과-필터에-순차-등장-확대">화면과 필터에 순차 등장 확대</a></li><li><a href="#2026-12-03--팝업-섹션의-순차-등장-기준-정리">팝업 섹션의 순차 등장 기준 정리</a></li><li><a href="#2026-12-03--공개-게임의-코드에셋-재사용-조건-반영">공개 게임의 코드·에셋 재사용 조건 반영</a></li><li><a href="#2026-12-03--가구-장식-도안-그림-보관">가구 장식 도안 그림 보관</a></li><li><a href="#2026-12-03--솔라유로파-이야기-공개판-반영">솔라·유로파 이야기 공개판 반영</a></li><li><a href="#2026-12-03--유로파-첫-성장-이야기-테스트판">유로파 첫 성장 이야기 (테스트판)</a></li><li><a href="#2026-12-03--솔라-lv2-편지와-분자운-테스트판">솔라 Lv.2 편지와 분자운 (테스트판)</a></li><li class="nav-date">2026-12-02</li><li><a href="#2026-12-02--탭-아래-스크롤-여백-공개-반영">탭 아래 스크롤 여백 공개 반영</a></li><li><a href="#2026-12-02--별자리-이야기와-나리-화면의-공통-노트-스타일">별자리 이야기와 나리 화면의 공통 노트 스타일</a></li><li><a href="#2026-12-02--조작별-호버-공개-반영-점검">조작별 호버 공개 반영 점검</a></li><li><a href="#2026-12-02--나리와-루미의-노트-카드-공개">나리와 루미의 노트 카드 공개</a></li><li><a href="#2026-12-02--디자인-가이드에-엽서-두-종류-예시-추가">디자인 가이드에 엽서 두 종류 예시 추가</a></li><li><a href="#2026-12-02--나리와-루미의-독립-노트-카드-테스트판">나리와 루미의 독립 노트 카드 (테스트판)</a></li><li><a href="#2026-12-02--루미와-나리-노트를-정적인-읽기-면으로-변경-테스트판">루미와 나리 노트를 정적인 읽기 면으로 변경 (테스트판)</a></li><li><a href="#2026-12-02--루미-관측-노트의-마우스-호버-반짝임-제거-테스트판">루미 관측 노트의 마우스 호버 반짝임 제거 (테스트판)</a></li><li><a href="#2026-12-02--오늘-밤-별자리-위젯-공개와-위젯-디자인정책-정리">오늘 밤 별자리 위젯 공개와 위젯 디자인·정책 정리</a></li><li><a href="#2026-12-02--가구-장식-23종-공개-배포">가구 장식 23종 공개 배포</a></li><li><a href="#2026-12-02--오늘-밤-별자리-ios-위젯-로컬-구현">오늘 밤 별자리 iOS 위젯 로컬 구현</a></li><li><a href="#2026-12-02--앱-위젯-아이디어-문서">앱 위젯 아이디어 문서</a></li><li><a href="#2026-12-02--가구-강화-후-꾸미기-기획">가구 강화 후 꾸미기 기획</a></li><li><a href="#2026-12-02--루미의-관측-노트-카드-모서리-테스트판">루미의 관측 노트 카드 모서리 (테스트판)</a></li><li><a href="#2026-12-02--루미의-관측-노트-호버-여백-테스트판">루미의 관측 노트 호버 여백 (테스트판)</a></li><li><a href="#2026-12-02--목록-버튼의-호버클릭-여백-테스트판">목록 버튼의 호버·클릭 여백 (테스트판)</a></li><li><a href="#2026-12-02--컴포넌트-예시를-위키-안으로">컴포넌트 예시를 위키 안으로</a></li><li><a href="#2026-12-02--설정-바로가기-버튼-호버-모서리-보정-테스트판">설정 바로가기 버튼 호버 모서리 보정 (테스트판)</a></li><li><a href="#2026-12-02--웹-위키-화면-정돈">웹 위키 화면 정돈</a></li><li><a href="#2026-12-02--호버-배경과-모서리-테스트판-반영">호버 배경과 모서리 테스트판 반영</a></li><li><a href="#2026-12-02--행동별-모션-토큰-공개-게임-배포">행동별 모션 토큰 공개 게임 배포</a></li><li><a href="#2026-12-02--웹-위키-화면을-디자인-가이드-위계에-맞춤">웹 위키 화면을 디자인 가이드 위계에 맞춤</a></li><li><a href="#2026-12-02--문서-정보-블록과-자동-목차">문서 정보 블록과 자동 목차</a></li><li><a href="#2026-12-02--디자인-가이드를-주제별-문서로-분리">디자인 가이드를 주제별 문서로 분리</a></li><li><a href="#2026-12-02--테스트판-행동별-모션-누락-점검">테스트판 행동별 모션 누락 점검</a></li><li><a href="#2026-12-02--테스트판-인터랙션별-모션-적용">테스트판 인터랙션별 모션 적용</a></li><li><a href="#2026-12-02--테스트판-모션-토큰-연결-확대">테스트판 모션 토큰 연결 확대</a></li><li><a href="#2026-12-02--역할별-모서리-공개-반영">역할별 모서리 공개 반영</a></li><li><a href="#2026-12-02--게임-모서리-토큰-통일-테스트판">게임 모서리 토큰 통일 (테스트판)</a></li><li><a href="#2026-12-02--공개-게임-목록-명도와-카드-중첩-정리">공개 게임 목록 명도와 카드 중첩 정리</a></li><li><a href="#2026-12-02--테스트판-카드-중첩-제거">테스트판 카드 중첩 제거</a></li><li><a href="#2026-12-02--테스트판-상점보관함의-카드-묶음-보완">테스트판 상점·보관함의 카드 묶음 보완</a></li><li><a href="#2026-12-02--비공개-테스트판에-목록-묶음-적용">비공개 테스트판에 목록 묶음 적용</a></li><li><a href="#2026-12-02--목록-묶음과-명도-적용-범위-검토">목록 묶음과 명도 적용 범위 검토</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--노트와-보유-별-선택-필드-공개-반영">노트와 보유 별 선택 필드 공개 반영</a></li><li><a href="#2026-12-01--카드별-명도-가이드와-테스트판-노트-개선">카드별 명도 가이드와 테스트판 노트 개선</a></li><li><a href="#2026-12-01--성장-이야기-하단-구분선-제거-공개">성장 이야기 하단 구분선 제거 공개</a></li><li><a href="#2026-12-01--성장-이야기-하단-구분선-제거-비공개-테스트판">성장 이야기 하단 구분선 제거 (비공개 테스트판)</a></li><li><a href="#2026-12-01--공통-모션-토큰-실게임-배포">공통 모션 토큰 실게임 배포</a></li><li><a href="#2026-12-01--디자인-가이드에-모션-토큰-추가">디자인 가이드에 모션 토큰 추가</a></li><li><a href="#2026-12-01--엽서와-아이콘-터치-반응-공개">엽서와 아이콘 터치 반응 공개</a></li><li><a href="#2026-12-01--도감-엽서와-별-고유색-카드-공개">도감 엽서와 별 고유색 카드 공개</a></li><li><a href="#2026-12-01--엽서-선택기와-필터-배치-비공개-테스트판">엽서 선택기와 필터 배치 (비공개 테스트판)</a></li><li><a href="#2026-12-01--엽서-장소-선택과-미수집-스위치">엽서 장소 선택과 미수집 스위치</a></li><li><a href="#2026-12-01--도감-엽서-탐색-단순화-비공개-테스트판">도감 엽서 탐색 단순화 (비공개 테스트판)</a></li><li><a href="#2026-12-01--별자리-엽서를-도감으로-이동-비공개-테스트판">별자리 엽서를 도감으로 이동 (비공개 테스트판)</a></li><li><a href="#2026-12-01--보관함-엽서-앨범-비공개-테스트판">보관함 엽서 앨범 (비공개 테스트판)</a></li><li><a href="#2026-12-01--진행-목록과-루미-발견-카드-공개-11381-b32703e2">진행 목록과 루미 발견 카드 공개 (1.13.81-b32703e2)</a></li><li><a href="#2026-12-01--진행-목록의-완료-카드-분리-테스트판-276">진행 목록의 완료 카드 분리 (테스트판 276)</a></li><li><a href="#2026-12-01--완료-카드-분리-공통-정책">완료 카드 분리 공통 정책</a></li><li><a href="#2026-12-01--발견-완료-장소-정렬-테스트판">발견 완료 장소 정렬 (테스트판)</a></li><li><a href="#2026-12-01--루미-발견-카드-시각-위계-테스트판">루미 발견 카드 시각 위계 (테스트판)</a></li><li><a href="#2026-12-01--ios-앱에-11381-5bcf25d8-반영">iOS 앱에 1.13.81-5bcf25d8 반영</a></li><li><a href="#2026-12-01--링크-공유-미리보기-공개">링크 공유 미리보기 공개</a></li><li><a href="#2026-12-01--복사-방지-기록과-최신-공개-빌드-확인">복사 방지 기록과 최신 공개 빌드 확인</a></li><li><a href="#2026-12-01--루미-수첩과-나리-임무-공개-반영">루미 수첩과 나리 임무 공개 반영</a></li><li><a href="#2026-12-01--나리의-오늘과-홈-보상-배지-테스트판">나리의 오늘과 홈 보상 배지 (테스트판)</a></li><li><a href="#2026-12-01--직접-탐사-레이아웃-테스트판-수정">직접 탐사 레이아웃 테스트판 수정</a></li><li><a href="#2026-12-01--루미의-수첩-3탭-테스트-배포">루미의 수첩 3탭 테스트 배포</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--전체-기록과-별-생성-아이콘-공개-반영">전체 기록과 별 생성 아이콘 공개 반영</a></li><li><a href="#2026-11-30--전체-기록과-별-생성-아이콘-테스트-사이트">전체 기록과 별 생성 아이콘 (테스트 사이트)</a></li><li><a href="#2026-11-30--별자리-달력과-미발견-별-상세-여백">별자리 달력과 미발견 별 상세 여백</a></li><li><a href="#2026-11-30--모험-엽서-150장과-엽서단서-공통-화면-공개">모험 엽서 150장과 엽서·단서 공통 화면 공개</a></li><li><a href="#2026-11-30--별-성장-디자인과-라이선스-메뉴를-공개-게임에-반영">별 성장 디자인과 라이선스 메뉴를 공개 게임에 반영</a></li><li><a href="#2026-11-30--게임-디자인과-라이선스-테스트판을-github에-반영">게임 디자인과 라이선스 테스트판을 GitHub에 반영</a></li><li><a href="#2026-11-30--설정에-라이선스와-출처-추가-로컬-테스트판">설정에 라이선스와 출처 추가 (로컬 테스트판)</a></li><li><a href="#2026-11-30--게임-조작-아이콘-확장-로컬-테스트판">게임 조작 아이콘 확장 (로컬 테스트판)</a></li><li><a href="#2026-11-30--화면-여백과-별-다섯-단계-윤곽-로컬-테스트판">화면 여백과 별 다섯 단계 윤곽 (로컬 테스트판)</a></li><li><a href="#2026-11-30--ios-앱에-현재-공개-버전-반영">iOS 앱에 현재 공개 버전 반영</a></li><li><a href="#2026-11-30--화면-코멘트-반영과-지정-탐험-공개">화면 코멘트 반영과 지정 탐험 공개</a></li><li><a href="#2026-11-30--별자리-달력-개선-공개">별자리 달력 개선 공개</a></li><li class="nav-date">2026-11-29</li><li><a href="#2026-11-29--공개-빌드-표기-갱신">공개 빌드 표기 갱신</a></li><li><a href="#2026-11-29--웹iosandroid-구조와-상점-문구-공개">웹·iOS·Android 구조와 상점 문구 공개</a></li><li><a href="#2026-11-29--게임-저장소를-웹iosandroid-구조로-정리-로컬">게임 저장소를 웹·iOS·Android 구조로 정리 (로컬)</a></li><li><a href="#2026-11-29--테스트-상점의-모아와-가구-카드">테스트 상점의 모아와 가구 카드</a></li><li><a href="#2026-11-29--이야기-노트와-12월-월간-전환-공개-반영">이야기 노트와 12월 월간 전환 공개 반영</a></li><li><a href="#2026-11-29--루미와-나리의-이야기-노트-분리">루미와 나리의 이야기 노트 분리</a></li><li><a href="#2026-11-29--성장-지도와-작은-이동-버튼">성장 지도와 작은 이동 버튼</a></li><li><a href="#2026-11-29--게임-문구와-세-차례의-디자인-점검">게임 문구와 세 차례의 디자인 점검</a></li><li><a href="#2026-11-29--명도와-간격">명도와 간격</a></li><li><a href="#2026-11-29--화면-제목과-다음-행동의-시각-위계">화면 제목과 다음 행동의 시각 위계</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--작은-상점의-혜택과-배경">작은 상점의 혜택과 배경</a></li><li><a href="#2026-11-28--테마-추천과-기록-화면">테마 추천과 기록 화면</a></li><li><a href="#2026-11-28--나리의-별-단서와-테마-연결">나리의 별 단서와 테마 연결</a></li><li><a href="#2026-11-28--별-상세합치기재료-조합-팝업">별 상세·합치기·재료 조합 팝업</a></li><li><a href="#2026-11-28--루미-귀환-숫자와-날짜별-별자리-이야기">루미 귀환 숫자와 날짜별 별자리 이야기</a></li><li><a href="#2026-11-28--보상과-신규-색상-나리-성장-카드">보상과 신규 색상, 나리 성장 카드</a></li><li><a href="#2026-11-28--공개-게임-반영--첫-성장과-탐험-개선">공개 게임 반영 · 첫 성장과 탐험 개선</a></li><li><a href="#2026-11-28--나리-설치물-수령-즉시-배치">나리 설치물 수령 즉시 배치</a></li><li><a href="#2026-11-28--탐험-귀환-결과-팝업-정리">탐험 귀환 결과 팝업 정리</a></li><li><a href="#2026-11-28--월간-별자리-이야기와-탐험-안내">월간 별자리 이야기와 탐험 안내</a></li><li><a href="#2026-11-28--월간-별자리-이야기-팝업-아이콘">월간 별자리 이야기 팝업 아이콘</a></li><li><a href="#2026-11-28--귀환-결과-팝업-별자리-아이콘">귀환 결과 팝업 별자리 아이콘</a></li><li><a href="#2026-11-28--첫-성장과-재접속-경험-테스트-적용">첫 성장과 재접속 경험 테스트 적용</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--생활-수첩-외곽선과-홈-툴팁">생활 수첩 외곽선과 홈 툴팁</a></li><li><a href="#2026-11-27--별-선택-카드의-다음-단서">별 선택 카드의 다음 단서</a></li><li><a href="#2026-11-27--팝업-닫기-버튼의-초기-포커스">팝업 닫기 버튼의 초기 포커스</a></li><li><a href="#2026-11-27--ios-은하계-길게-누르기">iOS 은하계 길게 누르기</a></li><li><a href="#2026-11-27--탐험-수첩별-도감-공개-게임-반영">탐험 수첩·별 도감 공개 게임 반영</a></li><li><a href="#2026-11-27--탐험-카드-배경과-별-상세-단서">탐험 카드 배경과 별 상세 단서</a></li><li><a href="#2026-11-27--루미의-탐험-수첩과-상단-재화-간격">루미의 탐험 수첩과 상단 재화 간격</a></li><li><a href="#2026-11-27--나리의-별-단서-안내와-팝업">나리의 별 단서 안내와 팝업</a></li><li><a href="#2026-11-27--공개-은하계-배경의-장식-연결선-제거">공개 은하계 배경의 장식 연결선 제거</a></li><li><a href="#2026-11-27--공개-게임-방문-측정과-하단-메뉴">공개 게임 방문 측정과 하단 메뉴</a></li><li><a href="#2026-11-27--가구-이야기와-영어-설정-공개-배포">가구 이야기와 영어 설정 공개 배포</a></li><li><a href="#2026-11-27--가구-이야기-읽기">가구 이야기 읽기</a></li><li><a href="#2026-11-27--별빛-창가-기준의-선과-가구-이야기-목록">별빛 창가 기준의 선과 가구 이야기 목록</a></li><li><a href="#2026-11-27--작은-상점의-가구와-재료">작은 상점의 가구와 재료</a></li><li><a href="#2026-11-27--가구-원화와-언어-선택">가구 원화와 언어 선택</a></li><li><a href="#2026-11-27--설정과-생활-수첩-정렬">설정과 생활 수첩 정렬</a></li><li><a href="#2026-11-27--나리의-오늘의-부탁과-설정도안-표시">나리의 오늘의 부탁과 설정·도안 표시</a></li><li><a href="#2026-11-27--게임-전체-영어-지원과-언어-설정-위치">게임 전체 영어 지원과 언어 설정 위치</a></li><li><a href="#2026-11-27--설정에서-한국어와-영어-선택">설정에서 한국어와 영어 선택</a></li><li><a href="#2026-11-27--생활-수첩과-월간-별자리-이야기-공개-반영">생활 수첩과 월간 별자리 이야기 공개 반영</a></li><li><a href="#2026-11-27--고양이-개발자-제니">고양이 개발자 제니</a></li><li><a href="#2026-11-27--월간-별자리-이야기의-문장별-빛-효과">월간 별자리 이야기의 문장별 빛 효과</a></li><li><a href="#2026-11-27--첫-만남-카드의-후일담-읽기">첫 만남 카드의 후일담 읽기</a></li><li><a href="#2026-11-27--테스트-사이트-생활-수첩">테스트 사이트 생활 수첩</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--가구와-별자리-이야기-검사-수정">가구와 별자리 이야기 검사 수정</a></li><li><a href="#2026-11-26--가구-성장별자리생활-수첩-공개-반영">가구 성장·별자리·생활 수첩 공개 반영</a></li><li><a href="#2026-11-26--가구-성장별자리생활-수첩-테스트">가구 성장·별자리·생활 수첩 테스트</a></li><li><a href="#2026-11-26--별-레벨-배지-예시와-공개-게임-반영">별 레벨 배지 예시와 공개 게임 반영</a></li><li><a href="#2026-11-26--별-선택-카드-기준으로-헤더-디자인-수정">별 선택 카드 기준으로 헤더 디자인 수정</a></li><li><a href="#2026-11-26--별-선택-카드와-상세의-이름-표시-통일">별 선택 카드와 상세의 이름 표시 통일</a></li><li><a href="#2026-11-26--pc-은하계-배경-연결선-점검">PC 은하계 배경 연결선 점검</a></li><li><a href="#2026-11-26--개발-절차-확정">개발 절차 확정</a></li><li><a href="#2026-11-26--별-50종-두-번째-손길-최종-승인">별 50종 두 번째 손길 최종 승인</a></li><li><a href="#2026-11-26--일반-테스트와-dev-장면">일반 테스트와 DEV 장면</a></li><li><a href="#2026-11-26--별-50종의-두-번째-손길-테스트-적용">별 50종의 두 번째 손길 (테스트 적용)</a></li><li><a href="#2026-11-26--별-상세-한-줄-헤더와-쓰다듬기-피드백">별 상세 한 줄 헤더와 쓰다듬기 피드백</a></li><li><a href="#2026-11-26--두-번째-손길-대상-변경">두 번째 손길 대상 변경</a></li><li><a href="#2026-11-26--별-상세-상단-배치">별 상세 상단 배치</a></li><li><a href="#2026-11-26--두-번째-손길-테스트-적용">두 번째 손길 테스트 적용</a></li><li><a href="#2026-11-26--검토-중인-별-상세-쓰다듬기-요청안">검토 중인 별 상세 쓰다듬기 요청안</a></li><li><a href="#2026-11-26--보유-별의-정보와-동작-구분">보유 별의 정보와 동작 구분</a></li><li><a href="#2026-11-26--별-상세-한-줄-조작과-중앙-정렬">별 상세 한 줄 조작과 중앙 정렬</a></li><li><a href="#2026-11-26--도움-문구와-획득-보상">도움 문구와 획득 보상</a></li><li><a href="#2026-11-26--쓰다듬기-보상량과-별-상세-디자인">쓰다듬기 보상량과 별 상세 디자인</a></li><li><a href="#2026-11-26--손길을-따라가는-별-표정">손길을 따라가는 별 표정</a></li><li><a href="#2026-11-26--별-상세에서-쓰다듬기와-별명-수정">별 상세에서 쓰다듬기와 별명 수정</a></li><li><a href="#2026-11-26--웹-위키-공통-디자인">웹 위키 공통 디자인</a></li><li><a href="#2026-11-26--게임-디자인-시스템과-상태별-예시">게임 디자인 시스템과 상태별 예시</a></li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--세-요정의-정체성-정리">세 요정의 정체성 정리</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li><a href="#2026-11-26--나리의-임무-목록">나리의 임무 목록</a></li><li><a href="#2026-11-26--나리의-임무-탭">나리의 임무 탭</a></li><li><a href="#2026-11-26--은하계-배경의-별자리">은하계 배경의 별자리</a></li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">루미의 도안 단서에서 가구 제작</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--스켈레톤-애니메이션">스켈레톤 애니메이션</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li class="nav-date">2026-11-24</li><li><a href="#2026-11-24--게임-v11381과-웹-위키-갱신">게임 v1.13.81과 웹 위키 갱신</a></li><li><a href="#2026-11-24--게임-v11375와-웹-위키-갱신">게임 v1.13.75와 웹 위키 갱신</a></li><li><a href="#2026-11-24--문서-가독성-개선">문서 가독성 개선</a></li><li><a href="#2026-11-24--캐릭터-이야기-개정본과-웹-위키">캐릭터 이야기 개정본과 웹 위키</a></li><li class="nav-date">2026-11-23</li><li><a href="#2026-11-23--v11363-배포-패키지-및-변경-이력">v1.13.63 배포 패키지 및 변경 이력</a></li><li><a href="#2026-11-23--별이-머무는-곳-v11335와-이야기기록-통합">별이 머무는 곳 v1.13.35와 이야기·기록 통합</a></li><li><a href="#2026-11-23--v1132527-변경-및-배포-패키지">v1.13.25~27 변경 및 배포 패키지</a></li><li class="nav-date">2026-11-20</li><li><a href="#2026-11-20--공개-github-pages-v11324-배포">공개 GitHub Pages v1.13.24 배포</a></li><li><a href="#2026-11-20--v11324까지-배포-및-ui-점검-기록">v1.13.24까지 배포 및 UI 점검 기록</a></li><li class="nav-date">2026-11-19</li><li><a href="#2026-11-19--v11317까지-배포-이력과-ui-가이드-갱신">v1.13.17까지 배포 이력과 UI 가이드 갱신</a></li><li><a href="#2026-11-19--v11312까지-배포-이력-갱신">v1.13.12까지 배포 이력 갱신</a></li><li><a href="#2026-11-19--v194-기준-배포-이력과-구현-업데이트">v1.9.4 기준 배포 이력과 구현 업데이트</a></li><li class="nav-date">2026-11-18</li><li><a href="#2026-11-18--초기-구성">초기 구성</a></li><li class="nav-date">2026-12-13</li><li><a href="#2026-12-13--별-단서와-배웅-식별-친구-기록-카드-테스트판">별 단서와 배웅 식별, 친구 기록 카드 (테스트판)</a></li><li><a href="#2026-12-13--나리-별-단서와-배웅-번호-친구-이야기-카드-공개-배포">나리 별 단서와 배웅 번호, 친구 이야기 카드 공개 배포</a></li><li><a href="#2026-12-13--영입한-모아-상점에서-숨김">영입한 모아 상점에서 숨김</a></li><li><a href="#2026-12-13--모아-영입-후-상점-비노출-공개-배포">모아 영입 후 상점 비노출 공개 배포</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--10-1-공개-47-재화-경로-점검">10-1 공개 47 재화 경로 점검</a></li><li><a href="#2026-12-18--9-8-나리-추천과-보관함-합치기-공개-검증">9-8 나리 추천과 보관함 합치기 공개 검증</a></li><li><a href="#2026-12-18--9-7-보관함-위치-복원과-추천-검증">9-7 보관함 위치 복원과 추천 검증</a></li><li><a href="#2026-12-18--9-6-나리와-보관함-연결-테스트-배포">9-6 나리와 보관함 연결 테스트 배포</a></li><li><a href="#2026-12-18--9-5-나리와-보관함-연결-검토">9-5 나리와 보관함 연결 검토</a></li><li><a href="#2026-12-18--9단계-장기-성장-점검">9단계 장기 성장 점검</a></li><li><a href="#2026-12-18--별자리-첫-목표와-귀환-결과-복귀-공개-46">별자리 첫 목표와 귀환 결과 복귀 (공개 46)</a></li><li class="nav-date">2026-12-17</li><li><a href="#2026-12-17--영어-테마-수집-멤버-4열3열-공개-반영">영어 테마 수집 멤버 4열·3열 공개 반영</a></li><li><a href="#2026-12-17--영어-좁은-화면-테마-멤버-4열-테스트판">영어 좁은 화면 테마 멤버 4열 (테스트판)</a></li><li><a href="#2026-12-17--테마-수집-추천-라벨-영어-줄바꿈-공개-수정">테마 수집 추천 라벨 영어 줄바꿈 공개 수정</a></li><li><a href="#2026-12-17--서울-별자리-지정-원정-공개-43">서울 별자리 지정 원정 (공개 43)</a></li><li><a href="#2026-12-17--별빛-공방-입구추억-앨범조합-수첩-공개-반영">별빛 공방 입구·추억 앨범·조합 수첩 공개 반영</a></li><li><a href="#2026-12-17--이야기-이동-버튼-누름-영역-토큰-공개-반영">이야기 이동 버튼 누름 영역 토큰 공개 반영</a></li><li><a href="#2026-12-17--공개판테스트판-기준점-정리와-공개-반영-절차-8항">공개판·테스트판 기준점 정리와 공개 반영 절차 8항</a></li><li><a href="#2026-12-17--디자인-가이드공통-컴포넌트-자동-검사">디자인 가이드·공통 컴포넌트 자동 검사</a></li><li><a href="#2026-12-17--별자리-수집-목록-공개-배포">별자리 수집 목록 공개 배포</a></li><li><a href="#2026-12-17--별자리-수집-목록의-공통-행-테스트판">별자리 수집 목록의 공통 행 (테스트판)</a></li><li><a href="#2026-12-17--별자리-목록의-강조-여백-통일-테스트판">별자리 목록의 강조 여백 통일 (테스트판)</a></li><li><a href="#2026-12-17--도감별자리추억-앨범수집-글자와-여백-테스트판">도감·별자리·추억 앨범·수집 글자와 여백 (테스트판)</a></li><li><a href="#2026-12-17--도감과-앨범의-글자-넘침-및-중복-안내-정리-테스트판">도감과 앨범의 글자 넘침 및 중복 안내 정리 (테스트판)</a></li><li><a href="#2026-12-17--별-도감추억-앨범조합-수첩-통합-테스트판">별 도감·추억 앨범·조합 수첩 통합 (테스트판)</a></li><li><a href="#2026-12-17--나리-은하계-확장-완료-문구-정렬-공개-반영">나리 은하계 확장 완료 문구 정렬 공개 반영</a></li><li class="nav-date">2026-12-16</li><li><a href="#2026-12-16--별-50종-교감-7단계-장시간-안정성-공개-배포">별 50종 교감 7단계 장시간 안정성 공개 배포</a></li><li><a href="#2026-12-16--7단계-교감-장시간-안정성-개선-테스트판">7단계 교감 장시간 안정성 개선 (테스트판)</a></li><li><a href="#2026-12-16--6단계-교감-최종-통합-및-밀집-그림자-최적화-공개-배포">6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포</a></li><li><a href="#2026-12-16--별-50종-교감-확장-15단계-공개-배포">별 50종 교감 확장 1~5단계 공개 배포</a></li><li><a href="#2026-12-16--6단계-교감-최종-통합-검증-및-그림자-최적화">6단계 교감 최종 통합 검증 및 그림자 최적화</a></li><li><a href="#2026-12-16--5단계-일상-교감기억-테스트-적용-및-검증">5단계 일상 교감·기억 테스트 적용 및 검증</a></li><li><a href="#2026-12-16--4단계-성장별-교감-테스트-적용-및-검증">4단계 성장별 교감 테스트 적용 및 검증</a></li><li><a href="#2026-12-16--교감-배치-후속-13순위-테스트-배포-및-실제-확인">교감 배치 후속 1~3순위 테스트 배포 및 실제 확인</a></li><li><a href="#2026-12-16--배치-후-교감-13순위-로컬-개선-검증-테스트-배포-대기">배치 후 교감 1~3순위 로컬 개선 검증 (테스트 배포 대기)</a></li><li><a href="#2026-12-16--50종-교감-밀집-선택보상배치-개선-테스트판">50종 교감 밀집 선택·보상·배치 개선 (테스트판)</a></li><li><a href="#2026-12-16--50마리-밀집-선택-영역보상-표시장시간-관찰-후속-검토-검토-중">50마리 밀집 선택 영역·보상 표시·장시간 관찰 후속 검토 (검토 중)</a></li><li><a href="#2026-12-16--교감-성능과-모션-충돌-점검-및-테스트판-적용">교감 성능과 모션 충돌 점검 및 테스트판 적용</a></li><li><a href="#2026-12-16--별-50종-개별-교감-프로필-테스트판-반영">별 50종 개별 교감 프로필 테스트판 반영</a></li><li><a href="#2026-12-16--7-57-8-추억-앨범과-나리-성장-이야기-공개-배포">7-5~7-8 추억 앨범과 나리 성장 이야기 공개 배포</a></li><li><a href="#2026-12-16--7-8-추억-앨범-목록-위치-복원-수정-테스트판">7-8 추억 앨범 목록 위치 복원 수정 (테스트판)</a></li><li><a href="#2026-12-16--7-8-배포-테스트판-통합-검증-실기기-대기">7-8 배포 테스트판 통합 검증 (실기기 대기)</a></li><li><a href="#2026-12-16--7-7-성장-지도-첫-미열람-이야기-버튼-중복-테스트판">7-7 성장 지도 첫 미열람 이야기 버튼 중복 (테스트판)</a></li><li><a href="#2026-12-16--7-6-나리-전체-성장-이야기-진입과-복귀-테스트판">7-6 나리 전체 성장 이야기 진입과 복귀 (테스트판)</a></li><li><a href="#2026-12-16--나리-은하계-성장-탭의-이야기-카드-정렬">나리 은하계 성장 탭의 이야기 카드 정렬</a></li><li><a href="#2026-12-16--7-5-추억-앨범-페이지-유지와-목록-복귀">7-5 추억 앨범 페이지 유지와 목록 복귀</a></li><li><a href="#2026-12-16--7-4-나리-설치물-조건-목록과-복귀-공개-검증">7-4 나리 설치물 조건 목록과 복귀 공개 검증</a></li><li><a href="#2026-12-16--7-4-나리의-설치물-획득-조건-스크롤">7-4 나리의 설치물 획득 조건 스크롤</a></li><li><a href="#2026-12-16--7-3-후일담-목록-및-친구-상세보기-공개-검증">7-3 후일담 목록 및 친구 상세보기 공개 검증</a></li><li><a href="#2026-12-16--7-3-이야기-하단-조작과-중복-버튼">7-3 이야기 하단 조작과 중복 버튼</a></li><li><a href="#2026-12-16--7-2-탐험-기록의-안전-영역과-터치-스크롤">7-2 탐험 기록의 안전 영역과 터치 스크롤</a></li><li><a href="#2026-12-16--7-1-루미의-탐험-수첩-모바일-점검">7-1 루미의 탐험 수첩 모바일 점검</a></li><li class="nav-date">2026-12-15</li><li><a href="#2026-12-15--6-5-장기-성장경제-공개-배포">6-5 장기 성장·경제 공개 배포</a></li><li><a href="#2026-12-15--별-직접-대사-명조-공개-배포">별 직접 대사 명조 공개 배포</a></li><li><a href="#2026-12-15--6-4-장기-성장경제-통합-검증">6-4 장기 성장·경제 통합 검증</a></li><li><a href="#2026-12-15--6-3-최고-레벨-지도에서-보유-설치물로-이동-테스트판">6-3 최고 레벨 지도에서 보유 설치물로 이동 (테스트판)</a></li><li><a href="#2026-12-15--6-2-마지막-확장과-최고-레벨-소비-경로-점검">6-2 마지막 확장과 최고 레벨 소비 경로 점검</a></li><li><a href="#2026-12-15--6-1-성장-구간별-경제-점검">6-1 성장 구간별 경제 점검</a></li><li><a href="#2026-12-15--공개-32--설치물과-은하계-성장-5단계">공개 32 · 설치물과 은하계 성장 5단계</a></li><li><a href="#2026-12-15--5-6-설치물과-은하계-성장-통합-검증">5-6 설치물과 은하계 성장 통합 검증</a></li><li><a href="#2026-12-15--5-5-은하계-확장과-성장-이야기-테스트판">5-5 은하계 확장과 성장 이야기 (테스트판)</a></li><li><a href="#2026-12-15--5-4-은하계-공간-이동분산-테스트판">5-4 은하계 공간 이동·분산 (테스트판)</a></li><li><a href="#2026-12-15--5-3-설치물-장식-비교와-무료-교체-테스트판">5-3 설치물 장식 비교와 무료 교체 (테스트판)</a></li><li><a href="#2026-12-15--별의-직접-대사-서체-테스트판">별의 직접 대사 서체 (테스트판)</a></li><li><a href="#2026-12-15--5-2-설치물-강화-전후-비교-테스트판">5-2 설치물 강화 전후 비교 (테스트판)</a></li><li><a href="#2026-12-15--5-1-설치물-보관과-효과-안내-테스트판">5-1 설치물 보관과 효과 안내 (테스트판)</a></li><li><a href="#2026-12-15--추억이야기와-선물보관-상세-공개-배포">추억·이야기와 선물·보관 상세 공개 배포</a></li><li><a href="#2026-12-15--홈-별-선택-원복-및-선물보관-상세-재점검-테스트판">홈 별 선택 원복 및 선물·보관 상세 재점검 (테스트판)</a></li><li><a href="#2026-12-15--추억-카드와-이야기-읽기-영역-테스트판">추억 카드와 이야기 읽기 영역 (테스트판)</a></li><li><a href="#2026-12-15--4-24-3-선호-선물-ux-공개-배포">4-2·4-3 선호 선물 UX 공개 배포</a></li><li><a href="#2026-12-15--4-5-선호-선물-공개-후보-통합-검증">4-5 선호 선물 공개 후보 통합 검증</a></li><li><a href="#2026-12-15--4-4-영어-상세에서-선호-재료-다시-선물하기">4-4 영어 상세에서 선호 재료 다시 선물하기</a></li><li><a href="#2026-12-15--웹-위키-첫-화면과-목차-사용성-정리">웹 위키 첫 화면과 목차 사용성 정리</a></li><li><a href="#2026-12-15--개별-별-카드-영어-마릿수-공개-배포">개별 별 카드 영어 마릿수 공개 배포</a></li><li><a href="#2026-12-15--홈에서-별을-누른-뒤-빠른-조작">홈에서 별을 누른 뒤 빠른 조작</a></li><li><a href="#2026-12-15--별-도감-카드-영어-마릿수">별 도감 카드 영어 마릿수</a></li><li><a href="#2026-12-15--은하계-홈-상단과-설치물-터치-영역-공개-반영">은하계 홈 상단과 설치물 터치 영역 공개 반영</a></li><li><a href="#2026-12-15--별-도감-상단조합-수첩-공개-반영">별 도감 상단·조합 수첩 공개 반영</a></li><li><a href="#2026-12-15--별-도감-상단과-조합-수첩">별 도감 상단과 조합 수첩</a></li><li><a href="#2026-12-15--4-2-재접속-및-4-3-선호-재료-표시">4-2 재접속 및 4-3 선호 재료 표시</a></li><li><a href="#2026-12-15--은하계-홈-상단과-설치물-터치-영역">은하계 홈 상단과 설치물 터치 영역</a></li><li><a href="#2026-12-15--공개-생활-수첩-중복-표시와-기존-저장-검증">공개 생활 수첩 중복 표시와 기존 저장 검증</a></li><li><a href="#2026-12-15--생활-수첩-중복-표시-개선--테스트판">생활 수첩 중복 표시 개선 · 테스트판</a></li><li><a href="#2026-12-15--생활-수첩-새-소식-이어-읽기--테스트판">생활 수첩 새 소식 이어 읽기 · 테스트판</a></li><li><a href="#2026-12-15--은하계-생활-수첩-공개-반영">은하계 생활 수첩 공개 반영</a></li><li><a href="#2026-12-15--이야기와-엽서-명조-적용-범위-공개-배포">이야기와 엽서 명조 적용 범위 공개 배포</a></li><li><a href="#2026-12-15--은하계-생활-수첩-복귀-화면">은하계 생활 수첩 복귀 화면</a></li><li><a href="#2026-12-15--이야기와-엽서-명조-적용-범위">이야기와 엽서 명조 적용 범위</a></li><li><a href="#2026-12-15--한영-이야기-서체-공개-배포">한영 이야기 서체 공개 배포</a></li><li><a href="#2026-12-15--로딩-화면과-재시도-공개-반영">로딩 화면과 재시도 공개 반영</a></li><li><a href="#2026-12-15--4-1-전수-검토-및-4-2-선호-선물-기억">4-1 전수 검토 및 4-2 선호 선물 기억</a></li><li><a href="#2026-12-15--로딩-화면과-재시도">로딩 화면과 재시도</a></li><li><a href="#2026-12-15--한영-이야기-서체-테스트판">한영 이야기 서체 테스트판</a></li><li><a href="#2026-12-15--웹-첫-접속-지연-개선">웹 첫 접속 지연 개선</a></li><li><a href="#2026-12-15--4-1-솔라와-움브라의-선물-경험-점검">4-1 솔라와 움브라의 선물 경험 점검</a></li><li><a href="#2026-12-15--이야기-읽기목록-공개-반영">이야기 읽기·목록 공개 반영</a></li><li><a href="#2026-12-15--함께-쓴-이야기-목록">함께 쓴 이야기 목록</a></li><li><a href="#2026-12-15--3-5-보관-중인-별의-성장-안내-공개-배포">3-5 보관 중인 별의 성장 안내 공개 배포</a></li><li><a href="#2026-12-15--이야기-읽기-간격">이야기 읽기 간격</a></li><li><a href="#2026-12-15--3-5-보관-중인-별의-성장-안내-수정">3-5 보관 중인 별의 성장 안내 수정</a></li><li><a href="#2026-12-15--3-4-게임-탭-완전-종료-후-복원-확인">3-4 게임 탭 완전 종료 후 복원 확인</a></li><li><a href="#2026-12-15--3-3-성장-확정-후-재접속-검증">3-3 성장 확정 후 재접속 검증</a></li><li><a href="#2026-12-15--3-2-성장-목표-공개-배포">3-2 성장 목표 공개 배포</a></li><li><a href="#2026-12-15--3-2-전-종-발견-후-성장-목표-테스트판-반영">3-2 전 종 발견 후 성장 목표 테스트판 반영</a></li><li><a href="#2026-12-15--3-1-수집성장-목표-점검">3-1 수집·성장 목표 점검</a></li><li><a href="#2026-12-15--2-8-공개판-탐험-실기기-점검-현황">2-8 공개판 탐험 실기기 점검 현황</a></li><li><a href="#2026-12-15--2-62-7-공개-배포">2-6·2-7 공개 배포</a></li><li><a href="#2026-12-15--2-7-재료-소진-후-귀환-경로-검증">2-7 재료 소진 후 귀환 경로 검증</a></li><li><a href="#2026-12-15--2-6-발견-완료-후-다음-행동-테스트판-검증">2-6 발견 완료 후 다음 행동 테스트판 검증</a></li><li><a href="#2026-12-15--주간-ux-로드맵-인수인계와-2-5-경제-검토">주간 UX 로드맵 인수인계와 2-5 경제 검토</a></li><li><a href="#2026-12-15--탐험-ux-2-3-공개-배포와-두-장소-발견-완료-검증">탐험 UX 2-3 공개 배포와 두 장소 발견 완료 검증</a></li><li><a href="#2026-12-15--탐험-ux-2-4-발견-완료와-재접속-테스트판">탐험 UX 2-4 발견 완료와 재접속 (테스트판)</a></li><li><a href="#탐험-ux-2-3--장소별-발견-임무와-도안-단서-테스트판">탐험 UX 2-3 · 장소별 발견 임무와 도안 단서 (테스트판)</a></li><li class="nav-date">2026-12-14</li><li><a href="#2026-12-14--탐험-ux-2-2-두-목적지-귀환-검증-및-공개-반영">탐험 UX 2-2 두 목적지 귀환 검증 및 공개 반영</a></li><li><a href="#2026-12-14--탐험-ux-2-2-출발-전-시간과-보상-테스트판">탐험 UX 2-2 출발 전 시간과 보상 (테스트판)</a></li><li><a href="#2026-12-14--탐험-연결-ux-1-8-공개-반영">탐험 연결 UX 1-8 공개 반영</a></li><li><a href="#2026-12-14--탐험-연결-ux-1-7-모바일-폭통합-검증-테스트판">탐험 연결 UX 1-7 모바일 폭·통합 검증 (테스트판)</a></li><li><a href="#2026-12-14--탐험-연결-ux-1-6-검증-테스트판">탐험 연결 UX 1-6 검증 (테스트판)</a></li><li><a href="#2026-12-14--이야기-버튼-공개-배포와-목록-복귀">이야기 버튼 공개 배포와 목록 복귀</a></li><li><a href="#2026-12-14--이야기-버튼과-목록-복귀-공통화">이야기 버튼과 목록 복귀 공통화</a></li><li><a href="#2026-12-14--분리형-이야기-목록-캡슐">분리형 이야기 목록 캡슐</a></li><li><a href="#2026-12-14--이야기-하단-바-배경-블러">이야기 하단 바 배경 블러</a></li><li><a href="#2026-12-14--친구-기록-안내와-읽기-하단-바">친구 기록 안내와 읽기 하단 바</a></li><li><a href="#2026-12-14--이야기-버튼-간소화-테스트판">이야기 버튼 간소화 (테스트판)</a></li><li><a href="#2026-12-14--읽기-위치를-하단-버튼에-표시-테스트판">읽기 위치를 하단 버튼에 표시 (테스트판)</a></li><li><a href="#2026-12-14--이야기-읽기-공개">이야기 읽기 공개</a></li><li><a href="#2026-12-14--이야기-읽기-위치와-마지막-편-테스트판">이야기 읽기 위치와 마지막 편 (테스트판)</a></li><li class="nav-date">2026-12-13</li><li><a href="#2026-12-13--보조-버튼-고정-면과-레이블-호버-공개판">보조 버튼 고정 면과 레이블 호버 (공개판)</a></li><li><a href="#2026-12-13--성장-이야기-21편-보완-및-안내-정정">성장 이야기 21편 보완 및 안내 정정</a></li><li><a href="#2026-12-13--튜토리얼-테스트-배포-및-성장-이야기-전수-검토">튜토리얼 테스트 배포 및 성장 이야기 전수 검토</a></li><li><a href="#2026-12-13--튜토리얼-분리와-성장-이야기-원고-보존">튜토리얼 분리와 성장 이야기 원고 보존</a></li><li><a href="#2026-12-13--은하계-성장-지도-정보-우선순위-테스트-및-공개-반영">은하계 성장 지도 정보 우선순위 (테스트 및 공개 반영)</a></li><li><a href="#2026-12-13--빈-은하계-나리-추천-정합성-테스트-및-공개-반영--실화면-검증">빈 은하계 나리 추천 정합성 (테스트 및 공개 반영 · 실화면 검증)</a></li><li><a href="#2026-12-13--함께한-별의-추억과-성장-완료-별-상세-공개-배포">함께한 별의 추억과 성장 완료 별 상세 공개 배포</a></li><li><a href="#2026-12-13--함께한-별의-추억과-성장-완료-별-상세-디자인-개선-테스트판">함께한 별의 추억과 성장 완료 별 상세 디자인 개선 (테스트판)</a></li><li><a href="#2026-12-13--이야기-행-및-공통-카드-눌림-스케일-공개-배포">이야기 행 및 공통 카드 눌림 스케일 공개 배포</a></li><li><a href="#2026-12-13--이야기-목록과-공통-카드-누름-스케일-복원-테스트판">이야기 목록과 공통 카드 누름 스케일 복원 (테스트판)</a></li><li><a href="#2026-12-13--공통-카드그룹-행-인터랙션-공개-배포">공통 카드·그룹 행 인터랙션 공개 배포</a></li><li><a href="#2026-12-13--이야기와-일반-카드의-포인터-인터랙션-통일-테스트판">이야기와 일반 카드의 포인터 인터랙션 통일 (테스트판)</a></li><li><a href="#2026-12-13--별빛-공방-입구-테마-가림-개선-테스트판">별빛 공방 입구 테마 가림 개선 (테스트판)</a></li><li><a href="#2026-12-13--모바일-이야기-행-눌림스크롤-재수정-공개-배포">모바일 이야기 행 눌림·스크롤 재수정 공개 배포</a></li><li><a href="#2026-12-13--iphone-이야기-목록-행-눌림-크기잔류-강조-재점검-테스트판">iPhone 이야기 목록 행 눌림 크기/잔류 강조 재점검 (테스트판)</a></li><li><a href="#2026-12-13--이야기-hover-및-press-공통화-공개-배포">이야기 hover 및 press 공통화 공개 배포</a></li><li class="nav-date">2026-12-12</li><li><a href="#2026-12-12--이야기-hover-및-press-공통화-테스트판">이야기 hover 및 press 공통화 (테스트판)</a></li><li><a href="#2026-12-12--은하계-성장-지도-상단-가독성-및-별빛-임무-이동-공개-배포">은하계 성장 지도 상단 가독성 및 별빛 임무 이동 공개 배포</a></li><li><a href="#2026-12-12--은하계-성장-지도-상단-가독성과-별빛-임무-이동-테스트판">은하계 성장 지도 상단 가독성과 별빛 임무 이동 (테스트판)</a></li><li><a href="#2026-12-12--은하계-성장-지도-디자인-공개-반영">은하계 성장 지도 디자인 공개 반영</a></li><li><a href="#2026-12-12--은하계-성장-지도-표와-목록-디자인-보완-테스트판">은하계 성장 지도 표와 목록 디자인 보완 (테스트판)</a></li><li><a href="#2026-12-12--5-12-최종-통합-및-공개-웹-배포">5-12 최종 통합 및 공개 웹 배포</a></li><li><a href="#2026-12-12--5-11-반복-플레이와-저장-회귀">5-11 반복 플레이와 저장 회귀</a></li><li><a href="#2026-12-12--5-10-도감나리-렌더링-확인">5-10 도감·나리 렌더링 확인</a></li><li><a href="#2026-12-12--5-9-모바일-스크롤과-도감-전환">5-9 모바일 스크롤과 도감 전환</a></li><li><a href="#2026-12-12--5-8-테스트판-첫-로딩-및-저장-확인">5-8 테스트판 첫 로딩 및 저장 확인</a></li><li><a href="#2026-12-12--5-7-성능저장-호환성-및-공개-준비">5-7 성능·저장 호환성 및 공개 준비</a></li><li><a href="#2026-12-12--5-6-지도-외-공통-컴포넌트-및-토큰-점검">5-6 지도 외 공통 컴포넌트 및 토큰 점검</a></li><li><a href="#2026-12-12--5-6-성장-지도-디자인-연결-수정">5-6 성장 지도 디자인 연결 수정</a></li><li><a href="#2026-12-12--5-5-한영-화면문구-검증">5-5 한영 화면·문구 검증</a></li><li><a href="#2026-12-12--모아-영입-80개-적용과-5-4-점검">모아 영입 80개 적용과 5-4 점검</a></li><li><a href="#2026-12-12--5-3-경제-시뮬레이션-완료">5-3 경제 시뮬레이션 완료</a></li><li><a href="#2026-12-12--5-2-동시-저장과-보상-오류-수정-검증">5-2 동시 저장과 보상 오류 수정 검증</a></li><li><a href="#2026-12-12--5-2-저장과-보상-검증">5-2 저장과 보상 검증</a></li><li><a href="#2026-12-12--5-1-오류-3건-수정-및-검토-4건-확정-테스트판">5-1 오류 3건 수정 및 검토 4건 확정 (테스트판)</a></li><li><a href="#2026-12-12--5-1-정책-정합성-진단">5-1 정책 정합성 진단</a></li><li><a href="#2026-12-12--나만의-별자리-4-8-테스트판">나만의 별자리 (4-8 테스트판)</a></li><li><a href="#2026-12-12--공간별-꾸미기-4-7-테스트판">공간별 꾸미기 (4-7 테스트판)</a></li><li><a href="#2026-12-12--4-6-은하계-공간">4-6 은하계 공간</a></li><li><a href="#2026-12-12--4-5-은하계-방문객">4-5 은하계 방문객</a></li><li><a href="#2026-12-12--4-4-별들의-추억-앨범">4-4 별들의 추억 앨범</a></li><li><a href="#2026-12-12--성장-지도-가이드-적용-및-4-3-친구-관계">성장 지도 가이드 적용 및 4-3 친구 관계</a></li><li><a href="#2026-12-12--공방과-성장-지도-디자인-점검">공방과 성장 지도 디자인 점검</a></li><li><a href="#2026-12-12--4-1-성장-지도-및-4-2-별빛-공방-테스트">4-1 성장 지도 및 4-2 별빛 공방 테스트</a></li><li><a href="#2026-12-12--경제-135단계-공개-배포">경제 1~3.5단계 공개 배포</a></li><li><a href="#2026-12-12--35-17-경제-재정비-테스트판">3.5-1~7 경제 재정비 (테스트판)</a></li><li><a href="#2026-12-12--경제-개선-3단계-은하계-확장-테스트">경제 개선 3단계 은하계 확장 테스트</a></li><li><a href="#2026-12-12--경제-개선-2단계-가구-자리-테스트">경제 개선 2단계 가구 자리 테스트</a></li><li><a href="#2026-12-12--탐험-중-골드-생산-일시정지-복구-테스트판">탐험 중 골드 생산 일시정지 복구 (테스트판)</a></li><li class="nav-date">2026-12-11</li><li><a href="#2026-12-11--두-재화의-사용-구분-명문화">두 재화의 사용 구분 명문화</a></li><li><a href="#2026-12-11--골드-소비처-개선-공개-반영">골드 소비처 개선 공개 반영</a></li><li><a href="#2026-12-11--성장-단계별-골드-소비처-개선-테스트판">성장 단계별 골드 소비처 개선 (테스트판)</a></li><li><a href="#2026-12-11--탐험-보상-칩-공개-반영">탐험 보상 칩 공개 반영</a></li><li><a href="#2026-12-11--탐험-기록보상-안내-공통-보상-칩-테스트판">탐험 기록·보상 안내 공통 보상 칩 (테스트판)</a></li><li><a href="#2026-12-11--하단-탭-23-정보-구조-공개-반영">하단 탭 2·3 정보 구조 공개 반영</a></li><li><a href="#2026-12-11--하단-탭-23-정보-구조-정리-확정">하단 탭 2·3 정보 구조 정리 (확정)</a></li><li><a href="#2026-12-11--모바일-이야기-카드-및-별빛-창가-공개-반영">모바일 이야기 카드 및 별빛 창가 공개 반영</a></li><li><a href="#2026-12-11--모바일-이야기-행-및-별빛-창가-잠금-안내-보완-테스트판">모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)</a></li><li><a href="#2026-12-11--별-상세-이야기-공통-호버-공개-반영">별 상세 이야기 공통 호버 공개 반영</a></li><li><a href="#2026-12-11--별-상세-이야기-공통-호버-테스트판">별 상세 이야기 공통 호버 (테스트판)</a></li><li><a href="#2026-12-11--이야기-공통-디자인-및-마지막-관측-공개-반영">이야기 공통 디자인 및 마지막 관측 공개 반영</a></li><li><a href="#2026-12-11--함께-쓴-이야기-보유-기록-회귀-검증-테스트판">함께 쓴 이야기 보유 기록 회귀 검증 (테스트판)</a></li><li><a href="#2026-12-11--함께-쓴-이야기-일반-기록-그룹-공통-카드-연결-테스트판">함께 쓴 이야기 일반 기록 그룹 공통 카드 연결 (테스트판)</a></li><li><a href="#2026-12-11--마지막-관측-공통-디자인-가이드-적용-테스트판">마지막 관측 공통 디자인 가이드 적용 (테스트판)</a></li><li><a href="#2026-12-11--이야기-타임라인-공통-카드-연결-테스트판">이야기 타임라인 공통 카드 연결 (테스트판)</a></li><li><a href="#2026-12-11--가구-보상-개선-공개판-반영">가구 보상 개선 공개판 반영</a></li><li><a href="#2026-12-11--가구-보상-및-중첩-안내-개선-테스트판">가구 보상 및 중첩 안내 개선 (테스트판)</a></li><li><a href="#2026-12-11--공개판-가구-보상-지급-감사">공개판 가구 보상 지급 감사</a></li><li><a href="#2026-12-11--가구-함께-쓴-이야기-스크롤-공개-반영">가구 함께 쓴 이야기 스크롤 공개 반영</a></li><li><a href="#2026-12-11--가구-함께-쓴-이야기-스크롤-보완-테스트판">가구 함께 쓴 이야기 스크롤 보완 (테스트판)</a></li><li><a href="#2026-12-11--언어-혼용-개선-및-다중-탭-회귀-공개-완료">언어 혼용 개선 및 다중 탭 회귀 공개 완료</a></li><li><a href="#2026-12-11--공개-후-언어-혼용-개선-및-다중-탭-회귀-테스트판">공개 후 언어 혼용 개선 및 다중 탭 회귀 (테스트판)</a></li><li><a href="#2026-12-11--배웅-선택재초대공통-카드저장-보호-공개-반영">배웅 선택·재초대/공통 카드/저장 보호 공개 반영</a></li><li><a href="#2026-12-11--공개-전-저장-보호-및-안내-문구-보완">공개 전 저장 보호 및 안내 문구 보완</a></li><li><a href="#2026-12-11--공개-전-최종-점검-공개-보류-권고">공개 전 최종 점검 (공개 보류 권고)</a></li><li><a href="#2026-12-11--공통-컴포넌트-qa-4단계-테스트판">공통 컴포넌트 QA 4단계 (테스트판)</a></li><li><a href="#2026-12-11--카드-내부-콘텐츠-구조-3단계-테스트판">카드 내부 콘텐츠 구조 3단계 (테스트판)</a></li><li><a href="#2026-12-11--공통-카드-역할-전환-2단계-테스트판">공통 카드 역할 전환 2단계 (테스트판)</a></li><li><a href="#2026-12-11--공통-카드-역할-구조-정리-테스트판">공통 카드 역할 구조 정리 (테스트판)</a></li><li><a href="#2026-12-11--배웅재초대-후속-qa-검토">배웅/재초대 후속 QA (검토)</a></li><li><a href="#2026-12-11--카드-경계공통-컴포넌트-qa-검토-미수정">카드 경계·공통 컴포넌트 QA (검토, 미수정)</a></li><li><a href="#2026-12-11--배웅한-별-다시-초대-확정--테스트-적용">배웅한 별 다시 초대 (확정 · 테스트 적용)</a></li><li><a href="#2026-12-11--성장-완료와-배웅-선택-분리-최종-기획-확정">성장 완료와 배웅 선택 분리 (최종 기획 확정)</a></li><li><a href="#2026-12-11--배웅-뒤-이어받은-별의-구분-테스트판">배웅 뒤 이어받은 별의 구분 (테스트판)</a></li><li><a href="#2026-12-11--최종-qa-수정분-공개-배포">최종 QA 수정분 공개 배포</a></li><li><a href="#2026-12-11--최종-통합-qa-테스트판">최종 통합 QA (테스트판)</a></li><li><a href="#2026-12-11--32종-감정-모션-수명주기-qa-테스트판">32종 감정 모션 수명주기 QA (테스트판)</a></li><li><a href="#2026-12-11--선물-50종-및-공유-재료-경제-집중-qa-테스트판">선물 50종 및 공유 재료 경제 집중 QA (테스트판)</a></li><li><a href="#2026-12-11--가구-꾸미기-23종-전수-qa-테스트판">가구 꾸미기 23종 전수 QA (테스트판)</a></li><li><a href="#2026-12-11-공개판-공통-스타일-2차-회귀-qa">공개판 공통 스타일 2차 회귀 QA</a></li><li><a href="#2026-12-11-공개판-공통-스타일-복구-완료">공개판 공통 스타일 복구 완료</a></li><li><a href="#2026-12-11-공개-안정화-qa--스타일-누락">공개 안정화 QA · 스타일 누락</a></li><li><a href="#2026-12-11-공개-게임-출시">공개 게임 출시</a></li><li><a href="#2026-12-11-모바일-입력-충돌-보완">모바일 입력 충돌 보완</a></li><li><a href="#2026-12-11-종합-플레이-회귀-qa-테스트판">종합 플레이 회귀 QA (테스트판)</a></li><li><a href="#2026-12-11--성장-이야기와-감정-연결-테스트">성장 이야기와 감정 연결 (테스트)</a></li><li><a href="#2026-12-11--p1-선물-경제캐릭터모바일-코드-qa">P1 선물 경제·캐릭터·모바일 코드 QA</a></li><li><a href="#2026-12-11--p0-생활-감정-및-저장-qa">P0 생활 감정 및 저장 QA</a></li><li><a href="#2026-12-11--생활-감정--선물--장식-테스트-적용">생활 감정 → 선물 → 장식 테스트 적용</a></li><li class="nav-date">2026-12-10</li><li><a href="#2026-12-10--오늘-스레드-정책-통합-정리">오늘 스레드 정책 통합 정리</a></li><li><a href="#2026-12-10--32종-감정컨디션-표정-확대-테스트판">32종 감정·컨디션 표정 확대 (테스트판)</a></li><li><a href="#2026-12-10--반달-눈-라운딩과-성격별-5감정-테스트판">반달 눈 라운딩과 성격별 5감정 (테스트판)</a></li><li><a href="#2026-12-10--선물-표정-연속-모션-개선-테스트판">선물 표정 연속 모션 개선 (테스트판)</a></li><li><a href="#2026-12-10--성격별-선물-표정-개선-테스트판">성격별 선물 표정 개선 (테스트판)</a></li><li><a href="#2026-12-10--눈-표정-벤치마킹-및-감정별-시안-검토-중">눈 표정 벤치마킹 및 감정별 시안 (검토 중)</a></li><li><a href="#2026-12-10--별-눈-표정-곡선-개선-테스트판">별 눈 표정 곡선 개선 (테스트판)</a></li><li><a href="#2026-12-10--선물-반응-모션-프로토타입-테스트판-검토-중">선물 반응 모션 프로토타입 (테스트판 검토 중)</a></li><li><a href="#2026-12-10--탐험-기록-스크롤-공개-배포">탐험 기록 스크롤 공개 배포</a></li><li><a href="#2026-12-10--탐험-기록-스크롤-안정화-테스트판">탐험 기록 스크롤 안정화 (테스트판)</a></li><li><a href="#2026-12-10--선물장식-모바일-ui-검토-검토-중">선물·장식 모바일 UI 검토 (검토 중)</a></li><li><a href="#2026-12-10--재료-경제-및-별-선물-콘텐츠-전수-검토-검토-중">재료 경제 및 별 선물 콘텐츠 전수 검토 (검토 중)</a></li><li><a href="#2026-12-10--설치물-장식-디자인-시트-및-가이드-검토용">설치물 장식 디자인 시트 및 가이드 (검토용)</a></li><li><a href="#2026-12-10--잉여-탐험-재료-활용-데이터-전수-점검-검토-중">잉여 탐험 재료 활용 데이터 전수 점검 (검토 중)</a></li><li><a href="#2026-12-10--탐험-일지-보관-및-더-보기-테스트판">탐험 일지 보관 및 더 보기 (테스트판)</a></li><li><a href="#2026-12-10--직접-탐사-기록-비노출-테스트판">직접 탐사 기록 비노출 (테스트판)</a></li><li><a href="#2026-12-10--직접-탐사-정책-및-루미-기록-공개-동기화">직접 탐사 정책 및 루미 기록 공개 동기화</a></li><li><a href="#2026-12-10--루미의-읽음-갱신과-통합-탐험-일지-테스트판">루미의 읽음 갱신과 통합 탐험 일지 (테스트판)</a></li><li><a href="#2026-12-10--수집과-탐험-기록-공개">수집과 탐험 기록 공개</a></li><li><a href="#2026-12-10--루미-관측-날짜-및-발견-기록-버튼">루미 관측 날짜 및 발견 기록 버튼</a></li><li><a href="#2026-12-10--루미-3탭-ux-재정비">루미 3탭 UX 재정비</a></li><li><a href="#2026-12-10--루미-2탭과-별빛-산책-기획-초안">루미 2탭과 별빛 산책 기획 초안</a></li><li><a href="#2026-12-10--직접-탐사-신규-진입-보류-테스트판">직접 탐사 신규 진입 보류 (테스트판)</a></li><li><a href="#2026-12-10--비활성-버튼-및-상점-원화-공개-반영">비활성 버튼 및 상점 원화 공개 반영</a></li><li><a href="#2026-12-10--비활성-버튼-가독성-및-상점-설치물-원화-테스트판">비활성 버튼 가독성 및 상점 설치물 원화 (테스트판)</a></li><li><a href="#2026-12-10--별-위-수령용-골드-24px-공개-반영">별 위 수령용 골드 24px 공개 반영</a></li><li><a href="#2026-12-10--별-위-수령용-골드-크기-조정-테스트판">별 위 수령용 골드 크기 조정 (테스트판)</a></li><li><a href="#2026-12-10--면-버튼상점-이야기-하단획득-퀘스트-공개-반영">면 버튼·상점 이야기 하단·획득 퀘스트 공개 반영</a></li><li><a href="#2026-12-10--설치물-획득-퀘스트-개별-팝업-테스트판">설치물 획득 퀘스트 개별 팝업 (테스트판)</a></li><li><a href="#2026-12-10--상점-이야기-카드-하단-a안-테스트판">상점 이야기 카드 하단 A안 (테스트판)</a></li><li><a href="#2026-12-10--중요도별-면-버튼-테스트판">중요도별 면 버튼 (테스트판)</a></li><li class="nav-date">2026-12-09</li><li><a href="#2026-12-09--모아-태양-불꽃과-게임-사용법-공개-배포">모아 태양 불꽃과 게임 사용법 공개 배포</a></li><li><a href="#2026-12-09--게임-사용법-디자인-가이드-정렬-vercel-테스트판">게임 사용법 디자인 가이드 정렬 (Vercel 테스트판)</a></li><li><a href="#2026-12-09--게임-사용법-ux-전반-개선-vercel-테스트판">게임 사용법 UX 전반 개선 (Vercel 테스트판)</a></li><li><a href="#2026-12-09--모아-태양-불꽃형-및-처음-안내-ux-테스트판">모아 태양 불꽃형 및 처음 안내 UX (테스트판)</a></li><li><a href="#2026-12-09--별-위-수령용-골드-공개-배포">별 위 수령용 골드 공개 배포</a></li><li><a href="#2026-12-09--수령용-골드-회전-복원-테스트판">수령용 골드 회전 복원 (테스트판)</a></li><li><a href="#2026-12-09--별-위-수령용-골드-디자인-테스트판">별 위 수령용 골드 디자인 (테스트판)</a></li><li><a href="#2026-12-09--요정-공통-원화-공개-브랜치-반영">요정 공통 원화 공개 브랜치 반영</a></li><li><a href="#2026-12-09--요정-소품-제거-테스트판">요정 소품 제거 (테스트판)</a></li><li><a href="#2026-12-09--루미모아나리-원화-통일-테스트판">루미·모아·나리 원화 통일 (테스트판)</a></li><li><a href="#2026-12-09--누락-ui-공개-동기화">누락 UI 공개 동기화</a></li><li><a href="#2026-12-09--마지막-관측-및-카드-테두리-공개-반영">마지막 관측 및 카드 테두리 공개 반영</a></li><li><a href="#2026-12-09--pc-반응형-레이아웃과-성장-지도">PC 반응형 레이아웃과 성장 지도</a></li><li><a href="#2026-12-09--보관함-중복-카드-외곽선-수정-테스트판">보관함 중복 카드 외곽선 수정 (테스트판)</a></li><li><a href="#2026-12-09--모바일-수첩-탭-및-여백-테스트판">모바일 수첩 탭 및 여백 (테스트판)</a></li><li><a href="#2026-12-09--부재중-알림-zz-크기-조정-테스트판">부재중 알림 zZ 크기 조정 (테스트판)</a></li><li><a href="#2026-12-09--부재중-알림-zz-테스트판">부재중 알림 zZ (테스트판)</a></li><li><a href="#2026-12-09--ui-통합-공개-배포">UI 통합 공개 배포</a></li><li><a href="#2026-12-09--공통-카드-외곽선-5-테스트판">공통 카드 외곽선 5% (테스트판)</a></li><li><a href="#2026-12-09--공통-카드-외곽선-명도-조정-테스트판">공통 카드 외곽선 명도 조정 (테스트판)</a></li><li><a href="#2026-12-09--공통-카드-경계-안정화-테스트판">공통 카드 경계 안정화 (테스트판)</a></li><li><a href="#2026-12-09--미발견-별-스크롤-명도-안정화-테스트판">미발견 별 스크롤 명도 안정화 (테스트판)</a></li><li><a href="#2026-12-09--나리-3탭과-생활-수첩-알림-행-테스트판">나리 3탭과 생활 수첩 알림 행 (테스트판)</a></li><li><a href="#2026-12-09--나리-작은-쉼터-기억설치물-목록-ui-테스트판">나리 작은 쉼터 기억·설치물 목록 UI (테스트판)</a></li><li><a href="#2026-12-09--공개판-qa-후-아코디언과-필수-행동-개선-테스트판">공개판 QA 후 아코디언과 필수 행동 개선 (테스트판)</a></li><li><a href="#2026-12-09--공개판-v11381-uiux-실사용-점검-검토-중">공개판 v1.13.81 UI/UX 실사용 점검 (검토 중)</a></li><li><a href="#2026-12-09--오늘-논의한-달력-ux-및-전역-공통-ui-공개-배포">오늘 논의한 달력 UX 및 전역 공통 UI 공개 배포</a></li><li><a href="#2026-12-09--전체-ui-공통-기록-컴포넌트-검수-테스트판">전체 UI 공통 기록 컴포넌트 검수 (테스트판)</a></li><li><a href="#2026-12-09--달력-카드-간격-추가-보완-테스트판">달력 카드 간격 추가 보완 (테스트판)</a></li><li><a href="#2026-12-09--23단계-카드-구조와-간격-개선-테스트판">2–3단계 카드 구조와 간격 개선 (테스트판)</a></li><li><a href="#2026-12-09--1단계-버튼-시스템-개선-테스트판">1단계 버튼 시스템 개선 (테스트판)</a></li><li><a href="#2026-12-09--별자리-달력-공통-루미-관측-노트-적용-테스트판">별자리 달력 공통 루미 관측 노트 적용 (테스트판)</a></li><li><a href="#2026-12-09--달력-상세-링크-모바일-깨짐-수정-테스트판">달력 상세 링크 모바일 깨짐 수정 (테스트판)</a></li><li><a href="#2026-12-09--달력과-수집-기록-분리-및-별자리-상세-테스트판">달력과 수집 기록 분리 및 별자리 상세 테스트판</a></li><li><a href="#2026-12-09--별자리-달력-ux-테스트판">별자리 달력 UX 테스트판</a></li><li class="nav-date">2026-12-08</li><li><a href="#2026-12-08--관측-기반-별자리-이야기-공개-배포">관측 기반 별자리 이야기 공개 배포</a></li><li><a href="#2026-12-08--관측-기반-별자리-이야기-통합-테스트">관측 기반 별자리 이야기 통합 테스트</a></li><li><a href="#2026-12-08--날짜별-하늘-비교-카드-통합-및-이야기-정책-점검">날짜별 하늘 비교 카드 통합 및 이야기 정책 점검</a></li><li><a href="#2026-12-08--모바일-전체-화면-모달-공개-배포">모바일 전체 화면 모달 공개 배포</a></li><li><a href="#2026-12-08--모바일-전체-화면-모달-테스트-적용">모바일 전체 화면 모달 테스트 적용</a></li><li><a href="#2026-12-08--별빛-창가먼-하늘-탐험dev-제한-공개-반영">별빛 창가·먼 하늘 탐험·DEV 제한 공개 반영</a></li><li><a href="#2026-12-08--dev-테스트-전용-정책과-vercel-배포">DEV 테스트 전용 정책과 Vercel 배포</a></li><li><a href="#2026-12-08--vercel-기반-테스트-절차-확정">Vercel 기반 테스트 절차 확정</a></li><li><a href="#2026-12-08--별빛-창가와-먼-하늘-관측-탐험-테스트-적용">별빛 창가와 먼 하늘 관측 탐험 테스트 적용</a></li><li><a href="#2026-12-08--네-편이-모두-열린-후일담에서-네-번째-편으로-복귀">네 편이 모두 열린 후일담에서 네 번째 편으로 복귀</a></li><li><a href="#2026-12-08--마지막-열린-후일담에서-첫-편까지-역순으로-읽고-복귀">마지막 열린 후일담에서 첫 편까지 역순으로 읽고 복귀</a></li><li><a href="#2026-12-08--두-번째-후일담에서-이전다음-기록을-오간-뒤-복귀">두 번째 후일담에서 이전·다음 기록을 오간 뒤 복귀</a></li><li><a href="#2026-12-08--성장-이야기의-함께-남긴-후일담-연속-읽기">성장 이야기의 ‘함께 남긴 후일담’ 연속 읽기</a></li><li><a href="#2026-12-08--함께-쓴-이야기-후일담-세-편-연속-읽기-복귀-재검증">‘함께 쓴 이야기’ 후일담 세 편 연속 읽기 복귀 재검증</a></li><li><a href="#2026-12-08--공개판에서-세-편을-이어-읽은-뒤-복귀">공개판에서 세 편을 이어 읽은 뒤 복귀</a></li><li><a href="#2026-12-08--공개판-이야기-뒤로가기-수정-후-재검증">공개판 이야기 뒤로가기 수정 후 재검증</a></li><li><a href="#2026-12-08--공개-게임-모바일-이야기-읽기-후-복귀">공개 게임 모바일 이야기 읽기 후 복귀</a></li><li><a href="#2026-12-08--공개-게임-모바일-이야기-목록-검증">공개 게임 모바일 이야기 목록 검증</a></li><li><a href="#2026-12-08--이야기-목록-모바일-검증">이야기 목록 모바일 검증</a></li><li><a href="#2026-12-08--공개-게임-모바일-보유-설치물-23종-검증">공개 게임 모바일 보유 설치물 23종 검증</a></li><li><a href="#2026-12-08--보유-설치물-카드-개편">보유 설치물 카드 개편</a></li><li><a href="#2026-12-08--별모빌-보유-카드의-글자와-조작-기준">별모빌 보유 카드의 글자와 조작 기준</a></li><li class="nav-date">2026-12-07</li><li><a href="#2026-12-07--최고-성장-안내와-세-별의-관측-한-줄">최고 성장 안내와 세 별의 관측 한 줄</a></li><li><a href="#2026-12-07--최고-성장-별의-홈-크기-공개-반영">최고 성장 별의 홈 크기 공개 반영</a></li><li><a href="#2026-12-07--최고-성장-별의-홈-표시">최고 성장 별의 홈 표시</a></li><li><a href="#2026-12-07--홈-별-크기-75-추가">홈 별 크기 75% 추가</a></li><li><a href="#2026-12-07--귀가의-별모빌-공개판-검증">귀가의 별모빌 공개판 검증</a></li><li><a href="#2026-12-07--공개-게임에서-마지막-기억을-읽고-돌아오기">공개 게임에서 마지막 기억을 읽고 돌아오기</a></li><li><a href="#2026-12-07--나리-미션-정책-정리">나리 미션 정책 정리</a></li><li><a href="#2026-12-07--은하계-자리-기준과-남은-별의-테스트판-적용">은하계 자리 기준과 남은 별의 테스트판 적용</a></li><li><a href="#2026-12-07--첫-배웅-뒤에-남은-일반-별의-개별-성장과-배웅">첫 배웅 뒤에 남은 일반 별의 개별 성장과 배웅</a></li><li class="nav-date">2026-12-06</li><li><a href="#2026-12-06--작은-상점-은하계-확장-카드">작은 상점 은하계 확장 카드</a></li><li><a href="#2026-12-06--테스트판-414에서-첫-두-번의-은하계-확장에-골드-사용">테스트판 414에서 첫 두 번의 은하계 확장에 골드 사용</a></li><li><a href="#2026-12-06--dev-모드-전용-팝업">DEV 모드 전용 팝업</a></li><li><a href="#2026-12-06--공개-게임-설정의-dev-모드">공개 게임 설정의 DEV 모드</a></li><li><a href="#2026-12-06--별-50종의-마지막-관측과-최종-별-공개">별 50종의 마지막 관측과 최종 별 공개</a></li><li><a href="#2026-12-06--마지막-관측-정책과-테스트판-400의-양면-엽서">마지막 관측 정책과 테스트판 400의 양면 엽서</a></li><li class="nav-date">2026-12-05</li><li><a href="#2026-12-05--테스트판-399까지의-나리루미-카드-디자인-공개">테스트판 399까지의 나리·루미 카드 디자인 공개</a></li><li><a href="#2026-12-05--설치물-카드-하단-보조-버튼-공개">설치물 카드 하단 보조 버튼 공개</a></li><li><a href="#2026-12-05--별-상세-카드-배경-수정">별 상세 카드 배경 수정</a></li><li><a href="#2026-12-05--별-상세-공개-반영">별 상세 공개 반영</a></li><li><a href="#2026-12-05--테스트판-별-소개-위치-조정">테스트판 별 소개 위치 조정</a></li><li><a href="#2026-12-05--테스트판-별-상세-가독성-재점검">테스트판 별 상세 가독성 재점검</a></li><li><a href="#2026-12-05--테스트판-별-상세-읽기-순서">테스트판 별 상세 읽기 순서</a></li><li><a href="#2026-12-05--테스트판-388-별-상세-간격-검증">테스트판 388 별 상세 간격 검증</a></li><li><a href="#2026-12-05--테스트판-384-별-상세와-성장조합">테스트판 384 별 상세와 성장·조합</a></li><li class="nav-date">2026-12-04</li><li><a href="#2026-12-04--은하계-탭과-영어-문구-공개-배포">은하계 탭과 영어 문구 공개 배포</a></li><li><a href="#2026-12-04--영어판-수첩과-게임-안내-문구">영어판 수첩과 게임 안내 문구</a></li><li><a href="#2026-12-04--itchio-영어-첫-실행과-실행-횟수">itch.io 영어 첫 실행과 실행 횟수</a></li><li><a href="#2026-12-04--pc-공통-팝업-너비-공개">PC 공통 팝업 너비 공개</a></li><li><a href="#2026-12-04--테스트판-378-pc-팝업-너비">테스트판 378 PC 팝업 너비</a></li><li><a href="#2026-12-04--설정-하위-팝업과-뒤로가기-공개">설정 하위 팝업과 뒤로가기 공개</a></li><li><a href="#2026-12-04--테스트판-377-설치물-효과표-팝업">테스트판 377 설치물 효과표 팝업</a></li><li><a href="#2026-12-04--테스트판-376-설정-하위-팝업과-뒤로가기">테스트판 376 설정 하위 팝업과 뒤로가기</a></li><li><a href="#2026-12-04--처음-안내와-설정-공통-행-공개">처음 안내와 설정 공통 행 공개</a></li><li><a href="#2026-12-04--처음-안내의-원형-점과-설정-목록-행">처음 안내의 원형 점과 설정 목록 행</a></li><li><a href="#2026-12-04--처음-안내-다시-보기-팝업-정리">처음 안내 다시 보기 팝업 정리</a></li><li><a href="#2026-12-04--별가구-팝업의-은청색-쉬머-공개">별·가구 팝업의 은청색 쉬머 공개</a></li><li><a href="#2026-12-04--테스트판-373-단서와-장식-재료의-쉬머-밝기">테스트판 373 단서와 장식 재료의 쉬머 밝기</a></li><li><a href="#2026-12-04--테스트판-372-별가구-쉬머-가시성">테스트판 372 별·가구 쉬머 가시성</a></li><li><a href="#2026-12-04--테스트판-371-별가구-안내-강조">테스트판 371 별·가구 안내 강조</a></li><li><a href="#2026-12-04--공개판-탐험-재료와-이야기">공개판 탐험 재료와 이야기</a></li><li><a href="#2026-12-04--테스트판-우주-재료">테스트판 우주 재료</a></li><li><a href="#2026-12-04--별-조합과-가구-장식-공개">별 조합과 가구 장식 공개</a></li><li><a href="#2026-12-04--테스트판-361-별-조합-팝업">테스트판 361 별 조합 팝업</a></li><li><a href="#2026-12-04--테스트판-360-장식-재료-안내">테스트판 360 장식 재료 안내</a></li><li><a href="#2026-12-04--테스트판-358-장식-버튼-문구">테스트판 358 장식 버튼 문구</a></li><li><a href="#2026-12-04--테스트판-357-가구-장식-제작관리-경로">테스트판 357 가구 장식 제작·관리 경로</a></li><li><a href="#2026-12-04--가구-장식-버튼-배치-테스트판-356">가구 장식 버튼 배치 (테스트판 356)</a></li><li><a href="#2026-12-04--팝업-등장-모션-공개판-반영">팝업 등장 모션 공개판 반영</a></li><li><a href="#2026-12-04--테스트판-355-팝업-확대-조정">테스트판 355 팝업 확대 조정</a></li><li><a href="#2026-12-04--팝업-등장-모션-테스트판-354">팝업 등장 모션 테스트판 354</a></li><li><a href="#2026-12-04--은하계-성장루미-달력-카드-공개">은하계 성장·루미 달력 카드 공개</a></li><li><a href="#2026-12-04--나리-성장-카드와-별자리-달력-회차-카드">나리 성장 카드와 별자리 달력 회차 카드</a></li><li><a href="#2026-12-04--은하계-성장과-이야기-탐색-테스트판-점검">은하계 성장과 이야기 탐색 테스트판 점검</a></li><li class="nav-date">2026-12-03</li><li><a href="#2026-12-03--이야기-탐색과-보관함-탐험-가구-버튼">이야기 탐색과 보관함 탐험 가구 버튼</a></li><li><a href="#2026-12-03--나리의-오늘-탭-스크롤-개선-공개">나리의 오늘 탭 스크롤 개선 공개</a></li><li><a href="#2026-12-03--생활-수첩가구-강화별의-부탁-공개-배포">생활 수첩·가구 강화·별의 부탁 공개 배포</a></li><li><a href="#2026-12-03--가구-강화-화면-유지와-별의-부탁-전체-표시">가구 강화 화면 유지와 별의 부탁 전체 표시</a></li><li><a href="#2026-12-03--생활-수첩-부재-중-반짝이-일괄-수령">생활 수첩 부재 중 반짝이 일괄 수령</a></li><li><a href="#2026-12-03--두-버전의-장식-해금-기준-통일">두 버전의 장식 해금 기준 통일</a></li><li><a href="#2026-12-03--장식-미리보기와-제작-조건-대조">장식 미리보기와 제작 조건 대조</a></li><li><a href="#2026-12-03--가구-장식-단서와-버튼-배치-공개">가구 장식 단서와 버튼 배치 공개</a></li><li><a href="#2026-12-03--섹션-모션-공개">섹션 모션 공개</a></li><li><a href="#2026-12-03--화면과-필터에-순차-등장-확대">화면과 필터에 순차 등장 확대</a></li><li><a href="#2026-12-03--팝업-섹션의-순차-등장-기준-정리">팝업 섹션의 순차 등장 기준 정리</a></li><li><a href="#2026-12-03--공개-게임의-코드에셋-재사용-조건-반영">공개 게임의 코드·에셋 재사용 조건 반영</a></li><li><a href="#2026-12-03--가구-장식-도안-그림-보관">가구 장식 도안 그림 보관</a></li><li><a href="#2026-12-03--솔라유로파-이야기-공개판-반영">솔라·유로파 이야기 공개판 반영</a></li><li><a href="#2026-12-03--유로파-첫-성장-이야기-테스트판">유로파 첫 성장 이야기 (테스트판)</a></li><li><a href="#2026-12-03--솔라-lv2-편지와-분자운-테스트판">솔라 Lv.2 편지와 분자운 (테스트판)</a></li><li class="nav-date">2026-12-02</li><li><a href="#2026-12-02--탭-아래-스크롤-여백-공개-반영">탭 아래 스크롤 여백 공개 반영</a></li><li><a href="#2026-12-02--별자리-이야기와-나리-화면의-공통-노트-스타일">별자리 이야기와 나리 화면의 공통 노트 스타일</a></li><li><a href="#2026-12-02--조작별-호버-공개-반영-점검">조작별 호버 공개 반영 점검</a></li><li><a href="#2026-12-02--나리와-루미의-노트-카드-공개">나리와 루미의 노트 카드 공개</a></li><li><a href="#2026-12-02--디자인-가이드에-엽서-두-종류-예시-추가">디자인 가이드에 엽서 두 종류 예시 추가</a></li><li><a href="#2026-12-02--나리와-루미의-독립-노트-카드-테스트판">나리와 루미의 독립 노트 카드 (테스트판)</a></li><li><a href="#2026-12-02--루미와-나리-노트를-정적인-읽기-면으로-변경-테스트판">루미와 나리 노트를 정적인 읽기 면으로 변경 (테스트판)</a></li><li><a href="#2026-12-02--루미-관측-노트의-마우스-호버-반짝임-제거-테스트판">루미 관측 노트의 마우스 호버 반짝임 제거 (테스트판)</a></li><li><a href="#2026-12-02--오늘-밤-별자리-위젯-공개와-위젯-디자인정책-정리">오늘 밤 별자리 위젯 공개와 위젯 디자인·정책 정리</a></li><li><a href="#2026-12-02--가구-장식-23종-공개-배포">가구 장식 23종 공개 배포</a></li><li><a href="#2026-12-02--오늘-밤-별자리-ios-위젯-로컬-구현">오늘 밤 별자리 iOS 위젯 로컬 구현</a></li><li><a href="#2026-12-02--앱-위젯-아이디어-문서">앱 위젯 아이디어 문서</a></li><li><a href="#2026-12-02--가구-강화-후-꾸미기-기획">가구 강화 후 꾸미기 기획</a></li><li><a href="#2026-12-02--루미의-관측-노트-카드-모서리-테스트판">루미의 관측 노트 카드 모서리 (테스트판)</a></li><li><a href="#2026-12-02--루미의-관측-노트-호버-여백-테스트판">루미의 관측 노트 호버 여백 (테스트판)</a></li><li><a href="#2026-12-02--목록-버튼의-호버클릭-여백-테스트판">목록 버튼의 호버·클릭 여백 (테스트판)</a></li><li><a href="#2026-12-02--컴포넌트-예시를-위키-안으로">컴포넌트 예시를 위키 안으로</a></li><li><a href="#2026-12-02--설정-바로가기-버튼-호버-모서리-보정-테스트판">설정 바로가기 버튼 호버 모서리 보정 (테스트판)</a></li><li><a href="#2026-12-02--웹-위키-화면-정돈">웹 위키 화면 정돈</a></li><li><a href="#2026-12-02--호버-배경과-모서리-테스트판-반영">호버 배경과 모서리 테스트판 반영</a></li><li><a href="#2026-12-02--행동별-모션-토큰-공개-게임-배포">행동별 모션 토큰 공개 게임 배포</a></li><li><a href="#2026-12-02--웹-위키-화면을-디자인-가이드-위계에-맞춤">웹 위키 화면을 디자인 가이드 위계에 맞춤</a></li><li><a href="#2026-12-02--문서-정보-블록과-자동-목차">문서 정보 블록과 자동 목차</a></li><li><a href="#2026-12-02--디자인-가이드를-주제별-문서로-분리">디자인 가이드를 주제별 문서로 분리</a></li><li><a href="#2026-12-02--테스트판-행동별-모션-누락-점검">테스트판 행동별 모션 누락 점검</a></li><li><a href="#2026-12-02--테스트판-인터랙션별-모션-적용">테스트판 인터랙션별 모션 적용</a></li><li><a href="#2026-12-02--테스트판-모션-토큰-연결-확대">테스트판 모션 토큰 연결 확대</a></li><li><a href="#2026-12-02--역할별-모서리-공개-반영">역할별 모서리 공개 반영</a></li><li><a href="#2026-12-02--게임-모서리-토큰-통일-테스트판">게임 모서리 토큰 통일 (테스트판)</a></li><li><a href="#2026-12-02--공개-게임-목록-명도와-카드-중첩-정리">공개 게임 목록 명도와 카드 중첩 정리</a></li><li><a href="#2026-12-02--테스트판-카드-중첩-제거">테스트판 카드 중첩 제거</a></li><li><a href="#2026-12-02--테스트판-상점보관함의-카드-묶음-보완">테스트판 상점·보관함의 카드 묶음 보완</a></li><li><a href="#2026-12-02--비공개-테스트판에-목록-묶음-적용">비공개 테스트판에 목록 묶음 적용</a></li><li><a href="#2026-12-02--목록-묶음과-명도-적용-범위-검토">목록 묶음과 명도 적용 범위 검토</a></li><li class="nav-date">2026-12-01</li><li><a href="#2026-12-01--노트와-보유-별-선택-필드-공개-반영">노트와 보유 별 선택 필드 공개 반영</a></li><li><a href="#2026-12-01--카드별-명도-가이드와-테스트판-노트-개선">카드별 명도 가이드와 테스트판 노트 개선</a></li><li><a href="#2026-12-01--성장-이야기-하단-구분선-제거-공개">성장 이야기 하단 구분선 제거 공개</a></li><li><a href="#2026-12-01--성장-이야기-하단-구분선-제거-비공개-테스트판">성장 이야기 하단 구분선 제거 (비공개 테스트판)</a></li><li><a href="#2026-12-01--공통-모션-토큰-실게임-배포">공통 모션 토큰 실게임 배포</a></li><li><a href="#2026-12-01--디자인-가이드에-모션-토큰-추가">디자인 가이드에 모션 토큰 추가</a></li><li><a href="#2026-12-01--엽서와-아이콘-터치-반응-공개">엽서와 아이콘 터치 반응 공개</a></li><li><a href="#2026-12-01--도감-엽서와-별-고유색-카드-공개">도감 엽서와 별 고유색 카드 공개</a></li><li><a href="#2026-12-01--엽서-선택기와-필터-배치-비공개-테스트판">엽서 선택기와 필터 배치 (비공개 테스트판)</a></li><li><a href="#2026-12-01--엽서-장소-선택과-미수집-스위치">엽서 장소 선택과 미수집 스위치</a></li><li><a href="#2026-12-01--도감-엽서-탐색-단순화-비공개-테스트판">도감 엽서 탐색 단순화 (비공개 테스트판)</a></li><li><a href="#2026-12-01--별자리-엽서를-도감으로-이동-비공개-테스트판">별자리 엽서를 도감으로 이동 (비공개 테스트판)</a></li><li><a href="#2026-12-01--보관함-엽서-앨범-비공개-테스트판">보관함 엽서 앨범 (비공개 테스트판)</a></li><li><a href="#2026-12-01--진행-목록과-루미-발견-카드-공개-11381-b32703e2">진행 목록과 루미 발견 카드 공개 (1.13.81-b32703e2)</a></li><li><a href="#2026-12-01--진행-목록의-완료-카드-분리-테스트판-276">진행 목록의 완료 카드 분리 (테스트판 276)</a></li><li><a href="#2026-12-01--완료-카드-분리-공통-정책">완료 카드 분리 공통 정책</a></li><li><a href="#2026-12-01--발견-완료-장소-정렬-테스트판">발견 완료 장소 정렬 (테스트판)</a></li><li><a href="#2026-12-01--루미-발견-카드-시각-위계-테스트판">루미 발견 카드 시각 위계 (테스트판)</a></li><li><a href="#2026-12-01--ios-앱에-11381-5bcf25d8-반영">iOS 앱에 1.13.81-5bcf25d8 반영</a></li><li><a href="#2026-12-01--링크-공유-미리보기-공개">링크 공유 미리보기 공개</a></li><li><a href="#2026-12-01--복사-방지-기록과-최신-공개-빌드-확인">복사 방지 기록과 최신 공개 빌드 확인</a></li><li><a href="#2026-12-01--루미-수첩과-나리-임무-공개-반영">루미 수첩과 나리 임무 공개 반영</a></li><li><a href="#2026-12-01--나리의-오늘과-홈-보상-배지-테스트판">나리의 오늘과 홈 보상 배지 (테스트판)</a></li><li><a href="#2026-12-01--직접-탐사-레이아웃-테스트판-수정">직접 탐사 레이아웃 테스트판 수정</a></li><li><a href="#2026-12-01--루미의-수첩-3탭-테스트-배포">루미의 수첩 3탭 테스트 배포</a></li><li class="nav-date">2026-11-30</li><li><a href="#2026-11-30--전체-기록과-별-생성-아이콘-공개-반영">전체 기록과 별 생성 아이콘 공개 반영</a></li><li><a href="#2026-11-30--전체-기록과-별-생성-아이콘-테스트-사이트">전체 기록과 별 생성 아이콘 (테스트 사이트)</a></li><li><a href="#2026-11-30--별자리-달력과-미발견-별-상세-여백">별자리 달력과 미발견 별 상세 여백</a></li><li><a href="#2026-11-30--모험-엽서-150장과-엽서단서-공통-화면-공개">모험 엽서 150장과 엽서·단서 공통 화면 공개</a></li><li><a href="#2026-11-30--별-성장-디자인과-라이선스-메뉴를-공개-게임에-반영">별 성장 디자인과 라이선스 메뉴를 공개 게임에 반영</a></li><li><a href="#2026-11-30--게임-디자인과-라이선스-테스트판을-github에-반영">게임 디자인과 라이선스 테스트판을 GitHub에 반영</a></li><li><a href="#2026-11-30--설정에-라이선스와-출처-추가-로컬-테스트판">설정에 라이선스와 출처 추가 (로컬 테스트판)</a></li><li><a href="#2026-11-30--게임-조작-아이콘-확장-로컬-테스트판">게임 조작 아이콘 확장 (로컬 테스트판)</a></li><li><a href="#2026-11-30--화면-여백과-별-다섯-단계-윤곽-로컬-테스트판">화면 여백과 별 다섯 단계 윤곽 (로컬 테스트판)</a></li><li><a href="#2026-11-30--ios-앱에-현재-공개-버전-반영">iOS 앱에 현재 공개 버전 반영</a></li><li><a href="#2026-11-30--화면-코멘트-반영과-지정-탐험-공개">화면 코멘트 반영과 지정 탐험 공개</a></li><li><a href="#2026-11-30--별자리-달력-개선-공개">별자리 달력 개선 공개</a></li><li class="nav-date">2026-11-29</li><li><a href="#2026-11-29--공개-빌드-표기-갱신">공개 빌드 표기 갱신</a></li><li><a href="#2026-11-29--웹iosandroid-구조와-상점-문구-공개">웹·iOS·Android 구조와 상점 문구 공개</a></li><li><a href="#2026-11-29--게임-저장소를-웹iosandroid-구조로-정리-로컬">게임 저장소를 웹·iOS·Android 구조로 정리 (로컬)</a></li><li><a href="#2026-11-29--테스트-상점의-모아와-가구-카드">테스트 상점의 모아와 가구 카드</a></li><li><a href="#2026-11-29--이야기-노트와-12월-월간-전환-공개-반영">이야기 노트와 12월 월간 전환 공개 반영</a></li><li><a href="#2026-11-29--루미와-나리의-이야기-노트-분리">루미와 나리의 이야기 노트 분리</a></li><li><a href="#2026-11-29--성장-지도와-작은-이동-버튼">성장 지도와 작은 이동 버튼</a></li><li><a href="#2026-11-29--게임-문구와-세-차례의-디자인-점검">게임 문구와 세 차례의 디자인 점검</a></li><li><a href="#2026-11-29--명도와-간격">명도와 간격</a></li><li><a href="#2026-11-29--화면-제목과-다음-행동의-시각-위계">화면 제목과 다음 행동의 시각 위계</a></li><li class="nav-date">2026-11-28</li><li><a href="#2026-11-28--작은-상점의-혜택과-배경">작은 상점의 혜택과 배경</a></li><li><a href="#2026-11-28--테마-추천과-기록-화면">테마 추천과 기록 화면</a></li><li><a href="#2026-11-28--나리의-별-단서와-테마-연결">나리의 별 단서와 테마 연결</a></li><li><a href="#2026-11-28--별-상세합치기재료-조합-팝업">별 상세·합치기·재료 조합 팝업</a></li><li><a href="#2026-11-28--루미-귀환-숫자와-날짜별-별자리-이야기">루미 귀환 숫자와 날짜별 별자리 이야기</a></li><li><a href="#2026-11-28--보상과-신규-색상-나리-성장-카드">보상과 신규 색상, 나리 성장 카드</a></li><li><a href="#2026-11-28--공개-게임-반영--첫-성장과-탐험-개선">공개 게임 반영 · 첫 성장과 탐험 개선</a></li><li><a href="#2026-11-28--나리-설치물-수령-즉시-배치">나리 설치물 수령 즉시 배치</a></li><li><a href="#2026-11-28--탐험-귀환-결과-팝업-정리">탐험 귀환 결과 팝업 정리</a></li><li><a href="#2026-11-28--월간-별자리-이야기와-탐험-안내">월간 별자리 이야기와 탐험 안내</a></li><li><a href="#2026-11-28--월간-별자리-이야기-팝업-아이콘">월간 별자리 이야기 팝업 아이콘</a></li><li><a href="#2026-11-28--귀환-결과-팝업-별자리-아이콘">귀환 결과 팝업 별자리 아이콘</a></li><li><a href="#2026-11-28--첫-성장과-재접속-경험-테스트-적용">첫 성장과 재접속 경험 테스트 적용</a></li><li class="nav-date">2026-11-27</li><li><a href="#2026-11-27--생활-수첩-외곽선과-홈-툴팁">생활 수첩 외곽선과 홈 툴팁</a></li><li><a href="#2026-11-27--별-선택-카드의-다음-단서">별 선택 카드의 다음 단서</a></li><li><a href="#2026-11-27--팝업-닫기-버튼의-초기-포커스">팝업 닫기 버튼의 초기 포커스</a></li><li><a href="#2026-11-27--ios-은하계-길게-누르기">iOS 은하계 길게 누르기</a></li><li><a href="#2026-11-27--탐험-수첩별-도감-공개-게임-반영">탐험 수첩·별 도감 공개 게임 반영</a></li><li><a href="#2026-11-27--탐험-카드-배경과-별-상세-단서">탐험 카드 배경과 별 상세 단서</a></li><li><a href="#2026-11-27--루미의-탐험-수첩과-상단-재화-간격">루미의 탐험 수첩과 상단 재화 간격</a></li><li><a href="#2026-11-27--나리의-별-단서-안내와-팝업">나리의 별 단서 안내와 팝업</a></li><li><a href="#2026-11-27--공개-은하계-배경의-장식-연결선-제거">공개 은하계 배경의 장식 연결선 제거</a></li><li><a href="#2026-11-27--공개-게임-방문-측정과-하단-메뉴">공개 게임 방문 측정과 하단 메뉴</a></li><li><a href="#2026-11-27--가구-이야기와-영어-설정-공개-배포">가구 이야기와 영어 설정 공개 배포</a></li><li><a href="#2026-11-27--가구-이야기-읽기">가구 이야기 읽기</a></li><li><a href="#2026-11-27--별빛-창가-기준의-선과-가구-이야기-목록">별빛 창가 기준의 선과 가구 이야기 목록</a></li><li><a href="#2026-11-27--작은-상점의-가구와-재료">작은 상점의 가구와 재료</a></li><li><a href="#2026-11-27--가구-원화와-언어-선택">가구 원화와 언어 선택</a></li><li><a href="#2026-11-27--설정과-생활-수첩-정렬">설정과 생활 수첩 정렬</a></li><li><a href="#2026-11-27--나리의-오늘의-부탁과-설정도안-표시">나리의 오늘의 부탁과 설정·도안 표시</a></li><li><a href="#2026-11-27--게임-전체-영어-지원과-언어-설정-위치">게임 전체 영어 지원과 언어 설정 위치</a></li><li><a href="#2026-11-27--설정에서-한국어와-영어-선택">설정에서 한국어와 영어 선택</a></li><li><a href="#2026-11-27--생활-수첩과-월간-별자리-이야기-공개-반영">생활 수첩과 월간 별자리 이야기 공개 반영</a></li><li><a href="#2026-11-27--고양이-개발자-제니">고양이 개발자 제니</a></li><li><a href="#2026-11-27--월간-별자리-이야기의-문장별-빛-효과">월간 별자리 이야기의 문장별 빛 효과</a></li><li><a href="#2026-11-27--첫-만남-카드의-후일담-읽기">첫 만남 카드의 후일담 읽기</a></li><li><a href="#2026-11-27--테스트-사이트-생활-수첩">테스트 사이트 생활 수첩</a></li><li class="nav-date">2026-11-26</li><li><a href="#2026-11-26--가구와-별자리-이야기-검사-수정">가구와 별자리 이야기 검사 수정</a></li><li><a href="#2026-11-26--가구-성장별자리생활-수첩-공개-반영">가구 성장·별자리·생활 수첩 공개 반영</a></li><li><a href="#2026-11-26--가구-성장별자리생활-수첩-테스트">가구 성장·별자리·생활 수첩 테스트</a></li><li><a href="#2026-11-26--별-레벨-배지-예시와-공개-게임-반영">별 레벨 배지 예시와 공개 게임 반영</a></li><li><a href="#2026-11-26--별-선택-카드-기준으로-헤더-디자인-수정">별 선택 카드 기준으로 헤더 디자인 수정</a></li><li><a href="#2026-11-26--별-선택-카드와-상세의-이름-표시-통일">별 선택 카드와 상세의 이름 표시 통일</a></li><li><a href="#2026-11-26--pc-은하계-배경-연결선-점검">PC 은하계 배경 연결선 점검</a></li><li><a href="#2026-11-26--개발-절차-확정">개발 절차 확정</a></li><li><a href="#2026-11-26--별-50종-두-번째-손길-최종-승인">별 50종 두 번째 손길 최종 승인</a></li><li><a href="#2026-11-26--일반-테스트와-dev-장면">일반 테스트와 DEV 장면</a></li><li><a href="#2026-11-26--별-50종의-두-번째-손길-테스트-적용">별 50종의 두 번째 손길 (테스트 적용)</a></li><li><a href="#2026-11-26--별-상세-한-줄-헤더와-쓰다듬기-피드백">별 상세 한 줄 헤더와 쓰다듬기 피드백</a></li><li><a href="#2026-11-26--두-번째-손길-대상-변경">두 번째 손길 대상 변경</a></li><li><a href="#2026-11-26--별-상세-상단-배치">별 상세 상단 배치</a></li><li><a href="#2026-11-26--두-번째-손길-테스트-적용">두 번째 손길 테스트 적용</a></li><li><a href="#2026-11-26--검토-중인-별-상세-쓰다듬기-요청안">검토 중인 별 상세 쓰다듬기 요청안</a></li><li><a href="#2026-11-26--보유-별의-정보와-동작-구분">보유 별의 정보와 동작 구분</a></li><li><a href="#2026-11-26--별-상세-한-줄-조작과-중앙-정렬">별 상세 한 줄 조작과 중앙 정렬</a></li><li><a href="#2026-11-26--도움-문구와-획득-보상">도움 문구와 획득 보상</a></li><li><a href="#2026-11-26--쓰다듬기-보상량과-별-상세-디자인">쓰다듬기 보상량과 별 상세 디자인</a></li><li><a href="#2026-11-26--손길을-따라가는-별-표정">손길을 따라가는 별 표정</a></li><li><a href="#2026-11-26--별-상세에서-쓰다듬기와-별명-수정">별 상세에서 쓰다듬기와 별명 수정</a></li><li><a href="#2026-11-26--웹-위키-공통-디자인">웹 위키 공통 디자인</a></li><li><a href="#2026-11-26--게임-디자인-시스템과-상태별-예시">게임 디자인 시스템과 상태별 예시</a></li><li><a href="#2026-11-26--88개-별자리-월간-이야기">88개 별자리 월간 이야기</a></li><li><a href="#2026-11-26--세-요정의-정체성-정리">세 요정의 정체성 정리</a></li><li><a href="#2026-11-26--새-엽서-첫-수령">새 엽서 첫 수령</a></li><li><a href="#2026-11-26--나리의-임무-목록">나리의 임무 목록</a></li><li><a href="#2026-11-26--나리의-임무-탭">나리의 임무 탭</a></li><li><a href="#2026-11-26--은하계-배경의-별자리">은하계 배경의 별자리</a></li><li><a href="#2026-11-26--루미의-도안-단서에서-가구-제작">루미의 도안 단서에서 가구 제작</a></li><li class="nav-date">2026-11-25</li><li><a href="#2026-11-25--테스트-페이지-별자리-달력">테스트 페이지 별자리 달력</a></li><li><a href="#2026-11-25--스켈레톤-애니메이션">스켈레톤 애니메이션</a></li><li><a href="#2026-11-25--랜덤-탐험-엽서와-가구-도안">랜덤 탐험 엽서와 가구 도안</a></li><li><a href="#2026-11-25--나리의-수집-단서">나리의 수집 단서</a></li><li><a href="#2026-11-25--랜덤-탐험과-제작-가구">랜덤 탐험과 제작 가구</a></li><li class="nav-date">2026-11-24</li><li><a href="#2026-11-24--게임-v11381과-웹-위키-갱신">게임 v1.13.81과 웹 위키 갱신</a></li><li><a href="#2026-11-24--게임-v11375와-웹-위키-갱신">게임 v1.13.75와 웹 위키 갱신</a></li><li><a href="#2026-11-24--문서-가독성-개선">문서 가독성 개선</a></li><li><a href="#2026-11-24--캐릭터-이야기-개정본과-웹-위키">캐릭터 이야기 개정본과 웹 위키</a></li><li class="nav-date">2026-11-23</li><li><a href="#2026-11-23--v11363-배포-패키지-및-변경-이력">v1.13.63 배포 패키지 및 변경 이력</a></li><li><a href="#2026-11-23--별이-머무는-곳-v11335와-이야기기록-통합">별이 머무는 곳 v1.13.35와 이야기·기록 통합</a></li><li><a href="#2026-11-23--v1132527-변경-및-배포-패키지">v1.13.25~27 변경 및 배포 패키지</a></li><li class="nav-date">2026-11-20</li><li><a href="#2026-11-20--공개-github-pages-v11324-배포">공개 GitHub Pages v1.13.24 배포</a></li><li><a href="#2026-11-20--v11324까지-배포-및-ui-점검-기록">v1.13.24까지 배포 및 UI 점검 기록</a></li><li class="nav-date">2026-11-19</li><li><a href="#2026-11-19--v11317까지-배포-이력과-ui-가이드-갱신">v1.13.17까지 배포 이력과 UI 가이드 갱신</a></li><li><a href="#2026-11-19--v11312까지-배포-이력-갱신">v1.13.12까지 배포 이력 갱신</a></li><li><a href="#2026-11-19--v194-기준-배포-이력과-구현-업데이트">v1.9.4 기준 배포 이력과 구현 업데이트</a></li><li class="nav-date">2026-11-18</li><li><a href="#2026-11-18--초기-구성">초기 구성</a></li><li class="nav-date">2026-12-13</li><li><a href="#2026-12-13--별-단서와-배웅-식별-친구-기록-카드-테스트판">별 단서와 배웅 식별, 친구 기록 카드 (테스트판)</a></li><li><a href="#2026-12-13--나리-별-단서와-배웅-번호-친구-이야기-카드-공개-배포">나리 별 단서와 배웅 번호, 친구 이야기 카드 공개 배포</a></li><li><a href="#2026-12-13--영입한-모아-상점에서-숨김">영입한 모아 상점에서 숨김</a></li><li><a href="#2026-12-13--모아-영입-후-상점-비노출-공개-배포">모아 영입 후 상점 비노출 공개 배포</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
