@@ -21,7 +21,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-19 · QA-002-1 골드 생산과 수령
 
-[QA-002 세부 점검표](qa.md#qa002)를 추가하고 [영어 안내 오류](qa.md#qa008)를 등록했다. 공개 54에 맞춰 [개요](overview.md)와 [재화 문서](currency-adventure.md#gold-qa002)의 골드 생산 재개와 모아 혜택 안내를 정정했다. [검사 근거](sources.md#qa002-gold)
+[QA-002 세부 점검표](qa.md#qa002)를 추가하고 [영어 안내 오류](qa.md#qa008)를 등록했다. 공개 54에 맞춰 [개요](overview.md)와 [재화 문서](currency-adventure.md#gold-qa002)의 골드 생산 재개와 모아 혜택 안내를 정정했다. [검사 근거](sources.md#qa002-gold) · [QA-009 해결](qa-2026-12.md#closed-qa-009-2026-12-19)
 
 <a id="monthly-structure-20261219"></a>
 
