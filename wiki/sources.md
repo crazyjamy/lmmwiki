@@ -6,6 +6,20 @@
 
 # 자료 목록과 출처
 
+<a id="economy103"></a>
+
+## 2026-12-18 · 10-3 경제 조정안 비교 근거
+
+[결과와 제약](currency-adventure.md#economy103) · [공개 47](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-103.mjs) · [시드별 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-103.csv)
+
+기준일·최종 수정일 2026-12-18. 위키에서 Node.js 24.24.0으로 `node scripts/economy-103.mjs ../dustgame > scripts/economy-103.csv`를 실행한다. [10-2](#economy102)의 초기 상태·행동 순서·시드 1~5를 유지했다. 접속 1·3·6회와 하루 관측 상한 1·2·4회의 9개 조합을 비교했다. 난수 시작점은 같아도 가능한 행동에 따라 이후 별과 탐험 결과가 달라진다.
+
+- control, first10, first20, early20, pair, bridge, combined는 기본·매번 지정 두 방식으로 실행했다. gold25, gold50, weekly100, weekly250은 기본 방식만 실행했다. 총 18개 조건 × 9개 조합 × 5개 시드 = 810개 저장. 30·90·180일마다 기록해 2,430행이다.
+- first10·first20은 하루 첫 부족 재료 구매에 최대 10·20개 할인, early20은 첫 30일만 적용한다. gold25·gold50은 Lv.100 전 첫 접속 생산 골드 수령에 25·50% 가산한다. weekly100·weekly250은 Lv.100 이후 주 10만·25만 골드 가상 소비다.
+- pair는 gold25와 first20, bridge는 gold25와 결제 잔액 부족분만 최대 20개 지원, combined는 gold25·first10·weekly100의 조합이다. extraGold·saved·paid는 누적 추가 골드·할인 반짝이·가상 지출이다. firstOffer는 첫 실제 모의 구매일이며 0은 미구매다. 할인은 구매비 차감으로 계산해 반짝이 수입에 더하지 않았다.
+- 10일마다 저장 복원과 재고를 대조했다. 현행 대조군 270행의 공통 지표가 10-2 원자료와 일치했다. 2,430행에서 두 지갑의 유입·지출·잔액을 검산했다. 주간 소비 단독 조건에서는 소비액을 다시 더한 골드가 현행과 일치했다.
+- 추가 보상과 할인·꾸미기 지출은 시뮬레이터의 임시 계산이다. 게임에는 새 지급·구매·저장 기능이 없다. 실제 이용자 행동, UI, 실기기, 신규 혜택의 중복 수령 방지는 검증 범위 밖이다.
+
 <a id="economy102"></a>
 
 ## 2026-12-18 · 10-2 장기 수급 시뮬레이션

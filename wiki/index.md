@@ -6,6 +6,8 @@
 
 # 전체 목차
 
+2026-12-18 · [10-3 골드·반짝이 조정안 비교](currency-adventure.md#economy103) · [810개 저장과 원자료](sources.md#economy103)
+
 2026-12-18 · [10-2 접속·성장 속도별 30·90·180일 수급](currency-adventure.md#economy102) · [실행 조건·675행 자료](sources.md#economy102)
 
 2026-12-18 · [10-1 공개 47 골드·반짝이·재료 15종 획득과 소비](currency-adventure.md#economy101) · [검증 근거](sources.md#economy101)
