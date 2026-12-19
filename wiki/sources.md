@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="qa-play-1219"></a>
+
+## 2026-12-19 · 공개 54 플레이 검사
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) · [빌드 정보](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-933093c6-public.54. 새 Chrome 프로필에서 모바일 터치와 PC를 에뮬레이션했다. [솔라 골드 수령](qa.md#qa002-1) · [영어 안내](qa.md#qa008). 테스트 배포판은 로그인 화면으로 이동해 확인하지 못했다.
+
 <a id="qa002-gold"></a>
 
 ## 2026-12-19 · QA-002-1 골드 생산과 수령
