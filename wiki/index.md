@@ -153,6 +153,8 @@
 
 2026-12-20 · [공개 57](release-history.md#public57) · QA-008·011 해결, DEV 장면 영어 이름
 
+2026-12-20 · [성숙한 별 기본 성장 날 대사](dust-growth.md#mature-base-voice) · 테스트판
+
 2026-12-20 · [공개 59](release-history.md#public59) · 태양풍 감지기 기본 자리 이동
 
 2026-12-20 · [QA-014 테스트판 수정](qa-2026-12.md#closed-qa-014-2026-12-20) · 태양풍 감지기 기본 자리 이동

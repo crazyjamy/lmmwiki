@@ -457,6 +457,15 @@
 <li>실제 재초대는 <strong>동일 UID</strong>이므로 선물 날짜와 기억을 보존한다. 다른 개체·이전 레거시 후계 개체에 종별 선호만으로 개인 기억을 추정하지 않는다. 합치기 시 기존 기록 이관, 보관/꺼내기, 마지막 관측·배웅·재초대·새로고침, 기존 저장 복원 검증.</li>
 <li><a href="https://github.com/crazyjamy/dustgame/commit/7fb51b00f224b8af084d31b9fec5701ee00514b8">테스트 변경 7fb51b0</a> · <a href="design/motion.html#bond-final-stage6">모션 가이드</a> · <a href="log.html#bond-final-stage6">수치 및 실제 UI 검증</a>. 당시 공개 승인 대기 상태였으며 후속 <a href="#bond-public37">6단계 공개 반영</a> 완료. 성능 실기기·장시간 검증은 남아 있다.</li>
 </ul>
+<p><a id="mature-base-voice"></a></p>
+<h3 id="2026-12-20--성숙한-별의-기본-성장-날-대사-테스트판"><span class="heading-date">2026-12-20</span>성숙한 별의 기본 성장 날 대사 (테스트판)</h3>
+<p><strong>프로젝트 담당자 결정 · 테스트판 반영, 공개판은 별도 승인.</strong></p>
+<p><a href="#daily-bond-stage5">4일 순환</a>에서 선택한 Lv.5 이상 별은 일상·기억 날에만 조용한 대사를 했다. 기본 성장 날((한국 날짜 + UID) % 4 = 0)에는 취향 설치물·친구·후일담이 없으면 말풍선이 비었다. 이제 기본 성장 날에도 성장 원본 대사(Lv.5 개별 한마디, Lv.6 성숙 대사)를 한다.</p>
+<ul>
+<li>일상·기억 날의 대사와 우선순위는 바꾸지 않는다. 배치 중이거나, 취향 설치물 근처이거나, 친구와 함께이거나, 후일담 대사가 있으면 기존 표현이 우선한다.</li>
+<li>Lv.4 이하는 기존처럼 매일 성장 단계 표현을 쓴다.</li>
+<li>테스트 <a href="https://github.com/crazyjamy/dustgame/commit/bb24200931f060b6443c8bf1cda2e9ab7d052e0f">bb24200</a> · 회귀 테스트 <code>tests/mature-rest-voice.test.mjs</code>(50종 Lv.5·6 × 4일) · <a href="log.html#mature-base-voice-20261220">검증 기록</a></li>
+</ul>
 <p><a id="daily-bond-stage5"></a></p>
 <h3 id="2026-12-16--5단계-일상-교감과-기억-테스트판"><span class="heading-date">2026-12-16</span>5단계 일상 교감과 기억 (테스트판)</h3>
 <p><strong>확정·테스트판 반영, 공개판은 별도 승인.</strong> 동일 성장 단계에서 항상 같은 말을 하던 기존 표현 → 성장별 원본 표현을 보존하면서 50종의 일상 표현과 기존 실제 기억을 날짜에 따라 교대한다. 기존 300개 성장 표현 외에 100개 한·영 일상 표현(종류별 비언어 1개, 직접 대사 1개)을 추가한다. 같은 별의 어린 단계/말하는 단계 내 일상 표현은 공유하되 성장별 원본 표현과 실루엣·모션 강도·성숙 모션을 유지한다.</p>

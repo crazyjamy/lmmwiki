@@ -41,6 +41,17 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 프로젝트 담당자 요청. 영어 강조 옆 공백 수정을 [공개 57](release-history.md#public57)로 배포했다. 공개 57·58 실서버에서 재검증한 [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)·[QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)을 해결로 옮겼다. 13단계 UX 검수 D(영어 DEV 도구 막대의 장면 이름 섞임)는 QA 번호 없이 테스트판 [432d723](https://github.com/crazyjamy/dustgame/commit/432d723)에서 장면 선택 창과 같은 영어 이름을 쓰도록 고쳤다. DEV 장면은 테스트판 전용이라 공개 배포 대상이 아니다. [검증 근거](sources.md#qa-public57-1220)
 
+<a id="mature-base-voice-20261220"></a>
+
+## 2026-12-20 · 성숙한 별 기본 성장 날 대사 (테스트판)
+
+프로젝트 담당자 결정. 테스트판 [bb24200](https://github.com/crazyjamy/dustgame/commit/bb24200931f060b6443c8bf1cda2e9ab7d052e0f)에서 선택한 Lv.5 이상 별이 기본 성장 날에도 성장 원본 대사를 하도록 바꿨다. [기획](dust-growth.md#mature-base-voice)
+
+- `npm test` 1112/1112(실패·건너뜀 0), Design checks 성공, Vercel success
+- 기본 성장 날(12-20, UID 1)에 혼자 있는 Lv.5·6 별을 문구가 긴 5종(라벤더·무지개·버섯·불꽃·물결), 한영 6개 화면 크기로 측정했다. 말풍선이 수정 전 0/60에서 수정 후 60/60으로 나왔다. 로컬과 배포 화면의 결과가 같다.
+- 말풍선은 모두 방 안에 있고 새 별 만나기·탭 바와 겹치지 않는다. Design checks의 320 말풍선·새 별 만나기 검사를 기본 성장 날로 고정해도 10/10 통과했다.
+- 기존 현상: 모바일에서 말풍선이 ‘별빛 창가’ 이름표 일부를 가린다. 수정 후 기본 성장 날 29/60이고, 수정 전 일상 날(12-21)에도 21/60이었다. 말풍선은 누름을 통과시켜(`pointer-events: none`) 별빛 창가는 모든 크기에서 눌린다. 기본 성장 날 대사가 일부 더 길어 390 한국어에서도 생긴다. [320 라벤더](../raw/2026-12-20-mature-voice/preview-bb24200-ko-320-lavender.jpg) · [1280 버섯](../raw/2026-12-20-mature-voice/preview-bb24200-en-1280-mushroom.jpg)
+
 <a id="design-checks-20261220"></a>
 
 ## 2026-12-20 · Design checks 320 말풍선 실패 원인과 조치
