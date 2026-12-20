@@ -12,6 +12,18 @@
 
 [공개 게임](https://crazyjamy.github.io/dustgame/)이 1.13.81-3227a24a-public.55를 제공하는 동안 새 Chrome 프로필(playwright-core, 설치된 Chrome)로 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080을 열었다. 보관함 탭 이름과 성장과 골드 안내의 한국어 줄 수, 강조 뒤 단어 붙음을 셌다. 테스트판은 인증 보호로 열리지 않아 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)을 로컬에서 빌드해 DEV ‘story’·‘growthPair’·‘growthObserve’와 안내를 320·390·1280으로 열었다. 사용자의 기존 기록은 쓰지 않았다. 디자인 브라우저 검사는 수정 전후 모두 320 한영 2건이 말풍선 대기 시간 초과로 실패하고 나머지 8건은 통과했다. [검사 스크립트](../raw/2026-12-20-public55/check55.mjs) · [DEV 검사 스크립트](../raw/2026-12-20-public55/checkdev.mjs) · [화면](../raw/2026-12-20-public55/) · [QA-008](qa.md#qa008) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa.md#qa011)
 
+<a id="public58"></a>
+
+## 2026-12-20 · 공개 58 검증
+
+[VERSION.json](https://crazyjamy.github.io/dustgame/VERSION.json)이 1.13.81-8f107d53-public.58이고 `mobile-dialog.css?v=accordion-qa-1-notebook-bottom-inset58`이 로드됐다. 새 Chrome 프로필에서 실서버를 한영 6개 화면 크기로 열었다(일반 화면 96). 가로 넘침·잘림·화면 밖 요소·44px 미만 버튼·안전 영역 침범·단어 분리·한영 혼용 모두 0건이고 페이지 오류도 없었다.
+
+나리·루미 노트북은 390·430(하단 안전 영역 34px)과 375에서 열어 끝까지 스크롤했다. 탭 패널 아래 여백은 16px에서 74px(안전 영역 없는 375는 40px)로 바뀌었다. 마지막 내용은 화면 아래에서 74px 위에 남아 홈 표시줄에 가리지 않는다. 공개 57에서도 마지막 내용 위치는 같았다. 여백이 모달 본문에서 탭 패널 안으로 옮겨져, 패널 배경이 화면 끝까지 이어진다.
+
+iOS 앱 탭 바는 앱 빌드가 필요해 확인하지 않았다.
+
+[공개 57 나리](../raw/2026-12-20-public58/public57-nari-390.jpg) · [공개 58 나리](../raw/2026-12-20-public58/public58-nari-390.jpg) · [공개 58 루미](../raw/2026-12-20-public58/public58-lumi-390.jpg)
+
 <a id="public56"></a>
 
 ## 2026-12-20 · 공개 56 검증

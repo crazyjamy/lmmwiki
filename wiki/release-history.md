@@ -6,6 +6,25 @@
 
 # 배포 이력
 
+<a id="public58"></a>
+
+## 2026-12-20 · 공개 58 · iOS 탭 바 62pt와 노트북 하단 여백
+
+프로젝트 담당자 승인. 12-18에 로컬 main에만 커밋하고 올리지 못한 [3d1d231](https://github.com/crazyjamy/dustgame/commit/3d1d231)을 대신해, 테스트판 원본 [083e7e6](https://github.com/crazyjamy/dustgame/commit/083e7e6)(12-14)을 공개 57 [bcb643e](https://github.com/crazyjamy/dustgame/commit/bcb643e)에 `cherry-pick -x`로 옮겼다([34712df](https://github.com/crazyjamy/dustgame/commit/34712df)).
+
+- iOS 앱 탭 바: 너비 272pt, 높이 62pt, 화면 끝에서 21pt 위
+- 웹 레이아웃 변수(`--floating-nav-height`·`--floating-nav-bottom`)를 탭 바와 맞춤
+- 나리·루미 노트북: 하단 안전 영역 여백을 탭 패널 안으로 옮김
+
+충돌은 두 곳에서 났다. `index.html`의 캐시 값은 공개판 값을 유지했다. `mobile-dialog` 회귀 테스트는 양쪽 검사를 모두 남겼다. 공개판 디자인 기준선에 노트북 여백 행을 [8f107d5](https://github.com/crazyjamy/dustgame/commit/8f107d5)로 추가했다(3d1d231과 같은 변경). 빌드 값과 스타일 캐시는 공개 전용 커밋 [8e87fe2](https://github.com/crazyjamy/dustgame/commit/8e87fe2)에서 갱신했다.
+
+- 빌드: 1.13.81-8f107d53-public.58 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50589758383)
+- 공개판 `npm test`: 1088/1088(실패·건너뜀 0)
+- 테스트판 병합: [3aa5a00](https://github.com/crazyjamy/dustgame/commit/3aa5a00). 트리가 테스트판과 같아 변경이 없다. `npm test` 1107/1107
+- iOS 앱: 웹 배포와 별개다. 앱 빌드와 실기기 확인은 하지 않았다.
+
+[공개판 검증](sources.md#public58)
+
 <a id="public56"></a>
 
 ## 2026-12-20 · 공개 56 · 도감 단서 줄바꿈과 주 버튼 48px
