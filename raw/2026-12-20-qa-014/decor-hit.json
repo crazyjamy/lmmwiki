@@ -1,0 +1,182 @@
+[
+ {
+  "w": 320,
+  "scene": "guest",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "span.glow-aura",
+   "-21": "self",
+   "-20": "self",
+   "+20": "span.glow-glyph",
+   "+21": "span.glow-glyph"
+  }
+ },
+ {
+  "w": 320,
+  "scene": "denseLife",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "span.glow-aura",
+   "-21": "span.dust-hit-area",
+   "-20": "span.dust-hit-area",
+   "+20": "span.glow-glyph",
+   "+21": "span.glow-glyph"
+  }
+ },
+ {
+  "w": 320,
+  "scene": "denseLife",
+  "id": "decor-hourglass",
+  "inRoomDecor": true,
+  "box": "39×55",
+  "after": "44px×55px",
+  "hit": {
+   "0": "span.dust-hit-area",
+   "-21": "span.dust-hit-area",
+   "-20": "span.dust-hit-area",
+   "+20": "span.dust-hit-area",
+   "+21": "span.dust-hit-area"
+  }
+ },
+ {
+  "w": 375,
+  "scene": "guest",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "button.birth-glow.needs-star",
+   "-21": "self",
+   "-20": "self",
+   "+20": "span.glow-aura",
+   "+21": "span.glow-aura"
+  }
+ },
+ {
+  "w": 375,
+  "scene": "denseLife",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "button.birth-glow.needs-star",
+   "-21": "span.dust-hit-area",
+   "-20": "span.dust-hit-area",
+   "+20": "span.glow-aura",
+   "+21": "span.glow-aura"
+  }
+ },
+ {
+  "w": 375,
+  "scene": "denseLife",
+  "id": "decor-hourglass",
+  "inRoomDecor": true,
+  "box": "39×55",
+  "after": "44px×55px",
+  "hit": {
+   "0": "span.dust-hit-area",
+   "-21": "span.dust-hit-area",
+   "-20": "span.dust-hit-area",
+   "+20": "span.dust-hit-area",
+   "+21": "span.dust-hit-area"
+  }
+ },
+ {
+  "w": 390,
+  "scene": "guest",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "self",
+   "-21": "self",
+   "-20": "self",
+   "+20": "self",
+   "+21": "self"
+  }
+ },
+ {
+  "w": 390,
+  "scene": "denseLife",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "span.dust-hit-area",
+   "-21": "self",
+   "-20": "self",
+   "+20": "self",
+   "+21": "self"
+  }
+ },
+ {
+  "w": 390,
+  "scene": "denseLife",
+  "id": "decor-hourglass",
+  "inRoomDecor": true,
+  "box": "39×55",
+  "after": "44px×55px",
+  "hit": {
+   "0": "span.dust-hit-area",
+   "-21": "self",
+   "-20": "self",
+   "+20": "span.dust-hit-area",
+   "+21": "span.dust-hit-area"
+  }
+ },
+ {
+  "w": 430,
+  "scene": "guest",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "self",
+   "-21": "self",
+   "-20": "self",
+   "+20": "self",
+   "+21": "self"
+  }
+ },
+ {
+  "w": 430,
+  "scene": "denseLife",
+  "id": "decor-windchime",
+  "inRoomDecor": true,
+  "box": "39×62",
+  "after": "44px×62px",
+  "hit": {
+   "0": "self",
+   "-21": "self",
+   "-20": "self",
+   "+20": "self",
+   "+21": "self"
+  }
+ },
+ {
+  "w": 430,
+  "scene": "denseLife",
+  "id": "decor-hourglass",
+  "inRoomDecor": true,
+  "box": "39×55",
+  "after": "44px×55px",
+  "hit": {
+   "0": "span.dust-hit-area",
+   "-21": "self",
+   "-20": "self",
+   "+20": "span.dust-hit-area",
+   "+21": "span.dust-hit-area"
+  }
+ }
+]
