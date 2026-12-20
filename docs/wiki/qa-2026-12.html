@@ -22,6 +22,21 @@
 </ul>
 <!-- 새 기록은 이 아래 최신순으로 추가한다. 제목 형식은 AGENTS.md 참조. -->
 
+<p><a id="closed-qa-014-2026-12-20"></a></p>
+<h2 id="2026-12-20--qa-014--태양풍-감지기와-새-별-만나기-겹침"><span class="heading-date">2026-12-20</span>QA-014 · 태양풍 감지기와 ‘새 별 만나기’ 겹침</h2>
+<ul>
+<li><p><strong>발견</strong> 2026-12-19 · P2 · UI. <a href="sources.html#qa-design-1219">디자인 검사</a>에서 ‘태양풍 감지기’ 버튼이 39px로 측정돼 좁은 누름 영역으로 등록했다. 12-20 재측정에서 너비는 기존 투명 누름 영역(44px, <a href="https://github.com/crazyjamy/dustgame/commit/cc91aa7">cc91aa7</a>)을 놓친 오탐으로 확인됐다. 실제 문제는 320·375 손님 장면에서 감지기 중앙을 누르면 ‘새 별 만나기’가 열리는 것이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/preview-07e5bc9-ko-375-dev-guest.jpg">수정 전 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/decor-hit.json">측정 원자료</a></p></li>
+<li><p><strong>수정</strong> 프로젝트 담당자가 ‘기본 위치 이동’을 골랐다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/efd0a9cd89c38cc6d6763dee49e1c4cae653a601">efd0a9c</a>에서 기본 자리를 (45, 18)에서 새 별 만나기 위 하늘 (44, −24)로 옮기고 회귀 테스트 <code>tests/windchime-default-spot.test.mjs</code>를 추가했다. 직접 옮긴 위치는 유지되고, 옮기지 않은 저장은 새 자리로 보인다. 이 설치물을 좋아하는 별도 하늘 쪽에 자동 배치된다. <code>npm test</code> 1108/1108, Vercel success.</p></li>
+<li><p><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public59">공개 59</a>에 반영했다.</p></li>
+<li><p><strong>재검증</strong> 다음 세 곳에서 320·375·390·430 모두 감지기 중앙과 좌우 ±20px가 감지기를 눌렀다.</p>
+<ul>
+<li>테스트 배포 화면 DEV ‘guest’·‘denseLife’</li>
+<li>공개 59 트리 로컬 빌드</li>
+<li>공개 59 실서버(같은 상태 저장 주입) <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public59/pub59-ko-320-windchime.jpg">공개 59 320</a></li>
+</ul>
+<p>실기기 터치는 Claude가 확인하지 못했다. 프로젝트 담당자 요청으로 종료했다.</p></li>
+<li><p><strong>남은 관찰</strong> 이번 수정 범위 밖이다. 별 50마리 장면에서 펄서 시계(39×55)가 별 누름 영역에 가린다. 320에서 이 설치물을 좋아하는 별 1마리가 새 별 만나기와 겹친다. 둘 다 수정 전부터 있었다. 문제가 되면 새 번호로 등록한다.</p></li>
+</ul>
 <p><a id="closed-qa-013-2026-12-20"></a></p>
 <h2 id="2026-12-20--qa-013--주-버튼-높이"><span class="heading-date">2026-12-20</span>QA-013 · 주 버튼 높이</h2>
 <ul>
@@ -82,7 +97,7 @@
 <li><strong>종료</strong> 공개 웹 위키 한국어 HTML에서 개요·나리·재화 안내와 가격 링크를 확인했다. 문서만 변경했으며 게임 배포와 기기별 실플레이는 진행하지 않았다.</li>
 </ul>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-013--주-버튼-높이">QA-013 · 주 버튼 높이</a></li><li><a href="#2026-12-20--qa-008--영어-성장과-골드-안내">QA-008 · 영어 성장과 골드 안내</a></li><li><a href="#2026-12-20--qa-011--영어-별-말풍선">QA-011 · 영어 별 말풍선</a></li><li><a href="#2026-12-20--qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</a></li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-014--태양풍-감지기와-새-별-만나기-겹침">QA-014 · 태양풍 감지기와 ‘새 별 만나기’ 겹침</a></li><li><a href="#2026-12-20--qa-013--주-버튼-높이">QA-013 · 주 버튼 높이</a></li><li><a href="#2026-12-20--qa-008--영어-성장과-골드-안내">QA-008 · 영어 성장과 골드 안내</a></li><li><a href="#2026-12-20--qa-011--영어-별-말풍선">QA-011 · 영어 별 말풍선</a></li><li><a href="#2026-12-20--qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</a></li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
