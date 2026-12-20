@@ -15,11 +15,11 @@
 
 <a id="current-preview"></a>
 
-## 현행 기준 · 2026-12-18
+## 현행 기준 · 2026-12-20
 
 | 채널 | 확인한 기준 |
 | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [공개 54 · 810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63e7faba93e71e99bcd4f47cbde1f12ce8c) · 1.13.81-933093c6-public.54 · [배포 및 검증](release-history.md#weight54) |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [공개 56 · a17fe84](https://github.com/crazyjamy/dustgame/commit/a17fe84) · 1.13.81-d7d6ae7d-public.56 · [배포 및 검증](release-history.md#public56) |
 | 비공개 테스트 | 공개판과 분리한다. 나리 빈 은하계 추천은 [잔여 검증 후 공개](log.md#empty-galaxy-nari-20261213)했고, 성장 지도 개선도 [테스트 후 승인 범위만 공개](log.md#growth-map-focus-public-20261213)했다. 별도의 DEV 은하계 비교와 테스트 검증 도구는 공개판에 포함하지 않는다. |
 | 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현재 배포 기준으로 사용하지 않는다. |
 

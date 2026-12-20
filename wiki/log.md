@@ -17,6 +17,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="public56-20261220"></a>
+
+## 2026-12-20 · 공개 56 · QA-012 해결, QA-013 공개 반영
+
+프로젝트 담당자 승인. 테스트판의 QA-012·QA-013 수정을 [공개 56](https://github.com/crazyjamy/dustgame/commit/a17fe84)으로 배포했다([배포 이력](release-history.md#public56)). 실서버 검증 후 [QA-012를 종료](qa-2026-12.md#closed-qa-012-2026-12-20)했다. QA-013은 ‘마지막 관측 완료하기’ 공개 화면 확인이 남아 [진행 목록](qa.md#qa013)에 두었다. [저장과 배포 현행 기준](save-release.md#current-preview)을 공개 56으로 갱신했다. [검증 근거](sources.md#public56)
+
 <a id="qa013-preview-20261220"></a>
 
 ## 2026-12-20 · QA-013 테스트판 수정
@@ -27,7 +33,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-20 · QA-012 테스트판 수정
 
-프로젝트 담당자 요청. 도감 미발견 카드 단서의 한국어 어절 중간 줄바꿈을 테스트판 [2a1296d](https://github.com/crazyjamy/dustgame/commit/2a1296d8814585a4739c5fe1fa45f324d8cecbbf)에서 고쳤다. npm test 1105/1105 통과, Vercel success. 로컬 Chrome에서 한영 6개 화면 크기의 단어 분리 0건을 확인했고, 배포 화면은 인증 보호로 미확인이다. 공개판은 바꾸지 않았다. [기록](qa.md#qa012)
+프로젝트 담당자 요청. 도감 미발견 카드 단서의 한국어 어절 중간 줄바꿈을 테스트판 [2a1296d](https://github.com/crazyjamy/dustgame/commit/2a1296d8814585a4739c5fe1fa45f324d8cecbbf)에서 고쳤다. npm test 1105/1105 통과, Vercel success. 로컬 Chrome에서 한영 6개 화면 크기의 단어 분리 0건을 확인했고, 배포 화면은 인증 보호로 미확인이다. 공개판은 바꾸지 않았다. [기록](qa-2026-12.md#closed-qa-012-2026-12-20)
 
 <a id="qa-design-20261220"></a>
 

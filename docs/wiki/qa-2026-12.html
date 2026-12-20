@@ -17,11 +17,20 @@
 <main><h1 id="2026년-12월-qa-해결-이력">2026년 12월 QA 해결 이력</h1>
 <ul>
 <li>기준 날짜: 2026-12-18 (한국)</li>
-<li>최종 수정일: 2026-12-19</li>
+<li>최종 수정일: 2026-12-20</li>
 <li>출처: <a href="sources.html#qa-history-20261218">관리 방식 변경</a> · <a href="qa-history.html">월별 기록</a> · <a href="qa.html#issues">진행 중인 QA</a></li>
 </ul>
 <!-- 새 기록은 이 아래 최신순으로 추가한다. 제목 형식은 AGENTS.md 참조. -->
 
+<p><a id="closed-qa-012-2026-12-20"></a></p>
+<h2 id="2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈"><span class="heading-date">2026-12-20</span>QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</h2>
+<ul>
+<li><strong>발견</strong> 2026-12-19 · P2 · UI. <a href="sources.html#qa-design-1219">디자인 검사</a>에서 별 도감 미발견 카드의 단서가 ‘자리에/서’, ‘모아보/세요’처럼 어절 중간에서 끊겼다. 공개 54와 테스트판의 한국어 6개 화면 크기 모두에서 나왔고 공개 53에서도 같았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-ko-390-collection.jpg">수정 전 화면</a></li>
+<li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/2a1296d8814585a4739c5fe1fa45f324d8cecbbf">2a1296d</a>에서 단서 문장에 <code>word-break: keep-all</code>과 <code>overflow-wrap: break-word</code>를 적용하고 회귀 테스트를 추가했다(이후 <a href="https://github.com/crazyjamy/dustgame/commit/de6e7c5">de6e7c5</a>에서 캐시 버전 고정 검사 제거). <code>npm test</code> 1105/1105, Vercel success. 로컬 Chrome 96화면에서 단어 분리 0건이었다. 테스트 배포 화면은 인증 보호로 확인하지 못했다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public56">공개 56</a>에 반영했다.</li>
+<li><strong>재검증</strong> 공개 실서버에서 같은 경로(은하계로 가기 → 모은 별 → 별 도감)를 한영 6개 화면 크기로 열었다. 단어 분리 0건, 가로 넘침·잘림 0건이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public56/public56-ko-320-collection.jpg">공개 56 320</a> · <a href="sources.html#public56">검증 근거</a></li>
+<li><strong>참고</strong> 수정 전후 GitHub Design checks의 320 말풍선 대기 실패는 이 수정과 무관하다. 수정 전 커밋에서도 같았고 날짜에 따른 검사 조건 문제로 보인다(미확인).</li>
+</ul>
 <p><a id="closed-qa-009-2026-12-19"></a></p>
 <h2 id="2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정"><span class="heading-date">2026-12-19</span>QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</h2>
 <ul>
@@ -38,7 +47,7 @@
 <li><strong>종료</strong> 공개 웹 위키 한국어 HTML에서 개요·나리·재화 안내와 가격 링크를 확인했다. 문서만 변경했으며 게임 배포와 기기별 실플레이는 진행하지 않았다.</li>
 </ul>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
