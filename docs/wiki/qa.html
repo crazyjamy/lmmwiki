@@ -21,7 +21,7 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources.html#qa-20261218">점검 근거</a> · <a href="log.html#qa-20261218">변경 기록</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 8건</strong> · P0 1건 · P1 3건 · P2 4건 · 누적 해결 기록 6건</p>
+<p><strong>진행 7건</strong> · P0 1건 · P1 3건 · P2 3건 · 누적 해결 기록 7건</p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="qa-history.html">월별 해결 이력</a></strong></p>
 <h2 id="어디에-기록할까">어디에 기록할까?</h2>
 <ul>
@@ -81,16 +81,10 @@
 <td>확정된 기획별로 공개판과 테스트판의 구현 여부를 대조한다. 초안·보류·폐기 항목은 분리하고 실제 누락마다 별도 번호를 부여한다.</td>
 </tr>
 <tr>
-<td>QA-013</td>
-<td>P2 · UI</td>
-<td>수정 완료·검증 대기</td>
-<td>‘보관함에서 꺼내기 →’(42px)와 ‘마지막 관측 완료하기’(43px) 주 버튼이 주요 행동 기준 48px보다 낮았다. <a href="release-history.html#public56">공개 56</a>에 반영했고 공개판 ‘보관함에서 꺼내기’는 48px로 확인했다. ‘마지막 관측 완료하기’는 테스트 배포 화면에서 48px로 확인했다. 공개판은 DEV 장면이 없어 화면에서 확인하지 못했고 번들에 같은 코드가 있음만 확인했다. <a href="#qa013">재현과 수정</a></td>
-</tr>
-<tr>
 <td>QA-014</td>
 <td>P2 · UI</td>
 <td>공개 반영·실기기 확인 대기</td>
-<td>320·375 화면에서 ‘새 별 만나기’가 ‘태양풍 감지기’ 중앙을 덮었다(너비 39px 판정은 측정 오탐). 기본 자리를 새 별 만나기 위 하늘로 옮겨 <a href="release-history.html#public59">공개 59</a>에 반영했고, 배포와 같은 트리에서 겹침이 사라진 것을 확인했다. 실기기 터치 확인이 남았다. <a href="#qa014">측정과 수정</a></td>
+<td>320·375 화면에서 ‘새 별 만나기’가 ‘태양풍 감지기’ 중앙을 덮었다(너비 39px 판정은 측정 오탐). 기본 자리를 새 별 만나기 위 하늘로 옮겨 <a href="release-history.html#public59">공개 59</a>에 반영했다. 실서버에서도 320~430 모두 감지기가 눌린다. 실기기 터치 확인이 남았다. <a href="#qa014">측정과 수정</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -194,13 +188,6 @@
 </table></div>
 <p>모아의 첫 수령분 25%와 Lv.100 제외, 예정 귀환 시각부터 생산 재개도 <a href="sources.html#qa002-gold">자동 테스트</a>에서 확인했다. 이 표의 8시간은 실제 대기 시간이 아니다.</p>
 <p>2026-12-19 · 공개 54 한국어 Chrome 터치 에뮬레이션 390×844에서 새 기록으로 진입했다. 솔라의 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa/gold1.png">첫 1골드</a>를 누르자 60에서 61로 늘었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa/gold3.png">새로고침 뒤</a>에도 61골드였고 같은 수령 버튼은 사라졌다. 배포본의 오프라인 상한과 테스트판 수령은 미확인이다.</p>
-<p><a id="qa013"></a></p>
-<h3 id="qa-013--주-버튼-높이">QA-013 · 주 버튼 높이</h3>
-<p>2026-12-19 · 테스트판 1cb07af(로컬 빌드) · <a href="sources.html#qa-design-1219">검사 조건</a>. DEV 장면 ‘stored’(모두 보관 중)의 ‘보관함에서 꺼내기 →’는 122×42px, ‘farewell’(마지막 관측 직전)의 ‘마지막 관측 완료하기’는 579×43px로, <a href="design/type-spacing.html#current-preview">글자와 여백</a>의 주요 행동 48px과 <code>--size-primary-touch-target: 48px</code>보다 낮다. 한영 6개 화면 크기 모두 같다. 12-18 13단계 검수에서도 같았다. 공개판은 같은 코드(<a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L513">꺼내기</a>, <a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L615">마지막 관측</a>)이며 실화면은 미측정이다. 고친 뒤 두 장면에서 높이 48px 이상과 주변 배치를 확인한다.</p>
-<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-ko-390-dev-stored.jpg">보관함에서 꺼내기</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-ko-390-dev-farewell.jpg">마지막 관측 완료하기</a></p>
-<p>2026-12-20 · 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/1b8ab7a39ee3fc7ff08b4e90839d33080f10547d">1b8ab7a</a>에서 두 버튼에 공통 큰 행동 역할 <code>action-large</code>(<code>--size-action-large</code> 48px)를 붙였다. 회귀 테스트 <code>tests/primary-action-height.test.mjs</code>를 추가했다. <code>npm test</code>는 1106개 모두 통과했다(실패·건너뜀 0). Vercel 배포는 success이다. 같은 커밋을 로컬 Chrome에서 열어 한영 6개 화면 크기, DEV를 포함한 540화면을 다시 측정했다. 44px 미만 버튼에서 두 버튼이 빠졌고, 남은 것은 <a href="#qa014">QA-014</a>의 설치물 두 개뿐이다. 가로 넘침·잘림·겹침 수는 수정 전과 같다. 테스트 배포 주소는 인증 보호로 열지 못해 배포 화면은 미확인이다. 공개판은 바꾸지 않았다. GitHub Design checks는 <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a>에 적은 320 말풍선 대기 실패만 같은 내용으로 남았다.</p>
-<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-013/preview-1b8ab7a-ko-390-dev-stored.jpg">수정 후 보관함에서 꺼내기</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-013/preview-1b8ab7a-ko-390-dev-farewell.jpg">수정 후 마지막 관측 완료하기</a></p>
-<p>2026-12-20 · <a href="release-history.html#public56">공개 56</a>에 반영했다. 실서버 새 저장에서 솔라를 보관하자 ‘보관함에서 꺼내기 →’가 320·390·1280 모두 높이 48px이었다. ‘마지막 관측 완료하기’는 Lv.6 별의 마지막 관측 직전 상태가 필요해 공개 화면에서 확인하지 못했다. 그 상태의 저장에서 높이를 확인하면 종료한다. <a href="sources.html#public56">공개판 검증</a></p>
 <p><a id="qa014"></a></p>
 <h3 id="qa-014--좁은-설치물-누름-영역">QA-014 · 좁은 설치물 누름 영역</h3>
 <p>2026-12-19 · 테스트판 1cb07af(로컬 빌드) · <a href="sources.html#qa-design-1219">검사 조건</a>. DEV 장면 ‘guest’·‘denseLife’의 모바일 320~430에서 ‘태양풍 감지기’ 버튼은 39×62px, ‘펄서 시계’는 39×55px로 기본 행동 44px보다 좁다. 375·390에서는 ‘새 별 만나기’가 태양풍 감지기 중앙을 덮는 것도 측정됐으나 실제로 누르기 어려운지는 실기기 확인이 필요하다. 12-18 13단계 검수에서도 같았다. 고친 뒤 원화 크기는 유지하고 누름 영역만 44px 이상인지, 주변 별·설치물과 겹치지 않는지 확인한다.</p>
@@ -267,14 +254,15 @@
 <li>별 50마리 장면의 펄사 시계(39×55)는 별 누름 영역에 가린다. 별이 많은 장면에서만 나오는 기존 현상이며 이번 수정과 관계없다.</li>
 <li>QA-013: DEV ‘배웅’ 장면의 ‘마지막 관측 완료하기’가 320·390·1280에서 모두 48px다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-preview-deploy/efd0a9c-final-confirm-320.jpg">320</a></li>
 </ul>
+<p>2026-12-20 · 공개 59 실서버 확인. 실서버는 DEV 장면이 열리지 않는다. 그래서 공개 코드의 손님 장면과 같은 저장(태양풍 감지기 기본 위치)을 새 Chrome 프로필에 넣고 열었다. 320·375·390·430 모두 감지기 중앙과 좌우 ±20px가 감지기를 눌렀다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public59/pub59-ko-320-windchime.jpg">320</a> 남은 확인은 실제 휴대폰에서 손가락으로 누르는 것이다.</p>
 <p><a id="recent-qa"></a></p>
 <h2 id="최근-해결-5건">최근 해결 5건</h2>
 <ul>
+<li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · 주 버튼 높이</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · 영어 성장과 골드 안내</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · 영어 별 말풍선</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · 영어 보관함 탭 이름</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · 도감 미발견 카드 단서의 단어 중간 줄바꿈</li>
-<li>2026-12-19 · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · 골드 생산 재개 시점과 모아 혜택 안내 정정</li>
 </ul>
 <p><a href="qa-history.html">월별 해결 이력 전체 보기</a></p>
 <h2 id="분류와-우선순위">분류와 우선순위</h2>

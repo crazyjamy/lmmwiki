@@ -23,6 +23,12 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 프로젝트 담당자 요청. 영어 강조 옆 공백 수정을 [공개 57](release-history.md#public57)로 배포했다. 공개 57·58 실서버에서 재검증한 [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)·[QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)을 해결로 옮겼다. 13단계 UX 검수 D(영어 DEV 도구 막대의 장면 이름 섞임)는 QA 번호 없이 테스트판 [432d723](https://github.com/crazyjamy/dustgame/commit/432d723)에서 장면 선택 창과 같은 영어 이름을 쓰도록 고쳤다. DEV 장면은 테스트판 전용이라 공개 배포 대상이 아니다. [검증 근거](sources.md#qa-public57-1220)
 
+<a id="qa013-close-20261220"></a>
+
+## 2026-12-20 · QA-013 종료, QA-014 실서버 확인
+
+공개 59 실서버에 마지막 관측 직전 상태와 손님 장면 상태의 저장을 넣어 확인했다. ‘마지막 관측 완료하기’가 320·390·1280에서 48px여서 [QA-013을 종료](qa-2026-12.md#closed-qa-013-2026-12-20)했다. 태양풍 감지기는 320~430에서 모두 눌렸다. QA-014는 실기기 터치 확인만 남았다. [기록](qa.md#qa014)
+
 <a id="public59-20261220"></a>
 
 ## 2026-12-20 · 공개 59 · 태양풍 감지기 기본 자리 이동
@@ -51,13 +57,13 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-20 · 공개 56 · QA-012 해결, QA-013 공개 반영
 
-프로젝트 담당자 승인. 테스트판의 QA-012·QA-013 수정을 [공개 56](https://github.com/crazyjamy/dustgame/commit/a17fe84)으로 배포했다([배포 이력](release-history.md#public56)). 실서버 검증 후 [QA-012를 종료](qa-2026-12.md#closed-qa-012-2026-12-20)했다. QA-013은 ‘마지막 관측 완료하기’ 공개 화면 확인이 남아 [진행 목록](qa.md#qa013)에 두었다. [저장과 배포 현행 기준](save-release.md#current-preview)을 공개 56으로 갱신했다. [검증 근거](sources.md#public56)
+프로젝트 담당자 승인. 테스트판의 QA-012·QA-013 수정을 [공개 56](https://github.com/crazyjamy/dustgame/commit/a17fe84)으로 배포했다([배포 이력](release-history.md#public56)). 실서버 검증 후 [QA-012를 종료](qa-2026-12.md#closed-qa-012-2026-12-20)했다. QA-013은 ‘마지막 관측 완료하기’ 공개 화면 확인이 남아 [진행 목록](qa-2026-12.md#closed-qa-013-2026-12-20)에 두었다. [저장과 배포 현행 기준](save-release.md#current-preview)을 공개 56으로 갱신했다. [검증 근거](sources.md#public56)
 
 <a id="qa013-preview-20261220"></a>
 
 ## 2026-12-20 · QA-013 테스트판 수정
 
-프로젝트 담당자 요청. ‘보관함에서 꺼내기 →’와 ‘마지막 관측 완료하기’ 주 버튼을 테스트판 [1b8ab7a](https://github.com/crazyjamy/dustgame/commit/1b8ab7a39ee3fc7ff08b4e90839d33080f10547d)에서 48px로 고쳤다. npm test 1106/1106 통과, Vercel success. 로컬 Chrome 540화면에서 두 버튼이 44px 미만 목록에서 빠진 것을 확인했고, 배포 화면은 인증 보호로 미확인이다. 공개판은 바꾸지 않았다. [기록](qa.md#qa013)
+프로젝트 담당자 요청. ‘보관함에서 꺼내기 →’와 ‘마지막 관측 완료하기’ 주 버튼을 테스트판 [1b8ab7a](https://github.com/crazyjamy/dustgame/commit/1b8ab7a39ee3fc7ff08b4e90839d33080f10547d)에서 48px로 고쳤다. npm test 1106/1106 통과, Vercel success. 로컬 Chrome 540화면에서 두 버튼이 44px 미만 목록에서 빠진 것을 확인했고, 배포 화면은 인증 보호로 미확인이다. 공개판은 바꾸지 않았다. [기록](qa-2026-12.md#closed-qa-013-2026-12-20)
 
 <a id="qa-i18n-20261220"></a>
 
