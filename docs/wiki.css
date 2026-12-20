@@ -392,6 +392,8 @@ summary {
 }
 details[open] { padding-bottom: var(--space-action); }
 
+/* 본문 그림은 본문 폭을 넘지 않고 비율을 유지한다 */
+main img { max-width: 100%; height: auto; }
 main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); height: auto; margin: var(--space-panel) 0; }
 
 /* ── 첫 화면: 주제별 문서는 독립 카드 격자 ── */

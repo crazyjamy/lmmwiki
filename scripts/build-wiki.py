@@ -284,6 +284,13 @@ def render(source):
                         address[0] = relative_url(destination, output_path(target))
                     elif (ROOT / target).is_relative_to(OUTPUT) and (ROOT / target).is_file():
                         address[0] = relative_url(destination, ROOT / target)
+                    elif node['t'] == 'Image' and (ROOT / target).is_file():
+                        # 위키 폴더의 그림은 GitHub 파일 화면(blob)으로는 표시되지 않으므로 웹 위키 옆에 복사한다
+                        copied = OUTPUT / target
+                        copied.parent.mkdir(parents=True, exist_ok=True)
+                        if not copied.exists() or copied.read_bytes() != (ROOT / target).read_bytes():
+                            copied.write_bytes((ROOT / target).read_bytes())
+                        address[0] = relative_url(destination, copied)
                     else:
                         kind = 'tree' if (ROOT / target).is_dir() else 'blob'
                         address[0] = f'{REPO}/{kind}/main/{quote(target.as_posix())}'
