@@ -29,6 +29,12 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 프로젝트 담당자 요청. ‘보관함에서 꺼내기 →’와 ‘마지막 관측 완료하기’ 주 버튼을 테스트판 [1b8ab7a](https://github.com/crazyjamy/dustgame/commit/1b8ab7a39ee3fc7ff08b4e90839d33080f10547d)에서 48px로 고쳤다. npm test 1106/1106 통과, Vercel success. 로컬 Chrome 540화면에서 두 버튼이 44px 미만 목록에서 빠진 것을 확인했고, 배포 화면은 인증 보호로 미확인이다. 공개판은 바꾸지 않았다. [기록](qa.md#qa013)
 
+<a id="qa-i18n-20261220"></a>
+
+## 2026-12-20 · 영어 번역 QA 수정과 공개 55
+
+프로젝트 담당자 요청. 영어 화면의 한국어 섞임을 테스트판 [811ac89](https://github.com/crazyjamy/dustgame/commit/811ac89)·[28334b1](https://github.com/crazyjamy/dustgame/commit/28334b1)에서 고쳐 [공개 55](release-history.md#public55)로 배포했다. [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20)은 공개판 6개 화면 크기 재검증 후 해결로 옮겼다. [QA-011](qa.md#qa011)은 일반 플레이 첫 인사 확인이 남았다. [QA-008](qa.md#qa008)의 강조 뒤 공백은 테스트판 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)에서만 고쳐 공개 대기다. [검증 근거](sources.md#qa-public55-1220)
+
 <a id="qa012-preview-20261220"></a>
 
 ## 2026-12-20 · QA-012 테스트판 수정

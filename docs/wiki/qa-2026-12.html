@@ -22,6 +22,15 @@
 </ul>
 <!-- 새 기록은 이 아래 최신순으로 추가한다. 제목 형식은 AGENTS.md 참조. -->
 
+<p><a id="closed-qa-010-2026-12-20"></a></p>
+<h2 id="2026-12-20--qa-010--영어-보관함-탭-이름"><span class="heading-date">2026-12-20</span>QA-010 · 영어 보관함 탭 이름</h2>
+<ul>
+<li><strong>발견</strong> 2026-12-19 · P1 · I18N. <a href="sources.html#qa-design-1219">디자인 검사</a>에서 영어 보관함 첫 탭이 ‘쉬고 있는 · Star’로 표시됐다. 공개 54와 테스트판의 영어 6개 화면 크기 모두에서 나왔다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-en-390-storage.jpg">수정 전 화면</a></li>
+<li><strong>원인</strong> 탭 이름 ‘쉬고 있는 별’이 번역 표에 없어 단어 단위 대체 번역만 적용됐다(<a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L503">공개 54 코드</a>).</li>
+<li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/28334b1">28334b1</a>에서 영어 이름 ‘Resting stars’를 등록하고 회귀 테스트를 추가했다. <code>npm test</code> 1104/1104, Vercel success.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public55">공개 55</a>에 반영했다.</li>
+<li><strong>재검증</strong> 공개 55 실서버를 새 Chrome 프로필로 열어 같은 경로(은하계로 가기 → 설정 English → 보관함)를 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080에서 확인했다. 탭 이름이 ‘Resting stars’·‘Your furniture’로 표시되고 두 탭 모두 115·120×48px로 줄바꿈과 가로 넘침이 없었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pub55-en-320-storage.jpg">공개 55 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pub55-en-1920-storage.jpg">공개 55 1920</a> · <a href="sources.html#qa-public55-1220">검증 근거</a></li>
+</ul>
 <p><a id="closed-qa-012-2026-12-20"></a></p>
 <h2 id="2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈"><span class="heading-date">2026-12-20</span>QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</h2>
 <ul>
@@ -47,7 +56,7 @@
 <li><strong>종료</strong> 공개 웹 위키 한국어 HTML에서 개요·나리·재화 안내와 가격 링크를 확인했다. 문서만 변경했으며 게임 배포와 기기별 실플레이는 진행하지 않았다.</li>
 </ul>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</a></li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>

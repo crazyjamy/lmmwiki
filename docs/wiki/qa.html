@@ -21,7 +21,7 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources.html#qa-20261218">점검 근거</a> · <a href="log.html#qa-20261218">변경 기록</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 11건</strong> · P0 1건 · P1 5건 · P2 5건 · 누적 해결 기록 3건</p>
+<p><strong>진행 10건</strong> · P0 1건 · P1 4건 · P2 5건 · 누적 해결 기록 4건</p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="qa-history.html">월별 해결 이력</a></strong></p>
 <h2 id="어디에-기록할까">어디에 기록할까?</h2>
 <ul>
@@ -83,20 +83,14 @@
 <tr>
 <td>QA-008</td>
 <td>P1 · I18N</td>
-<td>신규 발견</td>
-<td>영어 성장과 골드 안내에 한국어가 섞여 수령과 모아 혜택을 읽기 어렵다. <a href="#qa008">재현과 화면</a></td>
-</tr>
-<tr>
-<td>QA-010</td>
-<td>P1 · I18N</td>
-<td>신규 발견</td>
-<td>영어 보관함의 첫 탭 이름이 ‘쉬고 있는 · Star’로 섞여 표시된다. 공개 54 실서버에서 6개 화면 크기 모두 재현. <a href="#qa010">재현과 화면</a></td>
+<td>공개 대기</td>
+<td>영어 성장·골드 안내의 한국어 섞임은 <a href="release-history.html#public55">공개 55</a>에서 고쳤다. 강조 뒤 공백 누락은 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/5008630">5008630</a>에서만 고쳐 공개 승인이 남았다. <a href="#qa008">재현과 수정</a></td>
 </tr>
 <tr>
 <td>QA-011</td>
 <td>P2 · I18N</td>
-<td>신규 발견</td>
-<td>영어 별 말풍선에 한국어가 섞인다(‘안녕! 창 너머 볼 거면 이쪽으로 and. Room 금 닦았어.’). 테스트판 DEV에서 확인, 일반 플레이 경로는 미확인. <a href="#qa011">재현과 화면</a></td>
+<td>수정 완료·검증 대기</td>
+<td>영어 별 말풍선의 한국어 섞임을 <a href="release-history.html#public55">공개 55</a>에서 고쳤다. DEV 원래 경로는 확인했고, 일반 플레이에서 새 별을 만나는 첫 인사는 미확인이다. <a href="#qa011">재현과 수정</a></td>
 </tr>
 <tr>
 <td>QA-013</td>
@@ -218,14 +212,16 @@
 <p>2026-12-19 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa/0-390-enguide.png">공개 54 배포 화면</a>에서도 같은 경로로 재현했다. 영어 터치 320×568·375×667·390×844·430×932와 PC 1280×800·1920×1080 모두 ‘How to collect’에 한국어가 남았다. <a href="sources.html#qa-play-1219">검사 조건</a></p>
 <p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-002/main-en.png">공개판 영어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-002/main-ko.png">공개판 한국어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-002/vercel-preview-en.png">테스트판 영어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-002/vercel-preview-ko.png">테스트판 한국어</a></p>
 <p>2026-12-20 · 디자인 검사에서 성장 안내에도 같은 문제가 남은 것을 확인했다. 테스트판 DEV ‘growthPair’·‘growthObserve’ 영어 6개 화면 크기에서 ‘Sola · Grown 이어가기’, ‘함께 자랄 같은 species 류의 Star 이 있어요.’, ‘Growing up 5 chapters 을 읽었어요.’가 표시됐다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-en-390-dev-growthPair.jpg">테스트판 화면</a> · <a href="sources.html#qa-design-1219">검사 조건</a></p>
-<p><a id="qa010"></a></p>
-<h3 id="qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</h3>
-<p>2026-12-19 최초 확인 · <a href="sources.html#qa-design-1219">검사 조건</a>. 새 저장에서 English로 설정하고 은하계로 가기 → 하단 ‘보관함’을 연다. 첫 탭 이름이 영어 대신 ‘쉬고 있는 · Star’로 표시된다. 공개 54 실서버와 테스트판 모두 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080에서 재현했다. 탭 이름 ‘쉬고 있는 별’이 번역 표에 없어 단어 단위 대체 번역만 적용된 것으로 보인다(<a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L503">공개판 코드</a>). 영문 이름을 등록한 뒤 같은 경로에서 탭 너비와 줄바꿈을 함께 확인한다.</p>
-<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-en-390-storage.jpg">공개판 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-en-1920-storage.jpg">공개판 1920</a></p>
+<p>2026-12-20 · <strong>원인</strong> 번역 표의 키는 문장 전체가 정확히 같아야 한다. 받는 방법 문단은 <a href="https://github.com/crazyjamy/dustgame/commit/009629f">009629f</a>(12-18), 확장 비용 문단은 <a href="https://github.com/crazyjamy/dustgame/commit/23fe526">23fe526</a>(12-13)에서 한국어만 바뀌어 영어 키가 옛 문장으로 남았다. ‘성장 이어가기’ 목표는 제목과 설명 11개에 영어가 없었다. 강조 뒤 공백은 한국어 조사가 굵은 글씨에 바로 붙어(<code>&lt;/b&gt;까지만</code>) 다음 텍스트 노드가 공백 없이 시작해서 생겼다.</p>
+<p><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/28334b1">28334b1</a>에서 영어 문장을 갱신·추가했고 <a href="release-history.html#public55">공개 55</a>에 반영했다. 회귀 테스트는 현재 소스의 한국어 문장을 읽어, 원문만 바뀌어도 실패한다. 강조 뒤 공백은 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/5008630">5008630</a>에서 옆 인라인 요소와 영어 단어가 맞닿으면 공백을 넣도록 고쳤다. <code>npm test</code> 1107/1107.</p>
+<p><strong>재검증</strong> 공개 55 실서버를 새 Chrome 프로필로 영어 6개 화면 크기에서 열었다. 성장과 골드 안내에 한국어 0줄, 받는 방법 문단은 귀환 시각·Lv.99 25%·할인 최대 20개가 영어로 표시됐다. 테스트판 5008630 로컬 빌드의 DEV ‘growthPair’·‘growthObserve’에서 ‘Sola · Keep growing’과 설명이 영어로 표시됐고(320·390·1280), 안내의 ‘cyclesbefore’ 붙음이 사라졌다. 남은 한국어는 DEV 도구 막대의 장면 이름뿐이다. 공개 55·56에는 공백 누락이 남아 있다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pub55-en-390-guide.jpg">공개 55 안내 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pre-5008630-en-390-growthPair.jpg">테스트판 성장 목표 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pre-5008630-en-390-guide.jpg">테스트판 안내 390</a> · <a href="sources.html#qa-public55-1220">검증 근거</a></p>
 <p><a id="qa011"></a></p>
 <h3 id="qa-011--영어-별-말풍선">QA-011 · 영어 별 말풍선</h3>
 <p>2026-12-19 최초 확인 · 테스트판 1cb07af(로컬 빌드) · <a href="sources.html#qa-design-1219">검사 조건</a>. <code>?dev=1</code> → 장면 ‘story’를 English로 열면 레몬 별 말풍선이 ‘“안녕! 창 너머 볼 거면 이쪽으로 and. Room 금 닦았어.”’로 표시된다. 영어 6개 화면 크기 모두 같다. 영문 원고(<a href="https://github.com/crazyjamy/dustgame/blob/1cb07af/web/en-stars.mjs">en-stars.mjs</a>)가 있는데 <a href="https://github.com/crazyjamy/dustgame/blob/1cb07af/web/dust-character.mjs#L86">말풍선 경로</a>에서 찾지 못하는 것으로 보인다. 공개판도 같은 코드지만 일반 플레이에서 이 대사가 나오는 조건은 미확인이다. 고친 뒤 DEV와 일반 은하계 화면에서 같은 별의 말풍선을 확인한다.</p>
 <p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-en-390-dev-story.jpg">테스트판 DEV 390</a></p>
+<p>2026-12-20 · <strong>원인</strong> 화면이 대사를 “…”로 감싸 한 텍스트 노드로 출력해 번역 표의 키와 맞지 않았다. 별 50종 중 47종의 첫 인사가 영어에서 섞였다. 따옴표 포함 키가 따로 있는 솔라 등 3종만 정상이었다.</p>
+<p><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/811ac89">811ac89</a>에서 번역 표에 없는 따옴표 문장은 안쪽 문장을 번역해 다시 감싸도록 고쳤고 <a href="release-history.html#public55">공개 55</a>에 반영했다.</p>
+<p><strong>재검증</strong> 테스트판 5008630 로컬 빌드에서 원래 경로(<code>?dev=1</code> → ‘story’, English)를 320·390·1280으로 열었다. 레몬 대사가 ‘Hello! Come over here to look out the window. I just polished it.’로 표시되고 화면에 한국어가 남지 않았다. 일반 플레이에서 새 별을 만나는 첫 인사는 기존 기록에 별이 늘어나 확인하지 않았다. 다음 새 프로필 검사에서 확인한다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pre-5008630-en-390-story.jpg">테스트판 DEV 390 수정 후</a> · <a href="sources.html#qa-public55-1220">검증 근거</a></p>
 <p><a id="qa013"></a></p>
 <h3 id="qa-013--주-버튼-높이">QA-013 · 주 버튼 높이</h3>
 <p>2026-12-19 · 테스트판 1cb07af(로컬 빌드) · <a href="sources.html#qa-design-1219">검사 조건</a>. DEV 장면 ‘stored’(모두 보관 중)의 ‘보관함에서 꺼내기 →’는 122×42px, ‘farewell’(마지막 관측 직전)의 ‘마지막 관측 완료하기’는 579×43px로, <a href="design/type-spacing.html#current-preview">글자와 여백</a>의 주요 행동 48px과 <code>--size-primary-touch-target: 48px</code>보다 낮다. 한영 6개 화면 크기 모두 같다. 12-18 13단계 검수에서도 같았다. 공개판은 같은 코드(<a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L513">꺼내기</a>, <a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L615">마지막 관측</a>)이며 실화면은 미측정이다. 고친 뒤 두 장면에서 높이 48px 이상과 주변 배치를 확인한다.</p>
@@ -240,6 +236,7 @@
 <p><a id="recent-qa"></a></p>
 <h2 id="최근-해결-5건">최근 해결 5건</h2>
 <ul>
+<li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · 영어 보관함 탭 이름</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · 도감 미발견 카드 단서의 단어 중간 줄바꿈</li>
 <li>2026-12-19 · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · 골드 생산 재개 시점과 모아 혜택 안내 정정</li>
 <li>2026-12-18 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · 모아 영입 가격 안내 정정</li>
