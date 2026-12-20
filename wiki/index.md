@@ -154,6 +154,8 @@
 
 2026-12-20 · [공개 57](release-history.md#public57) · QA-008·011 해결, DEV 장면 영어 이름
 
+2026-12-20 · [공개 59](release-history.md#public59) · 태양풍 감지기 기본 자리 이동
+
 2026-12-20 · [QA-014 테스트판 수정](qa.md#qa014) · 태양풍 감지기 기본 자리 이동
 
 2026-12-20 · [공개 58](release-history.md#public58) · iOS 탭 바 62pt와 노트북 하단 여백

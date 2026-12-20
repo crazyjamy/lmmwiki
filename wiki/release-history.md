@@ -6,6 +6,19 @@
 
 # 배포 이력
 
+<a id="public59"></a>
+
+## 2026-12-20 · 공개 59 · 태양풍 감지기 기본 자리 이동(QA-014)
+
+프로젝트 담당자 승인. 테스트판 [efd0a9c](https://github.com/crazyjamy/dustgame/commit/efd0a9c)를 공개 58 [8e87fe2](https://github.com/crazyjamy/dustgame/commit/8e87fe2) 위에 `cherry-pick -x`로 옮겼다([7a91bc2](https://github.com/crazyjamy/dustgame/commit/7a91bc2)). 충돌은 없었다. 빌드 값은 공개 전용 커밋 [114ae1a](https://github.com/crazyjamy/dustgame/commit/114ae1a)에서 갱신했다.
+
+- 변경: 태양풍 감지기 기본 자리를 (45, 18)에서 새 별 만나기 위 하늘 (44, −24)로 옮겼다. 직접 옮긴 위치는 유지된다.
+- 빌드: 1.13.81-7a91bc2b-public.59 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50592373503)
+- 공개판 `npm test`: 1089/1089(실패·건너뜀 0)
+- 테스트판 병합: [74a6107](https://github.com/crazyjamy/dustgame/commit/74a6107). `VERSION.json`은 테스트 값을 유지했고, 트리는 테스트판과 같다. `npm test` 1110/1110
+
+[공개판 검증](sources.md#public59)
+
 <a id="public58"></a>
 
 ## 2026-12-20 · 공개 58 · iOS 탭 바 62pt와 노트북 하단 여백
