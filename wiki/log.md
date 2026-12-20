@@ -17,6 +17,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="qa-i18n57-20261220"></a>
+
+## 2026-12-20 · 공개 57과 영어 번역 QA 종료
+
+프로젝트 담당자 요청. 영어 강조 옆 공백 수정을 [공개 57](release-history.md#public57)로 배포했다. 공개 57·58 실서버에서 재검증한 [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)·[QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)을 해결로 옮겼다. 13단계 UX 검수 D(영어 DEV 도구 막대의 장면 이름 섞임)는 QA 번호 없이 테스트판 [432d723](https://github.com/crazyjamy/dustgame/commit/432d723)에서 장면 선택 창과 같은 영어 이름을 쓰도록 고쳤다. DEV 장면은 테스트판 전용이라 공개 배포 대상이 아니다. [검증 근거](sources.md#qa-public57-1220)
+
 <a id="public58-20261220"></a>
 
 ## 2026-12-20 · 공개 58 · iOS 탭 바와 노트북 하단 여백
@@ -45,7 +51,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-20 · 영어 번역 QA 수정과 공개 55
 
-프로젝트 담당자 요청. 영어 화면의 한국어 섞임을 테스트판 [811ac89](https://github.com/crazyjamy/dustgame/commit/811ac89)·[28334b1](https://github.com/crazyjamy/dustgame/commit/28334b1)에서 고쳐 [공개 55](release-history.md#public55)로 배포했다. [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20)은 공개판 6개 화면 크기 재검증 후 해결로 옮겼다. [QA-011](qa.md#qa011)은 일반 플레이 첫 인사 확인이 남았다. [QA-008](qa.md#qa008)의 강조 뒤 공백은 테스트판 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)에서만 고쳐 공개 대기다. [검증 근거](sources.md#qa-public55-1220)
+프로젝트 담당자 요청. 영어 화면의 한국어 섞임을 테스트판 [811ac89](https://github.com/crazyjamy/dustgame/commit/811ac89)·[28334b1](https://github.com/crazyjamy/dustgame/commit/28334b1)에서 고쳐 [공개 55](release-history.md#public55)로 배포했다. [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20)은 공개판 6개 화면 크기 재검증 후 해결로 옮겼다. [QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)은 일반 플레이 첫 인사 확인이 남았다. [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)의 강조 뒤 공백은 테스트판 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)에서만 고쳐 공개 대기다. [검증 근거](sources.md#qa-public55-1220)
 
 <a id="qa012-preview-20261220"></a>
 
@@ -57,11 +63,11 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-20 · 디자인 검사 결과 QA 등록
 
-프로젝트 담당자 요청. 12-19 디자인·공통 컴포넌트 검사에서 고칠 문제 5건을 [QA-010~014](qa.md#issues)로 등록하고 [QA-008](qa.md#qa008)에 성장 안내 재현을 추가했다. [검사 근거](sources.md#qa-design-1219). 게임 코드 변경 없음.
+프로젝트 담당자 요청. 12-19 디자인·공통 컴포넌트 검사에서 고칠 문제 5건을 [QA-010~014](qa.md#issues)로 등록하고 [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)에 성장 안내 재현을 추가했다. [검사 근거](sources.md#qa-design-1219). 게임 코드 변경 없음.
 
 ## 2026-12-19 · 공개 54 골드 수령과 영어 안내 검사
 
-[QA-002-1](qa.md#qa002-1)에 수령 후 저장 결과를, [QA-008](qa.md#qa008)에 영어 여섯 화면 크기에서 재현한 결과를 추가했다. [검사 근거](sources.md#qa-play-1219)
+[QA-002-1](qa.md#qa002-1)에 수령 후 저장 결과를, [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)에 영어 여섯 화면 크기에서 재현한 결과를 추가했다. [검사 근거](sources.md#qa-play-1219)
 
 <a id="roadmap-structure-20261219"></a>
 
@@ -81,7 +87,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-19 · QA-002-1 골드 생산과 수령
 
-[QA-002 세부 점검표](qa.md#qa002)를 추가하고 [영어 안내 오류](qa.md#qa008)를 등록했다. 공개 54에 맞춰 [개요](overview.md)와 [재화 문서](currency-adventure.md#gold-qa002)의 골드 생산 재개와 모아 혜택 안내를 정정했다. [검사 근거](sources.md#qa002-gold) · [QA-009 해결](qa-2026-12.md#closed-qa-009-2026-12-19)
+[QA-002 세부 점검표](qa.md#qa002)를 추가하고 [영어 안내 오류](qa-2026-12.md#closed-qa-008-2026-12-20)를 등록했다. 공개 54에 맞춰 [개요](overview.md)와 [재화 문서](currency-adventure.md#gold-qa002)의 골드 생산 재개와 모아 혜택 안내를 정정했다. [검사 근거](sources.md#qa002-gold) · [QA-009 해결](qa-2026-12.md#closed-qa-009-2026-12-19)
 
 <a id="monthly-structure-20261219"></a>
 

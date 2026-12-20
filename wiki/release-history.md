@@ -25,6 +25,12 @@
 
 [공개판 검증](sources.md#public58)
 
+<a id="public57"></a>
+
+## 2026-12-20 · 공개 57 · 영어 강조 옆 공백
+
+프로젝트 담당자 승인. 테스트판에서 검증한 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)을 공개 56 위에 `cherry-pick -x`로 옮겼다([0246314](https://github.com/crazyjamy/dustgame/commit/0246314)). 빌드 값은 공개 전용 커밋 [bcb643e](https://github.com/crazyjamy/dustgame/commit/bcb643e)에서 1.13.81-02463142-public.57로 갱신했다. 바뀐 스타일이 없어 스타일 캐시는 그대로 두었다. 공개판 `npm test` 1086/1086, `build:web` 성공, GitHub Pages 배포 success. 직후 main을 `codex/vercel-preview`에 병합했다([83bcae3](https://github.com/crazyjamy/dustgame/commit/83bcae3), 테스트판 빌드 값 유지). [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [공개판 검증](sources.md#qa-public57-1220)
+
 <a id="public56"></a>
 
 ## 2026-12-20 · 공개 56 · 도감 단서 줄바꿈과 주 버튼 48px
@@ -35,7 +41,7 @@
 
 ## 2026-12-20 · 공개 55 · 영어 말풍선·보관함 탭·골드 안내 번역
 
-프로젝트 담당자 승인. 테스트판에서 검증한 [811ac89](https://github.com/crazyjamy/dustgame/commit/811ac89)(따옴표 말풍선)·[28334b1](https://github.com/crazyjamy/dustgame/commit/28334b1)(보관함 탭·성장 목표·골드 안내 영어 문장)을 `cherry-pick -x`로 옮겼다([d381ec2](https://github.com/crazyjamy/dustgame/commit/d381ec2) · [3227a24](https://github.com/crazyjamy/dustgame/commit/3227a24)). 빌드 값은 공개 전용 커밋 [c9c0cf7](https://github.com/crazyjamy/dustgame/commit/c9c0cf7)에서 1.13.81-3227a24a-public.55로 갱신했다. 바뀐 스타일이 없어 스타일 캐시는 그대로 두었다. 공개판 `npm test` 1083/1083, `build:web` 성공, GitHub Pages 배포 success. 직후 main을 `codex/vercel-preview`에 병합했다([50ff7f8](https://github.com/crazyjamy/dustgame/commit/50ff7f8), 테스트판 빌드 값 유지). [QA-008](qa.md#qa008) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa.md#qa011) · [공개판 검증](sources.md#qa-public55-1220)
+프로젝트 담당자 승인. 테스트판에서 검증한 [811ac89](https://github.com/crazyjamy/dustgame/commit/811ac89)(따옴표 말풍선)·[28334b1](https://github.com/crazyjamy/dustgame/commit/28334b1)(보관함 탭·성장 목표·골드 안내 영어 문장)을 `cherry-pick -x`로 옮겼다([d381ec2](https://github.com/crazyjamy/dustgame/commit/d381ec2) · [3227a24](https://github.com/crazyjamy/dustgame/commit/3227a24)). 빌드 값은 공개 전용 커밋 [c9c0cf7](https://github.com/crazyjamy/dustgame/commit/c9c0cf7)에서 1.13.81-3227a24a-public.55로 갱신했다. 바뀐 스타일이 없어 스타일 캐시는 그대로 두었다. 공개판 `npm test` 1083/1083, `build:web` 성공, GitHub Pages 배포 success. 직후 main을 `codex/vercel-preview`에 병합했다([50ff7f8](https://github.com/crazyjamy/dustgame/commit/50ff7f8), 테스트판 빌드 값 유지). [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa-2026-12.md#closed-qa-011-2026-12-20) · [공개판 검증](sources.md#qa-public55-1220)
 
 <a id="weight54"></a>
 

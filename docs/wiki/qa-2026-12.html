@@ -22,6 +22,24 @@
 </ul>
 <!-- 새 기록은 이 아래 최신순으로 추가한다. 제목 형식은 AGENTS.md 참조. -->
 
+<p><a id="closed-qa-008-2026-12-20"></a></p>
+<h2 id="2026-12-20--qa-008--영어-성장과-골드-안내"><span class="heading-date">2026-12-20</span>QA-008 · 영어 성장과 골드 안내</h2>
+<ul>
+<li><strong>발견</strong> 2026-12-19 · P1 · I18N. 영어 ‘Growth and gold guide → How to collect’에 ‘머리 위’, ‘수령해요’ 등이 남고 귀환 시각과 첫 수령 보너스 조건이 섞였다. 공개 54와 테스트판, 영어 6개 화면 크기 모두에서 재현했다. 12-20 디자인 검사에서 나리의 ‘성장 이어가기’ 목표(‘Sola · Grown 이어가기’)와 강조 뒤 공백 누락(‘cyclesbefore’)도 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-002/main-en.png">수정 전 공개판</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-en-390-dev-growthPair.jpg">수정 전 성장 목표</a></li>
+<li><strong>원인</strong> 번역 표의 키는 문장 전체가 같아야 한다. 받는 방법 문단은 <a href="https://github.com/crazyjamy/dustgame/commit/009629f">009629f</a>(12-18), 확장 비용 문단은 <a href="https://github.com/crazyjamy/dustgame/commit/23fe526">23fe526</a>(12-13)에서 한국어만 바뀌어 영어 키가 옛 문장으로 남았다. ‘성장 이어가기’ 목표는 제목과 설명 11개에 영어가 없었다. 공백 누락은 한국어 조사가 굵은 글씨에 바로 붙어(<code>&lt;/b&gt;까지만</code>) 다음 텍스트 노드가 공백 없이 시작해서 생겼다.</li>
+<li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/28334b1">28334b1</a>에서 영어 문장을 갱신·추가하고, 현재 소스의 한국어 문장을 읽어 원문 변경 시 실패하는 회귀 테스트를 추가했다. <a href="https://github.com/crazyjamy/dustgame/commit/5008630">5008630</a>에서는 옆 인라인 요소와 영어 단어가 맞닿으면 공백을 넣도록 고쳤다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public55">공개 55</a>(번역)와 <a href="release-history.html#public57">공개 57</a>(공백)에 반영했다.</li>
+<li><strong>재검증</strong> 공개 58 실서버를 새 Chrome 프로필로 같은 경로(은하계로 가기 → 설정 English → Growth and gold guide)에서 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080으로 열었다. 안내에 한국어 0줄, ‘production cycles before resting’으로 띄어 쓰였고 받는 방법 문단은 귀환 시각·Lv.99 25%·할인 최대 20개가 영어로 표시됐다. ‘Sola · Keep growing’ 목표는 테스트판 로컬 빌드 DEV ‘growthPair’·‘growthObserve’에서 확인했다. 일반 플레이에서 이 목표가 나오는 저장은 만들지 않았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub58-en-320-guide.jpg">공개 58 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub58-en-1920-guide.jpg">공개 58 1920</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pre-5008630-en-390-growthPair.jpg">테스트판 성장 목표</a> · <a href="sources.html#qa-public57-1220">검증 근거</a></li>
+</ul>
+<p><a id="closed-qa-011-2026-12-20"></a></p>
+<h2 id="2026-12-20--qa-011--영어-별-말풍선"><span class="heading-date">2026-12-20</span>QA-011 · 영어 별 말풍선</h2>
+<ul>
+<li><strong>발견</strong> 2026-12-19 · P2 · I18N. 테스트판 DEV ‘story’를 English로 열면 레몬 대사가 ‘“안녕! 창 너머 볼 거면 이쪽으로 and. Room 금 닦았어.”’로 표시됐다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-en-390-dev-story.jpg">수정 전 화면</a></li>
+<li><strong>원인</strong> 화면이 대사를 “…”로 감싸 한 텍스트 노드로 출력해 번역 표의 키와 맞지 않았다. 별 50종 중 47종의 첫 인사가 영어에서 섞였고, 따옴표 포함 키가 따로 있는 솔라 등 3종만 정상이었다.</li>
+<li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/811ac89">811ac89</a>에서 번역 표에 없는 따옴표 문장은 안쪽 문장을 번역해 다시 감싸도록 고치고 50종 회귀 테스트를 추가했다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public55">공개 55</a>에 반영했다.</li>
+<li><strong>재검증</strong> 원래 경로는 테스트판 로컬 빌드 DEV ‘story’에서 320·390·1280으로 확인했다. 일반 플레이는 공개 57 실서버를 새 Chrome 프로필로 열어 은하계로 가기 → 설정 English → 새 별 만나기 → Meet a surprise star로 새 별을 만났다. ISON(320), Dark Nebula(390), Triton(1280)의 첫 인사가 영어 한 문장으로 표시되고 한국어가 남지 않았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub57-en-390-greeting.jpg">공개 57 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub57-en-320-greeting.jpg">공개 57 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pre-5008630-en-390-story.jpg">테스트판 DEV</a> · <a href="sources.html#qa-public57-1220">검증 근거</a></li>
+</ul>
 <p><a id="closed-qa-010-2026-12-20"></a></p>
 <h2 id="2026-12-20--qa-010--영어-보관함-탭-이름"><span class="heading-date">2026-12-20</span>QA-010 · 영어 보관함 탭 이름</h2>
 <ul>
@@ -45,7 +63,7 @@
 <ul>
 <li><strong>발견</strong> 2026-12-19 · P2 · DOC. <a href="qa.html#qa002-1">QA-002-1</a>에서 현재 안내에 예전 귀환 보상 수령 기준과 테스트판 한정 표기가 남은 것을 확인했다.</li>
 <li><strong>수정</strong> <a href="overview.html">게임 개요</a>와 <a href="currency-adventure.html#gold-qa002">재화와 모험</a>에 예정 귀환 시각과 실제 수령 가능 시점을 구분했다. 공개판의 모아 첫 생산분 보너스와 관측 재료 할인도 반영했다. <a href="https://github.com/crazyjamy/lmmwiki/commit/3ff456f">수정 커밋 3ff456f</a></li>
-<li><strong>재검증</strong> 2026-12-19 공개 웹 위키 두 문서의 수정 문구와 <a href="sources.html#qa002-gold">검증 근거</a>를 확인했다. 게임 코드는 변경하지 않았다. <a href="qa.html#qa008">영어 안내 문제</a>는 별도 진행 중이다.</li>
+<li><strong>재검증</strong> 2026-12-19 공개 웹 위키 두 문서의 수정 문구와 <a href="sources.html#qa002-gold">검증 근거</a>를 확인했다. 게임 코드는 변경하지 않았다. <a href="qa-2026-12.html#closed-qa-008-2026-12-20">영어 안내 문제</a>는 별도 진행 중이다.</li>
 </ul>
 <p><a id="closed-qa-001-2026-12-18"></a></p>
 <h2 id="2026-12-18--qa-001--모아-영입-가격-안내-정정"><span class="heading-date">2026-12-18</span>QA-001 · 모아 영입 가격 안내 정정</h2>
@@ -56,7 +74,7 @@
 <li><strong>종료</strong> 공개 웹 위키 한국어 HTML에서 개요·나리·재화 안내와 가격 링크를 확인했다. 문서만 변경했으며 게임 배포와 기기별 실플레이는 진행하지 않았다.</li>
 </ul>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</a></li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-008--영어-성장과-골드-안내">QA-008 · 영어 성장과 골드 안내</a></li><li><a href="#2026-12-20--qa-011--영어-별-말풍선">QA-011 · 영어 별 말풍선</a></li><li><a href="#2026-12-20--qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</a></li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>

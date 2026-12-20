@@ -6,11 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="qa-public57-1220"></a>
+
+## 2026-12-20 · 공개 57·58 영어 번역 검증과 DEV 장면 이름
+
+공개 57(1.13.81-02463142-public.57) 실서버를 새 Chrome 프로필(playwright-core, 설치된 Chrome)로 열어 영어 터치 320×568·390×844, PC 1280×800에서 새 별을 만나 첫 인사를 확인했다. 성장과 골드 안내의 공백은 이어서 배포된 공개 58(1.13.81-8f107d53-public.58)에서 영어 6개 화면 크기로 다시 확인했다. 사용자의 기존 기록은 쓰지 않았다. 테스트판 DEV 장면 이름은 [432d723](https://github.com/crazyjamy/dustgame/commit/432d723)을 로컬에서 빌드해 390 영어로 37개 장면을 모두 열고 도구 막대의 이름을 확인했다. [첫 인사 검사](../raw/2026-12-20-public57/greet.mjs) · [안내 검사](../raw/2026-12-20-public55/check55.mjs) · [DEV 이름 검사](../raw/2026-12-20-public57/devlabels.mjs) · [화면](../raw/2026-12-20-public57/) · [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)
+
 <a id="qa-public55-1220"></a>
 
 ## 2026-12-20 · 공개 55와 테스트판 번역 수정 검증
 
-[공개 게임](https://crazyjamy.github.io/dustgame/)이 1.13.81-3227a24a-public.55를 제공하는 동안 새 Chrome 프로필(playwright-core, 설치된 Chrome)로 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080을 열었다. 보관함 탭 이름과 성장과 골드 안내의 한국어 줄 수, 강조 뒤 단어 붙음을 셌다. 테스트판은 인증 보호로 열리지 않아 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)을 로컬에서 빌드해 DEV ‘story’·‘growthPair’·‘growthObserve’와 안내를 320·390·1280으로 열었다. 사용자의 기존 기록은 쓰지 않았다. 디자인 브라우저 검사는 수정 전후 모두 320 한영 2건이 말풍선 대기 시간 초과로 실패하고 나머지 8건은 통과했다. [검사 스크립트](../raw/2026-12-20-public55/check55.mjs) · [DEV 검사 스크립트](../raw/2026-12-20-public55/checkdev.mjs) · [화면](../raw/2026-12-20-public55/) · [QA-008](qa.md#qa008) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa.md#qa011)
+[공개 게임](https://crazyjamy.github.io/dustgame/)이 1.13.81-3227a24a-public.55를 제공하는 동안 새 Chrome 프로필(playwright-core, 설치된 Chrome)로 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080을 열었다. 보관함 탭 이름과 성장과 골드 안내의 한국어 줄 수, 강조 뒤 단어 붙음을 셌다. 테스트판은 인증 보호로 열리지 않아 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)을 로컬에서 빌드해 DEV ‘story’·‘growthPair’·‘growthObserve’와 안내를 320·390·1280으로 열었다. 사용자의 기존 기록은 쓰지 않았다. 디자인 브라우저 검사는 수정 전후 모두 320 한영 2건이 말풍선 대기 시간 초과로 실패하고 나머지 8건은 통과했다. [검사 스크립트](../raw/2026-12-20-public55/check55.mjs) · [DEV 검사 스크립트](../raw/2026-12-20-public55/checkdev.mjs) · [화면](../raw/2026-12-20-public55/) · [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)
 
 <a id="public58"></a>
 
@@ -34,19 +40,19 @@ iOS 앱 탭 바는 앱 빌드가 필요해 확인하지 않았다.
 
 ## 2026-12-19 · 디자인·공통 컴포넌트 검사
 
-공개 54([실서버](https://crazyjamy.github.io/dustgame/), 빌드 1.13.81-933093c6-public.54, main 810dd63)와 테스트판 1cb07af를 검사했다. 테스트 배포판은 인증 보호로 열리지 않아 같은 커밋을 로컬에서 실행했다. 새 Chrome 프로필에서 모바일 터치 320×568·375×667·390×844·430×932(390·430은 안전 영역 위 59·아래 34px)와 PC 1280×800·1920×1080을 한영으로 열었다. 동작 줄이기를 켜고 시각을 2026-12-18 18:00(한국)에 고정했다. 일반 화면 7종과 테스트판 DEV 장면 37종, 총 612화면이다. 글자 굵기는 공개 53(7298f15)과 계산값 1,072건이 모두 같았다. 가로 넘침·잘림은 없었다. [QA-008](qa.md#qa008) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa.md#qa011) · [QA-012](qa-2026-12.md#closed-qa-012-2026-12-20) · [QA-013](qa.md#qa013) · [QA-014](qa.md#qa014) · [화면](../raw/2026-12-19-qa-design/)
+공개 54([실서버](https://crazyjamy.github.io/dustgame/), 빌드 1.13.81-933093c6-public.54, main 810dd63)와 테스트판 1cb07af를 검사했다. 테스트 배포판은 인증 보호로 열리지 않아 같은 커밋을 로컬에서 실행했다. 새 Chrome 프로필에서 모바일 터치 320×568·375×667·390×844·430×932(390·430은 안전 영역 위 59·아래 34px)와 PC 1280×800·1920×1080을 한영으로 열었다. 동작 줄이기를 켜고 시각을 2026-12-18 18:00(한국)에 고정했다. 일반 화면 7종과 테스트판 DEV 장면 37종, 총 612화면이다. 글자 굵기는 공개 53(7298f15)과 계산값 1,072건이 모두 같았다. 가로 넘침·잘림은 없었다. [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa-2026-12.md#closed-qa-011-2026-12-20) · [QA-012](qa-2026-12.md#closed-qa-012-2026-12-20) · [QA-013](qa.md#qa013) · [QA-014](qa.md#qa014) · [화면](../raw/2026-12-19-qa-design/)
 
 <a id="qa-play-1219"></a>
 
 ## 2026-12-19 · 공개 54 플레이 검사
 
-[공개 게임](https://crazyjamy.github.io/dustgame/) · [빌드 정보](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-933093c6-public.54. 새 Chrome 프로필에서 모바일 터치와 PC를 에뮬레이션했다. [솔라 골드 수령](qa.md#qa002-1) · [영어 안내](qa.md#qa008). 테스트 배포판은 로그인 화면으로 이동해 확인하지 못했다.
+[공개 게임](https://crazyjamy.github.io/dustgame/) · [빌드 정보](https://crazyjamy.github.io/dustgame/VERSION.json) 1.13.81-933093c6-public.54. 새 Chrome 프로필에서 모바일 터치와 PC를 에뮬레이션했다. [솔라 골드 수령](qa.md#qa002-1) · [영어 안내](qa-2026-12.md#closed-qa-008-2026-12-20). 테스트 배포판은 로그인 화면으로 이동해 확인하지 못했다.
 
 <a id="qa002-gold"></a>
 
 ## 2026-12-19 · QA-002-1 골드 생산과 수령
 
-[공개 54](https://github.com/crazyjamy/dustgame/tree/810dd63/web) · [테스트판](https://github.com/crazyjamy/dustgame/tree/1cb07af/web) · [생산 재개와 모아 혜택 변경](https://github.com/crazyjamy/dustgame/commit/009629f) · [한영 화면](qa.md#qa008)
+[공개 54](https://github.com/crazyjamy/dustgame/tree/810dd63/web) · [테스트판](https://github.com/crazyjamy/dustgame/tree/1cb07af/web) · [생산 재개와 모아 혜택 변경](https://github.com/crazyjamy/dustgame/commit/009629f) · [한영 화면](qa-2026-12.md#closed-qa-008-2026-12-20)
 
 각 커밋 루트에서 [시각별 검사 스크립트](../raw/2026-12-19-qa-002/check.mjs)를 Node로 실행하고 `node --test tests/economy-rebalance.test.mjs tests/economy-support.test.mjs tests/trip-gold-clock.test.mjs`를 실행했다. [공개판](../raw/2026-12-19-qa-002/main.txt)과 [테스트판](../raw/2026-12-19-qa-002/vercel-preview.txt) 각각 시각 6개 일치, 관련 테스트 21건 통과, 실패·건너뜀 0건. 화면은 각 커밋의 web 폴더를 로컬에서 열어 확인했다.
 
