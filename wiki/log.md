@@ -23,6 +23,12 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 프로젝트 담당자 요청. 영어 강조 옆 공백 수정을 [공개 57](release-history.md#public57)로 배포했다. 공개 57·58 실서버에서 재검증한 [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)·[QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)을 해결로 옮겼다. 13단계 UX 검수 D(영어 DEV 도구 막대의 장면 이름 섞임)는 QA 번호 없이 테스트판 [432d723](https://github.com/crazyjamy/dustgame/commit/432d723)에서 장면 선택 창과 같은 영어 이름을 쓰도록 고쳤다. DEV 장면은 테스트판 전용이라 공개 배포 대상이 아니다. [검증 근거](sources.md#qa-public57-1220)
 
+<a id="qa014-preview-20261220"></a>
+
+## 2026-12-20 · QA-014 테스트판 수정
+
+프로젝트 담당자 결정. 태양풍 감지기 기본 자리를 테스트판 [efd0a9c](https://github.com/crazyjamy/dustgame/commit/efd0a9cd89c38cc6d6763dee49e1c4cae653a601)에서 새 별 만나기 위 하늘(44, −24)로 옮겼다. 320·375에서 설치물 중앙이 새 별 만나기에 가리던 문제가 사라졌다. npm test 1108/1108, Vercel success. 공개판은 바꾸지 않았다. [기록](qa.md#qa014)
+
 <a id="public58-20261220"></a>
 
 ## 2026-12-20 · 공개 58 · iOS 탭 바와 노트북 하단 여백

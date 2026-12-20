@@ -89,8 +89,8 @@
 <tr>
 <td>QA-014</td>
 <td>P2 · UI</td>
-<td>재분류·결정 필요</td>
-<td>너비 39px는 측정 오탐이었다. 기존 투명 누름 영역이 44px를 확보한다. 남은 문제는 320·375 화면에서 ‘새 별 만나기’ 빛이 ‘태양풍 감지기’ 중앙을 덮는 겹침이다. 배치나 겹침 순서는 프로젝트 담당자가 결정해야 한다. <a href="#qa014">측정과 화면</a></td>
+<td>수정 완료·검증 대기</td>
+<td>320·375 화면에서 ‘새 별 만나기’가 ‘태양풍 감지기’ 중앙을 덮었다(너비 39px 판정은 측정 오탐). 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/efd0a9cd89c38cc6d6763dee49e1c4cae653a601">efd0a9c</a>에서 기본 자리를 새 별 만나기 위 하늘로 옮겼다. 테스트 배포 화면, 실기기 확인, 공개 승인이 남았다. <a href="#qa014">측정과 수정</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -240,6 +240,26 @@
 </table></div>
 <p>320·375 guest에서는 기본 배치의 태양풍 감지기가 ‘새 별 만나기’ 아래에 놓여 중앙을 누르면 새 별 만나기가 열린다. 별 50마리 장면의 겹침은 별을 설치물 위에 두는 현재 순서에 따른 것이다. 설치물 기본 위치를 옮길지, 빛 장식이 누름을 받지 않게 할지, 현행을 유지할지 정해야 한다. 정하면 같은 장면에서 중앙 지점의 누름 대상을 다시 확인한다. 실기기 확인도 남아 있다.</p>
 <p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/preview-07e5bc9-ko-375-dev-guest.jpg">테스트판 guest 375</a></p>
+<p>2026-12-20 · 프로젝트 담당자가 ‘기본 위치 이동’을 골랐다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/efd0a9cd89c38cc6d6763dee49e1c4cae653a601">efd0a9c</a>에서 태양풍 감지기 기본 자리를 (45, 18)에서 (44, −24)로 옮겼다. 새 자리는 새 별 만나기 바로 위 하늘이다.</p>
+<p>자리를 고른 방법: 320·375·390·430·1280의 손님·은하계·빈 장면에서 다음과 모두 겹치지 않는 자리를 찾았다. 이 가운데 기존 위치에 가장 가까운 곳을 골랐다.</p>
+<ul>
+<li>새 별 만나기 버튼과 빛</li>
+<li>별빛 창가·루미 등 은하계의 버튼</li>
+<li>다른 설치물 19종의 기본 자리</li>
+<li>이 설치물을 좋아하는 별이 놓일 자리</li>
+</ul>
+<p>지면에는 조건에 맞는 자리가 없었다. 지면 후보는 모두 모래시계·프리즘 기본 자리와 겹쳤다.</p>
+<p>검증:</p>
+<ul>
+<li>설치물 중앙과 좌우 ±20px: 손님·별 50마리 장면, 4개 화면 크기 모두 설치물이 눌렸다(수정 전 320·375 손님은 새 별 만나기). <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/preview-efd0a9c-decor-hit.json">원자료</a></li>
+<li>한영 6개 화면 크기 540화면(DEV 포함): 겹침이 14건 줄었고 새로 생긴 겹침·잘림·넘침·안전 영역 문제는 없다.</li>
+<li>이 설치물을 좋아하는 별(솔방울·물웅덩이·바다거품·불꽃)의 자동 배치: 새 별 만나기와의 겹침이 19건에서 8건으로 줄었다. 320에서 별 1마리일 때는 수정 전후 모두 겹친다.</li>
+<li><code>npm test</code> 1108/1108(실패·건너뜀 0), 회귀 테스트 <code>tests/windchime-default-spot.test.mjs</code> 추가, Vercel success</li>
+<li>Design checks는 기존 320 말풍선 대기 실패만 남았다(직전 커밋에서도 같음).</li>
+</ul>
+<p>영향: 설치물 위치를 직접 옮긴 저장은 그대로다. 옮기지 않은 기존 저장은 새 기본 자리로 옮겨 보인다. 이 설치물을 좋아하는 별도 하늘 쪽 자리에 자동 배치된다.</p>
+<p>남은 확인: 테스트 배포 화면(인증 보호), 실기기 터치, 공개 승인</p>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/preview-efd0a9c-ko-320-dev-guest.jpg">수정 후 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/preview-efd0a9c-ko-1280-dev-guest.jpg">수정 후 1280</a></p>
 <p><a id="recent-qa"></a></p>
 <h2 id="최근-해결-5건">최근 해결 5건</h2>
 <ul>
