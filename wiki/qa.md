@@ -44,7 +44,7 @@
 | QA-010 | P1 · I18N | 신규 발견 | 영어 보관함의 첫 탭 이름이 ‘쉬고 있는 · Star’로 섞여 표시된다. 공개 54 실서버에서 6개 화면 크기 모두 재현. [재현과 화면](#qa010) |
 | QA-011 | P2 · I18N | 신규 발견 | 영어 별 말풍선에 한국어가 섞인다(‘안녕! 창 너머 볼 거면 이쪽으로 and. Room 금 닦았어.’). 테스트판 DEV에서 확인, 일반 플레이 경로는 미확인. [재현과 화면](#qa011) |
 | QA-012 | P2 · UI | 수정 완료·검증 대기 | 별 도감의 미발견 카드 단서 문장이 한국어 어절 중간에서 줄바꿈된다(‘자리에/서’, ‘모아보/세요’). 테스트판 [2a1296d](https://github.com/crazyjamy/dustgame/commit/2a1296d8814585a4739c5fe1fa45f324d8cecbbf)에서 수정했다. 테스트 배포 화면 확인과 공개 승인이 남았다. [재현과 수정](#qa012) |
-| QA-013 | P2 · UI | 신규 발견 | ‘보관함에서 꺼내기 →’(42px)와 ‘마지막 관측 완료하기’(43px) 주 버튼이 주요 행동 기준 48px보다 낮다. [재현과 측정](#qa013) |
+| QA-013 | P2 · UI | 수정 완료·검증 대기 | ‘보관함에서 꺼내기 →’(42px)와 ‘마지막 관측 완료하기’(43px) 주 버튼이 주요 행동 기준 48px보다 낮다. 테스트판 [1b8ab7a](https://github.com/crazyjamy/dustgame/commit/1b8ab7a39ee3fc7ff08b4e90839d33080f10547d)에서 공통 큰 행동 크기로 고쳤다. 테스트 배포 화면 확인과 공개 승인이 남았다. [재현과 수정](#qa013) |
 | QA-014 | P2 · UI | 신규 발견 | 설치물 ‘태양풍 감지기’(39×62)와 ‘펄서 시계’(39×55)의 누르는 영역 너비가 기본 행동 기준 44px보다 좁다. [재현과 측정](#qa014) |
 
 <a id="qa002"></a>
@@ -132,6 +132,10 @@ GitHub의 Design checks는 실패했다. `test:design:browser`의 320 한영 단
 2026-12-19 · 테스트판 1cb07af(로컬 빌드) · [검사 조건](sources.md#qa-design-1219). DEV 장면 ‘stored’(모두 보관 중)의 ‘보관함에서 꺼내기 →’는 122×42px, ‘farewell’(마지막 관측 직전)의 ‘마지막 관측 완료하기’는 579×43px로, [글자와 여백](design/type-spacing.md#current-preview)의 주요 행동 48px과 `--size-primary-touch-target: 48px`보다 낮다. 한영 6개 화면 크기 모두 같다. 12-18 13단계 검수에서도 같았다. 공개판은 같은 코드([꺼내기](https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L513), [마지막 관측](https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L615))이며 실화면은 미측정이다. 고친 뒤 두 장면에서 높이 48px 이상과 주변 배치를 확인한다.
 
 [보관함에서 꺼내기](../raw/2026-12-19-qa-design/pre-ko-390-dev-stored.jpg) · [마지막 관측 완료하기](../raw/2026-12-19-qa-design/pre-ko-390-dev-farewell.jpg)
+
+2026-12-20 · 테스트판 [1b8ab7a](https://github.com/crazyjamy/dustgame/commit/1b8ab7a39ee3fc7ff08b4e90839d33080f10547d)에서 두 버튼에 공통 큰 행동 역할 `action-large`(`--size-action-large` 48px)를 붙였다. 회귀 테스트 `tests/primary-action-height.test.mjs`를 추가했다. `npm test`는 1106개 모두 통과했다(실패·건너뜀 0). Vercel 배포는 success이다. 같은 커밋을 로컬 Chrome에서 열어 한영 6개 화면 크기, DEV를 포함한 540화면을 다시 측정했다. 44px 미만 버튼에서 두 버튼이 빠졌고, 남은 것은 [QA-014](#qa014)의 설치물 두 개뿐이다. 가로 넘침·잘림·겹침 수는 수정 전과 같다. 테스트 배포 주소는 인증 보호로 열지 못해 배포 화면은 미확인이다. 공개판은 바꾸지 않았다. GitHub Design checks는 [QA-012](#qa012)에 적은 320 말풍선 대기 실패만 같은 내용으로 남았다.
+
+[수정 후 보관함에서 꺼내기](../raw/2026-12-20-qa-013/preview-1b8ab7a-ko-390-dev-stored.jpg) · [수정 후 마지막 관측 완료하기](../raw/2026-12-20-qa-013/preview-1b8ab7a-ko-390-dev-farewell.jpg)
 
 <a id="qa014"></a>
 
