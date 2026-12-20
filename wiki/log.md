@@ -35,6 +35,12 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 프로젝트 담당자 요청. 영어 강조 옆 공백 수정을 [공개 57](release-history.md#public57)로 배포했다. 공개 57·58 실서버에서 재검증한 [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20)·[QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)을 해결로 옮겼다. 13단계 UX 검수 D(영어 DEV 도구 막대의 장면 이름 섞임)는 QA 번호 없이 테스트판 [432d723](https://github.com/crazyjamy/dustgame/commit/432d723)에서 장면 선택 창과 같은 영어 이름을 쓰도록 고쳤다. DEV 장면은 테스트판 전용이라 공개 배포 대상이 아니다. [검증 근거](sources.md#qa-public57-1220)
 
+<a id="design-checks-20261220"></a>
+
+## 2026-12-20 · Design checks 320 말풍선 실패 원인과 조치
+
+테스트판 GitHub Design checks가 320 단계 `.selected .life-bubble` 대기에서 실패했다. 선택한 Lv.5 이상 별은 (한국 날짜 + UID) % 4가 0인 날 일부러 말하지 않는다(`daily-bond` baseline). 검사가 실제 날짜를 써서 나흘에 하루 실패했고, 12-20이 그날이었다. 게임 동작은 바꾸지 않았다. 검사 스크립트만 [8110d9e](https://github.com/crazyjamy/dustgame/commit/8110d9e)에서 말하는 날(phase 1)로 시계를 고정했다. 오늘과 +1~3일로 시계를 옮겨 10/10 통과했고, npm test 1110/1110, [Design checks 성공](https://github.com/crazyjamy/dustgame/actions/runs/50615304997).
+
 <a id="qa014-close-20261220"></a>
 
 ## 2026-12-20 · QA-014 종료
