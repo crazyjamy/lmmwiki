@@ -101,8 +101,8 @@
 <tr>
 <td>QA-012</td>
 <td>P2 · UI</td>
-<td>신규 발견</td>
-<td>별 도감의 미발견 카드 단서 문장이 한국어 어절 중간에서 줄바꿈된다(‘자리에/서’, ‘모아보/세요’). 두 버전, 한국어 6개 화면 크기 모두. <a href="#qa012">재현과 화면</a></td>
+<td>수정 완료·검증 대기</td>
+<td>별 도감의 미발견 카드 단서 문장이 한국어 어절 중간에서 줄바꿈된다(‘자리에/서’, ‘모아보/세요’). 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/2a1296d8814585a4739c5fe1fa45f324d8cecbbf">2a1296d</a>에서 수정했다. 테스트 배포 화면 확인과 공개 승인이 남았다. <a href="#qa012">재현과 수정</a></td>
 </tr>
 <tr>
 <td>QA-013</td>
@@ -236,6 +236,9 @@
 <h3 id="qa-012--미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 미발견 카드 단서의 단어 중간 줄바꿈</h3>
 <p>2026-12-19 최초 확인 · <a href="sources.html#qa-design-1219">검사 조건</a>. 새 저장에서 한국어로 은하계로 가기 → 하단 ‘모은 별’ → 별 도감을 연다. 미발견 카드의 단서 문장이 ‘혜성 얼음이 남은 자리에 / 서 포근한 기운을 모아보 / 세요.’처럼 어절 중간에서 끊긴다. 공개 54 실서버와 테스트판 모두 한국어 6개 화면 크기에서 재현했다(자동 측정 20종 이상). 공개 53(7298f15)에서도 같으므로 글자 굵기 전환으로 생긴 문제는 아니다. 같은 문장이 나리 ‘별 단서’ 카드처럼 넓은 곳에서는 정상이다. <code>.dust-card.undiscovered p</code>에 다른 컴포넌트와 같은 <code>word-break: keep-all</code>을 적용하는 방안을 검토하고, 고친 뒤 320과 1920에서 줄 수와 카드 높이를 함께 확인한다.</p>
 <p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-ko-390-collection.jpg">공개판 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-ko-1920-collection.jpg">공개판 1920</a></p>
+<p>2026-12-20 · 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/2a1296d8814585a4739c5fe1fa45f324d8cecbbf">2a1296d</a>에서 미발견 카드 단서에 <code>word-break: keep-all</code>과 <code>overflow-wrap: break-word</code>를 적용했다. <code>collection-layout.css</code> 캐시 버전을 갱신하고 회귀 테스트 <code>tests/catalog-hint-wrap.test.mjs</code>를 추가했다. <code>npm test</code>는 1105개 모두 통과했다(실패·건너뜀 0). Vercel 배포는 success이다. 같은 커밋을 로컬 Chrome에서 열어 한영 6개 화면 크기, 96화면을 다시 측정했다. 단어 중간 분리 0건(수정 전 23종), 가로 넘침·잘림 0건이다. 테스트 배포 주소는 인증 보호로 열지 못해 배포 화면은 미확인이다. 공개판은 바꾸지 않았다.</p>
+<p>GitHub의 Design checks는 실패했다. <code>test:design:browser</code>의 320 한영 단계에서 <code>.selected .life-bubble</code>을 기다리다 시간 초과됐다. 이 수정과 무관하다. 수정 전 커밋 50ff7f8에서도 같은 실패가 났고, 12-18에 통과한 1cb07af도 오늘 로컬에서 같은 실패를 재현했다. 날짜에 따라 말풍선이 달라지는 검사 조건으로 보이며 원인은 미확인이다.</p>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-012/preview-2a1296d-ko-390-collection.jpg">수정 후 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-012/preview-2a1296d-ko-320-collection.jpg">수정 후 320</a></p>
 <p><a id="qa013"></a></p>
 <h3 id="qa-013--주-버튼-높이">QA-013 · 주 버튼 높이</h3>
 <p>2026-12-19 · 테스트판 1cb07af(로컬 빌드) · <a href="sources.html#qa-design-1219">검사 조건</a>. DEV 장면 ‘stored’(모두 보관 중)의 ‘보관함에서 꺼내기 →’는 122×42px, ‘farewell’(마지막 관측 직전)의 ‘마지막 관측 완료하기’는 579×43px로, <a href="design/type-spacing.html#current-preview">글자와 여백</a>의 주요 행동 48px과 <code>--size-primary-touch-target: 48px</code>보다 낮다. 한영 6개 화면 크기 모두 같다. 12-18 13단계 검수에서도 같았다. 공개판은 같은 코드(<a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L513">꺼내기</a>, <a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L615">마지막 관측</a>)이며 실화면은 미측정이다. 고친 뒤 두 장면에서 높이 48px 이상과 주변 배치를 확인한다.</p>
