@@ -21,7 +21,7 @@ class HistoryTest(unittest.TestCase):
             for row in recent:
                 name, anchor = row.split('](')[1].split(')')[0].split('#')
                 self.assertIn(f'id="{anchor}"', render_qa(folder, name, ''))
-            self.assertEqual(render_qa(folder, 'qa-history.md', '<!-- qa-months -->').count('3건'), 2)
+            self.assertEqual(render_qa(folder, 'qa.md', '<!-- qa-months -->').count('3건'), 2)
             path.write_text('## 2026-12-15 · QA-009 · 검증')
             with self.assertRaises(ValueError):
                 render_qa(folder, 'qa.md', source)

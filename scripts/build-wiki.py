@@ -209,7 +209,9 @@ def page_sidebar(destination, sections=()):
             target = nav_target(key)
             href = relative_url(destination, target)
             current = destination == target
-            attr = ' aria-current="page"' if current else ''
+            # 월별 QA 해결 이력은 메뉴에 따로 두지 않고 QA 문서 아래에 속한 것으로 표시한다
+            inside = key == 'wiki/qa.md' and re.fullmatch(r'qa-\d{4}-\d\d\.html', destination.name)
+            attr = ' aria-current="page"' if current or inside else ''
             parts.append(f'<li><a href="{href}"{attr}>{label}</a>')
             if current and sections and len(sections) <= SIDEBAR_SECTIONS_MAX:
                 parts.append(f'<ul class="side-sections">{section_links(sections)}</ul>')
