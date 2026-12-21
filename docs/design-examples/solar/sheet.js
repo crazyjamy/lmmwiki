@@ -40,23 +40,39 @@
     angry:['shake','발끈하기',0,-1,0,1.04],annoyed:['shake','짧게 씰룩',2,0,4,.99],
     disgust:['start','뒤로 젖히기',-4,0,-9,.98],cry:['shake','울컥 떨기',0,2,-3,.94]
   };
-  const base={eyes:[[41,48,2.5,3.6,0],[59,48,2.5,3.6,0]],mouth:[50,57,5,1.3,3],brow:0,blush:0,shine:0,tear:0};
+  const base={eyes:[[41,48,2.5,3.6,0],[59,48,2.5,3.6,0]],mouth:[50,57,4.2,1.05,1.7],brow:0,blush:0,shine:0,tear:0};
   const variants={
-    happy:{eyes:[[41,48,2.6,3.4,0],[59,48,2.6,3.4,0]],mouth:[50,57,4.5,2.3,2]},
-    amused:{eyes:[[41,48,3.6,1,-2.5],[59,48,2.6,3.6,0]],mouth:[51,57,5,3,2.2]},
+    happy:{eyes:[[41,48,2.6,3.4,0],[59,48,2.6,3.4,0]],mouth:[50,56.5,3.5,1.1,2.85]},
+    amused:{eyes:[[41,48,3.6,1,-2.5],[59,48,2.6,3.6,0]],mouth:[51,57,4.9,3,1.6]},
     surprise:{mouth:[50,59,2.8,4.6,0]},awe:{mouth:[50,59,2.1,2.2,0]},
     angry:{mouth:[50,59,4.3,3.6,-.7]},annoyed:{mouth:[49,58,3.1,.86,0]},
     cry:{eyes:[[41,49,3.4,1,-2],[59,49,3.4,1,-2]],mouth:[50,60,2.7,2,-1.5]},
-    delight:{eyes:[[41,48,4,1,-3.1],[59,48,4,1,-3.1]],mouth:[50,57,5.8,4.2,1.9]}
+    delight:{eyes:[[41,48,4,1,-3.1],[59,48,4,1,-3.1]],mouth:[50,56,5.9,4.2,1.9]}
   };
   const clamp=x=>Math.min(1,Math.max(0,x));
   const smooth=x=>{x=clamp(x);return x*x*(3-2*x)};
   const mix=(a,b,t)=>a.map((n,i)=>n+(b[i]-n)*t);
-  function shape([x,y,w,h,b],square=0){
-    const k=.55+square*.35;
+  function shape([x,y,w,h,b]){
+    const k=.55;
     return `M${x-w} ${y} C${x-w} ${y-k*h} ${x-k*w} ${y+b-h} ${x} ${y+b-h}
       S${x+w} ${y-k*h} ${x+w} ${y} C${x+w} ${y+k*h} ${x+k*w} ${y+b+h} ${x} ${y+b+h}
       S${x-w} ${y+k*h} ${x-w} ${y}Z`;
+  }
+  // 입꼬리 기준 윗선·아랫선의 깊이와 폭. 닫힌 입에서는 두 곡선을 포갠다.
+  const openings={
+    delight:[-.55,6.7,.64,.83],amused:[0,4.5,.56,.85],
+    relief:[-.85,2.2,.76,.8],angry:[-3.7,2.5,1.04,.98],
+    fear:[-2.2,.65,.84,.72],cry:[-3.2,1.2,.78,.88],disgust:[-2.7,.3,.91,.74]
+  };
+  const roundMouth=new Set(['surprise','awe','curious','sleepy','yawn','asleep']);
+  function outline(id,[x,y,w,h,b],t){
+    const open=roundMouth.has(id)?[-h,h,1,1]:openings[id];
+    const [top,bottom,a,c]=open?mix([b,b,.38,.38],open,t):[b,b,.38,.38];
+    const tilt=id==='amused'?t*.95:id==='proud'?t*.6:0;
+    const upper=y+top*4/3,lower=y+bottom*4/3;
+    const d=`M${x-w} ${y+tilt} C${x-w*a} ${upper} ${x+w*a} ${upper} ${x+w} ${y-tilt}
+      C${x+w*c} ${lower} ${x-w*c} ${lower} ${x-w} ${y+tilt}Z`;
+    return {d,width:2.1+(open?-1.05:clamp(h-1)*.3-.16)*t,depth:bottom-top,floor:y+bottom};
   }
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const cards=[];
@@ -70,7 +86,7 @@
       <g class="pose">${body.replaceAll('dust-',id+'-')}
       <g fill="#352743">
         <g class="cheeks" fill="#ee8190"><ellipse cx="33" cy="55" rx="4.6" ry="2.7"/><ellipse cx="67" cy="55" rx="4.6" ry="2.7"/></g>
-        <path class="eye"/><path class="eye"/><path class="mouth"/>
+        <path class="eye"/><path class="eye"/><path class="mouth" stroke="#352743" stroke-linejoin="round" stroke-linecap="round"/>
         <ellipse class="tongue" fill="#ff9b98"/>
         <g stroke="#352743" stroke-width="1.55" stroke-linecap="round"><path class="brow"/><path class="brow"/></g>
         <circle class="glint" fill="white" r="1.1"/><circle class="glint" fill="white" r="1.1"/>
@@ -99,8 +115,10 @@
         attr(glints[i],{cx:cx-.85,cy:cy-1.1,opacity:coords[3]>2?target.shine*accent:0});
       });
       const m=mix(base.mouth,target.mouth,lip);
-      attr(mouth,{d:shape(m,id==='angry'?lip:0)});
-      attr(tongue,{cx:m[0],cy:m[1]+m[4]+m[3]*.44,rx:m[2]*.58,ry:m[3]*.32,opacity:clamp((m[3]-2.35)*1.6)*lip});
+      const {d,width,depth,floor}=outline(id,m,lip);
+      attr(mouth,{d,'stroke-width':width});
+      attr(tongue,{cx:m[0],cy:floor-depth*.3,rx:m[2]*.49,ry:depth*.17,
+        opacity:clamp((depth-3.5)/2)*lip});
       attr(cheeks,{opacity:target.blush*accent});
       attr(tear,{opacity:target.tear*accent,transform:`translate(0 ${(accent-1)*4})`});
     }

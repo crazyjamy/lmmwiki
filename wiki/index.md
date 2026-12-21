@@ -88,7 +88,7 @@
 
   읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 
-- [솔라의 32가지 표정과 몸짓 재생](design/motion.md#solar-demo) (2026-12-21 검토 중) · [표정 6쌍](design/art-icons.md#face-variants-21) · [선물 반응 시간표](design/motion.md#star-timing-21)
+- [솔라의 32가지 표정과 몸짓 재생 · 미소와 입 모양 수정](design/motion.md#solar-demo) (2026-12-21 검토 중) · [표정 6쌍](design/art-icons.md#face-variants-21) · [선물 반응 시간표](design/motion.md#star-timing-21)
 
 - [모션과 접근성](design/motion.md)
 
