@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-idle-source"></a>
+
+## 2026-12-21 · 여섯 별의 대기 모션 비교 3-3단계
+
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/idle-request.md) · [위키 시안](design/motion.md#star-idle) · [행동 시간표와 재생 코드](../docs/design-examples/solar/idle.js)
+
+[3-1단계 고유 얼굴](#individual-faces-source)과 [3-2단계 성격별 몸짓](#star-rhythm-source)을 바탕으로 만든 검토안이다. 호흡 주기와 행동 시점은 시안에서 비교하기 위해 정한 값이다. 데스크톱과 모바일 크기의 브라우저에서 40ms 간격으로 눈과 입의 위치를 확인했다. 실기기 성능과 캐릭터 구별 여부는 미확인이다.
+
 <a id="star-rhythm-source"></a>
 
 ## 2026-12-21 · 캐릭터별 모션 비교 3-2단계

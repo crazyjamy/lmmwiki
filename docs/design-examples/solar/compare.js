@@ -2,7 +2,13 @@
 window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
   const root=host.attachShadow({mode:'open'});
   const growth=host.localName==='solar-growth',shapes=host.localName==='star-shapes';
-  const models=shapes?[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes]:[];
+  const idle=host.localName==='star-idle';
+  const models=shapes||idle?[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes]:[];
+  if(idle){
+    window.mountStarIdle(root,models,reduced,smooth,model=>
+      window.makeShapeActor(model,'happy',make,{},deform,null,smooth,true,false,'idle-'));
+    return;
+  }
   const formLabels={blob:'기준 · 별',fluff:'둥근 돌기',square:'둥근 네모',diamond:'마름모 · 윙크',moon:'초승달 · 감은 눈',drop:'물방울 · 둥근 입'};
   const shapeNotes={
     happy:'움브라의 둥근 돌기와 셀레네의 물방울 끝이 착지할 때 어떻게 따라오는지 보세요.',

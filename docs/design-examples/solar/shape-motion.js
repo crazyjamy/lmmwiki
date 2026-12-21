@@ -1,5 +1,5 @@
 // 같은 타임라인에서 각 외형에 맞춰 자세와 기본 얼굴 복귀를 조절한다.
-window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individual,unique)=>{
+window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individual,unique,prefix="shape-")=>{
   const {id,shape}=model;
   const [wait,rate]={
     blob:[160,.9],fluff:[280,.7],square:[215,.85],
@@ -19,7 +19,7 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
     if(elapsed<=end)return 1200+600*(elapsed-main)/(end-main);
     return 1800+1200*(elapsed-end)/(3000-delay-end);
   }
-  const actor=make(key,'shape-'+id+'-',{...proportions,model,portrait:individual?individualPortrait:null});
+  const actor=make(key,prefix+id+'-',{...proportions,model,portrait:individual?individualPortrait:null});
   const {svg}=actor;
   svg.classList.add('plain-eyes');
   if(shape==='moon'){
@@ -122,7 +122,11 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
     }
     improved(t,motion,outline,unique&&shape==='blob');
   }
-  return {svg,render,delay,rate};
+  function drawIdle({x,y,angle,scale,lids,look,tip}){
+    actor.draw([x,y,angle,scale,0,0,0,0,0,0,0],{lids,look});
+    if(shape==='drop')warp(0,0,0,tip);
+  }
+  return {svg,render,delay,rate,drawIdle};
 };
 
 // 눈은 [반쪽 간격, 세로 위치, 가로 반경, 세로 반경, 기울기]로 정한다.
@@ -174,7 +178,7 @@ function individualPortrait(id,key,svg,{eyeShape,mix}){
     const flare=extra.widen||0;
     eyes.forEach((node,i)=>{
       const sign=i?1:-1;
-      const dx=lookX*gaze-fx*.65,dy=lookY*gaze-fy*.65;
+      const [dx,dy]=extra.look||[lookX*gaze-fx*.65,lookY*gaze-fy*.65];
       const cx=50+sign*gap+dx,cy=y+dy+(key==='sad'?1.2:shock?-.75:0)*eye;
       const widen=1+eye*(shock?.19:key==='love'?.06:0);
       const h=ry*widen*(1+flare)*(1-eye*(key==='angry'?.46:key==='sad'?.24:0));
@@ -192,6 +196,7 @@ function individualPortrait(id,key,svg,{eyeShape,mix}){
         close=shock?Math.max(1-eye,blink):key==='angry'?1-eye*.53:1;
         bend=1.25+.45*mood;
       }
+      if(extra.lids)close=extra.lids[i];
       const w=rx*widen*(1-.08*Math.max(0,sign*fx/2));
       const coords=mix([cx,cy,w,h,0],[cx,cy,id==='night'?3.65:3.4,1,0],close);
       set(node,{...eyeShape(coords,bend,close),transform:`rotate(${-sign*angle*(1-close)} ${cx} ${cy})`});
