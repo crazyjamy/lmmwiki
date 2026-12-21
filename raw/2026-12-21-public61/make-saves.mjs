@@ -1,0 +1,11 @@
+const W=process.argv[2];
+const {createState}=await import(W+'/web/dust-engine.mjs');
+const dev=await import(W+'/web/dev-scenes.mjs');
+const {readRoomMemory}=await import(W+'/web/room-memory.mjs');
+const {writeFileSync}=await import('node:fs');
+const now=Date.now();
+const fresh=createState(now);
+const ready=dev.sceneState({mode:'shelterReady'},now);
+const done=dev.sceneState({mode:'shelterReady'},now);const r=readRoomMemory(done,4);
+console.log('claim',JSON.stringify(r).slice(0,200),done.roomMemory);
+for(const [k,v] of Object.entries({fresh,ready,done}))writeFileSync(process.argv[3]+'/state-'+k+'.json',JSON.stringify(v));

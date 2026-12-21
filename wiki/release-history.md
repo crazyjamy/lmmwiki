@@ -6,6 +6,23 @@
 
 # 배포 이력
 
+<a id="public61"></a>
+
+## 2026-12-21 · 공개 61 · 작은 쉼터의 기억을 나리 오늘 탭으로 (QA-003) · DEV 원고 미리보기 문구 (QA-004)
+
+프로젝트 담당자 승인. 테스트판 커밋 둘을 공개 60 위([1d59cc4](https://github.com/crazyjamy/dustgame/commit/1d59cc4))에 `cherry-pick -x`로 옮겼다.
+
+- [58424fc](https://github.com/crazyjamy/dustgame/commit/58424fc) → [fe38721](https://github.com/crazyjamy/dustgame/commit/fe38721): 진행 중인 [작은 쉼터의 기억](shelter-tutorial.md#shelter-today-public61)을 나리 성장 탭에서 오늘 탭 튜토리얼 카드로 옮겼다. 완료 후에는 보관함의 귀가의 별모빌 카드에서 다시 읽는다. 오늘 추천과 같은 행동은 한 번만 보여 준다. 테스트판 후속 [efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff2)의 ‘새 별 만나기(birth)’ 추천 중복 제외와 해당 테스트도 함께 넣었다. DEV 장면 ‘튜토리얼 · 처음’, ‘튜토리얼 · 마지막 기억 직전’이 따라왔지만 DEV 모드는 공개 주소에서 켜지지 않는다.
+- [9664fa3](https://github.com/crazyjamy/dustgame/commit/9664fa3) → [e55b7b8](https://github.com/crazyjamy/dustgame/commit/e55b7b8): DEV 원고 미리보기의 ‘월간’ 문구를 ‘별자리’로 바꿨다([QA-004](qa-2026-12.md)).
+
+충돌은 공개판 코드(은하계 이야기 읽기, DEV 장면 목록, 시작 화면, 캐시 문자열)를 유지하고 튜토리얼 이동분만 얹었다. 자동 병합된 `galaxy-looks.css`는 테스트판 병합 때 같은 규칙이 두 번 들어가 테스트판 파일로 되돌렸다. 빌드 값은 공개 전용 커밋 [ec3c790](https://github.com/crazyjamy/dustgame/commit/ec3c790)에서 갱신했다(`galaxy-looks.css` 캐시 키 `…-shelter61` 포함).
+
+- 빌드: 1.13.81-e55b7b84-public.61 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50729027582)
+- 공개판 `npm test`: 1097/1097 · 디자인 브라우저 검사 10/10
+- 실서버 게임 파일 `game-483393bb8b8a844b.mjs`가 push 전에 로컬에서 검사한 빌드와 바이트 단위로 같다. 옛 문구(‘월간 원고’, monthly story) 0건.
+- 실서버 확인: 공개 코드로 만든 신규·진행 중(마지막 기억 직전)·완료 저장 3종 × 한영 × 390·1280 = 12조합 모두 통과. [측정](sources.md#public61)
+- 테스트판 병합: [17ae8e4](https://github.com/crazyjamy/dustgame/commit/17ae8e4). 트리는 테스트판과 같다. `npm test` 1113/1113
+
 <a id="public60"></a>
 
 ## 2026-12-21 · 공개 60 · 성숙한 별 기본 성장 날 대사와 별빛 창가 말풍선 (QA-015)

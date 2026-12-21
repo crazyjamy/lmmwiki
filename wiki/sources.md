@@ -6,6 +6,22 @@
 
 # 자료 목록과 출처
 
+<a id="public61"></a>
+
+## 2026-12-21 · 공개 61 작은 쉼터의 기억·DEV 원고 미리보기 검증
+
+공개 61 코드의 `createState`와 DEV 장면 `shelterReady`로 저장 3종을 만들었다([만든 방법](../raw/2026-12-21-public61/make-saves.mjs)). 신규(기억 0/3), 진행 중(기억 3조각·4편 읽음·보상 전), 완료(5편 읽음·별모빌 지급)다. 각 저장을 새 Chrome 프로필(playwright-core, 설치된 Chrome)에 넣고 [실서버](https://crazyjamy.github.io/dustgame/)를 한국어·영어, 390×844 터치와 1280×800으로 열었다([검사 스크립트](../raw/2026-12-21-public61/shelter-check.mjs) · [결과](../raw/2026-12-21-public61/shelter-live.jsonl)).
+
+| 저장 | 나리 오늘 탭 | 은하계 성장 탭 | 마지막 기억 읽기 | 다시 읽기(보관함 별모빌) |
+| --- | --- | --- | --- | --- |
+| 신규 | 튜토리얼 카드 · 기억 0/3 · 다음 할 일 〈아무도 읽지 못한 별무늬〉 읽기 | 카드 없음 | — | — |
+| 진행 중 | 기억 3/3 · 다음 할 일 〈다시 돌아오는 길〉 읽기 | 카드 없음 | 별모빌 지급(claimed·placed true), 골드 60·반짝이 6 그대로. 새로고침 뒤 유지, 오늘 탭 카드 사라짐 | 버튼 있음 · 마지막 기억을 다시 읽어도 저장 변화 없음 |
+| 완료 | 카드 없음 | 카드 없음 | — | 버튼 있음 · 다시 읽어도 저장 변화 없음 |
+
+12조합 모두 같은 결과였고 페이지 오류는 없었다. [신규 오늘 탭](../raw/2026-12-21-public61/live-fresh-today-ko-390.png) · [영어 마지막 기억](../raw/2026-12-21-public61/live-ready-read-en-390.png) · [완료 후 오늘 탭](../raw/2026-12-21-public61/live-done-today-en-1280.png) · [다시 읽기](../raw/2026-12-21-public61/live-ready-reread-ko-390.png)
+
+DEV 모드는 공개 주소에서 켜지지 않는다(허용 주소: 테스트판·localhost). 그래서 QA-004는 실서버 게임 파일의 문구를 확인했다. 같은 파일을 localhost에서 `?dev=1`로 열어 화면도 확인했다. 한국어는 ‘별자리 원고와 엽서 미리보기’·‘별자리’·‘별자리 원고 읽기’, 영어는 ‘Preview constellation stories and postcards’·‘Constellation’·‘Read constellation story’로 나왔고, 팝업에 월간·monthly는 없었다. [검사 스크립트](../raw/2026-12-21-public61/dev-library-check.mjs) · [한국어](../raw/2026-12-21-public61/qa004-devlib-ko-390.png) · [영어](../raw/2026-12-21-public61/qa004-devlib-en-390.png)
+
 <a id="qa006"></a>
 
 ## 2026-12-21 · QA-006 키보드 조작 확인
