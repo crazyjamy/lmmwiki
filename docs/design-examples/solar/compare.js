@@ -1,6 +1,12 @@
 // 다섯 감정의 비교 시안. 재생과 시간 탐색에서 같은 시각은 항상 같은 자세를 그린다.
 window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
   const root=host.attachShadow({mode:'open'});
+  const reactionEnd=1800, duration=reactionEnd+1200;
+  // 100 단위 원화 좌표에서 오른쪽 얼굴만 조정한다.
+  const proportions={
+    happy:{smileLift:1.1},angry:{browGap:5.55},sad:{browGap:5.65},
+    surprise:{eyeScale:.92},love:{eyeScale:.93,smileLift:1.2}
+  };
   const scenes={
     happy:['기쁨','살짝 웅크렸다가 눈을 꼭 감고 뛰어요. 착지한 뒤 미소가 남아요.',[220,335,810,1140],['발견','웅크림','도약','착지','미소']],
     angry:['화남','눈을 감고 힘을 모아요. 양옆이 벌어지며 발끈한 뒤 숨을 내쉬어요.',[180,420,650,1100],['눈살 찌푸리기','힘 모으기','발끈','떨림','숨 고르기']],
@@ -37,7 +43,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
     <div class="pair"><div>기존</div><div>개선안</div></div>
     <div class="panel"><p></p>
       <div class="row"><strong></strong><output aria-live="off"></output></div>
-      <input type="range" aria-label="두 모션의 재생 시점" min="0" max="1800" step="1" value="0">
+      <input type="range" aria-label="두 모션의 재생 시점" min="0" max="${duration}" step="1" value="0">
       <div class="row"><button class="play">재생</button><button class="reset">처음으로</button>
       <button class="slow" aria-pressed="false">0.5배속</button></div>
     </div>
@@ -135,12 +141,17 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
       r=-8*rise(190,479)+4*rise(574,1144);y=-2.5*beat-.9*settle;
       top=-2.7*beat;side=2.4*beat;feet=1.7*(arc(542,872)+.65*arc(872,1212));tilt=-1.6*settle;
     }
+    // 마지막 표정에서 한 번만 들이쉬고 더 천천히 내쉰다.
+    const inhale=rise(reactionEnd,reactionEnd+455)-rise(reactionEnd+455,duration);
+    sy+=.016*inhale;
+    side+=.72*inhale;
+    top-=.48*inhale;
     // 오른쪽 시안만 시선 이동 폭을 줄이고 얼굴의 회전과 몸짓은 유지한다.
     right.draw([x,y,r,sy,eye,lip,accent,gaze*.7,turn,light,beat],extra);
     warp(top,side,feet,tilt);
   }
   function render(t){
-    time=Math.min(t,1800);
+    time=Math.min(t,duration);
     const [, ,cuts,labels]=scenes[id];
     if(reduced.matches){
       if(time){left.still();right.still()}
@@ -150,32 +161,32 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
       left.draw(left.at(time));
       improved(time);
     }
-    const phase=!time?'기본 얼굴':reduced.matches?'최종 표정':labels[cuts.filter(c=>time>=c).length];
+    const phase=!time?'기본 얼굴':reduced.matches?'최종 표정':time===duration?'마무리':time>reactionEnd?'호흡':labels[cuts.filter(c=>time>=c).length];
     one('strong').textContent=phase;
-    one('output').textContent=(time/1000).toFixed(2)+' / 1.80초';
+    one('output').textContent=(time/1000).toFixed(2)+' / '+(duration/1000).toFixed(2)+'초';
     range.value=time;
     range.setAttribute('aria-valuetext',phase+' '+(time/1000).toFixed(2)+'초');
   }
   function stop(){
     cancelAnimationFrame(frame);frame=0;
-    play.textContent=time>=1800?'다시 재생':time?'이어서 재생':'재생';
+    play.textContent=time>=duration?'다시 재생':time?'이어서 재생':'재생';
   }
   function tick(now){
     render(time+Math.max(0,now-last)*speed);last=now;
-    if(time<1800)frame=requestAnimationFrame(tick);
+    if(time<duration)frame=requestAnimationFrame(tick);
     else stop();
   }
   function start(){
     stop();
-    if(reduced.matches){render(1800);play.textContent='표정 보기';return}
-    if(time===1800)render(0);
+    if(reduced.matches){render(duration);play.textContent='표정 보기';return}
+    if(time===duration)render(0);
     last=performance.now();play.textContent='일시정지';frame=requestAnimationFrame(tick);
   }
   function select(key,auto=true){
     stop();
     if(id!==key){
       id=key;
-      left=make(id,'before-');right=make(id,'after-');
+      left=make(id,'before-');right=make(id,'after-',proportions[id]);
       right.svg.classList.add('plain-eyes');
       warp=deform(right.svg);
       root.querySelectorAll('.pair div').forEach((el,i)=>{

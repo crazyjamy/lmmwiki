@@ -117,7 +117,7 @@
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const cards=[];
   let showAll=false,tapped=null;
-  function card(id,label,target,prefix=''){
+  function card(id,label,target,prefix='',proportions={}){
     const uid=prefix+id;
     const [kind,caption,dx,dy,angle,stretch]=poses[id];
     const [lookX,lookY,hold,color,strength]=moods[id];
@@ -169,16 +169,19 @@
         coords[1]+=lookY*gaze-fy*.65;
         coords[2]*=1-.12*far;
         coords[3]*=1-.06*far;
-        coords[3]*=1+(extra.widen||0);
+        const scale=1+((proportions.eyeScale??1)-1)*eye;
+        coords[2]*=scale;
+        coords[3]*=scale*(1+(extra.widen||0));
         const [cx,cy]=coords,b=target.brow*eye+(extra.brow||0),tilt=(i?-1:1)*b*2;
         if(extra.blink){
           const closed=mix(coords,[cx,cy,3.25,1,0],extra.blink);
           attr(node,eyeShape(closed,extra.bend??1.2,extra.blink));
         }else attr(node,eyeShape(coords,lids[id]?.[i],eye));
-        attr(brows[i],{d:`M${cx-3.4} ${cy-6.4-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
+        attr(brows[i],{d:`M${cx-3.4} ${cy-(proportions.browGap??6.4)-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
         attr(glints[i],{cx:cx-.85,cy:cy-1.1,opacity:coords[3]>2?target.shine*accent:0});
       });
-      const m=extra.mouth||mix(base.mouth,target.mouth,lip);
+      const m=extra.mouth?.slice()||mix(base.mouth,target.mouth,lip);
+      m[1]-=(proportions.smileLift||0)*lip;
       const {d,width,depth,floor}=outline(extra.open?'delight':id,m,extra.open||lip);
       attr(mouth,{d,'stroke-width':width});
       attr(tongue,{cx:m[0],cy:floor-depth*.3,rx:m[2]*.49,ry:depth*.17,
@@ -263,9 +266,9 @@
   const compare=document.querySelector('solar-compare');
   if(compare){
     const faces=groups.flatMap(([,items])=>items);
-    window.mountSolarComparison(compare,(id,prefix)=>{
+    window.mountSolarComparison(compare,(id,prefix,proportions)=>{
       const [,label,data]=faces.find(([key])=>key===id);
-      return card(id,label,{...data,...variants[id]},prefix);
+      return card(id,label,{...data,...variants[id]},prefix,proportions);
     },{smooth,mix,reduced});
   }
   if(!root)return;

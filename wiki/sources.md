@@ -12,6 +12,8 @@
 
 [프로젝트 담당자 요청](../raw/2026-12-21-star-expression/five-request.md) · [위키에서 비교](design/motion.md#solar-five) · [독립 화면](../docs/design-examples/solar/compare.html)
 
+[후속 요청](../raw/2026-12-21-star-expression/refine-request.md)에 따라 오른쪽 얼굴 비율과 마무리 호흡을 다듬었다. 세부 수치와 3초 비교 길이는 위키 시안용이다.
+
 [눈동자 비교 요청](../raw/2026-12-21-star-expression/plain-eye-request.md)에 따라 다섯 감정 비교 화면의 오른쪽 시안에만 흰 하이라이트를 없애고 시선 이동 폭을 줄였다.
 
 [기존 표정과 원화](#solar-demo-source)를 공통으로 사용한다. 듀오링고의 [변신 장면 제작 과정](https://blog.duolingo.com/streak-milestone-design-animation/)에서 동작의 리듬과 강도를 여러 번 비교하는 방식을 참고했다. 솔라의 중간 표정과 구간별 타이밍, 꼭짓점 변형은 [위키용 시안](../docs/design-examples/solar/compare.js)에서 따로 설계했다. 외부 캐릭터나 Lottie 파일은 포함하지 않았다.
