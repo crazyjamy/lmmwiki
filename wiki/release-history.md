@@ -6,6 +6,20 @@
 
 # 배포 이력
 
+<a id="public66"></a>
+
+## 2026-12-21 · 공개 66 · iOS 앱 토스트 위치
+
+프로젝트 담당자 승인. 테스트판 [cd1da85](https://github.com/crazyjamy/dustgame/commit/cd1da85)를 `cherry-pick -x`로 [51c81cc](https://github.com/crazyjamy/dustgame/commit/51c81cc)에 옮겼다. 모바일 토스트 높이가 웹 하단 메뉴 기준(72px + 안전영역)으로 고정돼 iOS 앱의 네이티브 탭 바와 23px 떠 있었다. 하단 메뉴 위치 변수(`--floating-nav-bottom`·`--floating-nav-height`)를 따라 메뉴 윗면 8px 위에 뜨도록 바꿨다. 웹은 계산값이 같아(72px + 안전영역) 위치가 바뀌지 않는다. CSS 캐시 버전 문자열은 올리지 않았다. 빌드 값은 [86e5909](https://github.com/crazyjamy/dustgame/commit/86e5909)에서 갱신했다.
+
+- 빌드: 1.13.81-51c81cc7-public.66 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50764243554)
+- 테스트판 `npm test`: 1117/1117 · 공개판 `npm test`: 1103/1103 · 테스트판 Vercel success
+- 실서버 게임 파일 `game-597d5b584f91ec58.mjs`가 로컬 빌드와 바이트 단위로 같고, 실서버 `galaxy-theme-1.css`에 새 위치 규칙이 있다.
+- 위치 측정: 402×874 브라우저에서 토스트 아랫면과 메뉴 윗면 간격이 웹 8px(수정 전·후 같음), iOS 탭 바 값 적용 시 8px이다. 아이폰 안전영역(34px)을 넣어 계산하면 iOS 앱 간격은 23px에서 8px로 줄어든다.
+- 미확인: iOS 시뮬레이터·실기기에서 토스트가 실제로 뜬 화면은 보지 못했다. 명령줄로는 토스트를 띄울 조작을 할 수 없었다. iOS 앱은 공개 66으로 동기화해 Xcode 빌드 성공만 확인했다.
+- 같은 날 `main`에 들어간 iOS 전용 변경: 앱 아이콘을 Capacitor 기본 아이콘에서 노란 별 캐릭터 얼굴(파비콘 그라데이션 배경 + 눈 두 개)로 바꿨다. 테스트판 [539af7e](https://github.com/crazyjamy/dustgame/commit/539af7e) → `main` [3f186d1](https://github.com/crazyjamy/dustgame/commit/3f186d1), 원본 `mobile/app-icon.svg`. 웹 배포는 없고 Android 아이콘은 그대로다. 시뮬레이터 홈 화면에서만 확인했다.
+- 테스트판 병합: [3eb91df](https://github.com/crazyjamy/dustgame/commit/3eb91df). 트리는 병합 전 테스트판과 같다.
+
 <a id="public65"></a>
 
 ## 2026-12-21 · 공개 65 · 루미 탭 키보드 전환 · 영어 완성 엽서 버튼
