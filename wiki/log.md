@@ -22,6 +22,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 [참고 그림과 코드](sources.md#star-expression-21)를 바탕으로 [표정 6쌍](design/art-icons.md#face-variants-21)과 [선호 선물 1,450ms 반응 시안](design/motion.md#star-timing-21)을 연결했다. 디자인 검토용으로 게임과 공개 기준은 변경하지 않았다.
 
+## 2026-12-21 · 루미 탭 키보드 조작과 재화 검사
+
+[QA-019](qa.md#issues)에 루미 탭 키보드 전환 문제를 등록했다. [QA-002](qa.md#qa002)에 교감·하루 반짝이·확장 비용·귀환 보상 검사 범위를 추가했다. [기획 제안 4건](open-questions.md#proposals)은 검토 대기다. [배포판 검사와 출처](sources.md#play1221)
+
 <a id="qa018-20261221"></a>
 
 ## 2026-12-21 · QA-018 등록·종료 · 공개 48 사후 승인

@@ -14,6 +14,27 @@
 - 공개판 소스 6630268의 [동작과 시간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion.mjs), [표정 보간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-face-tween.mjs), [재생과 복귀](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/live-star-motion.mjs). 코드 대조 범위이며 실제 플레이는 미확인이다.
 - [표정 6쌍](design/art-icons.md#face-variants-21)과 [반응 시간표](design/motion.md#star-timing-21)는 고양이 개발자 제니의 검토안이다. 적용 여부는 미정이다.
 
+<a id="play1221"></a>
+
+## 2026-12-21 · 배포판 플레이와 루미 키보드 검사
+
+[공개 63](https://github.com/crazyjamy/dustgame/commit/6630268) 번들 43cc8980a34cd620과 [테스트판](https://github.com/crazyjamy/dustgame/commit/30f56bd) 번들 1afa0d457fdbd941의 SHA-256이 각 브랜치 빌드와 일치했다. Chrome 격리 프로필에서 한영 모바일 터치 320×568·375×667·390×844·430×932와 PC 1280×800·1920×1080을 에뮬레이션했다.
+
+- [QA-019](qa.md#issues) · 새 기록으로 진입해 루미의 탐험 수첩 → 별자리를 선택하고 포커스를 맞춘 뒤 End, Home, ←, → 순서로 눌렀다. PC 8개 조합 모두 별자리에 머물렀다. Tab과 Enter로 기록 탭을 열 수 있다. [공통 처리](https://github.com/crazyjamy/dustgame/blob/6630268/web/dust.mjs#L343-L351)는 role=tab을 찾지만 [루미 버튼](https://github.com/crazyjamy/dustgame/blob/6630268/web/dust.mjs#L4752)은 aria-pressed를 쓴다. [공개 End 직후](../raw/2026-12-21-qa/pub-ko-1280-fresh-end.png) · [테스트 End 직후](../raw/2026-12-21-qa/pre-en-1280-fresh-end.png) · [키별 포커스와 선택값](../raw/2026-12-21-qa/keys.json)
+- [QA-002](qa.md#qa002) · 일반 진입 24개 조합에서 솔라 교감으로 반짝이 6 → 7, 무료 관측 후 첫 랜덤 탐험 귀환으로 골드 60 → 65를 확인했다. 새로고침 뒤 별 2마리와 잔액이 유지되고 수령 버튼이 사라졌다.
+- 390×844 한영 양쪽 배포판에서 전날 생성한 상태를 모의했다. [생활 수첩](../raw/2026-12-21-qa/pub-ko-390-dropBook-book.png)과 바닥 중 어느 쪽에서 먼저 받아도 1개만 늘고 [재접속](../raw/2026-12-21-qa/pub-ko-390-dropBook-restored.png) 후 양쪽에서 다시 받을 수 없었다. 상점·성장 지도 Lv.4 → 5는 [각각 1 부족](../raw/2026-12-21-qa/pre-en-390-map-low-cost.png)하면 비활성화됐다. 두 잔액을 3,600골드와 반짝이 900개로 맞춘 뒤 선택한 재화만 전액 차감되고 [새로고침](../raw/2026-12-21-qa/pub-ko-390-shop-gold-restored.png) 뒤 Lv.5와 잔액이 유지됐다.
+
+<a id="play1221-input"></a>
+
+### 인계 보고서와 기획 제안
+
+공유 결과 폴더 기준 원본 경로다. [기획 제안 4건](open-questions.md#proposals)은 정책 결정과 구분한다.
+
+- `2026-12-19/design/run-2012/report.md` · 테스트판 최고 레벨 안내 중복
+- `2026-12-21/balance/run-103203/report.md` · 저빈도 접속 시 확장 대기, 최고 레벨 이후 잔액, 수집 완료 후 반복 파견
+- `2026-12-21/spec/run-091438/report.md` · 반짝이 날짜 경계와 Lv.2~100 확장 비용 로컬 검사
+- `2026-12-21/play/150137-kst/report.md` · 일반 진입, 격리 저장, DEV 장면별 검사
+
 <a id="qa007"></a>
 
 ## 2026-12-21 · QA-007 확정 기획 대조
