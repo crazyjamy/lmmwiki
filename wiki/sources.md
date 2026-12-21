@@ -20,6 +20,8 @@
 
 [프로젝트 담당자 요청](../raw/2026-12-21-star-expression/solar-request.md) · [위키에서 재생](design/motion.md#solar-demo) · [독립 예시](../docs/design-examples/solar/index.html)
 
+[눈 모양 수정 요청](../raw/2026-12-21-star-expression/eye-request.md)에 따라 위키 솔라 예시의 눈웃음과 감은 눈을 둥근 선으로 조정했다.
+
 [입 모양 수정 요청](../raw/2026-12-21-star-expression/mouth-request.md)과 두 번째 참고 그림의 짧은 미소, 크게 벌린 웃음을 참고했다. 그림의 제작자와 재배포 조건은 미확인으로 원본은 로컬에만 보관한다.
 
 [공개판 원화 렌더러](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion-art.mjs)와 [표정 좌표](#star-expression-21)에서 조용한 관찰자 솔라의 Lv.5 원화와 32종 값을 [추출](../scripts/solar-data.mjs)했다. 일부 눈·입 모양, 몸짓, 표정 유지와 복귀는 위키용 [시안 코드](../docs/design-examples/solar/sheet.js)에서 따로 조정한다.

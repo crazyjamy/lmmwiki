@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-21 · 솔라 눈웃음과 감은 눈 수정
+
+[위키 예시](design/motion.md#solar-demo)에서 눈을 감는 12종의 선 굵기와 끝 모양을 맞췄다. [표정별 차이](design/art-icons.md#face-variants-21) · [요청](sources.md#solar-demo-source)
+
 ## 2026-12-21 · 솔라 시선과 감정색 비교
 
 [솔라 32종](design/motion.md#solar-demo)에 얼굴 방향과 별빛 변화를 연결했다. ‘감정색 표시’로 원래 색과 비교한다. [참고 자료](sources.md#solar-light-source) · 위키 예시만 변경했다.

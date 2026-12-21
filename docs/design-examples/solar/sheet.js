@@ -73,11 +73,29 @@
   const clamp=x=>Math.min(1,Math.max(0,x));
   const smooth=x=>{x=clamp(x);return x*x*(3-2*x)};
   const mix=(a,b,t)=>a.map((n,i)=>n+(b[i]-n)*t);
-  function shape([x,y,w,h,b]){
-    const k=.55;
-    return `M${x-w} ${y} C${x-w} ${y-k*h} ${x-k*w} ${y+b-h} ${x} ${y+b-h}
-      S${x+w} ${y-k*h} ${x+w} ${y} C${x+w} ${y+k*h} ${x+k*w} ${y+b+h} ${x} ${y+b+h}
-      S${x-w} ${y+k*h} ${x-w} ${y}Z`;
+  // 왼눈·오른눈의 감은 선 높이. 빈 쪽은 원래 점눈을 유지한다.
+  const lids={
+    delight:[-2.1,-2.1],amused:[-1.85,null],grateful:[-1.35,-1.35],
+    relief:[1.25,1.25],calm:[1.4,1.4],sleepy:[.8,.8],lazy:[1,null],
+    yawn:[1.25,1.25],asleep:[1.65,1.65],shy:[null,-1.3],
+    disgust:[.75,null],cry:[-1.45,-1.45]
+  };
+  function eyeShape([x,y,w,h,b],bend,t){
+    const close=bend==null?0:t;
+    const width=2.2*close;
+    w-=width*.34;
+    h*=1-close;
+    if(close===1){
+      return {d:`M${x-w} ${y} Q${x} ${y+2*bend} ${x+w} ${y}`,fill:'none','stroke-width':width};
+    }
+    // 타원 위아래를 같은 곡선에 모은 뒤 한 줄로 이어 준다.
+    const mid=y+(bend==null?b:bend*close);
+    const edge=w*(1-close/3),inner=w*(.55*(1-close)+close/3);
+    const handle=y+(mid-y)*2*close/3;
+    const d=`M${x-w} ${y} C${x-edge} ${handle-.55*h} ${x-inner} ${mid-h} ${x} ${mid-h}
+      S${x+edge} ${handle-.55*h} ${x+w} ${y} C${x+edge} ${handle+.55*h} ${x+inner} ${mid+h} ${x} ${mid+h}
+      S${x-edge} ${handle+.55*h} ${x-w} ${y}Z`;
+    return {d,fill:'#352743','stroke-width':width};
   }
   // 입꼬리 기준 윗선·아랫선의 깊이와 폭. 닫힌 입에서는 두 곡선을 포갠다.
   const openings={
@@ -111,7 +129,7 @@
       </radialGradient></defs>
       <g class="face" fill="#352743">
         <g class="cheeks" fill="#ee8190"><ellipse cx="33" cy="55" rx="4.6" ry="2.7"/><ellipse cx="67" cy="55" rx="4.6" ry="2.7"/></g>
-        <path class="eye"/><path class="eye"/><path class="mouth" stroke="#352743" stroke-linejoin="round" stroke-linecap="round"/>
+        <g stroke="#352743" stroke-linecap="round" stroke-linejoin="round"><path class="eye"/><path class="eye"/></g><path class="mouth" stroke="#352743" stroke-linejoin="round" stroke-linecap="round"/>
         <ellipse class="tongue" fill="#ff9b98"/>
         <g stroke="#352743" stroke-width="1.55" stroke-linecap="round"><path class="brow"/><path class="brow"/></g>
         <circle class="glint" fill="white" r="1.1"/><circle class="glint" fill="white" r="1.1"/>
@@ -150,7 +168,7 @@
         coords[2]*=1-.12*far;
         coords[3]*=1-.06*far;
         const [cx,cy]=coords,b=target.brow*eye,tilt=(i?-1:1)*b*2;
-        attr(node,{d:shape(coords)});
+        attr(node,eyeShape(coords,lids[id]?.[i],eye));
         attr(brows[i],{d:`M${cx-3.4} ${cy-6.4-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
         attr(glints[i],{cx:cx-.85,cy:cy-1.1,opacity:coords[3]>2?target.shine*accent:0});
       });
