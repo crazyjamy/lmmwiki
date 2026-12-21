@@ -6,6 +6,23 @@
 
 # 배포 이력
 
+<a id="public62"></a>
+
+## 2026-12-21 · 공개 62 · 선택한 별 이름 (QA-016) · 별빛 창가 옆 말풍선 (QA-015 재개분)
+
+프로젝트 담당자 승인. 테스트판 [044f621](https://github.com/crazyjamy/dustgame/commit/044f621)을 공개 61 [ec3c790](https://github.com/crazyjamy/dustgame/commit/ec3c790) 위에 `cherry-pick -x`로 옮겼다([5f743b7](https://github.com/crazyjamy/dustgame/commit/5f743b7)).
+
+- [QA-016](qa-2026-12.md): 별 선택 카드와 별 상세에서 ‘성장 완료’ 배지가 줄의 절반까지만 쓰게 해 이름이 사라지지 않는다.
+- [QA-015](qa-2026-12.md): 창가 바로 옆의 말풍선은 방 가장자리 쪽으로 밀어 창가 앞에서 끝낸다.
+
+`index.html` 충돌은 공개판 캐시 문자열을 유지했다. 빌드 값과 `star-detail.css` 캐시 키(`…-qa016-name`)는 공개 전용 커밋 [eb80116](https://github.com/crazyjamy/dustgame/commit/eb80116)에서 갱신했다.
+
+- 빌드: 1.13.81-5f743b76-public.62 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50732301455)
+- 공개판 `npm test`: 1099/1099 · 디자인 브라우저 검사 10/10
+- 공개 후보 로컬(DEV 포함 408화면): 공개 61 트리 대비 새 측정값 0. 기본 이름 잘림 0, 말풍선 444개 겹침 0
+- 실서버: 일반 96화면(공개 60 측정 대비 새 값 0). 기본 이름 잘림 0. 실서버 번들에 말풍선 처리가 포함된 것을 확인했다. [측정](sources.md#public62)
+- 테스트판 병합: [f0bb89f](https://github.com/crazyjamy/dustgame/commit/f0bb89f). 배포 값은 테스트판 값을 유지했다. 내용 차이 없음. `npm test` 1115/1115
+
 <a id="public61"></a>
 
 ## 2026-12-21 · 공개 61 · 작은 쉼터의 기억을 나리 오늘 탭으로 (QA-003) · DEV 원고 미리보기 문구 (QA-004)
