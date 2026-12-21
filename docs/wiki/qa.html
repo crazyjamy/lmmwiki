@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 1건</strong> · P0 0건 · P1 0건 · P2 1건 · 점검 계획 2건 · 누적 해결 기록 14건</p>
-<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-017</a> · 점검 계획 <a href="#plans">QA-002</a> · <a href="#plans">QA-007</a> · <a href="#qa-months">2026년 12월 해결 14건</a> · <strong>다음 번호 QA-018</strong></p>
+<p><strong>진행 0건</strong> · P0 0건 · P1 0건 · P2 0건 · 점검 계획 2건 · 누적 해결 기록 15건</p>
+<p><strong>번호 찾기</strong> · 점검 계획 <a href="#plans">QA-002</a> · <a href="#plans">QA-007</a> · <a href="#qa-months">2026년 12월 해결 15건</a> · <strong>다음 번호 QA-018</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -38,12 +38,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>QA-017</td>
-<td>P2 · UI</td>
-<td>공개 대기</td>
-<td>2026-12-21 디자인 검사에서 발견. 공개판 코드(공개 60·61) 추억 앨범의 ‘성장’ 필터 칩이 PC 1280·1920에서 41×44px로, 최소 44px보다 좁다. 공개 로컬 DEV album 장면에서 측정했고, 실서버 일반 경로는 칩이 보이는 저장을 주입하지 않아 미확인이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa017-pub60-ko-1280-album.jpg">화면</a> 테스트판은 미공개 도감 레이아웃(<code>collection-layout.css</code>의 <code>min-width: var(--size-reading-target)</code>)으로 이미 44px다. 그 레이아웃 공개 여부, 또는 공개판에 최소 너비만 옮길지는 프로젝트 담당자 결정이 필요하다.</td>
-</tr>
 </tbody>
 </table></div>
 <p><a id="plans"></a></p>
@@ -182,16 +176,16 @@
 <p>원래 문제가 발생한 조건에서 수정 결과를 확인한 날을 기준으로 보관한다. 같은 문제가 재발하면 이전 검증 기록을 남겨 두고 <a href="#issues">진행 목록</a>에 같은 번호를 다시 등록한다.</p>
 <h3 id="최근-해결-5건">최근 해결 5건</h3>
 <ul>
+<li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-017-2026-12-21">QA-017</a> · 추억 앨범 ‘성장’ 칩 너비 41px</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-016-2026-12-21">QA-016</a> · 선택한 별 카드에서 별 이름이 사라짐</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a> · 별 말풍선이 ‘별빛 창가’ 이름표를 가림</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · 키보드 조작 안내 누락</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-005-2026-12-21">QA-005</a> · 공개판과 테스트판 차이 분류</li>
-<li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · DEV 원고 미리보기에 남은 ‘월간’ 문구</li>
 </ul>
 <p><a id="qa-months"></a></p>
 <h3 id="월별-기록">월별 기록</h3>
 <ul>
-<li><a href="qa-2026-12.html">2026년 12월</a> · 14건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-003-2026-12-21">QA-003</a> · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · <a href="qa-2026-12.html#closed-qa-005-2026-12-21">QA-005</a> · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a> · <a href="qa-2026-12.html#closed-qa-016-2026-12-21">QA-016</a></li>
+<li><a href="qa-2026-12.html">2026년 12월</a> · 15건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-003-2026-12-21">QA-003</a> · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · <a href="qa-2026-12.html#closed-qa-005-2026-12-21">QA-005</a> · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a> · <a href="qa-2026-12.html#closed-qa-016-2026-12-21">QA-016</a> · <a href="qa-2026-12.html#closed-qa-017-2026-12-21">QA-017</a></li>
 </ul>
 <p><a id="rules"></a></p>
 <h2 id="기록-기준">기록 기준</h2>
