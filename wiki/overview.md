@@ -8,7 +8,7 @@
 
 <a id="album-1217"></a>
 
-**2026-12-17 테스트판** · 모은 별은 별 도감·별자리·추억 앨범·수집 순서다. 엽서와 추억을 한 탭에서 읽고 새 별 만나기의 책 아이콘으로 조합 수첩을 연다. [변경 근거](log.md#album-1217)
+**2026-12-17 테스트판** · 모은 별은 별 도감·별자리·추억 앨범·수집 순서다. 엽서와 추억을 한 탭에서 읽고 새 별 만나기의 책 아이콘으로 조합 수첩을 연다. [변경 근거](log-2026-12-11.md#album-1217)
 
 - 기준 날짜: 2026-12-18 · 공개 54 810dd63 · 초기 자료 v1.4.1
 - 최종 수정일: 2026-12-19
@@ -42,9 +42,9 @@
 | 수집·성장 | 50종, 종별 성장 이야기 5편. Lv.6 마지막 관측의 성장 완료와 배웅은 독립 선택. 빈 은하계도 저장 가능하며 같은 개체를 다시 초대할 수 있다. [성장 정책](dust-growth.md#player-choice-farewell) 별 50종마다 성장 단계별 교감 표현과 장시간 안정성 개선이 공개됐다([공개 36~38](dust-growth.md#bond-public36)). 나흘 주기의 일상 몸짓·대사가 있고 Lv.3부터 직접 말하며, 후일담의 친구가 가까이 있으면 친구 이름을 부른다([공개 50](dust-growth.md#bond50)). 선호 선물을 기억하고 별 상세에 발견한 재료명을 보여 준다([공개 28](dust-growth.md#bond-ux-45-public)). 나리 별 단서가 보관한 같은 종 두 마리를 추천해 첫 이야기를 열 수 있다([공개 47](nari-missions.md#growth98)). |
 | 은하계·경제 | Lv.1~100, 별 자리 2~200, 기능 가구 자리 2~23, 골드 또는 반짝이 한 종류로 확장. 20종 일반·3종 제작 가구와 강화 조건. 설치물 보관·재설치, 강화 비교, 장식, 공간 이동이 공개됐다([공개 32](room-furniture.md#shelf-51)). Lv.100 성장 지도와 보유 설치물 탭이 연결된다([6-5](design/screens.md#economy-63)). 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history.md#economy1010)). [공간 및 가구](room-furniture.md#current-preview) · [경제](currency-adventure.md#current-preview) |
 | 장기 콘텐츠 | 은하계 Lv.1~100마다 성장 이야기 한 편([공개 32](galaxy-stories.md#growth-55)). Lv.10 별빛 공방·공간 꾸미기, 매 10레벨마다 무료 공간 1개, Lv.30 손님, Lv.90 나만의 별자리, Lv.100 기존 완성 이야기와 특별 장식은 5-12 통합 공개 기준을 유지한다. 작은 상점의 공방 입구는 장착한 하늘을 배경으로 보여 준다([공개 42](design/screens.md#album-studio-public42)). |
-| 별자리·탐험 | 루미 → 별자리에서 서울 관측이 가능한 별자리를 골라 지정 원정을 보낼 수 있다([공개 43](monthly-constellations.md#seoul-expedition-public43)). 완성한 별자리가 없으면 ‘한 종 먼저 완성하기’ 목표를 고를 수 있다([공개 46](monthly-constellations.md#sky-goal-public46)). 탐험 귀환 뒤 다음 행동 연결과 장소별 발견 임무·도안 단서가 공개됐다([1-8](log.md#expedition-return-public-20261214) · [2-3](log.md#expedition-discoveries-public-25)). |
+| 별자리·탐험 | 루미 → 별자리에서 서울 관측이 가능한 별자리를 골라 지정 원정을 보낼 수 있다([공개 43](monthly-constellations.md#seoul-expedition-public43)). 완성한 별자리가 없으면 ‘한 종 먼저 완성하기’ 목표를 고를 수 있다([공개 46](monthly-constellations.md#sky-goal-public46)). 탐험 귀환 뒤 다음 행동 연결과 장소별 발견 임무·도안 단서가 공개됐다([1-8](log-2026-12-11.md#expedition-return-public-20261214) · [2-3](log-2026-12-11.md#expedition-discoveries-public-25)). |
 | 기록 | 모은 별의 엽서 탭과 별 도감의 추억 팝업을 추억 앨범 탭으로 통합했고, 조합 수첩은 새 별 만나기에서 연다([공개 42](dust-growth.md#album-studio-public42)). 보관함의 쉬고 있는 별·보유 설치물은 유지한다. |
-| 탐험·생활 | 파견한 별은 [예정 귀환 시각부터 골드 생산 재개](currency-adventure.md#gold-qa002), 하루 반짝이·부탁·생활 수첩과 선물. 복귀 생활 수첩은 받을 보상을 먼저 보여 준다([공개 24](log.md#journal-public24)). 직접 탐사는 보류된 경로로 구분한다. |
+| 탐험·생활 | 파견한 별은 [예정 귀환 시각부터 골드 생산 재개](currency-adventure.md#gold-qa002), 하루 반짝이·부탁·생활 수첩과 선물. 복귀 생활 수첩은 받을 보상을 먼저 보여 준다([공개 24](log-2026-12-11.md#journal-public24)). 직접 탐사는 보류된 경로로 구분한다. |
 | 화면과 글자 | 줄 높이 16단계([공개 51](design/type-spacing.md#line-height-tokens)), 글자 굵기 여섯 단계([공개 52·54](design/type-spacing.md#weight-tokens)), Lv.6 첫 안내와 말풍선 가림 개선([공개 53](design/screens.md#notice53)). |
 | 저장 | 브라우저별 저장과 JSON 이전. 탭 간 쓰기 보호·수령 실패 복구 및 캐시 정리는 5-12 통합 공개 기준을 유지한다. [저장](save-release.md#lock52) |
 

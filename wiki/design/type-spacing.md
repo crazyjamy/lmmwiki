@@ -23,7 +23,7 @@
 | `--type-weight-bold` | 700 | 12 | 테스트판 1780ed2 |
 | `--type-weight-heavy` | 800 | 1 | 테스트판 1780ed2 |
 
-[공개 52](../release-history.md#weight52)에서 세 굵기를 먼저 적용했고 [공개 53](../release-history.md#notice53)에서도 유지했다. 여섯 굵기의 전면 적용은 [테스트판](../log.md#weight-tokens)에서 검증하고 [공개 54](../release-history.md#weight54)에 반영했다. 공개판에서 전환한 선언은 CSS 147개와 HTML 4개다.
+[공개 52](../release-history.md#weight52)에서 세 굵기를 먼저 적용했고 [공개 53](../release-history.md#notice53)에서도 유지했다. 여섯 굵기의 전면 적용은 [테스트판](../log-2026-12-11.md#weight-tokens)에서 검증하고 [공개 54](../release-history.md#weight54)에 반영했다. 공개판에서 전환한 선언은 CSS 147개와 HTML 4개다.
 
 <a id="line-height-tokens"></a>
 
@@ -46,11 +46,11 @@
 
 별 상세의 한마디, 선물을 받은 별의 대답, 첫인사처럼 별이 직접 하는 말에는 한영 공통으로 Noto Serif KR 500을 쓴다. 쓰다듬기 조작 안내와 반응 묘사, 보상 수치, 제목과 버튼은 Noto Sans KR로 표시한다. 같은 자리에서 대사와 상태 문구가 바뀌면 현재 문구의 역할에 맞춰 서체를 지정한다.
 
-별 상세는 기존 글자 크기와 가운데 정렬을 유지한다. 긴 대사는 단어 단위로 줄을 바꾸고 닫는 따옴표가 홀로 남는지 360px에서 확인한다. [테스트판 검증](../log.md#star-speech-preview) · [공개판 360px 검증](../log.md#public-star-speech)
+별 상세는 기존 글자 크기와 가운데 정렬을 유지한다. 긴 대사는 단어 단위로 줄을 바꾸고 닫는 따옴표가 홀로 남는지 360px에서 확인한다. [테스트판 검증](../log-2026-12-11.md#star-speech-preview) · [공개판 360px 검증](../log-2026-12-11.md#public-star-speech)
 
-2026-12-15 공개판과 테스트판은 이야기와 엽서 본문에 명조를 쓰고 생활·탐험 기록과 관측 설명에는 기본 고딕을 쓴다. [공개판 한영 검증](../log.md#scope-public23) · [테스트판 검증](../log.md#story-scope15)
+2026-12-15 공개판과 테스트판은 이야기와 엽서 본문에 명조를 쓰고 생활·탐험 기록과 관측 설명에는 기본 고딕을 쓴다. [공개판 한영 검증](../log-2026-12-11.md#scope-public23) · [테스트판 검증](../log-2026-12-11.md#story-scope15)
 
-2026-12-15 공개판과 테스트판에서는 한영 제목·메뉴·버튼에 Noto Sans KR, 이야기와 편지 본문에 Noto Serif KR을 쓴다. 솔라 편지 본문은 16px, 줄 높이는 30.4px이다. [공개판 확인](../log.md#public-fonts21) · [테스트판 확인](../log.md#story-fonts-15)
+2026-12-15 공개판과 테스트판에서는 한영 제목·메뉴·버튼에 Noto Sans KR, 이야기와 편지 본문에 Noto Serif KR을 쓴다. 솔라 편지 본문은 16px, 줄 높이는 30.4px이다. [공개판 확인](../log-2026-12-11.md#public-fonts21) · [테스트판 확인](../log-2026-12-11.md#story-fonts-15)
 
 <a id="current-preview"></a>
 

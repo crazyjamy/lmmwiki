@@ -113,39 +113,39 @@
 - 공개판 검증용 기본 별의 경험치는 8, 테스트판은 6이다. 첫 회귀 검사에서 6으로 고정한 비교 1건이 실패해 [합치기 전 경험치와 직접 비교](https://github.com/crazyjamy/dustgame/commit/523ee6b38edd4fb1b9dbbd87f67dc7480b165f2f)하도록 수정했다. 실제 경험치와 성장 규칙은 변경하지 않았다.
 - [공개 배포 커밋 da06a96](https://github.com/crazyjamy/dustgame/commit/da06a9676ac9e71f08af586e8e09e4ca65481c60)에 공개 전용 버전과 캐시 값을 분리했다. 최종 공개 코드에서 npm test 1,070건 통과, 실패·건너뜀 각 0건. npm run build:web 성공. GitHub Pages 실행 50208423570의 build와 deploy 작업 모두 성공했다.
 - [공개 게임](https://crazyjamy.github.io/dustgame/)의 HTML, [VERSION.json](https://crazyjamy.github.io/dustgame/VERSION.json), 게임 파일이 로컬 빌드와 바이트 단위로 일치했다. 빌드 1.13.81-523ee6b3-public.47, 게임 파일 game-b4a8fdce34b0afec.mjs.
-- [테스트판 동기화 64c76e8](https://github.com/crazyjamy/dustgame/commit/64c76e820848e2d8bf28f03687b80ab7f3511bd4)에서 테스트판 전용 값은 유지했다. npm test 1,091건 통과, 실패·건너뜀 각 0건, Vercel success 확인. [공개 모바일 검증 결과](log.md#growth98)
+- [테스트판 동기화 64c76e8](https://github.com/crazyjamy/dustgame/commit/64c76e820848e2d8bf28f03687b80ab7f3511bd4)에서 테스트판 전용 값은 유지했다. npm test 1,091건 통과, 실패·건너뜀 각 0건, Vercel success 확인. [공개 모바일 검증 결과](log-2026-12-11.md#growth98)
 
-2026-12-17 · 서울 별자리 지정 원정과 진행 중 안내 공개. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [공개판 검증 기록](log.md#seoul-expedition-public43)
-
-
-2026-12-17 · 공방 입구·추억 앨범·조합 수첩·Lv.80 출처 · [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · `1.13.81-c589fd6c-public.42` · [공개 배포·검증](log.md#album-studio-public42)
+2026-12-17 · 서울 별자리 지정 원정과 진행 중 안내 공개. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
 
 
-2026-12-17 · [별자리 목록 공개 검증](log.md#sky-public40) · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6) · `1.13.81-686d70fd-public.40` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49978750943)
+2026-12-17 · 공방 입구·추억 앨범·조합 수첩·Lv.80 출처 · [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · `1.13.81-c589fd6c-public.42` · [공개 배포·검증](log-2026-12-11.md#album-studio-public42)
 
-[2026-12-16 · 7단계 생활 관찰 및 장시간 안정성 공개 배포](log.md#bond-public38) · [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570). 자동 테스트 1043/1043, 웹 빌드 및 실제 공개 번들 확인. [테스트판 50마리 10분 검증](log.md#bond-long-stage7), 공개 후보 50마리 390px 격리 보상/30초 반복 검증 및 재접속 통과. 실기기 30분·발열 미확인.
 
-[2026-12-16 · 6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포](log.md#bond-public37) · [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). 자동 테스트 1036/1036, 웹 빌드 성공·실제 공개 스타일 키 및 기존 저장 확인. 모바일 실기기/밀집 장시간 성능 미확인.
+2026-12-17 · [별자리 목록 공개 검증](log-2026-12-11.md#sky-public40) · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6) · `1.13.81-686d70fd-public.40` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49978750943)
 
-[2026-12-16 · 별 50종 교감 확장 1~5단계 공개 배포](log.md#bond-public36) · `1.13.81-3e72aff1-public.36` · [66c0794](https://github.com/crazyjamy/dustgame/commit/66c07944d1602f7b97c8bb0404d430336fd4c3d4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49770034302). 자동 테스트 985/985, 웹 빌드 및 실제 공개 신규 번들, 솔라 Lv.2 성장·기존 기록·새로고침 유지 확인. 모바일 실기기·밀집 장시간 렌더링 미확인.
+[2026-12-16 · 7단계 생활 관찰 및 장시간 안정성 공개 배포](log-2026-12-11.md#bond-public38) · [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570). 자동 테스트 1043/1043, 웹 빌드 및 실제 공개 번들 확인. [테스트판 50마리 10분 검증](log-2026-12-11.md#bond-long-stage7), 공개 후보 50마리 390px 격리 보상/30초 반복 검증 및 재접속 통과. 실기기 30분·발열 미확인.
 
-[별 도감 카드 영어 마릿수 공개 배포](log.md#units-public27) · 1.13.81-ed64b4f3-public.27
+[2026-12-16 · 6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포](log-2026-12-11.md#bond-public37) · [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). 자동 테스트 1036/1036, 웹 빌드 성공·실제 공개 스타일 키 및 기존 저장 확인. 모바일 실기기/밀집 장시간 성능 미확인.
 
-[2026-12-15 · 공개판 1.13.81-cc91aa70-public.26 · 은하계 홈](log.md#home-public26)
+[2026-12-16 · 별 50종 교감 확장 1~5단계 공개 배포](log-2026-12-11.md#bond-public36) · `1.13.81-3e72aff1-public.36` · [66c0794](https://github.com/crazyjamy/dustgame/commit/66c07944d1602f7b97c8bb0404d430336fd4c3d4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49770034302). 자동 테스트 985/985, 웹 빌드 및 실제 공개 신규 번들, 솔라 Lv.2 성장·기존 기록·새로고침 유지 확인. 모바일 실기기·밀집 장시간 렌더링 미확인.
 
-[별 도감 상단·조합 수첩 공개판 한영 확인](log.md#catalog-public25) · 1.13.81-f25fe8e8-public.25
+[별 도감 카드 영어 마릿수 공개 배포](log-2026-12-11.md#units-public27) · 1.13.81-ed64b4f3-public.27
 
-[2026-12-15 · 공개판 1.13.81-d5540918-public.24 · 복귀 생활 수첩](log.md#journal-public24)
+[2026-12-15 · 공개판 1.13.81-cc91aa70-public.26 · 은하계 홈](log-2026-12-11.md#home-public26)
 
-[명조 적용 범위 공개 배포와 한영 모바일 확인](log.md#scope-public23) · 1.13.81-98f2f6ce-public.23
+[별 도감 상단·조합 수첩 공개판 한영 확인](log-2026-12-11.md#catalog-public25) · 1.13.81-f25fe8e8-public.25
 
-[한영 이야기 서체 공개 배포](log.md#public-fonts21) · 1.13.81-4e905363-public.21
+[2026-12-15 · 공개판 1.13.81-d5540918-public.24 · 복귀 생활 수첩](log-2026-12-11.md#journal-public24)
 
-[2026-12-15 · 공개판 1.13.81-f11fb249-public.22 · 로딩 화면과 재시도](log.md#startup-public22)
+[명조 적용 범위 공개 배포와 한영 모바일 확인](log-2026-12-11.md#scope-public23) · 1.13.81-98f2f6ce-public.23
 
-[2026-12-15 · 공개판 1.13.81-317dd4df-public.20 · 웹 첫 접속](log.md#webboot20)
+[한영 이야기 서체 공개 배포](log-2026-12-11.md#public-fonts21) · 1.13.81-4e905363-public.21
 
-[2026-12-15 · 공개판 1.13.81-0e9bf416-public.19 · 이야기 읽기와 목록 검증](log.md#public-story19)
+[2026-12-15 · 공개판 1.13.81-f11fb249-public.22 · 로딩 화면과 재시도](log-2026-12-11.md#startup-public22)
+
+[2026-12-15 · 공개판 1.13.81-317dd4df-public.20 · 웹 첫 접속](log-2026-12-11.md#webboot20)
+
+[2026-12-15 · 공개판 1.13.81-0e9bf416-public.19 · 이야기 읽기와 목록 검증](log-2026-12-11.md#public-story19)
 
 <a id="public-integrated-20261212"></a>
 
@@ -153,21 +153,21 @@
 
 | 공개 시점 | 확인한 공개 변경 | 근거 |
 | --- | --- | --- |
-| 2026-12-13 | 최신 공개: 전체 은하계 성장 지도 중복 정보 정리 및 펼침 비용표, 기존 성장/저장 정책 유지 | [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997) · [검증](log.md#growth-map-focus-public-20261213) |
-| 2026-12-13 | 이전 공개: 빈 은하계 나리 추천 정합성(미완성 종 무료 관측, 50종 완료 재초대), 기존 기록 보존 | [d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871) · [검증](log.md#empty-galaxy-nari-20261213) |
-| 2026-12-13 | 함께한 별의 추억·성장 완료 별 상세 UI, 이전 공통 카드·스토리 상호작용 개선 포함 | [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745) · [검증](log.md#farewell-memories-public-20261213) |
-| 2026-12-12 | 5-12 통합 공개: 은하계 공간·꾸미기, 손님·개인 별자리·추억 앨범, 모아 80개, 저장·보상 보호, 공통 UI 및 모션 | [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · [검증](log.md#public-integrated-20261212) |
+| 2026-12-13 | 최신 공개: 전체 은하계 성장 지도 중복 정보 정리 및 펼침 비용표, 기존 성장/저장 정책 유지 | [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) |
+| 2026-12-13 | 이전 공개: 빈 은하계 나리 추천 정합성(미완성 종 무료 관측, 50종 완료 재초대), 기존 기록 보존 | [d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871) · [검증](log-2026-12-11.md#empty-galaxy-nari-20261213) |
+| 2026-12-13 | 함께한 별의 추억·성장 완료 별 상세 UI, 이전 공통 카드·스토리 상호작용 개선 포함 | [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745) · [검증](log-2026-12-11.md#farewell-memories-public-20261213) |
+| 2026-12-12 | 5-12 통합 공개: 은하계 공간·꾸미기, 손님·개인 별자리·추억 앨범, 모아 80개, 저장·보상 보호, 공통 UI 및 모션 | [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · [검증](log-2026-12-11.md#public-integrated-20261212) |
 
-2026-12-13 당시 공개 빌드는 **1.13.81-262babc-public.9**였다. 직전 나리 공개 빌드 1.13.81-e624eea-public.8은 이력으로 남긴다. 성장 지도 공개 후보는 766/766 통과하고 실제 공개 게임의 새 화면을 확인했다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일 나리 추천 변경은 [실화면 검증 후 공개](log.md#empty-galaxy-nari-20261213)했으며, 실제 웹 모듈 키는 `public-511-1-nari-empty-20261213`이다. 별도 테스트 전용 은하계 장면 및 검증 도구는 공개하지 않았다.
+2026-12-13 당시 공개 빌드는 **1.13.81-262babc-public.9**였다. 직전 나리 공개 빌드 1.13.81-e624eea-public.8은 이력으로 남긴다. 성장 지도 공개 후보는 766/766 통과하고 실제 공개 게임의 새 화면을 확인했다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일 나리 추천 변경은 [실화면 검증 후 공개](log-2026-12-11.md#empty-galaxy-nari-20261213)했으며, 실제 웹 모듈 키는 `public-511-1-nari-empty-20261213`이다. 별도 테스트 전용 은하계 장면 및 검증 도구는 공개하지 않았다.
 
 ## 2026-12-12 · 통합 전 채널별 이력 (과거)
 
 | 구분 | 확인된 변경 | 근거 |
 | --- | --- | --- |
-| 공개 경제 1~3.5단계 | 확장·가구 해금/강화·생산 정산·교감 재설계 | [b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [기록](log.md#public35) |
-| 테스트 4-1~4-8 | 성장 지도, 별빛 공방, 친구, 추억 앨범, 손님, 공유 자리의 공간, 공간별 꾸미기, 나만의 별자리 | [4-1](log.md#studio41) · [4-8](log.md#sky48) |
-| 테스트 5-1~5-6 | 공간·저장·보상 정확성, 모아 80개, 한영 문구, 공통 토큰 및 컴포넌트 적용 | [5-1](log.md#sync52) · [5-6](log.md#shared56) |
-| 테스트 5-7~5-11 | 호환·성능 검토, 캐시 정리, 모바일 스크롤/도감·나리 전환 최적화, 같은 커밋 반복·저장 QA | [1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · [5-10 기록](log.md#perf510) · [5-11 기록](log.md#perf511) |
+| 공개 경제 1~3.5단계 | 확장·가구 해금/강화·생산 정산·교감 재설계 | [b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [기록](log-2026-12-11.md#public35) |
+| 테스트 4-1~4-8 | 성장 지도, 별빛 공방, 친구, 추억 앨범, 손님, 공유 자리의 공간, 공간별 꾸미기, 나만의 별자리 | [4-1](log-2026-12-11.md#studio41) · [4-8](log-2026-12-11.md#sky48) |
+| 테스트 5-1~5-6 | 공간·저장·보상 정확성, 모아 80개, 한영 문구, 공통 토큰 및 컴포넌트 적용 | [5-1](log-2026-12-11.md#sync52) · [5-6](log-2026-12-11.md#shared56) |
+| 테스트 5-7~5-11 | 호환·성능 검토, 캐시 정리, 모바일 스크롤/도감·나리 전환 최적화, 같은 커밋 반복·저장 QA | [1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · [5-10 기록](log-2026-12-11.md#perf510) · [5-11 기록](log-2026-12-11.md#perf511) |
 
 과거 사이트 번호·ZIP 및 11월 이력은 아래에 보존한다.
 

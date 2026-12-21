@@ -229,7 +229,7 @@
 
 2026-12-18 · [10-1 공개 47 골드·반짝이·재료 15종 획득과 소비](currency-adventure.md#economy101) · [검증 근거](sources.md#economy101)
 
-2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions.md#growth98) · [9-8 공개판 검증](log.md#growth98) · [배포 근거](release-history.md#growth98)
+2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions.md#growth98) · [9-8 공개판 검증](log-2026-12-11.md#growth98) · [배포 근거](release-history.md#growth98)
 
 2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions.md#growth97) · [목록 복귀 기준](design/screens.md#growth97)
 
@@ -239,107 +239,107 @@
 
 2026-12-18 · [9단계 장기 성장 비교](dust-growth.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap.md#growth9)
 
-2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens.md#sky-goal-public46) · [공개 46 검증](log.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap.md#ux-8-9)
+2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap.md#ux-8-9)
 
-2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log.md#seoul-expedition-public43)
+2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
 
-2026-12-17 · [공방 입구와 추억 앨범](design/screens.md#album-studio-public42) · [조합 수첩](dust-growth.md#album-studio-public42) · [공개 배포·검증](log.md#album-studio-public42)
+2026-12-17 · [공방 입구와 추억 앨범](design/screens.md#album-studio-public42) · [조합 수첩](dust-growth.md#album-studio-public42) · [공개 배포·검증](log-2026-12-11.md#album-studio-public42)
 
-2026-12-17 · [별자리 네 목록의 공통 여백](design/screens.md#sky-public40) · [별자리 목록 공개 검증](log.md#sky-public40)
+2026-12-17 · [별자리 네 목록의 공통 여백](design/screens.md#sky-public40) · [별자리 목록 공개 검증](log-2026-12-11.md#sky-public40)
 
 <a id="sky-row-fit"></a>
 
-2026-12-17 · [별자리 기록 목록의 강조 여백](design/screens.md#sky-row-fit) · [테스트 결과](log.md#sky-row-fit)
+2026-12-17 · [별자리 기록 목록의 강조 여백](design/screens.md#sky-row-fit) · [테스트 결과](log-2026-12-11.md#sky-row-fit)
 
 <a id="collection-spacing"></a>
 
-2026-12-17 · [모은 별 네 탭의 글자와 간격](design/screens.md#collection-spacing) · [테스트 결과](log.md#collection-spacing)
+2026-12-17 · [모은 별 네 탭의 글자와 간격](design/screens.md#collection-spacing) · [테스트 결과](log-2026-12-11.md#collection-spacing)
 
 <a id="album-fit"></a>
 
-2026-12-17 · [도감과 앨범의 탭·문구 정리](design/screens.md#album-fit) · [테스트 검증](log.md#album-fit)
+2026-12-17 · [도감과 앨범의 탭·문구 정리](design/screens.md#album-fit) · [테스트 검증](log-2026-12-11.md#album-fit)
 
 <a id="album-1217"></a>
 
-2026-12-17 · [추억 앨범 통합과 조합 수첩 · 테스트판](dust-growth.md#album-1217) · [화면 기준](design/screens.md#album-1217) · [검증 기록](log.md#album-1217)
+2026-12-17 · [추억 앨범 통합과 조합 수첩 · 테스트판](dust-growth.md#album-1217) · [화면 기준](design/screens.md#album-1217) · [검증 기록](log-2026-12-11.md#album-1217)
 
-[별 50종 장시간 안정성 개선 · 7단계 공개 반영](dust-growth.md#bond-public38) · [모션 가이드](design/motion.md#bond-public38) · [배포 및 검증](log.md#bond-public38) · 2026-12-16
+[별 50종 장시간 안정성 개선 · 7단계 공개 반영](dust-growth.md#bond-public38) · [모션 가이드](design/motion.md#bond-public38) · [배포 및 검증](log-2026-12-11.md#bond-public38) · 2026-12-16
 
-[별 50종 장시간 안정성 개선 · 7단계 테스트판](dust-growth.md#bond-long-stage7) · [모션 가이드](design/motion.md#bond-long-stage7) · [검증 기록](log.md#bond-long-stage7) · 2026-12-16
+[별 50종 장시간 안정성 개선 · 7단계 테스트판](dust-growth.md#bond-long-stage7) · [모션 가이드](design/motion.md#bond-long-stage7) · [검증 기록](log-2026-12-11.md#bond-long-stage7) · 2026-12-16
 
-[별 50종 교감 최종 통합 · 6단계 공개 반영](dust-growth.md#bond-public37) · [모션 가이드](design/motion.md#bond-public37) · [배포 및 검증](log.md#bond-public37) · 2026-12-16
+[별 50종 교감 최종 통합 · 6단계 공개 반영](dust-growth.md#bond-public37) · [모션 가이드](design/motion.md#bond-public37) · [배포 및 검증](log-2026-12-11.md#bond-public37) · 2026-12-16
 
-[별 50종 교감 확장 1~5단계 공개 반영](dust-growth.md#bond-public36) · [모션 가이드](design/motion.md#bond-public36) · [배포 및 검증](log.md#bond-public36) · 2026-12-16
+[별 50종 교감 확장 1~5단계 공개 반영](dust-growth.md#bond-public36) · [모션 가이드](design/motion.md#bond-public36) · [배포 및 검증](log-2026-12-11.md#bond-public36) · 2026-12-16
 
-[별 50종 교감 최종 통합 검증 · 6단계 테스트판](dust-growth.md#bond-final-stage6) · [모션 가이드](design/motion.md#bond-final-stage6) · [검증 기록](log.md#bond-final-stage6) · 2026-12-16
+[별 50종 교감 최종 통합 검증 · 6단계 테스트판](dust-growth.md#bond-final-stage6) · [모션 가이드](design/motion.md#bond-final-stage6) · [검증 기록](log-2026-12-11.md#bond-final-stage6) · 2026-12-16
 
-[별 50종 일상 교감과 기억 · 5단계 테스트판](dust-growth.md#daily-bond-stage5) · [모션 가이드](design/motion.md#daily-bond-stage5) · [검증 기록](log.md#daily-bond-stage5) · 2026-12-16
+[별 50종 일상 교감과 기억 · 5단계 테스트판](dust-growth.md#daily-bond-stage5) · [모션 가이드](design/motion.md#daily-bond-stage5) · [검증 기록](log-2026-12-11.md#daily-bond-stage5) · 2026-12-16
 
-[별 50종 성장 단계별 교감 표현 · 4단계 테스트판](dust-growth.md#growth-bond-stage4) · [모션 가이드](design/motion.md#growth-bond-stage4) · [배포 및 검증](log.md#growth-bond-stage4) · 2026-12-16
+[별 50종 성장 단계별 교감 표현 · 4단계 테스트판](dust-growth.md#growth-bond-stage4) · [모션 가이드](design/motion.md#growth-bond-stage4) · [배포 및 검증](log-2026-12-11.md#growth-bond-stage4) · 2026-12-16
 
-[별 50종 배치 후 교감 개선 · 테스트판](dust-growth.md#relationship-care-followup-review) · [모션 가이드](design/motion.md#relationship-care-followup-test) · [배포 및 검증](log.md#relationship-care-followup-test) · 2026-12-16
+[별 50종 배치 후 교감 개선 · 테스트판](dust-growth.md#relationship-care-followup-review) · [모션 가이드](design/motion.md#relationship-care-followup-test) · [배포 및 검증](log-2026-12-11.md#relationship-care-followup-test) · 2026-12-16
 
-[별 50종 개별 교감 프로필 · 테스트판](dust-growth.md#bond-profile-50-test) · [검증 기록](log.md#bond-profile-50-test) · 2026-12-16
+[별 50종 개별 교감 프로필 · 테스트판](dust-growth.md#bond-profile-50-test) · [검증 기록](log-2026-12-11.md#bond-profile-50-test) · 2026-12-16
 
-[6단계 공개 검증](log.md#economy-65) · [최고 레벨의 설치물 관리](design/screens.md#economy-63) · 2026-12-15
+[6단계 공개 검증](log-2026-12-11.md#economy-65) · [최고 레벨의 설치물 관리](design/screens.md#economy-63) · 2026-12-15
 
-[5단계 공개 검증](log.md#public-stage5) · [설치물과 성장 이야기](ux-roadmap.md) · 2026-12-15
+[5단계 공개 검증](log-2026-12-11.md#public-stage5) · [설치물과 성장 이야기](ux-roadmap.md) · 2026-12-15
 
-[5단계 설치물·은하계 성장 통합 검증](log.md#integration-56) · [주간 UX 로드맵](ux-roadmap.md)
+[5단계 설치물·은하계 성장 통합 검증](log-2026-12-11.md#integration-56) · [주간 UX 로드맵](ux-roadmap.md)
 
-[추억·이야기와 선물·보관 상세 공개 배포](log.md#reading-public31) · [이야기 컴포넌트](design/components.md#memory-reading-15) · [별 선택과 선물 화면](design/screens.md#star-gift-public31)
+[추억·이야기와 선물·보관 상세 공개 배포](log-2026-12-11.md#reading-public31) · [이야기 컴포넌트](design/components.md#memory-reading-15) · [별 선택과 선물 화면](design/screens.md#star-gift-public31)
 
-[별 도감 카드 영어 마릿수 공개 배포](log.md#units-public27)
+[별 도감 카드 영어 마릿수 공개 배포](log-2026-12-11.md#units-public27)
 
-[홈 별 선택 팝업 · 이전 테스트 이력 (원복 완료)](log.md#star-quick15)
+[홈 별 선택 팝업 · 이전 테스트 이력 (원복 완료)](log-2026-12-11.md#star-quick15)
 
-[별 도감 카드 영어 마릿수 · 테스트판](log.md#catalog-star-units)
+[별 도감 카드 영어 마릿수 · 테스트판](log-2026-12-11.md#catalog-star-units)
 
-[은하계 홈 상단과 설치물 터치 영역 공개 반영](log.md#home-public26)
+[은하계 홈 상단과 설치물 터치 영역 공개 반영](log-2026-12-11.md#home-public26)
 
-[별 도감 상단·조합 수첩 공개판 한영 확인](log.md#catalog-public25)
+[별 도감 상단·조합 수첩 공개판 한영 확인](log-2026-12-11.md#catalog-public25)
 
-[별 도감 상단과 조합 수첩 · 테스트판](log.md#catalog-count15)
+[별 도감 상단과 조합 수첩 · 테스트판](log-2026-12-11.md#catalog-count15)
 
-[생활 수첩을 닫은 뒤 은하계 홈 · 테스트판](log.md#home-targets15)
+[생활 수첩을 닫은 뒤 은하계 홈 · 테스트판](log-2026-12-11.md#home-targets15)
 
-[은하계 생활 수첩 공개 반영과 수령 검증](log.md#journal-public24)
+[은하계 생활 수첩 공개 반영과 수령 검증](log-2026-12-11.md#journal-public24)
 
-[명조 적용 범위 공개 배포와 한영 모바일 확인](log.md#scope-public23)
+[명조 적용 범위 공개 배포와 한영 모바일 확인](log-2026-12-11.md#scope-public23)
 
-[복귀 생활 수첩과 반짝이 수령 · 테스트판](log.md#life-return15)
+[복귀 생활 수첩과 반짝이 수령 · 테스트판](log-2026-12-11.md#life-return15)
 
-[이야기·엽서 명조 적용 범위 · 테스트판](log.md#story-scope15)
+[이야기·엽서 명조 적용 범위 · 테스트판](log-2026-12-11.md#story-scope15)
 
-[한영 이야기 서체 공개 배포](log.md#public-fonts21)
+[한영 이야기 서체 공개 배포](log-2026-12-11.md#public-fonts21)
 
-[로딩 화면과 재시도 공개 반영](log.md#startup-public22)
+[로딩 화면과 재시도 공개 반영](log-2026-12-11.md#startup-public22)
 
 [4-1 별 50종 개성·교감 대조](dust-growth.md#bond-ux-41-audit) · [4-2·4-3 선호 선물 기억·재료명 공개 검증](dust-growth.md#bond-ux-45-public) · 2026-12-15
 
-[로딩 화면과 지연 시 재시도 · 테스트판](log.md#startupux15)
+[로딩 화면과 지연 시 재시도 · 테스트판](log-2026-12-11.md#startupux15)
 
-[한영 이야기 서체와 모바일 편지 비교 · 테스트판](log.md#story-fonts-15)
+[한영 이야기 서체와 모바일 편지 비교 · 테스트판](log-2026-12-11.md#story-fonts-15)
 
-[웹 첫 접속 로딩 개선 · 공개판](log.md#webboot20)
+[웹 첫 접속 로딩 개선 · 공개판](log-2026-12-11.md#webboot20)
 
-[이야기 읽기·목록 공개 반영](log.md#public-story19)
+[이야기 읽기·목록 공개 반영](log-2026-12-11.md#public-story19)
 
-[함께 쓴 이야기 목록 · 테스트판](log.md#storylist15)
+[함께 쓴 이야기 목록 · 테스트판](log-2026-12-11.md#storylist15)
 
-[이야기 읽기 화면 간격 · 테스트판](log.md#reader-spacing15)
+[이야기 읽기 화면 간격 · 테스트판](log-2026-12-11.md#reader-spacing15)
 
 [주간 UX 개선 로드맵과 2~7단계 현황](ux-roadmap.md) · [2-5 반복 탐험 경제 검토](currency-adventure.md#repeat-economy-25) · 2026-12-15
 
-[2-3 목적지별 발견 임무와 도안 단서](currency-adventure.md#expedition-discoveries-23) · 공개판 · [배포 및 검증](log.md#expedition-discoveries-public-25)
+[2-3 목적지별 발견 임무와 도안 단서](currency-adventure.md#expedition-discoveries-23) · 공개판 · [배포 및 검증](log-2026-12-11.md#expedition-discoveries-public-25)
 
-[2-2 탐험 목적지별 출발 시간·예상 보상과 별빛 안내](currency-adventure.md#expedition-departure-22) · 2026-12-14 공개판 · [배포 및 검증](log.md#expedition-departure-public-22)
+[2-2 탐험 목적지별 출발 시간·예상 보상과 별빛 안내](currency-adventure.md#expedition-departure-22) · 2026-12-14 공개판 · [배포 및 검증](log-2026-12-11.md#expedition-departure-public-22)
 
-[탐험 귀환·수집 연결 1-8 공개 반영 및 검증](log.md#expedition-return-public-20261214) · 2026-12-14
+[탐험 귀환·수집 연결 1-8 공개 반영 및 검증](log-2026-12-11.md#expedition-return-public-20261214) · 2026-12-14
 
-[탐험 연결 UX 1-7 모바일 폭·저장 검증](log.md#expedition-return-mobile-qa-20261214) · 2026-12-14 테스트판
+[탐험 연결 UX 1-7 모바일 폭·저장 검증](log-2026-12-11.md#expedition-return-mobile-qa-20261214) · 2026-12-14 테스트판
 
-[탐험 귀환 후 수집·제작·선물 연결](currency-adventure.md#expedition-return-ux-20261214) · 2026-12-14 공개판 · [검증 기록](log.md#expedition-return-public-20261214)
+[탐험 귀환 후 수집·제작·선물 연결](currency-adventure.md#expedition-return-ux-20261214) · 2026-12-14 공개판 · [검증 기록](log-2026-12-11.md#expedition-return-public-20261214)
 
 [이야기 버튼 사용 기준과 적용 범위](design/components.md#story-buttons-guide) · 2026-12-14 테스트판
 
@@ -349,82 +349,82 @@
 
 2026-12-14 테스트판 · [이야기 버튼과 회차 표시](design/components.md#reader-controls-20261214)
 
-2026-12-14 테스트판 · [읽기 버튼의 현재 회차](log.md#reader-footer-20261214)
+2026-12-14 테스트판 · [읽기 버튼의 현재 회차](log-2026-12-11.md#reader-footer-20261214)
 
-2026-12-14 공개판 · [이야기 읽기 위치와 마지막 편 실플레이](log.md#reader-public-20261214)
+2026-12-14 공개판 · [이야기 읽기 위치와 마지막 편 실플레이](log-2026-12-11.md#reader-public-20261214)
 
 2026-12-14 테스트판 · [이야기 읽기 위치와 마지막 편](design/components.md#reader-position-20261214)
 
 - [신규 성장 이야기 21편 보완 및 기존 보상 정정](galaxy-stories.md#revised-stories-20261213) · [전수 대조표](galaxy-story-review-20261213.md)
 
-- [Lv.1~100 해금·이야기 전수 검토](galaxy-story-review-20261213.md) · [테스트 실화면 검증](log.md#shelter-qa-20261213) (테스트 반영, 공개 게임 유지)
+- [Lv.1~100 해금·이야기 전수 검토](galaxy-story-review-20261213.md) · [테스트 실화면 검증](log-2026-12-11.md#shelter-qa-20261213) (테스트 반영, 공개 게임 유지)
 
-- [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log.md#shelter-story-20261213)
+- [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log-2026-12-11.md#shelter-story-20261213)
 
-- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
+- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
 
-- [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
+- [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
 
-- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [공개 검증](log.md#farewell-memories-public-20261213) · [테스트 기록](log.md#farewell-memories-20261213)
+- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
 
-- [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log.md#shared-card-scale-public-20261213) · [테스트 기록](log.md#shared-card-scale-20261213)
+- [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-scale-20261213)
 
-- [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [공개 검증](log.md#shared-card-feedback-public-20261213) · [테스트 기록](log.md#shared-card-feedback-20261213)
-- [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens.md#studio-cover-20261213) · [공통 컴포넌트](design/components.md#studio-cover-20261213) · [검증](log.md#studio-cover-20261213)
-- [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213) · [공개 검증](log.md#story-touch-public-20261213) · [테스트 기록](log.md#story-touch-20261213)
-- [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components.md#story-hover-20261212) · [공개 검증](log.md#story-hover-public-20261213) · [테스트 기록](log.md#story-hover-20261212)
-- [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation) · [공개 검증](log.md#map-reading-public-20261212) · [테스트 기록](log.md#map-reading-20261212)
-- [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens.md#map56) · [공개 검증](log.md#map-layout-public-20261212) · [테스트 기록](log.md#map-layout-20261212)
+- [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [공개 검증](log-2026-12-11.md#shared-card-feedback-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-feedback-20261213)
+- [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens.md#studio-cover-20261213) · [공통 컴포넌트](design/components.md#studio-cover-20261213) · [검증](log-2026-12-11.md#studio-cover-20261213)
+- [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213) · [공개 검증](log-2026-12-11.md#story-touch-public-20261213) · [테스트 기록](log-2026-12-11.md#story-touch-20261213)
+- [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components.md#story-hover-20261212) · [공개 검증](log-2026-12-11.md#story-hover-public-20261213) · [테스트 기록](log-2026-12-11.md#story-hover-20261212)
+- [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
+- [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens.md#map56) · [공개 검증](log-2026-12-11.md#map-layout-public-20261212) · [테스트 기록](log-2026-12-11.md#map-layout-20261212)
 
-- [5-12 최종 통합 검증 및 공개 배포](log.md#public-integrated-20261212) · [배포 이력](release-history.md#public-integrated-20261212) · [근거](sources.md#public-integrated-20261212)
+- [5-12 최종 통합 검증 및 공개 배포](log-2026-12-11.md#public-integrated-20261212) · [배포 이력](release-history.md#public-integrated-20261212) · [근거](sources.md#public-integrated-20261212)
 
-- [5-11 반복 플레이와 저장 회귀](save-release.md#perf511) · [검증 결과](log.md#perf511) · [재실행 방법](sources.md#perf511)
+- [5-11 반복 플레이와 저장 회귀](save-release.md#perf511) · [검증 결과](log-2026-12-11.md#perf511) · [재실행 방법](sources.md#perf511)
 
-- [5-10 도감 필터와 나리 팝업](design/motion.md#perf510) · [테스트판 확인 및 측정](log.md#perf510)
+- [5-10 도감 필터와 나리 팝업](design/motion.md#perf510) · [테스트판 확인 및 측정](log-2026-12-11.md#perf510)
 
-- [5-9 모바일 스크롤과 도감 전환](design/motion.md#perf59) · [측정 및 플레이 기록](log.md#perf59)
+- [5-9 모바일 스크롤과 도감 전환](design/motion.md#perf59) · [측정 및 플레이 기록](log-2026-12-11.md#perf59)
 
-- [5-8 모듈 캐시 정리](save-release.md#perf58) · [검증 결과](log.md#perf58)
+- [5-8 모듈 캐시 정리](save-release.md#perf58) · [검증 결과](log-2026-12-11.md#perf58)
 
-- [5-7 성능 및 공개 준비](save-release.md#perf57) · [검증 결과](log.md#perf57) · [비교 기준](sources.md#perf57)
+- [5-7 성능 및 공개 준비](save-release.md#perf57) · [검증 결과](log-2026-12-11.md#perf57) · [비교 기준](sources.md#perf57)
 
-- [5-6 공통 컴포넌트·토큰 보완](design/components.md#shared56) · [화면별 적용](design/screens.md#shared56) · [검증](log.md#shared56)
+- [5-6 공통 컴포넌트·토큰 보완](design/components.md#shared56) · [화면별 적용](design/screens.md#shared56) · [검증](log-2026-12-11.md#shared56)
 
-- [5-6 은하계 성장 지도 공통 컴포넌트](design/screens.md#map56) · [검증](log.md#map56)
+- [5-6 은하계 성장 지도 공통 컴포넌트](design/screens.md#map56) · [검증](log-2026-12-11.md#map56)
 
-- [5-5 화면·문구 3건 수정 완료](open-questions.md#audit55) · [검증](log.md#audit55) · [근거](sources.md#audit55)
+- [5-5 화면·문구 3건 수정 완료](open-questions.md#audit55) · [검증](log-2026-12-11.md#audit55) · [근거](sources.md#audit55)
 
-- [모아 영입가 변경](currency-adventure.md#growth54) · [5-4 성장과 이야기 간격](dust-growth.md#growth54) · [검토 제안](open-questions.md#growth54) · [검증](log.md#growth54)
+- [모아 영입가 변경](currency-adventure.md#growth54) · [5-4 성장과 이야기 간격](dust-growth.md#growth54) · [검토 제안](open-questions.md#growth54) · [검증](log-2026-12-11.md#growth54)
 
-- [5-3 경제 시뮬레이션](currency-adventure.md#audit53) · [제안](open-questions.md#audit53) · [검증](log.md#audit53)
+- [5-3 경제 시뮬레이션](currency-adventure.md#audit53) · [제안](open-questions.md#audit53) · [검증](log-2026-12-11.md#audit53)
 
-- [5-2 동시 저장과 보상 오류 수정](save-release.md#lock52) · [테스트판 검증](log.md#lock52) · [수정 근거](sources.md#lock52)
+- [5-2 동시 저장과 보상 오류 수정](save-release.md#lock52) · [테스트판 검증](log-2026-12-11.md#lock52) · [수정 근거](sources.md#lock52)
 
-- [5-2 저장·보상 안정성 점검](open-questions.md#audit52) · [복구 및 수령 검증](log.md#audit52) · [기준 버전](sources.md#audit52)
+- [5-2 저장·보상 안정성 점검](open-questions.md#audit52) · [복구 및 수령 검증](log-2026-12-11.md#audit52) · [기준 버전](sources.md#audit52)
 
-- [5-1 후속 수정과 공간 정책](log.md#sync52) · [저장 충돌](save-release.md#sync52) · [친구와 합치기](dust-growth.md#sync52) · [반짝이](currency-adventure.md#sync52) · [손님과 가구](room-furniture.md#sync52)
+- [5-1 후속 수정과 공간 정책](log-2026-12-11.md#sync52) · [저장 충돌](save-release.md#sync52) · [친구와 합치기](dust-growth.md#sync52) · [반짝이](currency-adventure.md#sync52) · [손님과 가구](room-furniture.md#sync52)
 
-- [5-1 정책 대조와 오류 재현](open-questions.md#audit51) · [검증 기록](log.md#audit51) · [기준 버전](sources.md#audit51)
+- [5-1 정책 대조와 오류 재현](open-questions.md#audit51) · [검증 기록](log-2026-12-11.md#audit51) · [기준 버전](sources.md#audit51)
 
-- [4-8 나만의 별자리](room-furniture.md#sky48) · [화면](design/screens.md#sky48) · [검증](log.md#sky48)
+- [4-8 나만의 별자리](room-furniture.md#sky48) · [화면](design/screens.md#sky48) · [검증](log-2026-12-11.md#sky48)
 
-- [4-7 공간별 꾸미기](room-furniture.md#style47) · [공방 구매](currency-adventure.md#style47) · [화면](design/screens.md#style47) · [검증](log.md#style47)
+- [4-7 공간별 꾸미기](room-furniture.md#style47) · [공방 구매](currency-adventure.md#style47) · [화면](design/screens.md#style47) · [검증](log-2026-12-11.md#style47)
 
-- [4-6 은하계 공간](room-furniture.md#zone46) · [친구와 가구](dust-growth.md#zone46) · [화면](design/screens.md#zone46) · [검증](log.md#zone46)
+- [4-6 은하계 공간](room-furniture.md#zone46) · [친구와 가구](dust-growth.md#zone46) · [화면](design/screens.md#zone46) · [검증](log-2026-12-11.md#zone46)
 
-- [4-5 은하계 방문객](room-furniture.md#guest45) · [앨범](dust-growth.md#guest45) · [검증 기록](log.md#guest45)
+- [4-5 은하계 방문객](room-furniture.md#guest45) · [앨범](dust-growth.md#guest45) · [검증 기록](log-2026-12-11.md#guest45)
 
-- [4-4 별들의 추억 앨범](dust-growth.md#album44) · [화면](design/screens.md#album44) · [테스트 기록](log.md#album44)
+- [4-4 별들의 추억 앨범](dust-growth.md#album44) · [화면](design/screens.md#album44) · [테스트 기록](log-2026-12-11.md#album44)
 
-- [은하계 성장 지도 공통 UI](design/screens.md#map43) · [4-3 친구 관계](dust-growth.md#map43) · [검증](log.md#map43)
+- [은하계 성장 지도 공통 UI](design/screens.md#map43) · [4-3 친구 관계](dust-growth.md#map43) · [검증](log-2026-12-11.md#map43)
 
-- [별빛 공방·성장 지도 디자인](design/screens.md#studio42ui) · [테스트 결과](log.md#studio42ui)
+- [별빛 공방·성장 지도 디자인](design/screens.md#studio42ui) · [테스트 결과](log-2026-12-11.md#studio42ui)
 
-- [성장 지도와 별빛 공방](room-furniture.md#studio41) · [공방 구매 규칙](currency-adventure.md#studio41) · [검증](log.md#studio41) · 4-1·4-2 테스트판
+- [성장 지도와 별빛 공방](room-furniture.md#studio41) · [공방 구매 규칙](currency-adventure.md#studio41) · [검증](log-2026-12-11.md#studio41) · 4-1·4-2 테스트판
 
-- [경제 1~3.5단계 공개 배포](log.md#public35) · [공개 게임](https://crazyjamy.github.io/dustgame/)
+- [경제 1~3.5단계 공개 배포](log-2026-12-11.md#public35) · [공개 게임](https://crazyjamy.github.io/dustgame/)
 
-- [가구 20종 해금·강화표](room-furniture.md#balance35) · [골드·교감·수신기](currency-adventure.md#balance35) · [3.5단계 시뮬레이션](log.md#balance35) · 공개 적용
+- [가구 20종 해금·강화표](room-furniture.md#balance35) · [골드·교감·수신기](currency-adventure.md#balance35) · [3.5단계 시뮬레이션](log-2026-12-11.md#balance35) · 공개 적용
 
 - [은하계 확장 가격과 별 자리 · 3단계 테스트](room-furniture.md#galaxy-prices) · [검증 기록](log.md)
 
@@ -548,7 +548,7 @@
 - [23종 장식 검증·개선](room-furniture.md#2026-12-11--가구-꾸미기-23종-전수-qa-테스트판) · [원화 가이드](design/art-icons.md), [검증 기록](log.md). 테스트 c6c53ee, 149개 통과. 공개 미변경.
 
 ### 2026-12-11 공개판 공통 스타일 2차 회귀 QA
-- [검증 결과](log.md#2026-12-11-공개판-공통-스타일-2차-회귀-qa) · 실제 PC 화면 별/가구/기록/별자리 정상, 관련 자동 검사 19/19. 모바일 실기기 및 나머지 3가지 기록 상태 실화면 미검증.
+- [검증 결과](log-2026-12-11.md#2026-12-11-공개판-공통-스타일-2차-회귀-qa) · 실제 PC 화면 별/가구/기록/별자리 정상, 관련 자동 검사 19/19. 모바일 실기기 및 나머지 3가지 기록 상태 실화면 미검증.
 
 ### 2026-12-11 공개판 공통 스타일 복구 완료
 
@@ -571,13 +571,13 @@
 ### 2026-12-11 종합 플레이 QA
 - [성장·선물·탐험·이야기 연계](dust-growth.md), [개체별 감정 순환](design/motion.md), [저장·회귀 검증](save-release.md), [변경 기록](log.md). 테스트 브랜치 1d82e8c; 공개판 미변경.
 
-**2026-12-11 이야기와 감정 연결** · [성장/후일담/배웅 표현](dust-growth.md#story-emotions-2026) · [QA 기록](log.md#dec11-story-emotions). 테스트 전용.
+**2026-12-11 이야기와 감정 연결** · [성장/후일담/배웅 표현](dust-growth.md#story-emotions-2026) · [QA 기록](log-2026-12-11.md#dec11-story-emotions). 테스트 전용.
 
-**2026-12-11 P1 QA** · [선물 경제·개성·좁은 화면 점검](log.md#dec11-p1-qa). 테스트 비공개 유지, 138개 자동 테스트 통과.
+**2026-12-11 P1 QA** · [선물 경제·개성·좁은 화면 점검](log-2026-12-11.md#dec11-p1-qa). 테스트 비공개 유지, 138개 자동 테스트 통과.
 
-**2026-12-11 P0 코드 QA** · [생활 모션/저장 보완](log.md#dec11-p0-qa). 134개 자동 테스트 통과, 실기기 접근 인증 확인 필요. 공개 미반영.
+**2026-12-11 P0 코드 QA** · [생활 모션/저장 보완](log-2026-12-11.md#dec11-p0-qa). 134개 자동 테스트 통과, 실기기 접근 인증 확인 필요. 공개 미반영.
 
-**2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth.md#live-emotion-policy) · [모션 충돌 정책](design/motion.md#live-motion-policy) · [선물 및 재료](currency-adventure.md#gift-live-test) · [장식 23종](room-furniture.md#variant-live-test) · [검증 및 배포](log.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
+**2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth.md#live-emotion-policy) · [모션 충돌 정책](design/motion.md#live-motion-policy) · [선물 및 재료](currency-adventure.md#gift-live-test) · [장식 23종](room-furniture.md#variant-live-test) · [검증 및 배포](log-2026-12-11.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
 
 **2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/motion.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
 

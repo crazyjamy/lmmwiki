@@ -10,7 +10,7 @@
 - 작성: 고양이 개발자 제니
 - 공개 기준: [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad). 튜토리얼 UI 검증 테스트 기준: 58424fc (공개 게임 미반영). 정책 추출 모듈 13개는 캐시 키를 제외하면 공개와 테스트가 동일하다.
 - 상태: 실제 엔진 해금 대조 및 원고 100편 전수 검토. **아래 수정 권고는 승인 전 검토안**으로 게임 데이터/기존 원고를 바꾸지 않았다.
-- [기존 원고 11편·신규 89편](galaxy-stories.md) · [작은 쉼터의 기억](shelter-tutorial.md) · [검증 기록](log.md#shelter-qa-20261213).
+- [기존 원고 11편·신규 89편](galaxy-stories.md) · [작은 쉼터의 기억](shelter-tutorial.md) · [검증 기록](log-2026-12-11.md#shelter-qa-20261213).
 
 - 후속 보완 요청에 따라 [신규 원고 21편 수정본 및 기존 보상 안내 정정](galaxy-stories.md#revised-stories-20261213) 작성 완료. 이 문서는 21편의 보완 판단과 기존 검토 당시의 안내를 보존한다. 신규 기록 89편의 런타임 연결은 별도 단계.
 

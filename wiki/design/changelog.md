@@ -14,7 +14,7 @@
 
 ## 2026-12-18 · 줄 높이 토큰 도입 (테스트판)
 
-[줄 높이 토큰](type-spacing.md#line-height-tokens) 16단계를 정의하고 테스트판 CSS의 숫자 줄 높이 403곳을 같은 값의 토큰으로 옮겼다. 분할 테마 원본 90곳이 포함된 수다. 화면 변화는 없다. [게임 커밋 089a707](https://github.com/crazyjamy/dustgame/commit/089a707) · [검증](../log.md#line-height-tokens-20261218)
+[줄 높이 토큰](type-spacing.md#line-height-tokens) 16단계를 정의하고 테스트판 CSS의 숫자 줄 높이 403곳을 같은 값의 토큰으로 옮겼다. 분할 테마 원본 90곳이 포함된 수다. 화면 변화는 없다. [게임 커밋 089a707](https://github.com/crazyjamy/dustgame/commit/089a707) · [검증](../log-2026-12-11.md#line-height-tokens-20261218)
 
 ## 2026-12-18 · 디자인 자동 검사 기준 위키 반영
 
@@ -34,7 +34,7 @@
 
 - 전체 성장 지도에서 현재·지난 단계 및 바로 다음 단계의 반복 정보를 제거하고 현재 요약, 다음 확장, 미수령 보상, 향후 목표 순서로 배치했다.
 - 레벨별 비용과 지난 성장 기록은 공통 disclosure로 접고 단일 화살표·공통 구분선·간격 역할을 적용했다. 기존 성장 정책과 나리 축약형은 유지한다.
-- [화면 기준](screens.md#growth-map-focus-20261213) · [컴포넌트](components.md#growth-map-focus-components-20261213) · [배포와 실화면 검증](../log.md#growth-map-focus-public-20261213).
+- [화면 기준](screens.md#growth-map-focus-20261213) · [컴포넌트](components.md#growth-map-focus-components-20261213) · [배포와 실화면 검증](../log-2026-12-11.md#growth-map-focus-public-20261213).
 
 ## 2026-12-12 · 공통 역할 및 새 화면 적용
 
