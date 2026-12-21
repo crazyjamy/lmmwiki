@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="solar-light-source"></a>
+
+## 2026-12-21 · 솔라 시선과 감정색 예시
+
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/light-request.md) · [표정 재생](design/motion.md#solar-demo) · [색상 비교](design/art-icons.md#solar-light)
+
+프로젝트 담당자가 만든 Lottie 5종의 키프레임에서 wow의 시선 이동, sad의 눈물 시차, love의 박동, fun의 웃음 반동, angry의 색 변화를 참고했다. 원본 파일은 위키에 복사하지 않았다. [솔라 예시 코드](../docs/design-examples/solar/sheet.js)에서 시선 방향과 색, 타이밍을 별도로 정했다.
+
 <a id="solar-demo-source"></a>
 
 ## 2026-12-21 · 솔라 표정별 모션 예시

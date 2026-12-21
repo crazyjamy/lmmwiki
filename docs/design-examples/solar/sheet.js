@@ -9,7 +9,9 @@
     button[aria-pressed=true]{border-color:#91bdfe;background:radial-gradient(ellipse at 50% 48%,#374563,#202b40)}
     .bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
     .bar button{font-size:14px;padding:10px 14px;border-radius:12px;min-height:44px}
-    .bar span{font-size:13px;color:#b8c7da}
+    .bar label{display:flex;align-items:center;gap:6px;min-height:44px;font-size:14px;cursor:pointer}
+    .bar input{width:18px;height:18px;accent-color:#a9d1ff}
+    .plain .tint{visibility:hidden}
     h3{font-size:16px;margin:22px 0 10px;line-height:1.5}
     small{margin-left:8px;font-size:12px;color:#9db4ce;font-weight:500}
     section{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
@@ -19,12 +21,12 @@
     b{display:block;font-weight:600;font-size:15px}
     em{display:block;color:#b6c3d4;font-weight:400;line-height:1.6;font-size:12px;font-style:normal;margin-top:2px}
     [aria-pressed=true] b{color:#a9d1ff}
-  </style><div class="bar"><span>기본 얼굴 → 표정과 몸짓 → 기본 얼굴</span>
+  </style><div class="bar"><label><input type="checkbox" checked>감정색 표시</label>
     <button type="button" aria-pressed="false">모든 표정 보기</button></div>`;
   // 몸짓, 설명, 좌우 이동, 위아래 이동, 각도, 세로 늘림
   const poses={
     happy:['lift','살짝 들썩',0,-4,3,1.03],delight:['jump','폴짝 뛰기',0,0,0,1],
-    amused:['sway','찡긋 웃기',2,-2,8,.97],love:['lift','가까이 다가오기',0,-1,-4,1.04],
+    amused:['sway','찡긋 웃기',2,-2,8,.97],love:['lift','두 번 두근두근',0,-1,-4,1.04],
     proud:['lift','가슴 펴기',1,-3,5,1.06],grateful:['nod','꾸벅 인사',0,2,-3,.97],
     relief:['exhale','한숨 내쉬기',0,2,0,.96],calm:['exhale','편히 기대기',-1,1,-6,.99],
     surprise:['start','깜짝 튀기',0,-2,-3,1.04],curious:['tilt','오른쪽 갸웃',4,-1,12,1],
@@ -39,6 +41,25 @@
     embarrassed:['sway','시선 피하기',-3,1,-7,.95],shy:['tilt','수줍게 숨기',-3,2,-10,.95],
     angry:['shake','발끈하기',0,-1,0,1.04],annoyed:['shake','짧게 씰룩',2,0,4,.99],
     disgust:['start','뒤로 젖히기',-4,0,-9,.98],cry:['shake','울컥 떨기',0,2,-3,.94]
+  };
+  // 시선의 첫 방향(x,y), 응시할 때 남기는 비율, 빛의 색과 최대 혼합률
+  const moods={
+    happy:[1.6,-1,.22,'#FFF29A',.20], delight:[0,-2,0,'#FFB547',.25],
+    amused:[2,-.8,.25,'#FFAE64',.22], love:[1,-1,0,'#FF91B8',.25],
+    proud:[1.7,-1.6,.55,'#FFCB53',.24], grateful:[0,1.4,.2,'#FFB69C',.2],
+    relief:[0,1.6,.35,'#FFF6CC',.17], calm:[-1,1,.3,'#FFE8C4',.18],
+    surprise:[-2.8,-1.8,.12,'#FFFBE5',.30], curious:[2.5,-1.1,.55,'#FFF9AA',.23],
+    awe:[.5,-2.4,.62,'#FFFAE9',.28], confused:[-2.6,.5,.34,'#C9AFF5',.21],
+    focused:[0,1.3,.32,'#FFBE52',.17], doubt:[-2.1,-.9,.46,'#C8B0E8',.21],
+    anticipation:[1.4,-1.9,.3,'#FFF699',.25], sleepy:[0,2,.42,'#B5A0DD',.15],
+    tired:[-.7,2,.57,'#B9BDD7',.23], lazy:[-2,1,.33,'#D2B5E2',.16],
+    bored:[-2.4,.2,.6,'#B4BCCF',.19], yawn:[.3,-1.4,0,'#C7B5F5',.18],
+    asleep:[0,1.8,.4,'#A7A1EB',.22], sad:[-1.2,2.2,.68,'#83B8ED',.25],
+    disappointed:[.5,2.1,.54,'#9EB6DF',.24], lonely:[-2.4,1.6,.52,'#99A9E0',.25],
+    worried:[2,1.1,.45,'#BCC4E4',.23], fear:[2.3,-1.3,.55,'#C1BBE8',.28],
+    embarrassed:[-2.2,.9,.55,'#FF8E8B',.26], shy:[-2.4,1.6,.55,'#FFA6A6',.2],
+    angry:[0,1.6,.24,'#FF5545',.4], annoyed:[-1.8,0,.56,'#FF8857',.27],
+    disgust:[-2.2,.8,.5,'#B4CC93',.23], cry:[0,2.1,.45,'#78B3F0',.3]
   };
   const base={eyes:[[41,48,2.5,3.6,0],[59,48,2.5,3.6,0]],mouth:[50,57,4.2,1.05,1.7],brow:0,blush:0,shine:0,tear:0};
   const variants={
@@ -79,12 +100,16 @@
   let showAll=false,tapped=null;
   function card(id,label,target){
     const [kind,caption,dx,dy,angle,stretch]=poses[id];
+    const [lookX,lookY,hold,color,strength]=moods[id];
     const btn=document.createElement('button');
     btn.type='button';
     btn.innerHTML=`<svg viewBox="-8 -12 116 118" aria-hidden="true">
       <ellipse cx="50" cy="92" rx="29" ry="3.6" fill="#090d16" opacity=".48"/>
       <g class="pose">${body.replaceAll('dust-',id+'-')}
-      <g fill="#352743">
+      <defs><radialGradient id="light-${id}" cy="${id==='shy'?58:46}%" r="61%">
+        <stop stop-color="${color}"/><stop offset="1" stop-color="${color}" stop-opacity=".56"/>
+      </radialGradient></defs>
+      <g class="face" fill="#352743">
         <g class="cheeks" fill="#ee8190"><ellipse cx="33" cy="55" rx="4.6" ry="2.7"/><ellipse cx="67" cy="55" rx="4.6" ry="2.7"/></g>
         <path class="eye"/><path class="eye"/><path class="mouth" stroke="#352743" stroke-linejoin="round" stroke-linecap="round"/>
         <ellipse class="tongue" fill="#ff9b98"/>
@@ -94,21 +119,36 @@
       </g></g></svg><b>${label}</b><em>${caption}</em>`;
     const one=s=>btn.querySelector(s),many=s=>btn.querySelectorAll(s);
     const pose=one('.pose'),shadow=one('ellipse'),eyes=many('.eye'),brows=many('.brow'),glints=many('.glint');
+    // 몸체와 반사광 사이에 같은 윤곽의 빛을 넣어 원화 무늬를 보존한다.
+    const surface=one('path[fill="url(#'+id+'-glow-1)"]');
+    const tint=surface.cloneNode(false),face=one('.face');
+    tint.setAttribute('class','tint');
+    tint.setAttribute('fill','url(#light-'+id+')');
+    surface.after(tint);
     const mouth=one('.mouth'),tongue=one('.tongue'),tear=one('.tear'),cheeks=one('.cheeks');
     const attr=(node,attrs)=>{for(const [key,v] of Object.entries(attrs))node.setAttribute(key,v)};
     const slow=['sleepy','asleep','lazy','yawn','calm','relief','tired'].includes(id);
     const duration=kind==='jump'?1050:kind==='start'?560:slow?990:760;
-    const idle=[0,0,0,1,0,0,0,0];
+    // 몸 4개, 눈·입·장식, 시선, 얼굴 방향, 감정색, 박동
+    const idle=[0,0,0,1,0,0,0,0,0,0,0];
     let state=idle,frame=0,active=false,hover=false,focus=false;
     function draw(s){
       state=s;
-      const [x,y,r,sy,eye,lip,accent,gaze]=s;
-      const sx=1-(sy-1)*.64+(id==='love'||id==='focused'?.06*eye:0);
-      attr(pose,{transform:`translate(${50+x} ${87+y}) rotate(${r}) scale(${sx} ${sy}) translate(-50 -87)`});
+      const [x,y,r,sy,eye,lip,accent,gaze,turn,light,beat]=s;
+      const fx=lookX*turn*.72,fy=lookY*turn*.7;
+      attr(face,{transform:`translate(${fx} ${fy})`});
+      attr(tint,{opacity:strength*light});
+      const sx=1-(sy-1)*.64+(!reduced.matches && (id==='love'||id==='focused') ? .06*eye : 0);
+      attr(pose,{transform:`translate(${50+x} ${87+y}) rotate(${r}) scale(${sx+beat*.035} ${sy+beat*.04}) translate(-50 -87)`});
       attr(shadow,{rx:29+Math.min(0,y)*.55,opacity:.48+Math.min(0,y)*.018});
       eyes.forEach((node,i)=>{
         const coords=mix(base.eyes[i],target.eyes[i],eye);
-        coords[0]+=gaze;
+        // 눈이 먼저 향한 곳을 입과 볼이 뒤따른다. 바깥쪽 눈의 폭만 살짝 줄인다.
+        const far=clamp((i?1:-1)*fx/2);
+        coords[0]+=lookX*gaze-fx*.65;
+        coords[1]+=lookY*gaze-fy*.65;
+        coords[2]*=1-.12*far;
+        coords[3]*=1-.06*far;
         const [cx,cy]=coords,b=target.brow*eye,tilt=(i?-1:1)*b*2;
         attr(node,{d:shape(coords)});
         attr(brows[i],{d:`M${cx-3.4} ${cy-6.4-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
@@ -145,8 +185,15 @@
       if(kind==='sway')r-=angle*1.3*Math.sin(2*Math.PI*p)*wave;
       if(kind==='start'){y-=8*Math.sin(Math.PI*clamp(p/.72))**2;sy+=.08*Math.sin(2*Math.PI*p)*wave}
       if(kind==='shake'){x+=(id==='angry'?3:1.6)*Math.sin(6*Math.PI*p)*wave;sy-=.065*wave}
-      const gaze=(dx<0?-1:1)*1.55*(smooth(p/.16)-smooth((p-.16)/.31));
-      return [x,y,r,sy,eye,lip,accent,gaze];
+      const gaze=smooth(p/.18)-(1-hold)*smooth((p-.32)/.45);
+      const faceTurn=smooth((p-.12)/.28)-(1-hold)*smooth((p-.48)/.42);
+      const pulse=(start,width)=>Math.sin(Math.PI*clamp((p-start)/width))**2;
+      const beat=id==='love'?pulse(.16,.32)+.65*pulse(.51,.28):0;
+      let light=smooth((p-.2)/.55);
+      if(id==='love')light=.68*smooth((p-.08)/.24)+.32*beat;
+      if(id==='angry')light=smooth((t-200)/510);
+      if(id==='surprise')light=smooth(p/.32)-.6*smooth((p-.35)/.65);
+      return [x,y,r,sy,eye,lip,accent,gaze,faceTurn,light,beat];
     }
     function update(force=false){
       const next=showAll||hover||focus||tapped===btn;
@@ -155,7 +202,10 @@
       btn.setAttribute('aria-pressed',String(next));
       cancelAnimationFrame(frame);
       const from=state,start=performance.now();
-      if(reduced.matches){draw(next?[...idle.slice(0,4),1,1,1,0]:idle);return}
+      if(reduced.matches){
+        draw(next?[...idle.slice(0,4),1,1,1,hold,hold,sample(duration)[9],0]:idle);
+        return;
+      }
       function tick(now){
         const t=Math.max(0,now-start);
         if(next)draw(mix(from,sample(Math.min(t,duration)),smooth(t/150)));
@@ -187,6 +237,8 @@
     for(const [id,name,data] of faces)section.append(card(id,name,{...data,...variants[id]}));
     root.append(heading,section);
   }
+  const colors=root.querySelector('input');
+  colors.onchange=()=>root.querySelectorAll('section').forEach(section=>section.classList.toggle('plain',!colors.checked));
   const toggle=root.querySelector('.bar button');
   toggle.onclick=()=>{
     showAll=!showAll;tapped=null;
