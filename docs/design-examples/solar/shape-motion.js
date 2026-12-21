@@ -1,7 +1,7 @@
 // 같은 타임라인에서 각 외형에 맞춰 자세와 기본 얼굴 복귀를 조절한다.
-window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth)=>{
+window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individual)=>{
   const {id,shape}=model;
-  const actor=make(key,'shape-'+id+'-',{...proportions,model});
+  const actor=make(key,'shape-'+id+'-',{...proportions,model,portrait:individual?individualPortrait:null});
   const {svg}=actor;
   svg.classList.add('plain-eyes');
   if(shape==='moon'){
@@ -73,3 +73,95 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth)=>{
   }
   return {svg,render};
 };
+
+// 눈은 [반쪽 간격, 세로 위치, 가로 반경, 세로 반경, 기울기]로 정한다.
+// 입은 [반쪽 너비, 입꼬리 높이, 윗선 깊이, 아랫선 깊이, 비대칭] 순서다.
+// 같은 제어점 수로 다문 선과 벌린 입을 이어 그린다.
+const portraitStyles={
+  crumb:{
+    label:'긴 점눈 · U자 미소',eye:[9,48,2.45,3.5,0],
+    rest:[4.1,56.6,2.7,2.7],happy:[4.9,55.7,0,5.9],angry:[4,59,-3,2.1],
+    sad:[3.6,59,-2.4,-2.4],surprise:[2.4,58.8,-3.8,3.8],love:[4,56,2.9,2.9]
+  },
+  soot:{
+    label:'작은 점눈 · 일자 입',eye:[8,49,2.15,2.18,0],
+    rest:[2.45,57,0,0],happy:[3.1,56.5,1.4,1.4],angry:[3.4,57.5,-.6,-.6],
+    sad:[2.3,58,-1,-1],surprise:[1.7,57.5,-1.75,1.75],love:[2.8,56.8,1,1,.45]
+  },
+  pink:{
+    label:'처진 눈 · 작은 입',eye:[8.7,48.7,2.25,3.25,17],
+    rest:[3.1,58.5,-1.75,-1.75],happy:[3.15,56.8,1.65,1.65],angry:[3.4,58.3,-2.25,-.25],
+    sad:[2.95,59.7,-2.75,-2.75],surprise:[1.9,58,-2.6,2.6],love:[2.8,56.6,1.55,1.55]
+  },
+  mint:{
+    label:'윙크 · 한쪽 미소',eye:[10,47.7,2.6,3,0],
+    rest:[3.9,57,1.6,1.6,1.4],happy:[4.5,56,.85,3.45,1.4],angry:[3.7,58,-2.4,.2,-1],
+    sad:[3.45,59,-1.75,-1.75,.9],surprise:[2.6,58,-2.45,2.45,.4],love:[4,56.6,2.2,2.2,1.3]
+  },
+  night:{
+    label:'감은 눈 · 짧은 미소',eye:[8.6,48.5,2.35,2.15,0],
+    rest:[2.25,56.8,.95,.95],happy:[2.8,56.5,1.6,1.6],angry:[2.7,57.3,-1.25,-1.25],
+    sad:[2.25,57.7,-1.45,-1.45],surprise:[1.65,57.3,-2.05,2.05],love:[2.45,56.7,1.4,1.4]
+  },
+  dew:{
+    label:'둥근 눈 · O자 입',eye:[9.3,48.8,3.02,3.15,0],
+    rest:[2.05,58.5,-2.5,2.5],happy:[3.35,57.8,-2.2,3.85],angry:[3.5,58.7,-3.35,1.9],
+    sad:[2.65,59.5,-2.65,-.75],surprise:[2.95,59.7,-4.3,4.3],love:[2.7,57.9,-.8,2.85]
+  }
+};
+window.starPortraitStyles=portraitStyles;
+function individualPortrait(id,key,svg,{eyeShape,mix}){
+  const style=portraitStyles[id];
+  const [gap,y,rx,ry,angle]=style.eye;
+  const eyes=svg.querySelectorAll('.eye'),brows=svg.querySelectorAll('.brow');
+  const mouth=svg.querySelector('.mouth'),tongue=svg.querySelector('.tongue');
+  const set=(el,attrs)=>{for(const [name,v] of Object.entries(attrs))el.setAttribute(name,v)};
+  return ({eye,lip,extra,fx,fy,lookX,lookY,gaze})=>{
+    const blink=extra.blink||0,joy=key==='happy',shock=key==='surprise';
+    const smile=joy?Math.max(extra.open||0,blink):0;
+    const mood=key==='love'?lip:smile;
+    const flare=extra.widen||0;
+    eyes.forEach((node,i)=>{
+      const sign=i?1:-1;
+      const dx=lookX*gaze-fx*.65,dy=lookY*gaze-fy*.65;
+      const cx=50+sign*gap+dx,cy=y+dy+(key==='sad'?1.2:shock?-.75:0)*eye;
+      const widen=1+eye*(shock?.19:key==='love'?.06:0);
+      const h=ry*widen*(1+flare)*(1-eye*(key==='angry'?.46:key==='sad'?.24:0));
+      let close=blink,bend=extra.bend??1.25;
+      if(id==='soot'&&joy)close=.12*blink;
+      if(id==='pink'&&joy)bend=-1.55;
+      if(id==='dew'&&joy)close=.06*blink;
+      if(id==='mint'){
+        if(i===1){
+          close=joy||key==='love'?1:Math.max(1-eye,blink);
+          bend=-1.75;
+        }else if(joy)close=0;
+      }
+      if(id==='night'){
+        close=shock?Math.max(1-eye,blink):key==='angry'?1-eye*.53:1;
+        bend=1.25+.45*mood;
+      }
+      const w=rx*widen*(1-.08*Math.max(0,sign*fx/2));
+      const coords=mix([cx,cy,w,h,0],[cx,cy,id==='night'?3.65:3.4,1,0],close);
+      set(node,{...eyeShape(coords,bend,close),transform:`rotate(${-sign*angle*(1-close)} ${cx} ${cy})`});
+      const b=(key==='angry'?eye:key==='sad'?-.53*eye:0);
+      const tilt=-sign*b*1.85;
+      set(brows[i],{d:`M${cx-3} ${cy-5.7-tilt}l6 ${2*tilt}`,opacity:Math.abs(b)});
+    });
+    const emphasis=joy?smile:lip;
+    const goal=style[key];
+    const transition=joy?mix(style.rest,style.love,lip):style.rest;
+    const [w,cy,upper,lower]=mix(transition.slice(0,4),goal.slice(0,4),emphasis);
+    const tilt=(transition[4]||0)*(1-emphasis)+(goal[4]||0)*emphasis;
+    const x=50+(id==='mint'?.75:0);
+    const center=cy+(key==='sad'&&extra.mouth?(extra.mouth[1]-(57+2*lip))*.7:0);
+    const depth=lower-upper;
+    const reach=w*(.4+.48*Math.min(1,depth/4));
+    const a=center+upper*4/3,b=center+lower*4/3;
+    const d=`M${x-w} ${center+tilt} C${x-reach} ${a} ${x+reach} ${a} ${x+w} ${center-tilt}
+      C${x+reach} ${b} ${x-reach} ${b} ${x-w} ${center+tilt}Z`;
+    set(mouth,{d,'stroke-width':1.96-1.15*Math.min(1,depth/4)});
+    set(tongue,{cx:x,cy:center+lower-depth*.31,rx:w*.49,ry:depth*.16,
+      opacity:joy?Math.min(1,Math.max(0,depth-3.9))*smile:0});
+  };
+}

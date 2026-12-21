@@ -151,6 +151,7 @@
     surface.after(tint);
     const mouth=one('.mouth'),tongue=one('.tongue'),tear=one('.tear'),cheeks=one('.cheeks');
     const attr=(node,attrs)=>{for(const [key,v] of Object.entries(attrs))node.setAttribute(key,v)};
+    const portrait=proportions.portrait?.(model.id,id,one('svg'),{eyeShape,mix});
     const slow=['sleepy','asleep','lazy','yawn','calm','relief','tired'].includes(id);
     const duration=kind==='jump'?1050:kind==='start'?560:slow?990:760;
     // 몸 4개, 눈·입·장식, 시선, 얼굴 방향, 감정색, 박동
@@ -167,49 +168,53 @@
       const sx=1-(sy-1)*.64+(!reduced.matches && (id==='love'||id==='focused') ? .06*eye : 0);
       attr(pose,{transform:`translate(${50+x} ${87+y}) rotate(${r}) scale(${sx+beat*.035} ${sy+beat*.04}) translate(-50 -87)`});
       attr(shadow,{rx:29+Math.min(0,y)*.55,opacity:.48+Math.min(0,y)*.018});
-      eyes.forEach((node,i)=>{
-        const coords=mix(base.eyes[i],target.eyes[i],eye);
-        // 눈이 먼저 향한 곳을 입과 볼이 뒤따른다. 바깥쪽 눈의 폭만 살짝 줄인다.
-        const far=clamp((i?1:-1)*fx/2);
-        coords[0]+=lookX*gaze-fx*.65;
-        coords[1]+=lookY*gaze-fy*.65;
-        coords[2]*=1-.12*far;
-        coords[3]*=1-.06*far;
-        const scale=1+((proportions.eyeScale??1)-1)*eye;
-        coords[2]*=scale;
-        coords[3]*=scale*(1+(extra.widen||0));
-        const [cx,cy]=coords,b=target.brow*eye+(extra.brow||0),tilt=(i?-1:1)*b*2;
-        const restingLid=asleep||(wink&&i===1);
-        if(restingLid&&eye<1){
-          const blink=extra.blink||0;
-          const shut=1-eye*(1-blink);
-          const resting=mix(coords,[cx,cy-.2*(1-blink),3.75-.5*blink,1,0],shut);
-          attr(node,eyeShape(resting,1.5+((extra.bend??1.2)-1.5)*blink,shut));
-        }else if(extra.blink){
-          const closed=mix(coords,[cx,cy,3.25,1,0],extra.blink);
-          attr(node,eyeShape(closed,extra.bend??1.2,extra.blink));
-        }else attr(node,eyeShape(coords,lids[id]?.[i],eye));
-        attr(brows[i],{d:`M${cx-3.4} ${cy-(proportions.browGap??6.4)-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
-        attr(glints[i],{cx:cx-.85,cy:cy-1.1,opacity:coords[3]>2?target.shine*accent:0});
-      });
-      const m=extra.mouth?.slice()||mix(restMouth,target.mouth,lip);
-      if(extra.mouth&&restMouth!==base.mouth){
-        for(let i=0;i<m.length;i++)m[i]+=(restMouth[i]-base.mouth[i])*(1-lip);
+      if(portrait){
+        portrait({eye,lip,extra,fx,fy,lookX,lookY,gaze});
+      }else{
+        eyes.forEach((node,i)=>{
+          const coords=mix(base.eyes[i],target.eyes[i],eye);
+          // 눈이 먼저 향한 곳을 입과 볼이 뒤따른다. 바깥쪽 눈의 폭만 살짝 줄인다.
+          const far=clamp((i?1:-1)*fx/2);
+          coords[0]+=lookX*gaze-fx*.65;
+          coords[1]+=lookY*gaze-fy*.65;
+          coords[2]*=1-.12*far;
+          coords[3]*=1-.06*far;
+          const scale=1+((proportions.eyeScale??1)-1)*eye;
+          coords[2]*=scale;
+          coords[3]*=scale*(1+(extra.widen||0));
+          const [cx,cy]=coords,b=target.brow*eye+(extra.brow||0),tilt=(i?-1:1)*b*2;
+          const restingLid=asleep||(wink&&i===1);
+          if(restingLid&&eye<1){
+            const blink=extra.blink||0;
+            const shut=1-eye*(1-blink);
+            const resting=mix(coords,[cx,cy-.2*(1-blink),3.75-.5*blink,1,0],shut);
+            attr(node,eyeShape(resting,1.5+((extra.bend??1.2)-1.5)*blink,shut));
+          }else if(extra.blink){
+            const closed=mix(coords,[cx,cy,3.25,1,0],extra.blink);
+            attr(node,eyeShape(closed,extra.bend??1.2,extra.blink));
+          }else attr(node,eyeShape(coords,lids[id]?.[i],eye));
+          attr(brows[i],{d:`M${cx-3.4} ${cy-(proportions.browGap??6.4)-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
+          attr(glints[i],{cx:cx-.85,cy:cy-1.1,opacity:coords[3]>2?target.shine*accent:0});
+        });
+        const m=extra.mouth?.slice()||mix(restMouth,target.mouth,lip);
+        if(extra.mouth&&restMouth!==base.mouth){
+          for(let i=0;i<m.length;i++)m[i]+=(restMouth[i]-base.mouth[i])*(1-lip);
+        }
+        m[1]-=(proportions.smileLift||0)*lip;
+        let {d,width,depth,floor}=outline(extra.open?'delight':id,m,extra.open||lip);
+        if(round&&lip<1){
+          // 셀레네의 O자 입에서 목표 입까지 윤곽이 끊기지 않게 잇는다.
+          const rest=outline('surprise',restMouth,1);
+          const numbers=/-?\d+(?:\.\d+)?/g;
+          const start=rest.d.match(numbers).map(Number);
+          let k=0;
+          d=d.replace(numbers,v=>start[k++]*(1-lip)+Number(v)*lip);
+          width=width*lip;
+        }
+        attr(mouth,{d,'stroke-width':width});
+        attr(tongue,{cx:m[0],cy:floor-depth*.3,rx:m[2]*.49,ry:depth*.17,
+          opacity:clamp((depth-3.5)/2)*lip});
       }
-      m[1]-=(proportions.smileLift||0)*lip;
-      let {d,width,depth,floor}=outline(extra.open?'delight':id,m,extra.open||lip);
-      if(round&&lip<1){
-        // 셀레네의 O자 입에서 목표 입까지 윤곽이 끊기지 않게 잇는다.
-        const rest=outline('surprise',restMouth,1);
-        const numbers=/-?\d+(?:\.\d+)?/g;
-        const start=rest.d.match(numbers).map(Number);
-        let k=0;
-        d=d.replace(numbers,v=>start[k++]*(1-lip)+Number(v)*lip);
-        width=width*lip;
-      }
-      attr(mouth,{d,'stroke-width':width});
-      attr(tongue,{cx:m[0],cy:floor-depth*.3,rx:m[2]*.49,ry:depth*.17,
-        opacity:clamp((depth-3.5)/2)*lip});
       attr(cheeks,{opacity:target.blush*accent+(extra.blush||0)});
       attr(tear,{opacity:target.tear*accent,transform:`translate(0 ${(accent-1)*4})`});
     }

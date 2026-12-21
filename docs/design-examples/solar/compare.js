@@ -11,7 +11,14 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     surprise:'루나는 감고 있던 한쪽 눈을, 해왕성은 양쪽 눈을 떠요. 셀레네의 둥근 입은 세로로 길어져요.',
     love:'루나가 다시 윙크하고, 로제타의 처진 입꼬리가 올라가요. 해왕성은 작은 박동 뒤 눈을 감아요.'
   };
-  let ensemble=[];
+  let ensemble=[],individual=true;
+  const faceNotes={
+    happy:'움브라는 눈을 뜬 채 살짝 웃고 로제타는 두 눈을 접어요. 루나는 한쪽만 찡긋해요.',
+    angry:'움브라는 짧은 입을 꾹 다물고, 셀레네는 둥근 입을 크게 벌려요.',
+    sad:'로제타의 처진 눈과 내려간 입꼬리, 해왕성의 가늘게 감긴 눈을 비교해 보세요.',
+    surprise:'작은 점눈의 움브라와 크고 둥근 눈의 셀레네를 비교해 보세요. 루나는 윙크를 풀어요.',
+    love:'루나는 한쪽 입꼬리를 올리고 해왕성은 조용히 눈을 감아요. 셀레네의 미소에는 동그란 입이 남아요.'
+  };
   const young=growth?[1,2,3,4].map(level=>window.makeYoungSolar(level,{smooth,eyeShape})):[];
   const notes={
     happy:'Lv.3은 작게 뛰고 Lv.4는 착지 뒤 한 번 더 튀어요. Lv.6은 기쁨이 가라앉을 때 좌우로 꾹 눌러요.',
@@ -58,6 +65,14 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     .options{display:flex;gap:8px 20px;flex-wrap:wrap}
     .zoom{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;margin-bottom:6px}
     .zoom input{width:18px;height:18px;margin:0}
+    .face-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+    .face-tools button{font-size:13px;padding:5px 10px;flex:1;white-space:nowrap}
+    .face-tools .zoom{margin:0 0 0 auto;font-size:13px}
+    .heads .pose>g:not(.face),.heads svg>ellipse,.heads .cheeks,.heads .tear{display:none}
+    .heads .pose{transform:none}
+    .heads .face{transform:translate(0px,-9px) scale(2.25);transform-origin:50px 52px}
+    .heads svg{background:#f6efdf;border-radius:12px;width:90%;max-width:156px;margin:10px auto 14px;overflow:hidden}
+    .heads small{display:none}
     .pair.no-color .tint{visibility:hidden}
     .pair .plain-eyes .glint{display:none}
     svg{display:block;width:100%;max-width:276px;margin:auto;overflow:visible}
@@ -71,6 +86,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     @container(max-width:400px){.panel{padding:12px}.row button{font-size:13px;padding:5px 9px}p{min-height:4.5em;margin-bottom:8px}}
   </style>
   <nav aria-label="감정 선택"></nav>
+  ${shapes?'<div class="face-tools"><button class="standard" aria-pressed="false">기존 얼굴</button><button class="personal" aria-pressed="true">고유 얼굴</button><label class="zoom"><input class="only" type="checkbox">얼굴만 보기</label></div>':''}
   <div class="box">
     <div class="pair${growth||shapes?' levels':''}">${shapes?models.map(m=>`<div data-star="${m.id}">${m.name}<small>${formLabels[m.shape]}</small></div>`).join(''):growth?['점눈','작은 입','작은 반동','눈썹과 시선','온몸의 반응','느린 꾹꾹이'].map((text,i)=>`<div>Lv.${i+1}<small>${text}</small></div>`).join(''):'<div>기존</div><div>개선안</div>'}</div>
     <div class="panel"><p></p>
@@ -234,6 +250,10 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       if(mature)improved(time/matureRate,mature,warpMature,true);
     }
     const phase=!time?'기본 얼굴':reduced.matches?'최종 표정':time===duration?'마무리':time>cycle?(one('input.short').checked?'마무리':'Lv.6 · 호흡'):time>reactionEnd?'호흡':labels[cuts.filter(c=>time>=c).length];
+    if(shapes){
+      const description=time?(individual?faceNotes[id]:shapeNotes[id]):'기본 얼굴에서 눈 사이 간격과 입꼬리를 비교해 보세요. 감정을 고르면 여섯 별이 함께 반응해요.';
+      if(one('p').textContent!==description)one('p').textContent=description;
+    }
     one('strong').textContent=growth&&time&&time<=reactionEnd&&!reduced.matches?'Lv.5 · '+phase:phase;
     one('output').textContent=(time/1000).toFixed(2)+' / '+(duration/1000).toFixed(2)+'초';
     range.value=time;
@@ -254,12 +274,22 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     if(time===duration)render(0);
     last=performance.now();play.textContent='일시정지';frame=requestAnimationFrame(tick);
   }
+  function buildFaces(){
+    ensemble=models.map(model=>window.makeShapeActor(model,id,make,proportions[id],deform,improved,smooth,individual));
+    root.querySelectorAll('.pair div').forEach((el,i)=>{
+      el.querySelector('svg')?.remove();
+      const svg=ensemble[i].svg;
+      svg.setAttribute('viewBox','-9 -23 118 129');
+      el.querySelector('small').textContent=individual?window.starPortraitStyles[models[i].id].label:formLabels[models[i].shape];
+      el.append(svg);
+    });
+  }
   function select(key,auto=true){
     stop();
     if(id!==key){
       id=key;
       if(shapes){
-        ensemble=models.map(model=>window.makeShapeActor(model,id,make,proportions[id],deform,improved,smooth));
+        buildFaces();
       }else{
         left=growth?null:make(id,'before-');
         right=make(id,growth?'grown-':'after-',proportions[id]);
@@ -271,14 +301,14 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
           warpMature=deform(mature.svg);
         }
       }
-      root.querySelectorAll('.pair div').forEach((el,i)=>{
+      if(!shapes)root.querySelectorAll('.pair div').forEach((el,i)=>{
         el.querySelector('svg')?.remove();
-        const svg=shapes?ensemble[i].svg:growth?[...young,right,mature][i].svg:i?right.svg:left.svg;
+        const svg=growth?[...young,right,mature][i].svg:i?right.svg:left.svg;
         svg.setAttribute('viewBox','-9 -23 118 129');
         el.append(svg);
       });
       buttons.forEach((btn,k)=>btn.setAttribute('aria-pressed',String(k===id)));
-      one('p').textContent=shapes?shapeNotes[id]:growth&&!one('input.short').checked?notes[id]:scenes[id][1];
+      if(!shapes)one('p').textContent=growth&&!one('input.short').checked?notes[id]:scenes[id][1];
     }
     render(0);stop();
     if(auto)start();
@@ -290,7 +320,23 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     btn.onclick=()=>select(key);
     buttons.set(key,btn);one('nav').append(btn);
   }
-  if(shapes)one('.color').onchange=e=>one('.pair').classList.toggle('no-color',!e.target.checked);
+  if(shapes){
+    const switchFace=enabled=>{
+      if(individual===enabled)return;
+      individual=enabled;
+      one('.personal').setAttribute('aria-pressed',String(enabled));
+      one('.standard').setAttribute('aria-pressed',String(!enabled));
+      buildFaces();render(time);
+    };
+    one('.standard').onclick=()=>switchFace(false);
+    one('.personal').onclick=()=>switchFace(true);
+    one('.only').onchange=e=>{
+      one('.pair').classList.toggle('heads',e.target.checked);
+      one('.color').parentElement.style.display=e.target.checked?'none':'';
+    };
+    one('.color').onchange=e=>one('.pair').classList.toggle('no-color',!e.target.checked);
+    one('.reset').textContent='기본 표정';
+  }
   if(growth){
     one('.zoom input').onchange=()=>render(time);
     one('input.short').onchange=e=>{

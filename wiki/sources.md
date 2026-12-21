@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="individual-faces-source"></a>
+
+## 2026-12-21 · 캐릭터별 얼굴 비교 3-1단계
+
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/individual-request.md) · [비교 화면](design/motion.md#star-shapes) · [표정별 차이](design/art-icons.md#individual-faces)
+
+[3단계 위키 시안](#shape-motion-source)의 몸짓과 시간을 공통으로 사용하고 [별마다 다른 눈과 입](../docs/design-examples/solar/shape-motion.js)을 선택할 수 있게 했다. 6종 × 기본 표정과 감정 5종을 비교한다. 새 비율은 위키 검토용이다. 얼굴만 보고 캐릭터를 구별하는 사용자 평가는 진행하지 않았다.
+
 <a id="shape-motion-source"></a>
 
 ## 2026-12-21 · 대표 별 외형별 비교 3단계
