@@ -27,7 +27,7 @@
 <ul>
 <li>빌드: 1.13.81-c5befc2e-public.60 · <a href="https://github.com/crazyjamy/dustgame/actions/runs/50701086449">Pages 성공</a></li>
 <li>공개판 <code>npm test</code>: 1091/1091(실패·건너뜀 0)</li>
-<li>공개판 디자인 브라우저 검사: 8/10. 320 한영의 ‘확인한 안내가 다시 표시됨’ 실패는 공개 59 원본에서도 같다(테스트판은 10/10). 원인은 확인하지 않았다.</li>
+<li>공개판 디자인 브라우저 검사: 처음에는 8/10이었다. 320 한영에서 ‘확인한 안내가 다시 표시됨’으로 실패했고, 공개 59 원본에서도 같았다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/a6e09dd">a6e09dd</a>(12-18, 검사 스크립트만)가 공개판에 없었던 것이 원인이다. 이 커밋은 Lv.6 첫 안내를 확인한 뒤 비동기 저장이 끝나기를 기다렸다가 새로고침한다. 공개판에 <a href="https://github.com/crazyjamy/dustgame/commit/1d59cc4">1d59cc4</a>로 옮겨 10/10이 됐다(오늘과 +1~3일 모두). 게임 코드는 바뀌지 않아 Pages 재배포는 없다.</li>
 <li>테스트판 병합: <a href="https://github.com/crazyjamy/dustgame/commit/8958747">8958747</a>. 트리는 테스트판과 같다. <code>npm test</code> 1112/1112</li>
 </ul>
 <p><a href="sources.html#public60">공개판 검증</a></p>
