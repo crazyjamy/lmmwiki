@@ -11,3 +11,13 @@ const groups=Object.entries(emotionGroups).map(([title,faces])=>[title,
   Object.entries(faces).map(([id,name])=>[id,name,emotionalFace(mood,id)])]);
 writeFileSync(new URL('../docs/design-examples/solar/data.js',import.meta.url),
   '// scripts/solar-data.mjs로 생성한 솔라 원화와 감정 좌표\nwindow.solarSheet = '+JSON.stringify({body,groups},(key,v)=>typeof v==='number'?+v.toFixed(4):v,2)+';\n');
+
+// 어린 솔라는 장식이 없는 성장 단계 원화와 Lv.2의 작은 입을 그대로 보관한다.
+const young=[1,2].map(level=>{
+  const svg=dustArt('crumb',level-1,'',level).split('<svg')[1].split('</svg>')[0];
+  const model=svg.slice(svg.indexOf('<defs>')).replace(/dust-(glow|reflection)-\d+/g,'junior'+level+'-$1');
+  if(model.includes('dust-mouth')!==(level===2)) throw Error('어린 별 원화 확인 필요');
+  return model;
+});
+writeFileSync(new URL('../docs/design-examples/solar/young.js',import.meta.url),
+  '// scripts/solar-data.mjs로 추출한 Lv.1과 Lv.2 원화\nwindow.solarYoung = '+JSON.stringify(young,null,2)+';\n');

@@ -263,13 +263,12 @@
     return btn;
   }
   function refresh(force=false){cards.forEach(update=>update(force))}
-  const compare=document.querySelector('solar-compare');
-  if(compare){
+  for(const compare of document.querySelectorAll('solar-compare,solar-growth')){
     const faces=groups.flatMap(([,items])=>items);
     window.mountSolarComparison(compare,(id,prefix,proportions)=>{
       const [,label,data]=faces.find(([key])=>key===id);
       return card(id,label,{...data,...variants[id]},prefix,proportions);
-    },{smooth,mix,reduced});
+    },{smooth,mix,reduced,eyeShape});
   }
   if(!root)return;
   for(const [title,faces] of groups){

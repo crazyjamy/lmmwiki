@@ -1,6 +1,15 @@
 // 다섯 감정의 비교 시안. 재생과 시간 탐색에서 같은 시각은 항상 같은 자세를 그린다.
-window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
+window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
   const root=host.attachShadow({mode:'open'});
+  const growth=host.localName==='solar-growth';
+  const young=growth?[1,2].map(level=>window.makeYoungSolar(level,{smooth,eyeShape})):[];
+  const notes={
+    happy:'Lv.1은 눈을 접고, Lv.2는 살짝 들썩여요. Lv.5는 입을 활짝 벌리고 뛰어요.',
+    angry:'Lv.1은 납작해져 잠시 멈춰요. Lv.2는 작게 몸을 떨고, Lv.5는 양옆을 펴며 발끈해요.',
+    sad:'Lv.1은 시선을 내리고 눈을 감아요. Lv.2는 입꼬리도 처지고, Lv.5는 입술이 떨려요.',
+    surprise:'Lv.1은 점눈이 커지고, Lv.2는 몸도 살짝 떠올라요. Lv.5는 튀어 오른 뒤 한 번 더 살펴봐요.',
+    love:'Lv.1은 가만히 기울어요. Lv.2는 분홍빛을 띠며 다가오고, Lv.5는 두 번 두근거려요.'
+  };
   const reactionEnd=1800, duration=reactionEnd+1200;
   // 100 단위 원화 좌표에서 오른쪽 얼굴만 조정한다.
   const proportions={
@@ -27,6 +36,10 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
     .pair{display:grid;grid-template-columns:1fr 1fr;background:radial-gradient(ellipse at center,#273344,#171e28)}
     .pair div{padding:16px 0 6px;text-align:center;color:#c6d3e3;font-size:14px;font-weight:600}
     .pair div+div{border-left:1px solid #354251;color:#a9d1ff}
+    .trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .trio div{min-width:0}
+    .zoom{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;margin-bottom:6px}
+    .zoom input{width:18px;height:18px;margin:0}
     .pair .plain-eyes .glint{display:none}
     svg{display:block;width:100%;max-width:276px;margin:auto;overflow:visible}
     .panel{padding:16px;border-top:1px solid #324052}
@@ -40,16 +53,17 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
   </style>
   <nav aria-label="솔라의 감정"></nav>
   <div class="box">
-    <div class="pair"><div>기존</div><div>개선안</div></div>
+    <div class="pair${growth?' trio':''}">${growth?'<div>Lv.1</div><div>Lv.2</div><div>Lv.5</div>':'<div>기존</div><div>개선안</div>'}</div>
     <div class="panel"><p></p>
       <div class="row"><strong></strong><output aria-live="off"></output></div>
-      <input type="range" aria-label="두 모션의 재생 시점" min="0" max="${duration}" step="1" value="0">
+      <input type="range" aria-label="모션 재생 시점" min="0" max="${duration}" step="1" value="0">
+      ${growth?'<label class="zoom"><input type="checkbox" checked>어린 별 확대</label>':''}
       <div class="row"><button class="play">재생</button><button class="reset">처음으로</button>
       <button class="slow" aria-pressed="false">0.5배속</button></div>
     </div>
   </div>`;
   const one=s=>root.querySelector(s);
-  const range=one('input'),play=one('.play'),slow=one('.slow'),reset=one('.reset');
+  const range=one('input[type=range]'),play=one('.play'),slow=one('.slow'),reset=one('.reset');
   const buttons=new Map();
   let id,left,right,warp,time=0,frame=0,speed=1,last=0;
   // 솔라의 원래 베지어 제어점에 꼭짓점별 가중치를 적용한다.
@@ -153,16 +167,17 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
   function render(t){
     time=Math.min(t,duration);
     const [, ,cuts,labels]=scenes[id];
+    for(const child of young)child.draw(id,time,one('.zoom input').checked,reduced.matches);
     if(reduced.matches){
-      if(time){left.still();right.still()}
-      else {left.draw(left.idle);right.draw(right.idle)}
+      if(time){left?.still();right.still()}
+      else {left?.draw(left.idle);right.draw(right.idle)}
       warp(0,0,0,0);
     }else{
-      left.draw(left.at(time));
+      left?.draw(left.at(time));
       improved(time);
     }
     const phase=!time?'기본 얼굴':reduced.matches?'최종 표정':time===duration?'마무리':time>reactionEnd?'호흡':labels[cuts.filter(c=>time>=c).length];
-    one('strong').textContent=phase;
+    one('strong').textContent=growth&&time&&time<=reactionEnd&&!reduced.matches?'Lv.5 · '+phase:phase;
     one('output').textContent=(time/1000).toFixed(2)+' / '+(duration/1000).toFixed(2)+'초';
     range.value=time;
     range.setAttribute('aria-valuetext',phase+' '+(time/1000).toFixed(2)+'초');
@@ -186,17 +201,18 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
     stop();
     if(id!==key){
       id=key;
-      left=make(id,'before-');right=make(id,'after-',proportions[id]);
+      left=growth?null:make(id,'before-');
+      right=make(id,growth?'grown-':'after-',proportions[id]);
       right.svg.classList.add('plain-eyes');
       warp=deform(right.svg);
       root.querySelectorAll('.pair div').forEach((el,i)=>{
         el.querySelector('svg')?.remove();
-        const svg=i?right.svg:left.svg;
+        const svg=growth?(young[i]||right).svg:i?right.svg:left.svg;
         svg.setAttribute('viewBox','-9 -23 118 129');
         el.append(svg);
       });
       buttons.forEach((btn,k)=>btn.setAttribute('aria-pressed',String(k===id)));
-      one('p').textContent=scenes[id][1];
+      one('p').textContent=growth?notes[id]:scenes[id][1];
     }
     render(0);stop();
     if(auto)start();
@@ -208,6 +224,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
     btn.onclick=()=>select(key);
     buttons.set(key,btn);one('nav').append(btn);
   }
+  if(growth)one('.zoom input').onchange=()=>render(time);
   range.oninput=()=>{render(Number(range.value));stop()};
   play.onclick=()=>frame?stop():start();
   reset.onclick=()=>select(id,false);
