@@ -21,6 +21,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
     .pair{display:grid;grid-template-columns:1fr 1fr;background:radial-gradient(ellipse at center,#273344,#171e28)}
     .pair div{padding:16px 0 6px;text-align:center;color:#c6d3e3;font-size:14px;font-weight:600}
     .pair div+div{border-left:1px solid #354251;color:#a9d1ff}
+    .pair .plain-eyes .glint{display:none}
     svg{display:block;width:100%;max-width:276px;margin:auto;overflow:visible}
     .panel{padding:16px;border-top:1px solid #324052}
     p{font-size:14px;color:#d2deec;margin:0 0 16px;min-height:3em;word-break:keep-all}
@@ -134,7 +135,8 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
       r=-8*rise(190,479)+4*rise(574,1144);y=-2.5*beat-.9*settle;
       top=-2.7*beat;side=2.4*beat;feet=1.7*(arc(542,872)+.65*arc(872,1212));tilt=-1.6*settle;
     }
-    right.draw([x,y,r,sy,eye,lip,accent,gaze,turn,light,beat],extra);
+    // 오른쪽 시안만 시선 이동 폭을 줄이고 얼굴의 회전과 몸짓은 유지한다.
+    right.draw([x,y,r,sy,eye,lip,accent,gaze*.7,turn,light,beat],extra);
     warp(top,side,feet,tilt);
   }
   function render(t){
@@ -174,6 +176,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
     if(id!==key){
       id=key;
       left=make(id,'before-');right=make(id,'after-');
+      right.svg.classList.add('plain-eyes');
       warp=deform(right.svg);
       root.querySelectorAll('.pair div').forEach((el,i)=>{
         el.querySelector('svg')?.remove();
