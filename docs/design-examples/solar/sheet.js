@@ -118,14 +118,18 @@
   const cards=[];
   let showAll=false,tapped=null;
   function card(id,label,target,prefix='',proportions={}){
-    const uid=prefix+id;
+    const uid=prefix+id,model=proportions.model;
+    const asleep=model?.expression==='sleepy',wink=model?.expression==='wink';
+    const round=model?.expression==='surprised',square=model?.shape==='square';
+    const inset=model?.inset||0;
+    const restMouth=square?[50,59,4,1.3,-2.5]:round?[50,59,2.5,3.2,0]:base.mouth;
     const [kind,caption,dx,dy,angle,stretch]=poses[id];
     const [lookX,lookY,hold,color,strength]=moods[id];
     const btn=document.createElement('button');
     btn.type='button';
     btn.innerHTML=`<svg viewBox="-8 -12 116 118" aria-hidden="true">
       <ellipse cx="50" cy="92" rx="29" ry="3.6" fill="#090d16" opacity=".48"/>
-      <g class="pose">${body.replaceAll('dust-',uid+'-')}
+      <g class="pose">${(model?.body||body).replaceAll('dust-',uid+'-')}
       <defs><radialGradient id="light-${uid}" cy="${id==='shy'?58:46}%" r="61%">
         <stop stop-color="${color}"/><stop offset="1" stop-color="${color}" stop-opacity=".56"/>
       </radialGradient></defs>
@@ -156,7 +160,9 @@
       state=s;
       const [x,y,r,sy,eye,lip,accent,gaze,turn,light,beat]=s;
       const fx=lookX*turn*.72,fy=lookY*turn*.7;
-      attr(face,{transform:`translate(${fx} ${fy})`});
+      // 초승달의 오목한 경계 안에서 눈썹과 입을 함께 움직인다.
+      const facePlacement=inset ? `translate(${50-inset+fx*.48} ${50+inset+fy*.48}) scale(.82) translate(-50 -50)` : `translate(${fx} ${fy})`;
+      attr(face,{transform:facePlacement});
       attr(tint,{opacity:strength*light});
       const sx=1-(sy-1)*.64+(!reduced.matches && (id==='love'||id==='focused') ? .06*eye : 0);
       attr(pose,{transform:`translate(${50+x} ${87+y}) rotate(${r}) scale(${sx+beat*.035} ${sy+beat*.04}) translate(-50 -87)`});
@@ -173,16 +179,34 @@
         coords[2]*=scale;
         coords[3]*=scale*(1+(extra.widen||0));
         const [cx,cy]=coords,b=target.brow*eye+(extra.brow||0),tilt=(i?-1:1)*b*2;
-        if(extra.blink){
+        const restingLid=asleep||(wink&&i===1);
+        if(restingLid&&eye<1){
+          const blink=extra.blink||0;
+          const shut=1-eye*(1-blink);
+          const resting=mix(coords,[cx,cy-.2*(1-blink),3.75-.5*blink,1,0],shut);
+          attr(node,eyeShape(resting,1.5+((extra.bend??1.2)-1.5)*blink,shut));
+        }else if(extra.blink){
           const closed=mix(coords,[cx,cy,3.25,1,0],extra.blink);
           attr(node,eyeShape(closed,extra.bend??1.2,extra.blink));
         }else attr(node,eyeShape(coords,lids[id]?.[i],eye));
         attr(brows[i],{d:`M${cx-3.4} ${cy-(proportions.browGap??6.4)-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
         attr(glints[i],{cx:cx-.85,cy:cy-1.1,opacity:coords[3]>2?target.shine*accent:0});
       });
-      const m=extra.mouth?.slice()||mix(base.mouth,target.mouth,lip);
+      const m=extra.mouth?.slice()||mix(restMouth,target.mouth,lip);
+      if(extra.mouth&&restMouth!==base.mouth){
+        for(let i=0;i<m.length;i++)m[i]+=(restMouth[i]-base.mouth[i])*(1-lip);
+      }
       m[1]-=(proportions.smileLift||0)*lip;
-      const {d,width,depth,floor}=outline(extra.open?'delight':id,m,extra.open||lip);
+      let {d,width,depth,floor}=outline(extra.open?'delight':id,m,extra.open||lip);
+      if(round&&lip<1){
+        // 셀레네의 O자 입에서 목표 입까지 윤곽이 끊기지 않게 잇는다.
+        const rest=outline('surprise',restMouth,1);
+        const numbers=/-?\d+(?:\.\d+)?/g;
+        const start=rest.d.match(numbers).map(Number);
+        let k=0;
+        d=d.replace(numbers,v=>start[k++]*(1-lip)+Number(v)*lip);
+        width=width*lip;
+      }
       attr(mouth,{d,'stroke-width':width});
       attr(tongue,{cx:m[0],cy:floor-depth*.3,rx:m[2]*.49,ry:depth*.17,
         opacity:clamp((depth-3.5)/2)*lip});
@@ -263,7 +287,7 @@
     return btn;
   }
   function refresh(force=false){cards.forEach(update=>update(force))}
-  for(const compare of document.querySelectorAll('solar-compare,solar-growth,solar-sizes')){
+  for(const compare of document.querySelectorAll('solar-compare,solar-growth,solar-sizes,star-shapes')){
     const faces=groups.flatMap(([,items])=>items);
     window.mountSolarComparison(compare,(id,prefix,proportions)=>{
       const [,label,data]=faces.find(([key])=>key===id);

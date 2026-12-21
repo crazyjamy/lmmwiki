@@ -1,7 +1,17 @@
 // 다섯 감정의 비교 시안. 재생과 시간 탐색에서 같은 시각은 항상 같은 자세를 그린다.
 window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
   const root=host.attachShadow({mode:'open'});
-  const growth=host.localName==='solar-growth';
+  const growth=host.localName==='solar-growth',shapes=host.localName==='star-shapes';
+  const models=shapes?[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes]:[];
+  const formLabels={blob:'기준 · 별',fluff:'둥근 돌기',square:'둥근 네모',diamond:'마름모 · 윙크',moon:'초승달 · 감은 눈',drop:'물방울 · 둥근 입'};
+  const shapeNotes={
+    happy:'움브라의 둥근 돌기와 셀레네의 물방울 끝이 착지할 때 어떻게 따라오는지 보세요.',
+    angry:'로제타는 네모난 모서리를 유지한 채 납작해져요. 해왕성은 눈썹이 안쪽 곡선에 닿지 않게 힘을 줘요.',
+    sad:'해왕성은 눈을 천천히 감고 몸을 기울여요. 셀레네는 동그랗던 입꼬리가 내려가요.',
+    surprise:'루나는 감고 있던 한쪽 눈을, 해왕성은 양쪽 눈을 떠요. 셀레네의 둥근 입은 세로로 길어져요.',
+    love:'루나가 다시 윙크하고, 로제타의 처진 입꼬리가 올라가요. 해왕성은 작은 박동 뒤 눈을 감아요.'
+  };
+  let ensemble=[];
   const young=growth?[1,2,3,4].map(level=>window.makeYoungSolar(level,{smooth,eyeShape})):[];
   const notes={
     happy:'Lv.3은 작게 뛰고 Lv.4는 착지 뒤 한 번 더 튀어요. Lv.6은 기쁨이 가라앉을 때 좌우로 꾹 눌러요.',
@@ -48,6 +58,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     .options{display:flex;gap:8px 20px;flex-wrap:wrap}
     .zoom{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;margin-bottom:6px}
     .zoom input{width:18px;height:18px;margin:0}
+    .pair.no-color .tint{visibility:hidden}
     .pair .plain-eyes .glint{display:none}
     svg{display:block;width:100%;max-width:276px;margin:auto;overflow:visible}
     .panel{padding:16px;border-top:1px solid #324052}
@@ -59,13 +70,13 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     .row button:last-child{margin-left:auto}
     @container(max-width:400px){.panel{padding:12px}.row button{font-size:13px;padding:5px 9px}p{min-height:4.5em;margin-bottom:8px}}
   </style>
-  <nav aria-label="솔라의 감정"></nav>
+  <nav aria-label="감정 선택"></nav>
   <div class="box">
-    <div class="pair${growth?' levels':''}">${growth?['점눈','작은 입','작은 반동','눈썹과 시선','온몸의 반응','느린 꾹꾹이'].map((text,i)=>`<div>Lv.${i+1}<small>${text}</small></div>`).join(''):'<div>기존</div><div>개선안</div>'}</div>
+    <div class="pair${growth||shapes?' levels':''}">${shapes?models.map(m=>`<div data-star="${m.id}">${m.name}<small>${formLabels[m.shape]}</small></div>`).join(''):growth?['점눈','작은 입','작은 반동','눈썹과 시선','온몸의 반응','느린 꾹꾹이'].map((text,i)=>`<div>Lv.${i+1}<small>${text}</small></div>`).join(''):'<div>기존</div><div>개선안</div>'}</div>
     <div class="panel"><p></p>
       <div class="row"><strong></strong><output aria-live="off"></output></div>
       <input type="range" aria-label="모션 재생 시점" min="0" max="${duration}" step="1" value="0">
-      ${growth?'<div class="options"><label class="zoom"><input type="checkbox">Lv.1·2 확대</label><label class="zoom"><input class="short" type="checkbox">Lv.1·2·5만</label></div>':''}
+      ${shapes?'<div class="options"><label class="zoom"><input type="checkbox" class="color" checked>감정색 표시</label></div>':growth?'<div class="options"><label class="zoom"><input type="checkbox">Lv.1·2 확대</label><label class="zoom"><input class="short" type="checkbox">Lv.1·2·5만</label></div>':''}
       <div class="row"><button class="play">재생</button><button class="reset">처음으로</button>
       <button class="slow" aria-pressed="false">0.5배속</button></div>
     </div>
@@ -211,7 +222,9 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     const [, ,cuts,labels]=scenes[id];
     const common=Math.min(time,cycle);
     for(const child of young)child.draw(id,common,one('.zoom input').checked,reduced.matches);
-    if(reduced.matches){
+    if(shapes){
+      for(const actor of ensemble)actor.render(time,reduced.matches);
+    }else if(reduced.matches){
       if(time){left?.still();right.still();mature?.still()}
       else {left?.draw(left.idle);right.draw(right.idle);mature?.draw(mature.idle)}
       warp(0,0,0,0);warpMature?.(0,0,0,0);
@@ -245,23 +258,27 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     stop();
     if(id!==key){
       id=key;
-      left=growth?null:make(id,'before-');
-      right=make(id,growth?'grown-':'after-',proportions[id]);
-      right.svg.classList.add('plain-eyes');
-      warp=deform(right.svg);
-      if(growth){
-        mature=make(id,'senior-',proportions[id]);
-        mature.svg.classList.add('plain-eyes');
-        warpMature=deform(mature.svg);
+      if(shapes){
+        ensemble=models.map(model=>window.makeShapeActor(model,id,make,proportions[id],deform,improved,smooth));
+      }else{
+        left=growth?null:make(id,'before-');
+        right=make(id,growth?'grown-':'after-',proportions[id]);
+        right.svg.classList.add('plain-eyes');
+        warp=deform(right.svg);
+        if(growth){
+          mature=make(id,'senior-',proportions[id]);
+          mature.svg.classList.add('plain-eyes');
+          warpMature=deform(mature.svg);
+        }
       }
       root.querySelectorAll('.pair div').forEach((el,i)=>{
         el.querySelector('svg')?.remove();
-        const svg=growth?[...young,right,mature][i].svg:i?right.svg:left.svg;
+        const svg=shapes?ensemble[i].svg:growth?[...young,right,mature][i].svg:i?right.svg:left.svg;
         svg.setAttribute('viewBox','-9 -23 118 129');
         el.append(svg);
       });
       buttons.forEach((btn,k)=>btn.setAttribute('aria-pressed',String(k===id)));
-      one('p').textContent=growth&&!one('input.short').checked?notes[id]:scenes[id][1];
+      one('p').textContent=shapes?shapeNotes[id]:growth&&!one('input.short').checked?notes[id]:scenes[id][1];
     }
     render(0);stop();
     if(auto)start();
@@ -273,6 +290,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     btn.onclick=()=>select(key);
     buttons.set(key,btn);one('nav').append(btn);
   }
+  if(shapes)one('.color').onchange=e=>one('.pair').classList.toggle('no-color',!e.target.checked);
   if(growth){
     one('.zoom input').onchange=()=>render(time);
     one('input.short').onchange=e=>{

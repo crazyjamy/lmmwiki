@@ -6,6 +6,15 @@
 
 # 자료 목록과 출처
 
+<a id="shape-motion-source"></a>
+
+## 2026-12-21 · 대표 별 외형별 비교 3단계
+
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/shape-request.md) · [위키 비교](design/motion.md#star-shapes) · [독립 화면](../docs/design-examples/solar/shapes.html)
+
+- 공개 64의 [별 데이터](https://github.com/crazyjamy/dustgame/blob/52bd0bb5716efac051ffbdebf10d977d696ddfa3/web/dust-data.mjs)와 [원화 렌더러](https://github.com/crazyjamy/dustgame/blob/52bd0bb5716efac051ffbdebf10d977d696ddfa3/web/gift-motion-art.mjs)에서 [다섯 별의 Lv.5 원화를 추출](../scripts/star-shapes.mjs)했다. 형태, 바탕색, 기본 표정이 다른 다섯 별은 비교를 위해 선정했다. [외형별 변형 코드](../docs/design-examples/solar/shape-motion.js)는 검토용이다.
+- 로컬 Chrome에서 6종 × 5감정을 0~3초 동안 50ms 간격으로 확인했다. 눈·입·표시 중인 눈썹과 볼의 경계 상자 모서리가 몸통 안에 들어오는지 SVG 좌표를 대조했다. 해왕성의 오른쪽 볼이 안쪽 곡선을 벗어나 크기와 위치를 보정했다. 모바일은 터치 에뮬레이션으로 확인했다. 실제 기기와 나머지 별은 미검증이다.
+
 <a id="solar-sizes-source"></a>
 
 ## 2026-12-21 · 솔라 실제 표시 크기 비교
