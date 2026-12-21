@@ -330,7 +330,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>조건을 만족하는 동안 **‘고마움 받기’**를 누르면 기본 반짝이 3개를 받는다. 심우주 송신기를 배치하면 수령 시점의 송신기 레벨만큼 늘어난다. 예를 들어 Lv.2 송신기를 놓으면 부탁 한 건당 5개다. <a href="https://github.com/crazyjamy/dustgame/blob/72af99ed/web/dust.mjs#L1679-L1700">수령 버튼</a> · <a href="https://github.com/crazyjamy/dustgame/blob/72af99ed/web/furniture.mjs#L42-L49">반짝이 계산식</a></p>
+<p>조건을 만족하는 동안 **‘고마움 받기’**를 누르면 기본 반짝이 3개를 받는다. 심우주 송신기를 배치하면 수령 시점의 송신기 레벨의 절반(올림)만큼 늘어난다. 예를 들어 Lv.2 송신기면 부탁 한 건당 4개, Lv.10이면 8개다(2026-12-21 <a href="qa-2026-12.html#closed-qa-021-2026-12-21">QA-021</a>에서 정정). <a href="https://github.com/crazyjamy/dustgame/blob/72af99ed/web/dust.mjs#L1679-L1700">수령 버튼</a> · <a href="https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/furniture.mjs#L60">반짝이 계산식</a></p>
 <p>‘획득 퀘스트 보기’를 누르면 개별 설치물 획득 조건 팝업을 연다. 잠금 상태이면 성장 화면, 실적 미달이면 해당 도감·수첩·기억 등으로 이어진다.</p>
 <h2 id="설치물--획득-조건-20개">설치물 · 획득 조건 20개</h2>
 <p>‘오늘’, 별도 ‘설치물 획득 조건’ 또는 개별 조건에서 수령한다. Lv.1로 획득하며 빈자리가 있는 경우 바로 배치하고 아니면 보관한다. 발견 수는 도감 종수, 귀환 횟수는 실제 보상 수령 횟수다. <a href="https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/furniture-quests.mjs">현행 구현</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-07-nari-missions/furniture-quests.mjs">이전 조건 원본</a> · <a href="room-furniture.html#balance35">설치물 배치와 강화</a></p>
