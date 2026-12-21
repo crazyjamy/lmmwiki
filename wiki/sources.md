@@ -6,6 +6,23 @@
 
 # 자료 목록과 출처
 
+<a id="qa005"></a>
+
+## 2026-12-21 · QA-005 공개판·테스트판 차이 분류
+
+공개 61 main [ec3c790](https://github.com/crazyjamy/dustgame/commit/ec3c790)과 테스트판 [044f621](https://github.com/crazyjamy/dustgame/commit/044f621)의 `web`·`tests`·`scripts`를 내려받아 비교했다. 테스트판에만 있는 커밋은 275개지만, 공개판이 대부분을 골라 옮겼으므로 커밋 수가 아니라 파일 내용을 비교했다. 모듈 주소의 캐시 문자열(`?v=…`)을 지운 뒤 비교하자 다른 파일은 36개였다. 그중 게임 화면에 쓰이는 `web` 파일은 약 600줄이고, 나머지는 테스트와 디자인 기준선이다. 차이마다 처음 들여온 테스트판 커밋을 찾아 위키의 승인·공개 기록과 대조했다.
+
+| 묶음 | 내용 | 테스트판 커밋 | 위키 기록 | 판정 |
+| --- | --- | --- | --- | --- |
+| 1 | 이야기 이름 분리(‘별의 첫 성장 이야기’, ‘은하계 성장 이야기 · …’), 튜토리얼 상세의 ‘무료로 별 만나기’ 버튼과 무료 관측 연결, 나리의 은하계 이야기 보상 문구 번역 처리 | [efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff2) (12-13) | 테스트판 PC 한국어 검증, 공개 미반영. Lv.80 NASA 주소만 공개 42, 추천 중복 제외는 공개 61 | 승인 대기 |
+| 2 | 모은 별 네 탭의 제목·보조 글자·간격 통일(`data-section-title`), 별자리 빈 목록 안내 축약 | [1cbcdb2](https://github.com/crazyjamy/dustgame/commit/1cbcdb2) (12-17) | ‘공개 배포는 별도 승인 대상’. 영어 ‘Next’ 라벨 한 줄만 공개 | 승인 대기 |
+| 3 | 선택한 별 이름이 배지에 밀려 사라지지 않게(QA-016), 창가 옆 말풍선을 가장자리로 이동(QA-015 재발) | [044f621](https://github.com/crazyjamy/dustgame/commit/044f621) (12-21 13:43) | 아직 없음. 다른 세션이 작업 중(원본 폴더 `raw/2026-12-21-design-qa016`만 있고 커밋 전) | 진행 중 · 다른 세션 |
+| 4 | DEV 은하계 레벨 비교, 영어 DEV 장면 이름, DEV 장면 추가(성장 목표·귀환·재고 등), `qa-nari.html`, `vercel.json` | [b2ff60f](https://github.com/crazyjamy/dustgame/commit/b2ff60f) · [432d723](https://github.com/crazyjamy/dustgame/commit/432d723) · [9217505](https://github.com/crazyjamy/dustgame/commit/9217505) · [e2df19f](https://github.com/crazyjamy/dustgame/commit/e2df19f) 등 | ‘DEV 장면은 테스트판 전용이라 공개 배포 대상이 아니다’ | DEV 전용 · 공개 대상 아님 |
+| 5 | 같은 기능을 공개판에서 다른 방식으로 적용: 별 대사 명조(테스트판은 `data-star-speech`, 공개판은 선택자), 별자리 기록 행 간격, 공개판 캐시 갱신용 모듈 이름, 캐시 키·가져오기 순서·번역표 순서 | [3c965ce](https://github.com/crazyjamy/dustgame/commit/3c965ce) ↔ 공개 · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2d) · [4c60304](https://github.com/crazyjamy/dustgame/commit/4c60304) | 각각 공개 검증 기록 있음 | 의도한 차이 |
+| 6 | 공개판에만 있는 것: 앨범에서 이야기를 읽고 돌아올 때 행 포커스 우선(`albumEntry`), 어디서도 불러오지 않는 `desktop-layout.css` | [210be98](https://github.com/crazyjamy/dustgame/commit/210be98) · [0017797](https://github.com/crazyjamy/dustgame/commit/0017797) | 공개 7-5~7-8 기록 | 테스트판 역반영 후보 · 영향 경미 |
+
+승인됐는데 공개되지 않은 기능(공개 누락)은 찾지 못했다. 묶음 1·2는 테스트판 검증만 있고 공개 승인 기록이 없다. 묶음 1의 보상 문구는 공개판에서도 화면 전체 번역(`language.mjs`)이 처리할 수 있어 실제 영어 화면 결함인지는 확인하지 않았다.
+
 <a id="public61"></a>
 
 ## 2026-12-21 · 공개 61 작은 쉼터의 기억·DEV 원고 미리보기 검증
@@ -39,6 +56,21 @@ DEV 모드는 공개 주소에서 켜지지 않는다(허용 주소: 테스트�
 ## 2026-12-20 · 공개 55와 테스트판 번역 수정 검증
 
 [공개 게임](https://crazyjamy.github.io/dustgame/)이 1.13.81-3227a24a-public.55를 제공하는 동안 새 Chrome 프로필(playwright-core, 설치된 Chrome)로 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080을 열었다. 보관함 탭 이름과 성장과 골드 안내의 한국어 줄 수, 강조 뒤 단어 붙음을 셌다. 테스트판은 인증 보호로 열리지 않아 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)을 로컬에서 빌드해 DEV ‘story’·‘growthPair’·‘growthObserve’와 안내를 320·390·1280으로 열었다. 사용자의 기존 기록은 쓰지 않았다. 디자인 브라우저 검사는 수정 전후 모두 320 한영 2건이 말풍선 대기 시간 초과로 실패하고 나머지 8건은 통과했다. [검사 스크립트](../raw/2026-12-20-public55/check55.mjs) · [DEV 검사 스크립트](../raw/2026-12-20-public55/checkdev.mjs) · [화면](../raw/2026-12-20-public55/) · [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa-2026-12.md#closed-qa-011-2026-12-20)
+
+<a id="qa016-20261221"></a>
+
+## 2026-12-21 · QA-015 재개·QA-016·QA-017 디자인 검사와 테스트판 검증
+
+공유 QA 결과 `DG-QA-results/2026-12-21/design/run-1300`(발견)과 `qa016-fix`(검증)에 원자료와 스크립트가 있다. 측정 조건은 다음과 같다: Chrome 터치 에뮬레이션, 시각 고정 2026-12-18T09:00Z, 신규 저장 또는 DEV 장면 저장 주입, 한영 × 320·375·390·430·1280·1920.
+
+| 항목 | 수정 전 (공개 60 실서버 / 테스트 1572952 배포) | 수정 후 (테스트 044f621 배포) |
+| --- | --- | --- |
+| 선택한 별 이름 보이는 너비, 기본 이름 Helia | en375 0px · en390 5/36px · 별 상세 en320 35/43px | 24개 환경 모두 전부 보임 |
+| 같은 항목, 12자 별명 | 모바일 0~110px | 모바일 40~110px · PC 잘림 없음 |
+| 영어 320 말풍선이 별빛 창가를 덮음 | DEV 4장면(공개 코드 2장면) | 0 / 말풍선 552개 |
+| 전체 화면 측정(DEV 37장면 포함 540화면) | — | 오전 배포본 대비 새로 생긴 값 0, 열기 실패 0 |
+
+테스트판 `npm test` 1115/1115 통과. Vercel success. QA-017은 공개판 로컬 DEV album에서 `#postcard-tab-growth` 41×44px로 측정했다. 같은 장면의 테스트판은 44px다.
 
 <a id="public60"></a>
 

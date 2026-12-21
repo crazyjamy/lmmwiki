@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 0건</strong> · P0 0건 · P1 0건 · P2 0건 · 점검 계획 3건 · 누적 해결 기록 12건</p>
-<p><strong>번호 찾기</strong> · 점검 계획 <a href="#plans">QA-002</a> · <a href="#plans">QA-005</a> · <a href="#plans">QA-007</a> · <a href="#qa-months">2026년 12월 해결 12건</a> · <strong>다음 번호 QA-016</strong></p>
+<p><strong>진행 2건</strong> · P0 0건 · P1 1건 · P2 1건 · 점검 계획 2건 · 누적 해결 기록 13건</p>
+<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-015</a> · <a href="#issues">QA-016</a> · 점검 계획 <a href="#plans">QA-002</a> · <a href="#plans">QA-007</a> · <a href="#qa-months">2026년 12월 해결 13건</a> · <strong>다음 번호 QA-017</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -38,6 +38,24 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>QA-015</td>
+<td>P2 · UI</td>
+<td>공개 대기</td>
+<td><strong>재개</strong> 2026-12-21(디자인 검사). <a href="qa-2026-12.html#closed-qa-015-2026-12-21">12-21 해결 기록</a>의 Lv.5·6 60건 조건 밖에서 남았다. 영어 320 DEV 장면 bondDaily·bondGrowth·shelterReady·galaxy(공개 60 코드는 bondDaily·bondGrowth)에서 선택한 별의 말풍선(230px)이 별빛 창가를 덮었다. 창가까지 남는 폭이 130~138px로 최소 150px보다 작아 폭 줄이기를 건너뛰었다. 12-20 테스트 배포 화면도 같았으므로 수정 후 재발이 아니라 남은 조건이다. 일반 경로 신규 저장 홈은 24개 환경에서 겹치지 않았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa015-before-preview-en-320-bondGrowth.jpg">수정 전</a> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/044f621">044f621</a>에서 이때 말풍선을 방 가장자리 쪽으로 밀어 창가 6px 앞에서 끝내도록 했다(최소 150px 유지). 테스트 배포 화면 한영 6개 크기 DEV 37장면의 말풍선 552개에서 창가·새 별 만나기·탭 바 겹침과 방 밖·단어 분리가 0건이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa015-after-preview-en-320-bondGrowth.jpg">수정 후</a> · <a href="sources.html#qa016-20261221">검증</a>. 공개 승인 후 공개판 코드의 같은 장면에서 확인하면 종료한다.</td>
+</tr>
+<tr>
+<td>QA-016</td>
+<td>P1 · UI</td>
+<td>공개 대기</td>
+<td>2026-12-21 디자인 검사에서 발견. 공개 60 실서버와 테스트판에서 별을 선택하면 아래 카드 첫 줄의 이름이 ‘성장 완료’ 배지에 밀려 사라졌다. 영어 375에서 0px, 390에서 5px만 남았고 기본 이름 Helia도 보이지 않았다. 영어 320 별 상세 제목은 ‘H…’였다. <a href="design/screens.html">화면별 기준</a>의 ‘첫 줄에 별 이름과 배지를 나란히’와 다르다. 원인은 배지를 줄이지 않는 공통 규칙(<code>.star-identity .compact-name &gt; b { flex-shrink: 0 }</code>, 2026-11-29부터)이다. 별 선택 카드와 별 상세가 같은 <code>starIdentity</code>를 쓴다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-before-pub60-en-375.jpg">수정 전 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-before-pub60-en-390.jpg">수정 전 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-before-pub60-detail-en-320.jpg">수정 전 상세 320</a>. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/044f621">044f621</a>에서 배지를 줄의 절반까지로 제한하고 말줄임했다. 테스트 배포 화면 한영 6개 크기에서 기본 이름이 모두 전부 보이고, 12자 별명은 모바일에서 40~110px(수정 전 0~110px), PC에서는 잘리지 않는다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-after-preview-en-375.jpg">수정 후 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-after-preview-en-390.jpg">수정 후 390</a> · <a href="sources.html#qa016-20261221">검증</a>. 공개 승인 후 공개판 실서버 같은 경로에서 확인하면 종료한다.</td>
+</tr>
+<tr>
+<td>QA-017</td>
+<td>P3 · UI</td>
+<td>공개 대기</td>
+<td>2026-12-21 디자인 검사에서 발견. 공개판 코드(공개 60·61) 추억 앨범의 ‘성장’ 필터 칩이 PC 1280·1920에서 41×44px로, 최소 44px보다 좁다. 공개 로컬 DEV album 장면에서 측정했고, 실서버 일반 경로는 칩이 보이는 저장을 주입하지 않아 미확인이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa017-pub60-ko-1280-album.jpg">화면</a> 테스트판은 미공개 도감 레이아웃(<code>collection-layout.css</code>의 <code>min-width: var(--size-reading-target)</code>)으로 이미 44px다. 그 레이아웃 공개 여부, 또는 공개판에 최소 너비만 옮길지는 프로젝트 담당자 결정이 필요하다.</td>
+</tr>
 </tbody>
 </table></div>
 <p><a id="plans"></a></p>
@@ -61,13 +79,6 @@
 <td>점검 중</td>
 <td><a href="#qa002">재화·보상 10개 항목</a> 중 골드 검증을 진행했다. 발견한 문제는 별도 번호로 관리한다.</td>
 <td>세부 10개(QA-002-1~10)를 모두 점검하고, 발견한 문제를 각각 번호로 등록한다.</td>
-</tr>
-<tr>
-<td>QA-005</td>
-<td>P1 · RELEASE</td>
-<td>점검 예정</td>
-<td><a href="https://github.com/crazyjamy/dustgame/compare/810dd63...1cb07af">두 버전의 차이</a>를 기능별로 분류한다. 공개 누락 여부는 승인 기록과 실제 배포본을 대조해 판정한다.</td>
-<td>두 버전의 차이를 기능별로 모두 분류하고, 공개 누락은 각각 번호로 등록한다.</td>
 </tr>
 <tr>
 <td>QA-007</td>
@@ -185,14 +196,14 @@
 <ul>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a> · 별 말풍선이 ‘별빛 창가’ 이름표를 가림</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · 키보드 조작 안내 누락</li>
+<li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-005-2026-12-21">QA-005</a> · 공개판과 테스트판 차이 분류</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · DEV 원고 미리보기에 남은 ‘월간’ 문구</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-003-2026-12-21">QA-003</a> · 작은 쉼터의 기억 위치가 공개판과 테스트판에서 다름</li>
-<li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · 태양풍 감지기와 ‘새 별 만나기’ 겹침</li>
 </ul>
 <p><a id="qa-months"></a></p>
 <h3 id="월별-기록">월별 기록</h3>
 <ul>
-<li><a href="qa-2026-12.html">2026년 12월</a> · 12건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-003-2026-12-21">QA-003</a> · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a></li>
+<li><a href="qa-2026-12.html">2026년 12월</a> · 13건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-003-2026-12-21">QA-003</a> · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · <a href="qa-2026-12.html#closed-qa-005-2026-12-21">QA-005</a> · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a></li>
 </ul>
 <p><a id="rules"></a></p>
 <h2 id="기록-기준">기록 기준</h2>
