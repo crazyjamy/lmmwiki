@@ -6,6 +6,25 @@
 
 # 배포 이력
 
+<a id="public60"></a>
+
+## 2026-12-21 · 공개 60 · 성숙한 별 기본 성장 날 대사와 별빛 창가 말풍선 (QA-015)
+
+프로젝트 담당자 승인. 테스트판 커밋 셋을 공개 59 [114ae1a](https://github.com/crazyjamy/dustgame/commit/114ae1a) 위에 `cherry-pick -x`로 옮겼다.
+
+- [bb24200](https://github.com/crazyjamy/dustgame/commit/bb24200) → [191c5a4](https://github.com/crazyjamy/dustgame/commit/191c5a4): 선택한 Lv.5 이상 별이 기본 성장 날에도 성장 원본 대사를 한다([기획](dust-growth.md#mature-base-voice)).
+- [c435b30](https://github.com/crazyjamy/dustgame/commit/c435b30) → [e2920c0](https://github.com/crazyjamy/dustgame/commit/e2920c0): 말풍선이 별빛 창가와 겹치면 폭을 줄인다([QA-015](qa-2026-12.md#closed-qa-015-2026-12-21)).
+- [8110d9e](https://github.com/crazyjamy/dustgame/commit/8110d9e) → [c5befc2](https://github.com/crazyjamy/dustgame/commit/c5befc2): 디자인 브라우저 검사의 날짜 고정(검사 스크립트만).
+
+`dust.mjs` 가져오기 줄 충돌은 공개판 캐시 문자열을 유지하고 `matureRestVoice`만 추가했다. 처음 충돌을 정리할 때 파일 앞부분이 지워져 게임이 로딩 화면에서 멈추는 것을 push 전에 발견했다. 브랜치를 다시 만들어 공개판 파일에 변경분만 얹었다. 빌드 값은 공개 전용 커밋 [fff2441](https://github.com/crazyjamy/dustgame/commit/fff2441)에서 갱신했다.
+
+- 빌드: 1.13.81-c5befc2e-public.60 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50701086449)
+- 공개판 `npm test`: 1091/1091(실패·건너뜀 0)
+- 공개판 디자인 브라우저 검사: 8/10. 320 한영의 ‘확인한 안내가 다시 표시됨’ 실패는 공개 59 원본에서도 같다(테스트판은 10/10). 원인은 확인하지 않았다.
+- 테스트판 병합: [8958747](https://github.com/crazyjamy/dustgame/commit/8958747). 트리는 테스트판과 같다. `npm test` 1112/1112
+
+[공개판 검증](sources.md#public60)
+
 <a id="public59"></a>
 
 ## 2026-12-20 · 공개 59 · 태양풍 감지기 기본 자리 이동(QA-014)

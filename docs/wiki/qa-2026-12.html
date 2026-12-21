@@ -17,11 +17,20 @@
 <main><h1 id="2026년-12월-qa-해결-이력">2026년 12월 QA 해결 이력</h1>
 <ul>
 <li>기준 날짜: 2026-12-18 (한국)</li>
-<li>최종 수정일: 2026-12-20</li>
+<li>최종 수정일: 2026-12-21</li>
 <li>출처: <a href="sources.html#qa-history-20261218">관리 방식 변경</a> · <a href="qa.html#qa-months">월별 기록</a> · <a href="qa.html#issues">진행 중인 QA</a></li>
 </ul>
 <!-- 새 기록은 이 아래 최신순으로 추가한다. 제목 형식은 AGENTS.md 참조. -->
 
+<p><a id="closed-qa-015-2026-12-21"></a></p>
+<h2 id="2026-12-21--qa-015--별-말풍선이-별빛-창가-이름표를-가림"><span class="heading-date">2026-12-21</span>QA-015 · 별 말풍선이 ‘별빛 창가’ 이름표를 가림</h2>
+<ul>
+<li><strong>발견</strong> 2026-12-20 · P2 · UI. <a href="dust-growth.html#mature-base-voice">성숙한 별 기본 성장 날 대사</a>를 검증하다가 찾았다. 모바일 320~430에서 선택한 별의 긴 대사 말풍선이 ‘별빛 창가’ 아이콘과 이름 일부를 덮었다. 말풍선은 누름을 통과시켜(<code>pointer-events: none</code>) 창가는 눌렸다. 수정 전 일상 날(12-21)에 Lv.5·6 별 5종 × 한영 6개 크기 60건 중 21건이었고, 기본 성장 날 대사 변경 후 기본 날에는 29건이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/qa015-before-ko-320-lavender.jpg">수정 전 320</a></li>
+<li><strong>원인</strong> 말풍선 위치 조정이 ‘새 별 만나기’만 피하도록(위아래 이동) 되어 있었다.</li>
+<li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/c435b30">c435b30</a>에서 위치 조정을 <code>fitRoomSpeech</code>로 분리했다. 새 별 만나기를 피한 뒤에도 별빛 창가와 겹치면 말풍선 폭을 줄여 창가 6px 앞에서 끝낸다(최소 150px). Design checks 320 단계에 가장 긴 Lv.5 대사(라벤더) 검사를 추가했다. 이 검사는 수정 전 코드에서 실패하고 수정 후 통과한다. <code>npm test</code> 1112/1112, Design checks 성공, Vercel success.</li>
+<li><strong>공개</strong> 2026-12-21 프로젝트 담당자 승인으로 <a href="release-history.html#public60">공개 60</a>에 반영했다.</li>
+<li><strong>재검증</strong> 테스트 배포 화면, 공개 60 후보 로컬 빌드, 공개 60 실서버에서 같은 60건을 기본 성장 날(12-20)과 일상 날(12-21)로 측정했다. 말풍선은 모두 나왔고, 방 밖으로 나가거나 별빛 창가·새 별 만나기·탭 바와 겹친 경우는 0건이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/pub60-ko-320-lavender.jpg">공개 60 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/pub60-en-320-rainbow.jpg">공개 60 영어 320</a></li>
+</ul>
 <p><a id="closed-qa-014-2026-12-20"></a></p>
 <h2 id="2026-12-20--qa-014--태양풍-감지기와-새-별-만나기-겹침"><span class="heading-date">2026-12-20</span>QA-014 · 태양풍 감지기와 ‘새 별 만나기’ 겹침</h2>
 <ul>
@@ -97,7 +106,7 @@
 <li><strong>종료</strong> 공개 웹 위키 한국어 HTML에서 개요·나리·재화 안내와 가격 링크를 확인했다. 문서만 변경했으며 게임 배포와 기기별 실플레이는 진행하지 않았다.</li>
 </ul>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-014--태양풍-감지기와-새-별-만나기-겹침">QA-014 · 태양풍 감지기와 ‘새 별 만나기’ 겹침</a></li><li><a href="#2026-12-20--qa-013--주-버튼-높이">QA-013 · 주 버튼 높이</a></li><li><a href="#2026-12-20--qa-008--영어-성장과-골드-안내">QA-008 · 영어 성장과 골드 안내</a></li><li><a href="#2026-12-20--qa-011--영어-별-말풍선">QA-011 · 영어 별 말풍선</a></li><li><a href="#2026-12-20--qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</a></li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-21</li><li><a href="#2026-12-21--qa-015--별-말풍선이-별빛-창가-이름표를-가림">QA-015 · 별 말풍선이 ‘별빛 창가’ 이름표를 가림</a></li><li class="nav-date">2026-12-20</li><li><a href="#2026-12-20--qa-014--태양풍-감지기와-새-별-만나기-겹침">QA-014 · 태양풍 감지기와 ‘새 별 만나기’ 겹침</a></li><li><a href="#2026-12-20--qa-013--주-버튼-높이">QA-013 · 주 버튼 높이</a></li><li><a href="#2026-12-20--qa-008--영어-성장과-골드-안내">QA-008 · 영어 성장과 골드 안내</a></li><li><a href="#2026-12-20--qa-011--영어-별-말풍선">QA-011 · 영어 별 말풍선</a></li><li><a href="#2026-12-20--qa-010--영어-보관함-탭-이름">QA-010 · 영어 보관함 탭 이름</a></li><li><a href="#2026-12-20--qa-012--도감-미발견-카드-단서의-단어-중간-줄바꿈">QA-012 · 도감 미발견 카드 단서의 단어 중간 줄바꿈</a></li><li class="nav-date">2026-12-19</li><li><a href="#2026-12-19--qa-009--골드-생산-재개-시점과-모아-혜택-안내-정정">QA-009 · 골드 생산 재개 시점과 모아 혜택 안내 정정</a></li><li class="nav-date">2026-12-18</li><li><a href="#2026-12-18--qa-001--모아-영입-가격-안내-정정">QA-001 · 모아 영입 가격 안내 정정</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
