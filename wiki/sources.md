@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-expression-21"></a>
+
+## 2026-12-21 · 별의 표정과 움직임 개선안
+
+- 기준일·최종 수정일 2026-12-21. [프로젝트 담당자 요청](../raw/2026-12-21-star-expression/request.md)과 대화에 첨부한 표정 28개 참고 그림. 그림의 작가와 제작일, 재배포 조건은 미확인으로 원본은 로컬에만 보관한다.
+- 공개판 소스 6630268의 [동작과 시간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion.mjs), [표정 보간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-face-tween.mjs), [재생과 복귀](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/live-star-motion.mjs). 코드 대조 범위이며 실제 플레이는 미확인이다.
+- [표정 6쌍](design/art-icons.md#face-variants-21)과 [반응 시간표](design/motion.md#star-timing-21)는 고양이 개발자 제니의 검토안이다. 적용 여부는 미정이다.
+
 <a id="qa007"></a>
 
 ## 2026-12-21 · QA-007 확정 기획 대조
@@ -1009,7 +1017,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 2026-11-27 · 제니의 사진과 개발 위키 반영 요청을 바탕으로 공개 작성자명과 캐릭터 설정을 확정했다.
 
 - 기준 날짜: 2026-11-24 · v1.13.75
-- 최종 수정일: 2026-12-17
+- 최종 수정일: 2026-12-21
 - 출처: 아래 원본 자료. 문서에 날짜가 없으면 보관일과 작성일을 구분합니다.
 
 | ID | 자료 | 자료 작성일 | 보관일 | 성격과 확인 범위 |
