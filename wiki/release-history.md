@@ -6,6 +6,24 @@
 
 # 배포 이력
 
+<a id="public63"></a>
+
+## 2026-12-21 · 공개 63 · 이야기 이름·튜토리얼 무료 관측 안내 · 모은 별 네 탭 글자와 간격
+
+프로젝트 담당자 승인. [QA-005 분류](sources.md#qa005)에서 ‘승인 대기’로 남은 두 묶음을 공개했다. 원래 커밋은 다른 변경과 섞여 있어 남은 부분만 골라 [46f0ca0](https://github.com/crazyjamy/dustgame/commit/46f0ca0) 한 커밋으로 옮겼다.
+
+- 테스트판 [efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff2)(12-13)의 남은 부분: 나리 목표의 ‘별의 첫 성장 이야기가 열렸어요’, ‘은하계 성장 이야기 · …’ 이름 분리와 영어 번역. 첫 무료 관측 전에는 튜토리얼 기억 목록의 버튼이 ‘무료로 별 만나기’로 바뀌어 새 별 만나기 화면으로 간다. 나리의 은하계 이야기 보상 문구는 번역 처리한다([튜토리얼](shelter-tutorial.md) · [나리 임무](nari-missions.md)).
+- 테스트판 [1cbcdb2](https://github.com/crazyjamy/dustgame/commit/1cbcdb2)(12-17)의 남은 부분: 모은 별 네 탭의 구역 제목·수량·간격 공통 역할, 별자리 빈 목록 안내 축약([화면 기준](design/screens.md#collection-spacing)). `collection-layout.css`는 테스트판 파일을 그대로 썼다.
+- 넣지 않은 것: DEV 도구, 별 대사 표기 방식(공개판은 다른 방식으로 이미 적용).
+
+처음 push는 다른 세션의 [공개 62](#public62)가 먼저 올라가 거절됐다. 공개 62 위로 다시 쌓고 번호를 63으로 바꿨다. 이때 빠진 CSS 캐시 키(`…-tabs63`)를 다시 넣었다. 빌드 값은 [6630268](https://github.com/crazyjamy/dustgame/commit/6630268)에서 갱신했다.
+
+- 빌드: 1.13.81-46f0ca0a-public.63 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50732745683)
+- 공개판 `npm test`: 1101/1101 · 디자인 브라우저 검사 10/10
+- 실서버 게임 파일 `game-43cc8980a34cd620.mjs`가 push 전에 로컬에서 검사한 빌드와 바이트 단위로 같다.
+- 실서버 확인: 모은 별 네 탭 × 한영 × 320·390·1280 = 24화면이 테스트판과 제목 역할·글자 크기·굵기·간격·수량 색·안내 문구·패널 높이까지 같다. 튜토리얼 ‘무료로 별 만나기’ 흐름 한영 통과. [측정](sources.md#public63)
+- 테스트판 병합: [c4cc9de](https://github.com/crazyjamy/dustgame/commit/c4cc9de). 트리는 테스트판과 같다. `npm test` 1115/1115
+
 <a id="public62"></a>
 
 ## 2026-12-21 · 공개 62 · 선택한 별 이름 (QA-016) · 별빛 창가 옆 말풍선 (QA-015 재개분)

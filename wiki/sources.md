@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="public63"></a>
+
+## 2026-12-21 · 공개 63 모은 별 탭·튜토리얼 안내 검증
+
+같은 저장(태양풍 감지기 배치, 별 1마리)을 새 Chrome 프로필에 넣고 [실서버](https://crazyjamy.github.io/dustgame/)와 테스트판을 한국어·영어, 320×568·390×844 터치와 1280×800으로 열었다. 모은 별의 별 도감·수집·별자리·추억 앨범 탭마다 구역 제목의 `data-section-title` 여부, 글자 크기·굵기·아래 여백, 수량의 크기·색, 안내 문구, 가로 넘침, 패널 높이를 비교했다. 24화면 모두 같았다. 첫 실행에서 한국어 320 세 화면이 달랐지만, 스타일을 다 불러오기 전에 찍힌 것이었다. 네트워크가 멈출 때까지 기다리게 고친 뒤에는 모두 같았다. [비교 스크립트](../raw/2026-12-21-public63/collection-tabs-compare.mjs) · [실서버 320 별자리](../raw/2026-12-21-public63/live-ko-320-sky.png) · [테스트판 320 별자리](../raw/2026-12-21-public63/preview-ko-320-sky.png) · [실서버 영어 390 수집](../raw/2026-12-21-public63/live-en-390-themes.png)
+
+공개 코드로 만든 저장(프롤로그만 읽고 첫 무료 관측 전)에서 나리 오늘 탭의 튜토리얼 카드는 ‘다음 할 일’을 띄우지 않았다. 바로 아래 지금 할 일의 ‘무료로 별 만나기’와 겹치기 때문이다. 기억 목록의 버튼은 한국어 ‘무료로 별 만나기’, 영어 ‘Meet a star for free’였고, 누르면 새 별 만나기 화면(‘작은 빛에서 태어나는 친구.’)이 열렸다. 페이지 오류는 없었다. [스크립트](../raw/2026-12-21-public63/tutorial-free-meet.mjs) · [한국어 기억 목록](../raw/2026-12-21-public63/live-memory-free-meet-ko.png) · [영어](../raw/2026-12-21-public63/live-memory-free-meet-en.png)
+
+실서버 게임 파일에는 ‘별의 첫 성장 이야기가 열렸어요’, ‘은하계 성장 이야기 · ’, 영어 ‘Your star’s first growth story is ready’가 들어 있다. 옛 이름 ‘새 성역의 기록’은 테스트판과 같이 영어 번역표에만 남아 있다. 새 이름 안내는 화면에서 열어 보지 않았고 자동 테스트로만 확인했다.
+
 <a id="qa005"></a>
 
 ## 2026-12-21 · QA-005 공개판·테스트판 차이 분류
@@ -21,7 +31,7 @@
 | 5 | 같은 기능을 공개판에서 다른 방식으로 적용: 별 대사 명조(테스트판은 `data-star-speech`, 공개판은 선택자), 별자리 기록 행 간격, 공개판 캐시 갱신용 모듈 이름, 캐시 키·가져오기 순서·번역표 순서 | [3c965ce](https://github.com/crazyjamy/dustgame/commit/3c965ce) ↔ 공개 · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2d) · [4c60304](https://github.com/crazyjamy/dustgame/commit/4c60304) | 각각 공개 검증 기록 있음 | 의도한 차이 |
 | 6 | 공개판에만 있는 것: 앨범에서 이야기를 읽고 돌아올 때 행 포커스 우선(`albumEntry`), 어디서도 불러오지 않는 `desktop-layout.css` | [210be98](https://github.com/crazyjamy/dustgame/commit/210be98) · [0017797](https://github.com/crazyjamy/dustgame/commit/0017797) | 공개 7-5~7-8 기록 | 테스트판 역반영 후보 · 영향 경미 |
 
-승인됐는데 공개되지 않은 기능(공개 누락)은 찾지 못했다. 묶음 1·2는 테스트판 검증만 있고 공개 승인 기록이 없다. 묶음 1의 보상 문구는 공개판에서도 화면 전체 번역(`language.mjs`)이 처리할 수 있어 실제 영어 화면 결함인지는 확인하지 않았다.
+승인됐는데 공개되지 않은 기능(공개 누락)은 찾지 못했다. 묶음 1·2는 테스트판 검증만 있고 공개 승인 기록이 없었다. 같은 날 프로젝트 담당자 승인으로 [공개 63](release-history.md#public63)에 반영했다. 묶음 3은 다른 세션이 [공개 62](release-history.md#public62)로 배포했다. 묶음 1의 보상 문구는 공개판에서도 화면 전체 번역(`language.mjs`)이 처리할 수 있어 실제 영어 화면 결함인지는 확인하지 않았다.
 
 <a id="public61"></a>
 
