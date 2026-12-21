@@ -97,6 +97,11 @@ def render_qa(folder, name, markdown):
         for month, path, _, records in months)
 
     items = open_items(markdown)
+    seen = set()
+    for _, number, _, _ in items:
+        if number in seen:
+            raise ValueError(f'qa.md 진행 목록·점검 계획에 {number} 중복')
+        seen.add(number)
     issues = [i for i in items if i[0] == 'issues']
     plans = [i for i in items if i[0] == 'plans']
     priorities = [i[3] for i in issues]

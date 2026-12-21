@@ -61,6 +61,8 @@ class HistoryTest(unittest.TestCase):
             self.assertIn('**다음 번호 QA-016**', page)
             empty = render_qa(folder, 'qa-2027-01.md', '') if (folder / 'qa-2027-01.md').exists() else ''
             self.assertEqual(empty, '')
+            with self.assertRaises(ValueError):
+                render_qa(folder, 'qa.md', OPEN.replace('| QA-002 | P0', '| QA-010 | P0'))
             (folder / 'qa-2027-01.md').write_text('---\n목차: 월별\n---\n# 이력\n')
             self.assertIn('종료한 항목이 없다', render_qa(folder, 'qa-2027-01.md', ''))
 
