@@ -173,7 +173,7 @@
 
 ## 2026-12-18 · 공개 48 · 10-8 경제 변경
 
-[009629f](https://github.com/crazyjamy/dustgame/commit/009629f)(모아 첫 수령 25%·관측 할인 20, 예정 귀환 시각부터 생산 재개)와 [720ca05](https://github.com/crazyjamy/dustgame/commit/720ca05)(먼 하늘 원정 1.5배·최소 90초, 귀환 시각 밀리초 정규화)가 main에 들어갔다. [배포 커밋 ad51fff](https://github.com/crazyjamy/dustgame/commit/ad51fff) · 1.13.81-720ca051-public.48 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50253776222). 배포 당시 이 절이 없었고, 2026-12-21 [QA-007 대조](sources.md#qa007)에서 커밋과 실행 기록으로 확인해 추가했다. 위키에는 공개 승인 기록이 없다.
+[009629f](https://github.com/crazyjamy/dustgame/commit/009629f)(모아 첫 수령 25%·관측 할인 20, 예정 귀환 시각부터 생산 재개)와 [720ca05](https://github.com/crazyjamy/dustgame/commit/720ca05)(먼 하늘 원정 1.5배·최소 90초, 귀환 시각 밀리초 정규화)가 main에 들어갔다. [배포 커밋 ad51fff](https://github.com/crazyjamy/dustgame/commit/ad51fff) · 1.13.81-720ca051-public.48 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50253776222). 배포 당시 승인과 이 절이 모두 없었다. 2026-12-21 [QA-007 대조](sources.md#qa007)에서 커밋과 실행 기록으로 확인해 이 절을 추가했다. 같은 날 프로젝트 담당자가 사후 승인했다([QA-018](qa-2026-12.md)).
 
 <a id="growth98"></a>
 
