@@ -9,7 +9,7 @@
 버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-18
+- 최종 수정일: 2026-12-21
 - 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
 
 <a id="current-preview"></a>
@@ -98,6 +98,18 @@
 | 합치기·성장 | 합칠 별 선택 → 두 별과 결과 확인 → 성장한 별·새 이야기 표시. 성장 지도에서는 현재 단계와 다음 목표를 함께 표시합니다. [합치기 흐름](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L425-L460) · [성장 지도](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L826-L830) |
 | 보상·퀘스트 | 목표와 진행 → 받을 재화·수량 → 수령. 수령 후에는 토스트 또는 획득 수치로 결과를 알려 줍니다. [보상 칩](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L703-L707) · [별빛 임무](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L926-L980) |
 | 이야기·엽서 | 목록에서 잠김·읽을 수 있음 표시 → 공용 읽기 팝업 → 이전·목차·다음, 또는 엽서 목록으로 복귀. [이야기 뷰](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L302-L319) · [엽서 상세](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L918-L924) |
+
+<a id="keyboard-controls"></a>
+
+### 키보드 조작 · 공개 60 확인
+
+| 대상 | 키 | 동작 |
+| --- | --- | --- |
+| 탭 목록(상점·도감·보관함·나리·엽서 등 `role="tab"`) | ← → | 이전·다음 탭을 선택하고 포커스를 옮긴다. 끝에서는 반대쪽 끝으로 돈다. |
+| 탭 목록 | Home · End | 처음·마지막 탭을 선택한다. 비활성 탭은 건너뛴다. |
+| 은하계의 설치물(포커스된 상태) | Alt + ← → ↑ ↓ | 한 번에 화면의 2%씩 옮기고 바로 저장한다. 배치 모드가 아니어도 동작하며, Alt 없이 방향키만 누르면 움직이지 않는다. |
+
+공개 60 한국어·영어 1280×800 Chrome에서 확인했다. 작은 상점 탭에서 End는 탐험 재료, Home은 은하계 꾸미기, 처음 탭에서 ←는 탐험 재료로 넘어갔다. 태양풍 감지기는 Alt+→ 3회와 Alt+↑ 1회 뒤 화면 좌표가 (44, 37.2)에서 (50, 35.1)로 바뀌었고 새로고침 뒤에도 유지됐다. 코드상 별(`data-room-item="dust"`)에도 같은 단축키가 연결되어 있지만 이번에는 설치물만 확인했다. [탭 코드](https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L343-L351) · [이동 코드](https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L2089-L2092) · [검증](../sources.md#qa006) · [QA-006](../qa-2026-12.md)
 
 [디자인 가이드](index.md) › 컴포넌트와 패턴
 

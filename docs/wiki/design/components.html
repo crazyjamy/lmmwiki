@@ -18,7 +18,7 @@
 <p>버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름.</p>
 <ul>
 <li>기준 날짜: 항목별 표기</li>
-<li>최종 수정일: 2026-12-18</li>
+<li>최종 수정일: 2026-12-21</li>
 <li>출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>에서 내용을 바꾸지 않고 주제별로 옮겼습니다.</li>
 </ul>
 <p><a id="current-preview"></a></p>
@@ -222,6 +222,35 @@
 </tr>
 </tbody>
 </table></div>
+<p><a id="keyboard-controls"></a></p>
+<h3 id="키보드-조작--공개-60-확인">키보드 조작 · 공개 60 확인</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>대상</th>
+<th>키</th>
+<th>동작</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>탭 목록(상점·도감·보관함·나리·엽서 등 <code>role="tab"</code>)</td>
+<td>← →</td>
+<td>이전·다음 탭을 선택하고 포커스를 옮긴다. 끝에서는 반대쪽 끝으로 돈다.</td>
+</tr>
+<tr>
+<td>탭 목록</td>
+<td>Home · End</td>
+<td>처음·마지막 탭을 선택한다. 비활성 탭은 건너뛴다.</td>
+</tr>
+<tr>
+<td>은하계의 설치물(포커스된 상태)</td>
+<td>Alt + ← → ↑ ↓</td>
+<td>한 번에 화면의 2%씩 옮기고 바로 저장한다. 배치 모드가 아니어도 동작하며, Alt 없이 방향키만 누르면 움직이지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>공개 60 한국어·영어 1280×800 Chrome에서 확인했다. 작은 상점 탭에서 End는 탐험 재료, Home은 은하계 꾸미기, 처음 탭에서 ←는 탐험 재료로 넘어갔다. 태양풍 감지기는 Alt+→ 3회와 Alt+↑ 1회 뒤 화면 좌표가 (44, 37.2)에서 (50, 35.1)로 바뀌었고 새로고침 뒤에도 유지됐다. 코드상 별(<code>data-room-item="dust"</code>)에도 같은 단축키가 연결되어 있지만 이번에는 설치물만 확인했다. <a href="https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L343-L351">탭 코드</a> · <a href="https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L2089-L2092">이동 코드</a> · <a href="../sources.html#qa006">검증</a> · <a href="../qa-2026-12.html">QA-006</a></p>
 <p><a href="index.html">디자인 가이드</a> › 컴포넌트와 패턴</p>
 <h4 id="가구-강화와-나리의-별의-부탁">가구 강화와 나리의 별의 부탁</h4>
 <p>2026-12-03 · 테스트판·공개판 적용. 은하계에서 가구를 강화하면 열린 패널을 유지하고 레벨·효과·다음 비용을 갱신한다. 나리의 오늘 탭은 별의 부탁을 처음부터 모두 펼친다. 수령 가능한 부탁은 맨 위, 완료한 부탁은 맨 아래에 두고 고마움 받기는 해당 별의 행에 한 번만 표시한다.</p>

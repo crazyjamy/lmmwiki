@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 2건</strong> · P0 0건 · P1 1건 · P2 1건 · 점검 계획 4건 · 누적 해결 기록 9건</p>
-<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-004</a> · <a href="#issues">QA-006</a> · 점검 계획 <a href="#plans">QA-002</a> · <a href="#plans">QA-003</a> · <a href="#plans">QA-005</a> · <a href="#plans">QA-007</a> · <a href="#qa-months">2026년 12월 해결 9건</a> · <strong>다음 번호 QA-016</strong></p>
+<p><strong>진행 1건</strong> · P0 0건 · P1 1건 · P2 0건 · 점검 계획 4건 · 누적 해결 기록 10건</p>
+<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-004</a> · 점검 계획 <a href="#plans">QA-002</a> · <a href="#plans">QA-003</a> · <a href="#plans">QA-005</a> · <a href="#plans">QA-007</a> · <a href="#qa-months">2026년 12월 해결 10건</a> · <strong>다음 번호 QA-016</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -41,14 +41,8 @@
 <tr>
 <td>QA-004</td>
 <td>P1 · LEGACY</td>
-<td>문구 확인</td>
-<td><a href="monthly-constellations.html#observation-based-stories">월간 순차 해금 폐지</a> 이후에도 <a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L5146-L5149">DEV 원고 미리보기</a>에 ‘월간 원고 읽기’가 남았다. 한영 명칭을 검토한다. 실제 해금 오류는 확인되지 않았다.</td>
-</tr>
-<tr>
-<td>QA-006</td>
-<td>P2 · DOC</td>
-<td>문서 보완 후보</td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L2089-L2091">Alt와 방향키로 배치 이동</a>, <a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L343-L350">Home·End로 처음·마지막 탭 이동</a>을 키보드로 확인한 뒤 조작 안내에 기록한다.</td>
+<td>공개 대기</td>
+<td><a href="monthly-constellations.html#observation-based-stories">월간 순차 해금 폐지</a> 이후에도 DEV 원고 미리보기에 ‘월간 원고 읽기’가 남았다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/9664fa3">9664fa3</a>에서 ‘별자리 원고와 엽서 미리보기’·‘별자리 원고 읽기’(영어 Constellation stories·Read constellation story)로 바꾸고, 화면 문구에 월간·monthly가 남지 않는지 검사를 추가했다. 전체 테스트 1113건 통과. 공개 승인 후 공개판 DEV 미리보기에서 같은 문구를 확인하면 종료한다. 실제 해금 오류는 확인되지 않았다.</td>
 </tr>
 </tbody>
 </table></div>
@@ -203,15 +197,15 @@
 <h3 id="최근-해결-5건">최근 해결 5건</h3>
 <ul>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a> · 별 말풍선이 ‘별빛 창가’ 이름표를 가림</li>
+<li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · 키보드 조작 안내 누락</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · 태양풍 감지기와 ‘새 별 만나기’ 겹침</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · 주 버튼 높이</li>
 <li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · 도감 미발견 카드 단서의 단어 중간 줄바꿈</li>
-<li>2026-12-20 · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · 영어 별 말풍선</li>
 </ul>
 <p><a id="qa-months"></a></p>
 <h3 id="월별-기록">월별 기록</h3>
 <ul>
-<li><a href="qa-2026-12.html">2026년 12월</a> · 9건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a></li>
+<li><a href="qa-2026-12.html">2026년 12월</a> · 10건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a></li>
 </ul>
 <p><a id="rules"></a></p>
 <h2 id="기록-기준">기록 기준</h2>

@@ -28,8 +28,7 @@
 
 | 번호 | 우선순위 · 분류 | 상태 | 확인 내용과 다음 조치 |
 | --- | --- | --- | --- |
-| QA-004 | P1 · LEGACY | 문구 확인 | [월간 순차 해금 폐지](monthly-constellations.md#observation-based-stories) 이후에도 [DEV 원고 미리보기](https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L5146-L5149)에 ‘월간 원고 읽기’가 남았다. 한영 명칭을 검토한다. 실제 해금 오류는 확인되지 않았다. |
-| QA-006 | P2 · DOC | 문서 보완 후보 | [Alt와 방향키로 배치 이동](https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L2089-L2091), [Home·End로 처음·마지막 탭 이동](https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L343-L350)을 키보드로 확인한 뒤 조작 안내에 기록한다. |
+| QA-004 | P1 · LEGACY | 공개 대기 | [월간 순차 해금 폐지](monthly-constellations.md#observation-based-stories) 이후에도 DEV 원고 미리보기에 ‘월간 원고 읽기’가 남았다. 테스트판 [9664fa3](https://github.com/crazyjamy/dustgame/commit/9664fa3)에서 ‘별자리 원고와 엽서 미리보기’·‘별자리 원고 읽기’(영어 Constellation stories·Read constellation story)로 바꾸고, 화면 문구에 월간·monthly가 남지 않는지 검사를 추가했다. 전체 테스트 1113건 통과. 공개 승인 후 공개판 DEV 미리보기에서 같은 문구를 확인하면 종료한다. 실제 해금 오류는 확인되지 않았다. |
 
 <a id="plans"></a>
 
