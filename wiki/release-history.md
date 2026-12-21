@@ -6,6 +6,18 @@
 
 # 배포 이력
 
+<a id="public64"></a>
+
+## 2026-12-21 · 공개 64 · 성장 이야기 분노 연출
+
+프로젝트 담당자 승인. 테스트판 [30f56bd](https://github.com/crazyjamy/dustgame/commit/30f56bd)를 `cherry-pick -x`로 [e5ba3c7](https://github.com/crazyjamy/dustgame/commit/e5ba3c7)에 옮겼다. 목성 3화 ‘지워지지 않은 자국’과 성간운 3화 ‘안 열리는 노트’를 처음 읽을 때 짜증 대신 화난 표정이 나온다. 생활·맥락 감정에는 분노를 쓰지 않는다([별 성장](dust-growth.md#current-preview)). 빌드 값은 [52bd0bb](https://github.com/crazyjamy/dustgame/commit/52bd0bb)에서 갱신했다.
+
+- 빌드: 1.13.81-e5ba3c75-public.64 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50740796712)
+- 공개판 `npm test`: 1101/1101 · 디자인 브라우저 검사 10/10
+- 실서버 게임 파일 `game-7af969a4162e4c9c.mjs`가 로컬 빌드와 바이트 단위로 같다.
+- 실서버 확인: 목성·성간운 × 한영 × 390·1280 4화면에서 3화 첫 읽기에 화난 표정이 나오고 읽음 기록이 저장됐다. [목성 390](../raw/2026-12-21-public64/cookie-ch3-ko-390-550ms.png) · [성간운 1280](../raw/2026-12-21-public64/ribbon-ch3-en-1280-550ms.png)
+- 테스트판 병합: [f64914f](https://github.com/crazyjamy/dustgame/commit/f64914f). 트리는 병합 전 테스트판과 같다.
+
 <a id="public63"></a>
 
 ## 2026-12-21 · 공개 63 · 이야기 이름·튜토리얼 무료 관측 안내 · 모은 별 네 탭 글자와 간격
