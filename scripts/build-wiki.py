@@ -304,6 +304,11 @@ def render(source):
         ['pandoc', '-f', 'json', '-t', 'html5', '--wrap=none'],
         input=json.dumps(document, ensure_ascii=False), text=True
     )
+    if source == Path('wiki/design/motion.md'):
+        demo = relative_url(destination, OUTPUT / 'design-examples/solar')
+        content = content.replace('<!-- solar-sheet -->',
+            f'<solar-sheet></solar-sheet><script src="{demo}/data.js"></script>'
+            f'<script src="{demo}/sheet.js"></script>')
     if source == Path('wiki/monthly-constellations.md'):
         intro, *entries = re.split(r'<p><a id="(sky-[a-z]{3})"></a></p>\n', content)
         content = intro + ''.join(

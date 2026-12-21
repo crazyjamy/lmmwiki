@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="solar-demo-source"></a>
+
+## 2026-12-21 · 솔라 표정별 모션 예시
+
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/solar-request.md) · [위키에서 재생](design/motion.md#solar-demo) · [독립 예시](../docs/design-examples/solar/index.html)
+
+[공개판 원화 렌더러](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion-art.mjs)와 [표정 좌표](#star-expression-21)에서 조용한 관찰자 솔라의 Lv.5 원화와 32종 값을 [추출](../scripts/solar-data.mjs)했다. 일부 눈·입 모양, 몸짓, 표정 유지와 복귀는 위키용 [시안 코드](../docs/design-examples/solar/sheet.js)에서 따로 조정한다.
+
 <a id="star-expression-21"></a>
 
 ## 2026-12-21 · 별의 표정과 움직임 개선안

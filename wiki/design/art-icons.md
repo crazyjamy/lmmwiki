@@ -60,7 +60,7 @@
 
 ### 2026-12-21 · 작은 별에서도 읽히는 표정 6쌍 (검토안)
 
-[참고 자료](../sources.md#star-expression-21) · [눈·입·몸의 반응 순서](motion.md#star-timing-21) · [기존 32종 시트](#emotion-library-32)
+[솔라 32종 움직여 보기](motion.md#solar-demo) · [참고 자료](../sources.md#star-expression-21) · [눈·입·몸의 반응 순서](motion.md#star-timing-21) · [기존 32종 시트](#emotion-library-32)
 
 같은 눈웃음이라도 입을 작게 다물면 고마워 보이고, 입을 활짝 벌리면 신나 보인다. 우선 기존 감정 중 헷갈리기 쉬운 6쌍을 같은 별, 같은 크기로 그려 비교한다. 감정의 이름과 발생 조건은 유지한다.
 
