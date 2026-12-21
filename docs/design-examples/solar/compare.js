@@ -1,0 +1,209 @@
+// 다섯 감정의 비교 시안. 재생과 시간 탐색에서 같은 시각은 항상 같은 자세를 그린다.
+window.mountSolarComparison=(host,make,{smooth,mix,reduced})=>{
+  const root=host.attachShadow({mode:'open'});
+  const scenes={
+    happy:['기쁨','살짝 웅크렸다가 눈을 꼭 감고 뛰어요. 착지한 뒤 미소가 남아요.',[220,335,810,1140],['발견','웅크림','도약','착지','미소']],
+    angry:['화남','눈을 감고 힘을 모아요. 양옆이 벌어지며 발끈한 뒤 숨을 내쉬어요.',[180,420,650,1100],['눈살 찌푸리기','힘 모으기','발끈','떨림','숨 고르기']],
+    sad:['슬픔','시선을 피하다 눈을 감아요. 고개가 내려간 뒤 입술이 살짝 떨려요.',[260,480,940,1350],['시선 피하기','눈 감기','고개 숙이기','입술 떨림','한숨']],
+    surprise:['놀람','흘긋 보고 잠깐 멈춰요. 눈을 크게 뜨고 튄 다음 한 번 더 확인해요.',[130,300,540,1030],['흘긋','멈칫','움찔','착지','다시 보기']],
+    love:['애정','눈을 맞추고 수줍게 기울어요. 첫 박동보다 두 번째 박동이 작아요.',[240,470,810,1150],['눈 맞춤','기울기','첫 박동','두 번째 박동','눈웃음']]
+  };
+  root.innerHTML=`<style>
+    :host{display:block;container-type:inline-size;color:#ebf2fb;line-height:1.5}
+    *{box-sizing:border-box}
+    button,input{touch-action:manipulation;cursor:pointer;accent-color:#98c9ff}
+    button{min-height:44px;font:inherit;font-size:14px;color:#d3deea;background:#252c35;border:1px solid #394452;border-radius:12px;padding:6px 12px}
+    button:hover{background:#323f50}button:focus-visible,input:focus-visible{outline:3px solid #91bdfe;outline-offset:2px}
+    nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:12px}
+    nav button{padding:4px 0;font-weight:600}
+    button[aria-pressed=true]{background:#a9d1ff;color:#162c46;border-color:transparent}
+    .box{border:1px solid #34404e;border-radius:18px;overflow:hidden;background:#1c232c}
+    .pair{display:grid;grid-template-columns:1fr 1fr;background:radial-gradient(ellipse at center,#273344,#171e28)}
+    .pair div{padding:16px 0 6px;text-align:center;color:#c6d3e3;font-size:14px;font-weight:600}
+    .pair div+div{border-left:1px solid #354251;color:#a9d1ff}
+    svg{display:block;width:100%;max-width:276px;margin:auto;overflow:visible}
+    .panel{padding:16px;border-top:1px solid #324052}
+    p{font-size:14px;color:#d2deec;margin:0 0 16px;min-height:3em;word-break:keep-all}
+    .row{display:flex;align-items:center;justify-content:space-between;gap:6px}
+    output{font-variant-numeric:tabular-nums;color:#bac9db;font-size:13px}
+    strong{font-size:14px;color:#a9d1ff}
+    input{width:100%;height:30px;margin:2px 0 8px}
+    .row button:last-child{margin-left:auto}
+    @container(max-width:400px){.panel{padding:12px}.row button{font-size:13px;padding:5px 9px}p{min-height:4.5em;margin-bottom:8px}}
+  </style>
+  <nav aria-label="솔라의 감정"></nav>
+  <div class="box">
+    <div class="pair"><div>기존</div><div>개선안</div></div>
+    <div class="panel"><p></p>
+      <div class="row"><strong></strong><output aria-live="off"></output></div>
+      <input type="range" aria-label="두 모션의 재생 시점" min="0" max="1800" step="1" value="0">
+      <div class="row"><button class="play">재생</button><button class="reset">처음으로</button>
+      <button class="slow" aria-pressed="false">0.5배속</button></div>
+    </div>
+  </div>`;
+  const one=s=>root.querySelector(s);
+  const range=one('input'),play=one('.play'),slow=one('.slow'),reset=one('.reset');
+  const buttons=new Map();
+  let id,left,right,warp,time=0,frame=0,speed=1,last=0;
+  // 솔라의 원래 베지어 제어점에 꼭짓점별 가중치를 적용한다.
+  // 원화·빛·반사광·무늬 마스크가 동일한 윤곽을 공유한다.
+  function deform(svg){
+    const surface=svg.querySelector('.tint'),original=surface.getAttribute('d');
+    const paths=[...svg.querySelectorAll('path')].filter(p=>p.getAttribute('d')===original);
+    const num=/-?\d+(?:\.\d+)?/g;
+    const points=original.match(num).map(Number),weights=[];
+    for(let i=0;i<points.length;i+=2){
+      const x=points[i],y=points[i+1];
+      const weight=(cx,cy)=>Math.exp(-((x-cx)**2+(y-cy)**2)/365);
+      weights.push([weight(50,12),weight(11,43),weight(89,43),weight(27,89),weight(73,90)]);
+    }
+    return (top,side,feet,tilt)=>{
+      let n=0;
+      const d=original.replace(num,()=>{
+        const k=n++,[a,b,c,l,r]=weights[k>>1];
+        const delta=k%2 ? a*top+(b+c)*side*.34+(l+r)*feet+(c-b+r-l)*tilt
+                        : (c-b)*side+(r-l)*feet*.55-a*tilt*.5;
+        return +(points[k]+delta).toFixed(2);
+      });
+      paths.forEach(p=>p.setAttribute('d',d));
+    };
+  }
+  function improved(t){
+    const rise=(a,b)=>smooth((t-a)/(b-a));
+    const pulse=(a,b,c,d)=>rise(a,b)-rise(c,d);
+    const arc=(a,b)=>{const u=Math.max(0,Math.min(1,(t-a)/(b-a)));return 4*u*(1-u)};
+    const wobble=(a,b,period)=>pulse(a,a+55,b-100,b)*Math.sin((t-a)*2*Math.PI/period);
+    let x=0,y=0,r=0,sy=1,eye=0,lip=0,accent=0,gaze=0,turn=0,light=0,beat=0;
+    let top=0,side=0,feet=0,tilt=0;
+    const extra={};
+    if(id==='happy'){
+      const tuck=pulse(210,310,314,395),jump=arc(335,810),land=pulse(775,859,866,995);
+      const rebound=arc(911,1110),breath=arc(1250,1800);
+      gaze=pulse(0,100,210,380);turn=pulse(70,188,260,470);
+      eye=rise(70,185);lip=rise(165,330);accent=rise(250,590);
+      extra.widen=.25*pulse(65,155,205,300);
+      extra.blink=pulse(255,368,976,1200);extra.bend=-2.35;
+      extra.open=pulse(314,505,920,1220);
+      extra.blush=.38*pulse(380,620,1100,1650);
+      y=-15*jump-3.2*rebound-1.2*breath;
+      sy+=-.12*tuck+.058*pulse(330,430,482,610)-.12*land+.03*rebound;
+      r=4*jump-2*rebound;light=.7*rise(280,605)+.3*pulse(401,610,865,1240);
+      top=4*tuck-4*pulse(310,398,436,587)+4*land-2*rebound;
+      feet=4*pulse(340,465,488,620)-3*pulse(630,767,770,870);
+      side=4*tuck-2*jump+4*land+1.4*wobble(910,1320,225);
+      tilt=2.1*wobble(385,1090,530);
+    }else if(id==='angry'){
+      const tense=pulse(120,350,397,492),burst=arc(424,665),shake=wobble(625,1100,130);
+      const huff=arc(1120,1730);
+      eye=rise(50,231);lip=rise(388,530);accent=rise(290,635);
+      gaze=rise(0,120)-.72*rise(450,690);turn=.4*rise(110,315);
+      extra.blink=pulse(170,254,397,460);extra.bend=-.8;
+      extra.mouth=mix(mix([50,57,4.2,1.05,1.7],[50,58,2.8,.9,-.45],rise(80,215)),[50,59,4.3,3.6,-.7],lip);
+      light=rise(205,520)-.26*rise(990,1670);
+      sy+=-.105*tense+.045*burst-.045*arc(670,852)+.032*huff;
+      x=2.45*shake;y=-6*burst;r=-3*tense+2*shake;
+      top=4*tense-5*burst-1.5*huff;side=-3*tense+6*burst+2*huff;
+      feet=3*burst;tilt=2*shake;
+    }else if(id==='sad'){
+      const sink=rise(440,973),sigh=arc(1290,1790);
+      gaze=rise(0,214)-.31*rise(880,1280);turn=rise(120,608)-.3*rise(910,1300);
+      eye=rise(175,790);lip=rise(182,905);light=rise(380,1210);
+      extra.blink=pulse(250,389,483,695);extra.brow=-.48*rise(205,530);
+      extra.mouth=mix([50,57,4.2,1.05,1.7],[50,59,3.52,1,-2.52],lip);
+      extra.mouth[1]+=.58*wobble(926,1360,160);
+      sy+=.027*arc(125,445)-.072*sink+.014*sigh;r=-6*sink;
+      top=4.3*sink+1.4*sigh;side=-1.6*sink;feet=-.7*sink;tilt=-2.3*sink;
+    }else if(id==='surprise'){
+      const recoil=pulse(172,261,288,356),pop=arc(302,669),land=arc(665,854);
+      const glance=arc(1070,1580);
+      gaze=rise(0,104)-.93*rise(309,450)+.68*glance;turn=rise(60,154)-.94*rise(370,633)+.44*arc(1150,1690);
+      eye=rise(287,374);lip=rise(330,516);accent=rise(330,434);
+      extra.blink=pulse(188,258,282,330)+pulse(873,927,947,1035);
+      extra.widen=.29*pop;light=rise(278,397)-.6*rise(455,938);
+      y=-13*pop;sy+=-.08*recoil+.08*pop-.092*land;
+      r=-6*pop-3.8*glance;top=3*recoil-5*pop+2*land;
+      side=3*pop+2*land;feet=4*arc(344,575);tilt=1.7*wobble(626,1010,250);
+    }else{
+      const first=arc(470,810),second=arc(810,1150),settle=arc(1200,1800);
+      beat=first+.65*second;
+      eye=rise(88,360);lip=rise(245,610);accent=rise(266,622);
+      gaze=pulse(0,115,180,312)-.7*pulse(320,445,480,625);
+      turn=.72*pulse(91,190,258,385)-.5*pulse(396,526,560,722);
+      extra.blink=pulse(1160,1340,1470,1700);extra.bend=-1.7;
+      light=.61*rise(240,520)+.39*beat;
+      r=-8*rise(190,479)+4*rise(574,1144);y=-2.5*beat-.9*settle;
+      top=-2.7*beat;side=2.4*beat;feet=1.7*(arc(542,872)+.65*arc(872,1212));tilt=-1.6*settle;
+    }
+    right.draw([x,y,r,sy,eye,lip,accent,gaze,turn,light,beat],extra);
+    warp(top,side,feet,tilt);
+  }
+  function render(t){
+    time=Math.min(t,1800);
+    const [, ,cuts,labels]=scenes[id];
+    if(reduced.matches){
+      if(time){left.still();right.still()}
+      else {left.draw(left.idle);right.draw(right.idle)}
+      warp(0,0,0,0);
+    }else{
+      left.draw(left.at(time));
+      improved(time);
+    }
+    const phase=!time?'기본 얼굴':reduced.matches?'최종 표정':labels[cuts.filter(c=>time>=c).length];
+    one('strong').textContent=phase;
+    one('output').textContent=(time/1000).toFixed(2)+' / 1.80초';
+    range.value=time;
+    range.setAttribute('aria-valuetext',phase+' '+(time/1000).toFixed(2)+'초');
+  }
+  function stop(){
+    cancelAnimationFrame(frame);frame=0;
+    play.textContent=time>=1800?'다시 재생':time?'이어서 재생':'재생';
+  }
+  function tick(now){
+    render(time+Math.max(0,now-last)*speed);last=now;
+    if(time<1800)frame=requestAnimationFrame(tick);
+    else stop();
+  }
+  function start(){
+    stop();
+    if(reduced.matches){render(1800);play.textContent='표정 보기';return}
+    if(time===1800)render(0);
+    last=performance.now();play.textContent='일시정지';frame=requestAnimationFrame(tick);
+  }
+  function select(key,auto=true){
+    stop();
+    if(id!==key){
+      id=key;
+      left=make(id,'before-');right=make(id,'after-');
+      warp=deform(right.svg);
+      root.querySelectorAll('.pair div').forEach((el,i)=>{
+        el.querySelector('svg')?.remove();
+        const svg=i?right.svg:left.svg;
+        svg.setAttribute('viewBox','-9 -23 118 129');
+        el.append(svg);
+      });
+      buttons.forEach((btn,k)=>btn.setAttribute('aria-pressed',String(k===id)));
+      one('p').textContent=scenes[id][1];
+    }
+    render(0);stop();
+    if(auto)start();
+  }
+  for(const [key,[name]] of Object.entries(scenes)){
+    const btn=document.createElement('button');
+    btn.type='button';btn.textContent=name;
+    btn.onpointerenter=e=>{if(e.pointerType==='mouse')select(key)};
+    btn.onclick=()=>select(key);
+    buttons.set(key,btn);one('nav').append(btn);
+  }
+  range.oninput=()=>{render(Number(range.value));stop()};
+  play.onclick=()=>frame?stop():start();
+  reset.onclick=()=>select(id,false);
+  slow.onclick=()=>{speed=speed===1?.5:1;slow.setAttribute('aria-pressed',String(speed===.5))};
+  function mode(){
+    range.disabled=slow.disabled=reduced.matches;
+    select(id||'happy',reduced.matches);
+    if(reduced.matches)one('strong').textContent='동작 줄이기';
+  }
+  reduced.addEventListener('change',mode);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+  mode();
+};

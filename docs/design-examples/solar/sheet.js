@@ -1,6 +1,7 @@
 (() => {
   const {body,groups}=window.solarSheet;
-  const root=document.querySelector('solar-sheet').attachShadow({mode:'open'});
+  const root=document.querySelector('solar-sheet')?.attachShadow({mode:'open'});
+  if(root)
   root.innerHTML=`<style>
     :host{display:block;color:#eef3fa;font:inherit;container-type:inline-size}
     button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;border:1px solid #343d47;
@@ -116,15 +117,16 @@
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const cards=[];
   let showAll=false,tapped=null;
-  function card(id,label,target){
+  function card(id,label,target,prefix=''){
+    const uid=prefix+id;
     const [kind,caption,dx,dy,angle,stretch]=poses[id];
     const [lookX,lookY,hold,color,strength]=moods[id];
     const btn=document.createElement('button');
     btn.type='button';
     btn.innerHTML=`<svg viewBox="-8 -12 116 118" aria-hidden="true">
       <ellipse cx="50" cy="92" rx="29" ry="3.6" fill="#090d16" opacity=".48"/>
-      <g class="pose">${body.replaceAll('dust-',id+'-')}
-      <defs><radialGradient id="light-${id}" cy="${id==='shy'?58:46}%" r="61%">
+      <g class="pose">${body.replaceAll('dust-',uid+'-')}
+      <defs><radialGradient id="light-${uid}" cy="${id==='shy'?58:46}%" r="61%">
         <stop stop-color="${color}"/><stop offset="1" stop-color="${color}" stop-opacity=".56"/>
       </radialGradient></defs>
       <g class="face" fill="#352743">
@@ -138,7 +140,7 @@
     const one=s=>btn.querySelector(s),many=s=>btn.querySelectorAll(s);
     const pose=one('.pose'),shadow=one('ellipse'),eyes=many('.eye'),brows=many('.brow'),glints=many('.glint');
     // 몸체와 반사광 사이에 같은 윤곽의 빛을 넣어 원화 무늬를 보존한다.
-    const surface=one('path[fill="url(#'+id+'-glow-1)"]');
+    const surface=one('path[fill="url(#'+uid+'-glow-1)"]');
     const tint=surface.cloneNode(false),face=one('.face');
     tint.setAttribute('class','tint');
     tint.setAttribute('fill','url(#light-'+id+')');
@@ -150,7 +152,7 @@
     // 몸 4개, 눈·입·장식, 시선, 얼굴 방향, 감정색, 박동
     const idle=[0,0,0,1,0,0,0,0,0,0,0];
     let state=idle,frame=0,active=false,hover=false,focus=false;
-    function draw(s){
+    function draw(s,extra={}){
       state=s;
       const [x,y,r,sy,eye,lip,accent,gaze,turn,light,beat]=s;
       const fx=lookX*turn*.72,fy=lookY*turn*.7;
@@ -167,17 +169,21 @@
         coords[1]+=lookY*gaze-fy*.65;
         coords[2]*=1-.12*far;
         coords[3]*=1-.06*far;
-        const [cx,cy]=coords,b=target.brow*eye,tilt=(i?-1:1)*b*2;
-        attr(node,eyeShape(coords,lids[id]?.[i],eye));
+        coords[3]*=1+(extra.widen||0);
+        const [cx,cy]=coords,b=target.brow*eye+(extra.brow||0),tilt=(i?-1:1)*b*2;
+        if(extra.blink){
+          const closed=mix(coords,[cx,cy,3.25,1,0],extra.blink);
+          attr(node,eyeShape(closed,extra.bend??1.2,extra.blink));
+        }else attr(node,eyeShape(coords,lids[id]?.[i],eye));
         attr(brows[i],{d:`M${cx-3.4} ${cy-6.4-tilt}l6.8 ${2*tilt}`,opacity:clamp(Math.abs(b)*1.45)});
         attr(glints[i],{cx:cx-.85,cy:cy-1.1,opacity:coords[3]>2?target.shine*accent:0});
       });
-      const m=mix(base.mouth,target.mouth,lip);
-      const {d,width,depth,floor}=outline(id,m,lip);
+      const m=extra.mouth||mix(base.mouth,target.mouth,lip);
+      const {d,width,depth,floor}=outline(extra.open?'delight':id,m,extra.open||lip);
       attr(mouth,{d,'stroke-width':width});
       attr(tongue,{cx:m[0],cy:floor-depth*.3,rx:m[2]*.49,ry:depth*.17,
         opacity:clamp((depth-3.5)/2)*lip});
-      attr(cheeks,{opacity:target.blush*accent});
+      attr(cheeks,{opacity:target.blush*accent+(extra.blush||0)});
       attr(tear,{opacity:target.tear*accent,transform:`translate(0 ${(accent-1)*4})`});
     }
     function sample(t){
@@ -212,6 +218,11 @@
       if(id==='angry')light=smooth((t-200)/510);
       if(id==='surprise')light=smooth(p/.32)-.6*smooth((p-.35)/.65);
       return [x,y,r,sy,eye,lip,accent,gaze,faceTurn,light,beat];
+    }
+    if(prefix){
+      draw(idle);
+      return {svg:one('svg'),draw,idle,at:t=>sample(Math.min(t,duration)),
+        still:()=>draw([...idle.slice(0,4),1,1,1,hold,hold,sample(duration)[9],0])};
     }
     function update(force=false){
       const next=showAll||hover||focus||tapped===btn;
@@ -249,6 +260,15 @@
     return btn;
   }
   function refresh(force=false){cards.forEach(update=>update(force))}
+  const compare=document.querySelector('solar-compare');
+  if(compare){
+    const faces=groups.flatMap(([,items])=>items);
+    window.mountSolarComparison(compare,(id,prefix)=>{
+      const [,label,data]=faces.find(([key])=>key===id);
+      return card(id,label,{...data,...variants[id]},prefix);
+    },{smooth,mix,reduced});
+  }
+  if(!root)return;
   for(const [title,faces] of groups){
     const heading=document.createElement('h3'),section=document.createElement('section');
     heading.innerHTML=title+'<small>'+faces.length+'종</small>';

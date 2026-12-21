@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="solar-five-source"></a>
+
+## 2026-12-21 · 대표 감정 5종 모션 비교
+
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/five-request.md) · [위키에서 비교](design/motion.md#solar-five) · [독립 화면](../docs/design-examples/solar/compare.html)
+
+[기존 표정과 원화](#solar-demo-source)를 공통으로 사용한다. 듀오링고의 [변신 장면 제작 과정](https://blog.duolingo.com/streak-milestone-design-animation/)에서 동작의 리듬과 강도를 여러 번 비교하는 방식을 참고했다. 솔라의 중간 표정과 구간별 타이밍, 꼭짓점 변형은 [위키용 시안](../docs/design-examples/solar/compare.js)에서 따로 설계했다. 외부 캐릭터나 Lottie 파일은 포함하지 않았다.
+
 <a id="solar-light-source"></a>
 
 ## 2026-12-21 · 솔라 시선과 감정색 예시

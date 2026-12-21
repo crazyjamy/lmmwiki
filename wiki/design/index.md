@@ -8,7 +8,7 @@
 
 ## 검토안 · 별의 표정과 움직임 (2026-12-21)
 
-[솔라의 32가지 표정과 몸짓 재생 · 시선과 감정색 비교](motion.md#solar-demo) · [작은 별에서도 읽히는 표정 6쌍](art-icons.md#face-variants-21)과 [선물을 알아보고 뛰어오른 뒤 미소가 남는 과정](motion.md#star-timing-21)을 함께 본다. [제안 근거](../sources.md#star-expression-21) · 게임 미적용
+[솔라 대표 감정 5종 비교](motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 시선과 감정색 비교](motion.md#solar-demo) · [작은 별에서도 읽히는 표정 6쌍](art-icons.md#face-variants-21)과 [선물을 알아보고 뛰어오른 뒤 미소가 남는 과정](motion.md#star-timing-21)을 함께 본다. [제안 근거](../sources.md#star-expression-21) · 게임 미적용
 
 ## 테스트 반영 · 튜토리얼 분리 (2026-12-13)
 [나리 오늘과 보관함 다시 읽기](screens.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).

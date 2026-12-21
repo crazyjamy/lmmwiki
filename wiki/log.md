@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-21 · 솔라 대표 감정 5종 비교
+
+[기쁨·화남·슬픔·놀람·애정](design/motion.md#solar-five)을 같은 시점에서 비교하는 위키 예시를 추가했다. 개선안에는 중간 표정, 꼭짓점 변형과 반응 뒤의 움직임이 있다. [요청과 제작 근거](sources.md#solar-five-source) · 게임 미적용.
+
 ## 2026-12-21 · 솔라 눈웃음과 감은 눈 수정
 
 [위키 예시](design/motion.md#solar-demo)에서 눈을 감는 12종의 선 굵기와 끝 모양을 맞췄다. [표정별 차이](design/art-icons.md#face-variants-21) · [요청](sources.md#solar-demo-source)
