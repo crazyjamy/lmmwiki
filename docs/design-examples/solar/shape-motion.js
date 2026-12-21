@@ -1,6 +1,24 @@
 // 같은 타임라인에서 각 외형에 맞춰 자세와 기본 얼굴 복귀를 조절한다.
-window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individual)=>{
+window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individual,unique)=>{
   const {id,shape}=model;
+  const [wait,rate]={
+    blob:[160,.9],fluff:[280,.7],square:[215,.85],
+    diamond:[100,1.15],moon:[80,1.25],drop:[190,.8]
+  }[shape];
+  const shock=key==='surprise';
+  const delay=shock?Math.min(wait,80):wait;
+  // 놀람의 첫 도약은 느린 별도 바로 따라온다. 마지막 호흡은 공통 종료점에 맞춘다.
+  function localTime(ms){
+    const elapsed=Math.max(0,ms-delay);
+    const first=shock?550:0,lead=first/Math.max(1,rate);
+    if(elapsed<lead)return elapsed*Math.max(1,rate);
+    const main=lead+(1200-first)/rate;
+    if(elapsed<=main)return first+(elapsed-lead)*rate;
+    // 가장 늦게 반응하는 움브라도 숨을 고를 시간을 550ms 이상 둔다.
+    const end=Math.min(main+600/rate,2450-delay);
+    if(elapsed<=end)return 1200+600*(elapsed-main)/(end-main);
+    return 1800+1200*(elapsed-end)/(3000-delay-end);
+  }
   const actor=make(key,'shape-'+id+'-',{...proportions,model,portrait:individual?individualPortrait:null});
   const {svg}=actor;
   svg.classList.add('plain-eyes');
@@ -44,7 +62,8 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
       paths.forEach(p=>p.setAttribute('d',d));
     };
   }
-  function render(t,reduced){
+  function render(ms,reduced){
+    const t=unique&&!reduced?localTime(ms):ms;
     if(!t||reduced){
       if(t)actor.still();else actor.draw(actor.idle);
       warp(0,0,0,0);
@@ -67,11 +86,43 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
         s[2]-=3.2*wave(490,1820);
       }
       if(shape==='drop')s[2]+=4*wave(470,1100)-2*wave(1100,1600);
+      if(unique){
+        const strength={happy:1,angry:.72,sad:.3,surprise:.85,love:.8}[key];
+        const gesture=(a,b)=>strength*wave(a,b);
+        if(shape==='fluff'){
+          const press=gesture(310,930),release=gesture(930,1540);
+          s[0]*=.36;s[1]*=shock?.8:.18;s[2]*=.56;
+          s[3]=1+(s[3]-1)*.52-.105*press+.035*release;
+          if(key==='happy')extra.slowBlink=wave(15,460);
+        }else if(shape==='square'){
+          const duck=gesture(95,680),peek=gesture(560,1410);
+          s[0]+=5*peek-4*duck;s[1]*=shock?.9:.36;
+          s[2]+=6*peek-5*duck;s[3]-=.075*duck;
+          s[7]+=.46*peek-.32*duck;
+        }else if(shape==='diamond'){
+          const skip=gesture(255,810)-.66*gesture(810,1220);
+          s[0]+=6*skip;s[2]-=5*skip+4*gesture(1130,1840);
+          s[1]-=4*gesture(840,1160);
+        }else if(shape==='moon'){
+          const kick=gesture(325,765),bounce=gesture(830,1100);
+          s[2]+=12*kick-7*bounce;
+          s[1]-=7*kick+3*bounce+1.5*gesture(1120,1320);
+          s[0]+=4*kick-2*bounce;
+        }else if(shape==='drop'){
+          const sway=gesture(340,990)-.56*gesture(990,1490)+.2*gesture(1490,1950);
+          s[2]+=6*sway;s[1]*=.74;
+          s[3]+=.063*gesture(20,360)-.052*gesture(650,1050)+.034*gesture(1050,1510);
+        }
+      }
       actor.draw(s,extra);
     }};
-    improved(t,motion,warp);
+    function outline(top,side,feet,tilt){
+      if(unique&&shape==='drop')tilt+=3.2*wave(470,1120)-1.8*wave(1120,1620)+.7*wave(1620,2080);
+      warp(top,side,feet,tilt);
+    }
+    improved(t,motion,outline,unique&&shape==='blob');
   }
-  return {svg,render};
+  return {svg,render,delay,rate};
 };
 
 // 눈은 [반쪽 간격, 세로 위치, 가로 반경, 세로 반경, 기울기]로 정한다.
@@ -128,7 +179,7 @@ function individualPortrait(id,key,svg,{eyeShape,mix}){
       const widen=1+eye*(shock?.19:key==='love'?.06:0);
       const h=ry*widen*(1+flare)*(1-eye*(key==='angry'?.46:key==='sad'?.24:0));
       let close=blink,bend=extra.bend??1.25;
-      if(id==='soot'&&joy)close=.12*blink;
+      if(id==='soot'&&joy)close=Math.max(.12*blink,extra.slowBlink||0);
       if(id==='pink'&&joy)bend=-1.55;
       if(id==='dew'&&joy)close=.06*blink;
       if(id==='mint'){

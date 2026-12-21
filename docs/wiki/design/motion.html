@@ -41,7 +41,7 @@
 <tr>
 <td><a href="#motion-bond">별 교감과 감정 모션</a></td>
 <td><a href="#bond-public38">2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)</a></td>
-<td><a href="#star-shapes">고유 얼굴 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
+<td><a href="#star-shapes">고유 얼굴과 모션 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
 </tr>
 <tr>
 <td><a href="#motion-press">누름과 카드 상태</a></td>
@@ -531,12 +531,73 @@
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
 <p><a id="star-shapes"></a></p>
-<h3 id="같은-감정-여섯-가지-별--고유-얼굴-비교-3-1단계">같은 감정, 여섯 가지 별 · 고유 얼굴 비교 3-1단계</h3>
+<h3 id="같은-감정-여섯-가지-별--고유-모션-비교-3-2단계">같은 감정, 여섯 가지 별 · 고유 모션 비교 3-2단계</h3>
+<p><strong>‘몸짓만 보기’를 켜고 ‘기쁨’을 0.5배속으로 재생해 보세요.</strong> 0.55초에서 멈추면 해왕성은 이미 공중에 있고, 솔라는 막 뛰기 시작하고, 움브라는 아직 준비 중입니다. ‘공통 모션’으로 바꾸면 같은 시점에 여섯 별이 함께 뛰는 모습을 볼 수 있습니다.</p>
+<p>감정 이름에 마우스를 올리거나 탭하면 기본 표정에서 시작합니다. 얼굴과 모션은 따로 바꿀 수 있고 재생 위치는 유지됩니다. 별 이름 아래 숫자는 반응 전 대기 시간과 주요 동작의 상대 속도입니다.</p>
+<star-shapes></star-shapes>
+
+<h4 id="고유-모션에서-기쁨을-표현하는-방법">고유 모션에서 기쁨을 표현하는 방법</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>별</th>
+<th>성격</th>
+<th style="text-align: right;">대기</th>
+<th style="text-align: right;">속도</th>
+<th>몸짓</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>솔라</td>
+<td>조용한 관찰자</td>
+<td style="text-align: right;">160ms</td>
+<td style="text-align: right;">0.9배</td>
+<td>잠깐 바라보고 폴짝 뛴 뒤 좌우로 번갈아 몸을 누른다.</td>
+</tr>
+<tr>
+<td>움브라</td>
+<td>느긋한 꿈꾸미</td>
+<td style="text-align: right;">280ms</td>
+<td style="text-align: right;">0.7배</td>
+<td>천천히 깜빡이고 제자리에서 한 번 깊게 몸을 눌렀다 편다.</td>
+</tr>
+<tr>
+<td>로제타</td>
+<td>수줍은 다정함</td>
+<td style="text-align: right;">215ms</td>
+<td style="text-align: right;">0.85배</td>
+<td>움찔하며 몸을 낮췄다가 옆으로 고개를 내민다.</td>
+</tr>
+<tr>
+<td>루나</td>
+<td>수줍은 다정함</td>
+<td style="text-align: right;">100ms</td>
+<td style="text-align: right;">1.15배</td>
+<td>한쪽 눈을 감고 옆으로 두 번 가볍게 뛴다.</td>
+</tr>
+<tr>
+<td>해왕성</td>
+<td>장난꾸러기</td>
+<td style="text-align: right;">80ms</td>
+<td style="text-align: right;">1.25배</td>
+<td>태연한 얼굴로 높이 튀었다가 두 번 작게 반동을 준다.</td>
+</tr>
+<tr>
+<td>셀레네</td>
+<td>느긋한 꿈꾸미</td>
+<td style="text-align: right;">190ms</td>
+<td style="text-align: right;">0.8배</td>
+<td>몸이 부풀었다 가라앉으면 물방울 끝이 뒤늦게 흔들린다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>다섯 감정에 같은 성격을 반영하되 슬플 때는 몸짓을 줄인다. 놀랄 때는 모두 80ms 뒤에 반응하고 첫 도약까지 최소 1배 속도로 움직인다. 이후 각자의 속도로 돌아온다. 마무리 호흡까지 포함한 비교 시간은 3초다. <a href="../sources.html#star-rhythm-source">요청과 구현 근거</a></p>
+<h4 id="고유-얼굴-비교-3-1단계">고유 얼굴 비교 3-1단계</h4>
+<p>아래 시간표는 ‘공통 모션’을 기준으로 한다.</p>
 <p><strong>‘얼굴만 보기’를 켜고 ‘기본 표정’에서 ‘기존 얼굴’과 ‘고유 얼굴’을 번갈아 보세요.</strong> 몸과 볼 장식이 사라지고 여섯 얼굴이 같은 배율로 보입니다. ‘기쁨’을 선택하고 0.55초에서 멈추면 움브라의 작은 미소와 루나의 윙크, 셀레네의 열린 웃음을 비교할 수 있습니다.</p>
 <p>‘기존 얼굴’은 3단계 위키 시안입니다. ‘고유 얼굴’은 눈 크기와 간격, 눈꺼풀과 입의 곡선을 별마다 조정한 새 시안입니다. 얼굴을 바꿔도 재생 위치와 몸짓은 유지됩니다. 몸체를 다시 표시하면 감정색도 켜고 끌 수 있습니다.</p>
 <p><a href="../../design-examples/solar/shapes.html">비교 화면만 열기</a> · <a href="art-icons.html#individual-faces">별마다 달라지는 표정</a> · <a href="../sources.html#individual-faces-source">제작과 검사 방법</a></p>
-<star-shapes></star-shapes>
-
 <h4 id="재생-막대에서-비교할-순간">재생 막대에서 비교할 순간</h4>
 <div class="table-wrap"><table>
 <thead>
@@ -574,7 +635,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>2026-12-21 위키 시안. 모두 Lv.5로 맞추고 <a href="#solar-five">솔라 개선안</a>의 3초 동작을 공유한다. 같은 감정이 외형에 따라 어떻게 보이는지 비교하는 범위다. 게임의 감정 발생 조건과 고유 교감 동작은 변경하지 않았다.</p>
+<p>2026-12-21 위키 시안. 모두 Lv.5로 맞췄다. 공통 모션은 <a href="#solar-five">솔라 개선안</a>의 3초 동작을 공유한다. 게임의 감정 발생 조건과 고유 교감 동작은 변경하지 않았다.</p>
 <p><a id="solar-sizes"></a></p>
 <h3 id="솔라의-화면별-표시-크기--가독성-비교-2단계">솔라의 화면별 표시 크기 · 가독성 비교 2단계</h3>
 <p><strong>390×844에서 Lv.1의 기쁨을 재생한 뒤 ‘대표 순간’을 누르세요.</strong> 같은 눈웃음이 교감 패널과 별 상세에서 얼마나 다르게 보이는지 비교할 수 있습니다. 화면 크기와 레벨을 바꿔도 재생 위치를 유지합니다. 비교할 때는 브라우저 배율을 100%로 맞춰 주세요.</p>

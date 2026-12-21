@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-rhythm-source"></a>
+
+## 2026-12-21 · 캐릭터별 모션 비교 3-2단계
+
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/rhythm-request.md) · [비교 화면](design/motion.md#star-shapes) · [별별 시간과 몸짓](../docs/design-examples/solar/shape-motion.js) · [재생과 비교](../docs/design-examples/solar/compare.js)
+
+게임의 `web/dust-character.mjs`와 `web/dust-life.mjs`에서 성격과 교감 동작을 참고했다. 대기 시간과 속도는 위키 비교용 제안이다. [3-1단계](#individual-faces-source)의 공통 모션을 유지했다.
+
 <a id="individual-faces-source"></a>
 
 ## 2026-12-21 · 캐릭터별 얼굴 비교 3-1단계
