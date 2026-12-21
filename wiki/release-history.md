@@ -6,6 +6,18 @@
 
 # 배포 이력
 
+<a id="public65"></a>
+
+## 2026-12-21 · 공개 65 · 루미 탭 키보드 전환 · 영어 완성 엽서 버튼
+
+프로젝트 담당자 승인. 테스트판 [57baeac](https://github.com/crazyjamy/dustgame/commit/57baeac)를 `cherry-pick -x`로 [e9ff320](https://github.com/crazyjamy/dustgame/commit/e9ff320)에 옮겼다. 루미의 탐험 수첩 탭이 방향키·Home·End 공통 처리를 따르고([QA-019](qa-2026-12.md#closed-qa-019-2026-12-21)), 영어 완성 엽서의 돌아가기 버튼이 ‘Back to starlit window’로 나온다([QA-020](qa-2026-12.md#closed-qa-020-2026-12-21)). 빌드 값은 [9767719](https://github.com/crazyjamy/dustgame/commit/9767719)에서 갱신했다.
+
+- 빌드: 1.13.81-e9ff320e-public.65 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50762460106)
+- 공개판 `npm test`: 1103/1103 · 디자인 브라우저 검사 10/10
+- 실서버 게임 파일 `game-597d5b584f91ec58.mjs`가 로컬 빌드와 바이트 단위로 같다.
+- 실서버 확인: 루미 탭은 PC 1280·1920 × 한영 × 움직임 줄이기 켬·끔 8개 환경에서 End·Home·←·→ 전환과 포커스가 맞았다. 첫 환경은 처음 로딩이 늦어 문 버튼 대기 시간을 넘겼고, 6초 대기로 다시 실행해 통과했다. [한국어 1920 End](../raw/2026-12-21-public65/qa019-ko-1920-end.png) · 완성 엽서는 390×844 영어 [‘Back to starlit window’](../raw/2026-12-21-public65/qa020-en-390.png), 한국어 ‘별빛 창가로’, 페이지 오류 0건.
+- 테스트판 병합: [f0318ba](https://github.com/crazyjamy/dustgame/commit/f0318ba). 트리는 병합 전 테스트판과 같다.
+
 <a id="public64"></a>
 
 ## 2026-12-21 · 공개 64 · 성장 이야기 분노 연출

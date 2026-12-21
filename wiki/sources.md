@@ -35,7 +35,7 @@
 | --- | ---: | --- | --- |
 | [설치물 강화·장식·선물·공방 (4·8·10)](../raw/2026-12-21-qa002/g1-README.md) | 1,241건 통과 | [1 부족 강화](../raw/2026-12-21-qa002/upgrade-short-ko.png), 장식 제작, 공방 구매 | 정상 |
 | [조합 재료·나리 보상·반짝이 경로 (5·9·2)](../raw/2026-12-21-qa002/g2-README.md) | 716/717 | [일괄 구매](../raw/2026-12-21-qa002/bundle-ko-quote.png), [부탁 수령](../raw/2026-12-21-qa002/nari-wish-ko-after.png) | 코드 정상, 실패 1건은 문서 수치 [QA-021](qa-2026-12.md#closed-qa-021-2026-12-21) |
-| [탐험·별자리·골드 실서버 (6·7·1)](../raw/2026-12-21-qa002/g3-README.md) | 192건 통과 | 골드 저장 8개 수령 10회, [모아 25%](../raw/2026-12-21-qa002/gold-8h-moa-ko-after.png), [완성 엽서](../raw/2026-12-21-qa002/final-ko-step4.png) | 경제 정상, 영어 버튼 [QA-020](qa.md#issues) |
+| [탐험·별자리·골드 실서버 (6·7·1)](../raw/2026-12-21-qa002/g3-README.md) | 192건 통과 | 골드 저장 8개 수령 10회, [모아 25%](../raw/2026-12-21-qa002/gold-8h-moa-ko-after.png), [완성 엽서](../raw/2026-12-21-qa002/final-ko-step4.png) | 경제 정상, 영어 버튼 [QA-020](qa-2026-12.md#closed-qa-020-2026-12-21) |
 
 - 강화비 100~16,000골드와 필요 은하계 Lv.3~80, 일반 총액 39,350·제작 900, 공방 11종 221,000골드, 장식 120·240골드, 상점 단가와 실험실 2% 할인, 모아 할인 20(한국 0시 초기화), 지정 탐험 20·45·90초와 5·8·10골드, 먼 하늘 1.5배·최소 90초, 귀환 시각부터 생산 재개가 위키와 같았다.
 - 미검사: 선물 확정·도안 제작·지정·서울 귀환·합치기 결과의 실서버 화면, 320 폭·PC·실기기, 저장 실패 시 되돌림, 과거 저장의 직접 탐사 반짝이 실행. 테스트판은 대조하지 않았다.
@@ -97,7 +97,7 @@
 
 [공개 63](https://github.com/crazyjamy/dustgame/commit/6630268) 번들 43cc8980a34cd620과 [테스트판](https://github.com/crazyjamy/dustgame/commit/30f56bd) 번들 1afa0d457fdbd941의 SHA-256이 각 브랜치 빌드와 일치했다. Chrome 격리 프로필에서 한영 모바일 터치 320×568·375×667·390×844·430×932와 PC 1280×800·1920×1080을 에뮬레이션했다.
 
-- [QA-019](qa.md#issues) · 새 기록으로 진입해 루미의 탐험 수첩 → 별자리를 선택하고 포커스를 맞춘 뒤 End, Home, ←, → 순서로 눌렀다. PC 8개 조합 모두 별자리에 머물렀다. Tab과 Enter로 기록 탭을 열 수 있다. [공통 처리](https://github.com/crazyjamy/dustgame/blob/6630268/web/dust.mjs#L343-L351)는 role=tab을 찾지만 [루미 버튼](https://github.com/crazyjamy/dustgame/blob/6630268/web/dust.mjs#L4752)은 aria-pressed를 쓴다. [공개 End 직후](../raw/2026-12-21-qa/pub-ko-1280-fresh-end.png) · [테스트 End 직후](../raw/2026-12-21-qa/pre-en-1280-fresh-end.png) · [키별 포커스와 선택값](../raw/2026-12-21-qa/keys.json)
+- [QA-019](qa-2026-12.md#closed-qa-019-2026-12-21) · 새 기록으로 진입해 루미의 탐험 수첩 → 별자리를 선택하고 포커스를 맞춘 뒤 End, Home, ←, → 순서로 눌렀다. PC 8개 조합 모두 별자리에 머물렀다. Tab과 Enter로 기록 탭을 열 수 있다. [공통 처리](https://github.com/crazyjamy/dustgame/blob/6630268/web/dust.mjs#L343-L351)는 role=tab을 찾지만 [루미 버튼](https://github.com/crazyjamy/dustgame/blob/6630268/web/dust.mjs#L4752)은 aria-pressed를 쓴다. [공개 End 직후](../raw/2026-12-21-qa/pub-ko-1280-fresh-end.png) · [테스트 End 직후](../raw/2026-12-21-qa/pre-en-1280-fresh-end.png) · [키별 포커스와 선택값](../raw/2026-12-21-qa/keys.json)
 - [QA-002](qa.md#qa002) · 일반 진입 24개 조합에서 솔라 교감으로 반짝이 6 → 7, 무료 관측 후 첫 랜덤 탐험 귀환으로 골드 60 → 65를 확인했다. 새로고침 뒤 별 2마리와 잔액이 유지되고 수령 버튼이 사라졌다.
 - 390×844 한영 양쪽 배포판에서 전날 생성한 상태를 모의했다. [생활 수첩](../raw/2026-12-21-qa/pub-ko-390-dropBook-book.png)과 바닥 중 어느 쪽에서 먼저 받아도 1개만 늘고 [재접속](../raw/2026-12-21-qa/pub-ko-390-dropBook-restored.png) 후 양쪽에서 다시 받을 수 없었다. 상점·성장 지도 Lv.4 → 5는 [각각 1 부족](../raw/2026-12-21-qa/pre-en-390-map-low-cost.png)하면 비활성화됐다. 두 잔액을 3,600골드와 반짝이 900개로 맞춘 뒤 선택한 재화만 전액 차감되고 [새로고침](../raw/2026-12-21-qa/pub-ko-390-shop-gold-restored.png) 뒤 Lv.5와 잔액이 유지됐다.
 
