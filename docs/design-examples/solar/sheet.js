@@ -143,7 +143,7 @@
     const surface=one('path[fill="url(#'+uid+'-glow-1)"]');
     const tint=surface.cloneNode(false),face=one('.face');
     tint.setAttribute('class','tint');
-    tint.setAttribute('fill','url(#light-'+id+')');
+    tint.setAttribute('fill','url(#light-'+uid+')');
     surface.after(tint);
     const mouth=one('.mouth'),tongue=one('.tongue'),tear=one('.tear'),cheeks=one('.cheeks');
     const attr=(node,attrs)=>{for(const [key,v] of Object.entries(attrs))node.setAttribute(key,v)};
@@ -263,7 +263,7 @@
     return btn;
   }
   function refresh(force=false){cards.forEach(update=>update(force))}
-  for(const compare of document.querySelectorAll('solar-compare,solar-growth')){
+  for(const compare of document.querySelectorAll('solar-compare,solar-growth,solar-sizes')){
     const faces=groups.flatMap(([,items])=>items);
     window.mountSolarComparison(compare,(id,prefix,proportions)=>{
       const [,label,data]=faces.find(([key])=>key===id);

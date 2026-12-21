@@ -188,6 +188,24 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     actor.draw([x,y,r,sy,eye,lip,accent,gaze*.7,turn,light,beat],extra);
     outline(top,side,feet,tilt);
   }
+  if(host.localName==='solar-sizes'){
+    window.mountSolarSizes(root,scenes,reduced,(level,key,prefix)=>{
+      id=key;
+      if(level<=4){
+        const child=window.makeYoungSolar(level,{smooth,eyeShape},prefix);
+        return {svg:child.svg,draw:t=>child.draw(key,t,false,reduced.matches)};
+      }
+      const actor=make(key,prefix,proportions[key]),outline=deform(actor.svg);
+      actor.svg.classList.add('plain-eyes');
+      return {svg:actor.svg,draw(t){
+        if(reduced.matches){
+          if(t)actor.still();else actor.draw(actor.idle);
+          outline(0,0,0,0);
+        }else improved(level===6?t/matureRate:t,actor,outline,level===6);
+      }};
+    });
+    return;
+  }
   function render(t){
     time=Math.min(t,duration);
     const [, ,cuts,labels]=scenes[id];

@@ -1,10 +1,10 @@
 // 한 시계로 같은 감정을 그리되 어린 솔라는 점눈, 자세, 작은 입만 사용한다.
-window.makeYoungSolar=(level,{smooth,eyeShape})=>{
+window.makeYoungSolar=(level,{smooth,eyeShape},prefix='')=>{
   const second=level>=2,mid=level>=3,advanced=level===4;
   const host=document.createElement('div');
   host.innerHTML=`<svg aria-hidden="true">
     <ellipse cx="50" cy="92" rx="18" ry="2.6" fill="#090d16" opacity=".46"/>
-    <g class="pose">${window.solarYoung[level-1]}</g></svg>`;
+    <g class="pose">${window.solarYoung[level-1].replaceAll('junior',prefix+'junior')}</g></svg>`;
   const svg=host.firstElementChild,pose=svg.querySelector('.pose');
   const face=svg.querySelector('.pet-gaze'),mouth=svg.querySelector('.dust-mouth');
   const ns=svg.namespaceURI;

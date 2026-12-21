@@ -41,7 +41,7 @@
 <tr>
 <td><a href="#motion-bond">별 교감과 감정 모션</a></td>
 <td><a href="#bond-public38">2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)</a></td>
-<td><a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
+<td><a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
 </tr>
 <tr>
 <td><a href="#motion-press">누름과 카드 상태</a></td>
@@ -530,6 +530,73 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="solar-sizes"></a></p>
+<h3 id="솔라의-화면별-표시-크기--가독성-비교-2단계">솔라의 화면별 표시 크기 · 가독성 비교 2단계</h3>
+<p><strong>390×844에서 Lv.1의 기쁨을 재생한 뒤 ‘대표 순간’을 누르세요.</strong> 같은 눈웃음이 교감 패널과 별 상세에서 얼마나 다르게 보이는지 비교할 수 있습니다. 화면 크기와 레벨을 바꿔도 재생 위치를 유지합니다. 비교할 때는 브라우저 배율을 100%로 맞춰 주세요.</p>
+<p><a href="../../design-examples/solar/size.html">비교 화면만 열기</a> · <a href="#solar-growth">성장 단계별 모션</a> · <a href="../sources.html#solar-sizes-source">측정 조건과 원본 수치</a></p>
+<solar-sizes></solar-sizes>
+
+<h4 id="390844에서-실제로-보이는-솔라의-폭">390×844에서 실제로 보이는 솔라의 폭</h4>
+<p>기본 자세에서 몸통 윤곽이 차지하는 가로 폭을 CSS px로 표시했다. SVG에는 몸통 바깥의 여백도 포함된다. 예를 들어 교감 패널의 SVG는 34px지만 Lv.1의 몸통은 약 11px다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>화면</th>
+<th style="text-align: right;">Lv.1</th>
+<th style="text-align: right;">Lv.2</th>
+<th style="text-align: right;">Lv.3</th>
+<th style="text-align: right;">Lv.4</th>
+<th style="text-align: right;">Lv.5</th>
+<th style="text-align: right;">Lv.6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>교감 패널</td>
+<td style="text-align: right;">11.1</td>
+<td style="text-align: right;">13.9</td>
+<td style="text-align: right;">17.0</td>
+<td style="text-align: right;">21.5</td>
+<td style="text-align: right;">26.6</td>
+<td style="text-align: right;">26.6</td>
+</tr>
+<tr>
+<td>은하계</td>
+<td style="text-align: right;">21.4</td>
+<td style="text-align: right;">26.8</td>
+<td style="text-align: right;">32.8</td>
+<td style="text-align: right;">41.4</td>
+<td style="text-align: right;">51.2</td>
+<td style="text-align: right;">38.4</td>
+</tr>
+<tr>
+<td>별 도감</td>
+<td style="text-align: right;">28.0</td>
+<td style="text-align: right;">35.1</td>
+<td style="text-align: right;">42.9</td>
+<td style="text-align: right;">54.3</td>
+<td style="text-align: right;">67.0</td>
+<td style="text-align: right;">67.0</td>
+</tr>
+<tr>
+<td>별 상세</td>
+<td style="text-align: right;">38.4</td>
+<td style="text-align: right;">48.1</td>
+<td style="text-align: right;">58.8</td>
+<td style="text-align: right;">74.4</td>
+<td style="text-align: right;">91.9</td>
+<td style="text-align: right;">91.9</td>
+</tr>
+</tbody>
+</table></div>
+<p>은하계에서는 Lv.6의 원화를 75%로 줄여 그린다. Lv.5와 같은 실루엣이라도 Lv.6이 더 작게 보인다. ‘애정’에서 Lv.5와 Lv.6을 바꿔 가며 눈웃음과 박동이 읽히는지 확인한다.</p>
+<h4 id="화면별-검토-의견">화면별 검토 의견</h4>
+<ul>
+<li><strong>교감 패널</strong>에서 어린 별의 눈웃음과 입꼬리를 구별하기 어렵다. 점눈과 한 번의 들썩임을 우선하고, 중요한 반응은 주변 문구로도 알린다.</li>
+<li><strong>은하계</strong>에서는 기쁨의 도약과 화남의 눌림이 먼저 읽힌다. 작은 별은 고개 방향과 높낮이 차이를 살리고, 눈썹이나 입술 떨림에만 의미를 맡기지 않는다.</li>
+<li><strong>별 도감</strong>은 정지 표정만으로도 구분되는지 살펴본다. <strong>별 상세</strong>는 시선의 이동과 입술 떨림, 두 번째 박동까지 확인하기 좋다.</li>
+</ul>
+<p>2026-12-21 위키 검토안. 네 칸 모두 같은 모션을 그려 크기의 영향만 비교한다. 게임의 실제 배경, 주변 별과의 겹침, 화면별 감정 재생 정책은 재현하지 않았다. 화면별 표현을 줄이는 방안은 제안 단계다.</p>
 <p><a id="solar-growth"></a></p>
 <h3 id="솔라가-자라면-표정도-달라져요--lv16">솔라가 자라면 표정도 달라져요 · Lv.1~6</h3>
 <p><strong>기쁨에 마우스를 올리거나 탭해 보세요.</strong> Lv.1의 작은 눈웃음이 Lv.3의 첫 점프, Lv.4의 착지 반동, Lv.5의 큰 도약으로 이어집니다. Lv.6은 낮게 뛰고, 자리를 잡은 뒤 좌우로 천천히 몸을 눌러요.</p>
@@ -632,7 +699,7 @@
 <p><strong>솔라에게 마우스를 올려 보세요.</strong> 눈과 입이 바뀌고 몸짓이 이어집니다. 마우스를 떼면 기본 얼굴로 돌아옵니다. 터치 화면에서는 한 번 더 누르고, 키보드에서는 Tab으로 이동하세요. ‘모든 표정 보기’를 누르면 같은 크기로 비교할 수 있습니다.</p>
 <p><a href="../../design-examples/solar/index.html">예시만 크게 열기</a> · <a href="art-icons.html#face-variants-21">표정 6쌍 비교 기준</a> · <a href="#star-timing-21">반응 시간표</a></p>
 <p><strong>시선과 별빛 비교</strong> · 호기심에서는 눈을 따라 얼굴이 돌아가고, 화남에서는 눈썹이 움직인 뒤에 별빛이 붉어진다. ‘모든 표정 보기’를 누르고 ‘감정색 표시’를 껐다 켜면 자세를 유지한 채 <a href="art-icons.html#solar-light">솔라의 원래 색과 감정색</a>을 비교할 수 있다.</p>
-<solar-sheet></solar-sheet><script src="../../design-examples/solar/data.js"></script><script src="../../design-examples/solar/young.js"></script><script src="../../design-examples/solar/growth.js"></script><script src="../../design-examples/solar/compare.js"></script><script src="../../design-examples/solar/sheet.js"></script>
+<solar-sheet></solar-sheet><script src="../../design-examples/solar/data.js"></script><script src="../../design-examples/solar/young.js"></script><script src="../../design-examples/solar/growth.js"></script><script src="../../design-examples/solar/sizes.js"></script><script src="../../design-examples/solar/size-preview.js"></script><script src="../../design-examples/solar/compare.js"></script><script src="../../design-examples/solar/sheet.js"></script>
 
 <h4 id="2026-12-21--시선과-빛의-순서-위키-예시">2026-12-21 · 시선과 빛의 순서 (위키 예시)</h4>
 <p>점눈이 먼저 움직이고 얼굴 전체가 뒤따른다. 고개가 돌아가는 쪽의 눈은 폭을 조금 줄인다. 눈과 입, 별빛이 한꺼번에 바뀌지 않도록 감정별로 순서를 다르게 잡았다.</p>

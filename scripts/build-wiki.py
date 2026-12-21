@@ -306,11 +306,13 @@ def render(source):
     )
     if source == Path('wiki/design/motion.md'):
         demo = relative_url(destination, OUTPUT / 'design-examples/solar')
+        content = content.replace('<!-- solar-sizes -->', '<solar-sizes></solar-sizes>')
         content = content.replace('<!-- solar-growth -->', '<solar-growth></solar-growth>')
         content = content.replace('<!-- solar-five -->', '<solar-compare></solar-compare>')
         content = content.replace('<!-- solar-sheet -->',
             f'<solar-sheet></solar-sheet><script src="{demo}/data.js"></script>'
             f'<script src="{demo}/young.js"></script><script src="{demo}/growth.js"></script>'
+            f'<script src="{demo}/sizes.js"></script><script src="{demo}/size-preview.js"></script>'
             f'<script src="{demo}/compare.js"></script><script src="{demo}/sheet.js"></script>')
     if source == Path('wiki/monthly-constellations.md'):
         intro, *entries = re.split(r'<p><a id="(sky-[a-z]{3})"></a></p>\n', content)

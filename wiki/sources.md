@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="solar-sizes-source"></a>
+
+## 2026-12-21 · 솔라 실제 표시 크기 비교
+
+[2단계 요청](../raw/2026-12-21-star-expression/size-request.md) · [위키 비교](design/motion.md#solar-sizes) · [독립 화면](../docs/design-examples/solar/size.html) · [측정 코드](../scripts/solar-sizes.mjs) · [96개 조건의 측정값](../docs/design-examples/solar/sizes.js)
+
+- [공개 64 웹 원본](https://github.com/crazyjamy/dustgame/tree/52bd0bb5716efac051ffbdebf10d977d696ddfa3/web)을 로컬 Chrome에서 실행했다. 한국어, 기본 설정, 동작 줄이기, 은하계 Lv.30, 솔라 한 마리의 격리된 테스트 기록을 사용했다. 측정 화면은 320×568, 390×844, 430×932, 1280×800이다.
+- 각 Lv.1~6 기록으로 ‘은하계로 가기’ → 솔라 선택 → 교감 패널 → 별 상세 → 닫기 → 모은 기록 → 별 도감 순서로 이동했다. SVG와 몸통 첫 경로의 표시 폭과 높이를 CSS px로 측정했다. 위키 루트에서 옆 폴더에 같은 게임 버전을 두고 `node scripts/solar-sizes.mjs`로 다시 측정할 수 있다.
+- [비교 코드](../docs/design-examples/solar/size-preview.js)는 [1단계 모션](#solar-growth-source)에 측정 크기를 적용한다. 로컬 Chrome에서 위키 기본 자세와 측정값 차이는 최대 0.015 CSS px였다. 모바일은 화면 크기와 터치를 에뮬레이션했다. 실제 기기 및 사용자 대상 감정 식별 검사는 미실시다.
+
 <a id="qa002-1221"></a>
 
 ## 2026-12-21 · QA-002 재화와 보상 10개 항목 점검
