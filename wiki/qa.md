@@ -28,8 +28,8 @@
 
 | 번호 | 우선순위 · 분류 | 상태 | 확인 내용과 다음 조치 |
 | --- | --- | --- | --- |
-| QA-019 | P2 · UI | 신규 발견 | 2026-12-21 최초 관측·최근 확인. 공개 63·테스트 30f56bd, PC 1280×800·1920×1080 한영. 루미 → 별자리 탭에 포커스를 두면 [방향키와 Home·End](design/screens.md#nari-lumi-tabs)로 인접·첫·끝 탭으로 이동해야 하나 선택과 포커스가 그대로다. Tab 후 Enter로 전환 가능. 공통 키보드 처리에 연결하고 8개 환경에서 재검증한다. [재현과 화면](sources.md#play1221) |
-| QA-020 | P2 · I18N | 신규 발견 | 2026-12-21 최초 관측. 공개 64, 390×844 영어. 먼 하늘 원정 귀환 → 별자리 이야기 → 완성 엽서를 열면 돌아가기 버튼이 ‘Starlit window 로’로 나온다. ‘별빛 창가로’([dust.mjs:4272](https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/dust.mjs#L4272))에 맞는 영어 문구가 없어 ‘별빛 창가’만 번역된다. 영어 문구를 추가하고 같은 경로로 재검증한다. [화면](../raw/2026-12-21-qa002/final-en-step4.png) · [점검 근거](sources.md#qa002-1221) |
+| QA-019 | P2 · UI | 공개 대기 | 2026-12-21 최초 관측. 공개 63·64, PC 한영. 루미 → 별자리 탭에서 방향키·Home·End로 탭이 바뀌지 않았다. 원인: 공통 키 처리가 `role="tab"`만 찾는데 루미 탭은 `.trip-tab`·`aria-pressed` 버튼이다. 테스트판 [57baeac](https://github.com/crazyjamy/dustgame/commit/57baeac)에서 공통 처리에 `.trip-tab`을 넣었다. 테스트판 1280×800·1920×1080 × 한영 × 움직임 줄이기 켬·끔 8개 환경에서 End→기록, Home→탐험, ←→ 순환과 포커스·본문 전환을 확인했다([화면](../raw/2026-12-21-qa019-020/qa019-pre-en-1280-end.png) · [결과](../raw/2026-12-21-qa019-020/qa019-results.json)). 공개 승인 대기. [재현과 화면](sources.md#play1221) |
+| QA-020 | P2 · I18N | 공개 대기 | 2026-12-21 최초 관측. 공개 64, 390×844 영어. 먼 하늘 원정 귀환 → 별자리 이야기 → 완성 엽서의 돌아가기 버튼이 [‘Starlit window 로’](../raw/2026-12-21-qa002/final-en-step4.png)로 나왔다. ‘별빛 창가로’([dust.mjs:4272](https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/dust.mjs#L4272))의 영어 문구가 없었다. 테스트판 [57baeac](https://github.com/crazyjamy/dustgame/commit/57baeac)에 ‘Back to starlit window’를 추가했다. 같은 경로에서 영어는 [‘Back to starlit window’](../raw/2026-12-21-qa019-020/qa020-pre-en-after.png), 한국어는 ‘별빛 창가로’ 그대로이고 페이지 오류 0건이다. 공개 승인 대기. [점검 근거](sources.md#qa002-1221) |
 
 <a id="plans"></a>
 

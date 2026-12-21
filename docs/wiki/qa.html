@@ -41,14 +41,14 @@
 <tr>
 <td>QA-019</td>
 <td>P2 · UI</td>
-<td>신규 발견</td>
-<td>2026-12-21 최초 관측·최근 확인. 공개 63·테스트 30f56bd, PC 1280×800·1920×1080 한영. 루미 → 별자리 탭에 포커스를 두면 <a href="design/screens.html#nari-lumi-tabs">방향키와 Home·End</a>로 인접·첫·끝 탭으로 이동해야 하나 선택과 포커스가 그대로다. Tab 후 Enter로 전환 가능. 공통 키보드 처리에 연결하고 8개 환경에서 재검증한다. <a href="sources.html#play1221">재현과 화면</a></td>
+<td>공개 대기</td>
+<td>2026-12-21 최초 관측. 공개 63·64, PC 한영. 루미 → 별자리 탭에서 방향키·Home·End로 탭이 바뀌지 않았다. 원인: 공통 키 처리가 <code>role="tab"</code>만 찾는데 루미 탭은 <code>.trip-tab</code>·<code>aria-pressed</code> 버튼이다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/57baeac">57baeac</a>에서 공통 처리에 <code>.trip-tab</code>을 넣었다. 테스트판 1280×800·1920×1080 × 한영 × 움직임 줄이기 켬·끔 8개 환경에서 End→기록, Home→탐험, ←→ 순환과 포커스·본문 전환을 확인했다(<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-qa019-020/qa019-pre-en-1280-end.png">화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-qa019-020/qa019-results.json">결과</a>). 공개 승인 대기. <a href="sources.html#play1221">재현과 화면</a></td>
 </tr>
 <tr>
 <td>QA-020</td>
 <td>P2 · I18N</td>
-<td>신규 발견</td>
-<td>2026-12-21 최초 관측. 공개 64, 390×844 영어. 먼 하늘 원정 귀환 → 별자리 이야기 → 완성 엽서를 열면 돌아가기 버튼이 ‘Starlit window 로’로 나온다. ‘별빛 창가로’(<a href="https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/dust.mjs#L4272">dust.mjs:4272</a>)에 맞는 영어 문구가 없어 ‘별빛 창가’만 번역된다. 영어 문구를 추가하고 같은 경로로 재검증한다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-qa002/final-en-step4.png">화면</a> · <a href="sources.html#qa002-1221">점검 근거</a></td>
+<td>공개 대기</td>
+<td>2026-12-21 최초 관측. 공개 64, 390×844 영어. 먼 하늘 원정 귀환 → 별자리 이야기 → 완성 엽서의 돌아가기 버튼이 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-qa002/final-en-step4.png">‘Starlit window 로’</a>로 나왔다. ‘별빛 창가로’(<a href="https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/dust.mjs#L4272">dust.mjs:4272</a>)의 영어 문구가 없었다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/57baeac">57baeac</a>에 ‘Back to starlit window’를 추가했다. 같은 경로에서 영어는 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-qa019-020/qa020-pre-en-after.png">‘Back to starlit window’</a>, 한국어는 ‘별빛 창가로’ 그대로이고 페이지 오류 0건이다. 공개 승인 대기. <a href="sources.html#qa002-1221">점검 근거</a></td>
 </tr>
 </tbody>
 </table></div>

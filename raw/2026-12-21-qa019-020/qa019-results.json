@@ -1,0 +1,242 @@
+[
+ {
+  "k": "ko-1280-reduce",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ },
+ {
+  "k": "ko-1280-motion",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ },
+ {
+  "k": "en-1280-reduce",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ },
+ {
+  "k": "en-1280-motion",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ },
+ {
+  "k": "ko-1920-reduce",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ },
+ {
+  "k": "ko-1920-motion",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ },
+ {
+  "k": "en-1920-reduce",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ },
+ {
+  "k": "en-1920-motion",
+  "start": [
+   "sky",
+   "sky",
+   "sky"
+  ],
+  "ok": true,
+  "End": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "Home": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "ArrowLeft": [
+   "discover",
+   "discover",
+   "discover"
+  ],
+  "ArrowRight": [
+   "trip",
+   "trip",
+   "trip"
+  ],
+  "errors": []
+ }
+]
