@@ -1,6 +1,6 @@
 // 한 시계로 같은 감정을 그리되 어린 솔라는 점눈, 자세, 작은 입만 사용한다.
 window.makeYoungSolar=(level,{smooth,eyeShape})=>{
-  const second=level===2;
+  const second=level>=2,mid=level>=3,advanced=level===4;
   const host=document.createElement('div');
   host.innerHTML=`<svg aria-hidden="true">
     <ellipse cx="50" cy="92" rx="18" ry="2.6" fill="#090d16" opacity=".46"/>
@@ -16,16 +16,25 @@ window.makeYoungSolar=(level,{smooth,eyeShape})=>{
     group.replaceChildren(path);
     return path;
   });
+  // Lv.4부터 화남과 슬픔을 짧은 눈썹으로 구분한다.
+  const brows=advanced?eyes.map(()=>{
+    const path=document.createElementNS(ns,'path');
+    path.setAttribute('stroke','#352743');
+    path.setAttribute('stroke-width','1.35');
+    path.setAttribute('stroke-linecap','round');
+    face.append(path);
+    return path;
+  }):[];
   const shadow=svg.querySelector('ellipse');
   const surface=svg.querySelector('.dust-body > path');
   const light=surface.cloneNode(false);
   if(second)surface.after(light);
   const hues={happy:'#fff5aa',angry:'#ff6e48',sad:'#87bcea',surprise:'#fffdfa',love:'#ff8fa7'};
   // 원화 내부에 이미 적용된 레벨별 크기를 유지한 상태에서 바닥을 맞춘다.
-  const floor=second?70.75:69.76;
+  const floor=[0,69.76,70.75,75.72,82.87][level];
   const set=(el,attrs)=>{for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v)};
   function draw(id,time,large,still){
-    const zoom=large?(second?1.53:1.6):1;
+    const zoom=large&&!mid?(second?1.53:1.6):1;
     const t=time;
     const rise=(a,b)=>smooth((t-a)/(b-a));
     const pulse=(a,b,c,d)=>rise(a,b)-rise(c,d);
@@ -69,11 +78,52 @@ window.makeYoungSolar=(level,{smooth,eyeShape})=>{
       squish=-.032*arc(415,891)-(second?.021*arc(881,1220):0);
       tint=.125*pulse(296,688,1070,1760);
     }
+    let brow=0,open=0;
+    if(mid){
+      const fade=rise(180,530);
+      const weight=advanced?1:.65;
+      tint*=advanced?1.95:1.4;
+      if(id==='happy'){
+        const hop=arc(305,771);
+        y=-(advanced?10.5:6)*hop-(advanced?2.4*arc(855,1070):0);
+        angle=(advanced?5:3)*hop;
+        squish+=weight*(.074*arc(161,342)-.04*hop+.062*arc(700,906));
+        open=weight*pulse(315,492,825,1120);
+      }else if(id==='angry'){
+        brow=.85*fade;
+        const recoil=arc(394,673);
+        high+=.12*recoil;
+        x=weight*2.5*Math.sin((t-482)/35)*arc(474,992);
+        y=-4*weight*recoil;
+        angle=-weight*4*arc(215,457);
+        squish-=.16*weight*recoil;
+        open=advanced?.71*pulse(344,517,823,1220):0;
+      }else if(id==='sad'){
+        brow=-.62*fade;
+        close=pulse(270,516,advanced?610:852,advanced?856:1130);
+        high=1-.36*rise(560,1070);
+        angle=-6*weight*rise(290,922);
+        gy+=weight*arc(1010,1440);
+      }else if(id==='surprise'){
+        const lift=arc(287,719);
+        y=-weight*9*lift;
+        angle=-6*weight*lift;
+        open=weight*rise(290,461);
+        if(advanced)gx-=1.2*arc(1050,1500);
+      }else{
+        const beat=arc(445,818)+(advanced?.62*arc(820,1150):0);
+        close=pulse(360,610,advanced?821:1040,1260);
+        y=-2*weight*beat;
+        squish=-.055*weight*beat;
+        angle=weight*(7*rise(96,615)-3*rise(850,1370));
+        tint+=.04*beat;
+      }
+    }
     if(still&&time){
       close={happy:1,angry:0,sad:1,surprise:0,love:1}[id];
       x=y=angle=squish=0;
       if(id==='love')gx=1.4;
-      tint=.1;
+      tint=mid?.16:.1;
     }
     const sy=1-strength*squish+.008*strength*breath;
     const sx=1+(1-sy)*.72;
@@ -85,7 +135,21 @@ window.makeYoungSolar=(level,{smooth,eyeShape})=>{
       const w=(1-close)*2.5*size+close*3.65;
       set(path,eyeShape([i?59:41,48,w,3.6*size*high,0],bend,close));
     });
-    if(mouth){
+    brows.forEach((path,i)=>{
+      const delta=(i?-1:1)*brow*1.65;
+      set(path,{d:`M${i?56:38} ${42.25-delta}l6 ${2*delta}`,opacity:Math.abs(brow)});
+    });
+    if(mouth&&mid){
+      const change=rise(212,569);
+      const from=advanced?57:58;
+      const bend=advanced?6:3;
+      const aim={happy:6.5,angry:-2.4,sad:-4.2,surprise:0,love:6.4}[id];
+      const cy=from+(bend+(aim-bend)*change)/2;
+      const width=(advanced?5:3)+(id==='surprise'?(advanced?-2.5:-1.2):0)*change;
+      const depth=open*(id==='surprise'?5.3:advanced?3.3:2.5);
+      set(mouth,{d:`M${50-width} ${from}Q50 ${2*cy-from-depth} ${50+width} ${from}Q50 ${2*cy-from+depth} ${50-width} ${from}Z`,
+        fill:'#352743','stroke-width':2.6-open,'stroke-linejoin':'round'});
+    }else if(mouth){
       const curve={happy:1.4,angry:-3,sad:-5,surprise:-3,love:.8}[id];
       const amount=rise(241,615);
       set(mouth,{d:`M47 58Q50 ${61+curve*amount} 53 58`});

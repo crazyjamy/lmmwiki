@@ -12,7 +12,9 @@
 
 [프로젝트 담당자 요청](../raw/2026-12-21-star-expression/growth-request.md) · [위키 시안](design/motion.md#solar-growth) · [독립 화면](../docs/design-examples/solar/growth.html)
 
-대화의 참고 그림은 점눈과 몸짓을 검토하는 데 사용했다. 제작자와 배포 조건은 미확인으로 원본은 로컬에만 보관한다. [원화 렌더러](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion-art.mjs)에서 [Lv.1·2 원화 추출](../scripts/solar-data.mjs) 후 [어린 별의 동작](../docs/design-examples/solar/growth.js)을 별도로 설계했다. Lv.5는 [기존 개선안](#solar-five-source)을 함께 쓴다.
+[성장 비교 확장 요청](../raw/2026-12-21-star-expression/all-levels-request.md)의 1단계는 Lv.3·4·6 추가다. [원화별 크기](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/star-art.mjs)와 [솔라의 고유 몸짓](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/dust-character.mjs)을 참고했다. [시안 재생 코드](../docs/design-examples/solar/compare.js)의 3.75초 및 감정별 강도는 검토용이다.
+
+대화의 참고 그림은 점눈과 몸짓을 검토하는 데 사용했다. 제작자와 배포 조건은 미확인으로 원본은 로컬에만 보관한다. [원화 렌더러](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion-art.mjs)에서 [Lv.1~4 원화 추출](../scripts/solar-data.mjs) 후 [어린 별의 동작](../docs/design-examples/solar/growth.js)을 별도로 설계했다. Lv.5는 [기존 개선안](#solar-five-source)을 함께 쓴다.
 
 <a id="solar-five-source"></a>
 
