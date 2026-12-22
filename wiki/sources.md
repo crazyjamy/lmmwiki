@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-profiles-source"></a>
+
+## 2026-12-22 · 별 50종의 색과 표정 3-12단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/profiles-request.md) · [위키 비교](design/motion.md#star-profiles) · [게임 정보 추출](../scripts/star-profiles.mjs) · [50종 제안](../docs/design-examples/solar/profiles.js)
+
+고양이 개발자 제니가 [게임 원본 86e5909](https://github.com/crazyjamy/dustgame/tree/86e5909/web)의 dust-data, dust-character, dust-life, gift-motion-art에서 이름·색·고유 행동·표정·성격·Lv.5 원화를 추출했다. [어린 별](#star-density-source)의 눈과 몸, [색상 통합안](#star-palette-source), [성장 비교](#star-continuity-source)를 재사용했다. Chrome 320px 터치 에뮬레이션과 1280px 화면에서 50종을 차례로 선택하고 원본 정보 표시, SVG 색 참조, 필터별 개수, 색 검색과 빈 결과 복귀, 기쁨 재생, 동작 줄이기를 확인했다.
+
 <a id="qa022-20261222"></a>
 
 ## 2026-12-22 · QA-022 밀집 공간 공유 수령 버튼과 태양풍 감지기

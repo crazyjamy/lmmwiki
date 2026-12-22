@@ -72,6 +72,10 @@
     draw(0);
     return {svg,draw};
   }
+  window.youngFeatures=(id,face)=>{
+    const [eye,form]=specs.get(id);
+    return [eye[0],form[0],rhythms[face]];
+  };
   window.youngPortrait=portrait;
   for(const host of document.querySelectorAll('star-nursery')){
     const root=host.attachShadow({mode:'open'}),one=s=>root.querySelector(s);
