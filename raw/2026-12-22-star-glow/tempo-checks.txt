@@ -1,0 +1,7 @@
+9 {"samples":606,"facePanel":0,"faceGold":0,"faceNeighbor":0,"bodyPanel":0}
+9 감정 {"samples":7320,"facePanel":0,"faceGold":0,"bodyPanel":0}
+24 {"samples":606,"facePanel":0,"faceGold":0,"faceNeighbor":0,"bodyPanel":0}
+24 감정 {"samples":7320,"facePanel":0,"faceGold":0,"bodyPanel":0}
+50 {"samples":606,"facePanel":0,"faceGold":0,"faceNeighbor":0,"bodyPanel":0}
+50 감정 {"samples":7320,"facePanel":0,"faceGold":0,"bodyPanel":0}
+왕복·도중 반전·320px 초상·동작 줄이기 통과

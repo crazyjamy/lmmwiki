@@ -306,6 +306,7 @@ def render(source):
     )
     if source == Path('wiki/design/motion.md'):
         demo = relative_url(destination, OUTPUT / 'design-examples/solar')
+        content = content.replace('<!-- star-tempo -->', '<star-tempo></star-tempo>')
         content = content.replace('<!-- star-lift -->', '<star-lift></star-lift>')
         content = content.replace('<!-- star-room -->', '<star-room></star-room>')
         content = content.replace('<!-- star-compact -->', '<star-compact></star-compact>')

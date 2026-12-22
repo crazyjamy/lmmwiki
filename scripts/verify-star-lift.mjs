@@ -3,12 +3,13 @@ import assert from 'node:assert/strict';
 const {chromium}=createRequire(new URL('../../dustgame/package.json',import.meta.url))('playwright-core');
 const browser=await chromium.launch({channel:'chrome'});
 try{
+  const tempo=process.argv.includes("--tempo");
   const p=await browser.newPage({viewport:{width:860,height:850}});
   const errors=[];
   p.on('pageerror',e=>errors.push(e.message));
   p.on('requestfailed',r=>errors.push(r.url()));
-  await p.goto(new URL('../docs/design-examples/solar/lift.html',import.meta.url).href);
-  const h=p.locator('star-lift');
+  await p.goto(new URL('../docs/design-examples/solar/'+(tempo?'tempo':'lift')+'.html',import.meta.url).href);
+  const h=p.locator(tempo?'star-tempo':'star-lift');
   for(const count of [9,24,50]){
     await h.locator('.count').selectOption(String(count));
     const stats=await h.evaluate((el,n)=>{
@@ -53,9 +54,10 @@ try{
             const body=svg.querySelector('.dust-body > path,.body > path')||svg.querySelector('.tint');
             for(let t=0;t<=3000;t+=50){
               next(start+t);
-              for(const delay of [0,400]){
-                const f=Math.min(1,Math.max(0,(t-delay)/520));
-                range.value=Math.round(1000*f*f*(3-2*f));range.dispatchEvent(new Event('input'));
+              for(const close of (range.dataset.close?[false,true]:[false]))for(const delay of [0,400]){
+                const f=Math.min(1,Math.max(0,(t-delay)/Number(close?range.dataset.close:range.dataset.open||520)));
+                const fraction=f*f*(3-2*f);
+                range.value=Math.round(1000*(close?1-fraction:fraction));range.dispatchEvent(new Event('input'));
                 const panel=q('.panel'),top=panel.getBoundingClientRect().top,visible=Number(panel.style.opacity)>0;
                 const face=[...svg.querySelectorAll('.eye,.mouth,.accentEyes path')].filter(a=>!a.closest('[opacity="0"]')).map(a=>a.getBoundingClientRect());
                 if(visible&&face.some(a=>a.bottom>top))stats.facePanel++;
@@ -70,9 +72,20 @@ try{
       return stats;
     },count);
     console.log(count,'감정',JSON.stringify(motion));
-    assert.deepEqual(motion,{samples:3660,facePanel:0,faceGold:0,bodyPanel:0});
+    assert.deepEqual(motion,{samples:tempo?7320:3660,facePanel:0,faceGold:0,bodyPanel:0});
   }
   await h.locator('.count').selectOption('9');
+  if(tempo){
+    await h.locator('.common').click();
+    assert.equal(await h.locator('input').getAttribute('data-open'),'520');
+    await h.locator('.personal').click();
+    assert.equal(await h.locator('input').getAttribute('data-open'),'560');
+    await h.locator('.slow').click();
+    await p.waitForTimeout(650);
+    assert(Number(await h.locator('input').inputValue())<1000);
+    await h.locator('.slow').click();
+    await p.waitForTimeout(650);
+  }
   const toggle=h.locator('.toggle'),range=h.locator('input');
   await toggle.click();await p.waitForTimeout(150);await toggle.click();await p.waitForTimeout(600);
   assert.equal(await range.inputValue(),'1000');

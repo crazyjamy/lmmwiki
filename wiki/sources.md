@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-tempo-source"></a>
+
+## 2026-12-22 · 여섯 별의 떠오르기 3-19단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/tempo-request.md) · [위키 시안](design/motion.md#star-tempo) · [공통 이동과 성격별 연출](../docs/design-examples/solar/lift.js) · [검사 코드](../scripts/verify-star-lift.mjs) · [결과 원문](../raw/2026-12-22-star-glow/tempo-checks.txt)
+
+- [공통 B안의 장면과 경로](#star-lift-source)에 [별별 인사](design/motion.md#star-encounter)의 몸짓을 응용했다. 시간과 움직임은 검토용 제안이며 게임 정책을 변경하지 않았다.
+- 로컬 Chrome에서 <code>node scripts/verify-star-lift.mjs --tempo</code>로 확인했다. 기본 1,818개 표본은 3장면 × 6종 × 101지점이다. 감정 21,960개 표본은 3장면 × 6종 × 5감정 × 61시점 × 시작 간격 2종 × 열기·닫기다. 감정 시작과 동시에 또는 400ms 후에 이동하는 조건을 50ms 간격으로 확인했다.
+- 패널과 몸·표정, 9마리의 머리 위 골드 아이콘과 표정의 겹침을 검사했다. 기본 표정에서는 이웃 얼굴 추정 영역도 대조했다. 공통·성격별 전환, 절반 속도, 도중 반전, 320px 초상, 동작 줄이기도 확인했다. 공개 67의 고정 배경 위에서 실시한 검사로 실제 터치와 기기 성능은 포함하지 않았다.
+
 <a id="star-lift-source"></a>
 
 ## 2026-12-22 · 패널 위로 떠오르는 별 3-18단계

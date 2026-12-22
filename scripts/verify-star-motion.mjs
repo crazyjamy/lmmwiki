@@ -166,12 +166,12 @@ try{
     await press(meet.locator('.play'));
     await checkTouch();
     await page.emulateMedia({reducedMotion:'reduce'});
-    for(const tag of ['star-lift','star-room','star-compact','star-density','star-continuity','star-reactions','solar-radiance','star-nebula','star-encounter']){
+    for(const tag of ['star-tempo','star-lift','star-room','star-compact','star-density','star-continuity','star-reactions','solar-radiance','star-nebula','star-encounter']){
       await page.locator(tag+' '+(tag==='star-nebula'?'.time':'input[type=range]')+':disabled').waitFor({state:'attached',timeout:5000});
     }
     await press(meet.locator('.play'));
     await checkTouch();
-    console.log(width,'동작 줄이기 전환 9개 및 인사 중 직접 교감·중복 차단·복귀 확인');
+    console.log(width,'동작 줄이기 전환 10개 및 인사 중 직접 교감·중복 차단·복귀 확인');
     await page.close();
   }
   assert.deepEqual(failures,[]);
