@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-eyes-source"></a>
+
+## 2026-12-22 · 눈 표정 12종 비교 3-7-5단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/eyes-request.md) · [위키 시안](design/motion.md#star-eyes) · [표정 전환 코드](../docs/design-examples/solar/eyes.js)
+
+[고유 재질](#star-material-source)과 [별마다 다른 반응 속도](#star-rhythm-source)를 사용했다. 제공된 참고 이미지에서 둥근 선 끝, 기호 모양 눈과 비대칭 눈썹을 참고했다. 원본 이미지는 게시하지 않았다. 로컬 Chrome에서 여섯 별과 표정 12종의 조합을 확인했다. 데스크톱 크기에서는 30ms 간격으로 눈 경계가 몸 안에 있는지 검사했고 320px 화면에서는 터치 전환과 화면 너비를 확인했다. 실제 기기에서 감정을 구별하는 사용자 평가는 진행하지 않았다.
+
 <a id="star-material-source"></a>
 
 ## 2026-12-22 · 여섯 별의 고유 재질 비교 3-7-4단계

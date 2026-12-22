@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-22 · 여섯 별의 눈 표정 12종 비교 3-7-5단계
+
+[눈 표정 비교](design/motion.md#star-eyes)에서 마우스나 탭으로 표정을 선택하고 입 표시, 얼굴 확대, 축소와 느린 재생을 비교할 수 있다. [제작과 검사 근거](sources.md#star-eyes-source) · 게임 미변경.
+
 ## 2026-12-22 · 여섯 별의 고유 재질 비교 3-7-4단계
 
 [여섯 별의 재질](design/motion.md#star-materials)을 같은 자세에서 기존 발광, 공통 음영, 고유 재질로 바꿔 볼 수 있게 했다. [재질별 표현](design/art-icons.md#star-material-guide) · [제작과 측정 근거](sources.md#star-material-source) · 게임 미변경.

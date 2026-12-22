@@ -8,8 +8,8 @@ window.starMaterials={
   dew:{label:'물방울',shade:'#3436af',bounce:'#95fffb',shine:[17,7,.9,9],lift:5}
 };
 
-window.makeMaterial=(actor,id,smooth,set)=>{
-  const uid='finish-'+id,{svg}=actor,find=s=>svg.querySelector(s);
+window.makeMaterial=(actor,id,smooth,set,uid='finish-'+id)=>{
+  const {svg}=actor,find=s=>svg.querySelector(s);
   const material=window.starMaterials[id],rhythm=window.starIdleProfiles[id];
   const paint=window.makeStarLight(id,actor,uid);
   const pattern=find('.star-pattern'),clip=find('clipPath').id,face=find('.face');
@@ -35,7 +35,7 @@ window.makeMaterial=(actor,id,smooth,set)=>{
   const extras={
     crumb:'<ellipse cx="32" cy="42" rx="5.6" ry="2.3" transform="rotate(-21 32 42)" fill="#fffdf1" opacity=".76"/><circle cx="41" cy="38" r="1.5" fill="#fff"/>',
     soot:`<path d="${path}" stroke="#dcc0ff" stroke-width="3" fill="none" opacity=".48" filter="url(#${uid}-blur)"/>`,
-    pink:'<ellipse cx="50" cy="26" rx="29" ry="15" fill="url(#finish-pink-white)" opacity=".46"/>',
+    pink:`<ellipse cx="50" cy="26" rx="29" ry="15" fill="url(#${uid}-white)" opacity=".46"/>`,
     mint:`<ellipse cx="52" cy="55" rx="52" ry="11" transform="rotate(-33 52 55)" fill="url(#${uid}-bounce)" opacity=".58"/>
       <ellipse cx="53" cy="62" rx="52" ry="6" transform="rotate(-33 53 62)" fill="url(#${uid}-aqua)" opacity=".72"/>`,
     night:`<ellipse cx="33" cy="36" rx="26" ry="13" fill="url(#${uid}-aqua)" opacity=".75"/>
