@@ -1,0 +1,6 @@
+1f6dc73 50 종 / 위키 고유 ID 50 차이 []
+감정 32 우선순위 {"idle":1,"return":2,"story":3,"pet":4,"gift":5}
+레벨/원화 단계/생활 감정 대상 1/0/false 2/1/false 3/1/true 4/2/true 5/2/true 6/2/true
+9479c26 50 종 / 위키 고유 ID 50 차이 []
+감정 32 우선순위 {"idle":1,"return":2,"story":3,"pet":4,"gift":5}
+레벨/원화 단계/생활 감정 대상 1/0/false 2/1/false 3/1/true 4/2/true 5/2/true 6/2/true

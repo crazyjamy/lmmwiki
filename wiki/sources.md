@@ -6,6 +6,21 @@
 
 # 자료 목록과 출처
 
+<a id="star-integration-source"></a>
+
+## 2026-12-22 · 별의 표정과 생활 모션 통합 설계 3-28단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/integration-request.md) · [설계와 검증 순서](design/motion.md#star-integration) · [프로필 대조 절차](../raw/2026-12-22-star-glow/integration-check.mjs) · [실행 결과](../raw/2026-12-22-star-glow/integration-checks.txt)
+
+[공개 69](https://github.com/crazyjamy/dustgame/commit/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4)와 [테스트 브랜치](https://github.com/crazyjamy/dustgame/commit/9479c26c3b292e33300e53353a21bb7f86b44a4f)의 web 폴더를 각각 임시 경로에 추출했다. 위 대조 절차를 Node로 실행할 때 두 경로를 공개판, 테스트판 순으로 전달했다. 위키의 [50종 원본](../docs/design-examples/solar/profile-data.js)과 종류 ID별 이름, 기본색, 고유 행동, 기본 표정, 모션, 성격을 대조해 두 버전 모두 차이가 없었다. 감정 32개와 레벨별 원화 단계, 보관하지 않은 별의 생활 감정 자격도 확인했다. 디자인 제안값이나 배포 상태를 검증한 결과는 아니다.
+
+| 공개 69 기준 연결 지점 | 유지할 동작 |
+|---|---|
+| [원화 생성](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/dust.mjs#L136-L169) · [레벨과 단계](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/dust-engine.mjs#L19-L20) | dustArt가 그리는 원화, 반사광, 실루엣을 보존한다. 시안의 전용 SVG를 덧붙이지 않는다. |
+| [얼굴과 몸 동기화](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/live-star-motion.mjs#L6-L25) · [선물과 감정](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/gift-motion.mjs#L28-L46) | playLiveMotion의 애니메이션 시각을 sampleGiftFace와 빛에 공유한다. 종료와 취소는 같은 정리 경로에서 처리한다. |
+| [입력과 우선순위](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/star-emotion-policy.mjs#L2-L43) · [자동 감정](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/dust.mjs#L3110-L3148) | motionGate의 중복 차단과 tickStarEmotion의 개체 순번, 귀환 우선과 입력 후 대기를 보존한다. |
+| [선택창](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/dust.mjs#L1957-L1972) · [친구·설치물](https://github.com/crazyjamy/dustgame/blob/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4/web/dust-life.mjs#L79-L113) | focusRoomDust의 재선택 처리와 lifeScene의 pair를 사용한다. 후일담에 기록된 친구는 별도의 개체 일치 조건을 유지한다. |
+
 <a id="public69"></a>
 
 ## 2026-12-22 · 공개 69 검증

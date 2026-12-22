@@ -41,7 +41,7 @@
 <tr>
 <td><a href="#motion-bond">별 교감과 감정 모션</a></td>
 <td><a href="#bond-public38">2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)</a></td>
-<td><a href="#star-habitat">밀집도별 생활</a> · <a href="#star-life">여섯 별의 생활</a> · <a href="#star-neighbor">주변 별의 공감</a> · <a href="#star-rest">자연 행동과 여운</a> · <a href="#star-age">성장별 답례</a> · <a href="#star-reply">여섯 별의 답례</a> · <a href="#star-touch">두 번의 손길</a> · <a href="#star-focus">한 별에 집중하기</a> · <a href="#star-tempo">성격별 떠오르기</a> · <a href="#star-lift">패널 위로 떠오르기</a> · <a href="#star-room">은하계와 교감 패널</a> · <a href="#star-compact">34px 표정 비교</a> · <a href="#star-audit">종합 검증</a> · <a href="#star-encounter">자율 인사와 손길</a> · <a href="#star-nebula">성운 속 두 별</a> · <a href="#star-profiles">50종 프로필</a> · <a href="#star-continuity">성장 연결</a> · <a href="#star-palette">색 비교</a> · <a href="#star-nursery">어린 별 50종</a> · <a href="#star-density">밀집 비교</a> · <a href="#solar-radiance">성장과 빛</a> · <a href="#star-reactions">감정과 빛</a> · <a href="#star-eyes">눈 표정 12종</a> · <a href="#star-materials">고유 재질</a> · <a href="#solar-depth">솔라 원근감</a> · <a href="#star-light">여섯 별의 빛과 표정</a> · <a href="#solar-glow">솔라 발광</a> · <a href="#star-idle">대기 모션</a> · <a href="#star-shapes">고유 얼굴과 모션 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
+<td><a href="#star-integration">게임 적용 전 통합 설계</a> · <a href="#star-habitat">밀집도별 생활</a> · <a href="#star-life">여섯 별의 생활</a> · <a href="#star-neighbor">주변 별의 공감</a> · <a href="#star-rest">자연 행동과 여운</a> · <a href="#star-age">성장별 답례</a> · <a href="#star-reply">여섯 별의 답례</a> · <a href="#star-touch">두 번의 손길</a> · <a href="#star-focus">한 별에 집중하기</a> · <a href="#star-tempo">성격별 떠오르기</a> · <a href="#star-lift">패널 위로 떠오르기</a> · <a href="#star-room">은하계와 교감 패널</a> · <a href="#star-compact">34px 표정 비교</a> · <a href="#star-audit">종합 검증</a> · <a href="#star-encounter">자율 인사와 손길</a> · <a href="#star-nebula">성운 속 두 별</a> · <a href="#star-profiles">50종 프로필</a> · <a href="#star-continuity">성장 연결</a> · <a href="#star-palette">색 비교</a> · <a href="#star-nursery">어린 별 50종</a> · <a href="#star-density">밀집 비교</a> · <a href="#solar-radiance">성장과 빛</a> · <a href="#star-reactions">감정과 빛</a> · <a href="#star-eyes">눈 표정 12종</a> · <a href="#star-materials">고유 재질</a> · <a href="#solar-depth">솔라 원근감</a> · <a href="#star-light">여섯 별의 빛과 표정</a> · <a href="#solar-glow">솔라 발광</a> · <a href="#star-idle">대기 모션</a> · <a href="#star-shapes">고유 얼굴과 모션 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
 </tr>
 <tr>
 <td><a href="#motion-press">누름과 카드 상태</a></td>
@@ -530,6 +530,172 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="star-integration"></a></p>
+<h3 id="별의-표정과-생활-모션-통합-설계--3-28단계">별의 표정과 생활 모션 통합 설계 · 3-28단계</h3>
+<p>2026-12-22 · 고양이 개발자 제니 · <strong>적용 전 검토안</strong> · <a href="../release-history.html#public69">공개 69</a> · <a href="../sources.html#star-integration-source">코드 대조와 검사 결과</a></p>
+<p><strong>첫 적용 후보는 은하계에서 선택한 Lv.5 솔라 한 마리다.</strong> 기존 감정이 시작될 때 같은 얼굴과 몸에 새 표정과 빛을 입힌다. 시선이 먼저 움직이고, 몸이 따라가며, 빛이 한 박자 늦게 잦아드는지 본다. 이 단계에서는 선택창, 손길 횟수, 보상 표시, 감정이 발생하는 시점을 유지한다.</p>
+<p><a href="#star-reactions">대표 감정과 빛</a> · <a href="#star-profiles">50종 프로필</a> · <a href="#star-touch">두 번의 손길</a> · <a href="#star-life">생활 통합</a> · <a href="#star-habitat">밀집도 측정</a></p>
+<h4 id="하나의-감정이-화면에-나타나는-순서">하나의 감정이 화면에 나타나는 순서</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>기존 게임에서 가져오는 값</th>
+<th>새 표현의 역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 대상 확인</td>
+<td>현재 구역과 보이는 개체, 선택 상태, 성장 레벨, 효과 설정</td>
+<td>종류 ID로 디자인을 읽고 개체 UID로 재생을 관리한다. 같은 솔라 두 마리가 함께 반응하지 않게 한다.</td>
+</tr>
+<tr>
+<td>2. 행동 선택</td>
+<td>생활 장면이 정한 친구와 설치물, 기존 감정 우선순위</td>
+<td>이미 허용된 행동 한 건만 받는다. 시안의 독립 타이머와 친구 탐색은 옮기지 않는다.</td>
+</tr>
+<tr>
+<td>3. 외형 결정</td>
+<td>원화 윤곽, 고유색, 무늬, 표정, 성격과 고유 행동</td>
+<td>공통 표현 위에 종류별 눈·입·재질·빛과 성장 보정을 적용한다. 자료가 없는 조합은 기존 원화와 동작을 쓴다.</td>
+</tr>
+<tr>
+<td>4. 동시 재생</td>
+<td>몸동작의 실제 재생 시각, 기존 얼굴 보간</td>
+<td>같은 진행률에서 눈·입·몸·빛을 계산한다. 성격별 차이는 준비, 정점, 복귀가 차지하는 비율로 준다.</td>
+</tr>
+<tr>
+<td>5. 종료와 취소</td>
+<td>기존 재생 종료와 화면 교체 처리</td>
+<td>임시 표정, 빛, 입력 잠금과 예약된 친구 반응을 지운다. 새 선택의 상태를 이전 동작이 덮어쓰지 않게 한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>빛과 표정</strong>은 원화색과 고유 무늬 위에 감정색, 내부광과 윤곽광을 얹고 눈과 입을 마지막에 그린다. 반사광은 유지한다. 감정색과 추가 발광을 독립적으로 끄고 볼 수 있게 한다. 선택 표시는 별도 층에 두고 금화·반짝이의 수령 연출과 구분한다. <a href="#star-nebula">성운의 빛</a>은 후속 후보로 남기고 실제 시각에 따른 낮밤 전환은 도입하지 않는다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>대표 감정</th>
+<th>얼굴과 몸</th>
+<th>빛이 따라오는 순간</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기쁨</td>
+<td>입꼬리가 올라가고 몸을 눌렀다가 뛴다.</td>
+<td>도약 때 중심이 밝아지고 착지 때 밖으로 번진다.</td>
+</tr>
+<tr>
+<td>화남</td>
+<td>눈썹이 먼저 기울고 몸에 힘이 들어간다.</td>
+<td>힘을 줄 때 윤곽을 강조한 뒤 풀어 준다.</td>
+</tr>
+<tr>
+<td>슬픔</td>
+<td>시선과 몸이 낮아진다.</td>
+<td>바깥빛이 줄고 중심에만 옅게 남는다.</td>
+</tr>
+<tr>
+<td>놀람</td>
+<td>눈이 먼저 커지고 짧게 뒤로 젖힌다.</td>
+<td>눈이 열리는 순간 한 번만 밝아진다.</td>
+</tr>
+<tr>
+<td>애정</td>
+<td>부드럽게 기울고 고유한 답례를 한다.</td>
+<td>두 번째 박동은 작게, 이후 입꼬리와 볼빛이 천천히 풀린다.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="시안과-게임이-달라지는-지점">시안과 게임이 달라지는 지점</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>통합 제안과 이유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>생활 리듬</td>
+<td>시안의 4.35~5.9초 간격은 비교용이다. 게임은 입력 후 12초간 자동 감정을 미루고 재생 성공 후 다음 감정까지 16초를 둔다. 기지개와 두리번거림은 기존 순번에 연결한다.</td>
+</tr>
+<tr>
+<td>우선순위</td>
+<td>탄생·성장·배웅 등 전용 장면과 배치·드래그 중에는 주변 행동을 시작하지 않는다. 기존 감정 순서는 선물 → 직접 교감 → 이야기 → 귀환 → 자동 감정이다. 같은 우선순위의 중복 재생은 막는다.</td>
+</tr>
+<tr>
+<td>시간</td>
+<td>일반 선물 1.10초, 선호 선물과 독립 감정 1.45초를 유지한다. 위키의 답례 3초와 전체 6.2초는 비교용이다. 미소의 여운은 조작을 잠그지 않고 다음 입력에서 즉시 끝낸다.</td>
+</tr>
+<tr>
+<td>손길과 선택창</td>
+<td>지금은 연속 클릭을 걸러 내며 열린 같은 별을 재선택하면 돌아온다. 첫 적용에서 이 처리를 유지한다. 두 번째 손길은 이후 별도 검증 대상으로 두고 더블클릭과 구분한다. 길게 누르기, 이동, 합치기와 보상 수령을 가로채지 않는다.</td>
+</tr>
+<tr>
+<td>집중 화면</td>
+<td><a href="#star-focus">단일 초상과 약한 흐림</a>은 후속 단계에서 선택한 별 한 마리만 선명하게 남긴다. 보상을 뒤로 보낼 때는 가려진 수령 영역도 함께 비활성화한다. 닫기·취소·구역 이동 시 표시와 입력을 함께 복원한다.</td>
+</tr>
+<tr>
+<td>친구</td>
+<td>시안의 화면 폭 30%와 최근접 기준은 비교용이다. 실제로는 같은 구역에서 게임 거리 14 이내의 첫 유효 상대를 쓴다. 답례 후 UID와 구역을 재확인하고 상대가 바뀌거나 바쁘면 건너뛴다. 한 번에 한 마리만 반응하고 연쇄 반응은 없다. 선호 설치물과 친구의 기존 8초 교대도 유지한다.</td>
+</tr>
+<tr>
+<td>성장</td>
+<td>게임의 원화 단계는 3개이고 레벨은 6개다. Lv.1은 입과 추가 발광 없이, Lv.2는 작은 입과 중심광으로 구분한다. Lv.1~2에 자동 감정을 새로 열지 않는다. Lv.3~4는 작은 몸짓, Lv.5는 고유 표현을 쓴다. Lv.6의 1.25배 시간은 별도 답례 후보에만 두며 <a href="../dust-growth.html">성장 완료 조건</a>은 그대로 둔다.</td>
+</tr>
+<tr>
+<td>접근성</td>
+<td>앱 또는 기기의 동작 줄이기를 적용하면 자동 움직임·도약·박동·잔광을 생략하고 정지 표정과 기존 문구로 전달한다. 시각 효과를 끄면 추가 빛과 흐림도 끈다. 화면 숨김·설정 변경 시 진행 중인 동작을 정리하며 복귀 때 밀린 동작을 몰아서 틀지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="승인-후-적용-순서와-통과-기준">승인 후 적용 순서와 통과 기준</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>적용 범위</th>
+<th>다음 단계로 넘어가는 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3-29</td>
+<td>선택한 Lv.5 솔라, 대표 감정 5개</td>
+<td>같은 입력에서 기존판과 비교한다. 얼굴이 한 벌만 보이고 첫 프레임과 끝 프레임이 기본 얼굴에 이어진다. 나머지 27개 감정과 다른 별은 기존 경로로 재생한다.</td>
+</tr>
+<tr>
+<td>3-30</td>
+<td><a href="#star-materials">대표 여섯 별</a>과 작은 얼굴</td>
+<td>같은 감정에서 고유 눈·입과 속도가 구분된다. 28.56px와 34px에서 무늬가 눈을 가리지 않고 셀레네의 물방울 테두리가 끊기지 않는다.</td>
+</tr>
+<tr>
+<td>3-31</td>
+<td><a href="#star-age">성장별 표현</a>과 50종 프로필</td>
+<td>여섯 별 × 여섯 레벨을 먼저 확인한다. 이후 50종 × 여섯 레벨의 기본 원화, 색, 이름, 실루엣과 누락 시 복귀를 확인한다. 미발견 실루엣에 표정이나 색이 새지 않는다.</td>
+</tr>
+<tr>
+<td>3-32</td>
+<td>선택창 집중, 직접 교감과 여운</td>
+<td>첫 선택, 두 번째 입력, 무응답, 다른 별 선택, 길게 누르기, 드래그와 취소를 확인한다. 숨긴 보상은 수량과 수령 가능 상태가 그대로 복귀한다.</td>
+</tr>
+<tr>
+<td>3-33</td>
+<td>생활과 친구 반응</td>
+<td>친구 없음, 여러 후보, 같은 종류 두 개체, 설치물 사용 중, 탐험 출발과 복귀를 확인한다. 새 손길이 이전 여운보다 먼저 처리되며 생활 기록이 추가로 발생하지 않는다.</td>
+</tr>
+<tr>
+<td>3-34</td>
+<td>밀집도와 장시간 검증</td>
+<td>9·24·50마리에서 기존판과 같은 조건으로 비교한다. 320·390px와 PC, 한국어·영어, 일반·동작 줄이기, 효과 끔에서 선택과 수령을 확인한다. 실제 모바일의 프레임 간격, 입력 지연, 화면 이동 후 남은 작업 수를 기록한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>성능과 복구</strong> · <a href="#star-habitat">3-27 측정</a>에 따라 동시 호흡 9·6·3마리와 큰 몸짓 한 마리부터 비교한다. 중간 밀집도의 경계는 실측 후 정한다. 부담이 커지면 주변광·잔광, 주변 별의 자동 몸짓, 동시 호흡 순으로 줄인다. 직접 입력과 선택 표시는 유지한다. 얼굴과 빛을 기존 표현으로 각각 되돌릴 수 있게 하며 저장 형식은 바꾸지 않는다.</p>
+<p><strong>승인 범위</strong> · 현재는 설계까지다. 구현 승인 후에도 저장·성장·재화·재료·탐험·관측 조건과 미접속 처리는 유지한다. 동일 저장본에서 같은 행동을 했을 때 기존판과 결과가 다르거나 입력이 막히면 확장을 중단한다. <a href="../save-release.html#development-workflow">테스트와 공개 절차</a>에 따라 전체 테스트와 일반·DEV 검증을 구분해 기록하고 테스트판 및 공개판 배포는 별도로 승인받는다.</p>
 <p><a id="star-habitat"></a></p>
 <h3 id="별이-많아진-은하계--3-27단계">별이 많아진 은하계 · 3-27단계</h3>
 <p>2026-12-22 · 고양이 개발자 제니 · 공개 68의 모바일 배치에서 살펴본 Lv.5 생활 모션</p>
