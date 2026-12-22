@@ -271,16 +271,16 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
         extra.bend=-1.7;
       }
     }
-    if(host.localName==='star-focus'||host.localName==='star-touch'||host.localName==='star-reply'||host.localName==='star-age'||host.localName==='star-rest'){
+    if(host.localName==='star-focus'||host.localName==='star-touch'||host.localName==='star-reply'||host.localName==='star-age'||host.localName==='star-rest'||host.localName==='star-neighbor'){
       // 다음 감정과 이어지는 구간에서 입과 몸을 기본 자세로 풀어 준다.
       const settle=1-rise(2340,3000);
       eye*=settle;lip*=settle;accent*=settle;r*=settle;light*=settle;
-      if(host.localName==='star-rest'&&emotion==='love')lip+=.78*(1-settle);
+      if((host.localName==='star-rest'||host.localName==='star-neighbor')&&emotion==='love')lip+=.78*(1-settle);
     }
     actor.draw([x,y,r,sy,eye,lip,accent,gaze*.7,turn,light,beat],extra);
     outline(top,side,feet,tilt);
   }
-  const mount={'star-density':window.mountDensity,'star-continuity':window.mountContinuity,'star-rest':window.mountStarFocus,'star-age':window.mountStarFocus,'star-reply':window.mountStarFocus,'star-touch':window.mountStarFocus,'star-focus':window.mountStarFocus,'star-tempo':window.mountStarLift,'star-lift':window.mountStarLift,'star-room':window.mountStarRoom,'star-compact':window.mountCompact}[host.localName];
+  const mount={'star-density':window.mountDensity,'star-continuity':window.mountContinuity,'star-neighbor':window.mountNeighbor,'star-rest':window.mountStarFocus,'star-age':window.mountStarFocus,'star-reply':window.mountStarFocus,'star-touch':window.mountStarFocus,'star-focus':window.mountStarFocus,'star-tempo':window.mountStarLift,'star-lift':window.mountStarLift,'star-room':window.mountStarRoom,'star-compact':window.mountCompact}[host.localName];
   if(mount){
     mount(root,scenes,reduced,(model,key,prefix)=>{
       id=key;

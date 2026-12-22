@@ -32,6 +32,15 @@
 - 프로젝트 담당자가 공유한 이미지 5장은 첨부 순서대로 보관한다. 시안은 기존 여섯 별과 직접 그린 대기·행성으로 구성했다.
 - 테스트판 1554e12의 [성장 구간과 이전 저장](https://github.com/crazyjamy/dustgame/blob/1554e12/web/rooms.mjs#L52-L70), [공방](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-looks.mjs), [배치 좌표](https://github.com/crazyjamy/dustgame/blob/1554e12/web/room-layout.mjs), [배경](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-theme.css#L1419-L1469)을 읽었다. 게임 플레이와 레벨별 실화면은 미검증이다.
 
+<a id="star-neighbor-source"></a>
+
+## 2026-12-22 · 주변 별의 공감 3-25단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/neighbor-request.md) · [위키 시안](design/motion.md#star-neighbor) · [거리와 반응](../docs/design-examples/solar/neighbor.js) · [검사 절차](../scripts/verify-star-neighbor.mjs) · [검사 결과](../raw/2026-12-22-star-glow/neighbor-checks.txt)
+
+- 6.2초 동안 가운데 별의 3초 답례와 미소, 한 친구의 반응을 비교한다. 중심 간 가로 간격은 화면 폭의 26% 또는 39%로 두고 30% 이내만 반응한다. 실제 게임의 거리 판정은 미정이다.
+- 로컬 Chrome 320px와 860px에서 각각 6종 × 상대 5종 × 거리 배치 3개를 확인했다. 세 별의 독립 비교 장면이며 실제 친구 판정, 다수 동시 구동 성능, 실기기 검증은 범위 밖이다.
+
 <a id="star-rest-source"></a>
 
 ## 2026-12-22 · 자연 행동과 감정의 여운 3-24단계
