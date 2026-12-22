@@ -1,0 +1,122 @@
+[
+ {
+  "w": 320,
+  "pg": "room",
+  "lang": "en",
+  "chars": 53,
+  "words": 20,
+  "h": 844,
+  "btn": 17,
+  "ovf": false
+ },
+ {
+  "w": 320,
+  "pg": "collection",
+  "lang": "en",
+  "chars": 2225,
+  "words": 471,
+  "h": 6621,
+  "btn": 59,
+  "ovf": false
+ },
+ {
+  "w": 320,
+  "pg": "storage",
+  "lang": "en",
+  "chars": 208,
+  "words": 48,
+  "h": 844,
+  "btn": 4,
+  "ovf": false
+ },
+ {
+  "w": 320,
+  "pg": "shop",
+  "lang": "en",
+  "chars": 1897,
+  "words": 416,
+  "h": 6153,
+  "btn": 46,
+  "ovf": false
+ },
+ {
+  "w": 390,
+  "pg": "room",
+  "lang": "en",
+  "chars": 53,
+  "words": 20,
+  "h": 844,
+  "btn": 17,
+  "ovf": false
+ },
+ {
+  "w": 390,
+  "pg": "collection",
+  "lang": "en",
+  "chars": 2225,
+  "words": 471,
+  "h": 6143,
+  "btn": 59,
+  "ovf": false
+ },
+ {
+  "w": 390,
+  "pg": "storage",
+  "lang": "en",
+  "chars": 208,
+  "words": 48,
+  "h": 844,
+  "btn": 4,
+  "ovf": false
+ },
+ {
+  "w": 390,
+  "pg": "shop",
+  "lang": "en",
+  "chars": 1897,
+  "words": 416,
+  "h": 5950,
+  "btn": 46,
+  "ovf": false
+ },
+ {
+  "w": 1280,
+  "pg": "room",
+  "lang": "en",
+  "chars": 183,
+  "words": 47,
+  "h": 800,
+  "btn": 17,
+  "ovf": false
+ },
+ {
+  "w": 1280,
+  "pg": "collection",
+  "lang": "en",
+  "chars": 2225,
+  "words": 471,
+  "h": 3531,
+  "btn": 59,
+  "ovf": false
+ },
+ {
+  "w": 1280,
+  "pg": "storage",
+  "lang": "en",
+  "chars": 208,
+  "words": 48,
+  "h": 800,
+  "btn": 4,
+  "ovf": false
+ },
+ {
+  "w": 1280,
+  "pg": "shop",
+  "lang": "en",
+  "chars": 1897,
+  "words": 416,
+  "h": 3709,
+  "btn": 46,
+  "ovf": false
+ }
+]
