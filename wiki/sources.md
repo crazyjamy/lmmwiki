@@ -23,6 +23,15 @@
 - **최고 레벨 이후 잔액** · `followup-1510`에서 매일 별 20마리 이상을 옮겨 부탁 보상을 받는 조건으로 계산하면 180일간 반짝이가 약 2.1만~2.6만 개 더 쌓인다. 실제 이용자 평균으로 해석할 수 없는 모의 계산이다.
 - **반복 탐험** · 선물 화면에서는 감람석을 안내하지만 랜덤·먼 하늘 출발 화면에는 재료 안내가 없었다. `followup-1545`와 `followup-1720`은 공개 64와 테스트판 `f64914f`에서 서울·먼 하늘 원정을 각각 320·390px 한영으로 대조했다. 두 판 모두 선택된 별로 바로 출발하고 서울 원정에는 소요 시간이 표시되지 않았다. 각 판 8회에서 동작 차이는 없었다.
 
+<a id="sky-tiers-source"></a>
+
+## 2026-12-22 · 우주 배경 4단계
+
+[요청](../raw/2026-12-22-horizon/tiers.md) · [설계](design/color.md#sky-tiers) · [공개 68의 구간과 색](https://github.com/crazyjamy/dustgame/blob/43ba8a4/web/rooms.mjs) · [왼쪽 빛](https://github.com/crazyjamy/dustgame/blob/43ba8a4/web/dust-growth.css#L273-L279) · [시안 코드](../docs/design-examples/solar/sky-tiers.js) · [검사](../scripts/verify-sky-tiers.mjs) · [결과](../raw/2026-12-22-horizon/tiers-checks.txt)
+
+- 원본 테마 이름과 강조색 10쌍을 대조했다. Chrome 320·390·768·1200px에서 이전 구간 연결, 테마 전환, 왼쪽 빛 표시, 네 가지 마릿수와 화면 구성, 가로 넘침을 검사했다. 질감 함수를 공유하는 3단계도 네 폭에서 다시 검사했다.
+- [3단계 측정 방식](#sky-depth-source)으로 각 구간의 캔버스만 비교했다. 화면에 따로 겹치는 기존 왼쪽 빛과 캐릭터·메뉴는 측정에서 제외했다. 실제 레벨업과 배포판 플레이는 검사하지 않았다.
+
 <a id="sky-depth-source"></a>
 
 ## 2026-12-22 · 우주 배경 3단계

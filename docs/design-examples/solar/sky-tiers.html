@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>레벨에 따라 물드는 하늘 · 별이 머무는 곳</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1190px;padding:24px;background:#0c1017;color:#eff4ff;color-scheme:dark;font:15px/1.5 system-ui,sans-serif;word-break:keep-all}
+header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}small,a{color:#a8ceff;font-size:14px}h1{font-size:27px;letter-spacing:-.045em;margin:5px 0 14px}p,footer{color:#b6c1d4;font-size:14px;margin:8px 0}
+main{display:grid;grid-template-columns:1fr 1fr 330px;gap:18px}article{min-width:0}h2{font-size:15px;font-weight:600;margin:8px 0;text-align:center}article+article h2{color:#bcdcff}
+.frame{position:relative;aspect-ratio:390/844;overflow:hidden;border-radius:18px;outline:1px solid #2b3544}
+.frame canvas,.frame img,.tint{position:absolute;inset:0;width:100%;height:100%}
+.tint{mask-image:linear-gradient(transparent,black 18%)}.tint:before{content:'';position:absolute;left:-10%;top:-10%;width:60%;height:70%;background:radial-gradient(ellipse at 26% 25%,var(--accent),transparent 67%);opacity:.24}
+button,select{background:#161e2a;border:1px solid #394558;border-radius:10px;color:inherit;cursor:pointer;font:inherit;min-height:44px;min-width:0}
+button{flex:1;padding:0 3px}select{padding:0 7px;width:100%}button[aria-pressed=true]{background:#b8dbff;color:#07192b;border-color:transparent;font-weight:600}
+#themes{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0}
+#themes button{position:relative;overflow:hidden;display:flex;align-items:flex-start;flex-direction:column;padding:7px 10px;height:88px;text-align:left;font-size:14px;font-weight:600;background:#050811;color:#e8eff9}
+#themes canvas{position:absolute;left:0;bottom:0;width:100%;height:57%;mask-image:linear-gradient(transparent,black 45%);pointer-events:none}#themes span,#themes small{z-index:1;text-shadow:0 1px 3px black}#themes small{font-size:12px;color:#b3bdd1;font-weight:500}
+#themes button[aria-pressed=true]{outline:2px solid #a6d6ff;outline-offset:-2px}
+label{display:flex;gap:6px;align-items:center;min-height:44px;font-size:14px;cursor:pointer}
+input{margin:0;width:17px;height:17px;accent-color:#b8dbff}
+.row{margin:8px 0;display:grid;grid-template-columns:1fr 1fr}
+footer{border-top:1px solid #293240;margin-top:20px;padding-top:14px;flex-wrap:wrap}
+#switch,#pick{display:none}#note{margin-top:0;min-height:42px}
+@media(max-width:970px){main{grid-template-columns:1fr 1fr}aside{grid-row:1;grid-column:1/-1}#themes{grid-template-columns:repeat(5,1fr)}#note{min-height:0}body{padding:14px}main{gap:8px}}
+@media(max-width:720px){body{max-width:442px;padding:12px 10px;font-size:14px}header small,a{font-size:12px}h1{font-size:22px;margin-bottom:8px}main{display:flex;flex-direction:column}aside{display:contents}#pick{display:block;order:-5}#count{order:-4}.row{order:-3;margin:0}#switch{display:flex;order:-2}#note{order:-1;font-size:13px;margin:0}article:not(.active){display:none}article{width:min(390px,100%);margin:auto}#themes{grid-template-columns:repeat(2,1fr)}#themes button{height:80px}nav{gap:4px}h2{margin:0 0 8px}label{font-size:13px}}
+</style>
+<header><small>별이 머무는 곳　 /　우주 배경 04</small><a href="sky-depth.html">3단계 · 우주의 깊이</a></header>
+<h1>레벨에 따라 물드는 하늘</h1>
+<main>
+<nav id="switch" aria-label="비교 화면"><button aria-pressed="false">이전 구간</button><button aria-pressed="true">선택 구간</button></nav>
+<article><h2><b></b></h2><div class="frame"><canvas width="780" height="1688"></canvas><div class="tint" hidden></div><img alt=""></div></article>
+<article class="active"><h2><b></b></h2><div class="frame"><canvas width="780" height="1688"></canvas><div class="tint" hidden></div><img alt=""></div></article>
+<aside>
+<select id="pick" aria-label="테마 선택"></select>
+<nav id="count" aria-label="거주하는 별 수"></nav>
+<div class="row"><select id="mode" aria-label="화면 구성"><option value="home">전체 화면</option><option value="quiet">말풍선·수령 숨김</option><option value="stars">별만 보기</option><option value="none">배경만 보기</option></select><label><input id="tint" type="checkbox">기존 왼쪽 빛</label></div>
+<nav id="themes" aria-label="열 가지 테마"></nav>
+<p id="note" aria-live="polite"></p>
+</aside>
+</main>
+<footer>공개 68의 동일한 정지 화면에서 배경만 바꿉니다. 각 레벨의 실제 별 자리와 가구 수는 다를 수 있어요.<a href="sky-room.html">2단계 · 지평선 높이</a></footer>
+<script src="sky-palette.js"></script><script src="sky-texture.js"></script><script src="sky-tiers.js"></script>
+</html>

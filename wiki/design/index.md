@@ -6,6 +6,10 @@
 
 # 디자인 가이드
 
+## 검토안 · 우주 배경 4단계 (2026-12-22)
+
+[레벨에 따라 물드는 하늘](color.md#sky-tiers) · [열 가지 테마 비교](../../docs/design-examples/solar/sky-tiers.html)
+
 ## 검토안 · 우주 배경 3단계 (2026-12-22)
 
 [우주의 깊이](color.md#sky-depth) · [먼 별·별가루·대기 질감 비교](../../docs/design-examples/solar/sky-depth.html)
