@@ -23,11 +23,14 @@
   groups.forEach((line,j)=>line.split(' ').forEach((id,i)=>specs.set(id,[eyes[i],forms[j]])));
   const dark=new Set(['soot','night','mist']);
   const rhythms={wink:950,blush:1300,joy:880,content:1160,sleep:1570};
-  function portrait(star,level,original,uid){
+  function portrait(star,level,original,uid,bud=null){
     const [eye,form]=specs.get(star.id);
-    const [,gap,w,h,angle,weight]=eye,[,sx,sy,lean,dy,spacing]=form;
+    const [,sx,sy,lean,dy,spacing]=form;
+    const k=bud?(level-2)/3:0;
+    const toward=(a,b)=>a+(b-a)*k;
+    const [gap,w,h,angle,weight]=eye.slice(1).map((v,i)=>bud?toward(v,bud.eye[i]):v);
     const inverted=!original&&dark.has(star.id);
-    const ink=inverted?'#fffaff':'#30233e',outline=paths[star.outline[level-1]];
+    const ink=inverted?'#fffaff':'#30233e',outline=bud?.path||paths[star.outline[level-1]];
     const wrap=document.createElement('div');
     wrap.innerHTML=`<svg viewBox="10 10 80 80" aria-hidden="true">
       <defs>
@@ -42,21 +45,21 @@
         ${inverted?`<path d="${outline}" fill="#211d44" opacity=".74"/>`:''}
         <path d="${outline}" fill="url(#${uid}shine)" stroke="#fff4" stroke-width=".75"/>
         <g fill="${original?'#352743':ink}"><path class="eye"/><path class="eye"/></g>
-        ${level===2?`<path class="mouth" d="M47 58Q50 61 53 58" stroke="${original?'#352743':ink}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`:''}
+        ${level>=2?`<path class="mouth" d="M47 58Q50 61 53 58" stroke="${original?'#352743':ink}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`:''}
       </g></svg>`;
     const svg=wrap.firstElementChild,body=svg.querySelector('.body'),pair=svg.querySelectorAll('.eye');
     function draw(t){
-      const scale=level===1?.76:.83;
+      const scale=bud?.scale??(level===1?.76:.83);
       const lift=original?0:t*(level===1?1.2:2.5);
-      const x=original?1:sx-.035*lift,y=original?1:sy+.035*lift;
-      body.setAttribute('transform',`translate(50 ${50-lift}) rotate(${original?0:lean+lift*1.4}) scale(${scale*x} ${scale*y}) translate(-50 -50)`);
+      const x=original?1:toward(sx,1)-.035*lift,y=original?1:toward(sy,1)+.035*lift;
+      body.setAttribute('transform',`translate(50 ${50-lift}) rotate(${original?0:toward(lean,0)+lift*1.4}) scale(${scale*x} ${scale*y}) translate(-50 -50)`);
       pair.forEach((path,i)=>{
         const sign=i?1:-1;
         const close=original?0:star.face==='wink'&&i?.08*t:t;
         const a=original?2.5:w+(4.4-w)*close;
         const b=original?3.6:h*(1-close);
         const thick=original?0:weight*close,arch=close*(star.face==='sleep'?1.7:3.1);
-        const cx=50+sign*(original?9:gap*spacing),cy=original?48:48+dy+close;
+        const cx=50+sign*(original?9:gap*toward(spacing,1)),cy=original?48:toward(48+dy,bud?.y??48)+close;
         // 안쪽에서 바깥쪽으로 갈수록 도톰해지는 곡선을 같은 네 구간으로 보간한다.
         path.setAttribute('transform',`translate(${cx} ${cy}) scale(${sign} 1) rotate(${original?0:angle*(1-close)})`);
         const inner=.552*b+1.25*close,outer=.552*b+thick*.85;

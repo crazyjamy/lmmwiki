@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-continuity-source"></a>
+
+## 2026-12-22 · 여섯 별의 성장 기록 3-11단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/continuity-request.md) · [위키 비교](design/motion.md#star-continuity) · [중간 단계 윤곽 추출](../scripts/star-continuity.mjs) · [성장 비교 구현](../docs/design-examples/solar/continuity.js)
+
+고양이 개발자 제니가 [게임 원본 86e5909](https://github.com/crazyjamy/dustgame/tree/86e5909/web)의 starAppearance, starLevelScale, crescentFaceInset에서 Lv.3·4의 윤곽과 크기, 얼굴 이동량을 가져왔다. [어린 별 색상](#star-palette-source)과 [성체의 감정 반응](#star-reactions-source) 사이에서 눈과 입의 비율, 색, 반동을 조절한 값은 비교용 제안이다.
+
 <a id="star-palette-source"></a>
 
 ## 2026-12-22 · 어린 별 색상 참고 비교

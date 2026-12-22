@@ -29,6 +29,24 @@
     night:['남빛과 하늘빛','남빛에 푸른 반사가 흘러요. 천천히 눈을 감으면 아래에 산호빛이 보여요.',
       [...recipes[5][4].slice(0,2),['#8bd9ff',90,70,35,.83]],['#ff925e',31,94,34,.87],1570]
   };
+  function addWash(svg,prefix,stops){
+    const body=svg.querySelector('.body'),surface=body.firstElementChild;
+    const group=document.createElementNS(svg.namespaceURI,'g');
+    group.setAttribute('class','wash');
+    // 색을 얼굴과 기존 반사광 아래에 두고 원화의 윤곽으로 자른다.
+    body.querySelector('path[stroke]').before(group);
+    stops.forEach(([c,x,y,r,opacity],j)=>{
+      const uid=prefix+j;
+      svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}" cx="${x}%" cy="${y}%" r="${r}%">
+        <stop stop-color="${c}" stop-opacity="${opacity}"/><stop offset=".45" stop-color="${c}" stop-opacity="${opacity*.64}"/>
+        <stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`);
+      const path=surface.cloneNode(false);
+      if(j===3)path.setAttribute('class','accent');
+      path.setAttribute('fill','url(#'+uid+')');group.append(path);
+    });
+    return group;
+  }
+  window.starPalette={blends,addWash};
   for(const host of document.querySelectorAll('star-palette')){
     const root=host.attachShadow({mode:'open'});
     root.innerHTML=`<style>
@@ -112,22 +130,7 @@
           faces.push(a);
           const svg=a.svg;
           svg.setAttribute('viewBox','16 16 68 68');
-          if(index){
-            const body=svg.querySelector('.body'),surface=body.firstElementChild;
-            const group=document.createElementNS(svg.namespaceURI,'g');
-            group.setAttribute('class','wash');
-            // 색을 얼굴과 기존 반사광 아래에 두고 원화의 윤곽으로 자른다.
-            body.querySelector('path[stroke]').before(group);
-            stops.forEach(([c,x,y,r,opacity],j)=>{
-              const uid=prefix+j;
-              svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}" cx="${x}%" cy="${y}%" r="${r}%">
-                <stop stop-color="${c}" stop-opacity="${opacity}"/><stop offset=".45" stop-color="${c}" stop-opacity="${opacity*.64}"/>
-                <stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`);
-              const path=surface.cloneNode(false);
-              if(j===3)path.setAttribute('class','accent');
-              path.setAttribute('fill','url(#'+uid+')');group.append(path);
-            });
-          }
+          if(index)addWash(svg,prefix,stops);
           slot.append(svg);
         }
         const flash=article.querySelector('.accent');
