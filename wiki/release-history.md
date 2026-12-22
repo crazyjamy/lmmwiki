@@ -6,6 +6,28 @@
 
 # 배포 이력
 
+<a id="public67"></a>
+
+## 2026-12-22 · 공개 67 · 밀집 공간 직접 수령과 보관함 별 찾기
+
+프로젝트 담당자 승인. 테스트판 [cf41be6](https://github.com/crazyjamy/dustgame/commit/cf41be6)(별 목록 즐겨찾기 실험), [4728f80](https://github.com/crazyjamy/dustgame/commit/4728f80)(즐겨찾기와 하단 목록 제거, 보관함 별 찾기, 밀집 공간 직접 수령), [cc64abe](https://github.com/crazyjamy/dustgame/commit/cc64abe)([QA-022](qa-2026-12.md#closed-qa-022-2026-12-22))를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [0d86677](https://github.com/crazyjamy/dustgame/commit/0d86677)·[4c64fd7](https://github.com/crazyjamy/dustgame/commit/4c64fd7)·[f243c2a](https://github.com/crazyjamy/dustgame/commit/f243c2a)다. 첫 커밋의 즐겨찾기는 둘째 커밋에서 제거돼 공개판에 남지 않는다. 충돌은 모듈 캐시 문자열과 DEV 장면 목록뿐이었다. 공개판 문자열을 유지하고 `denseRewards` 장면만 추가했다. `live-star-motion.css` 캐시 문자열은 `-pickups67-qa022`로 올렸다. 빌드 값은 [4959058](https://github.com/crazyjamy/dustgame/commit/4959058)에서 갱신했다.
+
+- 바뀐 점:
+  - 은하계 아래 ‘별과 보상’ 목록 버튼이 없어졌다.
+  - 보관함 → 쉬고 있는 별 → ‘은하계 별 찾기’에서 모든 공간의 별을 이름으로 찾고, 고르면 은하계에서 그 별을 선택한다.
+  - 밀집 공간에서는 골드와 반짝이를 48px 공유 버튼으로 한 번에 한 건씩 받는다. 선택한 별을 먼저 받는다.
+  - [모아의 일괄 수령](currency-adventure.md#moa-price)은 그대로다.
+- 빌드: 1.13.81-f243c2a7-public.67 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50975249782)
+- 공개판 `npm test`: 1111/1111 · 테스트판 `npm test`: 1125/1125 · 테스트판 Vercel success
+- 실서버 `dust.mjs`·`star-directory.mjs`·`live-star-motion.css`·`dev-trip-scenes.mjs`가 커밋과 바이트 단위로 같다. 게임 파일은 `game-27bd9533c1d9589f.mjs`다.
+- 실서버 검증(한영 × 320·375·390·430·1280·1920):
+  - 일반 경로 96화면이 공개 66과 측정값 차이 0이다.
+  - 변경 화면 108단계에서 잘림·겹침·넘침이 0이다. 보관함 별 찾기, 결과 없음, 별 선택 후 은하계, 50마리·12자 별명 목록을 확인했다.
+  - 태양풍 감지기 누름 면적이 정상이다.
+  - 50마리 저장에서 골드 60→91, 반짝이 6→7을 받았다. 새로고침 뒤 유지됐고, 같은 별은 다시 받을 수 없었다(4개 환경). [측정](sources.md#public67)
+- 미확인: 실기기 터치와 반복 수령 피로도, 1280 무간격 자동 탭 누락(12-21 테스트판 기록) 재현.
+- 테스트판 병합: [db025d5](https://github.com/crazyjamy/dustgame/commit/db025d5). 트리는 병합 전 테스트판과 같다.
+
 <a id="public66"></a>
 
 ## 2026-12-21 · 공개 66 · iOS 앱 토스트 위치
