@@ -1,7 +1,9 @@
 // 시각을 직접 샘플링해 탐색과 재생에서 같은 표정과 자세를 보여 준다. 단위는 초.
+window.starBreath=(phase,smooth)=>smooth(phase/.38)-smooth((phase-.43)/.51);
+window.solarBreathing={period:3.8,depth:.031};
 window.mountStarIdle=(root,models,reduced,smooth,create)=>{
   const profiles={
-    crumb:{label:'두리번',period:3.8,depth:.031,offset:.12,focus:1.9,
+    crumb:{label:'두리번',...window.solarBreathing,offset:.12,focus:1.9,
       acts:[1.1,11.6,23.1],blinks:[.64,4.4,9.5,14.8,18.3,22.6,26.8]},
     soot:{label:'꾸벅',period:5.6,depth:.047,offset:1.8,focus:5.1,
       acts:[3.7,17.2],blinks:[2.8,9.1,15.4,22.3,28.5]},
@@ -18,7 +20,7 @@ window.mountStarIdle=(root,models,reduced,smooth,create)=>{
     const p=profiles[id];
     const pulse=(u,a,b,c,d)=>smooth((u-a)/(b-a))-smooth((u-c)/(d-c));
     const phase=((t+p.offset)%p.period)/p.period;
-    const breath=pulse(phase,0,.38,.43,.94)*pulse(t,0,.6,29.3,30);
+    const breath=window.starBreath(phase,smooth)*pulse(t,0,.6,29.3,30);
     const blink=p.blinks.reduce((v,start)=>Math.max(v,pulse((t-start)/(id==='soot'?.38:.21),0,.35,.46,1)),0);
     let x=0,y=0,angle=0,scale=1+p.depth*breath,tip=0,look=[0,0];
     let lids=[blink,blink];

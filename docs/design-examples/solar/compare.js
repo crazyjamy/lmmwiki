@@ -1,6 +1,12 @@
 // 다섯 감정의 비교 시안. 재생과 시간 탐색에서 같은 시각은 항상 같은 자세를 그린다.
 window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
   const root=host.attachShadow({mode:'open'});
+  if(host.localName==='solar-glow'){
+    window.mountSolarGlow(root,reduced,smooth,prefix=>make('happy',prefix,{
+      model:{id:'crumb',shape:'blob'},portrait:individualPortrait
+    }));
+    return;
+  }
   const growth=host.localName==='solar-growth',shapes=host.localName==='star-shapes';
   const idle=host.localName==='star-idle';
   const models=shapes||idle?[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes]:[];
