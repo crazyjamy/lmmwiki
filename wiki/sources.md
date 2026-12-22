@@ -20,6 +20,17 @@
 | 430 안전 영역 아래 7건(skyEnd·farewellReady) | 측정 오탐. 접힌 `details` 안의 숨은 행이 잡혔다. 펼쳐서 끝까지 스크롤하면 마지막 행 아래 끝 858·874px로 안전 영역(898px) 안 |
 | 밀집 공간에서 별 누름 영역이 설치물을 가림 | 지속(QA-014 남은 관찰). 별 50마리 장면에서 설치물마다 직접 누를 수 있는 가장 큰 정사각형이 320에서 2~26px이다. 별을 그린 모양에서만 누르게 바꾸는 방법은 그림이 누름 영역과 크기가 비슷해(PC는 52px 대 44px) 효과가 작거나 오히려 줄어 적용하지 않았다 |
 
+<a id="star-solar-live-source"></a>
+
+## 2026-12-22 · 선택한 Lv.5 솔라의 다섯 감정 3-29단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/solar329-request.md) · [적용 범위](design/motion.md#star-solar-live) · [명령과 결과](../raw/2026-12-22-star-glow/solar329-checks.txt) · [자동 재생 화면](../raw/2026-12-22-star-glow/solar329-live.png)
+
+- 게임 공개 기준 <code>44b5d9c</code>, 테스트 브랜치 기준 <code>9ed0a60</code>. 해당 테스트 버전에서 분리한 로컬 <code>codex/solar-329</code> 커밋 <code>2015546193fe6c3096f7d482bd5d8d4d8872620c</code>에서 web/solar-motion.mjs와 web/live-star-motion.mjs를 연결했다. 비교 화면은 같은 로컬 코드의 감정 계획, 얼굴 보간과 발광을 담은 독립 문서다.
+- <code>npm test</code> 1,140개 통과, 실패·건너뜀 0개. <code>npm run build:web</code> 성공. tests/solar-motion.test.mjs에서 대상 범위, 시작과 끝, 빛의 순서를 검사했다.
+- <code>node scripts/check-solar-motion.mjs</code>로 로컬 Chrome 390px 한국어와 1280px 영어 설정의 임시 장면에서 감정 다섯 개를 직접 호출했다. 얼굴 한 벌, 선택 해제, 정지 표정, 기존 경로와 정상 종료를 확인했다. 실행 전후 저장본의 골드·반짝이·개체별 경험치가 일치했다.
+- 별도 로컬 빌드에서는 denseLife를 9마리로 줄이고 솔라와 로제타를 가까이 배치했다. 390px에서 별도 감정 호출 없이 친구 놀이로 기쁨이 재생되고 임시 얼굴이 사라지는 것을 확인했다. Vercel 일반·DEV 플레이, 실기기, 저장 재접속과 보상 수령 전 과정은 미검증이다. 원격 업로드와 배포는 진행하지 않았다.
+
 <a id="star-integration-source"></a>
 
 ## 2026-12-22 · 별의 표정과 생활 모션 통합 설계 3-28단계
