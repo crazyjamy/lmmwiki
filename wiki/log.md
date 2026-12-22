@@ -46,6 +46,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 지평선에 가려지던 [공통 테두리](design/components.md#shop-tab-states)를 배경 위에 표시했다. [테스트판 fb2faff 비교](sources.md#shop-cover-edge) · 공개판 미반영.
 
+## 2026-12-22 · iPhone 실측과 적용 검토 3-35단계
+
+[실제 iPhone에서의 9·24·50마리 비교](design/motion.md#star-device-live)와 [검사 기록](sources.md#star-device-live-source)을 추가했다. 게임 동작은 그대로 두고 격리된 검사용 도구만 추가했다. 원격 업로드 및 배포는 하지 않았다.
+
 ## 2026-12-22 · 밀집도와 반복 교감 검사 3-34단계
 
 [로컬 비교 결과](design/motion.md#star-density-live)에 9·24·50마리와 54개 선택·수령 조합, 50마리 연속 교감 18회의 [측정 기록](sources.md#star-density-live-source)을 남겼다. 휴대폰 실측은 남아 있다. 게임 동작 변경, 업로드와 배포는 하지 않았다.

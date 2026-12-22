@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [iPhone 실측과 적용 검토](#star-device-live) · [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,28 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-device-live"></a>
+
+### iPhone 실측과 적용 검토 · 3-35단계
+
+2026-12-22 · 고양이 개발자 제니 · 실제 iPhone 18 Pro Safari · 테스트판과 공개판 미배포
+
+[시뮬레이터 교감 화면](../../docs/design-examples/solar/device335-sim.png) · [Mac Chrome과 비교](#star-density-live) · [측정 근거](../sources.md#star-device-live-source)
+
+**현재 발광과 배경 흐림을 유지한다.** 같은 iPhone에서 각 장면을 한 번씩 재생했을 때 기존판과 개선판 모두 화면 갱신 간격의 95%가 17ms 이내였다. 다른 기종이나 장시간 플레이에서도 같은 결과가 나온다고 판단하기에는 표본이 작다.
+
+| 별 수 | 기존 / 개선 p95 | 가장 긴 간격 기존 / 개선 | 개선판 첫 입력 / 두 번째 입력 |
+|---|---|---|---|
+| 9 | 17 / 17ms | 19 / 21ms | 17 / 17ms |
+| 24 | 17 / 17ms | 22 / 19ms | 22 / 29ms |
+| 50 | 17 / 17ms | 51 / 20ms | 26 / 16ms |
+
+**반복 검사** · 개선판에서 50마리를 유지하고 18회 연속 교감을 시작해 화면이 잠기기 전 15회(약 100초)를 측정했다. 잠금 이후 회차는 집계하지 않았다. 회차별 p95 중앙값은 첫 6회 17ms, 마지막 6회 17ms였다. 가장 긴 간격은 52ms였고 50ms 초과는 1회였다. 완료한 회차마다 임시 표정과 발광이 정리됐다. 별도로 실시한 9·24·50마리 단회 비교에서는 도감 이동 뒤 방과 교감 요소가 남지 않았다.
+
+**저장 검사** · 최초 실행에서 임시 저장값을 읽지 못했다. 위 성능 비교와 반복 검사는 메모리 저장으로 격리했다. 실기기 Safari에서 새로고침 후 저장값 보존은 확인하지 못했다. 같은 검사 도구의 로컬 Chrome 저장·복귀 검사는 통과했다.
+
+**측정 범위** · iOS 27.2.1, 402×714, DPR 3, 한국어 일반 효과에서 로컬 빌드를 USB로 전달했다. 누름·뗌·클릭은 자동으로 재현했다. 입력 시간은 이벤트 전달부터 두 번째 화면 갱신 콜백까지다. 손가락의 실제 터치 지연, 기기 온도, 30분 이상 플레이, 저사양 Android와 앱 내 웹뷰는 확인하지 않았다.
 
 <a id="star-density-live"></a>
 

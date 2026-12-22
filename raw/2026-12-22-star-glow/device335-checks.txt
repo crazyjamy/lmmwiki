@@ -1,0 +1,103 @@
+공개 기준 09ca687 · 비교판 0067849 · 개선판 c07fecd · 검사 도구 5c72394
+ℹ tests 1146
+ℹ suites 0
+ℹ pass 1146
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1472.54125
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-337c14b394d79879.mjs 1766226 bytes
+
+iPhone 최초 저장 오류
+{"version": "old", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 50, "i": 0, "variant": "standard", "event": "failed", "reason": "null is not an object (evaluating 'after.gold')"}
+
+iPhone --volatile
+{"version": "old", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 50, "i": 0, "variant": "standard", "event": "complete", "phase": "rest", "phases": [], "load": 425, "clicks": [73, 21], "frames": 405, "p95": 17, "max": 51, "over50": 1, "left": 0}
+{"version": "new", "n": 50, "i": 1, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 1, "variant": "standard", "event": "complete", "phase": "reply", "phases": [{"p": "prepare", "at": 1302}, {"p": "greet", "at": 1549}, {"p": "invite", "at": 3002}, {"p": "reply", "at": 3418}, {"p": "return", "at": 5249}, {"p": "none", "at": 5593}], "load": 388, "clicks": [26, 16], "frames": 404, "p95": 17, "max": 20, "over50": 0, "left": 0}
+{"version": "new", "n": 24, "i": 2, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 24, "i": 2, "variant": "standard", "event": "complete", "phase": "return", "phases": [{"p": "prepare", "at": 1311}, {"p": "greet", "at": 1558}, {"p": "invite", "at": 3009}, {"p": "reply", "at": 3424}, {"p": "return", "at": 5255}, {"p": "none", "at": 5599}], "load": 400, "clicks": [22, 29], "frames": 405, "p95": 17, "max": 19, "over50": 0, "left": 0}
+{"version": "old", "n": 24, "i": 3, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 24, "i": 3, "variant": "standard", "event": "complete", "phase": "rest", "phases": [], "load": 352, "clicks": [17, 17], "frames": 404, "p95": 17, "max": 22, "over50": 0, "left": 0}
+{"version": "old", "n": 9, "i": 4, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 9, "i": 4, "variant": "standard", "event": "complete", "phase": "rest", "phases": [], "load": 346, "clicks": [18, 31], "frames": 405, "p95": 17, "max": 19, "over50": 0, "left": 0}
+{"version": "new", "n": 9, "i": 5, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 9, "i": 5, "variant": "standard", "event": "complete", "phase": "greet", "phases": [{"p": "prepare", "at": 1259}, {"p": "greet", "at": 1505}, {"p": "invite", "at": 2955}, {"p": "reply", "at": 3370}, {"p": "return", "at": 5201}, {"p": "none", "at": 5544}], "load": 350, "clicks": [17, 17], "frames": 404, "p95": 17, "max": 21, "over50": 0, "left": 0}
+
+iPhone --volatile --repeat
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 1, "phase": "prepare", "clicks": [72, 23], "p95": 17, "max": 52, "over50": 1}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 2, "phase": "greet", "clicks": [28, 17], "p95": 17, "max": 21, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 3, "phase": "greet", "clicks": [28, 17], "p95": 17, "max": 20, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 4, "phase": "reply", "clicks": [26, 17], "p95": 17, "max": 33, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 5, "phase": "greet", "clicks": [27, 17], "p95": 17, "max": 22, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 6, "phase": "greet", "clicks": [27, 17], "p95": 17, "max": 21, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 7, "phase": "greet", "clicks": [27, 17], "p95": 17, "max": 21, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 8, "phase": "greet", "clicks": [27, 17], "p95": 17, "max": 21, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 9, "phase": "greet", "clicks": [26, 17], "p95": 17, "max": 22, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 10, "phase": "greet", "clicks": [28, 17], "p95": 17, "max": 21, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 11, "phase": "rest", "clicks": [28, 17], "p95": 17, "max": 21, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 12, "phase": "reply", "clicks": [29, 17], "p95": 17, "max": 20, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 13, "phase": "greet", "clicks": [28, 17], "p95": 17, "max": 20, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 14, "phase": "greet", "clicks": [27, 31], "p95": 17, "max": 20, "over50": 0}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "round": 15, "phase": "greet", "clicks": [28, 17], "p95": 17, "max": 20, "over50": 0}
+
+iPhone --save
+
+
+Chrome --save
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [390, 844, 1]}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "collected"}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [390, 844, 1]}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "reload-ok"}
+
+시뮬레이터 초기 검사와 재시도
+{"version": "old", "n": 50, "i": 0, "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 50, "i": 0, "event": "complete", "load": 1874, "clicks": [50, 62], "frames": 350, "p95": 29, "max": 281, "over50": 6, "left": 0}
+{"version": "new", "n": 50, "i": 1, "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 1, "event": "failed", "reason": "selection"}
+{"version": "new", "n": 50, "i": 1, "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 1, "event": "complete", "phases": [{"p": "prepare", "at": 1571}, {"p": "greet", "at": 1827}, {"p": "invite", "at": 3280}, {"p": "reply", "at": 3697}, {"p": "return", "at": 5528}, {"p": "none", "at": 5872}], "load": 647, "clicks": [45, 44], "frames": 323, "p95": 29, "max": 804, "over50": 9, "left": 0}
+{"version": "new", "n": 24, "i": 2, "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 24, "i": 2, "event": "complete", "phases": [{"p": "prepare", "at": 1897}, {"p": "greet", "at": 2155}, {"p": "invite", "at": 3605}, {"p": "reply", "at": 4029}, {"p": "return", "at": 5860}, {"p": "none", "at": 6202}], "load": 976, "clicks": [42, 33], "frames": 396, "p95": 22, "max": 48, "over50": 0, "left": 0}
+{"version": "old", "n": 24, "i": 3, "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 24, "i": 3, "event": "complete", "phases": [], "load": 295, "clicks": [24, 31], "frames": 402, "p95": 19, "max": 36, "over50": 0, "left": 0}
+{"version": "old", "n": 9, "i": 4, "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 9, "i": 4, "event": "complete", "phases": [], "load": 402, "clicks": [42, 36], "frames": 289, "p95": 34, "max": 246, "over50": 5, "left": 0}
+{"version": "new", "n": 9, "i": 5, "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 9, "i": 5, "event": "complete", "phases": [{"p": "prepare", "at": 1207}, {"p": "greet", "at": 1467}, {"p": "invite", "at": 2923}, {"p": "reply", "at": 3332}, {"p": "return", "at": 5163}, {"p": "none", "at": 5505}], "load": 293, "clicks": [29, 21], "frames": 360, "p95": 25, "max": 40, "over50": 0, "left": 0}
+
+시뮬레이터 효과 분리
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "complete", "phase": "rest", "phases": [{"p": "prepare", "at": 1654}, {"p": "greet", "at": 1902}, {"p": "invite", "at": 3354}, {"p": "reply", "at": 3837}, {"p": "return", "at": 5668}, {"p": "none", "at": 6012}], "load": 728, "clicks": [105, 40], "frames": 377, "p95": 26, "max": 129, "over50": 5, "left": 0}
+{"version": "new", "n": 50, "i": 1, "variant": "noBlur", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 1, "variant": "noBlur", "event": "complete", "phase": "greet", "phases": [{"p": "prepare", "at": 1358}, {"p": "greet", "at": 1603}, {"p": "invite", "at": 3054}, {"p": "reply", "at": 3491}, {"p": "return", "at": 5322}, {"p": "none", "at": 5666}], "load": 447, "clicks": [37, 45], "frames": 386, "p95": 22, "max": 118, "over50": 3, "left": 0}
+{"version": "noGlow", "n": 50, "i": 2, "variant": "noGlow", "event": "start", "size": [402, 714, 3]}
+{"version": "noGlow", "n": 50, "i": 2, "variant": "noGlow", "event": "complete", "phase": "rest", "phases": [{"p": "prepare", "at": 1337}, {"p": "greet", "at": 1581}, {"p": "invite", "at": 3032}, {"p": "reply", "at": 3453}, {"p": "return", "at": 5283}, {"p": "none", "at": 5627}], "load": 423, "clicks": [26, 29], "frames": 405, "p95": 17, "max": 36, "over50": 0, "left": 0}
+{"version": "noGlow", "n": 50, "i": 3, "variant": "noGlow", "event": "start", "size": [402, 714, 3]}
+{"version": "noGlow", "n": 50, "i": 3, "variant": "noGlow", "event": "complete", "phase": "reply", "phases": [{"p": "prepare", "at": 1198}, {"p": "greet", "at": 1442}, {"p": "invite", "at": 2892}, {"p": "reply", "at": 3320}, {"p": "return", "at": 5150}, {"p": "none", "at": 5493}], "load": 286, "clicks": [29, 37], "frames": 395, "p95": 23, "max": 50, "over50": 0, "left": 0}
+{"version": "new", "n": 50, "i": 4, "variant": "noBlur", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 4, "variant": "noBlur", "event": "complete", "phase": "prepare", "phases": [{"p": "prepare", "at": 1254}, {"p": "greet", "at": 1497}, {"p": "invite", "at": 2948}, {"p": "reply", "at": 3382}, {"p": "return", "at": 5213}, {"p": "none", "at": 5556}], "load": 343, "clicks": [34, 22], "frames": 406, "p95": 17, "max": 23, "over50": 0, "left": 0}
+{"version": "new", "n": 50, "i": 5, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 5, "variant": "standard", "event": "complete", "phase": "rest", "phases": [{"p": "prepare", "at": 1175}, {"p": "greet", "at": 1420}, {"p": "invite", "at": 2872}, {"p": "reply", "at": 3296}, {"p": "return", "at": 5127}, {"p": "none", "at": 5470}], "load": 265, "clicks": [27, 29], "frames": 405, "p95": 17, "max": 46, "over50": 0, "left": 0}
+
+시뮬레이터 최종 비교
+{"version": "old", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 50, "i": 0, "variant": "standard", "event": "complete", "phase": "rest", "phases": [], "load": 418, "clicks": [133, 19], "frames": 405, "p95": 17, "max": 74, "over50": 2, "left": 0}
+{"version": "new", "n": 50, "i": 1, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 1, "variant": "standard", "event": "complete", "phase": "greet", "phases": [{"p": "prepare", "at": 1160}, {"p": "greet", "at": 1407}, {"p": "invite", "at": 2858}, {"p": "reply", "at": 3283}, {"p": "return", "at": 5114}, {"p": "none", "at": 5458}], "load": 247, "clicks": [30, 36], "frames": 402, "p95": 17, "max": 52, "over50": 1, "left": 0}
+{"version": "new", "n": 24, "i": 2, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 24, "i": 2, "variant": "standard", "event": "complete", "phase": "prepare", "phases": [{"p": "prepare", "at": 1156}, {"p": "greet", "at": 1399}, {"p": "invite", "at": 2851}, {"p": "reply", "at": 3280}, {"p": "return", "at": 5110}, {"p": "none", "at": 5453}], "load": 244, "clicks": [32, 27], "frames": 406, "p95": 17, "max": 19, "over50": 0, "left": 0}
+{"version": "old", "n": 24, "i": 3, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 24, "i": 3, "variant": "standard", "event": "complete", "phase": "rest", "phases": [], "load": 206, "clicks": [32, 31], "frames": 406, "p95": 17, "max": 20, "over50": 0, "left": 0}
+{"version": "old", "n": 9, "i": 4, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "old", "n": 9, "i": 4, "variant": "standard", "event": "complete", "phase": "rest", "phases": [], "load": 249, "clicks": [27, 39], "frames": 385, "p95": 24, "max": 31, "over50": 0, "left": 0}
+{"version": "new", "n": 9, "i": 5, "variant": "standard", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 9, "i": 5, "variant": "standard", "event": "complete", "phase": "greet", "phases": [{"p": "prepare", "at": 1092}, {"p": "greet", "at": 1335}, {"p": "invite", "at": 2787}, {"p": "reply", "at": 3216}, {"p": "return", "at": 5046}, {"p": "none", "at": 5389}], "load": 183, "clicks": [29, 23], "frames": 386, "p95": 23, "max": 73, "over50": 1, "left": 0}
