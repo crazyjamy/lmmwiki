@@ -1,8 +1,7 @@
 // 시각을 직접 샘플링해 탐색과 재생에서 같은 표정과 자세를 보여 준다. 단위는 초.
 window.starBreath=(phase,smooth)=>smooth(phase/.38)-smooth((phase-.43)/.51);
 window.solarBreathing={period:3.8,depth:.031};
-window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
-  const profiles={
+window.starIdleProfiles={
     crumb:{label:'두리번',...window.solarBreathing,offset:.12,focus:1.9,
       acts:[1.1,11.6,23.1],blinks:[.64,4.4,9.5,14.8,18.3,22.6,26.8]},
     soot:{label:'꾸벅',period:5.6,depth:.047,offset:1.8,focus:5.1,
@@ -16,6 +15,8 @@ window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
     dew:{label:'말랑한 반동',period:4.6,depth:.036,offset:2.2,focus:12,
       acts:[.2,11.2,18.9,26.3],blinks:[2.3,6.8,10,14,17.9,23.5,27.7]}
   };
+window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
+  const profiles=window.starIdleProfiles;
   function pose(id,t){
     const p=profiles[id];
     const pulse=(u,a,b,c,d)=>smooth((u-a)/(b-a))-smooth((u-c)/(d-c));

@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-material-source"></a>
+
+## 2026-12-22 · 여섯 별의 고유 재질 비교 3-7-4단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/materials-request.md) · [위키 시안](design/motion.md#star-materials) · [재질 표현](../docs/design-examples/solar/materials.js) · [공통 조작](../docs/design-examples/solar/depth.js)
+
+[기존 발광](#star-light-source)과 [솔라의 원근감](#solar-depth-source)을 바탕으로 재질마다 반사광과 음영을 달리했다. 재질은 연출 제안이며 실제 광학 계산은 하지 않는다.
+
+[3-7-3과 같은 측정 방식](#solar-depth-source)으로 로컬 Chrome 390×844, 기기 배율 2에서 독립 화면을 5초씩 두 번 관찰했다. 3-7-4 자동 회전과 3-7-2 대기 모션 모두 화면 갱신 콜백 간격의 95백분위는 약 17ms이고 25ms 초과는 없었다. 메인 스레드 작업 시간 비율은 3-7-4에서 11%와 11%, 3-7-2에서 12%와 15%였다. 두 화면의 동작이 달라 재질만의 비용은 분리하지 못했다. 실기기와 밀집 공간의 성능은 미확인이다.
+
 <a id="solar-depth-source"></a>
 
 ## 2026-12-22 · 솔라 원근감과 그림자 비교 3-7-3단계

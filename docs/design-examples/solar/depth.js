@@ -1,6 +1,8 @@
 // 솔라의 앞면을 완만한 구면으로 근사한다. 좌표는 원화의 100×100 공간이다.
-window.mountSolarDepth=(root,reduced,smooth,create)=>{
+window.mountSolarDepth=(root,reduced,smooth,create,models)=>{
   const sizes=window.solarSizes['390×844'][4];
+  let mode=2;
+  const labels=models?models.map(m=>window.starMaterials[m.id].label):['기존 솔라','곡면 무늬','음영과 반사광','얼굴과 그림자'];
   const fields=[['yaw','좌우',-32,32,22],['pitch','상하',-22,22,0],['pattern','무늬 농도',0,100,65],['shadow','바닥 그림자',0,100,65]];
   root.innerHTML=`<style>
     :host{display:block;container-type:inline-size;color:#edf2ff;font-size:14px;line-height:1.5}
@@ -26,17 +28,28 @@ window.mountSolarDepth=(root,reduced,smooth,create)=>{
     @container(max-width:630px){.stage{grid-template-columns:repeat(2,minmax(0,1fr))}.art{height:clamp(145px,48cqi,204px)}
     figcaption{font-size:12px;padding:6px 0}button,select{font-size:13px;padding:4px 7px}article{padding:11px}
     .settings{column-gap:15px}footer{gap:5px}}
+    .views{display:flex;gap:6px;margin-bottom:10px}.views button{flex:1}
+    .six{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .six .art{height:clamp(128px,30cqi,216px)}
+    .six figcaption{word-break:keep-all}
+    @container(max-width:520px){.six figcaption b{display:block;margin:0}.six .art{height:clamp(100px,32cqi,157px)}.views button{padding:5px 1px}}
   </style>
-  <header><select aria-label="솔라 표시 크기"><option value="large">확대 비교</option>
+  ${models?'<div class="views"><button aria-pressed="false">기존 발광</button><button aria-pressed="false">공통 음영</button><button aria-pressed="true">고유 재질</button></div>':''}
+  <header><select aria-label="표시 크기"><option value="large">확대 비교</option>
     ${Object.entries({dock:'교감 패널',room:'은하계',catalog:'별 도감',detail:'별 상세'}).map(([k,v])=>`<option value="${k}">${v} · ${+sizes[k][0].toFixed(2)}px</option>`).join('')}</select>
     <label><input type="checkbox" checked>고유 발광</label></header>
-  <section><div class="stage">${['기존 솔라','곡면 무늬','음영과 반사광','얼굴과 그림자'].map((v,i)=>`<figure><div class="art"></div><figcaption><b>${'ABCD'[i]}</b>${v}</figcaption></figure>`).join('')}</div>
+  <section><div class="stage${models?' six':''}">${labels.map((v,i)=>`<figure><div class="art"></div><figcaption><b>${models?models[i].name:'ABCD'[i]}</b><span>${v}</span></figcaption></figure>`).join('')}</div>
   <article><p></p><div class="settings">${fields.map(([key,label,min,max,v])=>`<label>${label}<output for="${key}"></output><input type="range" aria-label="${label}" id="${key}" min="${min}" max="${max}" value="${v}"></label>`).join('')}</div>
   <footer><button class="play">자동 회전</button><button class="front">정면</button><button class="slow" aria-pressed="false">0.5배속</button></footer></article></section>`;
   const q=s=>root.querySelector(s),play=q('.play'),slow=q('.slow'),glow=q('header input');
   const inputs=fields.map(([name])=>q('#'+name));
   const set=(node,attrs)=>{for(const k in attrs)node.setAttribute(k,attrs[k])};
   const actors=Array.from(root.querySelectorAll('.art'),(box,i)=>{
+    if(models){
+      const model=models[i],actor=create('material-',model);
+      box.append(actor.svg);actor.svg.setAttribute('viewBox','0 0 100 100');
+      return window.makeMaterial(actor,model.id,smooth,set);
+    }
     const uid='volume-'+i,actor=create(uid+'-'),svg=actor.svg;
     const paint=window.makeStarLight('crumb',actor,uid);
     box.append(svg);svg.setAttribute('viewBox','0 0 100 100');
@@ -106,7 +119,8 @@ window.mountSolarDepth=(root,reduced,smooth,create)=>{
     const [yaw,pitch,density,darkness]=inputs.map(el=>+el.value);
     const phase=(time%3.8)/3.8,breath=window.starBreath(phase,smooth);
     const jump=Math.sin(Math.PI*smooth((phase-.31)/.37)),land=Math.sin(Math.PI*smooth((phase-.65)/.19));
-    actors.forEach(draw=>draw(yaw,pitch,breath,jump,land,density/65,darkness/100));
+    if(models)actors.forEach(draw=>draw(yaw/32,pitch/22,time,density/65,darkness/100,glow.checked,mode));
+    else actors.forEach(draw=>draw(yaw,pitch,breath,jump,land,density/65,darkness/100));
     inputs.forEach((el,i)=>el.previousElementSibling.textContent=el.value+(i<2?'°':'%'));
   }
   function stop(){cancelAnimationFrame(frame);frame=0;play.textContent='자동 회전'}
@@ -139,17 +153,30 @@ window.mountSolarDepth=(root,reduced,smooth,create)=>{
   }
   inputs.forEach((el,i)=>el.oninput=()=>{if(i<2)stop();render()});
   glow.onchange=render;
+  const views=root.querySelectorAll('.views button');
+  views.forEach((button,index)=>button.onclick=()=>{
+    mode=index;
+    views.forEach((el,k)=>el.setAttribute('aria-pressed',String(k===mode)));
+    root.querySelectorAll('figcaption span').forEach((el,k)=>el.textContent=mode===2?labels[k]:mode===1?'공통 음영':'기존 발광');
+    render();
+  });
   q('select').onchange=e=>{
     const width=sizes[e.target.value]?.[0];
+    if(models){
+      const stage=q('.stage');
+      stage.style.gridTemplateColumns=width>90?'repeat(2,minmax(0,1fr))':'';
+      stage.querySelectorAll('.art').forEach(box=>box.style.minHeight=width>90?'149px':'');
+    }
     root.querySelectorAll('svg').forEach(svg=>svg.style.width=width?width+'px':'');
   };
-  function mode(){
+  function motionPreference(){
     stop();play.disabled=slow.disabled=reduced.matches;
     q('p').textContent=reduced.matches?'동작 줄이기 · 각도 조절이나 드래그로 비교하세요.':'별 위에서 마우스를 움직이거나 드래그하세요. 자동 회전 중 별을 누르면 직접 조절할 수 있어요.';
+    if(models&&!reduced.matches)q('p').textContent='별 위에서 마우스를 움직이거나 드래그해 보세요. 각도를 고정하고 공통 음영과 고유 재질을 바꿔 볼 수 있어요.';
     if(reduced.matches)time=0;
     render();
   }
-  reduced.addEventListener('change',mode);
+  reduced.addEventListener('change',motionPreference);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
-  mode();
+  motionPreference();
 };
