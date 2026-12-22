@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-density-source"></a>
+
+## 2026-12-22 · 은하계 밀집도와 어린 별 50종 3-10단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/density-request.md) · [어린 별 비교](design/motion.md#star-nursery) · [밀집 비교](design/motion.md#star-density) · [측정 원문](../raw/2026-12-22-star-glow/density-results.txt)
+
+고양이 개발자 제니가 [게임 원본 86e5909](https://github.com/crazyjamy/dustgame/tree/86e5909/web)의 dust-data, dust-character, gift-motion-art에서 [어린 별의 이름과 원화](../scripts/young-stars.mjs)를 추출했다. 대화에서 받은 두 이미지의 웃는 눈과 긴 타원 눈을 참고했다. [눈과 몸의 조합](../docs/design-examples/solar/nursery.js)은 위키 제안이며 원화의 기본 표정은 비교용으로 다시 그렸다.
+
+[기존 크기 측정](../scripts/solar-sizes.mjs)을 다시 실행해 네 화면의 저장값과 일치함을 확인했다. [밀집 시안](../docs/design-examples/solar/density.js)은 3-8의 성체 여섯 종을 사용한다. [측정 스크립트](../scripts/measure-star-density.mjs)로 독립 화면에서 별이 전부 보이게 한 뒤 애정 반응을 측정했다. 메인 스레드 작업 비율은 Chrome의 TaskDuration 증가량을 측정 경과 시간으로 나눈 값이다.
+
 <a id="solar-radiance-source"></a>
 
 ## 2026-12-22 · 솔라 성장별 발광 비교 3-9단계

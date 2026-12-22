@@ -267,6 +267,13 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     actor.draw([x,y,r,sy,eye,lip,accent,gaze*.7,turn,light,beat],extra);
     outline(top,side,feet,tilt);
   }
+  if(host.localName==='star-density'){
+    window.mountDensity(root,scenes,reduced,(model,key,prefix)=>{
+      id=key;
+      return window.makeShapeActor(model,key,make,proportions[key],deform,improved,smooth,true,true,prefix,starLightProfiles[model.id].eye);
+    },smooth);
+    return;
+  }
   if(host.localName==='solar-sizes'){
     window.mountSolarSizes(root,scenes,reduced,(level,key,prefix)=>{
       id=key;
