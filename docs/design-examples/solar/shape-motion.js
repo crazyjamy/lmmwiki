@@ -64,6 +64,13 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
   }
   function render(ms,reduced){
     const t=unique&&!reduced?localTime(ms):ms;
+    if(model.rest?.pose&&!reduced){
+      const {x,y,angle,scale,lids,look,tip,smile}=model.rest.pose;
+      const state=[x,y,angle,scale,0,smile,0,0,0,0,0];
+      actor.draw(state,{lids,look,afterglow:smile,blush:.55*smile});
+      warp(0,0,0,tip);
+      return {t:0,state};
+    }
     if(!t||reduced){
       if(t)actor.still();else actor.draw(actor.idle);
       warp(0,0,0,0);
@@ -116,6 +123,10 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
         }
       }
       if(model.reply&&key==='love')replyOutline=window.starReplyPose(id,t,s,extra,smooth,model.reply);
+      if(model.rest&&key==='love'&&t>2340){
+        extra.afterglow=.78*rise(2340,3000);
+        extra.blush=.55*extra.afterglow;
+      }
       current=s;
       actor.draw(s,extra);
     }};
@@ -214,7 +225,13 @@ function individualPortrait(id,key,svg,{eyeShape,mix},eyeProfile,smallFace){
     const emphasis=joy?smile:lip;
     const goal=style[key];
     const transition=joy?mix(style.rest,style.love,lip):style.rest;
-    const [w,cy,upper,lower]=mix(transition.slice(0,4),goal.slice(0,4),emphasis);
+    let [w,cy,upper,lower]=mix(transition.slice(0,4),goal.slice(0,4),emphasis);
+    if(extra.afterglow){
+      w+=1.25*extra.afterglow;
+      cy-=.85*extra.afterglow;
+      upper+=1.35*extra.afterglow;
+      lower+=1.35*extra.afterglow;
+    }
     const tilt=(transition[4]||0)*(1-emphasis)+(goal[4]||0)*emphasis;
     const x=50+(id==='mint'?.75:0);
     const center=cy+(key==='sad'&&extra.mouth?(extra.mouth[1]-(57+2*lip))*.7:0);

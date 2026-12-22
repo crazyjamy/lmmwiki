@@ -32,6 +32,15 @@
 - 프로젝트 담당자가 공유한 이미지 5장은 첨부 순서대로 보관한다. 시안은 기존 여섯 별과 직접 그린 대기·행성으로 구성했다.
 - 테스트판 1554e12의 [성장 구간과 이전 저장](https://github.com/crazyjamy/dustgame/blob/1554e12/web/rooms.mjs#L52-L70), [공방](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-looks.mjs), [배치 좌표](https://github.com/crazyjamy/dustgame/blob/1554e12/web/room-layout.mjs), [배경](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-theme.css#L1419-L1469)을 읽었다. 게임 플레이와 레벨별 실화면은 미검증이다.
 
+<a id="star-rest-source"></a>
+
+## 2026-12-22 · 자연 행동과 감정의 여운 3-24단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/rest-request.md) · [위키 시안](design/motion.md#star-rest) · [자연 행동](../docs/design-examples/solar/rest.js) · [직접 교감](../docs/design-examples/solar/focus.js) · [검사 절차](../scripts/verify-star-rest.mjs) · [검사 결과](../raw/2026-12-22-star-glow/rest-checks.txt)
+
+- 3-3의 호흡과 고유 행동, 3-22의 답례를 연결했다. 시안의 휴식 시간은 2초에 호흡 주기의 65%와 무작위 0~3초를 더한다. 여운은 1.2초에 호흡 주기의 30%를 더한다.
+- 로컬 Chrome에서 320px 터치와 860px 클릭, 각 폭에서 여섯 별과 세 배경을 조합해 고유 행동, 멈춤, 복귀, 미응답, 미소의 소멸을 검사했다. 공개 67의 고정 화면을 사용했으며 여러 별의 동시 구동 성능은 측정하지 않았다.
+
 <a id="star-age-source"></a>
 
 ## 2026-12-22 · 자라면서 달라지는 답례 3-23단계

@@ -1,7 +1,9 @@
 // 3-20 · 배경 한 장에만 고정 블러를 주고 선택과 복귀 때 불투명도만 바꾼다.
 window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
   const age=root.host.localName==='star-age';
-  const reply=age||root.host.localName==='star-reply';
+  const living=root.host.localName==='star-rest';
+  const rest=living?{}:null;
+  const reply=living||age||root.host.localName==='star-reply';
   let level=5;
   const pace=()=>level===6?1.25:1;
   const direct=reply||root.host.localName==='star-touch';
@@ -72,7 +74,10 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     <div class="row"><select aria-label="선택한 별">${models.map(m=>`<option>${m.name}</option>`).join('')}</select>
     <select class="count" aria-label="배치 수">${[9,24,50].map(n=>`<option value="${n}">${n}마리</option>`).join('')}</select></div>
     ${age?`<select class="level" aria-label="성장 단계">${solarStages.map(s=>`<option>${s.name}</option>`).join('')}</select>`:''}
-    ${reply?`<div class="row" ${age?'hidden':''}><button class="original" aria-pressed="false">3-21 기존</button><button class="personal" aria-pressed="true">성격별</button></div>
+    ${living?`<div class="row"><b>자연 행동</b><span class="watch" style="margin-left:auto;color:#ffdf97"></span></div>
+    <div class="row"><button class="next">다음 행동</button><button class="pause">잠시 멈춤</button></div>
+    <button class="preview">답례와 여운 보기</button>`:''}
+    ${reply&&!living?`<div class="row" ${age?'hidden':''}><button class="original" aria-pressed="false">3-21 기존</button><button class="personal" aria-pressed="true">성격별</button></div>
     <div><div class="row"><button class="preview">답례만 보기</button><output class="stamp"></output></div>
     <input aria-label="답례 시점" type="range" min="0" max="2200" class="scrub" value="0"></div>`:''}
     <div><div class="row"><b>배경 흐림</b><label ${direct?'hidden':''}><input type="checkbox" class="portraitCheck">패널 초상</label></div>
@@ -98,8 +103,8 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     if(q('.portraitCheck').checked)actors.push([17,18,34]);
     panel.classList.toggle('portrait',actors.length===2);
     actors=actors.map(([x,y,w],i)=>{
-      const uid=(age?'age-room-':reply?'reply-':direct?'touch-':'focus-')+i+'-',small=w<=34;
-      const actor=level<5?ageResponse(model,level,uid,smooth,n,key):create({...model,smallFace:small,reply:personal?n:0},key,uid);
+      const uid=(living?'rest-':age?'age-room-':reply?'reply-':direct?'touch-':'focus-')+i+'-',small=w<=34;
+      const actor=level<5?ageResponse(model,level,uid,smooth,n,key):create({...model,rest,smallFace:small,reply:personal?n:0},key,uid);
       const svg=actor.svg;
       svg.setAttribute('viewBox','0 0 100 100');
       svg.style.cssText=`left:${x}px;top:${i?y:y-320}px;width:${w}px;height:${w}px`;
@@ -120,13 +125,21 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     const still=reduced.matches;
     const u=still?Number(phase===1||phase===2):smooth((time-350)/up)-smooth((time-5200)/down);
     const t=quiet||time===6000?0:time%3000;
+    if(rest?.from){
+      // 반응이 시작되기 전의 짧은 대기 구간 안에서 이전 자세를 푼다.
+      const a=rest.from,k=1-smooth(time/actors[0].delay);
+      rest.pose={...a,scale:1+(a.scale-1)*k,look:a.look.map(v=>v*k),
+        lids:a.lids.map((v,i)=>model.id==='night'||(model.id==='mint'&&i)?1:v*k)};
+      for(const field of ['x','y','angle','tip','smile'])rest.pose[field]*=k;
+      if(!k)rest.from=rest.pose=null;
+    }
     for(const actor of actors){
       if(reply&&level>=5&&still&&u&&key==='love'){
         // 동작 줄이기에서는 별의 대표 자세 한 장만 표시한다.
         actor.render(actor.delay+starReplies[model.id][1]/actor.rate,false);
       }else actor.render(still?(u?3000:0):t,still);
     }
-    if(reply){
+    if(reply&&!living){
       const stamp=Math.round(Math.max(0,Math.min(2200,time-3000))*pace());
       q('.scrub').max=2200*pace();
       q('.scrub').value=stamp;
@@ -196,11 +209,20 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
       act.textContent=label;hit.setAttribute('aria-label',model.name+' · '+label);
       for(const b of [hit,act])b.setAttribute('aria-disabled',String(locked));
     }
-    function cancel(){cancelAnimationFrame(frame);clearTimeout(wait)}
-    function reset(){
+    const idle=living?makeRestLoop(root,reduced,smooth,pose=>{
+      rest.pose=pose;
+      actors[0].render(0,false);
+    }):null;
+    function cancel(){
+      cancelAnimationFrame(frame);clearTimeout(wait);
+      idle?.stop();
+      if(rest)rest.from=rest.pose=null;
+    }
+    function reset(linger=false){
       cancel();sky.dataset.reduced=String(reduced.matches);time=0;scene();
-      if(reply)q('.scrub').disabled=reduced.matches;
+      if(reply&&!living)q('.scrub').disabled=reduced.matches;
       status('ready',model.name+'의 첫인사',age?ageHint(model.id,level):personal?starReplies[model.id][0]:'점선 안의 별을 누르면 동전과 반짝이가 잠시 사라져요.','인사하기');
+      idle?.start(model.id,n,linger===true);
     }
     function animate(from,to,duration,done,quiet=false){
       const start=performance.now();
@@ -222,11 +244,14 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     function respond(){
       status('reply',model.name+'의 답례',age?ageHint(model.id,level):personal?starReplies[model.id][0]:'애정 표현이 끝나면 원래 자리로 돌아가요.','교감 중',true);
       if(reduced.matches){draw(3800);wait=setTimeout(reset,850)}
-      else animate(3000,6000,3000*pace(),reset);
+      else animate(3000,6000,3000*pace(),()=>reset(true));
     }
     function press(){
       if(state==='sample'){respond();return}
       if(state==='ready'){
+        const previous=rest?.pose;
+        cancel();
+        if(rest)rest.from=previous;
         status('greet','반가워요','인사를 마치면 한 번 더 누를 수 있어요.','인사 중',true);
         if(reduced.matches){draw(1450);invite()}
         else animate(0,1450,1450,()=>{invite();animate(1450,2999,1549,()=>{})});
@@ -234,7 +259,7 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
         cancel();respond();
       }
     }
-    if(reply){
+    if(reply&&!living){
       function freeze(ms){
         cancel();draw(3000+ms/pace());
         status('sample',model.name+'의 답례',age?ageHint(model.id,level):personal?starReplies[model.id][0]:'기존 하트 눈과 두 번의 박동을 살펴보세요.','다시 보기');
@@ -251,6 +276,7 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
         else draw(time);
       };
     }
+    if(living)q('.preview').onclick=()=>{cancel();respond()};
     hit.onclick=act.onclick=press;
     q('.back').onclick=reset;
     for(const el of all('select'))el.onchange=reset;

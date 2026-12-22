@@ -15,13 +15,10 @@ window.starIdleProfiles={
     dew:{label:'말랑한 반동',period:4.6,depth:.036,offset:2.2,focus:12,
       acts:[.2,11.2,18.9,26.3],blinks:[2.3,6.8,10,14,17.9,23.5,27.7]}
   };
-window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
-  const profiles=window.starIdleProfiles;
-  function pose(id,t){
-    const p=profiles[id];
+window.sampleStarIdle=(id,t,smooth,p=window.starIdleProfiles[id],continuous=false)=>{
     const pulse=(u,a,b,c,d)=>smooth((u-a)/(b-a))-smooth((u-c)/(d-c));
     const phase=((t+p.offset)%p.period)/p.period;
-    const breath=window.starBreath(phase,smooth)*pulse(t,0,.6,29.3,30);
+    const breath=window.starBreath(phase,smooth)*(continuous?1:pulse(t,0,.6,29.3,30));
     const blink=p.blinks.reduce((v,start)=>Math.max(v,pulse((t-start)/(id==='soot'?.38:.21),0,.35,.46,1)),0);
     let x=0,y=0,angle=0,scale=1+p.depth*breath,tip=0,look=[0,0];
     let lids=[blink,blink];
@@ -62,7 +59,9 @@ window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
       }
     });
     return {x,y,angle,scale,lids,look,tip,breath};
-  }
+  };
+window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
+  const profiles=window.starIdleProfiles;
   root.innerHTML=`<style>
     :host{display:block;color:#edf4ff;line-height:1.5;container-type:inline-size}
     *{box-sizing:border-box}
@@ -103,7 +102,7 @@ window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
   });
   function render(t){
     time=Math.min(30,t);
-    for(const {id,actor} of actors)actor.drawIdle(pose(id,still?0:time));
+    for(const {id,actor} of actors)actor.drawIdle(sampleStarIdle(id,still?0:time,smooth));
     range.value=Math.round(time*1000);
     q('.time output').textContent=time.toFixed(2)+' / 30초';
     range.setAttribute('aria-valuetext',time.toFixed(2)+'초');
