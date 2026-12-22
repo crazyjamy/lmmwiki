@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="public70"></a>
+
+## 2026-12-22 · 공개 70 검증
+
+[승인 원문](../raw/2026-12-22-public70/request.md) · [공개 이력](release-history.md#public70) · [실제 공방 입구](../raw/2026-12-22-public70/public70-390ko.png) · [모바일 탭](../raw/2026-12-22-public70/shop-pub70320en.png)
+
+- 공개판 첫 `npm test`에서 CSS 파일 검사 1건이 새 캐시 키를 인식하지 못했다. 검사식을 고치고 세 번째 스타일 키 검증을 추가했다. 최종 1,124건 통과, 실패와 건너뜀 0건. `npm run test:design:browser` 5개 너비 한영 통과, `npm run build:web` 성공.
+- [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/51009898620) 후 공개 서버에서 VERSION.json, index.html, game-2429339c5312e1c5.mjs, galaxy-looks.css, galaxy-theme-3.css, shop-compact.css를 로컬 결과와 바이트 단위로 대조해 일치했다.
+- 공개 Chrome 320px 영어, 390px 한국어, 1280px 한영에서 첫 진입 → 별 선택 → 상점 → 홈 복귀와 새로고침을 확인했다. 공방 테두리는 지평선 위 1px, 불투명도 5%, 반경 16px이었다. DEV 주소로도 연습 모드가 열리지 않았다.
+- 상점 배치는 320·375·390·430·480·481·581·768·1280px 한영, 탭 고정과 키보드 전환은 7개 너비 한영, 퀘스트·이야기·잠긴 공방의 성장 지도 이동은 4개 너비 한영에서 확인했다.
+- 병합 후 테스트판 `npm test` 1,138건 통과, 실패·건너뜀 0건. 일반 및 DEV에서 공방 배경 장착, 10단계 지평선, 공간 이동과 재접속을 확인했다. DEV 종료 후 일반 기록은 Lv.1, 별 1개, 골드 60을 유지했다. 공개판의 해금 후 장착과 실제 모바일 기기 검증은 미실시했다.
+
 <a id="shop-cover-edge"></a>
 
 ## 2026-12-22 · 별빛 공방 입구 테두리

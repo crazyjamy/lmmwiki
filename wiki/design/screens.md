@@ -688,7 +688,7 @@
 
 <a id="shop-tabs-clear"></a>
 
-### 2026-12-22 · 작은 상점의 투명한 분류 탭 (테스트판)
+### 2026-12-22 · 작은 상점의 투명한 분류 탭 (공개 70)
 
 [컴포넌트 가이드에서 상태별 기준 보기](components.md#shop-tab-states)
 
@@ -696,7 +696,7 @@
 
 <a id="shop-horizon"></a>
 
-### 2026-12-22 · 작은 상점 탭과 설치물 버튼, 별빛 공방 입구 (테스트판)
+### 2026-12-22 · 작은 상점 탭과 설치물 버튼, 별빛 공방 입구 (공개 70)
 
 [변경 전](../../raw/2026-12-22-shop-horizon/before581ko.png) · [변경 후](../../raw/2026-12-22-shop-horizon/live581ko.png) · [320px 영어](../../raw/2026-12-22-shop-horizon/live320en.png) · [검증 기록](../sources.md#shop-horizon-source)
 

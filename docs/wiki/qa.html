@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 0건</strong> · P0 0건 · P1 0건 · P2 0건 · 점검 계획 0건 · 누적 해결 기록 24건</p>
-<p><strong>번호 찾기</strong> · <a href="#qa-months">2026년 12월 해결 24건</a> · <strong>다음 번호 QA-025</strong></p>
+<p><strong>진행 0건</strong> · P0 0건 · P1 0건 · P2 0건 · 점검 계획 0건 · 누적 해결 기록 25건</p>
+<p><strong>번호 찾기</strong> · <a href="#qa-months">2026년 12월 해결 25건</a> · <strong>다음 번호 QA-026</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -39,10 +39,10 @@
 </thead>
 <tbody>
 <tr>
-<td>QA-025</td>
-<td>P3 · UI</td>
-<td>공개 대기</td>
-<td>2026-12-22 디자인 검사에서 발견. 모바일 상점 분류 탭(480px 이하)에서 탭 안쪽 좌우 여백이 0이라, 이름이 두 줄로 꺾이는 탭(‘은하계 꾸미기’, ‘Expedition materials’)은 아이콘이 탭 가장자리에 붙고 탭마다 아이콘 위치가 달랐다. 한영 320·375·390·430에서 같고, 공개 69에도 같은 규칙이 있다(공개판 화면은 미측정). <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa025/qa025-before-1abb429-ko-320.png">수정 전 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa025/qa025-before-1abb429-en-390.png">수정 전 390</a>. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/9082f1c">9082f1c</a>에서 아이콘을 이름 위에 두고 위쪽 정렬, 좌우 여백 <code>--space-caption</code>을 주었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa025/qa025-after-9082f1c-ko-320.png">수정 후 ko 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa025/qa025-after-9082f1c-en-320.png">수정 후 en 320</a>. <code>npm test</code> 1135/1135, Vercel 성공, 배포 화면 8개 환경 확인. 탭 높이가 늘어 상점 목록이 조금 내려가지만 끝까지 스크롤하면 하단 메뉴에 가린 조작 대상 0. <a href="sources.html#qa025-20261222">측정</a> · 다음 조치: 공개 반영 시 공개판 화면 재확인</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>현재 진행 중인 개별 항목 없음</td>
 </tr>
 </tbody>
 </table></div>
@@ -169,16 +169,16 @@
 <p>원래 문제가 발생한 조건에서 수정 결과를 확인한 날을 기준으로 보관한다. 같은 문제가 재발하면 이전 검증 기록을 남겨 두고 <a href="#issues">진행 목록</a>에 같은 번호를 다시 등록한다.</p>
 <h3 id="최근-해결-5건">최근 해결 5건</h3>
 <ul>
+<li>2026-12-22 · <a href="qa-2026-12.html#closed-qa-025-2026-12-22">QA-025</a> · 작은 상점의 모바일 분류 탭 정렬</li>
 <li>2026-12-22 · <a href="qa-2026-12.html#closed-qa-024-2026-12-22">QA-024</a> · 상단 재화와 상점의 자릿수 구분 불일치</li>
 <li>2026-12-22 · <a href="qa-2026-12.html#closed-qa-023-2026-12-22">QA-023</a> · 생활 수첩을 닫으면 설정 안내가 자동으로 표시됨</li>
 <li>2026-12-22 · <a href="qa-2026-12.html#closed-qa-022-2026-12-22">QA-022</a> · 밀집 공간 공유 수령 버튼이 태양풍 감지기를 덮음</li>
 <li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-021-2026-12-21">QA-021</a> · 나리 문서의 별의 부탁 반짝이 수치가 계산식과 다름</li>
-<li>2026-12-21 · <a href="qa-2026-12.html#closed-qa-020-2026-12-21">QA-020</a> · 영어 완성 엽서의 돌아가기 버튼이 ‘Starlit window 로’로 표시됨</li>
 </ul>
 <p><a id="qa-months"></a></p>
 <h3 id="월별-기록">월별 기록</h3>
 <ul>
-<li><a href="qa-2026-12.html">2026년 12월</a> · 24건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-002-2026-12-21">QA-002</a> · <a href="qa-2026-12.html#closed-qa-003-2026-12-21">QA-003</a> · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · <a href="qa-2026-12.html#closed-qa-005-2026-12-21">QA-005</a> · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · <a href="qa-2026-12.html#closed-qa-007-2026-12-21">QA-007</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a> · <a href="qa-2026-12.html#closed-qa-016-2026-12-21">QA-016</a> · <a href="qa-2026-12.html#closed-qa-017-2026-12-21">QA-017</a> · <a href="qa-2026-12.html#closed-qa-018-2026-12-21">QA-018</a> · <a href="qa-2026-12.html#closed-qa-019-2026-12-21">QA-019</a> · <a href="qa-2026-12.html#closed-qa-020-2026-12-21">QA-020</a> · <a href="qa-2026-12.html#closed-qa-021-2026-12-21">QA-021</a> · <a href="qa-2026-12.html#closed-qa-022-2026-12-22">QA-022</a> · <a href="qa-2026-12.html#closed-qa-023-2026-12-22">QA-023</a> · <a href="qa-2026-12.html#closed-qa-024-2026-12-22">QA-024</a></li>
+<li><a href="qa-2026-12.html">2026년 12월</a> · 25건 · <a href="qa-2026-12.html#closed-qa-001-2026-12-18">QA-001</a> · <a href="qa-2026-12.html#closed-qa-002-2026-12-21">QA-002</a> · <a href="qa-2026-12.html#closed-qa-003-2026-12-21">QA-003</a> · <a href="qa-2026-12.html#closed-qa-004-2026-12-21">QA-004</a> · <a href="qa-2026-12.html#closed-qa-005-2026-12-21">QA-005</a> · <a href="qa-2026-12.html#closed-qa-006-2026-12-21">QA-006</a> · <a href="qa-2026-12.html#closed-qa-007-2026-12-21">QA-007</a> · <a href="qa-2026-12.html#closed-qa-008-2026-12-20">QA-008</a> · <a href="qa-2026-12.html#closed-qa-009-2026-12-19">QA-009</a> · <a href="qa-2026-12.html#closed-qa-010-2026-12-20">QA-010</a> · <a href="qa-2026-12.html#closed-qa-011-2026-12-20">QA-011</a> · <a href="qa-2026-12.html#closed-qa-012-2026-12-20">QA-012</a> · <a href="qa-2026-12.html#closed-qa-013-2026-12-20">QA-013</a> · <a href="qa-2026-12.html#closed-qa-014-2026-12-20">QA-014</a> · <a href="qa-2026-12.html#closed-qa-015-2026-12-21">QA-015</a> · <a href="qa-2026-12.html#closed-qa-016-2026-12-21">QA-016</a> · <a href="qa-2026-12.html#closed-qa-017-2026-12-21">QA-017</a> · <a href="qa-2026-12.html#closed-qa-018-2026-12-21">QA-018</a> · <a href="qa-2026-12.html#closed-qa-019-2026-12-21">QA-019</a> · <a href="qa-2026-12.html#closed-qa-020-2026-12-21">QA-020</a> · <a href="qa-2026-12.html#closed-qa-021-2026-12-21">QA-021</a> · <a href="qa-2026-12.html#closed-qa-022-2026-12-22">QA-022</a> · <a href="qa-2026-12.html#closed-qa-023-2026-12-22">QA-023</a> · <a href="qa-2026-12.html#closed-qa-024-2026-12-22">QA-024</a> · <a href="qa-2026-12.html#closed-qa-025-2026-12-22">QA-025</a></li>
 </ul>
 <p><a id="rules"></a></p>
 <h2 id="기록-기준">기록 기준</h2>
