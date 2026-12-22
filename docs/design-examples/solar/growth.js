@@ -155,5 +155,5 @@ window.makeYoungSolar=(level,{smooth,eyeShape},prefix='')=>{
       set(mouth,{d:`M47 58Q50 ${61+curve*amount} 53 58`});
     }
   }
-  return {svg,draw};
+  return {svg,draw,surface,light,mouth};
 };

@@ -24,10 +24,11 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     }));
     return;
   }
-  const integrated=host.localName==='star-reactions';
+  const radiance=host.localName==='solar-radiance';
+  const integrated=radiance||host.localName==='star-reactions';
   const growth=host.localName==='solar-growth',shapes=integrated||host.localName==='star-shapes';
   const lighting=host.localName==='star-light',idle=host.localName==='star-idle'||lighting;
-  const models=shapes||idle?[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes]:[];
+  const models=radiance?window.solarStages:shapes||idle?[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes]:[];
   if(idle){
     window.mountStarIdle(root,models,reduced,smooth,model=>
       window.makeShapeActor(model,'happy',make,{},deform,null,smooth,true,false,lighting?'lit-':'idle-'),lighting?window.mountStarLight:null);
@@ -65,7 +66,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     love:'Lv.3은 한 번, Lv.4부터 두 번 두근거려요. Lv.6은 눈웃음을 지으며 천천히 몸을 기울여요.'
   };
   const reactionEnd=1800, cycle=reactionEnd+1200, matureRate=1.25;
-  const duration=growth?cycle*matureRate:cycle;
+  const duration=growth||radiance?cycle*matureRate:cycle;
   // 100 단위 원화 좌표에서 오른쪽 얼굴만 조정한다.
   const proportions={
     happy:{smileLift:1.1},angry:{browGap:5.55},sad:{browGap:5.65},
@@ -112,6 +113,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     .heads small,.body-only small,.body-only .face{display:none}
     .levels span{display:block;font-size:12px;font-weight:400;color:#a9d1ff;font-variant-numeric:tabular-nums}
     @container(max-width:420px){.levels span,.levels small{font-size:11px}.face-tools button{padding:4px}}
+    @container(max-width:360px){:host(solar-radiance) .levels div{font-size:12px}}
     .integrated{background:#111a2e}
     .integrated div{background:radial-gradient(ellipse at 50% 116%,#34305a,transparent 66%);overflow:hidden}
     .silent .mouth,.silent .tongue{display:none}
@@ -302,6 +304,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     const phase=shapes&&unique&&time&&!reduced.matches&&time<duration?scenes[id][0]+' · 고유 모션':!time?'기본 얼굴':reduced.matches?'최종 표정':time===duration?'마무리':time>cycle?(one('input.short').checked?'마무리':'Lv.6 · 호흡'):time>reactionEnd?'호흡':labels[cuts.filter(c=>time>=c).length];
     if(shapes){
       const description=reduced.matches?'동작 줄이기가 켜져 있어 기본 표정과 최종 표정만 보여요.':
+        radiance?window.radianceHint(id,time,options.glow.checked):
         integrated?(time?(!options.glow.checked?'자체 발광을 껐어요. 원화 위에서 표정과 몸짓을 확인하세요.':id==='love'&&!options.symbol.checked?'몸의 박동을 따라 빛이 두 번 퍼져요. 두 번째 박동은 첫 번째보다 작아요.':window.starReactionNotes[id][0]):'감정에 마우스를 올리거나 탭해 보세요. ‘대표 순간’에서 감정색과 자체 발광을 따로 꺼 볼 수 있어요.'):
         unique&&!one('.only').checked?(time?motionNotes[id]:'감정에 마우스를 올리거나 탭하세요. 숫자는 반응 시작까지 걸리는 시간과 주요 동작의 속도예요.'):
         time?(unique&&individual&&id==='happy'?'움브라는 천천히 깜빡이고, 로제타는 두 눈을 접어요. 루나는 한쪽만 찡긋해요.':individual?faceNotes[id]:shapeNotes[id]):'기본 얼굴에서 눈 사이 간격과 입꼬리를 비교해 보세요. 감정을 고르면 여섯 별이 함께 반응해요.';
@@ -328,6 +331,11 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     last=performance.now();play.textContent='일시정지';frame=requestAnimationFrame(tick);
   }
   function buildFaces(){
+    if(radiance){
+      ensemble=window.buildRadiance(root,id,options,{smooth,eyeShape},cycle,matureRate,prefix=>
+        window.makeShapeActor({id:'crumb',shape:'blob'},id,make,proportions[id],deform,improved,smooth,true,true,prefix,starLightProfiles.crumb.eye));
+      return;
+    }
     ensemble=models.map(model=>window.makeShapeActor(model,id,make,proportions[id],deform,improved,smooth,individual,unique,
       integrated?'reaction-':'shape-',integrated?starLightProfiles[model.id].eye:null));
     root.querySelectorAll('.pair div').forEach((el,i)=>{
@@ -383,7 +391,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     one('.color').onchange=e=>one('.pair').classList.toggle('no-color',!e.target.checked);
     one('.mouthToggle').onchange=e=>one('.pair').classList.toggle('silent',!e.target.checked);
     one('.glow').onchange=one('.symbol').onchange=()=>render(time);
-    one('.peak').onclick=()=>{render(window.starReactionNotes[id][1]);stop()};
+    one('.peak').onclick=()=>{render(radiance?window.radiancePeak[id]:window.starReactionNotes[id][1]);stop()};
     one('.reset').textContent='기본 표정';
     one('.pair').classList.add('integrated');
   }else if(shapes){

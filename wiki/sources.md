@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="solar-radiance-source"></a>
+
+## 2026-12-22 · 솔라 성장별 발광 비교 3-9단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/growth-request.md) · [성장 정책](dust-growth.md) · [위키 시안](design/motion.md#solar-radiance) · [어린 솔라](../docs/design-examples/solar/growth.js) · [성장별 발광](../docs/design-examples/solar/radiance.js) · [성체의 감정 반응](../docs/design-examples/solar/reactions.js)
+
+고양이 개발자 제니가 기존 성장 원화와 3-8의 솔라를 연결했다. Chrome 데스크톱과 320px 터치 에뮬레이션에서 다섯 감정의 재생, 대표 순간, 표시 전환, 초기화와 동작 줄이기를 확인했다. 50ms 간격으로 눈과 입의 경계가 몸 안에 있는지 검사했다. 실제 기기 성능과 게임 적용 수치는 확정하지 않았다.
+
 <a id="star-reactions-source"></a>
 
 ## 2026-12-22 · 셀레네 윤곽과 감정별 발광 통합 3-8단계

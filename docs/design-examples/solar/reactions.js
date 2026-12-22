@@ -6,8 +6,8 @@ window.starReactionNotes={
   surprise:['눈을 뜨며 짧게 빛나요. 놀란 뒤 한 번 더 살필 때는 빛이 잦아들어요.',485],
   love:['하트 눈과 함께 빛이 두 번 퍼져요. 두 번째 박동은 첫 번째보다 작아요.',875]
 };
-window.connectStarReaction=(actor,id,key,options,smooth)=>{
-  const {svg,render}=actor,uid='pulse-'+id,find=s=>svg.querySelector(s);
+window.connectStarReaction=(actor,id,key,options,smooth,uid='pulse-'+id,mature=false)=>{
+  const {svg,render}=actor,find=s=>svg.querySelector(s);
   const set=(el,attrs)=>{for(const k in attrs)el.setAttribute(k,attrs[k])};
   const paint=window.makeMaterial(actor,id,smooth,set,uid);
   const face=find('.face'),tint=find('.tint'),body=find('.color'),light=find('.light');
@@ -65,7 +65,13 @@ window.connectStarReaction=(actor,id,key,options,smooth)=>{
     });
     if(key==='angry')brows.forEach(el=>el.setAttribute('opacity',+el.getAttribute('opacity')*(1-mix)));
     if(on){
-      const halo=.22+.28*power+.37*spread+.16*edge;
+      // 성장 완료 시에는 기존 정점보다 어두운 잔광만 남긴다.
+      let boost=.28*power+.37*spread+.16*edge;
+      if(mature&&key!=='sad'){
+        const start=key==='surprise'?390:key==='angry'?600:870;
+        boost=Math.max(boost,.14*pulse(start-150,start,start+80,start+1050));
+      }
+      const halo=.22+boost;
       const radius=1+.19*spread+.035*power;
       set(haze,{opacity:Math.max(.015,halo),transform:`translate(50 50) scale(${radius}) translate(-50 -50)`});
       set(light,{opacity:.68+.31*power+.10*breath});
