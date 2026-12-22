@@ -69,6 +69,7 @@
     draw(0);
     return {svg,draw};
   }
+  window.youngPortrait=portrait;
   for(const host of document.querySelectorAll('star-nursery')){
     const root=host.attachShadow({mode:'open'}),one=s=>root.querySelector(s);
     const reduced=matchMedia('(prefers-reduced-motion: reduce)');

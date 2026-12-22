@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-palette-source"></a>
+
+## 2026-12-22 · 어린 별 색상 참고 비교
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/palette-request.md) · [위키 비교](design/motion.md#star-palette) · [여섯 종의 색 배치](../docs/design-examples/solar/palette.js)
+
+고양이 개발자 제니가 대화에 첨부된 세 이미지의 색 번짐과 명암, 색 대비 방식을 참고했다. 색상값과 위치는 [기존 어린 별](#star-density-source)에 맞춰 새로 정한 제안이다. 이미지 파일은 시안에 포함하지 않았다.
+
 <a id="star-density-source"></a>
 
 ## 2026-12-22 · 은하계 밀집도와 어린 별 50종 3-10단계
