@@ -15,6 +15,20 @@
       [['#25235c',48,40,70,.91],['#497dff',81,32,52,.87],['#ff986f',31,94,32,.72]]]
   ];
   const methods=['넓게 번지는 색','한쪽에 맺히는 빛','작은 보색 포인트'];
+  // 바탕 두 색과 한쪽 반사광, 웃음의 정점에서만 더하는 보색, 반응 시간
+  const blends={
+    crumb:['살구와 꿀빛','금빛 위로 살구빛이 번지고, 웃을 때 아래에 연보라가 스쳐요.',recipes[0][4],['#9e84ff',75,94,36,.74],1160],
+    pink:['복숭아와 라일락','복숭아색에 연보라가 섞여요. 왼쪽 볼 아래로 민트빛이 스쳐요.',
+      [...recipes[1][4].slice(0,2),['#fff1bd',4,63,34,.86]],['#72ffee',27,97,32,.85],1300],
+    soot:['보라와 남빛','한쪽 눈을 접을 때 보랏빛 가장자리에 살구색이 맺혀요.',
+      [['#221945',55,43,53,.92],['#766add',26,92,65,.75],['#c2abff',3,46,37,.96]],['#ffb177',14,76,31,.98],950],
+    dew:['물빛과 연보라','물방울 위쪽은 따뜻하고 아래는 시원해요. 웃을 때 끝에 산호색이 번져요.',
+      recipes[3][4],['#ff887e',48,7,32,.82],880],
+    mint:['민트와 은빛','은빛이 오른쪽에 맺히고 윙크할 때만 장밋빛이 비쳐요.',
+      [...recipes[4][4].slice(0,2),['#fffde4',90,43,34,.96]],['#ff739e',91,48,36,.95],950],
+    night:['남빛과 하늘빛','남빛에 푸른 반사가 흘러요. 천천히 눈을 감으면 아래에 산호빛이 보여요.',
+      [...recipes[5][4].slice(0,2),['#8bd9ff',90,70,35,.83]],['#ff925e',31,94,34,.87],1570]
+  };
   for(const host of document.querySelectorAll('star-palette')){
     const root=host.attachShadow({mode:'open'});
     root.innerHTML=`<style>
@@ -37,7 +51,12 @@
       svg{width:100%;display:block;max-width:178px;overflow:visible;margin:auto}
       p{color:#c6d3e8;font-size:13px;word-break:keep-all;margin:10px 0 0}
       @container(max-width:560px){.cards{grid-template-columns:1fr}.controls label:last-child{width:100%}input[type=range]{flex:1;min-width:60px}}
+      .modes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+      .modes button{flex:1;padding:4px 6px;font-size:13px}
+      .react{display:block;border:0;padding:0;background:none;width:100%;font-size:12px}
+      .react:focus-visible,.react:hover{outline:1px solid #9fc6f9}
     </style>
+    <div class="modes"><button class="blend">통합안</button><button class="first">색상 후보</button><button class="play">기쁨 재생</button></div>
     <div class="controls"><div class="levels"><button value="1">Lv.1</button><button value="2">Lv.2</button></div>
     <label><input type="checkbox">웃는 눈</label>
     <label>혼합 강도<input type="range" value="75" min="0" max="100" step="5"><output></output></label></div>
@@ -47,19 +66,50 @@
       root.querySelector('output').textContent=range.value+'%';
       for(const layer of cards.querySelectorAll('.wash'))layer.setAttribute('opacity',range.value/100);
     }
-    let level=2;
+    let level=2,combined=true,frame=0,actors=[];
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+    const play=root.querySelector('.play');
+    function stop(){
+      cancelAnimationFrame(frame);
+      for(const actor of actors)actor.draw(smile.checked?1:0,smile.checked?1:0);
+    }
+    function react(group){
+      smile.checked=false;
+      stop();
+      if(reduced.matches){smile.checked=true;stop();return}
+      const ease=t=>{t=Math.min(1,Math.max(0,t));return t*t*(3-2*t)};
+      let start;
+      function tick(now){
+        start??=now;
+        let running=false;
+        for(const a of group){
+          const u=(now-start)/a.duration;
+          a.draw(ease(u/.33)-ease((u-.65)/.35),ease((u-.2)/.19)-ease((u-.5)/.26));
+          if(u<1)running=true;
+        }
+        if(running)frame=requestAnimationFrame(tick);
+      }
+      frame=requestAnimationFrame(tick);
+    }
     function build(){
-      for(const b of root.querySelectorAll('button'))b.setAttribute('aria-pressed',String(+b.value===level));
+      stop();actors=[];
+      root.querySelector('.blend').setAttribute('aria-pressed',combined);
+      root.querySelector('.first').setAttribute('aria-pressed',!combined);
+      play.textContent=reduced.matches?'기쁨 보기':'기쁨 재생';
+      for(const b of root.querySelectorAll('.levels button'))b.setAttribute('aria-pressed',String(+b.value===level));
       cards.replaceChildren();
-      recipes.forEach(([id,name,title,note,stops],i)=>{
+      recipes.forEach(([id,name,initial,description,base],i)=>{
+        const [label,info,wash,accent,duration]=blends[id];
+        const [title,note,stops]=combined?[label,info,[...wash,accent]]:[initial,description,base];
+        const faces=[];
         const article=document.createElement('article'),star=youngStars.stars.find(s=>s.id===id);
-        article.innerHTML=`<h3>0${1+Math.floor(i/2)}　${methods[Math.floor(i/2)]}</h3>
+        article.innerHTML=`<h3>${combined?'기쁨 · '+(duration/1000)+'초':methods[Math.floor(i/2)]}</h3>
           <header><strong>${name}</strong>${stops.map(([c])=>`<i style="background:${c}" title="${c}"></i>`).join('')}</header>
-          <div class="pair"><div>3-10 기준</div><div>${title}</div></div><p>${note}</p>`;
-        for(const [index,slot] of article.querySelectorAll('.pair div').entries()){
+          <button class="react" aria-label="${name} 기쁨 보기"><span class="pair"><span>3-10 기준</span><span>${title}</span></span></button><p>${note}</p>`;
+        for(const [index,slot] of article.querySelectorAll('.pair span').entries()){
           const prefix='palette-'+id+'-'+index+'-';
           const a=window.youngPortrait(star,level,false,prefix);
-          a.draw(smile.checked?1:0);
+          faces.push(a);
           const svg=a.svg;
           svg.setAttribute('viewBox','16 16 68 68');
           if(index){
@@ -74,17 +124,32 @@
                 <stop stop-color="${c}" stop-opacity="${opacity}"/><stop offset=".45" stop-color="${c}" stop-opacity="${opacity*.64}"/>
                 <stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`);
               const path=surface.cloneNode(false);
+              if(j===3)path.setAttribute('class','accent');
               path.setAttribute('fill','url(#'+uid+')');group.append(path);
             });
           }
           slot.append(svg);
         }
+        const flash=article.querySelector('.accent');
+        const actor={duration,draw(t,pulse){
+          for(const a of faces)a.draw(t);
+          flash?.setAttribute('opacity',pulse*(level===1?.48:1));
+        }};
+        actors.push(actor);
+        const button=article.querySelector('.react');
+        button.onpointerenter=e=>{if(e.pointerType==='mouse'&&!reduced.matches&&!smile.checked)react([actor])};
+        button.onclick=()=>react([actor]);
         cards.append(article);
       });
-      paint();
+      stop();paint();
     }
-    range.oninput=paint;smile.onchange=build;
-    for(const b of root.querySelectorAll('button'))b.onclick=()=>{level=+b.value;build()};
+    range.oninput=paint;smile.onchange=stop;
+    play.onclick=()=>react(actors);
+    root.querySelector('.blend').onclick=()=>{combined=true;build()};
+    root.querySelector('.first').onclick=()=>{combined=false;build()};
+    reduced.addEventListener('change',build);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+    for(const b of root.querySelectorAll('.levels button'))b.onclick=()=>{level=+b.value;build()};
     build();
   }
 })();
