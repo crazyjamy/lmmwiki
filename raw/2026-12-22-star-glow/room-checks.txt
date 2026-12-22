@@ -1,0 +1,7 @@
+9 닫힘 [{"samples":1830,"panel":0,"face":0,"reward":1830,"place":0,"miniOutside":0},{"samples":1830,"panel":0,"face":0,"reward":1830,"place":0,"miniOutside":0}]
+9 열림 [{"samples":1830,"panel":1830,"face":1830,"reward":0,"place":0,"miniOutside":0},{"samples":1830,"panel":1830,"face":1830,"reward":0,"place":0,"miniOutside":0}]
+24 닫힘 [{"samples":1830,"panel":0,"face":0,"reward":0,"place":0,"miniOutside":0},{"samples":1830,"panel":0,"face":0,"reward":0,"place":0,"miniOutside":0}]
+24 열림 [{"samples":1830,"panel":1787,"face":0,"reward":0,"place":0,"miniOutside":0},{"samples":1830,"panel":1787,"face":0,"reward":0,"place":0,"miniOutside":0}]
+50 닫힘 [{"samples":1830,"panel":0,"face":0,"reward":0,"place":0,"miniOutside":0},{"samples":1830,"panel":0,"face":0,"reward":0,"place":0,"miniOutside":0}]
+50 열림 [{"samples":1830,"panel":0,"face":0,"reward":0,"place":0,"miniOutside":0},{"samples":1830,"panel":0,"face":0,"reward":0,"place":0,"miniOutside":0}]
+PASS

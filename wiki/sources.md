@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-room-source"></a>
+
+## 2026-12-22 · 은하계와 교감 패널 3-17단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/room-request.md) · [위키 시안](design/motion.md#star-room) · [화면 구성](../docs/design-examples/solar/room.js) · [검사 코드](../scripts/verify-star-room.mjs) · [검사 결과](../raw/2026-12-22-star-glow/room-checks.txt)
+
+- [공개 67 소스](https://github.com/crazyjamy/dustgame/tree/4959058/web)를 임시 폴더에서 로컬 실행했다. Chrome 390 × 844, 동작 줄이기, 테스트 데이터 denseRewards에서 별을 9·24·50마리로 조절했다. 9마리는 반짝이 드롭을 비우고 개별 골드를 남겼다.
+- 솔라 그림, 패널 초상과 이름, 말풍선을 숨기고 패널 개폐 전후를 캡처했다. 장면의 위쪽 290px를 제외하고 선택 위치에 시안 SVG를 합성했다. 고정 배경의 등급과 문구는 솔라 기준이다. 다른 별의 실제 배치와 저장 상태를 재현한 화면은 아니다.
+- 위키 루트에서 <code>node scripts/verify-star-room.mjs</code>를 실행한다. 각 장면·개폐 상태·안별 6종 × 5감정 × 61시점(0~3초, 50ms 간격)으로 총 21,960개 표본을 검사했다. 패널을 닫으면 보상, 열면 패널과 얼굴·몸의 겹침을 검사한다. 두 상태 모두 배치 버튼과 몸을 대조한다. 경계 상자 기준이며 후광, 실제 터치 판정, 실기기 성능은 포함하지 않는다.
+
 <a id="star-compact-source"></a>
 
 ## 2026-12-22 · 작은 별의 표정 비교 3-16단계

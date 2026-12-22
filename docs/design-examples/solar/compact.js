@@ -1,3 +1,49 @@
+window.correctSmallStar=(actor,id,uid,options,key,smooth)=>{
+    const {svg,render,localTime}=actor,find=s=>svg.querySelector(s);
+    const dark=id==='night'||id==='soot',moon=id==='night',pink=id==='pink';
+    const face=find('.face'),pose=find('.pose'),mouth=find('.mouth'),pattern=find('.star-pattern');
+    const ink=starLightProfiles[id].ink;
+    const eyes=svg.querySelectorAll('.eye'),brows=svg.querySelectorAll('.brow');
+    const symbols=svg.querySelectorAll('.accentEyes path');
+    const details=find('.extra'),shine=find('.specular'),haze=find('.haze');
+    const size=moon?1.26:id==='mint'?1.16:1.2;
+    const cover=document.createElementNS(svg.namespaceURI,'ellipse');
+    // 얼굴 근처의 반사와 무늬만 눌러 밝은 눈 주위의 명도 차를 남긴다.
+    svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}soft">
+      <stop offset="0" stop-color="${dark?'#191540':'#fff5ef'}"/>
+      <stop offset=".49" stop-color="${dark?'#241845':'#fff7f5'}" stop-opacity=".84"/>
+      <stop offset="1" stop-color="${dark?'#25194a':'#fffaff'}" stop-opacity="0"/></radialGradient>`);
+    for(const [k,v] of Object.entries({cx:moon?40:50,cy:moon?60:51,rx:moon?22:29,ry:moon?17:21,fill:'url(#'+uid+'soft)','clip-path':find('.surface').getAttribute('clip-path')}))cover.setAttribute(k,v);
+    face.before(cover);
+    for(const path of symbols){
+      if(path.getAttribute('fill')==='none')path.setAttribute('stroke-width',3.15);
+    }
+    actor.render=(ms,still)=>{
+      render(ms,still);
+      const on=options.glow.checked;
+      const t=still?(ms?3000:0):localTime(ms);
+      const sink=key==='sad'?smooth((t-250)/680):0;
+      const sadness=pink?sink:0;
+      const zoom=`translate(50 ${51+1.9*sadness}) scale(${size}) translate(-50 -51)`;
+      face.setAttribute('transform',face.getAttribute('transform')+' '+zoom);
+      if(sadness&&!still)pose.setAttribute('transform',`translate(0 ${3*sadness}) rotate(${-6*sadness} 50 68) `+pose.getAttribute('transform'));
+      pattern.setAttribute('opacity',dark?.48:.64);
+      details.style.opacity=dark?.58:.78;
+      shine.style.opacity=dark?.48:.68;
+      cover.setAttribute('opacity',dark&&on?(moon?.87:.73):dark?0:.21);
+      if(on)haze.setAttribute('opacity',.76*Number(haze.getAttribute('opacity')));
+      const color=dark&&!on?'#292040':ink;
+      for(const eye of eyes){
+        eye.setAttribute('stroke',color);
+        eye.setAttribute('stroke-width',Math.max(moon?1.35:1,Number(eye.getAttribute('stroke-width'))+.78));
+      }
+      for(const brow of brows){
+        brow.setAttribute('stroke-width',moon?2.7:2.35);
+        brow.setAttribute('transform',`translate(0 ${-1.6*sink})`);
+      }
+      mouth.setAttribute('stroke-width',Math.max(1.6,Number(mouth.getAttribute('stroke-width'))+(moon?1.07:.78)));
+    };
+  };
 // 교감 패널용 보정안. 3-8 배우와 재생 시계는 양쪽에서 공유하고 오른쪽에만 보정을 더한다.
 window.mountCompact=(root,scenes,reduced,create,smooth)=>{
   const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
@@ -49,52 +95,6 @@ window.mountCompact=(root,scenes,reduced,create,smooth)=>{
   const options={glow:q('.glow'),symbol:q('.symbol')};
   const peaks={happy:610,angry:695,sad:1160,surprise:410,love:645};
   let rows=[],key='sad',time=0,individual=false,frame=0;
-  function correct(actor,id,uid){
-    const {svg,render,localTime}=actor,find=s=>svg.querySelector(s);
-    const dark=id==='night'||id==='soot',moon=id==='night',pink=id==='pink';
-    const face=find('.face'),pose=find('.pose'),mouth=find('.mouth'),pattern=find('.star-pattern');
-    const ink=starLightProfiles[id].ink;
-    const eyes=svg.querySelectorAll('.eye'),brows=svg.querySelectorAll('.brow');
-    const symbols=svg.querySelectorAll('.accentEyes path');
-    const details=find('.extra'),shine=find('.specular'),haze=find('.haze');
-    const size=moon?1.26:id==='mint'?1.16:1.2;
-    const cover=document.createElementNS(svg.namespaceURI,'ellipse');
-    // 얼굴 근처의 반사와 무늬만 눌러 밝은 눈 주위의 명도 차를 남긴다.
-    svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}soft">
-      <stop offset="0" stop-color="${dark?'#191540':'#fff5ef'}"/>
-      <stop offset=".49" stop-color="${dark?'#241845':'#fff7f5'}" stop-opacity=".84"/>
-      <stop offset="1" stop-color="${dark?'#25194a':'#fffaff'}" stop-opacity="0"/></radialGradient>`);
-    for(const [k,v] of Object.entries({cx:moon?40:50,cy:moon?60:51,rx:moon?22:29,ry:moon?17:21,fill:'url(#'+uid+'soft)','clip-path':find('.surface').getAttribute('clip-path')}))cover.setAttribute(k,v);
-    face.before(cover);
-    for(const path of symbols){
-      if(path.getAttribute('fill')==='none')path.setAttribute('stroke-width',3.15);
-    }
-    actor.render=(ms,still)=>{
-      render(ms,still);
-      const on=options.glow.checked;
-      const t=still?(ms?3000:0):localTime(ms);
-      const sink=key==='sad'?smooth((t-250)/680):0;
-      const sadness=pink?sink:0;
-      const zoom=`translate(50 ${51+1.9*sadness}) scale(${size}) translate(-50 -51)`;
-      face.setAttribute('transform',face.getAttribute('transform')+' '+zoom);
-      if(sadness&&!still)pose.setAttribute('transform',`translate(0 ${3*sadness}) rotate(${-6*sadness} 50 68) `+pose.getAttribute('transform'));
-      pattern.setAttribute('opacity',dark?.48:.64);
-      details.style.opacity=dark?.58:.78;
-      shine.style.opacity=dark?.48:.68;
-      cover.setAttribute('opacity',dark&&on?(moon?.87:.73):dark?0:.21);
-      if(on)haze.setAttribute('opacity',.76*Number(haze.getAttribute('opacity')));
-      const color=dark&&!on?'#292040':ink;
-      for(const eye of eyes){
-        eye.setAttribute('stroke',color);
-        eye.setAttribute('stroke-width',Math.max(moon?1.35:1,Number(eye.getAttribute('stroke-width'))+.78));
-      }
-      for(const brow of brows){
-        brow.setAttribute('stroke-width',moon?2.7:2.35);
-        brow.setAttribute('transform',`translate(0 ${-1.6*sink})`);
-      }
-      mouth.setAttribute('stroke-width',Math.max(1.6,Number(mouth.getAttribute('stroke-width'))+(moon?1.07:.78)));
-    };
-  }
   function build(){
     grid.replaceChildren();
     rows=models.map(model=>{
@@ -105,7 +105,7 @@ window.mountCompact=(root,scenes,reduced,create,smooth)=>{
         const uid='compact-'+model.id+'-'+i+'-',actor=create(i?{...model,smallFace:true}:model,key,uid);
         actor.svg.setAttribute('viewBox','0 0 100 100');slot.prepend(actor.svg);
         connectStarReaction(actor,model.id,key,options,smooth,uid+'finish');
-        if(i)correct(actor,model.id,uid);
+        if(i)correctSmallStar(actor,model.id,uid,options,key,smooth);
         return actor;
       });
       // 고유 시계의 같은 감정 지점을 실제 재생 시간으로 역산한다.
