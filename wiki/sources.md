@@ -41,6 +41,15 @@
 - 프로젝트 담당자가 공유한 이미지 5장은 첨부 순서대로 보관한다. 시안은 기존 여섯 별과 직접 그린 대기·행성으로 구성했다.
 - 테스트판 1554e12의 [성장 구간과 이전 저장](https://github.com/crazyjamy/dustgame/blob/1554e12/web/rooms.mjs#L52-L70), [공방](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-looks.mjs), [배치 좌표](https://github.com/crazyjamy/dustgame/blob/1554e12/web/room-layout.mjs), [배경](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-theme.css#L1419-L1469)을 읽었다. 게임 플레이와 레벨별 실화면은 미검증이다.
 
+<a id="star-life-source"></a>
+
+## 2026-12-22 · 생활 모션 통합 3-26단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/life-request.md) · [위키 시안](design/motion.md#star-life) · [통합 장면](../docs/design-examples/solar/life.js) · [검사 절차](../scripts/verify-star-life.mjs) · [검사 결과](../raw/2026-12-22-star-glow/life-checks.txt)
+
+- 3-24의 기지개와 3-25의 친구 반응을 재사용한다. 모드 비교를 위해 행동 순서와 간격을 고정하고 교감 시작 시 화면에서 중심 사이 거리가 가장 짧은 친구를 고른다. 화면 밖에서는 재생을 멈춘다.
+- 로컬 Chrome 320px와 860px에서 모드마다 가상 시계로 약 62.8초를 확인했다. 동시 행동 상한, 여섯 별의 직접 입력과 친구 선택, 재입력, 정지와 복귀, 동작 줄이기를 확인했다. 3-24와 3-25도 다시 검사했다. 실기기 성능, 9·24·50마리 장면의 부하는 측정하지 않았다.
+
 <a id="star-neighbor-source"></a>
 
 ## 2026-12-22 · 주변 별의 공감 3-25단계

@@ -1,3 +1,10 @@
+window.stretchStar=(pose,u,dir,smooth)=>{
+  const reach=smooth(u/.95)-smooth((u-1.22)/1.4);
+  pose.scale+=.085*reach;
+  pose.y-=3.2*reach;
+  pose.angle+=dir*4*reach;
+  pose.lids=pose.lids.map(v=>Math.max(v,smooth(u/.52)-smooth((u-1.25)/.68)));
+};
 // 3-24 · 선택한 별 하나만 그린다. 시계가 멈춘 동안의 행동은 쌓아 두지 않는다.
 window.makeRestLoop=(root,reduced,smooth,paint)=>{
   const q=s=>root.querySelector(s),next=q('.next'),pause=q('.pause'),watch=q('.watch');
@@ -30,11 +37,7 @@ window.makeRestLoop=(root,reduced,smooth,paint)=>{
     const pose=sampleStarIdle(id,t,smooth,{...profile,acts,blinks},true);
     if(action?.stretch){
       const u=t-action.start;
-      const reach=smooth(u/.95)-smooth((u-1.22)/1.4);
-      pose.scale+=.085*reach;
-      pose.y-=3.2*reach;
-      pose.angle+=action.dir*4*reach;
-      pose.lids=pose.lids.map(v=>Math.max(v,smooth(u/.52)-smooth((u-1.25)/.68)));
+      stretchStar(pose,u,action.dir,smooth);
     }
     const k=gain*smooth(t/.55);
     pose.scale=1+(pose.scale-1)*k;

@@ -1,6 +1,4 @@
-// 3-25 · 양옆은 이미 친구인 별로 가정한다. 두 번째 손길 한 번에 한 친구만 답한다.
-window.mountNeighbor=(root,scenes,reduced,create,smooth)=>{
-  const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
+window.starNeighborMotion=smooth=>{
   // 답례가 끝난 뒤 대기 시간, 반응 길이(ms), 기울기
   const traits={
     mint:[130,1230,8,'고개를 갸웃하고 윙크해요.'],
@@ -10,6 +8,27 @@ window.mountNeighbor=(root,scenes,reduced,create,smooth)=>{
     soot:[560,1680,4,'한 박자 늦게 몸을 오므려요.'],
     night:[720,1860,3,'한쪽 눈을 살짝 뜨고 다시 감아요.']
   };
+  function pose(id){
+    return {x:0,y:0,angle:0,scale:1,tip:0,look:[0,0],smile:0,lids:id==='night'?[1,1]:[0,Number(id==='mint')]};
+  }
+  function notice(p,id,u,dir){
+    const pulse=(a,b,c,d)=>smooth((u-a)/(b-a))-smooth((u-c)/(d-c));
+    const gaze=pulse(0,.17,.66,.99),lean=pulse(.09,.42,.55,1);
+    p.look=[dir*2.6*gaze,-.5*gaze];p.angle=dir*traits[id][2]*lean;
+    p.smile=.64*pulse(.18,.45,.6,.94);
+    if(id==='mint')p.lids[1]=1-pulse(0,.16,.3,.48);
+    if(id==='night')p.lids[dir===1?1:0]=1-.85*gaze;
+    if(id==='crumb')p.y=-4*lean;
+    if(id==='pink')p.x=dir*3.5*lean;
+    if(id==='soot'){p.scale-=.085*lean;p.lids.fill(.8*pulse(.2,.41,.46,.71))}
+    if(id==='dew')p.tip=dir*(5*lean-2*pulse(.56,.76,.8,1));
+  }
+  return {traits,pose,notice};
+};
+// 3-25 · 양옆은 이미 친구인 별로 가정한다. 두 번째 손길 한 번에 한 친구만 답한다.
+window.mountNeighbor=(root,scenes,reduced,create,smooth)=>{
+  const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
+  const {traits,pose,notice}=starNeighborMotion(smooth);
   const q=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)];
   const options=models.map(m=>`<option value="${m.id}">${m.name}</option>`).join('');
   root.innerHTML=`<style>
@@ -76,21 +95,6 @@ window.mountNeighbor=(root,scenes,reduced,create,smooth)=>{
       return {actor,rest};
     });
     arrange();
-  }
-  function pose(id){
-    return {x:0,y:0,angle:0,scale:1,tip:0,look:[0,0],smile:0,lids:id==='night'?[1,1]:[0,Number(id==='mint')]};
-  }
-  function notice(p,id,u,dir){
-    const pulse=(a,b,c,d)=>smooth((u-a)/(b-a))-smooth((u-c)/(d-c));
-    const gaze=pulse(0,.17,.66,.99),lean=pulse(.09,.42,.55,1);
-    p.look=[dir*2.6*gaze,-.5*gaze];p.angle=dir*traits[id][2]*lean;
-    p.smile=.64*pulse(.18,.45,.6,.94);
-    if(id==='mint')p.lids[1]=1-pulse(0,.16,.3,.48);
-    if(id==='night')p.lids[dir===1?1:0]=1-.85*gaze;
-    if(id==='crumb')p.y=-4*lean;
-    if(id==='pink')p.x=dir*3.5*lean;
-    if(id==='soot'){p.scale-=.085*lean;p.lids.fill(.8*pulse(.2,.41,.46,.71))}
-    if(id==='dew')p.tip=dir*(5*lean-2*pulse(.56,.76,.8,1));
   }
   function draw(ms){
     t=Math.min(end,ms);bar.value=t;
