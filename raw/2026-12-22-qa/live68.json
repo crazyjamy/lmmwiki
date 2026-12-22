@@ -1,0 +1,123 @@
+[
+  {
+    "k": "390kotap",
+    "errors": [],
+    "bundle": "https://crazyjamy.github.io/dustgame/game-444b58fe5df73204.mjs",
+    "journal": true,
+    "after": [
+      "200,000",
+      true,
+      true,
+      true
+    ],
+    "shop": "골드\n200,000\n은하계 확장·설치물 강화·장식 제작·별빛 공방·소행성 암석\n반짝이\n6\n재료·은하계·요정"
+  },
+  {
+    "k": "320entap",
+    "errors": [],
+    "bundle": "https://crazyjamy.github.io/dustgame/game-444b58fe5df73204.mjs",
+    "journal": true,
+    "after": [
+      "200,000",
+      true,
+      true,
+      true
+    ],
+    "shop": "Gold\n200,000\nGalaxy expansions, furniture upgrades, ornaments, Starlight Studio and asteroid rocks\nSparkles\n6\nMaterials, galaxy and fairies"
+  },
+  {
+    "k": "320koclick",
+    "errors": [],
+    "bundle": "https://crazyjamy.github.io/dustgame/game-444b58fe5df73204.mjs",
+    "journal": true,
+    "after": [
+      "200,000",
+      true,
+      true,
+      true
+    ],
+    "hover": [
+      "200,000",
+      false,
+      true,
+      true
+    ],
+    "shop": "골드\n200,000\n은하계 확장·설치물 강화·장식 제작·별빛 공방·소행성 암석\n반짝이\n6\n재료·은하계·요정"
+  },
+  {
+    "k": "390koclick",
+    "errors": [],
+    "bundle": "https://crazyjamy.github.io/dustgame/game-444b58fe5df73204.mjs",
+    "journal": true,
+    "after": [
+      "200,000",
+      true,
+      true,
+      true
+    ],
+    "hover": [
+      "200,000",
+      false,
+      true,
+      true
+    ],
+    "shop": "골드\n200,000\n은하계 확장·설치물 강화·장식 제작·별빛 공방·소행성 암석\n반짝이\n6\n재료·은하계·요정"
+  },
+  {
+    "k": "390enclick",
+    "errors": [],
+    "bundle": "https://crazyjamy.github.io/dustgame/game-444b58fe5df73204.mjs",
+    "journal": true,
+    "after": [
+      "200,000",
+      true,
+      true,
+      true
+    ],
+    "hover": [
+      "200,000",
+      false,
+      true,
+      true
+    ],
+    "shop": "Gold\n200,000\nGalaxy expansions, furniture upgrades, ornaments, Starlight Studio and asteroid rocks\nSparkles\n6\nMaterials, galaxy and fairies"
+  },
+  {
+    "k": "1280koclick",
+    "errors": [],
+    "bundle": "https://crazyjamy.github.io/dustgame/game-444b58fe5df73204.mjs",
+    "journal": true,
+    "after": [
+      "200,000",
+      true,
+      true,
+      true
+    ],
+    "hover": [
+      "200,000",
+      false,
+      true,
+      true
+    ],
+    "shop": "골드\n200,000\n은하계 확장·설치물 강화·장식 제작·별빛 공방·소행성 암석\n반짝이\n6\n재료·은하계·요정"
+  },
+  {
+    "k": "1280enclick",
+    "errors": [],
+    "bundle": "https://crazyjamy.github.io/dustgame/game-444b58fe5df73204.mjs",
+    "journal": true,
+    "after": [
+      "200,000",
+      true,
+      true,
+      true
+    ],
+    "hover": [
+      "200,000",
+      false,
+      true,
+      true
+    ],
+    "shop": "Gold\n200,000\nGalaxy expansions, furniture upgrades, ornaments, Starlight Studio and asteroid rocks\nSparkles\n6\nMaterials, galaxy and fairies"
+  }
+]

@@ -6,6 +6,14 @@
 
 # 배포 이력
 
+<a id="public68"></a>
+
+## 2026-12-22 · 공개 68 · QA-023·024 해결
+
+프로젝트 담당자가 승인한 두 수정만 테스트판 [482bb64](https://github.com/crazyjamy/dustgame/commit/482bb64)에서 [92a2cdb4](https://github.com/crazyjamy/dustgame/commit/92a2cdb4)로 옮겼다. 별 기록 요약 변경과 상점 재화 카드 제거는 제외했다. [빌드 값 43ba8a4](https://github.com/crazyjamy/dustgame/commit/43ba8a4) · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/50987895549) · [검증 자료](sources.md#public68)
+
+테스트판은 [7d45e96](https://github.com/crazyjamy/dustgame/commit/7d45e96)으로 공개 68을 병합했다. 741a7b0과 파일 차이가 없으며 테스트판 전용 빌드 값을 유지했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/8kbNB1ac765fvNcrqYpymbRLG8sc)
+
 <a id="public67"></a>
 
 ## 2026-12-22 · 공개 67 · 밀집 공간 직접 수령과 보관함 별 찾기
