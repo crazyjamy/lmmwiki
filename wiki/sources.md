@@ -27,7 +27,7 @@
 
 ## 2026-12-22 · 우주 배경 1단계
 
-[검토 요청](../raw/2026-12-22-horizon/request.md) · [디자인 제안](design/color.md#sky-horizon) · [비교 코드](../docs/design-examples/solar/horizon.js)
+[검토 요청](../raw/2026-12-22-horizon/request.md) · [빛 조정 요청](../raw/2026-12-22-horizon/light.md) · [디자인 제안](design/color.md#sky-horizon) · [비교 코드](../docs/design-examples/solar/horizon.js)
 
 - 프로젝트 담당자가 공유한 이미지 5장은 첨부 순서대로 보관한다. 시안은 기존 여섯 별과 직접 그린 대기·행성으로 구성했다.
 - 테스트판 1554e12의 [성장 구간과 이전 저장](https://github.com/crazyjamy/dustgame/blob/1554e12/web/rooms.mjs#L52-L70), [공방](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-looks.mjs), [배치 좌표](https://github.com/crazyjamy/dustgame/blob/1554e12/web/room-layout.mjs), [배경](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-theme.css#L1419-L1469)을 읽었다. 게임 플레이와 레벨별 실화면은 미검증이다.
