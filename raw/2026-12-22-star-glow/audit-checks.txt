@@ -1,0 +1,8 @@
+Chrome 159.0.8154.113 20 개 독립 시안
+320 독립 시안 로드·폭·SVG 검사 완료
+320 {"star-reactions":1830,"solar-radiance":2280,"eyes":72,"profiles":50,"sizes":96,"growth":1836,"star-nebula":360,"star-encounter":1230,"bad":[]}
+320 동작 줄이기 전환 6개 및 인사 중 직접 교감·중복 차단·복귀 확인
+1280 독립 시안 로드·폭·SVG 검사 완료
+1280 {"star-reactions":1830,"solar-radiance":2280,"eyes":72,"profiles":50,"sizes":96,"growth":1836,"star-nebula":360,"star-encounter":1230,"bad":[]}
+1280 동작 줄이기 전환 6개 및 인사 중 직접 교감·중복 차단·복귀 확인
+PASS

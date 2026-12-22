@@ -6,6 +6,20 @@
 
 # 자료 목록과 출처
 
+<a id="star-audit-source"></a>
+
+## 2026-12-22 · 모션 종합 검증 3-15단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/audit-request.md) · [결과와 적용 순서](design/motion.md#star-audit) · [자동 검사 결과](../raw/2026-12-22-star-glow/audit-checks.txt) · [밀집 측정 원문](../raw/2026-12-22-star-glow/audit-density.txt) · [크기 측정 출력](../raw/2026-12-22-star-glow/audit-sizes.txt)
+
+고양이 개발자 제니가 로컬 위키의 3-14까지의 시안을 검토했다. 인접한 게임 저장소의 로컬 작업본은 86e5909였다. [공개 67의 소스 4959058](https://github.com/crazyjamy/dustgame/tree/4959058/web)을 임시 폴더에 추출하고 [측정 스크립트](../scripts/solar-sizes.mjs)의 입력과 출력만 임시 경로로 바꿔 실행했다. 4개 화면 × 6단계 × 4개 위치의 크기 측정 파일이 [기존 자료](../docs/design-examples/solar/sizes.js)와 바이트 단위로 일치했다. 실제 배포 서버에서 신규 모션을 실행한 것은 아니다.
+
+위키 루트에서 인접한 dustgame의 Playwright와 로컬 Chrome을 사용한다. 밀집 측정은 다른 검사와 분리한다.
+
+- [기능 검사](../scripts/verify-star-motion.mjs) · `node scripts/verify-star-motion.mjs`로 320px 터치 에뮬레이션과 1280px를 검사한다. 감정은 50ms, 성장 연결은 75ms, 인사는 200ms 간격으로 경로를 표본 검사한다. 성운은 최단 거리의 대표 순간과 양 방향을 검사한다.
+- [비교표 생성](../scripts/capture-star-audit.mjs) · `node scripts/capture-star-audit.mjs`로 6종 × 기본 포함 6표정 × 2크기를 DPR 1에서 [캡처](../docs/design-examples/solar/motion-audit.png)한다.
+- [밀집 재측정](../scripts/measure-star-density.mjs) · `node scripts/measure-star-density.mjs`로 화면에 보이는 3초 구간의 프레임 요청 간격과 Chrome TaskDuration 비율을 확인한다. 최초 생성, 실제 게임의 이동·설치물·보상, 물리 기기의 발열과 배터리 소모는 측정하지 않는다.
+
 <a id="public67"></a>
 
 ## 2026-12-22 · 공개 67 실서버 검증
