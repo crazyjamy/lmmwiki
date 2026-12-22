@@ -31,6 +31,16 @@
 | 430 안전 영역 아래 7건(skyEnd·farewellReady) | 측정 오탐. 접힌 `details` 안의 숨은 행이 잡혔다. 펼쳐서 끝까지 스크롤하면 마지막 행 아래 끝 858·874px로 안전 영역(898px) 안 |
 | 밀집 공간에서 별 누름 영역이 설치물을 가림 | 지속(QA-014 남은 관찰). 별 50마리 장면에서 설치물마다 직접 누를 수 있는 가장 큰 정사각형이 320에서 2~26px이다. 별을 그린 모양에서만 누르게 바꾸는 방법은 그림이 누름 영역과 크기가 비슷해(PC는 52px 대 44px) 효과가 작거나 오히려 줄어 적용하지 않았다 |
 
+<a id="star-growth-live-source"></a>
+
+## 2026-12-22 · 50종 성장 비교 3-31단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/growth331-request.md) · [디자인 위키](design/motion.md#star-growth-live) · [생성 스크립트](../scripts/build-room-comparison.mjs) · [검사 기록](../raw/2026-12-22-star-glow/growth331-checks.txt)
+
+- 로컬 게임 <code>codex/solar-329</code>의 <code>eb568e5</code>. 기존 위키 nursery.js, profiles.js, profile-data.js의 조합을 web/room-star-growth.mjs에 옮겼다. 비교 페이지는 게임 경로 뒤에 <code>--growth</code>를 붙여 생성한다.
+- 웹 빌드와 단위 검사, 로컬 Chrome 390px에서 50종 × 6단계 × 5감정의 시작 조건과 즉시 중단을 확인했다. 320·390·1280px 재생 및 정지 표정 검사는 대표 6종 Lv.5 대상이다. 위키에서 250가지 선택 조합의 여섯 단계 표시와 SVG 식별자를 검사했다.
+- 휴대폰 실기기 성능, 모든 조합의 완주 및 육안 평가, 배포 환경은 미검증이다.
+
 <a id="star-room-live-source"></a>
 
 ## 2026-12-22 · 여섯 별의 표정과 빛 3-30단계

@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,29 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-growth-live"></a>
+
+### 50종 성장 비교 · 3-31단계
+
+2026-12-22 · 고양이 개발자 제니 · 로컬 게임과 위키 비교 화면 · 미배포
+
+[별을 골라 Lv.1~6 비교하기](../../docs/design-examples/solar/growth331.html) · [대표 6종 비교](#star-room-live) · [검사 기록](../sources.md#star-growth-live-source)
+
+솔라의 **기쁨**을 재생한 뒤 착지할 때 멈춰 보세요. Lv.3에서는 안쪽에 빛이 남고 Lv.4부터 후광이 퍼집니다. 같은 시점에서 루나와 해왕성을 고르면 윙크와 몸을 기울이는 시점이 달라집니다. **기존**과 **개선안**을 전환해도 선택한 시간이 유지됩니다.
+
+| 단계 | 방에서 보이는 변화 |
+|---|---|
+| Lv.1 | 열 가지 눈 비율과 다섯 가지 간격 보정을 조합한다. 입과 추가 발광은 없다. |
+| Lv.2 | 작은 입과 정적인 중심광을 더한다. 두 어린 단계 모두 자동 감정은 시작하지 않는다. |
+| Lv.3 | 감정 표정의 변화 폭과 빛의 강도를 절반으로 줄인다. 후광은 생기지 않는다. |
+| Lv.4 | 변화 폭을 75%까지 늘리고 후광을 허용한다. |
+| Lv.5 | 대표 여섯 별의 연출을 유지한다. 나머지 44종은 고유 몸짓에 눈 비율, 입 너비, 성격별 반응 속도와 빛을 조합한다. |
+| Lv.6 | Lv.5와 같은 강도에서 감정의 정점을 조금 늦춘다. 전체 시간은 1.45초로 같다. |
+
+어린 눈과 중심광은 방에 보이는 어린 별에 적용한다. 기쁨·화남·슬픔·놀람·애정은 선택한 한 마리의 생활·귀환 반응에 연결한다. 확산·맥동·윤곽·물결·집중·반짝임은 기존 원화 위에 잠시 나타나며 동작 줄이기에서는 정지 표정만 사용한다. 경험치, 보상, 저장 규칙은 유지한다.
+
+다음 3-32에서는 첫 선택과 두 번째 교감을 구분하고, 선택 전환이나 드래그 취소 뒤에 동전과 수령 상태가 복구되는지 확인한다.
 
 <a id="star-room-live"></a>
 

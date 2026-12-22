@@ -1,0 +1,19 @@
+codex/solar-329 eb568e5 · npm test
+ℹ tests 1143
+ℹ suites 0
+ℹ pass 1143
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1895.036167
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-b4bf5fe20dca6ed3.mjs 1759886 bytes
+320 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+390 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+1280 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+node scripts/check-solar-motion.mjs --growth · 390px · Lv.1–6 PASS 50 × 5 per rank, start/stop only
+Wiki Chrome 250 species/mood pairs × six SVGs, four expression layers, no repeated SVG IDs. 320px reduced motion 6 SVG, 0 room-light gradients.
