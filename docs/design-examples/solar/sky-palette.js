@@ -5,7 +5,7 @@
  ['④ 보랏빛 성운','#b6acff',.44,5],
  ['⑤ 일식','#30d9ed',.48,8]
  ];
- function paintHorizon(card,n,h){
+ function paintHorizon(card,n,h,paintSky){
   const [name,color,opacity,r]=skyPalette[n],ctx=card.querySelector('canvas').getContext('2d');
   card.querySelector('b').textContent=name+' · '+h+'%';
   const height=ctx.canvas.height,y=height*h/100,rad=r*780;
@@ -20,7 +20,8 @@
   halo(390,y,580,n===2?68:225,color,opacity*.6);
   if(n>=2)halo(390,y,450,42,n===4?'#ff8739':color,.30);
   if(n===4)for(const x of [60,720])halo(x,y,350,140,'#ffe5a5',.38);
-  for(let i=1;i<235;i++){
+  if(paintSky)paintSky(ctx,y,rad);
+  else for(let i=1;i<235;i++){
    ctx.fillStyle='rgba(205,225,255,'+(.12+.35*(i%7)/7)+')';
    ctx.beginPath();ctx.arc(i*317%780,(i*i*73%1297)*height/1300,.55+i%5*.23,0,7);ctx.fill();
   }

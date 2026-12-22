@@ -6,6 +6,10 @@
 
 # 디자인 가이드
 
+## 검토안 · 우주 배경 3단계 (2026-12-22)
+
+[우주의 깊이](color.md#sky-depth) · [먼 별·별가루·대기 질감 비교](../../docs/design-examples/solar/sky-depth.html)
+
 ## 검토안 · 우주 배경 2단계 (2026-12-22)
 
 [지평선과 별의 자리](color.md#sky-room) · [은하계 홈에서 1·9·24·50마리 비교](../../docs/design-examples/solar/sky-room.html)

@@ -88,6 +88,8 @@
 
   읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 
+- [우주 배경 3단계 · 우주의 깊이](design/color.md#sky-depth) · [배경 질감 비교](../docs/design-examples/solar/sky-depth.html)
+
 - [우주 배경 2단계 · 지평선과 별의 자리](design/color.md#sky-room) · [은하계 홈 비교](../docs/design-examples/solar/sky-room.html)
 
 - [우주 배경 1단계 · 레벨 테마와 날씨](design/color.md#sky-horizon) · [여섯 별과 다섯 하늘 비교 · 지평선 빛 조정](../docs/design-examples/solar/horizon.html)
