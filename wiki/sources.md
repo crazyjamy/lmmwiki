@@ -59,6 +59,16 @@
 - 프로젝트 담당자가 공유한 이미지 5장은 첨부 순서대로 보관한다. 시안은 기존 여섯 별과 직접 그린 대기·행성으로 구성했다.
 - 테스트판 1554e12의 [성장 구간과 이전 저장](https://github.com/crazyjamy/dustgame/blob/1554e12/web/rooms.mjs#L52-L70), [공방](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-looks.mjs), [배치 좌표](https://github.com/crazyjamy/dustgame/blob/1554e12/web/room-layout.mjs), [배경](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-theme.css#L1419-L1469)을 읽었다. 게임 플레이와 레벨별 실화면은 미검증이다.
 
+<a id="star-habitat-source"></a>
+
+## 2026-12-22 · 밀집도별 생활 모션 검증 3-27단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/habitat-request.md) · [위키 시안](design/motion.md#star-habitat) · [배치 좌표](../docs/design-examples/solar/habitat.js) · [동작 검사](../scripts/verify-star-habitat.mjs) · [측정 절차](../scripts/measure-star-habitat.mjs) · [원시 결과](../raw/2026-12-22-star-glow/habitat-checks.txt)
+
+- 공개 68 커밋 <code>43ba8a4</code>의 <code>denseRewards</code> 장면에서 별을 9·24·50마리로 제한한 후, 동작 줄이기를 켜고 390×844에서 각 원화의 중심 좌표와 폭을 읽었다. 같은 외형이 반복되어도 화면 번호로 구분한다.
+- Chrome에서 320px와 860px로 입력과 교감 순서, 동작 줄이기를 확인했다. 독립 페이지의 성능 측정은 한 번에 한 조건만 실행했다. 9마리는 두 방식 모두 전원 호흡하므로 한 조건만 측정했다. 24·50마리는 두 번째 측정에서 순서를 바꿨다.
+- 메인 스레드 작업 비율은 Chrome의 TaskDuration 증가량을 Timestamp 증가량으로 나눴다. 별 모션은 초당 최대 약 30회 갱신한다. 별도로 측정한 브라우저 애니메이션 콜백 간격은 실제 화면 표시 프레임률과 다르다.
+
 <a id="star-life-source"></a>
 
 ## 2026-12-22 · 생활 모션 통합 3-26단계
