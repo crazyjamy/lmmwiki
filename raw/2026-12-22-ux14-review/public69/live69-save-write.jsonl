@@ -1,0 +1,3 @@
+{"env":"ko-390","before":{"gold":200000,"room":20,"header":"200,000"},"afterBuy":{"gold":175310,"room":21,"header":"175,310"},"afterReload":{"gold":175310,"room":21,"header":"175,310"},"kept":true,"errs":[]}
+{"env":"en-390","before":{"gold":200000,"room":20,"header":"200,000"},"afterBuy":{"gold":175310,"room":21,"header":"175,310"},"afterReload":{"gold":175310,"room":21,"header":"175,310"},"kept":true,"errs":[]}
+{"env":"ko-1280","before":{"gold":200000,"room":20,"header":"200,000"},"afterBuy":{"gold":175310,"room":21,"header":"175,310"},"afterReload":{"gold":175310,"room":21,"header":"175,310"},"kept":true,"errs":[]}

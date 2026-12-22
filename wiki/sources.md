@@ -6,6 +6,20 @@
 
 # 자료 목록과 출처
 
+<a id="public69"></a>
+
+## 2026-12-22 · 공개 69 검증
+
+[공개 69](release-history.md#public69) · 1.13.81-20776f43-public.69 · `game-da461eae1121930e.mjs`. `npm test` 공개 후보 1,121건, 테스트판 병합 결과 1,135건 통과, 각각 실패·건너뜀 0건. 공개 후보 `npm run build:web` 성공, `npm run test:design:browser` 통과.
+
+실서버 실측은 새 Chrome 프로필에 Lv.20 공간 장면 저장을 넣어 했다. 실제 사용자 기록은 건드리지 않았다.
+- [통합 10개 환경](../raw/2026-12-22-ux14-review/public69/live69-integration.jsonl) · 한영 × 320·375·390·430·1280. 페이지 높이는 테스트판 14-6과 같다(390 한국어 도감 2,011·상점 2,138px). 수첩 자동 열림 없음, 700px 이하 메뉴 아이콘만, 가로 넘침·화면 오류 없음, 새로고침 뒤 저장 유지. 신규 사용자 390 한영 오류 없음.
+- [확장 구매 저장](../raw/2026-12-22-ux14-review/public69/live69-save-write.jsonl) · 한국어 390·영어 390·한국어 1280. 200,000 → 175,310, Lv.21, 새로고침 뒤 유지.
+- [재방문](../raw/2026-12-22-ux14-review/public69/live69-return.jsonl) · 하루 뒤 복귀 때 토스트를 확인했고, 수첩에서 받은 반짝이가 6 → 12로 늘었다. 같은 알림은 30초 뒤 다시 뜨지 않았다.
+- [보상 점](../raw/2026-12-22-ux14-review/public69/live69-reward-dot.json) · 받기 전에는 점이 있었고, 받은 뒤와 새로고침 뒤에는 없었다.
+- 캡처: [홈 390](../raw/2026-12-22-ux14-review/public69/live69-ko-390-room.jpg) · [도감 390](../raw/2026-12-22-ux14-review/public69/live69-ko-390-collection.jpg) · [상점 390](../raw/2026-12-22-ux14-review/public69/live69-ko-390-shop.jpg) · [영어 상점 320](../raw/2026-12-22-ux14-review/public69/live69-en-320-shop.jpg) · [PC 상점](../raw/2026-12-22-ux14-review/public69/live69-ko-1280-shop.jpg)
+- 실기기는 미확인이다.
+
 <a id="public68"></a>
 
 ## 2026-12-22 · 공개 68 검증
