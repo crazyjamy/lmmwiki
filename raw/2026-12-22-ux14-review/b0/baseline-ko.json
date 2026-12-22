@@ -1,0 +1,202 @@
+[
+ {
+  "lang": "ko",
+  "w": 320,
+  "pg": "room",
+  "journal": true,
+  "chars": 32,
+  "h": 844,
+  "btn": 17,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 320,
+  "pg": "collection",
+  "journal": true,
+  "chars": 1226,
+  "h": 6404,
+  "btn": 59,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 320,
+  "pg": "storage",
+  "journal": true,
+  "chars": 102,
+  "h": 844,
+  "btn": 4,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 320,
+  "pg": "shop",
+  "journal": true,
+  "chars": 864,
+  "h": 6004,
+  "btn": 46,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 375,
+  "pg": "room",
+  "journal": true,
+  "chars": 32,
+  "h": 844,
+  "btn": 17,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 375,
+  "pg": "collection",
+  "journal": true,
+  "chars": 1226,
+  "h": 6013,
+  "btn": 59,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 375,
+  "pg": "storage",
+  "journal": true,
+  "chars": 102,
+  "h": 844,
+  "btn": 4,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 375,
+  "pg": "shop",
+  "journal": true,
+  "chars": 864,
+  "h": 5878,
+  "btn": 46,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 390,
+  "pg": "room",
+  "journal": true,
+  "chars": 32,
+  "h": 844,
+  "btn": 17,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 390,
+  "pg": "collection",
+  "journal": true,
+  "chars": 1226,
+  "h": 6096,
+  "btn": 59,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 390,
+  "pg": "storage",
+  "journal": true,
+  "chars": 102,
+  "h": 844,
+  "btn": 4,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 390,
+  "pg": "shop",
+  "journal": true,
+  "chars": 864,
+  "h": 5860,
+  "btn": 46,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 430,
+  "pg": "room",
+  "journal": true,
+  "chars": 32,
+  "h": 844,
+  "btn": 17,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 430,
+  "pg": "collection",
+  "journal": true,
+  "chars": 1226,
+  "h": 6094,
+  "btn": 59,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 430,
+  "pg": "storage",
+  "journal": true,
+  "chars": 102,
+  "h": 844,
+  "btn": 4,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 430,
+  "pg": "shop",
+  "journal": true,
+  "chars": 864,
+  "h": 5862,
+  "btn": 46,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 1280,
+  "pg": "room",
+  "journal": true,
+  "chars": 87,
+  "h": 800,
+  "btn": 17,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 1280,
+  "pg": "collection",
+  "journal": true,
+  "chars": 1226,
+  "h": 3377,
+  "btn": 59,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 1280,
+  "pg": "storage",
+  "journal": true,
+  "chars": 102,
+  "h": 800,
+  "btn": 4,
+  "overflowX": false
+ },
+ {
+  "lang": "ko",
+  "w": 1280,
+  "pg": "shop",
+  "journal": true,
+  "chars": 864,
+  "h": 3709,
+  "btn": 46,
+  "overflowX": false
+ }
+]

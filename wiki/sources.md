@@ -58,6 +58,8 @@
 
 테스트판 cc64abe 배포를 Chrome 모바일 에뮬레이션 390×844 한국어로 열고, 테스트판 dev-scenes.mjs로 만든 저장 5종(new·shelterStart·zones·guest·skyEnd)을 새 프로필에 주입해 하단 탭 4개의 글자 수·높이·버튼 수를 측정했다. 원자료와 캡처: [측정](../raw/2026-12-22-ux14-review/measurements.md) · [재방문 진입](../raw/2026-12-22-ux14-review/return-journal-390.jpg) · [홈 안내 말풍선](../raw/2026-12-22-ux14-review/home-tooltip-after-journal-390.jpg) · [별 선택 창](../raw/2026-12-22-ux14-review/home-star-popup-390.jpg) · [별 상세](../raw/2026-12-22-ux14-review/star-detail-390.jpg) · [작은 상점](../raw/2026-12-22-ux14-review/shop-top-390.jpg) · [별 도감](../raw/2026-12-22-ux14-review/collection-top-390.jpg). PC·영어·실기기는 미확인이다.
 
+14-0 추가 측정(같은 날): 한국어 320·375·390·430·1280과 영어 320·390·1280(설정 `tiny-dust-settings-v1`의 language를 en으로 주입)에서 같은 방식으로 측정했다. 재방문은 Playwright 시계를 고정한 새 프로필에서 진입 → 창 닫기 → 탭 닫기 → 30초·2분·1시간 뒤 새 탭으로 열어 확인했다. [한국어 기준값](../raw/2026-12-22-ux14-review/b0/baseline-ko.json) · [영어 기준값](../raw/2026-12-22-ux14-review/b0/baseline-en.json) · [재방문 확인 스크립트](../raw/2026-12-22-ux14-review/b0/return-journal-check.mjs) · 캡처: [PC 홈](../raw/2026-12-22-ux14-review/b0/ko-1280-room.jpg) · [PC 상점](../raw/2026-12-22-ux14-review/b0/ko-1280-shop.jpg) · [PC 도감](../raw/2026-12-22-ux14-review/b0/ko-1280-collection.jpg) · [영어 상점](../raw/2026-12-22-ux14-review/b0/en2-390-shop.jpg) · [영어 도감](../raw/2026-12-22-ux14-review/b0/en2-390-collection.jpg) · [설정](../raw/2026-12-22-ux14-review/b0/settings-390-full.jpg) · [별자리](../raw/2026-12-22-ux14-review/b0/album-tab1.jpg) · [추억 앨범](../raw/2026-12-22-ux14-review/b0/album-tab2.jpg). 실기기는 미확인이다.
+
 <a id="star-encounter-source"></a>
 
 ## 2026-12-22 · 먼저 건네는 인사 3-14단계
