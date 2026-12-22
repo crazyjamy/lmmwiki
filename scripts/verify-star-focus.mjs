@@ -35,6 +35,8 @@ try{
                 if(face.some(a=>hit(a.getBoundingClientRect(),{left:sky.left+215*k,right:sky.left+237*k,top:sky.top+282*k,bottom:sky.top+304*k})))stats.facePrize++;
               }
               if((t===0||t===6000)&&(+q('.fog').style.opacity||+panel.style.opacity))bad.add('복귀');
+              const prizes=+q('.prizes').style.opacity;
+              if((t===0||t===6000)&&prizes!==1||t>=250&&t<=5800&&prizes!==0)bad.add('보상 표시');
               stats.frames++;
             }
             for(const b of all('nav button')){
@@ -46,7 +48,7 @@ try{
           for(const b of all('.blur button')){
             b.click();
             if(q('.fog').hidden!==(b.value==='0')||q('.time').value!=='1450')bad.add('배경');
-            if([q('.panel'),q('.sky>svg'),...all('.prize')].some(e=>getComputedStyle(e).filter!=='none'))bad.add('초점');
+            if([q('.panel'),q('.sky>svg')].some(e=>getComputedStyle(e).filter!=='none'))bad.add('초점');
           }
         }
       }

@@ -1,5 +1,6 @@
 // 3-20 · 배경 한 장에만 고정 블러를 주고 선택과 복귀 때 불투명도만 바꾼다.
 window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
+  const direct=root.host.localName==='star-touch';
   const {profiles,positions,path}=window.starLiftMotion;
   const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
   const base=new URL('.',Array.from(document.scripts).find(s=>s.src.endsWith('/focus.js')).src);
@@ -11,8 +12,16 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     .viewport{position:relative;width:100%;aspect-ratio:390/450;overflow:hidden;align-self:center}
     .sky{width:390px;height:450px;position:absolute;transform-origin:0 0;overflow:hidden;background:#10151e 0 -320px;isolation:isolate}
     .fog{position:absolute;inset:-8px;background:inherit;background-position:8px -312px;pointer-events:none;mask-image:linear-gradient(transparent 45px,#000 95px,#000 398px,transparent 407px)}
-    .prizes{display:contents;background:inherit}
-    .prize,.tools{position:absolute;inset:0;background:inherit;pointer-events:none}
+    .prizes{position:absolute;inset:0;pointer-events:none;background:var(--rewards) 0 -320px;clip-path:var(--mask)}
+    .hit{position:absolute;transform:translate(-50%,-50%);min-width:44px;min-height:44px;border:1px dashed #ffe4a7;border-radius:50%;background:transparent;touch-action:manipulation;padding:0}
+    .hit:focus-visible{outline:2px solid #fff;outline-offset:3px}
+    .hit[aria-disabled=true]{border-color:transparent;cursor:default}
+    .status{border-top:1px solid #354359;padding-top:15px}
+    .hint{margin:4px 0 0;color:#c0cee2;min-height:3em;word-break:keep-all}
+    .income{position:absolute;left:171px;top:13px;width:44px;height:44px;display:grid;place-items:center;font-size:11px;color:#f8e1ae;background:#20252b}
+    .act{background:#ffde93;color:#362416;font-weight:700}
+    .act[aria-disabled=true]{opacity:.68;cursor:default}
+    .tools{position:absolute;inset:0;background:inherit;pointer-events:none}
     .tools{clip-path:inset(399px 239px 3px 10px round 16px)}
     .panel{position:absolute;left:12px;top:286px;height:113px;width:366px;border-radius:22px;background-position:-12px -606px;pointer-events:none}
     .identity{position:absolute;left:12px;top:11px;width:155px;height:54px;background:#20252b;padding:2px 5px}
@@ -36,18 +45,19 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     @container(max-width:728px){section{grid-template-columns:minmax(0,1fr);max-width:390px;margin:auto}aside{padding:12px;gap:8px}button,select{font-size:13px;padding:4px 6px}}
   </style>
   <section><div class="viewport"><div class="sky">
-    <div class="fog"></div><div class="tools"></div><div class="prizes"></div>
-    <div class="panel"><div class="identity"><b></b><span>Lv.5</span><small>별 · 보통</small></div></div>
-  </div></div>
+    <div class="prizes"></div><div class="fog"></div><div class="tools"></div>
+    <div class="panel"><span class="income">31 골드</span><div class="identity"><b></b><span>Lv.5</span><small>별 · 보통</small></div></div>
+  </div>${direct?'<button class="hit"></button>':''}</div>
   <aside>
     <div class="row"><select aria-label="선택한 별">${models.map(m=>`<option>${m.name}</option>`).join('')}</select>
     <select class="count" aria-label="배치 수">${[9,24,50].map(n=>`<option value="${n}">${n}마리</option>`).join('')}</select></div>
-    <div><div class="row"><b>배경 흐림</b><label><input type="checkbox" class="portraitCheck">패널 초상</label></div>
+    <div><div class="row"><b>배경 흐림</b><label ${direct?'hidden':''}><input type="checkbox" class="portraitCheck">패널 초상</label></div>
     <div class="row blur"><button value="0">끄기</button><button value="1.5" aria-pressed="true">약하게</button><button value="3">강하게</button></div></div>
-    <div><div class="row"><b class="phase"></b><output></output></div>
+    ${direct?'<div class="status" aria-live="polite"><b></b><p class="hint"></p></div><div class="row"><button class="act"></button><button class="back">처음으로</button></div>':''}
+    <div ${direct?'hidden':''}><div class="row"><b class="phase"></b><output></output></div>
     <input type="range" class="time" min="0" max="6000" aria-label="교감 시점">
     <nav>${['호기심','인사','교감','복귀'].map(s=>`<button>${s}</button>`).join('')}</nav></div>
-    <div class="row"><button class="play">처음부터 재생</button><button class="reset">기본 위치</button></div>
+    <div class="row" ${direct?'hidden':''}><button class="play">처음부터 재생</button><button class="reset">기본 위치</button></div>
     <small>공개 67 배경 · 주변 별과 게임 버튼은 정지 화면이에요.</small>
   </aside></section>`;
   const sky=q('.sky'),fog=q('.fog'),panel=q('.panel'),range=q('.time'),play=q('.play');
@@ -64,27 +74,27 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     if(q('.portraitCheck').checked)actors.push([17,18,34]);
     panel.classList.toggle('portrait',actors.length===2);
     actors=actors.map(([x,y,w],i)=>{
-      const uid='focus-'+i+'-',small=w<=34;
+      const uid=(direct?'touch-':'focus-')+i+'-',small=w<=34;
       const actor=create(small?{...model,smallFace:true}:model,key,uid);
       const svg=actor.svg;
       svg.setAttribute('viewBox','0 0 100 100');
       svg.style.cssText=`left:${x}px;top:${i?y:y-320}px;width:${w}px;height:${w}px`;
-      if(i)panel.append(svg);else q('.prizes').before(svg);
+      if(i)panel.append(svg);else panel.before(svg);
       const options={glow:{checked:true},symbol:{checked:true}};
       connectStarReaction(actor,model.id,key,options,smooth,uid+'finish');
       if(small)correctSmallStar(actor,model.id,uid,options,key,smooth);
       return actor;
     });
   }
-  function draw(ms){
+  function draw(ms,quiet=false){
     time=Math.min(6000,Math.max(0,Math.round(ms)));
     const [up,down]=n===50?[520,420]:profiles[model.id];
-    const mood=time<3000?'happy':'love';
+    const mood=quiet||time<3000?'happy':'love';
     if(key!==mood)artwork(mood);
     const phase=time<350?0:time<3000?1:time<5200?2:3;
     const still=reduced.matches;
     const u=still?Number(phase===1||phase===2):smooth((time-350)/up)-smooth((time-5200)/down);
-    const t=time===6000?0:time%3000;
+    const t=quiet||time===6000?0:time%3000;
     for(const actor of actors)actor.render(still?(u?3000:0):t,still);
     const field=actors[0].svg;
     // 밀집 장면의 초상을 뺀 경우에만 28.56px에서 34px로 넓힌다.
@@ -93,7 +103,17 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
       ? `scale(${1+u*(34/positions[n][2]-1)})` : path(n,u,model.id,true);
     const a=smooth((u-.66)/.34);
     panel.style.opacity=a;panel.style.transform=`translateY(${(1-a)*10}px)`;
-    fog.style.opacity=blur?u:0;
+    fog.dataset.amount=u;fog.style.opacity=blur?u:0;
+    // 먼저 보상을 감추고 나서 이동한다. 복귀를 마쳐야 다시 나타난다.
+    const hidden=still?u:smooth(time/240)-smooth((time-5800)/200);
+    q('.prizes').style.opacity=1-hidden;
+    if(direct){
+      const [x,y,w]=positions[n];
+      const hit=q('.hit'),left=x+w/2-(n===9?41*u:0),top=y+w/2-320-(n===9?96:n===24?16:3)*u;
+      hit.style.left=left/390*100+'%';hit.style.top=u===1?`min(${top/450*100}%, calc(63% - max(22px, ${(w+10)/9}%)))`:top/450*100+'%';
+      hit.style.width=(w+10)/390*100+'%';hit.style.height=(w+10)/450*100+'%';
+      return;
+    }
     range.value=time;
     phases.forEach((b,i)=>b.setAttribute('aria-pressed',String(time>0&&time<6000&&phase===i)));
     q('.phase').textContent=time===0||time===6000?'기본 위치':phases[phase].textContent;
@@ -101,25 +121,78 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
   }
   function scene(){
     n=+q('.count').value;model=models[q('select').selectedIndex];
-    sky.style.backgroundImage='url("'+new URL('s318-'+n+'-0.png',base)+'")';
+    sky.style.backgroundImage='url("'+new URL('s321-'+n+'-0.png',base)+'")';
     panel.style.backgroundImage='url("'+new URL('s317-'+n+'-1.png',base)+'")';
     q('.identity b').textContent=model.name;
-    // 보상은 원본 배경의 아이콘 영역만 별도 합성한다.
+    // 원래 보상 그림만 잘라 배경에 둔다. 선택한 별과 패널은 항상 이보다 앞에 있다.
     const prizes=n===9?[[226,613],[281,665],[109,519],[140,330],[359,608],[265,547],[140,649],[78,657],[66,601]]:[[163,388],[227,388]];
 
-    q('.prizes').replaceChildren(...prizes.map(([x,y])=>{
-      const p=document.createElement('div');p.className='prize';
-      p.style.clipPath=`circle(${n===9?12:16}px at ${x}px ${y-320}px)`;
-      return p;
-    }));
+    const radius=n===9?14:20;
+    const circles=prizes.map(([x,y])=>`M${x-radius} ${y-320}a${radius} ${radius} 0 1 0 ${radius*2} 0a${radius} ${radius} 0 1 0 ${-radius*2} 0Z`);
+    const rewards=q('.prizes');
+    rewards.style.setProperty('--mask','path("'+circles.join(' ')+'")');
+    rewards.style.setProperty('--rewards','url("'+new URL('s318-'+n+'-0.png',base)+'")');
     key=null;draw(time);
   }
   function setBlur(value){
     blur=value;fog.style.filter=value?'blur('+value+'px) brightness(.84)':'none';
     all('.blur button').forEach(b=>b.setAttribute('aria-pressed',String(+b.value===blur)));
-    fog.hidden=!value;draw(time);
+    fog.hidden=!value;fog.style.opacity=value?Number(fog.dataset.amount||0):0;
   }
   all('.blur button').forEach(b=>b.onclick=()=>setBlur(+b.value));
+  new ResizeObserver(()=>{sky.style.transform='scale('+q('.viewport').clientWidth/390+')'}).observe(q('.viewport'));
+  if(direct){
+    const hit=q('.hit'),act=q('.act');
+    let state,wait;
+    function status(next,title,hint,label,locked=false){
+      state=next;sky.dataset.state=next;
+      q('.status b').textContent=title;q('.hint').textContent=hint;
+      act.textContent=label;hit.setAttribute('aria-label',model.name+' · '+label);
+      for(const b of [hit,act])b.setAttribute('aria-disabled',String(locked));
+    }
+    function cancel(){cancelAnimationFrame(frame);clearTimeout(wait)}
+    function reset(){
+      cancel();sky.dataset.reduced=String(reduced.matches);time=0;scene();
+      status('ready',model.name+'의 첫인사','점선 안의 별을 누르면 동전과 반짝이가 잠시 사라져요.','인사하기');
+    }
+    function animate(from,to,duration,done,quiet=false){
+      const start=performance.now();
+      function tick(now){
+        const u=Math.min(1,Math.max(0,(now-start)/duration));
+        draw(from+(to-from)*u,quiet);
+        if(u<1)frame=requestAnimationFrame(tick);else done();
+      }
+      tick(start);
+    }
+    function finish(){
+      status('return','다시 제자리로','돌아오면 동전과 반짝이가 다시 보여요.','복귀 중',true);
+      if(reduced.matches)reset();else animate(5200,6000,800,reset,true);
+    }
+    function invite(){
+      status('invite','한 번 더 만져 주세요','2.6초 안에 같은 별을 누르면 답해요. 기다리면 조용히 돌아가요.','한 번 더');
+      wait=setTimeout(()=>{cancel();finish()},2600);
+    }
+    function respond(){
+      status('reply',model.name+'의 답례','애정 표현이 끝나면 원래 자리로 돌아가요.','교감 중',true);
+      if(reduced.matches){draw(3800);wait=setTimeout(reset,850)}
+      else animate(3000,6000,3000,reset);
+    }
+    function press(){
+      if(state==='ready'){
+        status('greet','반가워요','인사를 마치면 한 번 더 누를 수 있어요.','인사 중',true);
+        if(reduced.matches){draw(1450);invite()}
+        else animate(0,1450,1450,()=>{invite();animate(1450,2999,1549,()=>{})});
+      }else if(state==='invite'){
+        cancel();respond();
+      }
+    }
+    hit.onclick=act.onclick=press;
+    q('.back').onclick=reset;
+    for(const el of all('select'))el.onchange=reset;
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)reset()});
+    reduced.addEventListener('change',reset);
+    reset();setBlur(blur);return;
+  }
   for(const el of all('select'))el.onchange=scene;
   q('.portraitCheck').onchange=()=>{key=null;draw(time)};
   function seek(t){draw(t);stop()}
@@ -144,7 +217,6 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     stop();range.disabled=play.hidden=reduced.matches;
     draw(time);play.textContent='처음부터 재생';
   }
-  new ResizeObserver(()=>{sky.style.transform='scale('+q('.viewport').clientWidth/390+')'}).observe(q('.viewport'));
   reduced.addEventListener('change',mode);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
   scene();setBlur(blur);mode();

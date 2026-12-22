@@ -41,7 +41,7 @@
 <tr>
 <td><a href="#motion-bond">별 교감과 감정 모션</a></td>
 <td><a href="#bond-public38">2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)</a></td>
-<td><a href="#star-focus">한 별에 집중하기</a> · <a href="#star-tempo">성격별 떠오르기</a> · <a href="#star-lift">패널 위로 떠오르기</a> · <a href="#star-room">은하계와 교감 패널</a> · <a href="#star-compact">34px 표정 비교</a> · <a href="#star-audit">종합 검증</a> · <a href="#star-encounter">자율 인사와 손길</a> · <a href="#star-nebula">성운 속 두 별</a> · <a href="#star-profiles">50종 프로필</a> · <a href="#star-continuity">성장 연결</a> · <a href="#star-palette">색 비교</a> · <a href="#star-nursery">어린 별 50종</a> · <a href="#star-density">밀집 비교</a> · <a href="#solar-radiance">성장과 빛</a> · <a href="#star-reactions">감정과 빛</a> · <a href="#star-eyes">눈 표정 12종</a> · <a href="#star-materials">고유 재질</a> · <a href="#solar-depth">솔라 원근감</a> · <a href="#star-light">여섯 별의 빛과 표정</a> · <a href="#solar-glow">솔라 발광</a> · <a href="#star-idle">대기 모션</a> · <a href="#star-shapes">고유 얼굴과 모션 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
+<td><a href="#star-touch">두 번의 손길</a> · <a href="#star-focus">한 별에 집중하기</a> · <a href="#star-tempo">성격별 떠오르기</a> · <a href="#star-lift">패널 위로 떠오르기</a> · <a href="#star-room">은하계와 교감 패널</a> · <a href="#star-compact">34px 표정 비교</a> · <a href="#star-audit">종합 검증</a> · <a href="#star-encounter">자율 인사와 손길</a> · <a href="#star-nebula">성운 속 두 별</a> · <a href="#star-profiles">50종 프로필</a> · <a href="#star-continuity">성장 연결</a> · <a href="#star-palette">색 비교</a> · <a href="#star-nursery">어린 별 50종</a> · <a href="#star-density">밀집 비교</a> · <a href="#solar-radiance">성장과 빛</a> · <a href="#star-reactions">감정과 빛</a> · <a href="#star-eyes">눈 표정 12종</a> · <a href="#star-materials">고유 재질</a> · <a href="#solar-depth">솔라 원근감</a> · <a href="#star-light">여섯 별의 빛과 표정</a> · <a href="#solar-glow">솔라 발광</a> · <a href="#star-idle">대기 모션</a> · <a href="#star-shapes">고유 얼굴과 모션 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
 </tr>
 <tr>
 <td><a href="#motion-press">누름과 카드 상태</a></td>
@@ -530,6 +530,40 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="star-touch"></a></p>
+<h3 id="별에게-건네는-두-번의-손길--3-21단계">별에게 건네는 두 번의 손길 · 3-21단계</h3>
+<p>2026-12-22 · 고양이 개발자 제니 · 직접 교감 위키 시안</p>
+<p><a href="../../design-examples/solar/touch.html">직접 교감만 열기</a> · <a href="#star-focus">6초 자동 재생</a> · <a href="#star-tempo">성격별 이동</a> · <a href="../sources.html#star-touch-source">검사 근거</a></p>
+<p><strong>점선 안의 별을 누른다.</strong> 인사를 마치고 점선이 다시 나타나면 같은 별을 한 번 더 누른다. 별 대신 옆의 버튼이나 키보드로도 교감할 수 있다.</p>
+<star-touch></star-touch>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>순간</th>
+<th>별과 배경</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>첫 손길</td>
+<td>골드와 반짝이가 240ms 동안 사라진 뒤 선택한 별이 떠오른다. 배경 흐림을 꺼도 보상은 숨긴다.</td>
+</tr>
+<tr>
+<td>초대</td>
+<td>인사를 시작하고 1.45초 뒤부터 2.6초간 두 번째 손길을 기다린다. 인사 중 연속 입력은 건너뛴다.</td>
+</tr>
+<tr>
+<td>답례</td>
+<td>한 번 더 누르면 하트 눈과 박동을 보여 준 뒤 돌아온다. 기다리면 애정 표현을 생략하고 복귀한다.</td>
+</tr>
+<tr>
+<td>복귀</td>
+<td>별이 원래 자리에 도착한 뒤 200ms 동안 보상 아이콘이 다시 나타난다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>패널에는 초상과 동전 그림을 반복하지 않고 이름, 레벨, 골드 수량을 남겼다. 수량은 공개 67 캡처의 예시다. 동작 줄이기에서는 정지 표정으로 전환하며 답례는 850ms간 표시한다. 이 시안에서 보상을 지급하거나 차감하지 않는다.</p>
 <p><a id="star-focus"></a></p>
 <h3 id="한-별에-집중하기--3-20단계">한 별에 집중하기 · 3-20단계</h3>
 <p>2026-12-22 · 고양이 개발자 제니 · 선택부터 복귀까지 이어 보는 교감 시안</p>
@@ -561,7 +595,7 @@
 </tbody>
 </table></div>
 <p>6초 동안 선택한 별이 시선을 돌리고, 성격에 맞춰 떠오르며 반갑게 인사한다. 3초부터 애정 표현과 두 번의 박동이 이어진다. 5.2초부터 원래 자리로 돌아가며 배경도 선명해진다. 50마리 장면에서는 이동 없이 초상을 뺀 경우에만 아래쪽을 고정한 채 28.56px에서 34px까지 커진다. 크기는 390px 기준이며 좁은 화면에서는 시안 전체를 축소한다.</p>
-<p>배경을 한 겹 복제해 고정된 흐림과 밝기 84%를 적용하고 전환 중에는 불투명도만 바꾼다. 선택한 별, 패널, 보상 아이콘은 따로 그린다. 동작 줄이기에서는 단계 버튼으로 정지 표정을 살핀다. 고정 배경의 시각 검토이며 게임의 터치 판정과 실제 기기에서의 흐림 처리 비용은 별도로 확인해야 한다.</p>
+<p>배경을 한 겹 복제해 고정된 흐림과 밝기 84%를 적용하고 전환 중에는 불투명도만 바꾼다. 선택한 별과 패널은 선명하게 유지한다. <a href="#star-touch">3-21</a>에서 이 자동 재생 시안에도 교감 중 동전과 반짝이를 숨기는 변경을 적용했다. 동작 줄이기에서는 단계 버튼으로 정지 표정을 살핀다. 고정 배경의 시각 검토이며 게임의 터치 판정과 실제 기기에서의 흐림 처리 비용은 별도로 확인해야 한다.</p>
 <p><a id="star-tempo"></a></p>
 <h3 id="여섯-별의-떠오르기--3-19단계">여섯 별의 떠오르기 · 3-19단계</h3>
 <p>2026-12-22 · 고양이 개발자 제니 · B안의 성격별 이동 비교 시안</p>

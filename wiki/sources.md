@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-touch-source"></a>
+
+## 2026-12-22 · 두 번의 손길 3-21단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/touch-request.md) · [직접 교감](design/motion.md#star-touch) · [화면 구성](../docs/design-examples/solar/focus.js) · [직접 입력 검사](../scripts/verify-star-touch.mjs) · [자동 재생 검사](../scripts/verify-star-focus.mjs) · [결과 원문](../raw/2026-12-22-star-glow/touch-checks.txt)
+
+- [공개 67의 로컬 장면](#star-room-source)에서 골드와 반짝이를 숨긴 배경을 다시 캡처했다. 기존 배경에서 보상 영역을 분리해 선택한 별 아래에 배치했다. 초대 2.6초와 동작 줄이기 답례 850ms는 [교감 모션 가이드](design/motion.md#motion-bond)를 참고했다. 나머지 시간은 비교용 제안값이다.
+- Chrome 폭 320·860px에서 각각 6종 × 3장면 × 두 번째 입력 유무를 가상 시계로 검사했다. 총 72개 경로에서 초상 중복, 초대 시 터치 영역과 패널의 겹침, 보상 숨김과 복귀를 확인했다. 실시간 터치 에뮬레이션·마우스, 키보드 및 동작 줄이기 전환도 검사했다.
+- 자동 재생은 같은 두 폭에서 총 8,712개 표본을 다시 확인했다. 교감 중 보상 레이어의 불투명도와 시작·종료 표시를 포함했다. 실제 게임의 수령 처리, 기기별 터치 판정, 성능은 검증 범위 밖이다.
+
 <a id="star-focus-source"></a>
 
 ## 2026-12-22 · 한 별에 집중하기 3-20단계
