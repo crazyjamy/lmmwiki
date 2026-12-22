@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-compact-source"></a>
+
+## 2026-12-22 · 작은 별의 표정 비교 3-16단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/compact-request.md) · [위키 시안](design/motion.md#star-compact) · [비교 화면](../docs/design-examples/solar/compact.js) · [표정과 시간](../docs/design-examples/solar/shape-motion.js) · [검사 코드](../scripts/verify-star-motion.mjs)
+
+[검사 원문](../raw/2026-12-22-star-glow/compact-checks.txt) · 로컬 Chrome에서 폭 320px와 1280px로 검사했다. 독립 시안 21개가 통과했고 새 비교 화면의 총 7,320개 표본에서 얼굴 경로 이탈은 발견되지 않았다. 각 폭에서 6종 × 2안 × 5감정 × 61시점(0~3초, 50ms 간격)으로 얼굴 경로를 표본 검사한다. 34px와 102px의 표시 폭, 공통·개별 시점, 동작 줄이기도 확인한다. 경로 표본으로 선 가장자리의 모든 픽셀이나 실기기 가독성을 보장할 수는 없다.
+
 <a id="star-audit-source"></a>
 
 ## 2026-12-22 · 모션 종합 검증 3-15단계

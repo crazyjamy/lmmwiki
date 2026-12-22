@@ -19,7 +19,7 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
     if(elapsed<=end)return 1200+600*(elapsed-main)/(end-main);
     return 1800+1200*(elapsed-end)/(3000-delay-end);
   }
-  const actor=make(key,prefix+id+'-',{...proportions,model,portrait:individual?(...args)=>individualPortrait(...args,eyeProfile):null});
+  const actor=make(key,prefix+id+'-',{...proportions,model,portrait:individual?(...args)=>individualPortrait(...args,eyeProfile,model.smallFace):null});
   const {svg}=actor;
   svg.classList.add('plain-eyes');
   if(shape==='moon'){
@@ -129,7 +129,7 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
     actor.draw([x,y,angle,scale,0,0,0,0,0,0,0],{lids,look,open});
     if(shape==='drop')warp(0,0,0,tip);
   }
-  return {svg,render,delay,rate,drawIdle};
+  return {svg,render,delay,rate,drawIdle,localTime};
 };
 
 // 눈은 [반쪽 간격, 세로 위치, 가로 반경, 세로 반경, 기울기]로 정한다.
@@ -168,8 +168,10 @@ const portraitStyles={
   }
 };
 window.starPortraitStyles=portraitStyles;
-function individualPortrait(id,key,svg,{eyeShape,mix},eyeProfile){
-  const style=portraitStyles[id];
+function individualPortrait(id,key,svg,{eyeShape,mix},eyeProfile,smallFace){
+  const style=smallFace&&id==="pink"
+    ? {...portraitStyles.pink,rest:[3.25,58.5,-.55,-.55],sad:[4.45,59.6,-3.6,-3.6]}
+    : portraitStyles[id];
   const [gap,y,rx,ry,angle]=eyeProfile||style.eye;
   const eyes=svg.querySelectorAll('.eye'),brows=svg.querySelectorAll('.brow');
   const mouth=svg.querySelector('.mouth'),tongue=svg.querySelector('.tongue');

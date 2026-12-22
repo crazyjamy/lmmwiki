@@ -50,8 +50,8 @@ try{
           }
         }
       }
-      for(const tag of ['star-reactions','solar-radiance']){
-        const r=one(tag),buttons=r.querySelectorAll('nav button');
+      for(const tag of ['star-compact','star-reactions','solar-radiance']){
+        const r=one(tag),buttons=r.querySelectorAll(tag==='star-compact'?'.moods button':'nav button');
         let count=0;
         for(const btn of buttons){
           btn.click();
@@ -59,6 +59,20 @@ try{
           for(let ms=0;ms<=Number(r.querySelector('input[type=range]').max);ms+=50){
             seek(r,ms);
             actors.forEach((svg,i)=>bounds(svg,tag+' '+btn.textContent+' '+i));count+=actors.length;
+          }
+          if(tag==='star-compact'){
+            const q=s=>r.querySelector(s);
+            q('.local').click();
+            if(new Set([...r.querySelectorAll('article>small')].map(el=>el.textContent)).size<2)bad.add('개별 시점');
+            q('.peak').click();
+            if(+q('.time').value!==starReactionNotes[btn.value][1])bad.add('공통 시점');
+            for(const k of ['.glow','.color','.symbol']){
+              q(k).click();q(k).click();
+            }
+            for(const i of [1,0]){
+              q('select').selectedIndex=i;q('select').dispatchEvent(new Event('change'));
+              if([...actors].some(svg=>svg.getBoundingClientRect().width!==(i?102:34)))bad.add('표시 배율');
+            }
           }
           r.querySelector('.reset').click();
         }
@@ -135,7 +149,7 @@ try{
       return {...stats,bad:[...bad]};
     });
     console.log(width,JSON.stringify(stats));
-    check(stats['star-reactions']===1830&&stats['solar-radiance']===2280&&stats.eyes===72&&stats.profiles===50&&stats.sizes===96&&stats.growth===1836&&stats['star-nebula']===360&&stats['star-encounter']===1230&&!stats.bad.length,[width,stats]);
+    check(stats['star-compact']===3660&&stats['star-reactions']===1830&&stats['solar-radiance']===2280&&stats.eyes===72&&stats.profiles===50&&stats.sizes===96&&stats.growth===1836&&stats['star-nebula']===360&&stats['star-encounter']===1230&&!stats.bad.length,[width,stats]);
     const meet=page.locator('star-encounter');
     const press=locator=>width===320?locator.tap():locator.click();
     async function checkTouch(){
@@ -152,12 +166,12 @@ try{
     await press(meet.locator('.play'));
     await checkTouch();
     await page.emulateMedia({reducedMotion:'reduce'});
-    for(const tag of ['star-density','star-continuity','star-reactions','solar-radiance','star-nebula','star-encounter']){
+    for(const tag of ['star-compact','star-density','star-continuity','star-reactions','solar-radiance','star-nebula','star-encounter']){
       await page.locator(tag+' '+(tag==='star-nebula'?'.time':'input[type=range]')+':disabled').waitFor({state:'attached',timeout:5000});
     }
     await press(meet.locator('.play'));
     await checkTouch();
-    console.log(width,'동작 줄이기 전환 6개 및 인사 중 직접 교감·중복 차단·복귀 확인');
+    console.log(width,'동작 줄이기 전환 7개 및 인사 중 직접 교감·중복 차단·복귀 확인');
     await page.close();
   }
   assert.deepEqual(failures,[]);
