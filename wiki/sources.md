@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-light-source"></a>
+
+## 2026-12-22 · 여섯 별의 빛과 표정 3-7-2단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/character-request.md) · [위키 시안](design/motion.md#star-light) · [발광과 얼굴 비교 코드](../docs/design-examples/solar/star-light.js)
+
+[외형별 원화](#shape-motion-source)와 [고유 얼굴](#individual-faces-source), [대기 모션](#star-idle-source)을 사용했다. 대화의 참고 이미지 3장에서 눈의 두께와 명도 대비, 입 없이 표현하는 방식을 참고했다. 원본 이미지는 게시하지 않았다. 색 배합과 입을 생략할 대상은 검토용 제안이다.
+
 <a id="solar-opal-source"></a>
 
 ## 2026-12-22 · 솔라 색감과 눈 모양 비교 3-7-1단계

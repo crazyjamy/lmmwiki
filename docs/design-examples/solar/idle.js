@@ -1,7 +1,7 @@
 // 시각을 직접 샘플링해 탐색과 재생에서 같은 표정과 자세를 보여 준다. 단위는 초.
 window.starBreath=(phase,smooth)=>smooth(phase/.38)-smooth((phase-.43)/.51);
 window.solarBreathing={period:3.8,depth:.031};
-window.mountStarIdle=(root,models,reduced,smooth,create)=>{
+window.mountStarIdle=(root,models,reduced,smooth,create,customize)=>{
   const profiles={
     crumb:{label:'두리번',...window.solarBreathing,offset:.12,focus:1.9,
       acts:[1.1,11.6,23.1],blinks:[.64,4.4,9.5,14.8,18.3,22.6,26.8]},
@@ -60,7 +60,7 @@ window.mountStarIdle=(root,models,reduced,smooth,create)=>{
         tip+=dir*(3.7*move(.28,1,1.06,1.63)-1.85*move(1.52,1.98,2,2.61));
       }
     });
-    return {x,y,angle,scale,lids,look,tip};
+    return {x,y,angle,scale,lids,look,tip,breath};
   }
   root.innerHTML=`<style>
     :host{display:block;color:#edf4ff;line-height:1.5;container-type:inline-size}
@@ -104,7 +104,7 @@ window.mountStarIdle=(root,models,reduced,smooth,create)=>{
     time=Math.min(30,t);
     for(const {id,actor} of actors)actor.drawIdle(pose(id,still?0:time));
     range.value=Math.round(time*1000);
-    q('output').textContent=time.toFixed(2)+' / 30초';
+    q('.time output').textContent=time.toFixed(2)+' / 30초';
     range.setAttribute('aria-valuetext',time.toFixed(2)+'초');
   }
   function stop(){
@@ -115,7 +115,7 @@ window.mountStarIdle=(root,models,reduced,smooth,create)=>{
     still=fixed;stop();
     q('.still').setAttribute('aria-pressed',String(still));
     q('.motion').setAttribute('aria-pressed',String(!still));
-    q('span').textContent=still?'정지 상태':reduced.matches?'동작 줄이기 · 직접 탐색':'별을 눌러 대표 동작 보기';
+    q('.time span').textContent=still?'정지 상태':reduced.matches?'동작 줄이기 · 직접 탐색':'별을 눌러 대표 동작 보기';
     range.disabled=still;play.disabled=slow.disabled=still||reduced.matches;
     render(time);
   }
@@ -136,5 +136,6 @@ window.mountStarIdle=(root,models,reduced,smooth,create)=>{
   slow.onclick=()=>{speed=speed===1?.5:1;slow.setAttribute('aria-pressed',String(speed===.5))};
   reduced.addEventListener('change',()=>mode(reduced.matches));
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+  customize?.(root,actors,()=>render(time));
   mode(reduced.matches);
 };
