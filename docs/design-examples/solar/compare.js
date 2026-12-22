@@ -274,7 +274,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     actor.draw([x,y,r,sy,eye,lip,accent,gaze*.7,turn,light,beat],extra);
     outline(top,side,feet,tilt);
   }
-  const mount={'star-density':window.mountDensity,'star-continuity':window.mountContinuity,'star-room':window.mountStarRoom,'star-compact':window.mountCompact}[host.localName];
+  const mount={'star-density':window.mountDensity,'star-continuity':window.mountContinuity,'star-lift':window.mountStarLift,'star-room':window.mountStarRoom,'star-compact':window.mountCompact}[host.localName];
   if(mount){
     mount(root,scenes,reduced,(model,key,prefix)=>{
       id=key;
