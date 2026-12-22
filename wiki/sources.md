@@ -15,6 +15,15 @@
 - **최고 레벨 이후 잔액** · `followup-1510`에서 매일 별 20마리 이상을 옮겨 부탁 보상을 받는 조건으로 계산하면 180일간 반짝이가 약 2.1만~2.6만 개 더 쌓인다. 실제 이용자 평균으로 해석할 수 없는 모의 계산이다.
 - **반복 탐험** · 선물 화면에서는 감람석을 안내하지만 랜덤·먼 하늘 출발 화면에는 재료 안내가 없었다. `followup-1545`와 `followup-1720`은 공개 64와 테스트판 `f64914f`에서 서울·먼 하늘 원정을 각각 320·390px 한영으로 대조했다. 두 판 모두 선택된 별로 바로 출발하고 서울 원정에는 소요 시간이 표시되지 않았다. 각 판 8회에서 동작 차이는 없었다.
 
+<a id="sky-horizon-source"></a>
+
+## 2026-12-22 · 우주 배경 1단계
+
+[검토 요청](../raw/2026-12-22-horizon/request.md) · [디자인 제안](design/color.md#sky-horizon) · [비교 코드](../docs/design-examples/solar/horizon.js)
+
+- 프로젝트 담당자가 공유한 이미지 5장은 첨부 순서대로 보관한다. 시안은 기존 여섯 별과 직접 그린 대기·행성으로 구성했다.
+- 테스트판 1554e12의 [성장 구간과 이전 저장](https://github.com/crazyjamy/dustgame/blob/1554e12/web/rooms.mjs#L52-L70), [공방](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-looks.mjs), [배치 좌표](https://github.com/crazyjamy/dustgame/blob/1554e12/web/room-layout.mjs), [배경](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-theme.css#L1419-L1469)을 읽었다. 게임 플레이와 레벨별 실화면은 미검증이다.
+
 <a id="star-age-source"></a>
 
 ## 2026-12-22 · 자라면서 달라지는 답례 3-23단계

@@ -6,6 +6,10 @@
 
 # 디자인 가이드
 
+## 검토안 · 우주 배경 1단계 (2026-12-22)
+
+[별이 먼저 보이는 하늘과 레벨 테마](color.md#sky-horizon) · [다섯 하늘 비교](../../docs/design-examples/solar/horizon.html)
+
 ## 검토안 · 별의 표정과 움직임, 발광 (2026-12-22)
 
 [성장별 답례](motion.md#star-age) · [여섯 별의 답례](motion.md#star-reply) · [두 번의 손길](motion.md#star-touch) · [한 별에 집중하기](motion.md#star-focus) · [성격별 떠오르기](motion.md#star-tempo) · [패널 위로 떠오르기](motion.md#star-lift) · [은하계와 교감 패널](motion.md#star-room) · [34px 표정 비교](motion.md#star-compact) · [모션 종합 검증](motion.md#star-audit) · [먼저 건네는 인사](motion.md#star-encounter) · [성운 속 두 별](motion.md#star-nebula) · [별 50종의 색과 표정](motion.md#star-profiles) · [여섯 별의 성장 기록](motion.md#star-continuity) · [어린 별 색과 기쁨](motion.md#star-palette) · [어린 별 50종](motion.md#star-nursery) · [밀집 비교](motion.md#star-density) · [솔라의 성장과 빛](motion.md#solar-radiance) · [여섯 별의 감정과 빛](motion.md#star-reactions) · [눈 표정 12종](motion.md#star-eyes) · [여섯 별의 고유 재질](motion.md#star-materials) · [솔라 원근감과 그림자](motion.md#solar-depth) · [여섯 별의 빛과 표정](motion.md#star-light) · [솔라 발광·색감과 눈 모양 비교](motion.md#solar-glow) · [여섯 별의 30초 대기 모션](motion.md#star-idle) · [별 6종의 얼굴과 모션 비교](motion.md#star-shapes) · [솔라 화면별 표시 크기](motion.md#solar-sizes) · [솔라 Lv.1~6 성장 비교](motion.md#solar-growth) · [솔라 대표 감정 5종 비교](motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 시선과 감정색 비교](motion.md#solar-demo) · [작은 별에서도 읽히는 표정 6쌍](art-icons.md#face-variants-21)과 [선물을 알아보고 뛰어오른 뒤 미소가 남는 과정](motion.md#star-timing-21)을 함께 본다. [제안 근거](../sources.md#star-expression-21) · 게임 미적용
