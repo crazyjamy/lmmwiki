@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,30 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-density-live"></a>
+
+### 밀집도와 반복 교감 검사 · 3-34단계
+
+2026-12-22 · 고양이 개발자 제니 · 로컬 Chrome 159 · 휴대폰 실측 대기 · 미배포
+
+[회차별 그래프](../../docs/design-examples/solar/density334.html) · [검사 조건과 원자료](../sources.md#star-density-live-source) · [친구 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live)
+
+**현재 연출을 유지하고 실기기에서 한 번 더 확인한다.** 50마리 교감 구간의 프레임 간격 p95는 기존 18.8ms, 개선 19.1ms였다. 한 조건당 한 번씩 측정해 작은 차이로 우열을 판단하기 어렵다. 현재 수치는 발광·배경 흐림·교감을 합친 화면 전체의 결과다.
+
+| 별 수 | 대기 p95 기존 → 개선 | 교감 p95 기존 → 개선 | 개선판 가장 긴 간격 | 개선판 첫 입력 / 두 번째 입력 |
+|---|---|---|---|---|
+| 9 | 18.3 → 19.6ms | 19.0 → 18.6ms | 20.9ms | 29 / 31ms |
+| 24 | 18.0 → 17.6ms | 19.0 → 18.3ms | 23.5ms | 32 / 32ms |
+| 50 | 19.5 → 20.1ms | 18.8 → 19.1ms | 29.1ms | 32 / 28ms |
+
+390×844, DPR 2, 한국어 일반 모드에서 2.4초 대기 후 6.8초 동안 같은 별을 약 2.1초 간격으로 두 번 눌렀다. 기존판은 패널을 유지하고 개선판은 답례까지 재생한다. p95는 측정한 화면 갱신 콜백 간격 중 95%가 이 값 이내라는 뜻이다. 입력은 스크립트 클릭부터 두 번째 화면 갱신 콜백까지 측정했다. 손가락 입력과 실제 표시 사이의 시간은 휴대폰에서 별도로 잰다.
+
+**50마리 연속 교감** · 약 123초 동안 18회 답례를 반복했다. 회차별 p95의 중앙값은 첫 6회 19.6ms, 마지막 6회 18.0ms였다. 전체 7,341개 간격 중 50ms 초과 0건, 최장 43ms였다. 클릭 36회의 중앙값은 29.5ms, 최댓값은 37ms였다. 매회 교감 상태, 친구 대기, 진행 중인 감정, 임시 표정과 빛이 정리됐고 재화 잔액이 같았다. 마지막 답례 중 도감으로 이동한 뒤에도 확인한 항목은 모두 0이었다.
+
+**선택과 수령 54조건** · 9·24·50마리 × 320·390·1280px × 한국어·영어 × 일반·동작 줄이기·효과 끔을 검사했다. 모든 조건에서 선택창을 열고 보상이 숨겨지는지 확인했다. Esc로 닫은 뒤 골드와 반짝이를 각각 받아 잔액 증가를 확인했다. 다시 선택하고 도감으로 이동한 뒤 400ms 시점에 교감 상태와 임시 요소가 남지 않았다.
+
+다음 검사는 실제 휴대폰의 50마리 장면에서 시작한다. 터치 지연, 장시간 발열과 프레임 변화를 확인하고 끊김이 재현되면 흐림과 발광을 따로 꺼서 원인을 좁힌다. 이번 결과만으로 휴대폰 성능이나 메모리 누수 여부를 판정하지 않는다.
 
 <a id="star-neighbor-live"></a>
 

@@ -1,0 +1,110 @@
+codex/solar-329 · 799b2b6 + c07fecd (script only) · reference 0067849
+$ npm test
+ℹ tests 1146
+ℹ suites 0
+ℹ pass 1146
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1811.793041
+$ npm run build:web
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-337c14b394d79879.mjs 1766226 bytes
+
+$ node scripts/check-room-density.mjs perf /tmp/solar334base/web
+{"mode":"perf","browser":"159.0.8154.113"}
+{"n":9,"old":true,"idle":{"count":144,"p50":16.7,"p95":18.3,"max":19.8,"over50":0},"clicks":[32,28],"active":{"count":408,"p50":16.6,"p95":19,"max":21.2,"over50":0},"left":[false,0]}
+{"n":9,"old":false,"idle":{"count":144,"p50":16.3,"p95":19.6,"max":20.4,"over50":0},"clicks":[29,31],"active":{"count":408,"p50":16.6,"p95":18.6,"max":20.9,"over50":0},"left":[false,false,false,0]}
+{"n":24,"old":false,"idle":{"count":144,"p50":16.7,"p95":17.6,"max":17.7,"over50":0},"clicks":[32,32],"active":{"count":408,"p50":16.7,"p95":18.3,"max":23.5,"over50":0},"left":[false,false,false,0]}
+{"n":24,"old":true,"idle":{"count":144,"p50":16.6,"p95":18,"max":20,"over50":0},"clicks":[32,32],"active":{"count":407,"p50":16.5,"p95":19,"max":20.6,"over50":0},"left":[false,0]}
+{"n":50,"old":true,"idle":{"count":144,"p50":16.6,"p95":19.5,"max":20.1,"over50":0},"clicks":[34,30],"active":{"count":408,"p50":16.7,"p95":18.8,"max":23,"over50":0},"left":[false,0]}
+{"n":50,"old":false,"idle":{"count":144,"p50":16.2,"p95":20.1,"max":20.4,"over50":0},"clicks":[32,28],"active":{"count":408,"p50":16.7,"p95":19.1,"max":29.1,"over50":0},"left":[false,false,false,0]}
+$ node scripts/check-room-density.mjs matrix
+{"mode":"matrix","browser":"159.0.8154.113"}
+{"n":9,"width":390,"lang":"ko","setting":"normal","ok":true}
+{"n":9,"width":1280,"lang":"ko","setting":"normal","ok":true}
+{"n":9,"width":320,"lang":"ko","setting":"normal","ok":true}
+{"n":9,"width":390,"lang":"ko","setting":"reduced","ok":true}
+{"n":9,"width":320,"lang":"ko","setting":"reduced","ok":true}
+{"n":9,"width":1280,"lang":"ko","setting":"reduced","ok":true}
+{"n":9,"width":390,"lang":"ko","setting":"off","ok":true}
+{"n":9,"width":1280,"lang":"ko","setting":"off","ok":true}
+{"n":9,"width":320,"lang":"ko","setting":"off","ok":true}
+{"n":9,"width":320,"lang":"en","setting":"normal","ok":true}
+{"n":9,"width":1280,"lang":"en","setting":"normal","ok":true}
+{"n":9,"width":390,"lang":"en","setting":"normal","ok":true}
+{"n":9,"width":320,"lang":"en","setting":"reduced","ok":true}
+{"n":9,"width":1280,"lang":"en","setting":"reduced","ok":true}
+{"n":9,"width":390,"lang":"en","setting":"reduced","ok":true}
+{"n":9,"width":320,"lang":"en","setting":"off","ok":true}
+{"n":9,"width":1280,"lang":"en","setting":"off","ok":true}
+{"n":9,"width":390,"lang":"en","setting":"off","ok":true}
+{"n":24,"width":320,"lang":"ko","setting":"normal","ok":true}
+{"n":24,"width":390,"lang":"ko","setting":"normal","ok":true}
+{"n":24,"width":1280,"lang":"ko","setting":"normal","ok":true}
+{"n":24,"width":390,"lang":"ko","setting":"reduced","ok":true}
+{"n":24,"width":320,"lang":"ko","setting":"reduced","ok":true}
+{"n":24,"width":1280,"lang":"ko","setting":"reduced","ok":true}
+{"n":24,"width":390,"lang":"ko","setting":"off","ok":true}
+{"n":24,"width":320,"lang":"ko","setting":"off","ok":true}
+{"n":24,"width":1280,"lang":"ko","setting":"off","ok":true}
+{"n":24,"width":390,"lang":"en","setting":"normal","ok":true}
+{"n":24,"width":320,"lang":"en","setting":"normal","ok":true}
+{"n":24,"width":1280,"lang":"en","setting":"normal","ok":true}
+{"n":24,"width":320,"lang":"en","setting":"reduced","ok":true}
+{"n":24,"width":1280,"lang":"en","setting":"reduced","ok":true}
+{"n":24,"width":390,"lang":"en","setting":"reduced","ok":true}
+{"n":24,"width":320,"lang":"en","setting":"off","ok":true}
+{"n":24,"width":390,"lang":"en","setting":"off","ok":true}
+{"n":24,"width":1280,"lang":"en","setting":"off","ok":true}
+{"n":50,"width":320,"lang":"ko","setting":"normal","ok":true}
+{"n":50,"width":390,"lang":"ko","setting":"normal","ok":true}
+{"n":50,"width":1280,"lang":"ko","setting":"normal","ok":true}
+{"n":50,"width":390,"lang":"ko","setting":"reduced","ok":true}
+{"n":50,"width":320,"lang":"ko","setting":"reduced","ok":true}
+{"n":50,"width":1280,"lang":"ko","setting":"reduced","ok":true}
+{"n":50,"width":390,"lang":"ko","setting":"off","ok":true}
+{"n":50,"width":320,"lang":"ko","setting":"off","ok":true}
+{"n":50,"width":1280,"lang":"ko","setting":"off","ok":true}
+{"n":50,"width":320,"lang":"en","setting":"normal","ok":true}
+{"n":50,"width":390,"lang":"en","setting":"normal","ok":true}
+{"n":50,"width":1280,"lang":"en","setting":"normal","ok":true}
+{"n":50,"width":320,"lang":"en","setting":"reduced","ok":true}
+{"n":50,"width":390,"lang":"en","setting":"reduced","ok":true}
+{"n":50,"width":1280,"lang":"en","setting":"reduced","ok":true}
+{"n":50,"width":390,"lang":"en","setting":"off","ok":true}
+{"n":50,"width":320,"lang":"en","setting":"off","ok":true}
+{"n":50,"width":1280,"lang":"en","setting":"off","ok":true}
+$ node scripts/check-room-density.mjs soak
+{"mode":"soak","browser":"159.0.8154.113"}
+{"i":1,"seconds":7,"clicks":[37,33],"active":{"count":407,"p50":16.6,"p95":19.5,"max":25.9,"over50":0},"after":[false,false,false,0]}
+{"i":2,"seconds":14,"clicks":[28,29],"active":{"count":408,"p50":16.6,"p95":19.5,"max":28.4,"over50":0},"after":[false,false,false,0]}
+{"i":3,"seconds":20,"clicks":[32,30],"active":{"count":407,"p50":16.6,"p95":18.9,"max":43,"over50":0},"after":[false,false,false,0]}
+{"i":4,"seconds":27,"clicks":[27,33],"active":{"count":407,"p50":16.4,"p95":20,"max":34.2,"over50":0},"after":[false,false,false,0]}
+{"i":5,"seconds":34,"clicks":[27,32],"active":{"count":408,"p50":16.4,"p95":19.7,"max":28.2,"over50":0},"after":[false,false,false,0]}
+{"i":6,"seconds":41,"clicks":[33,31],"active":{"count":408,"p50":16.6,"p95":19.6,"max":27.6,"over50":0},"after":[false,false,false,0]}
+{"i":7,"seconds":48,"clicks":[28,31],"active":{"count":408,"p50":16.6,"p95":19.3,"max":30.1,"over50":0},"after":[false,false,false,0]}
+{"i":8,"seconds":55,"clicks":[29,34],"active":{"count":408,"p50":16.7,"p95":19.2,"max":28.1,"over50":0},"after":[false,false,false,0]}
+{"i":9,"seconds":61,"clicks":[30,29],"active":{"count":408,"p50":16.7,"p95":17.9,"max":29,"over50":0},"after":[false,false,false,0]}
+{"i":10,"seconds":68,"clicks":[28,26],"active":{"count":408,"p50":16.7,"p95":18.4,"max":28.2,"over50":0},"after":[false,false,false,0]}
+{"i":11,"seconds":75,"clicks":[29,27],"active":{"count":408,"p50":16.7,"p95":18.4,"max":28.5,"over50":0},"after":[false,false,false,0]}
+{"i":12,"seconds":82,"clicks":[27,25],"active":{"count":408,"p50":16.7,"p95":18.1,"max":28.5,"over50":0},"after":[false,false,false,0]}
+{"i":13,"seconds":89,"clicks":[29,31],"active":{"count":408,"p50":16.7,"p95":17.6,"max":27.5,"over50":0},"after":[false,false,false,0]}
+{"i":14,"seconds":95,"clicks":[31,31],"active":{"count":408,"p50":16.7,"p95":17.4,"max":30.1,"over50":0},"after":[false,false,false,0]}
+{"i":15,"seconds":102,"clicks":[29,32],"active":{"count":408,"p50":16.7,"p95":17,"max":24.2,"over50":0},"after":[false,false,false,0]}
+{"i":16,"seconds":109,"clicks":[26,31],"active":{"count":408,"p50":16.7,"p95":19,"max":24.3,"over50":0},"after":[false,false,false,0]}
+{"i":17,"seconds":116,"clicks":[29,30],"active":{"count":408,"p50":16.3,"p95":18.9,"max":29.9,"over50":0},"after":[false,false,false,0]}
+{"i":18,"seconds":123,"clicks":[22,30],"active":{"count":408,"p50":16.7,"p95":18.4,"max":25.9,"over50":0},"after":[false,false,false,0]}
+{"left":[false,false,false,0]}
+$ node scripts/check-room-density.mjs trace
+{"mode":"trace","browser":"159.0.8154.113"}
+{"i":1,"kind":"none","touch":[false,false],"count":0}
+{"i":2,"kind":"none","touch":[false,false],"count":0}
+{"i":3,"kind":"none","touch":[false,false],"count":0}
+{"i":4,"kind":"idle","touch":[false,false],"count":1}
+[{"ms":20,"kind":"none","friend":false},{"ms":275,"kind":"pet","friend":false,"uid":"1"},{"ms":1766,"kind":"none","friend":false},{"ms":2150,"kind":"pet","friend":false,"uid":"1"},{"ms":3994,"kind":"none","friend":false},{"ms":4914,"kind":"idle","friend":true,"uid":"2"},{"ms":6226,"kind":"none","friend":false},{"ms":7069,"kind":"pet","friend":false,"uid":"1"},{"ms":8543,"kind":"none","friend":false},{"ms":8956,"kind":"pet","friend":false,"uid":"1"},{"ms":10809,"kind":"none","friend":false},{"ms":10946,"kind":"idle","friend":false,"uid":"1"},{"ms":12427,"kind":"none","friend":false},{"ms":13892,"kind":"pet","friend":false,"uid":"1"},{"ms":15376,"kind":"none","friend":false},{"ms":15775,"kind":"pet","friend":false,"uid":"1"},{"ms":17627,"kind":"none","friend":false},{"ms":18534,"kind":"idle","friend":true,"uid":"2"},{"ms":19843,"kind":"none","friend":false},{"ms":20699,"kind":"pet","friend":false,"uid":"1"},{"ms":22175,"kind":"none","friend":false},{"ms":22589,"kind":"pet","friend":false,"uid":"1"},{"ms":24442,"kind":"none","friend":false},{"ms":25350,"kind":"idle","friend":true,"uid":"2"},{"ms":26658,"kind":"none","friend":false},{"ms":27149,"kind":"idle","friend":false,"uid":"2"},{"ms":28643,"kind":"none","friend":false}]
+{"left":[false,false,false,0]}
