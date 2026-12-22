@@ -1,6 +1,8 @@
 // 3-20 · 배경 한 장에만 고정 블러를 주고 선택과 복귀 때 불투명도만 바꾼다.
 window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
-  const direct=root.host.localName==='star-touch';
+  const reply=root.host.localName==='star-reply';
+  const direct=reply||root.host.localName==='star-touch';
+  let personal=reply;
   const {profiles,positions,path}=window.starLiftMotion;
   const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
   const base=new URL('.',Array.from(document.scripts).find(s=>s.src.endsWith('/focus.js')).src);
@@ -16,6 +18,8 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     .hit{position:absolute;transform:translate(-50%,-50%);min-width:44px;min-height:44px;border:1px dashed #ffe4a7;border-radius:50%;background:transparent;touch-action:manipulation;padding:0}
     .hit:focus-visible{outline:2px solid #fff;outline-offset:3px}
     .hit[aria-disabled=true]{border-color:transparent;cursor:default}
+    .viewport:has(.sky[data-state=sample]) .hit{border-color:transparent}
+    .scrub{width:100%;height:28px}
     .status{border-top:1px solid #354359;padding-top:15px}
     .hint{margin:4px 0 0;color:#c0cee2;min-height:3em;word-break:keep-all}
     .income{position:absolute;left:171px;top:13px;width:44px;height:44px;display:grid;place-items:center;font-size:11px;color:#f8e1ae;background:#20252b}
@@ -51,6 +55,9 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
   <aside>
     <div class="row"><select aria-label="선택한 별">${models.map(m=>`<option>${m.name}</option>`).join('')}</select>
     <select class="count" aria-label="배치 수">${[9,24,50].map(n=>`<option value="${n}">${n}마리</option>`).join('')}</select></div>
+    ${reply?`<div class="row"><button class="original" aria-pressed="false">3-21 기존</button><button class="personal" aria-pressed="true">성격별</button></div>
+    <div><div class="row"><button class="preview">답례만 보기</button><output class="stamp"></output></div>
+    <input aria-label="답례 시점" type="range" min="0" max="2200" class="scrub" value="0"></div>`:''}
     <div><div class="row"><b>배경 흐림</b><label ${direct?'hidden':''}><input type="checkbox" class="portraitCheck">패널 초상</label></div>
     <div class="row blur"><button value="0">끄기</button><button value="1.5" aria-pressed="true">약하게</button><button value="3">강하게</button></div></div>
     ${direct?'<div class="status" aria-live="polite"><b></b><p class="hint"></p></div><div class="row"><button class="act"></button><button class="back">처음으로</button></div>':''}
@@ -74,13 +81,13 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     if(q('.portraitCheck').checked)actors.push([17,18,34]);
     panel.classList.toggle('portrait',actors.length===2);
     actors=actors.map(([x,y,w],i)=>{
-      const uid=(direct?'touch-':'focus-')+i+'-',small=w<=34;
-      const actor=create(small?{...model,smallFace:true}:model,key,uid);
+      const uid=(reply?'reply-':direct?'touch-':'focus-')+i+'-',small=w<=34;
+      const actor=create({...model,smallFace:small,reply:personal?n:0},key,uid);
       const svg=actor.svg;
       svg.setAttribute('viewBox','0 0 100 100');
       svg.style.cssText=`left:${x}px;top:${i?y:y-320}px;width:${w}px;height:${w}px`;
       if(i)panel.append(svg);else panel.before(svg);
-      const options={glow:{checked:true},symbol:{checked:true}};
+      const options={glow:{checked:true},symbol:{checked:!personal||key!=='love'||model.id==='crumb'||model.id==='dew'}};
       connectStarReaction(actor,model.id,key,options,smooth,uid+'finish');
       if(small)correctSmallStar(actor,model.id,uid,options,key,smooth);
       return actor;
@@ -95,7 +102,17 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     const still=reduced.matches;
     const u=still?Number(phase===1||phase===2):smooth((time-350)/up)-smooth((time-5200)/down);
     const t=quiet||time===6000?0:time%3000;
-    for(const actor of actors)actor.render(still?(u?3000:0):t,still);
+    for(const actor of actors){
+      if(reply&&still&&u&&key==='love'){
+        // 동작 줄이기에서는 별의 대표 자세 한 장만 표시한다.
+        actor.render(actor.delay+starReplies[model.id][1]/actor.rate,false);
+      }else actor.render(still?(u?3000:0):t,still);
+    }
+    if(reply){
+      const stamp=Math.max(0,Math.min(2200,time-3000));
+      q('.scrub').value=stamp;
+      q('.stamp').textContent=still?'정지 자세':(stamp/1000).toFixed(2)+' / 2.20초';
+    }
     const field=actors[0].svg;
     // 밀집 장면의 초상을 뺀 경우에만 28.56px에서 34px로 넓힌다.
     field.style.transformOrigin=n===50?'50% 100%':'50% 50%';
@@ -153,7 +170,8 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     function cancel(){cancelAnimationFrame(frame);clearTimeout(wait)}
     function reset(){
       cancel();sky.dataset.reduced=String(reduced.matches);time=0;scene();
-      status('ready',model.name+'의 첫인사','점선 안의 별을 누르면 동전과 반짝이가 잠시 사라져요.','인사하기');
+      if(reply)q('.scrub').disabled=reduced.matches;
+      status('ready',model.name+'의 첫인사',personal?starReplies[model.id][0]:'점선 안의 별을 누르면 동전과 반짝이가 잠시 사라져요.','인사하기');
     }
     function animate(from,to,duration,done,quiet=false){
       const start=performance.now();
@@ -173,11 +191,12 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
       wait=setTimeout(()=>{cancel();finish()},2600);
     }
     function respond(){
-      status('reply',model.name+'의 답례','애정 표현이 끝나면 원래 자리로 돌아가요.','교감 중',true);
+      status('reply',model.name+'의 답례',personal?starReplies[model.id][0]:'애정 표현이 끝나면 원래 자리로 돌아가요.','교감 중',true);
       if(reduced.matches){draw(3800);wait=setTimeout(reset,850)}
       else animate(3000,6000,3000,reset);
     }
     function press(){
+      if(state==='sample'){respond();return}
       if(state==='ready'){
         status('greet','반가워요','인사를 마치면 한 번 더 누를 수 있어요.','인사 중',true);
         if(reduced.matches){draw(1450);invite()}
@@ -185,6 +204,23 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
       }else if(state==='invite'){
         cancel();respond();
       }
+    }
+    if(reply){
+      function freeze(ms){
+        cancel();draw(3000+ms);
+        status('sample',model.name+'의 답례',personal?starReplies[model.id][0]:'기존 하트 눈과 두 번의 박동을 살펴보세요.','다시 보기');
+      }
+      q('.scrub').oninput=e=>freeze(+e.target.value);
+      q('.preview').onclick=()=>{cancel();respond()};
+      for(const button of all('.original,.personal'))button.onclick=()=>{
+        personal=button===q('.personal');
+        for(const b of all('.original,.personal'))b.setAttribute('aria-pressed',String(b===button));
+        key=null;
+        if(state==='sample'||state==='reply')freeze(+q('.scrub').value);
+        else if(state==='ready')freeze(Math.round(actors[0].delay+starReplies[model.id][1]/actors[0].rate));
+        else if(state==='return')reset();
+        else draw(time);
+      };
     }
     hit.onclick=act.onclick=press;
     q('.back').onclick=reset;

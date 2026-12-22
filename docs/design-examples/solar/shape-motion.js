@@ -69,7 +69,7 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
       warp(0,0,0,0);
       return {t:t?3000:0,state:actor.idle};
     }
-    let current;
+    let current,replyOutline;
     const rise=(a,b)=>smooth((t-a)/(b-a));
     const wave=(a,b)=>Math.sin(Math.PI*rise(a,b));
     const motion={draw(state,extra){
@@ -115,12 +115,14 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
           s[3]+=.063*gesture(20,360)-.052*gesture(650,1050)+.034*gesture(1050,1510);
         }
       }
+      if(model.reply&&key==='love')replyOutline=window.starReplyPose(id,t,s,extra,smooth,model.reply);
       current=s;
       actor.draw(s,extra);
     }};
     function outline(top,side,feet,tilt){
       if(unique&&shape==='drop')tilt+=3.2*wave(470,1120)-1.8*wave(1120,1620)+.7*wave(1620,2080);
-      warp(top,side,feet,tilt);
+      if(replyOutline)warp(...replyOutline);
+      else warp(top,side,feet,tilt);
     }
     improved(t,motion,outline,unique&&shape==='blob');
     return {t,state:current};

@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-reply-source"></a>
+
+## 2026-12-22 · 여섯 별의 답례 3-22단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/reply-request.md) · [위키 시안](design/motion.md#star-reply) · [별별 동작](../docs/design-examples/solar/reply.js) · [직접 교감](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-touch.mjs) · [검사 결과](../raw/2026-12-22-star-glow/reply-checks.txt)
+
+- [3-21의 입력과 배경](#star-touch-source), [첫인사와 답인사](design/motion.md#star-encounter), [고유 모션](design/motion.md#star-shapes)을 바탕으로 두 번째 손길의 눈, 기울기, 도약과 착지, 윤곽을 다듬었다. 성격별 반응과 밀집도에 따른 조정 폭은 시안 제안값이다.
+- 로컬 Chrome에서 <code>node scripts/verify-star-touch.mjs --reply</code>를 실행했다. 폭 320·860px × 3장면 × 6종 × 2안 × 89시점(0~2.2초, 25ms 간격)으로 총 6,408개 표본의 몸과 패널, 눈과 입의 윤곽 이탈, 보상과 중복 초상 표시를 검사했다. 같은 시점으로 전환되는지와 0.9초에 여섯 자세의 변환값이 구별되는지도 확인했다.
+- 두 번째 입력 유무를 포함한 72개 경로, 실제 시간에 맞춘 브라우저 입력, 키보드, 동작 줄이기와 초기화도 확인했다. 고정 배경의 검사로 임의 배치, 실기기 성능, 사용자 감정 인지율은 다루지 않는다.
+
 <a id="star-touch-source"></a>
 
 ## 2026-12-22 · 두 번의 손길 3-21단계

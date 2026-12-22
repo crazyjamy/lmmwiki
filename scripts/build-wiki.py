@@ -306,6 +306,7 @@ def render(source):
     )
     if source == Path('wiki/design/motion.md'):
         demo = relative_url(destination, OUTPUT / 'design-examples/solar')
+        content = content.replace('<!-- star-reply -->', '<star-reply></star-reply>')
         content = content.replace('<!-- star-touch -->', '<star-touch></star-touch>')
         content = content.replace('<!-- star-focus -->', '<star-focus></star-focus>')
         content = content.replace('<!-- star-tempo -->', '<star-tempo></star-tempo>')
@@ -337,7 +338,7 @@ def render(source):
             f'<script src="{demo}/sizes.js"></script><script src="{demo}/size-preview.js"></script>'
             f'<script src="{demo}/shapes.js"></script><script src="{demo}/shape-motion.js"></script>'
             f'<script src="{demo}/idle.js"></script><script src="{demo}/glow.js"></script><script src="{demo}/star-light.js"></script>'
-            f'<script src="{demo}/materials.js"></script><script src="{demo}/eyes.js"></script><script src="{demo}/depth.js"></script><script src="{demo}/reactions.js"></script><script src="{demo}/radiance.js"></script><script src="{demo}/young-stars.js"></script><script src="{demo}/nursery.js"></script><script src="{demo}/palette.js"></script><script src="{demo}/profile-data.js"></script><script src="{demo}/profiles.js"></script><script src="{demo}/buds.js"></script><script src="{demo}/continuity.js"></script><script src="{demo}/density.js"></script><script src="{demo}/encounter.js"></script><script src="{demo}/nebula.js"></script><script src="{demo}/compact.js"></script><script src="{demo}/room.js"></script><script src="{demo}/lift.js"></script><script src="{demo}/focus.js"></script><script src="{demo}/compare.js"></script><script src="{demo}/sheet.js"></script>')
+            f'<script src="{demo}/materials.js"></script><script src="{demo}/eyes.js"></script><script src="{demo}/depth.js"></script><script src="{demo}/reactions.js"></script><script src="{demo}/radiance.js"></script><script src="{demo}/young-stars.js"></script><script src="{demo}/nursery.js"></script><script src="{demo}/palette.js"></script><script src="{demo}/profile-data.js"></script><script src="{demo}/profiles.js"></script><script src="{demo}/buds.js"></script><script src="{demo}/continuity.js"></script><script src="{demo}/density.js"></script><script src="{demo}/encounter.js"></script><script src="{demo}/nebula.js"></script><script src="{demo}/compact.js"></script><script src="{demo}/room.js"></script><script src="{demo}/lift.js"></script><script src="{demo}/reply.js"></script><script src="{demo}/focus.js"></script><script src="{demo}/compare.js"></script><script src="{demo}/sheet.js"></script>')
     if source == Path('wiki/monthly-constellations.md'):
         intro, *entries = re.split(r'<p><a id="(sky-[a-z]{3})"></a></p>\n', content)
         content = intro + ''.join(
