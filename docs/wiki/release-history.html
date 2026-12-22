@@ -24,6 +24,23 @@
 <li>테스트판 9082f1c, 9ed0a60, f91a89a, 8e5ebf7, d2603fe, fb2faff를 <a href="https://github.com/crazyjamy/dustgame/compare/44b5d9c...09ca687">공개판에 순서대로 반영</a>했다. 공개 빌드는 <code>1.13.81-c7a2bcf1-public.70</code>이다. 별도 작업 중인 캐릭터 표정 변경은 제외했다.</li>
 <li><a href="https://github.com/crazyjamy/dustgame/commit/09ca68737cd6e17b2b40430d8f920e8f35e328f7">공개판 09ca687</a>을 <a href="https://github.com/crazyjamy/dustgame/commit/0067849719309c07442b2724536ab2c8b1922eef">테스트판 0067849</a>에 병합했다. 테스트판 파일은 fb2faff와 같고 Vercel 배포에 성공했다.</li>
 </ul>
+<h3 id="지평선별빛-공방-배경상점-탭-실서버-대조">지평선·별빛 공방 배경·상점 탭 실서버 대조</h3>
+<p>테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/b10d012">b10d012</a>·<a href="https://github.com/crazyjamy/dustgame/commit/9082f1c">9082f1c</a>·<a href="https://github.com/crazyjamy/dustgame/commit/9ed0a60">9ed0a60</a>·<a href="https://github.com/crazyjamy/dustgame/commit/f91a89a">f91a89a</a>·<a href="https://github.com/crazyjamy/dustgame/commit/8e5ebf7">8e5ebf7</a>·<a href="https://github.com/crazyjamy/dustgame/commit/d2603fe">d2603fe</a>·<a href="https://github.com/crazyjamy/dustgame/commit/fb2faff">fb2faff</a>를 차례로 <code>cherry-pick -x</code>했다. 공개판 커밋은 <a href="https://github.com/crazyjamy/dustgame/commit/44b5d9c">44b5d9c</a>·<a href="https://github.com/crazyjamy/dustgame/commit/09c5c42">09c5c42</a>·<a href="https://github.com/crazyjamy/dustgame/commit/e51db3a">e51db3a</a>·<a href="https://github.com/crazyjamy/dustgame/commit/0d87093">0d87093</a>·<a href="https://github.com/crazyjamy/dustgame/commit/ad0e3de">ad0e3de</a>·<a href="https://github.com/crazyjamy/dustgame/commit/6cd2d7c">6cd2d7c</a>·<a href="https://github.com/crazyjamy/dustgame/commit/c7a2bcf">c7a2bcf</a>이고, 빌드 값은 별도 커밋 <a href="https://github.com/crazyjamy/dustgame/commit/09ca687">09ca687</a>에 넣었다. 배포 세션의 커밋에는 승인 기록이 없어, 이 항목은 design 세션이 커밋과 실서버를 대조해 나중에 채웠다.</p>
+<ul>
+<li>바뀐 점:
+<ul>
+<li>은하계 홈에 57% 높이의 지평선과 레벨별 대기를 그린다. 별빛 공방에서 배경을 고르면 은은한 레벨 빛이 든다.</li>
+<li>상점 별빛 공방에 현재 테마와 지평선을 보여 주고, 설치물 이야기 버튼을 따로 분리했다. 공방의 공통 카드 테두리는 지평선 위에 보인다.</li>
+<li>상점 분류 탭은 배경을 투명하게 했고, 위에 고정됐을 때만 아래 목록 글자를 가린다.</li>
+<li><a href="qa-2026-12.html#closed-qa-025-2026-12-22">QA-025</a>: 480px 이하 상점 분류 탭에서 아이콘을 이름 위로 올렸다.</li>
+<li>상점 탭과 버튼 기준을 디자인 가이드에 추가하고, 탭 고정 전후 배경을 브라우저에서 검사한다.</li>
+<li>iOS 앱 탭 바 이름은 화면 메뉴 이름에서 읽는다(웹 화면 변화 없음).</li>
+</ul></li>
+<li>빌드: 1.13.81-c7a2bcf1-public.70 · <a href="https://github.com/crazyjamy/dustgame/actions/runs/51009898620">Pages 성공</a> · <a href="sources.html#public70">검증 자료</a></li>
+<li>공개판 <code>npm test</code>: 1124/1124</li>
+<li>공개 70 커밋으로 새로 빌드한 결과와 실서버 파일 8개(<code>game-2429339c5312e1c5.mjs</code>, <code>index.html</code>, <code>level-horizon.mjs</code>, <code>galaxy-looks.css</code>, <code>galaxy-theme.css</code>, <code>galaxy-theme-3.css</code>, <code>shop-compact.css</code>, <code>VERSION.json</code>)가 바이트 단위로 같다.</li>
+</ul>
+<p>테스트판은 <a href="https://github.com/crazyjamy/dustgame/commit/0067849">0067849</a>로 공개 70을 병합하고 테스트판 전용 빌드·캐시 값을 유지했다. <a href="https://vercel.com/star-1fcf/dustgame-web/EgQj5UieTBkwdg8MD4qCBVAYXfW2">Vercel 성공</a></p>
 <p><a id="public69"></a></p>
 <h2 id="2026-12-22--공개-69--첫-화면정보량-정리ux-14단계"><span class="heading-date">2026-12-22</span>공개 69 · 첫 화면·정보량 정리(UX 14단계)</h2>
 <p>프로젝트 담당자 승인(14단계 전체 공개). 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/482bb64">482bb64</a>·<a href="https://github.com/crazyjamy/dustgame/commit/16f6798">16f6798</a>·<a href="https://github.com/crazyjamy/dustgame/commit/faa6c90">faa6c90</a>·<a href="https://github.com/crazyjamy/dustgame/commit/1554e12">1554e12</a>·<a href="https://github.com/crazyjamy/dustgame/commit/741a7b0">741a7b0</a>·<a href="https://github.com/crazyjamy/dustgame/commit/1abb429">1abb429</a>를 차례로 <code>cherry-pick -x</code>했다. 공개판 커밋은 <a href="https://github.com/crazyjamy/dustgame/commit/1f3bc0a">1f3bc0a</a>·<a href="https://github.com/crazyjamy/dustgame/commit/f40ebab">f40ebab</a>·<a href="https://github.com/crazyjamy/dustgame/commit/2d76b5f">2d76b5f</a>·<a href="https://github.com/crazyjamy/dustgame/commit/f21338d">f21338d</a>·<a href="https://github.com/crazyjamy/dustgame/commit/a58e68e">a58e68e</a>·<a href="https://github.com/crazyjamy/dustgame/commit/20776f4">20776f4</a>다. 충돌은 두 곳이었다. <code>dust.mjs</code>·<code>ux14-display.test.mjs</code>는 공개 68이 먼저 반영한 QA-023·024 부분이라 14-1의 나머지(기록 요약·상점 재화 카드)만 더했다. <code>index.html</code>은 공개판 캐시 문자열을 유지하고 <code>shop-compact.css</code>·<code>wayfinding.css</code> 링크를 추가했으며, <code>collection-layout.css</code>는 <code>-ux14-4</code>로 올렸다. 빌드 값은 <a href="https://github.com/crazyjamy/dustgame/commit/1f6dc73">1f6dc73</a>에서 갱신했다.</p>

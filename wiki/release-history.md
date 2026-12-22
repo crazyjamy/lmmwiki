@@ -17,6 +17,23 @@
 - 테스트판 9082f1c, 9ed0a60, f91a89a, 8e5ebf7, d2603fe, fb2faff를 [공개판에 순서대로 반영](https://github.com/crazyjamy/dustgame/compare/44b5d9c...09ca687)했다. 공개 빌드는 `1.13.81-c7a2bcf1-public.70`이다. 별도 작업 중인 캐릭터 표정 변경은 제외했다.
 - [공개판 09ca687](https://github.com/crazyjamy/dustgame/commit/09ca68737cd6e17b2b40430d8f920e8f35e328f7)을 [테스트판 0067849](https://github.com/crazyjamy/dustgame/commit/0067849719309c07442b2724536ab2c8b1922eef)에 병합했다. 테스트판 파일은 fb2faff와 같고 Vercel 배포에 성공했다.
 
+### 지평선·별빛 공방 배경·상점 탭 실서버 대조
+
+테스트판 [b10d012](https://github.com/crazyjamy/dustgame/commit/b10d012)·[9082f1c](https://github.com/crazyjamy/dustgame/commit/9082f1c)·[9ed0a60](https://github.com/crazyjamy/dustgame/commit/9ed0a60)·[f91a89a](https://github.com/crazyjamy/dustgame/commit/f91a89a)·[8e5ebf7](https://github.com/crazyjamy/dustgame/commit/8e5ebf7)·[d2603fe](https://github.com/crazyjamy/dustgame/commit/d2603fe)·[fb2faff](https://github.com/crazyjamy/dustgame/commit/fb2faff)를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [44b5d9c](https://github.com/crazyjamy/dustgame/commit/44b5d9c)·[09c5c42](https://github.com/crazyjamy/dustgame/commit/09c5c42)·[e51db3a](https://github.com/crazyjamy/dustgame/commit/e51db3a)·[0d87093](https://github.com/crazyjamy/dustgame/commit/0d87093)·[ad0e3de](https://github.com/crazyjamy/dustgame/commit/ad0e3de)·[6cd2d7c](https://github.com/crazyjamy/dustgame/commit/6cd2d7c)·[c7a2bcf](https://github.com/crazyjamy/dustgame/commit/c7a2bcf)이고, 빌드 값은 별도 커밋 [09ca687](https://github.com/crazyjamy/dustgame/commit/09ca687)에 넣었다. 배포 세션의 커밋에는 승인 기록이 없어, 이 항목은 design 세션이 커밋과 실서버를 대조해 나중에 채웠다.
+
+- 바뀐 점:
+  - 은하계 홈에 57% 높이의 지평선과 레벨별 대기를 그린다. 별빛 공방에서 배경을 고르면 은은한 레벨 빛이 든다.
+  - 상점 별빛 공방에 현재 테마와 지평선을 보여 주고, 설치물 이야기 버튼을 따로 분리했다. 공방의 공통 카드 테두리는 지평선 위에 보인다.
+  - 상점 분류 탭은 배경을 투명하게 했고, 위에 고정됐을 때만 아래 목록 글자를 가린다.
+  - [QA-025](qa-2026-12.md#closed-qa-025-2026-12-22): 480px 이하 상점 분류 탭에서 아이콘을 이름 위로 올렸다.
+  - 상점 탭과 버튼 기준을 디자인 가이드에 추가하고, 탭 고정 전후 배경을 브라우저에서 검사한다.
+  - iOS 앱 탭 바 이름은 화면 메뉴 이름에서 읽는다(웹 화면 변화 없음).
+- 빌드: 1.13.81-c7a2bcf1-public.70 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51009898620) · [검증 자료](sources.md#public70)
+- 공개판 `npm test`: 1124/1124
+- 공개 70 커밋으로 새로 빌드한 결과와 실서버 파일 8개(`game-2429339c5312e1c5.mjs`, `index.html`, `level-horizon.mjs`, `galaxy-looks.css`, `galaxy-theme.css`, `galaxy-theme-3.css`, `shop-compact.css`, `VERSION.json`)가 바이트 단위로 같다.
+
+테스트판은 [0067849](https://github.com/crazyjamy/dustgame/commit/0067849)로 공개 70을 병합하고 테스트판 전용 빌드·캐시 값을 유지했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/EgQj5UieTBkwdg8MD4qCBVAYXfW2)
+
 <a id="public69"></a>
 
 ## 2026-12-22 · 공개 69 · 첫 화면·정보량 정리(UX 14단계)
