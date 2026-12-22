@@ -399,6 +399,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 | `npm test`(공개 후보) | 1121/1121 통과 |
 | Xcode 27.2 · iPhone 18 Pro 시뮬레이터(iOS 27.2) Debug 빌드 | 성공 |
 | 시뮬레이터 설치·실행 | 기존 시뮬레이터 기록으로 은하계 표시, 생활 수첩 자동 열림 없음·수첩 아이콘 점, 네이티브 탭 바 아이콘 4개. [화면](../raw/2026-12-22-ux14-review/ios69/ios-20776f43-launch.png) |
+| 재확인(담당자 문의) | 기본 작업 폴더가 공개 66(86e5909)에 머물러 Xcode 실행 시 public.66이 설치되던 것을 확인. 폴더를 `main` 44b5d9c로 빨리 감기하고 `ios:sync`·Xcode 기본 DerivedData로 다시 빌드·설치. 설치된 앱 `VERSION.json` public.69 확인 |
 | 보상 있을 때 탭 이름·앱 탭 바 보상 점 | 미확인. 앱 탭 바(Swift)는 점을 표시하지 않는다 |
 | 상점·도감·재방문 토스트 세부 조작 | 미확인 |
 | 실기기·TestFlight·App Store | 하지 않음 |
