@@ -410,8 +410,8 @@
 </tr>
 <tr>
 <td>14-5</td>
-<td>길 찾기: 별 선택 창 아이콘 3개와 하단 메뉴에 이름 표시, 받을 보상이 있으면 모은 별 메뉴에 표시, 별 상세의 획득 퀘스트 링크를 좋아하는 설치물 줄로 합치기</td>
-<td>제안</td>
+<td>길 찾기: 모바일 하단 메뉴·별 선택 창 아이콘에 짧은 이름, 받을 테마 보상이 있으면 모은 별 메뉴에 점, 별 상세 획득 퀘스트 링크를 좋아하는 설치물 줄 안으로</td>
+<td><a href="#ux14-5">테스트판 741a7b0 · 배포판 검증 완료 · 공개 대기</a></td>
 </tr>
 <tr>
 <td>14-6</td>
@@ -530,6 +530,19 @@
 <li>캡처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-390-zones-top.jpg">390 첫 화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-390-zones-open.jpg">확장 카드 펼침</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-390-zones-scrolled.jpg">스크롤 시 탭 고정</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-320-zones-top.jpg">320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-en-390-zones-top.jpg">영어 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-1280-zones-top.jpg">PC 1280</a> · 검사 스크립트 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/shop-check.mjs">상점</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/expand-purchase-check.mjs">확장 결제</a></li>
 <li>남은 관찰: 영어 390에서 ‘Expedition materials’ 탭이 두 줄로 표시된다(14-3 전에도 같은 문구). 분류 탭 고정 띠의 배경이 하늘 배경 위에서 어둡게 보인다. 실기기 미확인.</li>
 </ul>
+<p><a id="ux14-5"></a></p>
+<h5 id="14-5-결과--2026-12-22--테스트판">14-5 결과 · 2026-12-22 · 테스트판</h5>
+<p>테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/741a7b0">741a7b0</a>. 공개판은 변경하지 않았다. <code>npm test</code> 1135건 통과·실패 0·건너뜀 0(14-5 회귀 1건 추가, 좋아하는 설치물 묶음 클래스 검사 1건 갱신), <code>npm run test:design:browser</code> 통과, Vercel 성공.</p>
+<ul>
+<li><strong>하단 메뉴</strong> · 700px 이하에서도 아이콘 아래 이름(별의 은하계·모은 별·보관함·작은 상점)을 보인다. 버튼 높이 46px 유지. 359px 이하 영어 ‘Star collection’만 두 줄로 나뉜다(320 영어 확인).</li>
+<li><strong>별 선택 창</strong> · 상세·보관·합치기 아이콘 아래에 짧은 이름을 붙였다(최고 레벨이면 ‘최고’). 390 한국어 창 높이 113 → 114px, 영어 113 → 131px, 가로 넘침 없음.</li>
+<li><strong>받을 보상 점</strong> · 받을 테마 수집 보상이 있으면 ‘모은 별’ 메뉴에 점을 달고 읽기 이름에 <code>받을 보상 N개</code>를 붙인다. 보상을 받으면 점이 사라지고 새로고침 뒤에도 유지된다(배포판 390 한국어, 테마를 완성한 저장으로 확인).</li>
+<li><strong>별 상세</strong> · ‘획득 퀘스트 보기’(또는 ‘보관한 설치물 보기’·배치 안내)를 좋아하는 설치물 줄 오른쪽에 두고 줄의 화살표는 하나만 남겼다. 좁으면 줄 아래로 내려간다. 구분선이 있던 별도 하단 영역은 없앴다.</li>
+<li><strong>배포판 확인</strong> · 한국어 320·390·430·1280, 영어 390·1280에서 메뉴 이름, 선택 창 이름, 상세 줄 확인. 화면 오류 없음.</li>
+<li><strong>보류</strong> · 홈 별 말풍선이 ‘새 별 만나기’ 위에 붙는 위치(<a href="#ux14-0">14-0 관측</a>)는 조작을 막지 않아 바꾸지 않았다.</li>
+<li>캡처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/before-ko-390-popup.jpg">선택 창 전</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/after-741a7b0-ko-390-popup.jpg">후</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/after-741a7b0-ko-320-popup.jpg">320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/after-741a7b0-en-390-popup.jpg">영어 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/before-ko-390-detail.jpg">상세 전</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/after-741a7b0-ko-390-detail.jpg">후</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/after-741a7b0-en-390-detail.jpg">영어 상세</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/local-reward-dot-ko-390-home.jpg">보상 점</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/local-en-320-nav.jpg">영어 320 메뉴</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/after-741a7b0-ko-1280-home.jpg">PC 1280</a> · 스크립트 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/wayfinding-check.mjs">화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-5/reward-dot-claim-check.mjs">보상 점</a></li>
+<li>확인하지 못한 것: iOS·Android 실기기, 테마 보상 외 다른 보상(별자리·루미)의 메뉴 표시는 범위 밖.</li>
+</ul>
 <p><a id="ux14-2"></a></p>
 <h5 id="14-2-결과--2026-12-22--테스트판">14-2 결과 · 2026-12-22 · 테스트판</h5>
 <p>프로젝트 담당자가 재방문 때 생활 수첩을 자동으로 열지 않고 토스트와 수첩 아이콘 표시로 알리는 안을 골랐다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/1554e12">1554e12</a>. 공개판은 변경하지 않았다. 지급량·수령 방식·읽음 저장 정책은 그대로다. <code>npm test</code> 1134건 통과·실패 0·건너뜀 0(14-2 회귀 1건 추가), <code>npm run test:design:browser</code> 통과, Vercel 성공.</p>
@@ -581,7 +594,7 @@
 <li>캡처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-390-zones-all.jpg">390 전체</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-390-zones-tiles.jpg">미발견 칸</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-320-zones-all.jpg">320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-en-390-zones-all.jpg">영어 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-1280-zones-all.jpg">PC 1280</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-390-shelterStart-all.jpg">튜토리얼 저장</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/collection-check.mjs">검사 스크립트</a></li>
 <li>확인하지 못한 것: iOS·Android 실기기.</li>
 </ul>
-<p>진행 순서: 14-0 → 14-1 → 14-3 → 14-4 → 14-2 → 14-5 → 14-6. 14-2와 14-4의 기본 필터는 프로젝트 담당자 결정 뒤 진행한다.</p>
+<p>진행 순서: 14-0 → 14-1 → 14-3 → 14-4 → 14-2 → 14-5 → 14-6. 2026-12-22 기준 14-0~14-5 테스트판 적용, 14-6 통합 검증과 공개 승인만 남았다.</p>
 <p><a id="operating-rules"></a></p>
 <h2 id="운영-원칙">운영 원칙</h2>
 <h3 id="갱신-방법">갱신 방법</h3>
