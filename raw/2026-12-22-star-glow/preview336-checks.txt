@@ -1,0 +1,78 @@
+codex/vercel-preview
+76508e93c358af898130670a3dd4adf7a323d331 Vercel success
+29198bef067eb16a8fd6d0db3620c02fe3d6e677 Vercel success
+d1a2f3f6dabcb6f92cfae51a848b81a8295f2f9b Vercel success
+29198be = d1a2f3f tree 8ce7cc905d33baf1dfb216f9179d5336b3422f02
+Browser response vs local build (cmp) · game-bcd5d48fac920b69.mjs, monthly-sky.css, live-star-motion.css · matched
+
+npm test
+ℹ tests 1146
+ℹ suites 0
+ℹ pass 1146
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1671.751833
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-bcd5d48fac920b69.mjs 1766268 bytes
+
+npm test
+ℹ tests 1146
+ℹ suites 0
+ℹ pass 1146
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1578.677459
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-bcd5d48fac920b69.mjs 1766268 bytes
+
+npm test
+ℹ tests 1146
+ℹ suites 0
+ℹ pass 1146
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1560.437875
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-bcd5d48fac920b69.mjs 1766268 bytes
+
+toolbar
+390 56 56 92 92 777 780
+320 56 56 92 92 777 780
+1280 72 72 108 108 761 764
+
+barlog
+390 56 56 92 92 777 780
+320 56 56 92 92 777 780
+1280 72 72 108 108 761 764
+
+log
+normal start [ 60, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal collected [ 61, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal reload ok
+DEV 50 rewards [ 60, 6 ] [ 91, 7 ]
+DEV exit normal preserved
+PASS Vercel normal and DEV reload
+
+accesslog
+320 EN settings reload and static interaction PASS
+1280 EN settings reload and static interaction PASS
+
+friendlog
+[ [ '1:2' ], [ 3, 2, 1 ], 60, 6 ]
+{ '1': { x: 50, y: -27.5 }, '2': { x: 62.8, y: -29.1 } }
+PASS one friend reply, records and balances unchanged

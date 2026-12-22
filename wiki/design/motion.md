@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [iPhone 실측과 적용 검토](#star-device-live) · [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [교감 테스트판 검증](#star-preview-live) · [iPhone 실측과 적용 검토](#star-device-live) · [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,27 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-preview-live"></a>
+
+### 별 교감 테스트판 적용과 플레이 검증 · 3-36단계
+
+2026-12-22 · 고양이 개발자 제니 · Vercel 테스트판 반영 · 공개판 미반영
+
+[첫 손길](../../docs/design-examples/solar/preview336-normal.png) · [50마리 중 선택](../../docs/design-examples/solar/preview336-dense.png) · [솔라의 답례](../../docs/design-examples/solar/preview336-reply.png) · [움브라의 반응](../../docs/design-examples/solar/preview336-friend.png) · [검사 기록](../sources.md#star-preview-live-source)
+
+**일반 모드**에서 ‘은하계로 가기’를 누르고 솔라를 선택한다. 인사가 끝나면 점선 속 별이나 ‘한 번 더 톡’을 누른다. 어린 솔라는 눈으로 답하고, 별이 제자리로 돌아오면 골드를 받을 수 있다. 390px에서 골드가 60에서 61로 늘고 새로고침 후에도 유지됐다.
+
+**DEV 모드**는 설정에서 켠다. ‘직접 수령 · 별 50마리’에서 솔라를 누르면 선택창에는 이름과 수치가 남고, 방 안의 동전과 반짝이는 잠시 사라진다. 답례 후 직접 수령해 골드 60 → 91, 반짝이 6 → 7을 확인했다. 장면 선택에서 DEV를 끄고 다시 불러오니 일반 기록은 솔라 한 마리, 골드 61, 반짝이 6이었다.
+
+| 추가 확인 | 결과 |
+|---|---|
+| 친구 반응 | 친구 기억 장면에서 두 별을 가까이 옮겼다. 솔라의 답례 뒤 움브라 한 마리만 반응했고 첫 만남 목록·일지 번호·재화는 동일했다. |
+| [320px 영어](../../docs/design-examples/solar/preview336-en320.png) | 동작 줄이기 설정을 저장하고 새로고침한 뒤 안내 버튼으로 정지 답례를 확인했다. |
+| [1280px 영어](../../docs/design-examples/solar/preview336-en1280.png) | 효과를 끄고 새로고침한 뒤 Enter로 인사와 답례를 확인했다. |
+| DEV 도구 | 하단 메뉴에 가리던 장면 선택을 상단 재화 표시와 방 사이로 옮겼다. 320·390·1280px에서 버튼을 직접 눌러 메뉴를 열었다. |
+
+[이전 iPhone 실측](#star-device-live)은 로컬 빌드 기준이다. 이번 테스트판은 Chrome에서 새 브라우저 세션으로 검사했다. 실기기 Safari의 저장 복귀와 장시간 발열은 추가 확인이 필요하다. 공개 적용은 별도 승인 대상이다.
 
 <a id="star-device-live"></a>
 

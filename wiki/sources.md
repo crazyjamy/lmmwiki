@@ -82,6 +82,16 @@
 | 측정 스크립트 v2 | 접힌 `details` 안 요소 제외, 고정·sticky 요소 아래 겹침 중 스크롤로 풀리는 것은 별도 분류, 설치물 `::after` 누름 영역을 크기에 반영. 같은 552화면에서 covered 71종 → 23종(남은 것은 밀집 공간 설치물과 320 ‘달 착륙 포드’), small 4종 → 0, unsafe 7종 → 0 |
 | 320 ‘달 착륙 포드’가 나리(별빛 임무지기)에 일부 가림 | 관찰(P3 후보). 손님 장면 320에서 포드 가운데가 나리 그림에 가리지만 직접 누를 수 있는 정사각형 34px이 남는다(375 이상 44px 이상). 배치 모드로 옮길 수 있다 |
 
+<a id="star-preview-live-source"></a>
+
+## 2026-12-22 · 별 교감 테스트판 적용 3-36단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/preview336-request.md) · [디자인 위키](design/motion.md#star-preview-live) · [검사 로그](../raw/2026-12-22-star-glow/preview336-checks.txt)
+
+- [게임 변경 53222aa](https://github.com/crazyjamy/dustgame/commit/53222aa)와 [검사 도구 76508e9](https://github.com/crazyjamy/dustgame/commit/76508e9)를 테스트판에 반영했다. 첫 브라우저 검사에서는 부유하는 별이 멈추기를 기다리다 시간 초과가 나서 현재 화면 좌표를 터치했다. 이어 DEV 장면 선택을 하단 메뉴가 가리는 문제를 확인했다.
+- [DEV 전용 배치 수정 29198be](https://github.com/crazyjamy/dustgame/commit/29198be) 후 전체 테스트 1,146개 통과, 실패·건너뜀 0개, 웹 빌드와 장면 선택 회귀 검사 통과. 공개 71의 상점 작업을 병합한 [최종 테스트판 d1a2f3f](https://github.com/crazyjamy/dustgame/commit/d1a2f3f)도 동일한 트리이며 전체 검사와 빌드를 다시 통과했다. 두 커밋 모두 GitHub의 Vercel 상태가 success였다.
+- 테스트 주소에서 게임 번들과 교감·DEV 스타일 두 파일이 로컬 빌드와 바이트 단위로 일치했다. 일반 모드는 새 세션에서 진입해 수령·재접속을 확인했다. 밀집 장면과 친구 기억은 DEV에서 확인했다. 공개 71에는 이 단계의 게임 변경이 들어가지 않았다.
+
 <a id="star-device-live-source"></a>
 
 ## 2026-12-22 · iPhone 실측과 적용 검토 3-35단계

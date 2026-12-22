@@ -46,6 +46,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 지평선에 가려지던 [공통 테두리](design/components.md#shop-tab-states)를 배경 위에 표시했다. [테스트판 fb2faff 비교](sources.md#shop-cover-edge) · 공개판 미반영.
 
+## 2026-12-22 · 별 교감 테스트판 적용 3-36단계
+
+[별의 성장별 표정·빛과 친구 반응](design/motion.md#star-preview-live)을 Vercel 테스트판에 적용했다. DEV 장면 선택이 하단 메뉴에 가리는 문제를 수정하고 [일반 플레이와 DEV 종료 후 저장 복귀](sources.md#star-preview-live-source)를 확인했다. 공개판에는 이번 모션을 반영하지 않았다.
+
 ## 2026-12-22 · iPhone 실측과 적용 검토 3-35단계
 
 [실제 iPhone에서의 9·24·50마리 비교](design/motion.md#star-device-live)와 [검사 기록](sources.md#star-device-live-source)을 추가했다. 게임 동작은 그대로 두고 격리된 검사용 도구만 추가했다. 원격 업로드 및 배포는 하지 않았다.
