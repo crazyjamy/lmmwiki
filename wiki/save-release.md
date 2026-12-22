@@ -386,6 +386,24 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 공개 웹 빌드 **1.13.81-5e9dced4**. 프로젝트 담당자의 최종 승인 범위인 엽서 개편을 GitHub Pages에 반영했다. 모바일 검증은 브라우저 에뮬레이션에서 수행했다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46602236101) · [공개판 근거](sources.md#public-postcards)
 
+<a id="ios-20776f43"></a>
+
+### 2026-12-22 · iOS 앱에 1.13.81-20776f43-public.69 반영 (시뮬레이터)
+
+프로젝트 담당자의 요청으로 [공개 69](release-history.md#public69)(UX 14단계 화면 정리)를 iOS 앱에 넣었다. 먼저 앱 탭 바가 웹 메뉴의 `aria-label`을 탭 이름으로 쓰고 있어, 받을 보상이 있을 때 ‘모은 별 · 받을 보상 1개’가 탭 이름이 되는 문제를 막았다. `mobile/tab-bar.mjs`는 화면의 메뉴 이름(`.nav-label`)을 먼저 읽는다. 테스트판 [b10d012](https://github.com/crazyjamy/dustgame/commit/b10d012) → 공개판 [44b5d9c](https://github.com/crazyjamy/dustgame/commit/44b5d9c)로 `cherry-pick -x`했다. 변경은 `mobile/`·`tests/`뿐이라 웹 게임 파일과 Pages 배포는 바뀌지 않았다(Pages 워크플로 미실행). 테스트판은 [736f3b2](https://github.com/crazyjamy/dustgame/commit/736f3b2)로 병합했고 Vercel 성공.
+
+`npm run ios:sync`로 공개판 `web/`을 `ios/App/App/public/`에 복사했다. 복사된 `VERSION.json` 빌드가 1.13.81-20776f43-public.69인 것과 `wayfinding.css`·`shop-compact.css`·탭 바 수정 반영을 확인했다. 복사본은 Git에서 제외되는 폴더다. 격리 작업 폴더에서 `node_modules` 링크 때문에 바뀐 `CapApp-SPM/Package.swift` 경로는 되돌렸고 커밋하지 않았다.
+
+| 확인 | 결과 |
+| --- | --- |
+| `npm test`(공개 후보) | 1121/1121 통과 |
+| Xcode 27.2 · iPhone 18 Pro 시뮬레이터(iOS 27.2) Debug 빌드 | 성공 |
+| 시뮬레이터 설치·실행 | 기존 시뮬레이터 기록으로 은하계 표시, 생활 수첩 자동 열림 없음·수첩 아이콘 점, 네이티브 탭 바 아이콘 4개. [화면](../raw/2026-12-22-ux14-review/ios69/ios-20776f43-launch.png) |
+| 보상 있을 때 탭 이름·앱 탭 바 보상 점 | 미확인. 앱 탭 바(Swift)는 점을 표시하지 않는다 |
+| 상점·도감·재방문 토스트 세부 조작 | 미확인 |
+| 실기기·TestFlight·App Store | 하지 않음 |
+| Android 반영 | 하지 않음(이 Mac에 Java·Android SDK 없음) |
+
 <a id="ios-5bcf25d8"></a>
 
 ### 2026-12-01 · iOS 앱에 1.13.81-5bcf25d8 반영 (시뮬레이터)
