@@ -6,6 +6,10 @@
 
 # 디자인 가이드
 
+## 검토안 · 우주 배경 2단계 (2026-12-22)
+
+[지평선과 별의 자리](color.md#sky-room) · [은하계 홈에서 1·9·24·50마리 비교](../../docs/design-examples/solar/sky-room.html)
+
 ## 검토안 · 우주 배경 1단계 (2026-12-22)
 
 [별이 먼저 보이는 하늘과 레벨 테마](color.md#sky-horizon) · [다섯 하늘 비교](../../docs/design-examples/solar/horizon.html)
