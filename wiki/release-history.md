@@ -6,6 +6,24 @@
 
 # 배포 이력
 
+<a id="public69"></a>
+
+## 2026-12-22 · 공개 69 · 첫 화면·정보량 정리(UX 14단계)
+
+프로젝트 담당자 승인(14단계 전체 공개). 테스트판 [482bb64](https://github.com/crazyjamy/dustgame/commit/482bb64)·[16f6798](https://github.com/crazyjamy/dustgame/commit/16f6798)·[faa6c90](https://github.com/crazyjamy/dustgame/commit/faa6c90)·[1554e12](https://github.com/crazyjamy/dustgame/commit/1554e12)·[741a7b0](https://github.com/crazyjamy/dustgame/commit/741a7b0)·[1abb429](https://github.com/crazyjamy/dustgame/commit/1abb429)를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [1f3bc0a](https://github.com/crazyjamy/dustgame/commit/1f3bc0a)·[f40ebab](https://github.com/crazyjamy/dustgame/commit/f40ebab)·[2d76b5f](https://github.com/crazyjamy/dustgame/commit/2d76b5f)·[f21338d](https://github.com/crazyjamy/dustgame/commit/f21338d)·[a58e68e](https://github.com/crazyjamy/dustgame/commit/a58e68e)·[20776f4](https://github.com/crazyjamy/dustgame/commit/20776f4)다. 충돌은 두 곳이었다. `dust.mjs`·`ux14-display.test.mjs`는 공개 68이 먼저 반영한 QA-023·024 부분이라 14-1의 나머지(기록 요약·상점 재화 카드)만 더했다. `index.html`은 공개판 캐시 문자열을 유지하고 `shop-compact.css`·`wayfinding.css` 링크를 추가했으며, `collection-layout.css`는 `-ux14-4`로 올렸다. 빌드 값은 [1f6dc73](https://github.com/crazyjamy/dustgame/commit/1f6dc73)에서 갱신했다.
+
+- 바뀐 점([14단계](ux-roadmap.md#ux14)):
+  - 별 기록 요약에서 0인 항목을 숨기고, 상점 맨 위 보유 재화 카드를 없앴다.
+  - 1분 넘게 비운 뒤 열어도 생활 수첩이 자동으로 열리지 않는다. 토스트와 수첩 아이콘 점으로 알린다.
+  - 작은 상점: 은하계 확장 카드를 한 줄로 접고, 분류 탭을 고정했으며, 미획득 설치물을 한 줄 목록으로 바꿨다.
+  - 별 도감: 전체 보기는 그대로 두고 미발견 별을 번호·실루엣 작은 칸으로 모았다.
+  - 별 선택 창 아이콘에 이름을 붙였다. 받을 테마 보상이 있으면 ‘모은 별’ 메뉴에 점이 뜬다. 별 상세의 획득 퀘스트 링크는 한 줄로 합쳤다. 모바일 하단 메뉴는 아이콘만 쓴다.
+- 빌드: 1.13.81-20776f43-public.69 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50990768800) · [검증 자료](sources.md#public69)
+- 공개판 `npm test`: 1121/1121 · 테스트판 `npm test`: 1135/1135 · 테스트판 Vercel success
+- 실서버 `dust.mjs`·`wayfinding.css`·`shop-compact.css`·`collection-layout.css`가 커밋과 바이트 단위로 같다. 게임 파일은 `game-da461eae1121930e.mjs`다.
+
+테스트판은 [9479c26](https://github.com/crazyjamy/dustgame/commit/9479c26)으로 공개 69를 병합했다. 1abb429와 파일 차이가 없으며 테스트판 전용 빌드 값을 유지했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/AQS9wmCbo7uEWReiweibmbRJE6ch)
+
 <a id="public68"></a>
 
 ## 2026-12-22 · 공개 68 · QA-023·024 해결

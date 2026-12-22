@@ -153,6 +153,7 @@
 
 ## 최근 업데이트
 
+2026-12-22 · [공개 69](release-history.md#public69) · 첫 화면·정보량 정리(UX 14단계)
 2026-12-22 · [공개 68](release-history.md#public68) · 수첩 닫기 안내와 상단 재화 표시 수정
 
 2026-12-22 · [기획 제안 검토 자료](sources.md#balance1221-extra) · 부탁 보상 추정과 서울·먼 하늘 출발 화면 비교
