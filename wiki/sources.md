@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="shop-cover-edge"></a>
+
+## 2026-12-22 · 별빛 공방 입구 테두리
+
+[요청 원문](../raw/2026-12-22-shop-horizon/edge.md) · [수정 전](../raw/2026-12-22-shop-horizon/edge-before.png) · [수정 후](../raw/2026-12-22-shop-horizon/edge-after.png) · [테스트판 변경](https://github.com/crazyjamy/dustgame/commit/fb2faff50cc8aae7dd21d590393b84c4f8594385)
+
+- 공통 안쪽 테두리가 지평선 캔버스 뒤에 가려졌다. 캔버스가 있을 때 위쪽 레이어가 카드의 그림자와 반경을 상속하게 했다. 버튼 크기와 동작은 유지했다.
+- 최초 `npm test`에서 이전 CSS 버전명을 검사하던 1건 실패. 검사값 수정 후 1,138건 통과, 실패·건너뜀 0건. `npm run build:web` 및 `npm run test:design:browser` 5개 너비, 한영 통과.
+- `codex/vercel-preview` fb2faff Vercel 성공. 배포 CSS와 게임 번들이 로컬과 일치했다. 일반 진입 후 작은 상점에서 한영 7개 너비의 탭과 배치를 확인하고 4개 너비에서 퀘스트·이야기·성장 지도 이동을 확인했다. DEV 390px에서 기본 배경과 장착 배경 4종의 전후 화면을 비교해 네 변에 선이 보이는 것을 확인했다. 저장·보상 변경 없음. 실제 기기와 공개판은 확인하지 않았다.
+
 <a id="shop-guide-check"></a>
 
 ## 2026-12-22 · 상점 디자인 가이드와 통합 점검
