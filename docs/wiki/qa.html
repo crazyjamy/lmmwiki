@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 1건</strong> · P0 0건 · P1 0건 · P2 1건 · 점검 계획 0건 · 누적 해결 기록 21건</p>
-<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-022</a> · <a href="#qa-months">2026년 12월 해결 21건</a> · <strong>다음 번호 QA-023</strong></p>
+<p><strong>진행 3건</strong> · P0 0건 · P1 0건 · P2 3건 · 점검 계획 0건 · 누적 해결 기록 21건</p>
+<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-022</a> · <a href="#issues">QA-023</a> · <a href="#issues">QA-024</a> · <a href="#qa-months">2026년 12월 해결 21건</a> · <strong>다음 번호 QA-025</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -43,6 +43,18 @@
 <td>P2 · UI</td>
 <td>공개 대기</td>
 <td>2026-12-22 디자인 검사에서 발견. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/4728f80">4728f80</a>의 밀집 공간 공유 골드 수령 버튼(48px)이 고정 자리(가운데 −32px, 높이 38%)에 놓여 ‘태양풍 감지기’ 기본 자리를 덮었다. 모바일 한영 320·375·390·430에서 감지기 가운데를 누르면 이야기 대신 골드를 받았고, 감지기를 누를 수 있는 면적이 51~62% 줄었다. PC 1280은 일부만 겹쳤다. <a href="qa-2026-12.html">QA-014</a>와 대상은 같지만 원인은 새 공유 버튼이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-before-4728f80-ko-320.jpg">수정 전 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-before-4728f80-en-390.jpg">수정 전 390</a>. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/cc64abe">cc64abe</a>에서 하늘 5×6 후보 중 다른 조작 대상·설치물·별 누름 영역과 겹치지 않는 가장 가까운 자리로 옮기게 했다. 회귀 테스트 <code>tests/room-pickup-clear.test.mjs</code>, <code>npm test</code> 1125/1125, Vercel success. 배포 화면 한영 6개 크기에서 감지기 덮임 0, 누름 면적 회복(모바일 682/682점), 공유 버튼이 다른 대상·별을 가린 경우 0, DEV 38장면 552화면 새 측정값 0. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-after-cc64abe-ko-320.jpg">수정 후 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-after-cc64abe-en-390.jpg">수정 후 390</a> · <a href="sources.html#qa022-20261222">측정</a>. 공개판에는 밀집 공간 직접 수령 기능이 없어 해당 기능을 공개할 때 함께 반영한다. 실기기 터치는 미확인.</td>
+</tr>
+<tr>
+<td>QA-023</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-22 화면 정보량 검토에서 발견. 테스트판 cc64abe 배포, 모바일 390 한국어, Lv.20 저장(zones) 주입. 진입 시 열린 생활 수첩을 닫으면 상단 설정 버튼의 안내 말풍선 ‘설정과 저장 기록 열기’가 표시되어 오른쪽 위 달 캐릭터를 가린다. 기대: 창을 닫은 뒤 홈 캐릭터를 가리는 안내가 자동으로 뜨지 않는다. 창을 닫으면서 설정 버튼으로 포커스가 돌아가 생기는 것으로 추정(미확인). 다른 너비·영어·실기기 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/home-tooltip-after-journal-390.jpg">캡처</a> · <a href="ux-roadmap.html#ux14">14단계</a></td>
+</tr>
+<tr>
+<td>QA-024</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-22 화면 정보량 검토에서 발견. 테스트판 cc64abe 배포, 모바일 390 한국어. 상단 바 골드는 <code>200000</code>처럼 쉼표 없이, 작은 상점 재화 카드는 <code>200,000</code>으로 표시된다. 기대: 같은 재화를 같은 숫자 형식으로 표시한다. 영어·PC 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/home-star-popup-390.jpg">상단 바</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/shop-top-390.jpg">상점</a> · <a href="ux-roadmap.html#ux14">14단계</a></td>
 </tr>
 </tbody>
 </table></div>
