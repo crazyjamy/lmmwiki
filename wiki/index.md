@@ -153,6 +153,8 @@
 
 ## 최근 업데이트
 
+2026-12-22 · [기획 제안 검토 자료](sources.md#balance1221-extra) · 부탁 보상 추정과 서울·먼 하늘 출발 화면 비교
+
 2026-12-20 · [공개 57](release-history.md#public57) · QA-008·011 해결, DEV 장면 영어 이름
 
 2026-12-21 · [공개 60](release-history.md#public60) · 성숙한 별 기본 성장 날 대사, QA-015 별빛 창가 말풍선
