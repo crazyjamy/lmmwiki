@@ -1,0 +1,38 @@
+8e5ebf7b69e4d20ee48b0ed39369905a91b10933 · Vercel success · game-afcd87877d263b4a.mjs / shop-compact.css 배포 파일 일치
+ℹ tests 1138
+ℹ suites 0
+ℹ pass 1138
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2210.159166
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+진입과 고정 상태의 상단 위치, 배경색, 흐림, 가로 넘침 없음
+390 ko [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+390 en [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+581 ko [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+581 en [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+320 ko [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+320 en [335.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+480 ko [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+480 en [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+481 ko [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+481 en [317.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+768 ko [354.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+768 en [354.1875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+1280 ko [306.796875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
+1280 en [306.796875,"rgba(0, 0, 0, 0)","none",true] [0,"rgba(22, 26, 31, 0.93)","blur(5px)",true] PASS
