@@ -183,7 +183,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       paths.forEach(p=>p.setAttribute('d',d));
     };
   }
-  function improved(t,actor,outline,senior=false){
+  function improved(t,actor,outline,senior=false,emotion=id){
     const rise=(a,b)=>smooth((t-a)/(b-a));
     const pulse=(a,b,c,d)=>rise(a,b)-rise(c,d);
     const arc=(a,b)=>{const u=Math.max(0,Math.min(1,(t-a)/(b-a)));return 4*u*(1-u)};
@@ -191,7 +191,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     let x=0,y=0,r=0,sy=1,eye=0,lip=0,accent=0,gaze=0,turn=0,light=0,beat=0;
     let top=0,side=0,feet=0,tilt=0;
     const extra={};
-    if(id==='happy'){
+    if(emotion==='happy'){
       const tuck=pulse(210,310,314,395),jump=arc(335,810),land=pulse(775,859,866,995);
       const rebound=arc(911,1110),breath=arc(1250,1800);
       gaze=pulse(0,100,210,380);turn=pulse(70,188,260,470);
@@ -207,7 +207,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       feet=4*pulse(340,465,488,620)-3*pulse(630,767,770,870);
       side=4*tuck-2*jump+4*land+1.4*wobble(910,1320,225);
       tilt=2.1*wobble(385,1090,530);
-    }else if(id==='angry'){
+    }else if(emotion==='angry'){
       const tense=pulse(120,350,397,492),burst=arc(424,665),shake=wobble(625,1100,130);
       const huff=arc(1120,1730);
       eye=rise(50,231);lip=rise(388,530);accent=rise(290,635);
@@ -219,7 +219,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       x=2.45*shake;y=-6*burst;r=-3*tense+2*shake;
       top=4*tense-5*burst-1.5*huff;side=-3*tense+6*burst+2*huff;
       feet=3*burst;tilt=2*shake;
-    }else if(id==='sad'){
+    }else if(emotion==='sad'){
       const sink=rise(440,973),sigh=arc(1290,1790);
       gaze=rise(0,214)-.31*rise(880,1280);turn=rise(120,608)-.3*rise(910,1300);
       eye=rise(175,790);lip=rise(182,905);light=rise(380,1210);
@@ -228,7 +228,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       extra.mouth[1]+=.58*wobble(926,1360,160);
       sy+=.027*arc(125,445)-.072*sink+.014*sigh;r=-6*sink;
       top=4.3*sink+1.4*sigh;side=-1.6*sink;feet=-.7*sink;tilt=-2.3*sink;
-    }else if(id==='surprise'){
+    }else if(emotion==='surprise'){
       const recoil=pulse(172,261,288,356),pop=arc(302,669),land=arc(665,854);
       const glance=arc(1070,1580);
       gaze=rise(0,104)-.93*rise(309,450)+.68*glance;turn=rise(60,154)-.94*rise(370,633)+.44*arc(1150,1690);
@@ -256,7 +256,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     top-=.48*inhale;
     if(senior){
       // 솔라는 좌우로 번갈아 몸을 낮춘다. 감정별로 꾹 누르는 깊이를 다르게 한다.
-      const depth={happy:1,angry:.52,sad:.26,surprise:.45,love:.86}[id];
+      const depth={happy:1,angry:.52,sad:.26,surprise:.45,love:.86}[emotion];
       const a=depth*pulse(1120,1440,1510,1870),b=depth*pulse(1720,2080,2170,2610);
       const press=a+b,shift=b-a;
       x=x*.57+shift*3.1;
@@ -266,12 +266,12 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       side=side*.73+press*2.7;
       top=top*.65+press*1.9;
       tilt+=shift*2.25;
-      if(id==='happy'||id==='love'){
+      if(emotion==='happy'||emotion==='love'){
         extra.blink=Math.max(extra.blink||0,pulse(1240,1490,2110,2450));
         extra.bend=-1.7;
       }
     }
-    if(host.localName==='star-focus'||host.localName==='star-touch'||host.localName==='star-reply'){
+    if(host.localName==='star-focus'||host.localName==='star-touch'||host.localName==='star-reply'||host.localName==='star-age'){
       // 다음 감정과 이어지는 구간에서 입과 몸을 기본 자세로 풀어 준다.
       const settle=1-rise(2340,3000);
       eye*=settle;lip*=settle;accent*=settle;r*=settle;light*=settle;
@@ -279,11 +279,12 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     actor.draw([x,y,r,sy,eye,lip,accent,gaze*.7,turn,light,beat],extra);
     outline(top,side,feet,tilt);
   }
-  const mount={'star-density':window.mountDensity,'star-continuity':window.mountContinuity,'star-reply':window.mountStarFocus,'star-touch':window.mountStarFocus,'star-focus':window.mountStarFocus,'star-tempo':window.mountStarLift,'star-lift':window.mountStarLift,'star-room':window.mountStarRoom,'star-compact':window.mountCompact}[host.localName];
+  const mount={'star-density':window.mountDensity,'star-continuity':window.mountContinuity,'star-age':window.mountStarFocus,'star-reply':window.mountStarFocus,'star-touch':window.mountStarFocus,'star-focus':window.mountStarFocus,'star-tempo':window.mountStarLift,'star-lift':window.mountStarLift,'star-room':window.mountStarRoom,'star-compact':window.mountCompact}[host.localName];
   if(mount){
     mount(root,scenes,reduced,(model,key,prefix)=>{
       id=key;
-      return window.makeShapeActor(model,key,make,proportions[key],deform,improved,smooth,true,true,prefix,starLightProfiles[model.id].eye);
+      const motion=(t,actor,outline,senior)=>improved(t,actor,outline,senior,key);
+      return window.makeShapeActor(model,key,make,proportions[key],deform,motion,smooth,true,true,prefix,starLightProfiles[model.id].eye);
     },smooth);
     return;
   }

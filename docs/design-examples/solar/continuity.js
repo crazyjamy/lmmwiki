@@ -55,69 +55,6 @@ window.mountContinuity=(root,scenes,reduced,create,smooth)=>{
   const options={glow:one('[type=checkbox]'),symbol:{checked:true}};
   const rows=[],length=3750;
   let selected=0,frame=0,time=0,all=false,zoom=false,speed=1;
-  function junior(star,level,prefix,height,tilt){
-    const id=star.id,light=starLightProfiles[id];
-    const [gap,y,w,h,angle]=light.eye;
-    const bud=level>=3?{...starBuds[id][level-3],eye:[gap,w,h,angle,2.4],y}:null;
-    const {svg,draw}=youngPortrait(star,level,false,prefix,bud);
-    const [,,colors,accent,duration]=starPalette.blends[id];
-    const wash=starPalette.addWash(svg,prefix,[...colors,accent]);
-    const flash=wash.querySelector('.accent');
-    wash.setAttribute('opacity',.75);
-    const body=svg.querySelector('.body'),face=body.querySelector('g:not(.wash)'),mouth=body.querySelector('.mouth');
-    const style=starPortraitStyles[id];
-    if(bud){
-      mouth.setAttribute('fill',mouth.getAttribute('stroke'));
-      mouth.setAttribute('stroke-width',level===3?2.25:2);
-      mouth.setAttribute('stroke-linejoin','round');
-      face.setAttribute('transform','translate('+-bud.inset+' '+bud.inset+')');
-      mouth.setAttribute('transform',face.getAttribute('transform'));
-      const base=body.firstElementChild.cloneNode(false);
-      base.setAttribute('fill',light.base);base.setAttribute('opacity',level===3?.26:.48);
-      wash.after(base);
-      if(id==='night'||id==='mint'||id==='dew'){
-        const edge=base.cloneNode(false);
-        const uid=prefix+'bounce';
-        svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}" cx="48%" cy="97%" r="49%"><stop stop-color="${starMaterials[id].bounce}"/><stop offset="1" stop-color="${light.edge}" stop-opacity="0"/></radialGradient>`);
-        edge.setAttribute('fill','url(#'+uid+')');edge.setAttribute('opacity',level===3?.4:.75);base.after(edge);
-      }
-    }
-    const uid=prefix+'light';
-    svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}"><stop stop-color="${light.glow}"/><stop offset="1" stop-color="${light.edge}" stop-opacity="0"/></radialGradient>`);
-    const core=body.firstElementChild.cloneNode(false);
-    core.setAttribute('fill','url(#'+uid+')');face.before(core);
-    const halo=document.createElementNS(svg.namespaceURI,'ellipse');
-    halo.setAttribute('fill','url(#'+uid+')');halo.setAttribute('cx',50);halo.setAttribute('cy',50);
-    if(level===4)body.prepend(halo);
-    return {svg,render(ms,still){
-      const t=Math.min(3000,ms);
-      const u=t/(duration*(1+.13*Math.max(0,level-2)));
-      const smile=still?Number(t>0):smooth(u/.33)-smooth((u-.65)/.35);
-      const pulse=still?smile:smooth((u-.2)/.19)-smooth((u-.5)/.26);
-      draw(smile);
-      flash.setAttribute('opacity',pulse*(level===1?.48:1));
-      const breath=still?0:Math.sin(Math.PI*smooth((t-1800)/1200));
-      const gain=options.glow.checked?(level-1)/4:0;
-      core.setAttribute('opacity',gain*(.34+.42*pulse+(level>=3?.2*breath:0)));
-      if(bud){
-        const hop=still?0:Math.sin(Math.PI*smooth((u-.14)/.59));
-        const k=(level-2)/2;
-        body.setAttribute('transform',`translate(0 ${-hop*height*k}) rotate(${hop*tilt*k} 50 50) `+body.getAttribute('transform'));
-        // 공통 작은 입에서 각 성체의 입 너비, 높이, 두 곡선과 입꼬리로 이어진다.
-        const [width,cy,top,bottom,slant]=[3,58,1.5,1.5,0].map((v,i)=>{
-          const rest=style.rest[i]||0,joy=style.happy[i]||0;
-          return v+(rest+(joy-rest)*smile-v)*(level-2)/3;
-        });
-        const left=50-width,right=50+width;
-        mouth.setAttribute('d',`M${left} ${cy+slant}Q50 ${cy+2*top} ${right} ${cy-slant}Q50 ${cy+2*bottom} ${left} ${cy+slant}Z`);
-        if(level===4){
-          const land=still?0:Math.sin(Math.PI*smooth((u-.58)/.34));
-          halo.setAttribute('rx',48+6*land);halo.setAttribute('ry',48+6*land);
-          halo.setAttribute('opacity',gain*(.45+.38*land+.15*breath));
-        }
-      }
-    }};
-  }
   profiles.forEach(([id,note,height,tilt],i)=>{
     const model=models.find(m=>m.id===id),star=youngStars.stars.find(s=>s.id===id);
     const line=document.createElement('div');line.className='line';
@@ -125,7 +62,7 @@ window.mountContinuity=(root,scenes,reduced,create,smooth)=>{
     board.append(line);select.add(new Option(model.name,i));
     const actors=solarStages.map((stage,j)=>{
       const level=j+1,prefix='series-'+id+'-'+level+'-';
-      const actor=level<5?junior(star,level,prefix,height,tilt):create(model,'happy',prefix);
+      const actor=level<5?makeJuniorStar(star,level,prefix,height,tilt,options,smooth):create(model,'happy',prefix);
       actor.svg.setAttribute('viewBox','-9 -23 118 129');
       const cell=document.createElement('div');
       cell.innerHTML='<small>'+stage.name+'</small>';cell.append(actor.svg);line.append(cell);
@@ -189,3 +126,70 @@ window.mountContinuity=(root,scenes,reduced,create,smooth)=>{
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
   layout(false);mode();
 };
+
+// 어린 별의 원화와 재질을 성장별 기쁨과 답례에서 공유한다.
+window.makeJuniorStar=(star,level,prefix,height,tilt,options,smooth,gesture)=>{
+    const id=star.id,light=starLightProfiles[id];
+    const [gap,y,w,h,angle]=light.eye;
+    const bud=level>=3?{...starBuds[id][level-3],eye:[gap,w,h,angle,2.4],y}:null;
+    const {svg,draw}=youngPortrait(star,level,false,prefix,bud);
+    const [,,colors,accent,duration]=starPalette.blends[id];
+    const wash=starPalette.addWash(svg,prefix,[...colors,accent]);
+    const flash=wash.querySelector('.accent');
+    wash.setAttribute('opacity',.75);
+    const body=svg.querySelector('.body'),face=body.querySelector('g:not(.wash)'),mouth=body.querySelector('.mouth');
+    const style=starPortraitStyles[id];
+    if(bud){
+      mouth.setAttribute('fill',mouth.getAttribute('stroke'));
+      mouth.setAttribute('stroke-width',level===3?2.25:2);
+      mouth.setAttribute('stroke-linejoin','round');
+      face.setAttribute('transform','translate('+-bud.inset+' '+bud.inset+')');
+      mouth.setAttribute('transform',face.getAttribute('transform'));
+      const base=body.firstElementChild.cloneNode(false);
+      base.setAttribute('fill',light.base);base.setAttribute('opacity',level===3?.26:.48);
+      wash.after(base);
+      if(id==='night'||id==='mint'||id==='dew'){
+        const edge=base.cloneNode(false);
+        const uid=prefix+'bounce';
+        svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}" cx="48%" cy="97%" r="49%"><stop stop-color="${starMaterials[id].bounce}"/><stop offset="1" stop-color="${light.edge}" stop-opacity="0"/></radialGradient>`);
+        edge.setAttribute('fill','url(#'+uid+')');edge.setAttribute('opacity',level===3?.4:.75);base.after(edge);
+      }
+    }
+    const uid=prefix+'light';
+    svg.querySelector('defs').insertAdjacentHTML('beforeend',`<radialGradient id="${uid}"><stop stop-color="${light.glow}"/><stop offset="1" stop-color="${light.edge}" stop-opacity="0"/></radialGradient>`);
+    const core=body.firstElementChild.cloneNode(false);
+    core.setAttribute('fill','url(#'+uid+')');face.before(core);
+    const halo=document.createElementNS(svg.namespaceURI,'ellipse');
+    halo.setAttribute('fill','url(#'+uid+')');halo.setAttribute('cx',50);halo.setAttribute('cy',50);
+    if(level===4)body.prepend(halo);
+    return {svg,render(ms,still){
+      const t=Math.min(3000,ms);
+      const u=t/(duration*(1+.13*Math.max(0,level-2)));
+      const smile=still?Number(t>0):smooth(u/.33)-smooth((u-.65)/.35);
+      const pulse=still?smile:smooth((u-.2)/.19)-smooth((u-.5)/.26);
+      const pose=gesture?.(u,still);
+      draw(pose?pose.face:smile,pose);
+
+      flash.setAttribute('opacity',pulse*(level===1?.48:1));
+      const breath=still?0:Math.sin(Math.PI*smooth((t-1800)/1200));
+      const gain=options.glow.checked?(level-1)/4:0;
+      core.setAttribute('opacity',gain*(.34+.42*pulse+(level>=3?.2*breath:0)));
+      if(bud){
+        const hop=still||pose?0:Math.sin(Math.PI*smooth((u-.14)/.59));
+        const k=(level-2)/2;
+        body.setAttribute('transform',`translate(0 ${-hop*height*k}) rotate(${hop*tilt*k} 50 50) `+body.getAttribute('transform'));
+        // 공통 작은 입에서 각 성체의 입 너비, 높이, 두 곡선과 입꼬리로 이어진다.
+        const [width,cy,top,bottom,slant]=[3,58,1.5,1.5,0].map((v,i)=>{
+          const rest=style.rest[i]||0,joy=style[gesture?"love":"happy"][i]||0;
+          return v+(rest+(joy-rest)*(pose?pose.face:smile)-v)*(level-2)/3;
+        });
+        const left=50-width,right=50+width;
+        mouth.setAttribute('d',`M${left} ${cy+slant}Q50 ${cy+2*top} ${right} ${cy-slant}Q50 ${cy+2*bottom} ${left} ${cy+slant}Z`);
+        if(level===4){
+          const land=still?0:Math.sin(Math.PI*smooth((u-.58)/.34));
+          halo.setAttribute('rx',48+6*land);halo.setAttribute('ry',48+6*land);
+          halo.setAttribute('opacity',gain*(.45+.38*land+.15*breath));
+        }
+      }
+    }};
+  };

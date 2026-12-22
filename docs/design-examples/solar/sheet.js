@@ -292,7 +292,7 @@
     return btn;
   }
   function refresh(force=false){cards.forEach(update=>update(force))}
-  for(const compare of document.querySelectorAll('solar-compare,solar-growth,solar-sizes,star-shapes,star-idle,solar-glow,star-light,solar-depth,star-materials,star-eyes,star-reactions,solar-radiance,star-density,star-continuity,star-nebula,star-encounter,star-compact,star-room,star-lift,star-tempo,star-focus,star-touch,star-reply')){
+  for(const compare of document.querySelectorAll('solar-compare,solar-growth,solar-sizes,star-shapes,star-idle,solar-glow,star-light,solar-depth,star-materials,star-eyes,star-reactions,solar-radiance,star-density,star-continuity,star-nebula,star-encounter,star-compact,star-room,star-lift,star-tempo,star-focus,star-touch,star-reply,star-age')){
     const faces=groups.flatMap(([,items])=>items);
     window.mountSolarComparison(compare,(id,prefix,proportions)=>{
       const [,label,data]=faces.find(([key])=>key===id);

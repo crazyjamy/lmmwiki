@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,31 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-age"></a>
+
+### 자라면서 달라지는 답례 · 3-23단계
+
+2026-12-22 · 고양이 개발자 제니 · 여섯 별의 Lv.1~6 교감 비교 시안
+
+[성장별 답례만 열기](../../docs/design-examples/solar/age.html) · [성장 원화와 색](#star-continuity) · [여섯 별의 답례](#star-reply) · [검사 근거](../sources.md#star-age-source)
+
+**함께 재생**으로 같은 손길을 받은 여섯 단계의 차이를 살핀다. **대표 자세**는 각 단계의 표정이 잘 보이는 순간에 멈춘다. 솔라는 Lv.3에서 작은 도약을 시작하고, 움브라는 자랄수록 몸을 더 깊이 오므린다.
+
+<!-- star-age -->
+
+| 단계 | 두 번째 손길에 대한 반응 |
+|---|---|
+| Lv.1 우주먼지 | 작은 눈과 미세한 기울기로만 답한다. 입과 추가 발광은 없다. |
+| Lv.2 빛방울 | 작은 입이 보이고 중심에 옅은 빛이 맺힌다. |
+| Lv.3 별싹 | 고유 윤곽이 드러난다. 루나는 옆으로 살짝 뛰고 셀레네는 작게 한 번 더 튄다. |
+| Lv.4 아기별 | 눈과 입이 성체 비율에 가까워진다. 해왕성은 천천히 기울고 로제타는 빼꼼 고개를 든다. |
+| Lv.5 별 | 무늬와 고유색, [3-22의 답례](#star-reply)를 유지한다. |
+| Lv.6 성장 완료 | 크기와 최대 발광은 그대로 두고 두 번째 손길의 반응과 복귀 시간을 1.25배로 늘린다. |
+
+카드를 누르면 같은 별과 단계가 은하계에 나타난다. 점선 안의 별을 눌러 인사하고, 초대가 나타나면 2.6초 안에 한 번 더 누른다. **답례만 보기**와 시간 막대로 자세를 살피고 성장 단계를 바꾸면 멈춘 시점을 유지한다. 더 짧은 단계로 바꿀 때는 그 단계의 마지막 시점까지만 표시한다.
+
+Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초다. 동작 줄이기에서는 정지 표정으로 비교한다. 교감 중에는 동전과 반짝이를 숨기고 배경만 흐린다. 게임의 성장 조건과 보상, 저장 상태는 바뀌지 않는다.
 
 <a id="star-reply"></a>
 

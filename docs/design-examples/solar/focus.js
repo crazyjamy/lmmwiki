@@ -1,6 +1,9 @@
 // 3-20 · 배경 한 장에만 고정 블러를 주고 선택과 복귀 때 불투명도만 바꾼다.
 window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
-  const reply=root.host.localName==='star-reply';
+  const age=root.host.localName==='star-age';
+  const reply=age||root.host.localName==='star-reply';
+  let level=5;
+  const pace=()=>level===6?1.25:1;
   const direct=reply||root.host.localName==='star-touch';
   let personal=reply;
   const {profiles,positions,path}=window.starLiftMotion;
@@ -45,17 +48,31 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     .time{width:100%;height:32px}
     small{color:#b8c7df}
     output{font-variant-numeric:tabular-nums;color:#ffdf97;margin-left:auto}
-    [hidden]{display:none}
+    .ages{background:#111c30;border:1px solid #354565;border-radius:17px;padding:12px}
+    .series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+    .series button{overflow:hidden;background:radial-gradient(ellipse at bottom,#2a2b50,#101a2c 78%);padding:10px 2px}
+    .series button:hover,.series button:focus-visible{border-color:#ffde93}
+    .series svg{display:block;position:static;width:100%;max-width:150px;margin:5px auto}
+    .clock{width:100%;height:38px}
+    .ages output{min-width:86px;color:#ffdf97;text-align:right}
+    .ages .run{background:#ffde93;color:#30230f;font-weight:650}
+    .returnBoard{margin-bottom:8px;width:100%}
+    .series b{font-size:13px}
+    .series small{position:relative;z-index:1;text-shadow:0 1px 3px #0e1731}
+    .stagenote{position:absolute;left:17px;top:62px;width:332px;height:38px;display:grid;align-content:center;border-radius:10px;background:#161b20;color:#c8d6e8;padding:0 11px;font-size:12px}
+    [hidden]{display:none!important}
     @container(max-width:728px){section{grid-template-columns:minmax(0,1fr);max-width:390px;margin:auto}aside{padding:12px;gap:8px}button,select{font-size:13px;padding:4px 6px}}
   </style>
+  ${age?'<div class="ages"></div><button hidden class="returnBoard">← 여섯 단계 비교</button>':''}
   <section><div class="viewport"><div class="sky">
     <div class="prizes"></div><div class="fog"></div><div class="tools"></div>
-    <div class="panel"><span class="income">31 골드</span><div class="identity"><b></b><span>Lv.5</span><small>별 · 보통</small></div></div>
+    <div class="panel">${age?'<div class="stagenote"></div>':''}<span class="income">31 골드</span><div class="identity"><b></b><span>Lv.5</span><small>별 · 보통</small></div></div>
   </div>${direct?'<button class="hit"></button>':''}</div>
   <aside>
     <div class="row"><select aria-label="선택한 별">${models.map(m=>`<option>${m.name}</option>`).join('')}</select>
     <select class="count" aria-label="배치 수">${[9,24,50].map(n=>`<option value="${n}">${n}마리</option>`).join('')}</select></div>
-    ${reply?`<div class="row"><button class="original" aria-pressed="false">3-21 기존</button><button class="personal" aria-pressed="true">성격별</button></div>
+    ${age?`<select class="level" aria-label="성장 단계">${solarStages.map(s=>`<option>${s.name}</option>`).join('')}</select>`:''}
+    ${reply?`<div class="row" ${age?'hidden':''}><button class="original" aria-pressed="false">3-21 기존</button><button class="personal" aria-pressed="true">성격별</button></div>
     <div><div class="row"><button class="preview">답례만 보기</button><output class="stamp"></output></div>
     <input aria-label="답례 시점" type="range" min="0" max="2200" class="scrub" value="0"></div>`:''}
     <div><div class="row"><b>배경 흐림</b><label ${direct?'hidden':''}><input type="checkbox" class="portraitCheck">패널 초상</label></div>
@@ -81,14 +98,15 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     if(q('.portraitCheck').checked)actors.push([17,18,34]);
     panel.classList.toggle('portrait',actors.length===2);
     actors=actors.map(([x,y,w],i)=>{
-      const uid=(reply?'reply-':direct?'touch-':'focus-')+i+'-',small=w<=34;
-      const actor=create({...model,smallFace:small,reply:personal?n:0},key,uid);
+      const uid=(age?'age-room-':reply?'reply-':direct?'touch-':'focus-')+i+'-',small=w<=34;
+      const actor=level<5?ageResponse(model,level,uid,smooth,n,key):create({...model,smallFace:small,reply:personal?n:0},key,uid);
       const svg=actor.svg;
       svg.setAttribute('viewBox','0 0 100 100');
       svg.style.cssText=`left:${x}px;top:${i?y:y-320}px;width:${w}px;height:${w}px`;
       if(i)panel.append(svg);else panel.before(svg);
+      if(level<5)return actor;
       const options={glow:{checked:true},symbol:{checked:!personal||key!=='love'||model.id==='crumb'||model.id==='dew'}};
-      connectStarReaction(actor,model.id,key,options,smooth,uid+'finish');
+      connectStarReaction(actor,model.id,key,options,smooth,uid+'finish',level===6);
       if(small)correctSmallStar(actor,model.id,uid,options,key,smooth);
       return actor;
     });
@@ -103,21 +121,22 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     const u=still?Number(phase===1||phase===2):smooth((time-350)/up)-smooth((time-5200)/down);
     const t=quiet||time===6000?0:time%3000;
     for(const actor of actors){
-      if(reply&&still&&u&&key==='love'){
+      if(reply&&level>=5&&still&&u&&key==='love'){
         // 동작 줄이기에서는 별의 대표 자세 한 장만 표시한다.
         actor.render(actor.delay+starReplies[model.id][1]/actor.rate,false);
       }else actor.render(still?(u?3000:0):t,still);
     }
     if(reply){
-      const stamp=Math.max(0,Math.min(2200,time-3000));
+      const stamp=Math.round(Math.max(0,Math.min(2200,time-3000))*pace());
+      q('.scrub').max=2200*pace();
       q('.scrub').value=stamp;
-      q('.stamp').textContent=still?'정지 자세':(stamp/1000).toFixed(2)+' / 2.20초';
+      q('.stamp').textContent=still?'정지 자세':(stamp/1000).toFixed(2)+' / '+(2.2*pace()).toFixed(2)+'초';
     }
     const field=actors[0].svg;
     // 밀집 장면의 초상을 뺀 경우에만 28.56px에서 34px로 넓힌다.
     field.style.transformOrigin=n===50?'50% 100%':'50% 50%';
     field.style.transform=n===50&&actors.length===1
-      ? `scale(${1+u*(34/positions[n][2]-1)})` : path(n,u,model.id,true);
+      ? `scale(${1+u*(34/positions[n][2]-1)})` : path(n,u,model.id,level>=5);
     const a=smooth((u-.66)/.34);
     panel.style.opacity=a;panel.style.transform=`translateY(${(1-a)*10}px)`;
     fog.dataset.amount=u;fog.style.opacity=blur?u:0;
@@ -137,10 +156,15 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     q('output').textContent=(time/1000).toFixed(2)+' / 6초';
   }
   function scene(){
-    n=+q('.count').value;model=models[q('select').selectedIndex];
+    n=+q('.count').value;model=models[q('section select').selectedIndex];
     sky.style.backgroundImage='url("'+new URL('s321-'+n+'-0.png',base)+'")';
     panel.style.backgroundImage='url("'+new URL('s317-'+n+'-1.png',base)+'")';
     q('.identity b').textContent=model.name;
+    if(age){
+      q('.identity span').textContent='Lv.'+level;
+      q('.identity small').textContent=solarStages[level-1].name.slice(5);
+
+    }
     // 원래 보상 그림만 잘라 배경에 둔다. 선택한 별과 패널은 항상 이보다 앞에 있다.
     const prizes=n===9?[[226,613],[281,665],[109,519],[140,330],[359,608],[265,547],[140,649],[78,657],[66,601]]:[[163,388],[227,388]];
 
@@ -157,12 +181,17 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     fog.hidden=!value;fog.style.opacity=value?Number(fog.dataset.amount||0):0;
   }
   all('.blur button').forEach(b=>b.onclick=()=>setBlur(+b.value));
-  new ResizeObserver(()=>{sky.style.transform='scale('+q('.viewport').clientWidth/390+')'}).observe(q('.viewport'));
+  function resizeSky(){
+    const width=q('.viewport').clientWidth;
+    if(width)sky.style.transform='scale('+width/390+')';
+  }
+  new ResizeObserver(resizeSky).observe(q('.viewport'));
   if(direct){
     const hit=q('.hit'),act=q('.act');
     let state,wait;
     function status(next,title,hint,label,locked=false){
       state=next;sky.dataset.state=next;
+      if(age)q('.stagenote').textContent=({invite:'별을 한 번 더 눌러 주세요.',reply:'손길에 답하고 있어요.',sample:'재생 막대를 움직여 자세를 비교하세요.',return:'원래 자리로 돌아가요.'})[next]||'별과 눈을 맞춰 보세요.';
       q('.status b').textContent=title;q('.hint').textContent=hint;
       act.textContent=label;hit.setAttribute('aria-label',model.name+' · '+label);
       for(const b of [hit,act])b.setAttribute('aria-disabled',String(locked));
@@ -171,7 +200,7 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     function reset(){
       cancel();sky.dataset.reduced=String(reduced.matches);time=0;scene();
       if(reply)q('.scrub').disabled=reduced.matches;
-      status('ready',model.name+'의 첫인사',personal?starReplies[model.id][0]:'점선 안의 별을 누르면 동전과 반짝이가 잠시 사라져요.','인사하기');
+      status('ready',model.name+'의 첫인사',age?ageHint(model.id,level):personal?starReplies[model.id][0]:'점선 안의 별을 누르면 동전과 반짝이가 잠시 사라져요.','인사하기');
     }
     function animate(from,to,duration,done,quiet=false){
       const start=performance.now();
@@ -191,9 +220,9 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
       wait=setTimeout(()=>{cancel();finish()},2600);
     }
     function respond(){
-      status('reply',model.name+'의 답례',personal?starReplies[model.id][0]:'애정 표현이 끝나면 원래 자리로 돌아가요.','교감 중',true);
+      status('reply',model.name+'의 답례',age?ageHint(model.id,level):personal?starReplies[model.id][0]:'애정 표현이 끝나면 원래 자리로 돌아가요.','교감 중',true);
       if(reduced.matches){draw(3800);wait=setTimeout(reset,850)}
-      else animate(3000,6000,3000,reset);
+      else animate(3000,6000,3000*pace(),reset);
     }
     function press(){
       if(state==='sample'){respond();return}
@@ -207,8 +236,8 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     }
     if(reply){
       function freeze(ms){
-        cancel();draw(3000+ms);
-        status('sample',model.name+'의 답례',personal?starReplies[model.id][0]:'기존 하트 눈과 두 번의 박동을 살펴보세요.','다시 보기');
+        cancel();draw(3000+ms/pace());
+        status('sample',model.name+'의 답례',age?ageHint(model.id,level):personal?starReplies[model.id][0]:'기존 하트 눈과 두 번의 박동을 살펴보세요.','다시 보기');
       }
       q('.scrub').oninput=e=>freeze(+e.target.value);
       q('.preview').onclick=()=>{cancel();respond()};
@@ -225,6 +254,24 @@ window.mountStarFocus=(root,scenes,reduced,create,smooth)=>{
     hit.onclick=act.onclick=press;
     q('.back').onclick=reset;
     for(const el of all('select'))el.onchange=reset;
+    if(age){
+      const stage=q('.level'),back=q('.returnBoard');
+      const showBoard=mountAgeBoard(root,models,reduced,create,smooth,(i,next)=>{
+        showBoard(null);back.hidden=false;resizeSky();
+        q('section select').selectedIndex=i;level=next;stage.selectedIndex=level-1;reset();
+        q('.preview').focus({preventScroll:true});
+      });
+      stage.onchange=()=>{
+        const at=state==='sample'?+q('.scrub').value:null;
+        level=stage.selectedIndex+1;reset();
+        if(at!==null){
+          q('.scrub').value=Math.min(at,2200*pace());
+          q('.scrub').dispatchEvent(new Event('input'));
+        }
+      };
+      back.onclick=()=>{reset();back.hidden=true;showBoard(q('section select').selectedIndex);q('.ages select').focus({preventScroll:true})};
+      showBoard(0);
+    }
     document.addEventListener('visibilitychange',()=>{if(document.hidden)reset()});
     reduced.addEventListener('change',reset);
     reset();setBlur(blur);return;

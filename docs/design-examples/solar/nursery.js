@@ -48,11 +48,11 @@
         ${level>=2?`<path class="mouth" d="M47 58Q50 61 53 58" stroke="${original?'#352743':ink}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`:''}
       </g></svg>`;
     const svg=wrap.firstElementChild,body=svg.querySelector('.body'),pair=svg.querySelectorAll('.eye');
-    function draw(t){
+    function draw(t,pose){
       const scale=bud?.scale??(level===1?.76:.83);
-      const lift=original?0:t*(level===1?1.2:2.5);
+      const lift=original||pose?0:t*(level===1?1.2:2.5);
       const x=original?1:toward(sx,1)-.035*lift,y=original?1:toward(sy,1)+.035*lift;
-      body.setAttribute('transform',`translate(50 ${50-lift}) rotate(${original?0:toward(lean,0)+lift*1.4}) scale(${scale*x} ${scale*y}) translate(-50 -50)`);
+      body.setAttribute('transform',`translate(${50+(pose?.x||0)} ${50-lift+(pose?.y||0)}) rotate(${original?0:toward(lean,0)+lift*1.4+(pose?.angle||0)}) scale(${scale*x*(1-(pose?.stretch||0)*.6)} ${scale*y*(1+(pose?.stretch||0))}) translate(-50 -50)`);
       pair.forEach((path,i)=>{
         const sign=i?1:-1;
         const close=original?0:star.face==='wink'&&i?.08*t:t;

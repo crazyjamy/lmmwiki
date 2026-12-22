@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-age-source"></a>
+
+## 2026-12-22 · 자라면서 달라지는 답례 3-23단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/age-request.md) · [위키 시안](design/motion.md#star-age) · [비교와 어린 별의 반응](../docs/design-examples/solar/age.js) · [교감 흐름](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-age.mjs) · [검사 결과](../raw/2026-12-22-star-glow/age-checks.txt)
+
+- [성장 연결 시안](design/motion.md#star-continuity)에서 어린 별의 얼굴과 재질을 가져오고 [3-22의 답례](#star-reply-source)에 연결했다. Lv.1~4의 추가 몸짓은 단계별 각도 3·5·8·11도, 이동 2·3·5·7px 이내에서 제안했다. 화면에서 패널을 피하는 이동은 별도다. Lv.6의 두 번째 반응은 기존 1.25배 주기를 적용했다.
+- 로컬 Chrome에서 <code>node scripts/verify-star-age.mjs</code>를 실행했다. 320px와 860px에서 각각 성장 비교 2,736개(6종 × 6단계 × 76시점), 은하계 5,058개(6종 × 3장면 × 단계별 45시점 5개와 56시점 1개)를 50ms 간격으로 확인했다. 경계 상자와 얼굴 경로를 표본 검사하고 단계 선택, 두 번째 손길, 복귀, 동작 줄이기도 확인했다.
+- 공개 67의 고정 배경과 위키용 원화를 합성한 검토안이다. 임의 배치, 실기기 성능, 수령과 저장 결과는 검사 범위 밖이다.
+
 <a id="star-reply-source"></a>
 
 ## 2026-12-22 · 여섯 별의 답례 3-22단계
