@@ -155,6 +155,8 @@
 
 ## 최근 업데이트
 
+2026-12-22 · [공개 68](release-history.md#public68) · 수첩 닫기 안내와 상단 재화 표시 수정
+
 2026-12-22 · [기획 제안 검토 자료](sources.md#balance1221-extra) · 부탁 보상 추정과 서울·먼 하늘 출발 화면 비교
 
 2026-12-20 · [공개 57](release-history.md#public57) · QA-008·011 해결, DEV 장면 영어 이름
