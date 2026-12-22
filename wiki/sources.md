@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="ux14-20261222"></a>
+
+## 2026-12-22 · 14단계 화면 정보량 검토
+
+테스트판 cc64abe 배포를 Chrome 모바일 에뮬레이션 390×844 한국어로 열고, 테스트판 dev-scenes.mjs로 만든 저장 5종(new·shelterStart·zones·guest·skyEnd)을 새 프로필에 주입해 하단 탭 4개의 글자 수·높이·버튼 수를 측정했다. 원자료와 캡처: [측정](../raw/2026-12-22-ux14-review/measurements.md) · [재방문 진입](../raw/2026-12-22-ux14-review/return-journal-390.jpg) · [홈 안내 말풍선](../raw/2026-12-22-ux14-review/home-tooltip-after-journal-390.jpg) · [별 선택 창](../raw/2026-12-22-ux14-review/home-star-popup-390.jpg) · [별 상세](../raw/2026-12-22-ux14-review/star-detail-390.jpg) · [작은 상점](../raw/2026-12-22-ux14-review/shop-top-390.jpg) · [별 도감](../raw/2026-12-22-ux14-review/collection-top-390.jpg). PC·영어·실기기는 미확인이다.
+
 <a id="star-encounter-source"></a>
 
 ## 2026-12-22 · 먼저 건네는 인사 3-14단계
