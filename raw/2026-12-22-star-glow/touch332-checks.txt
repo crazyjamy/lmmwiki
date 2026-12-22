@@ -1,0 +1,22 @@
+codex/solar-329 75a5e95 · npm test
+ℹ tests 1143
+ℹ suites 0
+ℹ pass 1143
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5850.803333
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-6f972fd51a8da05d.mjs 1763203 bytes
+node scripts/check-room-touch.mjs
+390 reply and reward restoration PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS

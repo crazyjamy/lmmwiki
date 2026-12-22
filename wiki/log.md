@@ -22,6 +22,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 지평선에 가려지던 [공통 테두리](design/components.md#shop-tab-states)를 배경 위에 표시했다. [테스트판 fb2faff 비교](sources.md#shop-cover-edge) · 공개판 미반영.
 
+## 2026-12-22 · 선택과 직접 교감 3-32단계
+
+[별에게 두 번 손길을 건네는 흐름](design/motion.md#star-touch-live)을 로컬 게임 <code>75a5e95</code>에 적용했다. 전체 테스트 1,143개 통과. [세 화면에서 교감과 보상 수령 확인](sources.md#star-touch-live-source)을 기록했다. 업로드와 배포는 하지 않았다.
+
 ## 2026-12-22 · 50종 성장 비교 3-31단계
 
 [성장별 눈과 감정의 빛](design/motion.md#star-growth-live)을 로컬 게임 <code>eb568e5</code>와 위키 비교 화면에 연결했다. 전체 테스트 1,143개 통과. [검사 범위](sources.md#star-growth-live-source)에 50종 시작·중단과 대표 6종 재생을 나누어 기록했다. 원격 업로드 및 배포는 하지 않았다.

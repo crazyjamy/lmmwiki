@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,26 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-touch-live"></a>
+
+### 선택과 직접 교감 · 3-32단계
+
+2026-12-22 · 고양이 개발자 제니 · 로컬 게임 적용 · 미배포
+
+[390px 게임 화면](../../docs/design-examples/solar/touch332-390.png) · [320px 동작 줄이기](../../docs/design-examples/solar/touch332-320.png) · [1280px 게임 화면](../../docs/design-examples/solar/touch332-1280.png) · [이전 교감 시안](#star-touch) · [검사 기록](../sources.md#star-touch-live-source)
+
+은하계에서 별을 누르면 그 별이 화면 가운데로 떠오른다. 점선이 보일 때 **같은 별**이나 **한 번 더 톡**을 눌러 답례를 본다. 키보드로는 선택한 별에서 Enter를 한 번 더 누른다. 다른 별을 고르면 이전 교감을 끝내고 새 별이 인사한다.
+
+| 순간 | 화면과 입력 |
+|---|---|
+| 선택 | 패널의 중복 초상을 빼고 이름, 레벨, 골드 수량 또는 남은 시간과 기존 버튼을 유지한다. 방의 골드와 반짝이는 240ms 동안 숨기고 배경 한 겹에 2px 흐림을 적용한다. |
+| 인사와 초대 | 1.45초 인사 중 연속 입력을 무시한다. 이후 2.6초 동안 기다린다. 응답이 없으면 답례 없이 돌아간다. |
+| 답례 | Lv.1~2는 살짝 기울며 눈으로 웃는다. Lv.3부터 캐릭터별 기쁨 동작에 애정 표정과 빛을 연결하고, 약 380ms 표정에 여운을 둔다. Lv.6 답례 시간은 1.25배다. |
+| 복귀 | 원래 위치로 돌아오면 200ms 동안 수령 표시가 복원된다. 보상을 자동 수령하지 않는다. 길게 누르기와 이동은 기존 배치 동작에 넘긴다. |
+| 동작 줄이기·효과 끔 | 배경을 어둡게 하고 이동 애니메이션과 추가 발광을 생략한다. 정지 답례를 850ms 표시한다. |
+
+다음 3-33에서는 주변 친구와 설치물 이용 중의 반응을 살핀다. 직접 교감이 생활 기록이나 보상에 영향을 주지 않는지 함께 확인한다.
 
 <a id="star-growth-live"></a>
 
