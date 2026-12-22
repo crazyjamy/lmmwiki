@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-encounter-source"></a>
+
+## 2026-12-22 · 먼저 건네는 인사 3-14단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/encounter-request.md) · [위키 시안](design/motion.md#star-encounter) · [두 별의 인사](../docs/design-examples/solar/encounter.js) · [기존 얼굴과 몸짓](../docs/design-examples/solar/shape-motion.js) · [생활 모션 충돌 정책](design/motion.md#life-priority)
+
+고양이 개발자 제니가 [별별 고유 행동](#star-profiles-source)과 [가까운 별의 빛](#star-nebula-source)을 연결했다. 8초 인사 순서, 이동 거리, 눈맞춤과 답인사 시점은 검토용 제안이다.
+
+Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~8초까지 0.2초 간격으로 검사했다. 화면당 1,230개 시점에서 몸의 경계 상자가 겹치지 않고 눈과 입의 경로 표본이 윤곽 안에 있음을 확인했다. 별 교체와 단계 이동, 직접 교감 중 연속 입력 차단, 기본 자세 복귀, 동작 줄이기도 확인했다. 실기기 검사와 게임 통합 검사는 별도다.
+
 <a id="star-nebula-source"></a>
 
 ## 2026-12-22 · 성운 속 두 별 3-13단계

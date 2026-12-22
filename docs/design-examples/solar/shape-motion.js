@@ -125,8 +125,8 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
     improved(t,motion,outline,unique&&shape==='blob');
     return {t,state:current};
   }
-  function drawIdle({x,y,angle,scale,lids,look,tip}){
-    actor.draw([x,y,angle,scale,0,0,0,0,0,0,0],{lids,look});
+  function drawIdle({x,y,angle,scale,lids,look,tip,open=0}){
+    actor.draw([x,y,angle,scale,0,0,0,0,0,0,0],{lids,look,open});
     if(shape==='drop')warp(0,0,0,tip);
   }
   return {svg,render,delay,rate,drawIdle};
