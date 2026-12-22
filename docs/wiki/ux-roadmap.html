@@ -416,7 +416,7 @@
 <tr>
 <td>14-6</td>
 <td>320·375·390·430·1280 한영 통합 검증, 디자인 검사와 저장 유지 확인, 14-0 기준값 대비 결과 기록, 별도 승인 후 공개</td>
-<td>대기</td>
+<td><a href="#ux14-6">통합 검증 완료 · 공개 승인 대기</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -530,6 +530,87 @@
 <li>캡처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-390-zones-top.jpg">390 첫 화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-390-zones-open.jpg">확장 카드 펼침</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-390-zones-scrolled.jpg">스크롤 시 탭 고정</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-320-zones-top.jpg">320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-en-390-zones-top.jpg">영어 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/after-16f6798-ko-1280-zones-top.jpg">PC 1280</a> · 검사 스크립트 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/shop-check.mjs">상점</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-3/expand-purchase-check.mjs">확장 결제</a></li>
 <li>남은 관찰: 영어 390에서 ‘Expedition materials’ 탭이 두 줄로 표시된다(14-3 전에도 같은 문구). 분류 탭 고정 띠의 배경이 하늘 배경 위에서 어둡게 보인다. 실기기 미확인.</li>
 </ul>
+<p><a id="ux14-6"></a></p>
+<h5 id="14-6-통합-검증--2026-12-22--테스트판">14-6 통합 검증 · 2026-12-22 · 테스트판</h5>
+<p>대상은 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/7d45e96">7d45e96</a>다. 이 커밋은 다른 세션의 ‘공개 68’(QA-023·024만 공개판 반영) 병합이며, 14-1~14-5 테스트판 코드(741a7b0)와 차이가 없다. <code>npm test</code> 1135건 통과·실패 0·건너뜀 0, <code>npm run test:design:browser</code> 통과, Vercel 성공. 공개판에는 14단계 화면 정리를 반영하지 않았다.</p>
+<p><strong>배포 테스트판 10개 환경(한국어·영어 × 320·375·390·430·1280, Lv.20 저장)</strong> · 모든 환경에서 다음을 확인했다.</p>
+<ul>
+<li>재방문 때 수첩 자동 열림 없음</li>
+<li>모바일 메뉴 이름과 별 선택 창 이름 표시, 상단 재화 <code>200,000</code></li>
+<li>별 상세 좋아하는 설치물 줄 한 줄, 도감 미발견 칸 44개</li>
+<li>홈·도감·상점·보관함 가로 넘침 없음, 화면 오류 없음</li>
+<li>새로고침 뒤 저장 값 동일</li>
+</ul>
+<p>신규 사용자(저장 없음) 390 한영 첫 화면도 오류 없음. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/integration-result.jsonl">결과 원본</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/integration-check.mjs">검사 스크립트</a></p>
+<p><strong>저장 유지(쓰기 포함)</strong> · 한국어 390·영어 390·한국어 1280에서 상점 접기 안 은하계 확장 구매 → 골드 200,000 → 175,310, Lv.20 → 21, 상단 <code>175,310</code> → 새로고침 뒤 같은 값 유지. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/save-write-check.mjs">스크립트</a></p>
+<p><strong>14-0 기준값 대비 페이지 높이</strong>(영어 375·430은 14-0에서 재지 않았다)</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>환경</th>
+<th>도감 14-0 → 14-6</th>
+<th>상점 14-0 → 14-6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>한국어 320</td>
+<td>6,404 → 2,225px (−65%)</td>
+<td>6,004 → 2,354px (−61%)</td>
+</tr>
+<tr>
+<td>영어 320</td>
+<td>6,621 → 2,329px (−65%)</td>
+<td>6,153 → 3,072px (−50%)</td>
+</tr>
+<tr>
+<td>한국어 375</td>
+<td>6,013 → 1,983px (−67%)</td>
+<td>5,878 → 2,174px (−63%)</td>
+</tr>
+<tr>
+<td>영어 375</td>
+<td>기준 없음 → 2,005px</td>
+<td>기준 없음 → 2,488px</td>
+</tr>
+<tr>
+<td>한국어 390</td>
+<td>6,096 → 2,011px (−67%)</td>
+<td>5,860 → 2,138px (−64%)</td>
+</tr>
+<tr>
+<td>영어 390</td>
+<td>6,143 → 2,033px (−67%)</td>
+<td>5,950 → 2,341px (−61%)</td>
+</tr>
+<tr>
+<td>한국어 430</td>
+<td>6,094 → 1,895px (−69%)</td>
+<td>5,862 → 2,120px (−64%)</td>
+</tr>
+<tr>
+<td>영어 430</td>
+<td>기준 없음 → 1,895px</td>
+<td>기준 없음 → 2,264px</td>
+</tr>
+<tr>
+<td>한국어 1280</td>
+<td>3,377 → 1,249px (−63%)</td>
+<td>3,709 → 1,492px (−60%)</td>
+</tr>
+<tr>
+<td>영어 1280</td>
+<td>3,531 → 1,249px (−65%)</td>
+<td>3,709 → 1,492px (−60%)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>캡처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/7d45e96-ko-390-room.jpg">홈 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/7d45e96-ko-390-collection.jpg">도감 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/7d45e96-ko-390-shop.jpg">상점 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/7d45e96-en-390-collection.jpg">영어 도감 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/7d45e96-en-320-shop.jpg">영어 상점 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/7d45e96-ko-1280-shop.jpg">PC 상점</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-6/7d45e96-new-ko-390-entry.jpg">신규 첫 화면</a></li>
+<li><strong>남은 관측(결함 등록 안 함)</strong> · 영어 320 상점은 3,072px로 다른 폭보다 길다. 접힌 가구 행의 이름과 효과 배지가 두 줄로 나뉘고, ‘Expedition materials’ 탭과 ‘Adventure’ 필터 칩의 여백이 좁다. 잘림은 없다. 홈 별 말풍선 위치는 <a href="#ux14-5">14-5</a>에서 보류했다.</li>
+<li><strong>확인하지 못한 것</strong> · iOS·Android 실기기, 앱이 새로 열리지 않고 백그라운드에서 돌아올 때의 재방문 토스트.</li>
+<li><strong>공개</strong> · 14-1(QA-023·024 제외 부분)·14-2·14-3·14-4·14-5의 공개판 반영은 프로젝트 담당자 별도 승인 뒤 진행한다.</li>
+</ul>
 <p><a id="ux14-5"></a></p>
 <h5 id="14-5-결과--2026-12-22--테스트판">14-5 결과 · 2026-12-22 · 테스트판</h5>
 <p>테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/741a7b0">741a7b0</a>. 공개판은 변경하지 않았다. <code>npm test</code> 1135건 통과·실패 0·건너뜀 0(14-5 회귀 1건 추가, 좋아하는 설치물 묶음 클래스 검사 1건 갱신), <code>npm run test:design:browser</code> 통과, Vercel 성공.</p>
@@ -594,7 +675,7 @@
 <li>캡처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-390-zones-all.jpg">390 전체</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-390-zones-tiles.jpg">미발견 칸</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-320-zones-all.jpg">320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-en-390-zones-all.jpg">영어 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-1280-zones-all.jpg">PC 1280</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/after-faa6c90-ko-390-shelterStart-all.jpg">튜토리얼 저장</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-4/collection-check.mjs">검사 스크립트</a></li>
 <li>확인하지 못한 것: iOS·Android 실기기.</li>
 </ul>
-<p>진행 순서: 14-0 → 14-1 → 14-3 → 14-4 → 14-2 → 14-5 → 14-6. 2026-12-22 기준 14-0~14-5 테스트판 적용, 14-6 통합 검증과 공개 승인만 남았다.</p>
+<p>진행 순서: 14-0 → 14-1 → 14-3 → 14-4 → 14-2 → 14-5 → 14-6. 2026-12-22 14-6 통합 검증 완료. 남은 일은 프로젝트 담당자의 공개 승인이다.</p>
 <p><a id="operating-rules"></a></p>
 <h2 id="운영-원칙">운영 원칙</h2>
 <h3 id="갱신-방법">갱신 방법</h3>
