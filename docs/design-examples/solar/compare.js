@@ -7,6 +7,12 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       model,'happy',make,{},deform,null,smooth,true,false,'expression-'));
     return;
   }
+  if(host.localName==='star-nebula'){
+    const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
+    window.mountNebula(root,models,reduced,smooth,(prefix,model)=>window.makeShapeActor(
+      model,'happy',make,{},deform,null,smooth,true,false,prefix,starLightProfiles[model.id].eye));
+    return;
+  }
   if(host.localName==='star-materials'){
     const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
     window.mountSolarDepth(root,reduced,smooth,(prefix,model)=>window.makeShapeActor(

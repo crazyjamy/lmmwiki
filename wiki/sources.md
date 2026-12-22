@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="star-nebula-source"></a>
+
+## 2026-12-22 · 성운 속 두 별 3-13단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/nebula-request.md) · [위키 시안](design/motion.md#star-nebula) · [성운 반응](../docs/design-examples/solar/nebula.js) · [고유 재질](../docs/design-examples/solar/materials.js) · [호흡 주기](../docs/design-examples/solar/idle.js)
+
+고양이 개발자 제니가 기존 여섯 별의 원화와 호흡, 재질을 연결했다. 성운별 선호와 강도, 거리, 반응 시점은 시안용 제안이다. Chrome 320px 터치 에뮬레이션과 1280px에서 좌우 배치 30가지 × 성운 6종 × 양 끝 광원 2방향을 비교했다. 가장 가까운 거리의 대표 순간에서 몸의 경계 상자와 눈·입 경로를 표본 검사했다. 실기기 성능과 실제 게임의 이동 충돌은 검사 범위에 포함되지 않는다.
+
 <a id="star-profiles-source"></a>
 
 ## 2026-12-22 · 별 50종의 색과 표정 3-12단계
