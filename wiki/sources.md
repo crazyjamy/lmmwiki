@@ -52,6 +52,15 @@
 - **최고 레벨 이후 잔액** · `followup-1510`에서 매일 별 20마리 이상을 옮겨 부탁 보상을 받는 조건으로 계산하면 180일간 반짝이가 약 2.1만~2.6만 개 더 쌓인다. 실제 이용자 평균으로 해석할 수 없는 모의 계산이다.
 - **반복 탐험** · 선물 화면에서는 감람석을 안내하지만 랜덤·먼 하늘 출발 화면에는 재료 안내가 없었다. `followup-1545`와 `followup-1720`은 공개 64와 테스트판 `f64914f`에서 서울·먼 하늘 원정을 각각 320·390px 한영으로 대조했다. 두 판 모두 선택된 별로 바로 출발하고 서울 원정에는 소요 시간이 표시되지 않았다. 각 판 8회에서 동작 차이는 없었다.
 
+<a id="sky-studio-source"></a>
+
+## 2026-12-22 · 우주 배경 5단계
+
+[요청](../raw/2026-12-22-horizon/studio.md) · [설계](design/color.md#sky-studio) · [공개 69 공방 목록과 장식](https://github.com/crazyjamy/dustgame/blob/1f6dc73/web/galaxy-looks.mjs) · [공방 스타일](https://github.com/crazyjamy/dustgame/blob/1f6dc73/web/galaxy-looks.css) · [조합 코드](../docs/design-examples/solar/sky-studio.js) · [검사 코드](../scripts/verify-sky-studio.mjs) · [결과](../raw/2026-12-22-horizon/studio-checks.txt)
+
+- 공개 69에서 공방의 상품 목록과 정지 장식, 별빛 SVG를 가져왔다. 테스트판 b10d012와 대조한 공방 장식 함수와 정지 스타일은 일치한다. [공개 68의 정지 장면](#sky-room-source)과 [4단계 레벨별 빛](#sky-tiers-source)을 사용했다.
+- Chrome 320·390·768·1200px에서 각 36조합의 배경 선택과 레벨 빛 연결을 검사했다. 레벨 빛 3단계, 기본 배경, 추가 장식 7종, 마릿수와 화면 구성, 초기화는 별도로 확인했다. 공통 코드를 나눈 뒤 4단계도 네 폭에서 재검사했다. 구매·저장·동작 중 가림과 게임 배포는 검사 범위에 포함하지 않았다.
+
 <a id="sky-tiers-source"></a>
 
 ## 2026-12-22 · 우주 배경 4단계

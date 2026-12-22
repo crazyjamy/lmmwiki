@@ -1,0 +1,20 @@
+/* 공개 69 galaxy-looks.css의 정지 장식. 별빛 파일 경로만 조정. */
+.gl-art,.gl-art>span,.gl-sample,.gl-preview{overflow:hidden;isolation:isolate}
+.gl-art,.gl-art>span{position:absolute;inset:0;pointer-events:none}
+.gl-art{z-index:0}
+.gl-haze{opacity:.9;background-size:cover}
+.gl-lilac{background:radial-gradient(ellipse at 15% 68%,#cc84f05e,transparent 48%),radial-gradient(ellipse at 73% 24%,#7e80ff68,transparent 46%),linear-gradient(135deg,transparent 22%,#c18ce329,transparent 70%)}
+.gl-tide{background:radial-gradient(ellipse 85% 40% at 87% 75%,#073343 42%,#52d9c34f 65%,transparent 79%),radial-gradient(ellipse at 10% 24%,#258f995e,transparent 62%),linear-gradient(40deg,#0a405a80,transparent)}
+.gl-eclipse{background:radial-gradient(circle at 74% 38%,#0b1425 0 12%,#e6f9ff 12.4%,#81cff8b5 13%,#497de259 16%,transparent 29%),radial-gradient(ellipse at 74% 38%,#48a0fa52,transparent 67%)}
+.gl-dawn{background:linear-gradient(147deg,transparent 21%,#934e8755 34%,#f5948875 44%,#ffe7a691 47%,#e4c0ff5e 49%,#5e90efa1 53%,#40478066 61%,transparent 82%),radial-gradient(ellipse at 18% 77%,#c3794f55,transparent 52%)}
+.gl-dawn::after,.gl-lilac::after{content:"";position:absolute;inset:0;background:url('./studio-stars.svg') 40% 65%/auto 380px;mask-image:linear-gradient(147deg,transparent 30%,black 48%,transparent 68%)}
+.gl-sparks i{position:absolute;background:var(--light);border-radius:var(--radius-circle);width:var(--size);height:var(--size);box-shadow:0 0 6px var(--light)}
+.gl-sparks i:nth-child(7n+1)::after{content:"";position:absolute;inset:-100% 25%;background:var(--light);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.gl-trails i{position:absolute;top:11%;right:12%;height:1px;width:24%;transform:rotate(-34deg);background:linear-gradient(90deg,#fff,#9bd3ffa1,transparent);box-shadow:0 1px 8px #92b5fc55}
+.gl-trails i:nth-child(2){top:58%;right:44%;width:17%;animation-delay:calc(-1 * var(--motion-dust-float))}
+.gl-trails i:nth-child(3){top:36%;right:23%;width:19%;animation-delay:calc(-.5 * var(--motion-dust-float))}
+.gl-edge i{position:absolute;inset:7% -18% 68%;border:1px solid #e7c28880;border-radius:var(--radius-circle);transform:rotate(-11deg)}
+.gl-edge i+i{inset:70% -20% 5%;transform:rotate(12deg)}
+.gl-edge i::after{content:"✦";position:absolute;top:100%;left:50%;transform:translate(-50%,-50%);color:#ffe5ac;text-shadow:0 0 8px #f6cd80}
+.gl-edge.gl-lace i{border-style:dashed;border-color:#dad8ffc4}
+.gl-edge.gl-lace i::after{content:"☾";color:#dfd6ff;font-size:1.35rem}

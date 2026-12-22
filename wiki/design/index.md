@@ -6,6 +6,10 @@
 
 # 디자인 가이드
 
+## 검토안 · 우주 배경 5단계 (2026-12-22)
+
+[별빛 공방과 레벨의 빛](color.md#sky-studio) · [공방 배경 36조합 비교](../../docs/design-examples/solar/sky-studio.html)
+
 ## 검토안 · 우주 배경 4단계 (2026-12-22)
 
 [레벨에 따라 물드는 하늘](color.md#sky-tiers) · [열 가지 테마 비교](../../docs/design-examples/solar/sky-tiers.html)

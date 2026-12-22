@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>별빛 공방과 레벨의 빛 · 별이 머무는 곳</title>
+<link rel="stylesheet" href="studio-art.css">
+<style>
+*{box-sizing:border-box}body{background:#0c1017;color:#eef4ff;color-scheme:dark;max-width:1190px;margin:auto;padding:22px;font:15px/1.5 system-ui,sans-serif;word-break:keep-all;--radius-circle:50%}
+header,footer,nav{display:flex;gap:6px;align-items:center;justify-content:space-between}a,small{font-size:14px;color:#adceff}h1{font-size:27px;letter-spacing:-.04em;margin:4px 0 12px}p,footer{color:#b5c2d9;font-size:14px;margin:10px 0}
+main{display:grid;grid-template-columns:1fr 1fr 326px;gap:18px}article{min-width:0}h2{font-size:15px;text-align:center;margin:8px 0;font-weight:600}article+article h2{color:#badeff}
+.frame{position:relative;isolation:isolate;overflow:hidden;border-radius:18px;aspect-ratio:390/844;outline:1px solid #303b4d}
+.frame canvas,.frame img{position:absolute;inset:0;width:100%;height:100%}.frame img{z-index:2}
+.frame .gl-art{clip-path:url(#sky-mask)}
+.soft .gl-haze{opacity:var(--haze);mask-image:linear-gradient(transparent,#000 18%,#000 45%,#0009 60%)}
+.soft .gl-eclipse{transform:translate(-7%,-9%);mask-image:radial-gradient(ellipse 52% 28% at 74% 38%,black 45%,transparent)}
+.soft .gl-tide{transform:translateY(-9%);mask-image:linear-gradient(transparent 9%,black 35%,black 62%,transparent 72%)}
+.soft .gl-sparks,.soft .gl-edge{opacity:.54}.soft .gl-trails{opacity:.36}
+button,select{font:inherit;cursor:pointer;border-radius:10px;min-width:0;min-height:44px;background:#161f2c;color:inherit;border:1px solid #384458}
+select{display:block;width:100%;padding:0 6px}button{flex:1;padding:0 4px}button[aria-pressed=true]{background:#badbff;color:#08182a;font-weight:600;border-color:transparent}
+label,legend{font-size:14px;color:#bfd0e7}label select{margin-top:4px;color:#eef4ff}
+fieldset{border:0;padding:0;margin:12px 0}legend{padding:0;margin:0 0 6px}
+#skies,.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#skies button{position:relative;overflow:hidden;background:#090f1d;color:#eef5ff;height:74px;text-align:left;padding:8px}
+#skies button:first-child{grid-column:1/-1;height:44px}
+#skies button[aria-pressed=true]{outline:2px solid #a8d8ff;outline-offset:-2px}
+#skies .gl-art{opacity:.85}#skies strong{position:relative;display:block;font-weight:600;font-size:14px;text-shadow:0 1px 4px #000;background:#080e1abc;padding:3px 6px;width:fit-content;border-radius:6px}
+.pair{margin-top:12px}details{margin-top:12px}summary{cursor:pointer;line-height:44px;color:#badbff}
+#switch,#mobileSky{display:none}#reset{width:100%;margin-top:8px}
+footer{border-top:1px solid #2b3444;padding-top:14px;margin-top:18px;flex-wrap:wrap}
+@media(max-width:970px){main{grid-template-columns:1fr 1fr;gap:10px}aside{grid-row:1;grid-column:1/-1}#skies{grid-template-columns:repeat(5,1fr)}#skies button:first-child{grid-column:auto;height:74px}#skies button{padding:3px}#skies strong{font-size:13px}.pair{margin-top:6px}fieldset{margin:6px 0}body{padding:12px}}
+@media(max-width:720px){body{max-width:435px;font-size:14px;padding:12px 10px}header small,a{font-size:12px}h1{font-size:22px;margin-bottom:8px}
+main{display:flex;flex-direction:column;gap:6px}aside{display:contents}#desktop{display:none}#mobileSky{display:block;order:-6}#level{order:-7}#count{order:-5}#switch{display:flex;order:-3}.pair{order:-4;margin:0}article:not(.show){display:none}h2{margin:2px 0 6px}article{max-width:390px;width:100%;margin:auto}details,p{margin:0}#reset{margin-top:0}}
+</style>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><clipPath id="sky-mask" clipPathUnits="objectBoundingBox"><path d="M0 0 H1 V.6175 A1.28 .59147 0 0 0 0 .6175 Z"/></clipPath></defs></svg>
+<header><small>별이 머무는 곳　 /　우주 배경 05</small><a href="sky-tiers.html">4단계 · 레벨별 하늘</a></header>
+<h1>별빛 공방과 레벨의 빛</h1>
+<main>
+<nav id="switch" aria-label="비교할 화면"><button aria-pressed="false">원래 농도</button><button aria-pressed="true">조정안</button></nav>
+<article><h2>원래 농도로 겹치기</h2><div class="frame"><canvas width="780" height="1688"></canvas><div class="art"></div><img alt=""></div></article>
+<article class="show soft"><h2>공방 배경 우선</h2><div class="frame"><canvas width="780" height="1688"></canvas><div class="art"></div><img alt=""></div></article>
+<aside>
+<select id="level" aria-label="레벨 테마"></select>
+<select id="mobileSky" aria-label="공방 배경"></select>
+<fieldset id="desktop"><legend>공방 배경</legend><nav id="skies"></nav></fieldset>
+<nav id="count" aria-label="별 수"></nav>
+<div class="pair"><label>화면 구성<select id="scene"><option value="home">전체 화면</option><option value="quiet">말풍선·수령 숨김</option><option value="stars">별만 보기</option><option value="none">배경만 보기</option></select></label>
+<label>조정안의 레벨 빛<select id="strength"><option value=".3">은은하게 30%</option><option value="0">끄기</option><option value="1">그대로 100%</option></select></label></div>
+<p id="note" aria-live="polite"></p>
+<details><summary>별빛 · 빛 효과 · 테두리</summary><div class="pair"><label>별빛<select id="light"></select></label><label>빛 효과<select id="motion"></select></label><label>테두리<select id="edge"></select></label></div><p>움직임은 정지한 한 장면으로 표시합니다.</p></details>
+<button id="reset">처음 조합으로</button>
+</aside></main>
+<footer>공방은 Lv.10부터 열려요. 공개 68의 홈 위에 공개 69의 공방 장식을 얹은 시안이며, 구매와 저장은 하지 않습니다.</footer>
+<script src="sky-texture.js"></script><script src="sky-levels.js"></script><script src="studio-art.js"></script><script src="sky-studio.js"></script>
+</html>

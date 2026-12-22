@@ -88,6 +88,8 @@
 
   읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 
+- [우주 배경 5단계 · 별빛 공방과 레벨의 빛](design/color.md#sky-studio) · [공방 배경 36조합 비교](../docs/design-examples/solar/sky-studio.html)
+
 - [우주 배경 4단계 · 레벨에 따라 물드는 하늘](design/color.md#sky-tiers) · [열 가지 테마 비교](../docs/design-examples/solar/sky-tiers.html)
 
 - [우주 배경 3단계 · 우주의 깊이](design/color.md#sky-depth) · [배경 질감 비교](../docs/design-examples/solar/sky-depth.html)
