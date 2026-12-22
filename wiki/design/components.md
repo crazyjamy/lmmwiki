@@ -9,7 +9,7 @@
 버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-21
+- 최종 수정일: 2026-12-22
 - 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
 
 <a id="current-preview"></a>
@@ -98,6 +98,23 @@
 | 합치기·성장 | 합칠 별 선택 → 두 별과 결과 확인 → 성장한 별·새 이야기 표시. 성장 지도에서는 현재 단계와 다음 목표를 함께 표시합니다. [합치기 흐름](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L425-L460) · [성장 지도](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L826-L830) |
 | 보상·퀘스트 | 목표와 진행 → 받을 재화·수량 → 수령. 수령 후에는 토스트 또는 획득 수치로 결과를 알려 줍니다. [보상 칩](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L703-L707) · [별빛 임무](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L926-L980) |
 | 이야기·엽서 | 목록에서 잠김·읽을 수 있음 표시 → 공용 읽기 팝업 → 이전·목차·다음, 또는 엽서 목록으로 복귀. [이야기 뷰](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L302-L319) · [엽서 상세](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.mjs#L918-L924) |
+
+<a id="shop-tab-states"></a>
+
+### 작은 상점의 분류 탭과 이어지는 버튼 · 2026-12-22 테스트판
+
+은하계 꾸미기·조합 재료·탐험 재료 탭에 적용한다. 선택 상태는 밑줄로 표시한다. 배경은 스크롤 위치에 따라 바뀐다.
+
+| 탭 위치 | 기본 설정 | 투명도 줄이기 |
+| --- | --- | --- |
+| 처음 진입하거나 고정이 풀렸을 때 | 별하늘이 보이는 투명 배경 | 투명 배경 |
+| 화면 상단에 고정됐을 때 | `--color-glass-overlay`와 `--glass-backdrop`으로 목록 글자를 가림 | 불투명한 `--color-surface-page` 적용, 흐림 끔 |
+
+- 탭 글자는 14px, 터치 높이는 최소 48px로 둔다. 480px 이하에서는 세 칸을 같은 너비로 나누고 아이콘을 글자 위에 둔다. 첫 콘텐츠까지 16px을 띄운다. 좌우 방향키로 이동하고 Home과 End로 처음과 끝을 선택한다.
+- 미획득 설치물의 본문과 화살표는 획득 퀘스트를 연다. 이야기를 여는 책 버튼은 44×44px로 두고 본문에서 8px 띄운다.
+- 별빛 공방 입구는 현재 공간의 지평선을 보여 준다. 공방 배경을 장착하면 레벨 빛을 30%로 낮춘다. Lv.10 전에는 성장 지도를, 해금 후에는 공방을 연다.
+
+[탭 상태별 화면](screens.md#shop-tabs-clear) · [설치물과 공방 비교](screens.md#shop-horizon) · [통합 점검](../sources.md#shop-guide-check)
 
 <a id="keyboard-controls"></a>
 

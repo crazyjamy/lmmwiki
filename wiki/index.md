@@ -122,6 +122,7 @@
 
   버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름
 
+- [작은 상점 · 탭 배경과 설치물·공방 버튼 기준](design/components.md#shop-tab-states)
 - [작은 상점 · 투명한 분류 탭과 스크롤 고정 상태](design/screens.md#shop-tabs-clear)
 
 - [작은 상점 · 탭과 설치물 버튼, 공방 배너 테스트판](design/screens.md#shop-horizon)

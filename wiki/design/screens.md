@@ -690,6 +690,8 @@
 
 ### 2026-12-22 · 작은 상점의 투명한 분류 탭 (테스트판)
 
+[컴포넌트 가이드에서 상태별 기준 보기](components.md#shop-tab-states)
+
 [첫 화면](../../raw/2026-12-22-shop-horizon/tabs.png)에서는 별하늘이 탭 뒤로 이어진다. [화면 상단에 고정될 때](../../raw/2026-12-22-shop-horizon/tabs-pinned.png)만 공통 반투명 배경과 흐림을 켜서 설치물 이름이 탭과 겹쳐 읽히지 않게 한다. 투명도 줄이기 설정에서는 고정 상태에 불투명 배경을 쓴다. 선택 밑줄과 터치 영역은 유지한다. [검증](../sources.md#shop-tabs-clear-source)
 
 <a id="shop-horizon"></a>
