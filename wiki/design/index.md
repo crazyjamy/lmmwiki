@@ -6,6 +6,10 @@
 
 # 디자인 가이드
 
+## 테스트판 · 우주 배경 6단계 (2026-12-22)
+
+[홈과 공방 적용 화면](color.md#sky-live) · [플레이 검증](../sources.md#sky-live-source)
+
 ## 검토안 · 우주 배경 5단계 (2026-12-22)
 
 [별빛 공방과 레벨의 빛](color.md#sky-studio) · [공방 배경 36조합 비교](../../docs/design-examples/solar/sky-studio.html)

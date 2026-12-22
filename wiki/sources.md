@@ -52,6 +52,16 @@
 - **최고 레벨 이후 잔액** · `followup-1510`에서 매일 별 20마리 이상을 옮겨 부탁 보상을 받는 조건으로 계산하면 180일간 반짝이가 약 2.1만~2.6만 개 더 쌓인다. 실제 이용자 평균으로 해석할 수 없는 모의 계산이다.
 - **반복 탐험** · 선물 화면에서는 감람석을 안내하지만 랜덤·먼 하늘 출발 화면에는 재료 안내가 없었다. `followup-1545`와 `followup-1720`은 공개 64와 테스트판 `f64914f`에서 서울·먼 하늘 원정을 각각 320·390px 한영으로 대조했다. 두 판 모두 선택된 별로 바로 출발하고 서울 원정에는 소요 시간이 표시되지 않았다. 각 판 8회에서 동작 차이는 없었다.
 
+<a id="sky-live-source"></a>
+
+## 2026-12-22 · 우주 배경 6단계
+
+[요청](../raw/2026-12-22-horizon/preview.md) · [적용 화면과 플레이 경로](design/color.md#sky-live) · [검사 결과](../raw/2026-12-22-horizon/preview-checks.txt) · [회귀 검사](https://github.com/crazyjamy/dustgame/blob/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a/tests/level-horizon.test.mjs)
+
+- codex/vercel-preview의 9082f1c 위에 9ed0a601972ecdf88a4ecb7b77b2b2799c61868a를 반영했다. GitHub Vercel success와 일반 테스트 주소를 대조했다. npm run build:web의 game-79cb6ee01dccb3be.mjs와 galaxy-looks.css가 배포 파일과 바이트 단위로 일치했다.
+- npm test 초기 실행에서 모듈 URL 버전과 CSS 캐시 키 위치 검사 2건, 다음 실행에서 CSS 캐시 키 접미사 검사 1건이 실패했다. 기존 버전 형식을 복원한 뒤 최종 1,137건 통과, 실패 0건, 건너뜀 0건. npm run test:design:browser는 320·375·390·430·1280px 한영 10개 환경에서 통과했다.
+- 로컬 동시 접속에서 정적 파일 로딩 지연이 있었고 움직이는 별과 DEV 장면 선택 조작에 자동 검사 시간 초과가 있었다. 로컬 빌드 파일을 직접 제공하고 별의 현재 좌표를 눌러 확인했다. 배포판은 일반 테스트 주소에서 실제 진입 버튼부터 별 선택·탭 이동·새로고침, DEV 공방과 공간 전환, 50마리와 레벨 구간, 일반 기록 복귀를 별도로 확인했다. 테스트용 브라우저 프로필만 사용했다.
+
 <a id="sky-studio-source"></a>
 
 ## 2026-12-22 · 우주 배경 5단계

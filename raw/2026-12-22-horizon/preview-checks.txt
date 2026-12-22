@@ -1,0 +1,34 @@
+9ed0a601972ecdf88a4ecb7b77b2b2799c61868a · Vercel success · game-79cb6ee01dccb3be.mjs / galaxy-looks.css 배포 파일과 로컬 cmp 일치
+ℹ tests 1137
+ℹ suites 0
+ℹ pass 1137
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2607.467208
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+390 ko 은하계로 가기 game-79cb6ee01dccb3be.mjs
+320 en Enter the galaxy game-79cb6ee01dccb3be.mjs
+1280 ko 은하계로 가기 game-79cb6ee01dccb3be.mjs
+1280 en Enter the galaxy game-79cb6ee01dccb3be.mjs
+320 en PASS
+1280 ko PASS
+1280 en PASS
+zone 1 → 2 → 1 PASS
+DEV exit normal Lv.1, 1 star, 60 gold PASS
+DEV studio 4, equip, reload, dense 50, tiers 10 PASS
+390 ko PASS

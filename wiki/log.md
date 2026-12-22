@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-22 · 우주 배경 6단계 테스트판 적용
+
+[홈과 공방](design/color.md#sky-live)에 57% 지평선과 레벨별 빛, 공방 배경 선택 시 30% 레벨 빛을 적용했다. [테스트판 9ed0a60](https://github.com/crazyjamy/dustgame/commit/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a) · Vercel 성공 · 전체 1,137건 통과. [한영 플레이와 DEV 검사](sources.md#sky-live-source) · 공개판 미반영.
+
 ## 2026-12-22 · 우주 배경 5단계
 
 [공방 배경과 레벨 빛](design/color.md#sky-studio)을 36가지 조합으로 비교한다. 공방 배경에서는 레벨 빛을 30%로 낮추는 안을 추가했다. [자료와 검사](sources.md#sky-studio-source) · 위키 시안에만 적용했다.
