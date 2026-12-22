@@ -1,6 +1,4 @@
-// 3-18 · 시안 좌표만 바꾼다. 표정의 시계와 패널의 진행률은 독립적이다.
-window.mountStarLift=(root,scenes,reduced,create,smooth)=>{
-  const tempo=root.host.localName==='star-tempo';
+window.starLiftMotion=(()=>{
   // 열기·닫기 시간(ms)과 진행률별 가로 이동, 세로 이동, 기울기, 세로 비율 변화.
   const profiles={
     crumb:[440,360,'가볍게 몸을 누른 뒤 위로 튀어 올라요.',(u,w)=>[0,4*w*(1-3*u),-5*w,-.1*w*Math.cos(2*Math.PI*u)]],
@@ -10,9 +8,29 @@ window.mountStarLift=(root,scenes,reduced,create,smooth)=>{
     night:[800,580,'물결을 따라 좌우로 천천히 기울어요.',(u,w)=>[-5*w*Math.sin(2*Math.PI*u),0,9*Math.sin(2*Math.PI*u),0]],
     dew:[560,440,'물방울처럼 길어졌다가 한 번 더 튕겨요.',(u,w)=>[0,6*w*Math.sin(4*Math.PI*u),-4*w,.11*w*Math.sin(3*Math.PI*u)]]
   };
+  const positions={9:[193.43,617.64,65.52],24:[13.81,570.61,42.58],50:[20.81,577.09,28.56]};
+  function path(n,u,id,individual){
+    // 9마리는 머리 위 골드를 돌아서 올라가고 24마리는 패널 끝에서만 살짝 띄운다.
+    const dx=n===9?-41*(1-(1-u)**4.5):0;
+    const dy=n===9?-96*u:n===24?-16*u:0;
+    const scale=n===9?1-.09*u-.18*Math.sin(Math.PI*u):1;
+    let transform=`translate(${dx}px,${dy}px) scale(${scale})`;
+    if(individual&&n!==50&&u>0&&u<1){
+      const profile=profiles[id];
+      const [x,y,angle,stretch]=profile[3](u,Math.sin(Math.PI*u));
+      const gain=n===9?1:.32;
+      transform+=` translate(${gain*x}px,${gain*y}px) rotate(${gain*angle}deg) scale(${1-gain*stretch*.55},${1+gain*stretch})`;
+    }
+    return transform;
+  }
+  return {profiles,positions,path};
+})();
+// 3-18 · 시안 좌표만 바꾼다. 표정의 시계와 패널의 진행률은 독립적이다.
+window.mountStarLift=(root,scenes,reduced,create,smooth)=>{
+  const tempo=root.host.localName==='star-tempo';
+  const {profiles,positions,path}=window.starLiftMotion;
   const base=new URL('.',Array.from(document.scripts).find(s=>s.src.endsWith('/lift.js')).src);
   const models=[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes];
-  const positions={9:[193.43,617.64,65.52],24:[13.81,570.61,42.58],50:[20.81,577.09,28.56]};
   const q=s=>root.querySelector(s),all=s=>Array.from(root.querySelectorAll(s));
   root.innerHTML=`<style>
   :host{display:block;container-type:inline-size;color:#ecf3ff;font:14px/1.55 system-ui,sans-serif}
@@ -60,17 +78,7 @@ window.mountStarLift=(root,scenes,reduced,create,smooth)=>{
   function pose(t){
     progress=t;
     const u=lift?t:0;
-    // 9마리는 머리 위 골드를 돌아서 올라가고 24마리는 패널 끝에서만 살짝 띄운다.
-    const dx=n===9?-41*(1-(1-u)**4.5):0;
-    const dy=n===9?-96*u:n===24?-16*u:0;
-    const scale=n===9?1-.09*u-.18*Math.sin(Math.PI*u):1;
-    let transform=`translate(${dx}px,${dy}px) scale(${scale})`;
-    if(individual&&n!==50&&u>0&&u<1){
-      const profile=profiles[models[q('select').selectedIndex].id];
-      const [x,y,angle,stretch]=profile[3](u,Math.sin(Math.PI*u));
-      const gain=n===9?1:.32;
-      transform+=` translate(${gain*x}px,${gain*y}px) rotate(${gain*angle}deg) scale(${1-gain*stretch*.55},${1+gain*stretch})`;
-    }
+    const transform=path(n,u,models[q('select').selectedIndex].id,individual);
     actors[0].svg.style.transform=transform;
     const a=smooth((t-.66)/.34);
     panel.style.opacity=a;

@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-focus-source"></a>
+
+## 2026-12-22 · 한 별에 집중하기 3-20단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/focus-request.md) · [위키 시안](design/motion.md#star-focus) · [교감 화면](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-focus.mjs) · [검사 원문](../raw/2026-12-22-star-glow/focus-checks.txt)
+
+- [공개 67 배경](#star-lift-source)과 [성격별 이동](#star-tempo-source)을 재사용했다. 선택한 별과 패널의 이름을 바꿔 비교한다. 나머지 패널 정보와 주변 게임 화면은 솔라를 선택한 정지 화면 기준이다. 초상과 배경 흐림은 독립적으로 비교할 수 있다. 흐림 강도와 크기 조정은 검토용 수치다.
+- 로컬 Chrome에서 <code>node scripts/verify-star-focus.mjs</code>를 실행했다. 두 화면 폭(320·860px) × 3장면 × 6종 × 초상 2상태 × 121시점(0~6초, 50ms 간격)으로 총 8,712개 표본을 확인했다. 패널과 몸, 9마리 장면의 머리 위 골드와 얼굴 경계 상자가 겹친 표본은 없었다.
+- 초상 수, 기본 위치와 복귀 시의 패널·배경 상태, 단계 선택, 흐림 전환 중 시간 유지, 재생·정지와 동작 줄이기도 확인했다. 모바일 실기기 성능이나 플레이어 인지율을 측정한 결과는 아니다.
+
 <a id="star-tempo-source"></a>
 
 ## 2026-12-22 · 여섯 별의 떠오르기 3-19단계
