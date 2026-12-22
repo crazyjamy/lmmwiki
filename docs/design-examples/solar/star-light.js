@@ -1,6 +1,4 @@
-// 각 별의 원화 마스크와 3-3의 호흡, 시선, 눈꺼풀을 그대로 사용한다.
-window.mountStarLight=(root,actors,redraw)=>{
-  const profiles={
+const starLightProfiles={
     crumb:{label:'햇살 · 확산',base:'#ffba94',edge:'#ffe895',glow:'#fffdd7',spot:[50,51,35,34],ink:'#392b45',eye:[9.6,47.7,2.72,3.16,0]},
     soot:{label:'보라 · 윤곽',base:'#241947',edge:'#bd95ff',glow:'#7360b3',spot:[47,72,43,22],ink:'#fff6df',eye:[8.8,48.5,2.6,4.55,-6]},
     pink:{label:'장미 · 양 볼',base:'#ffcce1',edge:'#ff94bf',glow:'#ff88a1',spot:[30,57,16,14],ink:'#642749',eye:[9,48.8,2.4,3.25,20]},
@@ -8,6 +6,8 @@ window.mountStarLight=(root,actors,redraw)=>{
     night:{label:'남빛 · 물결',base:'#142660',edge:'#686bdf',glow:'#365fce',spot:[44,68,45,20],ink:'#e4faff',eye:[8.5,48,2.55,3.4,0]},
     dew:{label:'오팔 · 끝빛',base:'#8ecdfb',edge:'#c1a5ff',glow:'#edffff',spot:[50,23,20,28],ink:'#273669',eye:[10,49,3.45,3.65,0]}
   };
+// 각 별의 원화 마스크와 3-3의 호흡, 시선, 눈꺼풀을 그대로 사용한다.
+window.mountStarLight=(root,actors,redraw)=>{
   const q=s=>root.querySelector(s);
   const controls=document.createElement('div');
   controls.innerHTML=`<style>
@@ -38,7 +38,28 @@ window.mountStarLight=(root,actors,redraw)=>{
   const notes=['원화 색과 기존 고유 얼굴을 기준으로 봅니다.','같은 얼굴에 별마다 다른 색과 빛의 움직임을 더했어요.','고유 발광 위에서 눈의 크기와 기울기, 윙크를 비교해 보세요.','솔라·로제타·셀레네는 입을 줄이고, 나머지 세 별은 눈만 남겼어요.'];
   let mode=2;
   for(const {id,actor} of actors){
-    const p=profiles[id],{svg,drawIdle}=actor,uid='aura-'+id;
+    const paint=window.makeStarLight(id,actor,'aura-'+id);
+    actor.drawIdle=state=>paint(state,mode,mode?power.value/100:0);
+  }
+  function update(){
+    q('.note').textContent=notes[mode];
+    power.disabled=mode===0;q('.tools output').textContent=(mode?power.value:0)+'%';
+    root.querySelectorAll('.variants button').forEach((el,i)=>el.setAttribute('aria-pressed',String(mode===i)));
+    root.querySelectorAll('.stars small').forEach((el,i)=>el.textContent=mode?starLightProfiles[actors[i].id].label:'원화');
+    redraw();
+  }
+  root.querySelectorAll('.variants button').forEach((btn,i)=>btn.onclick=()=>{mode=i;update()});
+  q('select').onchange=e=>{
+    const view=e.target.value;
+    stars.className='stars '+view;
+    for(const {actor,id} of actors)actor.svg.setAttribute('viewBox',view==='zoom'?(id==='night'?'21 42 40 40':'26 30 48 48'):view==='small'?'0 0 100 100':'-8 -8 116 114');
+  };
+  power.oninput=update;
+  update();
+};
+
+window.makeStarLight=(id,actor,uid)=>{
+    const p=starLightProfiles[id],{svg,drawIdle}=actor;
     const find=s=>svg.querySelector(s),surface=find('.tint'),path=surface.getAttribute('d');
     const clip=find('clipPath').id;
     const [cx,cy,rx,ry]=p.spot;
@@ -60,10 +81,10 @@ window.mountStarLight=(root,actors,redraw)=>{
     const shifts={mint:b=>`translate(0 ${11-21*b}) rotate(-32 50 50)`,
       night:b=>`translate(${10*b-5} ${-9*b}) rotate(${16*b-8} 45 66)`,
       dew:(b,tip)=>`translate(${tip} ${5-7*b})`};
-    actor.drawIdle=state=>{
+    return (state,mode,level)=>{
       drawIdle(state);
       const {breath:b,lids,look}=state;
-      const level=mode?power.value/100:0;
+
       const ink=dark&&level>.57?p.ink:dark?'#292040':mode>=2?p.ink:'#352743';
       color.setAttribute('opacity',level);
       haze.setAttribute('opacity',level*(.24+.15*b));
@@ -102,20 +123,4 @@ window.mountStarLight=(root,actors,redraw)=>{
       if(mode===3)mouth.setAttribute('transform','translate(50 56) scale(.62) translate(-50 -58)');
       else mouth.removeAttribute('transform');
     };
-  }
-  function update(){
-    q('.note').textContent=notes[mode];
-    power.disabled=mode===0;q('.tools output').textContent=(mode?power.value:0)+'%';
-    root.querySelectorAll('.variants button').forEach((el,i)=>el.setAttribute('aria-pressed',String(mode===i)));
-    root.querySelectorAll('.stars small').forEach((el,i)=>el.textContent=mode?profiles[actors[i].id].label:'원화');
-    redraw();
-  }
-  root.querySelectorAll('.variants button').forEach((btn,i)=>btn.onclick=()=>{mode=i;update()});
-  q('select').onchange=e=>{
-    const view=e.target.value;
-    stars.className='stars '+view;
-    for(const {actor,id} of actors)actor.svg.setAttribute('viewBox',view==='zoom'?(id==='night'?'21 42 40 40':'26 30 48 48'):view==='small'?'0 0 100 100':'-8 -8 116 114');
   };
-  power.oninput=update;
-  update();
-};

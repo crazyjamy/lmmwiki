@@ -41,7 +41,7 @@
 <tr>
 <td><a href="#motion-bond">별 교감과 감정 모션</a></td>
 <td><a href="#bond-public38">2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)</a></td>
-<td><a href="#star-light">여섯 별의 빛과 표정</a> · <a href="#solar-glow">솔라 발광</a> · <a href="#star-idle">대기 모션</a> · <a href="#star-shapes">고유 얼굴과 모션 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
+<td><a href="#solar-depth">솔라 원근감</a> · <a href="#star-light">여섯 별의 빛과 표정</a> · <a href="#solar-glow">솔라 발광</a> · <a href="#star-idle">대기 모션</a> · <a href="#star-shapes">고유 얼굴과 모션 비교</a> · <a href="#solar-sizes">표시 크기</a> · <a href="#solar-growth">성장 단계 비교</a> · <a href="#solar-five">5종 비교</a> · <a href="#solar-demo">솔라 32종 재생</a> · <a href="#star-timing-21">표정과 몸짓의 시차</a></td>
 </tr>
 <tr>
 <td><a href="#motion-press">누름과 카드 상태</a></td>
@@ -530,6 +530,45 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="solar-depth"></a></p>
+<h3 id="솔라의-입체감과-그림자--3-7-3단계">솔라의 입체감과 그림자 · 3-7-3단계</h3>
+<p><strong>좌우 각도를 바꿔 이마와 오른쪽 아래의 별 무늬를 비교해 보세요.</strong> 정면을 향하는 무늬는 진하고 또렷해지며, 옆으로 돌아가는 무늬는 폭이 좁아지고 옅어집니다. ‘자동 회전’을 켜면 솔라가 떠올랐다 내려올 때 D의 바닥 그림자도 변합니다.</p>
+<p><a href="../../design-examples/solar/depth.html">비교 화면만 열기</a> · <a href="#star-light">기준이 된 솔라</a> · <a href="../sources.html#solar-depth-source">성능 측정 범위</a></p>
+<solar-depth></solar-depth>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>시안</th>
+<th>추가한 표현</th>
+<th>비교 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · 기존 솔라</td>
+<td>3-7-2의 고유 발광과 새 눈</td>
+<td>무늬의 농도와 모양은 몸에 고정된다.</td>
+</tr>
+<tr>
+<td>B · 곡면 무늬</td>
+<td>무늬 꼭짓점을 구면 위에서 회전</td>
+<td>외곽으로 갈수록 무늬가 압축되고 흐려진다.</td>
+</tr>
+<tr>
+<td>C · 음영과 반사광</td>
+<td>아래쪽 음영과 위쪽 반사광</td>
+<td>고개가 기울 때 반사광이 움직여 몸의 부피가 느껴지는지 본다.</td>
+</tr>
+<tr>
+<td>D · 얼굴과 그림자</td>
+<td>눈 사이 간격, 먼 쪽 눈의 크기, 입의 위치와 기울기, 그림자 변화</td>
+<td>떠오르면 그림자가 작고 연해지며 착지 때 잠시 넓어진다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>네 칸은 같은 시선 방향과 호흡, 부유 동작을 공유한다. ‘정면’은 처음 자세로 돌아가며 무늬 농도와 바닥 그림자 강도는 유지한다. 표시 크기 메뉴는 <a href="#solar-sizes">390×844 기준 실측값</a>을 사용한다. 동작 줄이기에서는 자동 회전과 마우스 따라가기를 끄고 각도를 직접 선택한다.</p>
+<p>2026-12-22 위키 검토안 · Lv.5 솔라의 SVG 원화를 유지한다. 무늬의 정면 여부는 곡면이 보는 쪽을 향한 정도로 계산한다. 게임에서는 <a href="#bond-public37">기존 밀집 제한</a>을 유지하고 선택한 별 중심으로 적용하는 방안을 우선 검토한다.</p>
 <p><a id="star-light"></a></p>
 <h3 id="여섯-별의-빛과-표정--고유-발광-비교-3-7-2단계">여섯 별의 빛과 표정 · 고유 발광 비교 3-7-2단계</h3>
 <p><strong>해왕성을 눌러 한쪽 눈을 뜬 순간에 멈춘 뒤 C와 D를 번갈아 보세요.</strong> 입을 가려도 눈과 기울기만으로 장난스러운 표정이 읽히는지 비교할 수 있습니다. 재생하면 여섯 별이 <a href="#star-idle">3-3의 30초 대기 동작</a>에 맞춰 서로 다른 방식으로 빛납니다.</p>
@@ -958,7 +997,7 @@
 <p><strong>솔라에게 마우스를 올려 보세요.</strong> 눈과 입이 바뀌고 몸짓이 이어집니다. 마우스를 떼면 기본 얼굴로 돌아옵니다. 터치 화면에서는 한 번 더 누르고, 키보드에서는 Tab으로 이동하세요. ‘모든 표정 보기’를 누르면 같은 크기로 비교할 수 있습니다.</p>
 <p><a href="../../design-examples/solar/index.html">예시만 크게 열기</a> · <a href="art-icons.html#face-variants-21">표정 6쌍 비교 기준</a> · <a href="#star-timing-21">반응 시간표</a></p>
 <p><strong>시선과 별빛 비교</strong> · 호기심에서는 눈을 따라 얼굴이 돌아가고, 화남에서는 눈썹이 움직인 뒤에 별빛이 붉어진다. ‘모든 표정 보기’를 누르고 ‘감정색 표시’를 껐다 켜면 자세를 유지한 채 <a href="art-icons.html#solar-light">솔라의 원래 색과 감정색</a>을 비교할 수 있다.</p>
-<solar-sheet></solar-sheet><script src="../../design-examples/solar/data.js"></script><script src="../../design-examples/solar/young.js"></script><script src="../../design-examples/solar/growth.js"></script><script src="../../design-examples/solar/sizes.js"></script><script src="../../design-examples/solar/size-preview.js"></script><script src="../../design-examples/solar/shapes.js"></script><script src="../../design-examples/solar/shape-motion.js"></script><script src="../../design-examples/solar/idle.js"></script><script src="../../design-examples/solar/glow.js"></script><script src="../../design-examples/solar/star-light.js"></script><script src="../../design-examples/solar/compare.js"></script><script src="../../design-examples/solar/sheet.js"></script>
+<solar-sheet></solar-sheet><script src="../../design-examples/solar/data.js"></script><script src="../../design-examples/solar/young.js"></script><script src="../../design-examples/solar/growth.js"></script><script src="../../design-examples/solar/sizes.js"></script><script src="../../design-examples/solar/size-preview.js"></script><script src="../../design-examples/solar/shapes.js"></script><script src="../../design-examples/solar/shape-motion.js"></script><script src="../../design-examples/solar/idle.js"></script><script src="../../design-examples/solar/glow.js"></script><script src="../../design-examples/solar/star-light.js"></script><script src="../../design-examples/solar/depth.js"></script><script src="../../design-examples/solar/compare.js"></script><script src="../../design-examples/solar/sheet.js"></script>
 
 <h4 id="2026-12-21--시선과-빛의-순서-위키-예시">2026-12-21 · 시선과 빛의 순서 (위키 예시)</h4>
 <p>점눈이 먼저 움직이고 얼굴 전체가 뒤따른다. 고개가 돌아가는 쪽의 눈은 폭을 조금 줄인다. 눈과 입, 별빛이 한꺼번에 바뀌지 않도록 감정별로 순서를 다르게 잡았다.</p>
