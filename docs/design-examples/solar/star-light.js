@@ -82,14 +82,14 @@ window.makeStarLight=(id,actor,uid)=>{
       night:b=>`translate(${10*b-5} ${-9*b}) rotate(${16*b-8} 45 66)`,
       dew:(b,tip)=>`translate(${tip} ${5-7*b})`};
     return (state,mode,level)=>{
-      drawIdle(state);
-      const {breath:b,lids,look}=state;
+      if(!state.reaction)drawIdle(state);
+      const {breath:b,lids=[0,0],look=[0,0]}=state;
 
       const ink=dark&&level>.57?p.ink:dark?'#292040':mode>=2?p.ink:'#352743';
       color.setAttribute('opacity',level);
       haze.setAttribute('opacity',level*(.24+.15*b));
-      rim.setAttribute('opacity',id==='soot'?.65+.35*b:.68);
-      if(id==='dew'){
+      rim.setAttribute('opacity',id==='soot'?.65+.35*b:id==='dew'?.18:.68);
+      if(id==='dew'||state.reaction){
         rim.setAttribute('d',surface.getAttribute('d'));
         haze.setAttribute('d',surface.getAttribute('d'));
       }
@@ -99,7 +99,7 @@ window.makeStarLight=(id,actor,uid)=>{
       eyes.forEach((eye,i)=>{
         const sign=i?1:-1;
         const x=50+gap*sign+look[0],v=y+look[1],close=lids[i];
-        if(mode>=2){
+        if(mode>=2&&!state.reaction){
           const h=wy*(1-close),w=wx+close*(3.5-wx);
           const bend=id==='mint'&&i===1?-2.4:id==='night'?1.55:1.05;
           const k=bend*close;

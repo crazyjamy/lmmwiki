@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="star-reactions-source"></a>
+
+## 2026-12-22 · 셀레네 윤곽과 감정별 발광 통합 3-8단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/reactions-request.md) · [위키 시안](design/motion.md#star-reactions) · [감정별 발광](../docs/design-examples/solar/reactions.js) · [재질 표현](../docs/design-examples/solar/materials.js)
+
+[고유 동작](#star-rhythm-source)의 별별 시각과 박동을 [고유 재질](#star-material-source)과 [눈 표정](#star-eyes-source)에 연결했다. 여섯 별과 다섯 감정의 조합에서 50ms 간격으로 눈·입·눈썹·볼의 위치를 확인했다.
+
+로컬 Chrome 390×844, 기기 배율 2에서 독립 시안의 감정 5종을 각각 3초씩 한 번 재생했다. 화면 갱신 콜백 간격의 95백분위는 모두 약 17ms였으며 기쁨에서만 25ms 초과가 한 번 있었다. [같은 측정 방식](#solar-depth-source)으로 본 메인 스레드 작업 시간 비율은 14~21%였다. 실제 기기와 장시간 재생, 50마리 동시 적용은 미확인이다.
+
 <a id="star-eyes-source"></a>
 
 ## 2026-12-22 · 눈 표정 12종 비교 3-7-5단계

@@ -1,19 +1,4 @@
-// 3-7-5 · 같은 표정을 여섯 별에 적용한다. 몸과 재질은 고정하고 눈만 다시 그린다.
-window.mountStarEyes=(root,models,reduced,smooth,create)=>{
-  const expressions=[
-    ['기본','루나의 윙크와 해왕성의 감은 눈이 기본 자세예요.'],
-    ['호기심','작아진 눈이 한쪽으로 살짝 움직여요.'],
-    ['행복','눈꼬리가 둥글게 올라가며 편안하게 웃어요.'],
-    ['환희','양쪽 눈을 안으로 힘껏 접어요.'],
-    ['애정','두 눈이 하트로 바뀌고 한 번 두근거려요.'],
-    ['감탄','반짝이는 네 갈래 별이 양쪽 눈에 떠올라요.'],
-    ['장난','한쪽 눈만 찡긋하고 반대쪽 눈썹을 들어요.'],
-    ['의심','양쪽 눈썹의 높이와 기울기가 달라져요.'],
-    ['불만','눈꺼풀을 낮추고 눈썹 안쪽을 좁혀요.'],
-    ['피곤','힘이 빠진 눈꺼풀이 천천히 내려와요.'],
-    ['어지러움','작은 소용돌이가 한 번 돌다 멈춰요.'],
-    ['당황','눈이 잠깐 커졌다가 두 개의 엑스자로 접혀요.']
-  ];
+window.starEyeDrawing=(()=>{
   const line=(d,w=2.4)=>`<path d="${d}" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
   function glyph(n,right,w=2.6,h=3.4){
     const dot=(x,y)=>`<ellipse rx="${x}" ry="${y}" fill="currentColor"/>`;
@@ -32,6 +17,25 @@ window.mountStarEyes=(root,models,reduced,smooth,create)=>{
       case 11:return line('M-2.8-2.8L2.8 2.8M2.8-2.8L-2.8 2.8',2.8);
     }
   }
+  return {glyph,line};
+})();
+// 3-7-5 · 같은 표정을 여섯 별에 적용한다. 몸과 재질은 고정하고 눈만 다시 그린다.
+window.mountStarEyes=(root,models,reduced,smooth,create)=>{
+  const expressions=[
+    ['기본','루나의 윙크와 해왕성의 감은 눈이 기본 자세예요.'],
+    ['호기심','작아진 눈이 한쪽으로 살짝 움직여요.'],
+    ['행복','눈꼬리가 둥글게 올라가며 편안하게 웃어요.'],
+    ['환희','양쪽 눈을 안으로 힘껏 접어요.'],
+    ['애정','두 눈이 하트로 바뀌고 한 번 두근거려요.'],
+    ['감탄','반짝이는 네 갈래 별이 양쪽 눈에 떠올라요.'],
+    ['장난','한쪽 눈만 찡긋하고 반대쪽 눈썹을 들어요.'],
+    ['의심','양쪽 눈썹의 높이와 기울기가 달라져요.'],
+    ['불만','눈꺼풀을 낮추고 눈썹 안쪽을 좁혀요.'],
+    ['피곤','힘이 빠진 눈꺼풀이 천천히 내려와요.'],
+    ['어지러움','작은 소용돌이가 한 번 돌다 멈춰요.'],
+    ['당황','눈이 잠깐 커졌다가 두 개의 엑스자로 접혀요.']
+  ];
+  const {glyph,line}=window.starEyeDrawing;
   root.innerHTML=`<style>
     :host{display:block;color:#edf2ff;container-type:inline-size;font-size:14px;line-height:1.5}
     *{box-sizing:border-box}button,input,select{font:inherit;cursor:pointer;accent-color:#c5b6ff;touch-action:manipulation}

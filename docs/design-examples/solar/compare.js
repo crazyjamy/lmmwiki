@@ -24,7 +24,8 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     }));
     return;
   }
-  const growth=host.localName==='solar-growth',shapes=host.localName==='star-shapes';
+  const integrated=host.localName==='star-reactions';
+  const growth=host.localName==='solar-growth',shapes=integrated||host.localName==='star-shapes';
   const lighting=host.localName==='star-light',idle=host.localName==='star-idle'||lighting;
   const models=shapes||idle?[{id:'crumb',name:'솔라',shape:'blob'},...window.starShapes]:[];
   if(idle){
@@ -111,6 +112,13 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     .heads small,.body-only small,.body-only .face{display:none}
     .levels span{display:block;font-size:12px;font-weight:400;color:#a9d1ff;font-variant-numeric:tabular-nums}
     @container(max-width:420px){.levels span,.levels small{font-size:11px}.face-tools button{padding:4px}}
+    .integrated{background:#111a2e}
+    .integrated div{background:radial-gradient(ellipse at 50% 116%,#34305a,transparent 66%);overflow:hidden}
+    .silent .mouth,.silent .tongue{display:none}
+    .integrated svg{max-width:177px}
+    .face-tools:has(.symbol){justify-content:space-evenly}
+    .face-tools:has(.symbol) .zoom{margin:0}
+    .peak{font-size:13px}
     .pair.no-color .tint{visibility:hidden}
     .pair .plain-eyes .glint{display:none}
     svg{display:block;width:100%;max-width:276px;margin:auto;overflow:visible}
@@ -124,19 +132,23 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     @container(max-width:400px){.panel{padding:12px}.row button{font-size:13px;padding:5px 9px}p{min-height:4.5em;margin-bottom:8px}}
   </style>
   <nav aria-label="감정 선택"></nav>
-  ${shapes?'<div class="face-tools"><button class="standard" aria-pressed="false">기존 얼굴</button><button class="personal" aria-pressed="true">고유 얼굴</button><label class="zoom"><input class="only" type="checkbox">얼굴만 보기</label></div><div class="face-tools"><button class="common-motion" aria-pressed="false">공통 모션</button><button class="unique-motion" aria-pressed="true">고유 모션</button><label class="zoom"><input class="body" type="checkbox">몸짓만 보기</label></div>':''}
+  ${integrated?`<div class="face-tools">
+    <label class="zoom"><input type="checkbox" class="color" checked>감정색</label>
+    <label class="zoom"><input type="checkbox" class="glow" checked>자체 발광</label>
+    <label class="zoom"><input type="checkbox" class="symbol" checked>강조 눈</label></div>`:shapes?'<div class="face-tools"><button class="standard" aria-pressed="false">기존 얼굴</button><button class="personal" aria-pressed="true">고유 얼굴</button><label class="zoom"><input class="only" type="checkbox">얼굴만 보기</label></div><div class="face-tools"><button class="common-motion" aria-pressed="false">공통 모션</button><button class="unique-motion" aria-pressed="true">고유 모션</button><label class="zoom"><input class="body" type="checkbox">몸짓만 보기</label></div>':''}
   <div class="box">
     <div class="pair${growth||shapes?' levels':''}">${shapes?models.map(m=>`<div data-star="${m.id}">${m.name}<small>${formLabels[m.shape]}</small><span></span></div>`).join(''):growth?['점눈','작은 입','작은 반동','눈썹과 시선','온몸의 반응','느린 꾹꾹이'].map((text,i)=>`<div>Lv.${i+1}<small>${text}</small></div>`).join(''):'<div>기존</div><div>개선안</div>'}</div>
     <div class="panel"><p></p>
       <div class="row"><strong></strong><output aria-live="off"></output></div>
       <input type="range" aria-label="모션 재생 시점" min="0" max="${duration}" step="1" value="0">
-      ${shapes?'<div class="options"><label class="zoom"><input type="checkbox" class="color" checked>감정색 표시</label></div>':growth?'<div class="options"><label class="zoom"><input type="checkbox">Lv.1·2 확대</label><label class="zoom"><input class="short" type="checkbox">Lv.1·2·5만</label></div>':''}
+      ${integrated?'<div class="row"><label class="zoom"><input type="checkbox" class="mouthToggle" checked>입 표시</label><button class="peak">대표 순간</button></div>':shapes?'<div class="options"><label class="zoom"><input type="checkbox" class="color" checked>감정색 표시</label></div>':growth?'<div class="options"><label class="zoom"><input type="checkbox">Lv.1·2 확대</label><label class="zoom"><input class="short" type="checkbox">Lv.1·2·5만</label></div>':''}
       <div class="row"><button class="play">재생</button><button class="reset">처음으로</button>
       <button class="slow" aria-pressed="false">0.5배속</button></div>
     </div>
   </div>`;
   const one=s=>root.querySelector(s);
   const range=one('input[type=range]'),play=one('.play'),slow=one('.slow'),reset=one('.reset');
+  const options=integrated?{glow:one('.glow'),symbol:one('.symbol')}:null;
   const buttons=new Map();
   let id,left,right,warp,mature,warpMature,time=0,frame=0,speed=1,last=0;
   // 솔라의 원래 베지어 제어점에 꼭짓점별 가중치를 적용한다.
@@ -290,6 +302,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     const phase=shapes&&unique&&time&&!reduced.matches&&time<duration?scenes[id][0]+' · 고유 모션':!time?'기본 얼굴':reduced.matches?'최종 표정':time===duration?'마무리':time>cycle?(one('input.short').checked?'마무리':'Lv.6 · 호흡'):time>reactionEnd?'호흡':labels[cuts.filter(c=>time>=c).length];
     if(shapes){
       const description=reduced.matches?'동작 줄이기가 켜져 있어 기본 표정과 최종 표정만 보여요.':
+        integrated?(time?(!options.glow.checked?'자체 발광을 껐어요. 원화 위에서 표정과 몸짓을 확인하세요.':id==='love'&&!options.symbol.checked?'몸의 박동을 따라 빛이 두 번 퍼져요. 두 번째 박동은 첫 번째보다 작아요.':window.starReactionNotes[id][0]):'감정에 마우스를 올리거나 탭해 보세요. ‘대표 순간’에서 감정색과 자체 발광을 따로 꺼 볼 수 있어요.'):
         unique&&!one('.only').checked?(time?motionNotes[id]:'감정에 마우스를 올리거나 탭하세요. 숫자는 반응 시작까지 걸리는 시간과 주요 동작의 속도예요.'):
         time?(unique&&individual&&id==='happy'?'움브라는 천천히 깜빡이고, 로제타는 두 눈을 접어요. 루나는 한쪽만 찡긋해요.':individual?faceNotes[id]:shapeNotes[id]):'기본 얼굴에서 눈 사이 간격과 입꼬리를 비교해 보세요. 감정을 고르면 여섯 별이 함께 반응해요.';
       if(one('p').textContent!==description)one('p').textContent=description;
@@ -315,7 +328,8 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     last=performance.now();play.textContent='일시정지';frame=requestAnimationFrame(tick);
   }
   function buildFaces(){
-    ensemble=models.map(model=>window.makeShapeActor(model,id,make,proportions[id],deform,improved,smooth,individual,unique));
+    ensemble=models.map(model=>window.makeShapeActor(model,id,make,proportions[id],deform,improved,smooth,individual,unique,
+      integrated?'reaction-':'shape-',integrated?starLightProfiles[model.id].eye:null));
     root.querySelectorAll('.pair div').forEach((el,i)=>{
       el.querySelector('svg')?.remove();
       const svg=ensemble[i].svg;
@@ -323,6 +337,10 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
       el.querySelector('small').textContent=individual?window.starPortraitStyles[models[i].id].label:formLabels[models[i].shape];
       el.querySelector('span').textContent=reduced.matches?'':unique?ensemble[i].delay+'ms · '+ensemble[i].rate+'배':'0ms · 1배';
       el.append(svg);
+      if(integrated){
+        el.querySelector('small').textContent=window.starMaterials[models[i].id].label;
+        window.connectStarReaction(ensemble[i],models[i].id,id,options,smooth);
+      }
     });
   }
   function select(key,auto=true){
@@ -361,7 +379,14 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
     btn.onclick=()=>select(key);
     buttons.set(key,btn);one('nav').append(btn);
   }
-  if(shapes){
+  if(integrated){
+    one('.color').onchange=e=>one('.pair').classList.toggle('no-color',!e.target.checked);
+    one('.mouthToggle').onchange=e=>one('.pair').classList.toggle('silent',!e.target.checked);
+    one('.glow').onchange=one('.symbol').onchange=()=>render(time);
+    one('.peak').onclick=()=>{render(window.starReactionNotes[id][1]);stop()};
+    one('.reset').textContent='기본 표정';
+    one('.pair').classList.add('integrated');
+  }else if(shapes){
     const switchFace=enabled=>{
       if(individual===enabled)return;
       individual=enabled;
@@ -405,6 +430,7 @@ window.mountSolarComparison=(host,make,{smooth,mix,reduced,eyeShape})=>{
   slow.onclick=()=>{speed=speed===1?.5:1;slow.setAttribute('aria-pressed',String(speed===.5))};
   function mode(){
     range.disabled=slow.disabled=reduced.matches;
+    if(integrated)one('.peak').disabled=reduced.matches;
     if(shapes&&id)buildFaces();
     select(id||'happy',reduced.matches);
     if(reduced.matches)one('strong').textContent='동작 줄이기';

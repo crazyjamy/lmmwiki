@@ -40,9 +40,8 @@ window.makeMaterial=(actor,id,smooth,set,uid='finish-'+id)=>{
       <ellipse cx="53" cy="62" rx="52" ry="6" transform="rotate(-33 53 62)" fill="url(#${uid}-aqua)" opacity=".72"/>`,
     night:`<ellipse cx="33" cy="36" rx="26" ry="13" fill="url(#${uid}-aqua)" opacity=".75"/>
       <ellipse cx="46" cy="72" rx="40" ry="11" fill="url(#${uid}-lilac)" transform="rotate(16 46 72)"/>`,
-    dew:`<path d="${path}" class="wet" stroke="#ddffff" stroke-width="4.5" fill="none" opacity=".6"/>
-      <path d="M27 54Q28 48 35 41" stroke="white" stroke-width="3.6" stroke-linecap="round" fill="none"/><circle cx="26" cy="61" r="1.8" fill="white"/>
-      <ellipse cx="54" cy="79" rx="25" ry="7" fill="url(#${uid}-aqua)"/>`
+    dew:`<ellipse cx="32" cy="48" rx="4.2" ry="13" transform="rotate(29 32 48)" fill="url(#${uid}-white)" opacity=".72"/>
+      <ellipse cx="58" cy="80" rx="22" ry="7" transform="rotate(-9 58 80)" fill="url(#${uid}-aqua)" opacity=".7"/>`
   };
   pattern.insertAdjacentHTML('beforebegin',`<defs>
     <radialGradient id="${uid}-shade" cx=".41" cy=".31" r=".63"><stop offset=".32" stop-color="${material.shade}" stop-opacity="0"/><stop offset="1" stop-color="${material.shade}" stop-opacity=".65"/></radialGradient>
@@ -54,12 +53,12 @@ window.makeMaterial=(actor,id,smooth,set,uid='finish-'+id)=>{
       <ellipse class="specular" fill="url(#${uid}-white)"/>
     </g>`);
   const layer=find('.surface'),shade=find('.shade'),extra=find('.extra'),spark=find('.specular'),bounce=find('.bounce');
-  const wet=find('.wet'),tint=find('.tint');
-  return (u,v,time,density,darkness,glow,mode)=>{
+  return (u,v,time,density,darkness,glow,mode,reaction)=>{
     const phase=((time+rhythm.offset)%rhythm.period)/rhythm.period;
-    const b=window.starBreath(phase,smooth),lift=material.lift*b;
+    const b=reaction?reaction.breath:window.starBreath(phase,smooth);
+    const lift=reaction?Math.min(12,Math.max(0,-reaction.y)):material.lift*b;
     const tip=drop?2*u+b:0;
-    paint({x:0,y:-lift,angle:u*3,scale:1+rhythm.depth*b,lids:moon?[1,1]:[0,id==='mint'?1:0],look:[u*1.5,v],breath:b,tip},2,glow?.85:0);
+    paint(reaction||{x:0,y:-lift,angle:u*3,scale:1+rhythm.depth*b,lids:moon?[1,1]:[0,id==='mint'?1:0],look:[u*1.5,v],breath:b,tip},2,glow?.85:0);
     const unique=mode===2;
     layer.style.display=mode?'':'none';
     if(mode){
@@ -68,8 +67,7 @@ window.makeMaterial=(actor,id,smooth,set,uid='finish-'+id)=>{
       set(spark,{rx:w,ry:h,opacity:alpha,transform:`translate(${(moon?34:39)-travel*u} ${33-6*v}) rotate(${-32+u*12})`});
       set(bounce,{opacity:unique?.79:.44});
       extra.style.display=unique?'':'none';
-      if(wet)set(wet,{d:tint.getAttribute('d')});
-      if(id!=='soot'&&!drop)set(extra,{transform:`translate(${-travel*u*.61} ${-4*v})`});
+      if(id!=='soot')set(extra,{transform:`translate(${-travel*u*.61} ${-4*v})`});
     }
     const dx=u*(moon?2.4:8),dy=v*(moon?3:5);
     if(mode){

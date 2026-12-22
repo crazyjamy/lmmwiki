@@ -1,5 +1,5 @@
 // 같은 타임라인에서 각 외형에 맞춰 자세와 기본 얼굴 복귀를 조절한다.
-window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individual,unique,prefix="shape-")=>{
+window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individual,unique,prefix="shape-",eyeProfile)=>{
   const {id,shape}=model;
   const [wait,rate]={
     blob:[160,.9],fluff:[280,.7],square:[215,.85],
@@ -19,7 +19,7 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
     if(elapsed<=end)return 1200+600*(elapsed-main)/(end-main);
     return 1800+1200*(elapsed-end)/(3000-delay-end);
   }
-  const actor=make(key,prefix+id+'-',{...proportions,model,portrait:individual?individualPortrait:null});
+  const actor=make(key,prefix+id+'-',{...proportions,model,portrait:individual?(...args)=>individualPortrait(...args,eyeProfile):null});
   const {svg}=actor;
   svg.classList.add('plain-eyes');
   if(shape==='moon'){
@@ -67,8 +67,9 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
     if(!t||reduced){
       if(t)actor.still();else actor.draw(actor.idle);
       warp(0,0,0,0);
-      return;
+      return {t:t?3000:0,state:actor.idle};
     }
+    let current;
     const rise=(a,b)=>smooth((t-a)/(b-a));
     const wave=(a,b)=>Math.sin(Math.PI*rise(a,b));
     const motion={draw(state,extra){
@@ -114,6 +115,7 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
           s[3]+=.063*gesture(20,360)-.052*gesture(650,1050)+.034*gesture(1050,1510);
         }
       }
+      current=s;
       actor.draw(s,extra);
     }};
     function outline(top,side,feet,tilt){
@@ -121,6 +123,7 @@ window.makeShapeActor=(model,key,make,proportions,deform,improved,smooth,individ
       warp(top,side,feet,tilt);
     }
     improved(t,motion,outline,unique&&shape==='blob');
+    return {t,state:current};
   }
   function drawIdle({x,y,angle,scale,lids,look,tip}){
     actor.draw([x,y,angle,scale,0,0,0,0,0,0,0],{lids,look});
@@ -165,9 +168,9 @@ const portraitStyles={
   }
 };
 window.starPortraitStyles=portraitStyles;
-function individualPortrait(id,key,svg,{eyeShape,mix}){
+function individualPortrait(id,key,svg,{eyeShape,mix},eyeProfile){
   const style=portraitStyles[id];
-  const [gap,y,rx,ry,angle]=style.eye;
+  const [gap,y,rx,ry,angle]=eyeProfile||style.eye;
   const eyes=svg.querySelectorAll('.eye'),brows=svg.querySelectorAll('.brow');
   const mouth=svg.querySelector('.mouth'),tongue=svg.querySelector('.tongue');
   const set=(el,attrs)=>{for(const [name,v] of Object.entries(attrs))el.setAttribute(name,v)};
