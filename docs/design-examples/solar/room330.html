@@ -1,0 +1,385 @@
+<!doctype html><html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>여섯 별의 표정과 빛 · 3-30</title>
+<style>
+*{box-sizing:border-box}body{max-width:854px;margin:3vh auto;background:#0d1320;color:#eaf1ff;padding:16px;font:15px/1.55 system-ui,sans-serif}
+small,output{color:#ffdf99}h1{font-size:clamp(22px,4vw,30px);margin:4px 0}p{color:#bdcce1;word-break:keep-all}
+nav,footer,header,.sizes{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+button{font:inherit;border:1px solid #405272;background:#1c2943;color:inherit;border-radius:12px;min-height:44px;flex:1;white-space:nowrap;padding:4px 9px;cursor:pointer}
+button[aria-pressed=true],#play{background:#ffdf99;color:#251e18}button:disabled{opacity:.56;cursor:default}
+main{display:grid;grid-template-columns:repeat(3,1fr);background:radial-gradient(ellipse at 10% 10%,#42335c77,transparent 55%),radial-gradient(ellipse at 95% 120%,#37609288,transparent 60%),#101b34;border:1px solid #35496a;border-radius:20px;margin:13px 0;overflow:hidden}
+article{padding:16px 3px 12px;text-align:center;border:1px solid #b2c7ff0c;font-size:14px}
+.dust-art{display:block;margin:8px auto 14px;width:var(--size,65%);max-width:144px}svg{display:block;width:100%;overflow:visible}
+input{width:100%;accent-color:#ffdf99;height:32px;cursor:pointer}output{margin-left:auto;font-variant-numeric:tabular-nums}
+header{margin:12px 0}header button[aria-pressed=true]{background:#bbdcff}a{color:#bbdcff}
+@media(max-width:570px){body{font-size:13px;padding:12px}main{grid-template-columns:repeat(2,1fr)}button{padding:4px 6px}.dust-art{max-width:100px}article{padding:10px 0}.sizes{width:100%}}
+</style>
+<small>별이 머무는 곳　 /　 3-30　 ·　 Lv.5</small><h1>여섯 별의 표정과 빛</h1>
+<p>감정을 누르면 여섯 별이 함께 움직여요. 시간 막대를 멈춘 뒤 기존과 개선안을 번갈아 보세요.</p>
+<nav><button data-key="happy">기쁨</button><button data-key="angry">화남</button><button data-key="sad">슬픔</button><button data-key="surprise">놀람</button><button data-key="love">애정</button></nav>
+<header><button id="old">기존</button><button id="fresh">개선안</button>
+<div class="sizes"><button data-size="0">확대</button><button data-size="34">34px</button><button data-size="28.56">28.56px</button></div></header>
+<main></main>
+<footer><button id="play">재생</button><button id="peak">대표 순간</button><button id="light">발광 켜짐</button><output></output></footer>
+<input aria-label="감정 재생 시점" type="range" min="0" max="1450" step="1">
+<p>게임에서는 선택한 별 한 마리에만 적용돼요. 이 화면은 같은 시점의 차이를 보려고 여섯 별을 함께 재생합니다.</p>
+<a href="../../wiki/design/motion.html#star-room-live">적용 범위와 검사 결과 →</a>
+<script type="module">
+// Stable morph topology: two filled eye outlines, one mouth outline, accents.
+// Each shape is [centerX, centerY, halfWidth, halfHeight, curvature].
+const open=(x,y=48,rx=2.5,ry=3.6)=>[x,y,rx,ry,0];
+const curve=(x,y=48,bend=-2.2,rx=3.5)=>[x,y,rx,.92,bend*.82];
+const pair=fn=>[fn(41),fn(59)];
+const mouth=(x=50,y=58,rx=3.8,ry=1.2,bend=1.5)=>[x,y,rx,ry,bend];
+const face=(eyes,m=mouth(),blush=0,shine=0,brow=0,tear=0)=>({eyes,mouth:m,blush,shine,brow,tear});
+const profiles={
+ look:face([open(43),open(61)]),
+ soft:face(pair(x=>open(x,48,2.5,2.6))),
+ softSmile:face(pair(x=>curve(x,48.6,-1.7))),
+ drowsy:face(pair(x=>[x,48.7,2.8,1.6,-.3])),
+ rest:face(pair(x=>curve(x,48.2,1.6))),
+ avert:face([open(39,49,2.2,3.3),open(57,49,2.2,3.3)]),
+ shy:face([open(41,49,2.1,2.6),curve(59,48.6,-1.7)],mouth(),.55),
+ bright:face(pair(x=>open(x,47,2.9,3.9)),mouth(50,58,5,1.3,2.1)),
+ joy:face(pair(x=>curve(x,48.4,-2.8,3.9)),mouth(50,59.5,5,3.1,1.3)),
+ wonder:face(pair(x=>open(x,47,3.3,4.4)),mouth(50,59,2.1,2.5,0),0,.85),
+ wink:face([open(41),curve(59,48.6,-1.7)],mouth(50,58,5,1.3,2.1))
+};
+export function idleGiftFace(d,rank){
+ const mature=rank>=4,closed=x=>curve(x,48,1.5,3.7);
+ const eyes=mature&&d.expression==='sleepy'?pair(closed):mature&&d.expression==='wink'?[open(41),closed(59)]:pair(x=>open(x));
+ const m=rank===3?mouth(50,58,3.8,1.3,1.5):mature&&d.expression==='surprised'?mouth(50,59,2.5,3.2,0):d.shape==='square'?mouth(50,58,4.8,1.3,-2.5):mouth(50,58,5.8,1.3,3);
+ return face(eyes,m);
+}
+const clamp=t=>Math.max(0,Math.min(1,t));
+const smooth=t=>{t=clamp(t);return t*t*(3-2*t);};
+const mix=(a,b,t)=>a+(b-a)*t;
+const mixShape=(a,b,t)=>a.map((v,i)=>mix(v,b[i],t));
+export function blendGiftFace(a,b,t){
+ t=smooth(t);
+ return {eyes:a.eyes.map((v,i)=>mixShape(v,b.eyes[i],t)),mouth:mixShape(a.mouth,b.mouth,t),blush:mix(a.blush,b.blush,t),shine:mix(a.shine,b.shine,t),brow:mix(a.brow||0,b.brow||0,t),tear:mix(a.tear||0,b.tear||0,t)};
+}
+export function sampleGiftFace(plan,base,elapsed){
+ const target=plan.targetFace||profiles[plan.face];
+ const normal=plan.targetFace?blendGiftFace(base,target,.45):profiles[plan.normalFace],look=plan.targetFace?blendGiftFace(base,target,.18):profiles.look;
+ if(!plan.duration)return {face:target,opacity:1};
+ const t=clamp(elapsed/plan.duration)*plan.duration,[a,b,c]=plan.boundaries;
+ let f;
+ if(t<a)f=blendGiftFace(base,look,t/a);
+ else if(t<b){
+  const p=(t-a)/(b-a);
+  f=p<.45?blendGiftFace(look,normal,p/.45):blendGiftFace(normal,target,(p-.45)/.55);
+ }else if(t<c)f=target;
+ else f=blendGiftFace(target,base,(t-c)/(plan.duration-c));
+ // Blend only at the original portrait seam; all other changes morph one outline.
+ const opacity=Math.min(smooth(t/45),smooth((plan.duration-t)/45));
+ return {face:f,opacity};
+}
+const f=n=>Number(n.toFixed(3));
+// Four cubic segments with consistent point count; round ellipse to curved lid.
+export function giftShapePath([x,y,w,h,b]){
+ const k=.55228475, l=x-w,r=x+w, mid=y+b, tangent=b*.20;
+ return `M${f(l)} ${f(y)} C${f(l)} ${f(y-k*h+tangent)} ${f(x-k*w)} ${f(mid-h)} ${f(x)} ${f(mid-h)} C${f(x+k*w)} ${f(mid-h)} ${f(r)} ${f(y-k*h+tangent)} ${f(r)} ${f(y)} C${f(r)} ${f(y+k*h+tangent)} ${f(x+k*w)} ${f(mid+h)} ${f(x)} ${f(mid+h)} C${f(x-k*w)} ${f(mid+h)} ${f(l)} ${f(y+k*h+tangent)} ${f(l)} ${f(y)} Z`;
+}
+export function mountGiftFace(gaze,base,rank){
+ const ns='http://www.w3.org/2000/svg',original=[...gaze.children].filter(el=>!el.classList.contains('reaction-mouth'));
+ const make=(tag,attrs,parent)=>{const node=gaze.ownerDocument.createElementNS(ns,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);parent.append(node);return node;};
+ const originalOpacity=original.map(el=>el.style.opacity);
+ const layer=make('g',{class:'gift-expression',fill:'#352743',opacity:0},gaze);
+ const rounded={stroke:'#352743','stroke-width':'.52','stroke-linejoin':'round','stroke-linecap':'round'};
+ const left=make('path',rounded,layer),right=make('path',rounded,layer),mouthNode=make('path',rounded,layer);
+ const blush=make('g',{fill:'#d88b99',opacity:0},layer),shine=make('g',{fill:'#fff',opacity:0},layer);
+ for(const x of [33,67])make('ellipse',{cx:x,cy:55,rx:3.3,ry:1.7},blush);
+ const brows=[41,59].map(x=>make('path',{fill:'none',stroke:'#352743','stroke-width':'1.1','stroke-linecap':'round',opacity:0},layer));
+ const tear=make('path',{d:'M63 50 Q67 55 65 57 Q62 59 61 56 Q60 54 63 50Z',fill:'#78bce9',opacity:0},layer);
+ const glints=[40,58].map(x=>make('circle',{cx:x,cy:45.5,r:.9},shine));
+ function draw(sample){
+  const s=sample.face;
+  left.setAttribute('d',giftShapePath(s.eyes[0]));right.setAttribute('d',giftShapePath(s.eyes[1]));
+  mouthNode.setAttribute('d',rank===1?'':giftShapePath(s.mouth));
+  blush.setAttribute('opacity',s.blush);shine.setAttribute('opacity',s.shine);
+ for(let i=0;i<2;i++){const [x,y]=s.eyes[i];glints[i].setAttribute('cx',x-1);glints[i].setAttribute('cy',y-1.5);}
+  const b=s.brow||0;for(let i=0;i<2;i++){const [x,y]=s.eyes[i],sign=i===0?1:-1; brows[i].setAttribute('d',`M${x-3} ${y-6-sign*b*2} L${x+3} ${y-6+sign*b*2}`);brows[i].setAttribute('opacity',Math.min(1,Math.abs(b)));}tear.setAttribute('opacity',s.tear||0);
+  layer.setAttribute('opacity',sample.opacity);for(let i=0;i<original.length;i++){const opacity=originalOpacity[i];original[i].style.opacity=(opacity===''?1:Number(opacity))*(1-sample.opacity);}
+ }
+ function reset(){layer.setAttribute('opacity',0);for(let i=0;i<original.length;i++)original[i].style.opacity=originalOpacity[i];}
+ draw({face:base,opacity:0});reset();
+ return {draw,reset};
+}
+
+// Emotional staging only; sadness is never a gift outcome or a penalty.
+export const emotionGroups=Object.freeze({
+ '긍정 · 애착':{happy:'기쁨',delight:'환희',amused:'웃김',love:'애정',proud:'뿌듯함',grateful:'고마움',relief:'안도',calm:'편안함'},
+ '호기심 · 사고':{surprise:'놀람',curious:'호기심',awe:'경이로움',confused:'혼란',focused:'집중',doubt:'의심',anticipation:'기대'},
+ '낮은 에너지 · 컨디션':{sleepy:'졸림',tired:'피곤함',lazy:'늘어짐',bored:'지루함',yawn:'하품',asleep:'잠듦'},
+ '불편 · 슬픔':{sad:'슬픔',disappointed:'실망',lonely:'외로움',worried:'걱정',fear:'두려움',embarrassed:'민망함',shy:'수줍음',angry:'화남',annoyed:'짜증',disgust:'싫음',cry:'울먹임'}
+});
+export const emotionNames=Object.freeze(Object.assign({},...Object.values(emotionGroups)));
+const temperament={
+ '조용한 관찰자':{energy:.66,look:0},
+ '느긋한 꿈꾸미':{energy:.52,look:0},
+ '수줍은 다정함':{energy:.72,look:-1.8},
+ '장난꾸러기':{energy:1.08,look:0},
+ '호기심 수집가':{energy:.9,look:1.5}
+};
+export function emotionalFace(mood,emotion){
+ const {energy:k,look:g}=temperament[mood]||temperament['조용한 관찰자'];
+ const result=(()=>{switch(emotion){
+ case 'happy':return face(pair(x=>curve(x,48.6,-2.9*k,3.4+.35*k)),mouth(50,58.6,3.4+1.8*k,1.0+1.8*k,1.8),g<0?.36:0);
+ case 'surprise':return face(pair(x=>open(x+g*.4,47,2.5+.9*k,3.6+1.1*k)),mouth(50,59,1.6+1.4*k,1.9+1.6*k,0),0,k>.8?.7:.15);
+ case 'sad':return face(pair(x=>[x+g*.35,49.3,2.4+.35*k,2.0+.4*k,1.1]),mouth(50,59,2.6+1.4*k,1.0,-1.6-1.4*k));
+ case 'shy':return face([open(40+g*.5,49,2.1,2.4),curve(58+g*.5,49,-1.6*k,3.1)],mouth(50,58.5,2.7+.65*k,.89,1.2),.3+.26*k);
+ case 'calm':return face(pair(x=>curve(x,48.2,1.65,3.2)),mouth(50,58.3,2.8+.4*k,.9,1.35));
+ case 'delight':return face(pair(x=>curve(x,47.5,-3.5*k,4.2)),mouth(50,59,5.8,3.5+1.2*k,1.3),.45,.1);
+ case 'amused':return face([curve(41,48,-2.7*k,3.6),curve(59,49,-2*k,3.7)],mouth(51,59,5.4,2.6+k,2.4),.2);
+ case 'love':return face(pair(x=>open(x,48,3.1,4)),mouth(50,58,3.9,1.35,2.6),.85,.85);
+ case 'proud':return face([open(41,47,2.4,2.7),open(59,47,2.4,2.7)],mouth(51,57,4.3,1.1,2.1),.1,0,.2);
+ case 'grateful':return face(pair(x=>curve(x,49,-1.9*k,3.1)),mouth(50,58.5,3.7,1.3,1.7),.5,.25);
+ case 'relief':return face(pair(x=>curve(x,49,1.15,3.5)),mouth(50,59,3.4,1.8,.5),0);
+ case 'curious':return face([open(42+g,47.5,2.8,4.2),open(60+g,48.5,2.4,3.1)],mouth(51,58,2.4,1.5,0),0,.35,-.3);
+ case 'awe':return face(pair(x=>open(x,46,3.2,5.2)),mouth(50,60,3.4,2.4,0),0,1);
+ case 'confused':return face([open(40,48,2.7,3.4),open(59,49,2.8,1.5)],mouth(49,59,2.7,.8,-.65),0,0,-.5);
+ case 'focused':return face(pair(x=>open(x+g*.4,49,2.9,1.8)),mouth(50,57,2.8,.75,0),0,0,.55);
+ case 'doubt':return face([open(39,48,2.5,1.6),open(57,47,2.4,3.2)],mouth(48,58.5,3.5,.75,-.5),0,0,.28);
+ case 'anticipation':return face(pair(x=>open(x,47,2.8,3.9)),mouth(50,58,3.8,1.6,1.6),.25,.7);
+ case 'sleepy':return face(pair(x=>[x,49.5,3.2,1.05,.7]),mouth(50,59,1.9,1.45,0));
+ case 'tired':return face(pair(x=>[x,50,3.1,1.3,.15]),mouth(50,60,3.4,.9,-.7),0,0,-.45);
+ case 'lazy':return face([curve(41,50,1.1,3.5),open(59,50,2.8,1.1)],mouth(48,59,3.5,.95,1.2));
+ case 'bored':return face(pair(x=>[x-1.5,49,3.2,1.4,0]),mouth(48,58.5,3.8,.7,0));
+ case 'yawn':return face(pair(x=>curve(x,49,1.3,3.5)),mouth(50,60,3.8,4.9,0));
+ case 'asleep':return face(pair(x=>curve(x,50,1.85,3.6)),mouth(50,60,1.3,.8,0));
+ case 'disappointed':return face(pair(x=>[x,49.5,2.9,1.6,.5]),mouth(50,59,4.1,.85,-1.2),0,0,-.35);
+ case 'lonely':return face(pair(x=>open(x-1.2,50,2.3,3.1)),mouth(49,59,2.7,.85,-1.5),0,.35,-.6);
+ case 'worried':return face(pair(x=>open(x,48.7,2.55,3.2)),mouth(50,59,3.1,1.1,-1.25),0,0,-.9);
+ case 'fear':return face(pair(x=>open(x,47.5,3.1,4.6)),mouth(50,59,4,1.65,-1.1),0,.1,-.9);
+ case 'embarrassed':return face([open(39,49,2.15,2.5),open(57,50,2.6,1.3)],mouth(48,59,2.1,1.35,-.25),.85,0,-.25);
+ case 'angry':return face(pair(x=>[x,49,3.3,1.8,0]),mouth(50,59,4.1,1.4,-2.2*k),.28,0,1);
+ case 'annoyed':return face([open(40,49,2.8,1.2),open(58,49.5,2.8,1.35)],mouth(49,58,3.4,.85,-.6),0,0,.72);
+ case 'disgust':return face([curve(41,49,.7,3.1),open(60,48,2.4,1.8)],mouth(48.5,58.5,3.2,1.6,-1.8),0,0,.4);
+ case 'cry':return face(pair(x=>curve(x,49,-1.3,3.5)),mouth(50,60,3.1,2.3,-1.8),0,0,-1,.9);
+ default:throw Error('unknown emotion');
+ }})();
+ // Each temperament has a subtle different expressive amplitude and gaze.
+ if(!['happy','surprise','sad','shy','calm'].includes(emotion)){
+  result.eyes=result.eyes.map(([x,y,w,h,b])=>[x+g*.4,y,w*(.91+.12*k),h*(.88+.16*k),b*(.85+.2*k)]);
+  result.mouth=result.mouth.map((v,i)=>i===2||i===3?v*(.86+.18*k):v);
+ }
+ return result;
+}
+
+// Selected Lv.5 room stars only. The existing gate owns playback, timing and cancellation.
+
+
+// Eye spacing, proportions and mouth width are relative to the shared expression.
+// Positive timing bias leads the common beat. Both ends stay at 0 and 1.
+const roomProfiles={
+ crumb:{gap:9,eye:[1,1],mouth:1,bias:0,ink:'#352743',light:'#fffde0'},
+ mint: {gap:10,eye:[1.08,1.08],mouth:.95,bias:.45,ink:'#223953',light:'#ecffff'},
+ soot: {gap:8.8,eye:[.95,1.25],mouth:.77,bias:-.42,ink:'#fff6df',light:'#c398ff'},
+ pink: {gap:9,eye:[.95,1],mouth:.8,bias:-.16,ink:'#642749',light:'#ff8eb9'},
+ night:{gap:8.5,eye:[.95,.94],mouth:.72,bias:-.52,ink:'#e4faff',light:'#729aff'},
+ dew:  {gap:10,eye:[1.23,1.08],mouth:.74,bias:.18,ink:'#273669',light:'#e3ffff'}
+};
+const faces={
+ happy:    [[2.55,2.65,-.22],[50,56.5,5.05,1.05,3.3],.65,0,'#ffcf73'],
+ angry:    [[2.65,2.45,0],[50,60,3.4,1,-1.9],.34,1,'#ff826d'],
+ sad:      [[2.25,3,0],[50,60,3.5,.95,-1.9],.18,-.83,'#a6bfff'],
+ surprise: [[2.95,4.45,0],[50,59,2.2,2.7,0],.2,0,'#fff1b6'],
+ love:     [[2.45,3.25,0],[50,56.8,4.3,1.1,2.95],.87,0,'#ffa6c2']
+};
+export function usesRoomExpression(host,d,kind,emotion){
+ return Object.hasOwn(roomProfiles,d.id)&&d.xp>=8&&d.xp<10&&(kind==='idle'||kind==='return')&&
+  Object.hasOwn(faces,emotion)&&host.matches?.('.room-dust.selected')===true&&
+  host.dataset.dust===String(d.uid);
+}
+
+const ease=x=>{const u=Math.max(0,Math.min(1,x));return u*u*(3-2*u)};
+function shift(t,bias){return t+bias*t*(1-t)}
+export function sampleRoomExpression(base,emotion,time,id='crumb'){
+ const profile=roomProfiles[id];
+ const t=shift(time,profile.bias);
+ const [eye,mouth,blush,brow]=faces[emotion];
+ const pulse=(a,b,c,d)=>ease((t-a)/(b-a))-ease((t-c)/(d-c));
+ const surprised=emotion==='surprise',sad=emotion==='sad';
+ const gaze=pulse(0,.14,.28,.67),expression=pulse(.04,surprised ? .2:.37,.67,.98);
+ const dx=(sad?-1.45:surprised ? .65:1)*gaze,dy=(sad?1.35:-.65)*gaze;
+ const eyes=[-1,1].map(sign=>[50+sign*profile.gap,48,eye[0]*profile.eye[0],eye[1]*profile.eye[1],eye[2]]);
+ const lips=mouth.slice();
+ lips[2]*=profile.mouth;
+ const warm=emotion==='happy'||emotion==='love';
+ if(id==='mint'&&warm)eyes[1]=[60,48,3.55,1,-1.85];
+ if(id==='night'&&!surprised){
+  eyes[1]=[58.5,48,3.3,1,warm?-1.45:1.45];
+  if(!warm||emotion==='love')eyes[0]=[41.5,48,3.3,1,eyes[1][4]];
+ }
+ if(id==='dew'&&(surprised||sad))lips.splice(2,3,2,2.8,0);
+ if(id==='pink'&&warm)lips[4]*=.72;
+ const target={eyes,mouth:lips,blush:id==='pink'?Math.min(1,blush*1.4):blush,brow,shine:0,tear:0};
+ const face=blendGiftFace(base,target,expression);
+ for(const e of face.eyes){e[0]+=dx;e[1]+=dy}
+ face.mouth=blendGiftFace(base,target,pulse(.11,surprised ? .26:.42,.72,1)).mouth;
+ let core=0,rim=0,halo=0;
+ switch(emotion){
+  case 'happy':
+   core=pulse(.13,.34,.4,.64);halo=pulse(.42,.58,.61,.94);break;
+  case 'angry':
+   rim=pulse(.32,.51,.67,.95);halo=.62*rim;break;
+  case 'sad':
+   core=.52*pulse(.23,.48,.64,.95);break;
+  case 'surprise':
+   core=pulse(.09,.21,.25,.49);halo=.6*core;break;
+  case 'love':
+   core=pulse(.12,.29,.32,.54)+.65*pulse(.5,.64,.68,.93);halo=core;break;
+ }
+ return {face,opacity:pulse(0,.035,.965,1),core,rim,halo,tint:expression,phase:t};
+}
+
+// All transforms share the existing Web Animations easing and 1.45 s duration.
+export function roomFrames(emotion,original,id='crumb'){
+ const {bias}=roomProfiles[id];
+ // Inverse of shift(), so the face and body reach each keyframe together.
+ const beat=t=>bias===0||t===0||t===1?t:2*t/(1+bias+Math.sqrt((1+bias)**2-4*bias*t));
+ if(emotion!=='happy')return original.map(f=>({...f,offset:beat(f.offset)}));
+ const moves={
+  crumb:[[.16,0,2,0,.93],[.34,0,-6,0,1.04],[.57,0,2,0,.92],[.75,0,-1,0,1.02]],
+  mint:[[.14,-1,1,3,.94],[.34,3,-5,-10,1.06],[.57,2,1,5,.93],[.77,0,-1,-2,1.02]],
+  soot:[[.21,0,1,0,.9],[.39,0,-2,4,1.04],[.62,0,1,-3,.96]],
+  pink:[[.18,-1,2,-3,.95],[.4,3,-3,7,1.03],[.66,2,0,3,1]],
+  night:[[.2,1,0,2,.98],[.43,2,-2,8,1.01],[.71,1,0,4,1]],
+  dew:[[.15,0,2,0,.93],[.34,0,-5,5,1.09],[.55,0,2,-3,.9],[.71,0,-2,2,1.04],[.84,0,1,0,.97]]
+ };
+ return [[0,0,0,0,1],...moves[id],[1,0,0,0,1]].map(([t,x,y,r,sy])=>({
+  offset:beat(t),transform:`translate(${x}px,${y}px) rotate(${r}deg) scale(${1+(1-sy)*.75},${sy})`
+ }));
+}
+
+// The temporary expression is removed by the live motion gate.
+export function styleRoomFace(gaze,id,small,lit){
+ const layer=gaze.querySelector('.gift-expression');
+ const dark=id==='soot'||id==='night';
+ const ink=dark&&!lit?'#251938':roomProfiles[id].ink;
+ layer.setAttribute('fill',ink);
+ for(const path of layer.querySelectorAll('path[stroke]')){
+  path.setAttribute('stroke',ink);
+  if(small)path.setAttribute('stroke-width',path.getAttribute('fill')==='none'?1.55:1.12);
+ }
+ if(id==='night'){
+  // Tuck both cheeks inside the crescent, including at the compact scale.
+  for(const [i,cheek] of layer.querySelectorAll('ellipse').entries()){
+   cheek.setAttribute('cx',i?60:39);
+   cheek.setAttribute('cy',54);
+   cheek.setAttribute('rx',2.6);
+  }
+ }
+ if(small)layer.setAttribute('transform','translate(50 51) scale(1.16) translate(-50 -51)');
+}
+
+export function mountRoomLight(gaze,emotion,star='crumb'){
+ const body=gaze.closest('.dust-body'),shape=body?.querySelector('path');
+ if(!shape)return null;
+ const baseGradient=body.ownerSVGElement?.querySelector('linearGradient');
+ if(!baseGradient)return null;
+ const color=faces[emotion][4],id='room-light-'+baseGradient.id;
+ const {light}=roomProfiles[star];
+ const dark=star==='night'||star==='soot';
+ const node=(tag,attrs)=>{
+  const el=gaze.ownerDocument.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+  return el;
+ };
+ const d=shape.getAttribute('d');
+ const defs=node('defs',{}),surface=node('g',{'pointer-events':'none'});
+ function paint(key,stops){
+  const gradient=node('radialGradient',{id:id+key});
+  for(const [offset,c,alpha] of stops)gradient.append(node('stop',{offset,'stop-color':c,'stop-opacity':alpha}));
+  defs.append(gradient);
+  return 'url(#'+id+key+')';
+ }
+ const glow=paint('-glow',[[0,light,1],[.52,star==='crumb'?color:light,.72],[1,color,0]]);
+ const halo=node('circle',{cx:50,cy:50,r:60,fill:glow,opacity:0,'pointer-events':'none'});
+ const wash=node('path',{d,fill:color,stroke:star==='soot'?light:color,'stroke-width':1.3});
+ surface.append(wash);
+ if(dark){
+  const shade=paint('-shade',[[0,'#21173e',.95],[.45,'#302453',.84],[.78,'#473879',.58],[1,'#514784',.28]]);
+  surface.append(node('path',{d,fill:shade}));
+ }
+ // Clip light to the original silhouette. No second outline around the drop.
+ const clip=node('clipPath',{id:id+'-clip'});
+ clip.append(node('path',{d}));defs.append(clip);
+ const spots=node('g',{'clip-path':'url(#'+id+'-clip)'});
+ surface.append(spots);
+ const positions={
+  crumb:[[50,50,40,40]],mint:[[47,31,45,14]],soot:[[50,78,45,21]],
+  pink:[[32,55,21,18],[68,55,21,18]],night:[[38,80,45,14]],dew:[[50,22,20,27]]
+ };
+ for(const [cx,cy,rx,ry] of positions[star])spots.append(node('ellipse',{cx,cy,rx,ry,fill:glow}));
+ body.before(defs,halo);shape.after(surface);
+ return {
+  draw(s){
+   surface.setAttribute('opacity',s.opacity);
+   wash.setAttribute('fill-opacity',s.tint*(emotion==='sad' ? .32:.22));
+   wash.setAttribute('stroke-opacity',star==='dew'?0:star==='soot'?s.tint*.58+s.rim*.32:s.rim*.46);
+   const accent=Math.max(s.core,s.rim*.65);
+   spots.setAttribute('opacity',accent*(dark||star==='pink' ? .52:.78));
+   if(star==='night')spots.firstChild.setAttribute('cx',32+24*s.phase);
+   if(star==='mint')spots.firstChild.setAttribute('cy',22+24*s.phase);
+   halo.setAttribute('opacity',s.halo*.65);
+   halo.setAttribute('r',54+14*s.halo);
+  },
+  remove(){for(const el of [halo,defs,surface])el.remove()}
+ };
+}
+
+const data=[{"id":"crumb","name":"솔라","shape":"blob","plans":{"happy":{"motion":"knead","face":"softSmile","normalFace":"soft","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(-1.6236000000000002px,1.6236000000000002px) rotate(-2.706deg) scale(1.0649440000000001,0.935056)","offset":0.28},{"transform":"translate(1.6236000000000002px,1.6236000000000002px) rotate(2.706deg) scale(1.0649440000000001,0.935056)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48.6,3.631,0.92,-1.5694799999999998],[59,48.6,3.631,0.92,-1.5694799999999998]],"mouth":[50,58.6,4.588,2.188,1.8],"blush":0,"shine":0,"brow":0,"tear":0}},"angry":{"motion":"grumble","face":"softSmile","normalFace":"soft","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(1.0824px,0.5412px) rotate(2.1648deg) scale(1.0216480000000001,0.978352)","offset":0.28},{"transform":"translate(-1.0824px,0.5412px) rotate(-2.1648deg) scale(1.0216480000000001,0.978352)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49,3.26436,1.77408,0],[59,49,3.26436,1.77408,0]],"mouth":[50,59,4.0130799999999995,1.37032,-1.4520000000000002],"blush":0.28,"shine":0,"brow":1,"tear":0}},"sad":{"motion":"rest","face":"softSmile","normalFace":"soft","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.8150000000000002px) rotate(0deg) scale(1.02904,0.94918)","offset":0.28},{"transform":"translate(0px,1.0890000000000002px) rotate(0deg) scale(1.01452,0.97822)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49.3,2.631,2.2640000000000002,1.1],[59,49.3,2.631,2.2640000000000002,1.1]],"mouth":[50,59,3.524,1,-2.524],"blush":0,"shine":0,"brow":0,"tear":0}},"surprise":{"motion":"hop","face":"softSmile","normalFace":"soft","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.6236000000000002px) rotate(0deg) scale(1.05412,0.935056)","offset":0.28},{"transform":"translate(0px,-6.494400000000001px) rotate(0deg) scale(0.97294,1.02706)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,47,3.0940000000000003,4.3260000000000005,0],[59,47,3.0940000000000003,4.3260000000000005,0]],"mouth":[50,59,2.524,2.956,0],"blush":0,"shine":0.15,"brow":0,"tear":0}},"love":{"motion":"lean","face":"softSmile","normalFace":"soft","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(-1.0824px,1.0824px) rotate(-2.706deg) scale(1.010824,0.983764)","offset":0.28},{"transform":"translate(1.6236000000000002px,1.0824px) rotate(2.706deg) scale(1.010824,0.983764)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48,3.06652,3.9424,0],[59,48,3.06652,3.9424,0]],"mouth":[50,58,3.81732,1.32138,2.6],"blush":0.85,"shine":0.85,"brow":0,"tear":0}}},"art":"<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"솔라 별\" style=\"--dust-color:#f3d447;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-1\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(252, 237, 196)\"/><stop offset=\"0.47\" stop-color=\"rgb(247, 225, 126)\"/><stop offset=\"0.76\" stop-color=\"rgb(217, 192, 183)\"/><stop offset=\"1\" stop-color=\"rgb(234, 204, 202)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-1\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-1\"><path d=\"M50 12C56 12 56 28 68 33C75 37 88 35 89 43C90 50 77 57 75 67C73 77 80 88 73 90C66 92 58 84 50 84C40 84 33 91 27 89C20 86 26 75 24 67C22 57 10 50 11 43C12 35 26 37 33 33C44 28 44 12 50 12Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M50 12C56 12 56 28 68 33C75 37 88 35 89 43C90 50 77 57 75 67C73 77 80 88 73 90C66 92 58 84 50 84C40 84 33 91 27 89C20 86 26 75 24 67C22 57 10 50 11 43C12 35 26 37 33 33C44 28 44 12 50 12Z\" fill=\"url(#dust-glow-1)\"/>\n <path d=\"M50 12C56 12 56 28 68 33C75 37 88 35 89 43C90 50 77 57 75 67C73 77 80 88 73 90C66 92 58 84 50 84C40 84 33 91 27 89C20 86 26 75 24 67C22 57 10 50 11 43C12 35 26 37 33 33C44 28 44 12 50 12Z\" fill=\"url(#dust-reflection-1)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-1)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M38 26l2 4 4 2-4 2-2 4-2-4-4-2 4-2ZM64 65l2 3 3 2-3 1-2 4-1-4-4-1 4-2Z\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"},{"id":"mint","name":"루나","shape":"diamond","expression":"wink","plans":{"happy":{"motion":"peek","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,2.3615999999999997px) rotate(0deg) scale(0.964576,0.964576)","offset":0.28},{"transform":"translate(0px,-2.9519999999999995px) rotate(-2.9519999999999995deg) scale(1.017712,1.017712)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48.6,3.652,0.92,-1.71216],[59,48.6,3.652,0.92,-1.71216]],"mouth":[50,58.6,4.696,2.2960000000000003,1.8],"blush":0.36,"shine":0,"brow":0,"tear":0}},"angry":{"motion":"grumble","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(1.1807999999999998px,0.5903999999999999px) rotate(2.3615999999999997deg) scale(1.023616,0.976384)","offset":0.28},{"transform":"translate(-1.1807999999999998px,0.5903999999999999px) rotate(-2.3615999999999997deg) scale(1.023616,0.976384)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.28,49,3.28812,1.79136,0],[58.28,49,3.28812,1.79136,0]],"mouth":[50,59,4.05736,1.38544,-1.584],"blush":0.28,"shine":0,"brow":1,"tear":0}},"sad":{"motion":"rest","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.98px) rotate(0deg) scale(1.03168,0.94456)","offset":0.28},{"transform":"translate(0px,1.1880000000000002px) rotate(0deg) scale(1.01584,0.97624)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.37,49.3,2.652,2.288,1.1],[58.37,49.3,2.652,2.288,1.1]],"mouth":[50,59,3.608,1,-2.608],"blush":0,"shine":0,"brow":0,"tear":0}},"surprise":{"motion":"hop","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.7711999999999999px) rotate(0deg) scale(1.05904,0.929152)","offset":0.28},{"transform":"translate(0px,-7.0847999999999995px) rotate(0deg) scale(0.97048,1.02952)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.28,47,3.148,4.392,0],[58.28,47,3.148,4.392,0]],"mouth":[50,59,2.608,3.0519999999999996,0],"blush":0,"shine":0.15,"brow":0,"tear":0}},"love":{"motion":"lean","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(-1.1807999999999998px,1.1807999999999998px) rotate(-2.9519999999999995deg) scale(1.011808,0.9822879999999999)","offset":0.28},{"transform":"translate(1.7711999999999999px,1.1807999999999998px) rotate(2.9519999999999995deg) scale(1.011808,0.9822879999999999)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.28,48,3.0888400000000003,3.9808,0],[58.28,48,3.0888400000000003,3.9808,0]],"mouth":[50,58,3.85944,1.33596,2.6],"blush":0.85,"shine":0.85,"brow":0,"tear":0}}},"art":"<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"루나 별\" style=\"--dust-color:#a0d4c4;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-2\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(234, 237, 223)\"/><stop offset=\"0.47\" stop-color=\"rgb(189, 225, 214)\"/><stop offset=\"0.76\" stop-color=\"rgb(185, 192, 232)\"/><stop offset=\"1\" stop-color=\"rgb(213, 204, 234)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-2\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-2\"><path d=\"M43 16Q50 9 57 16L84 43Q91 50 84 57L57 84Q50 91 43 84L16 57Q9 50 16 43Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M43 16Q50 9 57 16L84 43Q91 50 84 57L57 84Q50 91 43 84L16 57Q9 50 16 43Z\" fill=\"url(#dust-glow-2)\"/>\n <path d=\"M43 16Q50 9 57 16L84 43Q91 50 84 57L57 84Q50 91 43 84L16 57Q9 50 16 43Z\" fill=\"url(#dust-reflection-2)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-2)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M34 23h29l9 12-16-4ZM27 63l14 6 9 12Z\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-closed eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"0\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"1\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"},{"id":"soot","name":"움브라","shape":"fluff","plans":{"happy":{"motion":"roll","face":"wink","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,0.8528px) rotate(9.3808deg) scale(1,1)","offset":0.28},{"transform":"translate(0px,0px) rotate(360deg) scale(1,1)","offset":0.68},{"transform":"translate(0px,0px) rotate(360deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48.6,3.582,0.92,-1.2365599999999999],[59,48.6,3.582,0.92,-1.2365599999999999]],"mouth":[50,58.6,4.336,1.936,1.8],"blush":0,"shine":0,"brow":0,"tear":0}},"angry":{"motion":"grumble","face":"wink","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0.8528px,0.4264px) rotate(1.7056deg) scale(1.017056,0.982944)","offset":0.28},{"transform":"translate(-0.8528px,0.4264px) rotate(-1.7056deg) scale(1.017056,0.982944)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49,3.20892,1.7337600000000002,0],[59,49,3.20892,1.7337600000000002,0]],"mouth":[50,59,3.9097599999999995,1.33504,-1.1440000000000001],"blush":0.28,"shine":0,"brow":1,"tear":0}},"sad":{"motion":"rest","face":"wink","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.4300000000000002px) rotate(0deg) scale(1.02288,0.95996)","offset":0.28},{"transform":"translate(0px,0.8580000000000001px) rotate(0deg) scale(1.0114400000000001,0.9828399999999999)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49.3,2.582,2.208,1.1],[59,49.3,2.582,2.208,1.1]],"mouth":[50,59,3.3280000000000003,1,-2.3280000000000003],"blush":0,"shine":0,"brow":0,"tear":0}},"surprise":{"motion":"hop","face":"wink","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.2792px) rotate(0deg) scale(1.04264,0.948832)","offset":0.28},{"transform":"translate(0px,-5.1168px) rotate(0deg) scale(0.97868,1.02132)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,47,2.968,4.172000000000001,0],[59,47,2.968,4.172000000000001,0]],"mouth":[50,59,2.3280000000000003,2.732,0],"blush":0,"shine":0.15,"brow":0,"tear":0}},"love":{"motion":"lean","face":"wink","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(-0.8528px,0.8528px) rotate(-2.132deg) scale(1.008528,0.987208)","offset":0.28},{"transform":"translate(1.2792px,0.8528px) rotate(2.132deg) scale(1.008528,0.987208)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48,3.01444,3.8528000000000002,0],[59,48,3.01444,3.8528000000000002,0]],"mouth":[50,58,3.71904,1.28736,2.6],"blush":0.85,"shine":0.85,"brow":0,"tear":0}}},"art":"<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"움브라 별\" style=\"--dust-color:#43494b;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-3\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(214, 206, 197)\"/><stop offset=\"0.47\" stop-color=\"rgb(123, 128, 129)\"/><stop offset=\"0.76\" stop-color=\"rgb(149, 138, 185)\"/><stop offset=\"1\" stop-color=\"rgb(188, 168, 203)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-3\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-3\"><path d=\"M25 28C24 13 42 10 50 22C62 8 80 16 77 30C93 27 98 45 85 51C98 62 87 79 74 74C77 89 59 93 50 81C41 93 23 89 26 74C11 80 3 64 15 52C3 41 12 25 25 28Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M25 28C24 13 42 10 50 22C62 8 80 16 77 30C93 27 98 45 85 51C98 62 87 79 74 74C77 89 59 93 50 81C41 93 23 89 26 74C11 80 3 64 15 52C3 41 12 25 25 28Z\" fill=\"url(#dust-glow-3)\"/>\n <path d=\"M25 28C24 13 42 10 50 22C62 8 80 16 77 30C93 27 98 45 85 51C98 62 87 79 74 74C77 89 59 93 50 81C41 93 23 89 26 74C11 80 3 64 15 52C3 41 12 25 25 28Z\" fill=\"url(#dust-reflection-3)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-3)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M38 26l2 4 4 2-4 2-2 4-2-4-4-2 4-2ZM64 65l2 3 3 2-3 1-2 4-1-4-4-1 4-2Z\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"},{"id":"pink","name":"로제타","shape":"square","plans":{"happy":{"motion":"peek","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,2.3615999999999997px) rotate(0deg) scale(0.964576,0.964576)","offset":0.28},{"transform":"translate(0px,-2.9519999999999995px) rotate(-2.9519999999999995deg) scale(1.017712,1.017712)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48.6,3.652,0.92,-1.71216],[59,48.6,3.652,0.92,-1.71216]],"mouth":[50,58.6,4.696,2.2960000000000003,1.8],"blush":0.36,"shine":0,"brow":0,"tear":0}},"angry":{"motion":"grumble","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(1.1807999999999998px,0.5903999999999999px) rotate(2.3615999999999997deg) scale(1.023616,0.976384)","offset":0.28},{"transform":"translate(-1.1807999999999998px,0.5903999999999999px) rotate(-2.3615999999999997deg) scale(1.023616,0.976384)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.28,49,3.28812,1.79136,0],[58.28,49,3.28812,1.79136,0]],"mouth":[50,59,4.05736,1.38544,-1.584],"blush":0.28,"shine":0,"brow":1,"tear":0}},"sad":{"motion":"rest","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.98px) rotate(0deg) scale(1.03168,0.94456)","offset":0.28},{"transform":"translate(0px,1.1880000000000002px) rotate(0deg) scale(1.01584,0.97624)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.37,49.3,2.652,2.288,1.1],[58.37,49.3,2.652,2.288,1.1]],"mouth":[50,59,3.608,1,-2.608],"blush":0,"shine":0,"brow":0,"tear":0}},"surprise":{"motion":"hop","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.7711999999999999px) rotate(0deg) scale(1.05904,0.929152)","offset":0.28},{"transform":"translate(0px,-7.0847999999999995px) rotate(0deg) scale(0.97048,1.02952)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.28,47,3.148,4.392,0],[58.28,47,3.148,4.392,0]],"mouth":[50,59,2.608,3.0519999999999996,0],"blush":0,"shine":0.15,"brow":0,"tear":0}},"love":{"motion":"lean","face":"shy","normalFace":"avert","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(-1.1807999999999998px,1.1807999999999998px) rotate(-2.9519999999999995deg) scale(1.011808,0.9822879999999999)","offset":0.28},{"transform":"translate(1.7711999999999999px,1.1807999999999998px) rotate(2.9519999999999995deg) scale(1.011808,0.9822879999999999)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[40.28,48,3.0888400000000003,3.9808,0],[58.28,48,3.0888400000000003,3.9808,0]],"mouth":[50,58,3.85944,1.33596,2.6],"blush":0.85,"shine":0.85,"brow":0,"tear":0}}},"art":"<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"로제타 별\" style=\"--dust-color:#ef83bd;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-4\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(251, 219, 222)\"/><stop offset=\"0.47\" stop-color=\"rgb(244, 168, 209)\"/><stop offset=\"0.76\" stop-color=\"rgb(216, 160, 229)\"/><stop offset=\"1\" stop-color=\"rgb(233, 183, 233)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-4\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-4\"><path d=\"M32 17H68Q84 17 84 34V68Q84 84 68 84H32Q16 84 16 68V34Q16 17 32 17Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M32 17H68Q84 17 84 34V68Q84 84 68 84H32Q16 84 16 68V34Q16 17 32 17Z\" fill=\"url(#dust-glow-4)\"/>\n <path d=\"M32 17H68Q84 17 84 34V68Q84 84 68 84H32Q16 84 16 68V34Q16 17 32 17Z\" fill=\"url(#dust-reflection-4)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-4)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><circle cx=\"35\" cy=\"30\" r=\"3\"/><circle cx=\"46\" cy=\"26\" r=\"2\"/><circle cx=\"30\" cy=\"39\" r=\"1.6\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M46 59Q50 54 54 59\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"},{"id":"night","name":"해왕성","shape":"moon","expression":"sleepy","plans":{"happy":{"motion":"hop","face":"joy","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,2.6568px) rotate(0deg) scale(1.0885600000000002,0.893728)","offset":0.28},{"transform":"translate(0px,-10.6272px) rotate(0deg) scale(0.9557199999999999,1.04428)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48.6,3.778,0.92,-2.56824],[59,48.6,3.778,0.92,-2.56824]],"mouth":[50,58.6,5.344,2.944,1.8],"blush":0,"shine":0,"brow":0,"tear":0}},"angry":{"motion":"grumble","face":"joy","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(1.7712px,0.8856px) rotate(3.5424deg) scale(1.0354240000000001,0.964576)","offset":0.28},{"transform":"translate(-1.7712px,0.8856px) rotate(-3.5424deg) scale(1.0354240000000001,0.964576)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49,3.43068,1.89504,0],[59,49,3.43068,1.89504,0]],"mouth":[50,59,4.32304,1.47616,-2.3760000000000003],"blush":0.28,"shine":0,"brow":1,"tear":0}},"sad":{"motion":"rest","face":"joy","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,2.9700000000000006px) rotate(0deg) scale(1.04752,0.91684)","offset":0.28},{"transform":"translate(0px,1.7820000000000003px) rotate(0deg) scale(1.02376,0.96436)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49.3,2.778,2.432,1.1],[59,49.3,2.778,2.432,1.1]],"mouth":[50,59,4.112,1,-3.112],"blush":0,"shine":0,"brow":0,"tear":0}},"surprise":{"motion":"hop","face":"joy","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,2.6568px) rotate(0deg) scale(1.0885600000000002,0.893728)","offset":0.28},{"transform":"translate(0px,-10.6272px) rotate(0deg) scale(0.9557199999999999,1.04428)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,47,3.472,4.788,0],[59,47,3.472,4.788,0]],"mouth":[50,59,3.112,3.628,0],"blush":0,"shine":0.7,"brow":0,"tear":0}},"love":{"motion":"lean","face":"joy","normalFace":"bright","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(-1.7712px,1.7712px) rotate(-4.428deg) scale(1.017712,0.973432)","offset":0.28},{"transform":"translate(2.6568px,1.7712px) rotate(4.428deg) scale(1.017712,0.973432)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48,3.2227600000000005,4.2112,0],[59,48,3.2227600000000005,4.2112,0]],"mouth":[50,58,4.11216,1.42344,2.6],"blush":0.85,"shine":0.85,"brow":0,"tear":0}}},"art":"<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"해왕성 별\" style=\"--dust-color:#73758e;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-5\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(224, 216, 211)\"/><stop offset=\"0.47\" stop-color=\"rgb(157, 158, 176)\"/><stop offset=\"0.76\" stop-color=\"rgb(167, 155, 211)\"/><stop offset=\"1\" stop-color=\"rgb(201, 179, 220)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-5\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-5\"><path d=\"M63 15C41 8 20 24 17 48C14 73 32 88 54 87C67 86 78 77 83 66C69 76 56 71 54 60C60 57 65 47 62 41C53 31 58 21 63 15Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M63 15C41 8 20 24 17 48C14 73 32 88 54 87C67 86 78 77 83 66C69 76 56 71 54 60C60 57 65 47 62 41C53 31 58 21 63 15Z\" fill=\"url(#dust-glow-5)\"/>\n <path d=\"M63 15C41 8 20 24 17 48C14 73 32 88 54 87C67 86 78 77 83 66C69 76 56 71 54 60C60 57 65 47 62 41C53 31 58 21 63 15Z\" fill=\"url(#dust-reflection-5)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-5)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><circle cx=\"35\" cy=\"30\" r=\"3\"/><circle cx=\"46\" cy=\"26\" r=\"2\"/><circle cx=\"30\" cy=\"39\" r=\"1.6\"/></g>\n \n <g transform=\"translate(-9 9)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-closed eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"0\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"1\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-closed eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"0\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"1\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"},{"id":"dew","name":"셀레네","shape":"drop","expression":"surprised","plans":{"happy":{"motion":"rest","face":"rest","normalFace":"drowsy","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,2.132px) rotate(0deg) scale(1.034112,0.940304)","offset":0.28},{"transform":"translate(0px,1.2792px) rotate(0deg) scale(1.017056,0.974416)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48.6,3.582,0.92,-1.2365599999999999],[59,48.6,3.582,0.92,-1.2365599999999999]],"mouth":[50,58.6,4.336,1.936,1.8],"blush":0,"shine":0,"brow":0,"tear":0}},"angry":{"motion":"grumble","face":"rest","normalFace":"drowsy","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0.8528px,0.4264px) rotate(1.7056deg) scale(1.017056,0.982944)","offset":0.28},{"transform":"translate(-0.8528px,0.4264px) rotate(-1.7056deg) scale(1.017056,0.982944)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49,3.20892,1.7337600000000002,0],[59,49,3.20892,1.7337600000000002,0]],"mouth":[50,59,3.9097599999999995,1.33504,-1.1440000000000001],"blush":0.28,"shine":0,"brow":1,"tear":0}},"sad":{"motion":"rest","face":"rest","normalFace":"drowsy","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.4300000000000002px) rotate(0deg) scale(1.02288,0.95996)","offset":0.28},{"transform":"translate(0px,0.8580000000000001px) rotate(0deg) scale(1.0114400000000001,0.9828399999999999)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,49.3,2.582,2.208,1.1],[59,49.3,2.582,2.208,1.1]],"mouth":[50,59,3.3280000000000003,1,-2.3280000000000003],"blush":0,"shine":0,"brow":0,"tear":0}},"surprise":{"motion":"hop","face":"rest","normalFace":"drowsy","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(0px,1.2792px) rotate(0deg) scale(1.04264,0.948832)","offset":0.28},{"transform":"translate(0px,-5.1168px) rotate(0deg) scale(0.97868,1.02132)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,47,2.968,4.172000000000001,0],[59,47,2.968,4.172000000000001,0]],"mouth":[50,59,2.3280000000000003,2.732,0],"blush":0,"shine":0.15,"brow":0,"tear":0}},"love":{"motion":"lean","face":"rest","normalFace":"drowsy","boundaries":[180,550,1050],"duration":1450,"frames":[{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":0},{"transform":"translate(-0.8528px,0.8528px) rotate(-2.132deg) scale(1.008528,0.987208)","offset":0.28},{"transform":"translate(1.2792px,0.8528px) rotate(2.132deg) scale(1.008528,0.987208)","offset":0.68},{"transform":"translate(0px,0px) rotate(0deg) scale(1,1)","offset":1}],"targetFace":{"eyes":[[41,48,3.01444,3.8528000000000002,0],[59,48,3.01444,3.8528000000000002,0]],"mouth":[50,58,3.71904,1.28736,2.6],"blush":0.85,"shine":0.85,"brow":0,"tear":0}}},"art":"<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"셀레네 별\" style=\"--dust-color:#9dcbdc;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-6\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(233, 235, 229)\"/><stop offset=\"0.47\" stop-color=\"rgb(186, 219, 231)\"/><stop offset=\"0.76\" stop-color=\"rgb(184, 188, 241)\"/><stop offset=\"1\" stop-color=\"rgb(212, 202, 241)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-6\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-6\"><path d=\"M44 16Q50 7 56 16C66 31 83 47 83 62C83 80 68 89 50 89C32 89 17 80 17 62C17 47 34 31 44 16Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M44 16Q50 7 56 16C66 31 83 47 83 62C83 80 68 89 50 89C32 89 17 80 17 62C17 47 34 31 44 16Z\" fill=\"url(#dust-glow-6)\"/>\n <path d=\"M44 16Q50 7 56 16C66 31 83 47 83 62C83 80 68 89 50 89C32 89 17 80 17 62C17 47 34 31 44 16Z\" fill=\"url(#dust-reflection-6)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-6)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M24 36Q37 29 51 31M50 72Q66 74 77 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><ellipse cx=\"50\" cy=\"59\" rx=\"2.5\" ry=\"3.2\" fill=\"#352743\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"}];
+const q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)'),bar=q('input'),play=q('#play'),light=q('#light');
+let actors=[],mood='happy',size=0,custom=true,on=true,frame=0,time=0;
+function draw(ms){
+ time=Math.min(1450,Math.max(0,ms));bar.value=time;
+ for(const a of actors){
+  const s=custom?sampleRoomExpression(a.base,mood,time/1450,a.id):sampleGiftFace(a.plan,a.base,time);
+  a.face.draw(s);
+  a.motion.currentTime=reduced.matches?0:time;
+  a.glow?.draw(on?s:{...s,core:0,rim:0,halo:0});
+ }
+ q('output').textContent=Math.round(time)+' / 1450 ms';
+}
+function stop(){cancelAnimationFrame(frame);frame=0;play.textContent=time&&time<1450?'이어서 재생':'재생'}
+function rebuild(){
+ stop();
+ for(const a of actors)a.motion.cancel();
+ q('main').replaceChildren();
+ q('main').style.setProperty('--size',size?size+'px':'65%');
+ actors=data.map(star=>{
+  const {id,art,name}=star,base=idleGiftFace(star,5),plan=star.plans[mood];
+  const card=document.createElement('article');card.innerHTML=art+name;q('main').append(card);
+  const gaze=card.querySelector('.pet-gaze'),face=mountGiftFace(gaze,base,5);
+  const glow=custom&&!reduced.matches?mountRoomLight(gaze,mood,id):null;
+  if(custom)styleRoomFace(gaze,id,size>0,!!glow);
+  const frames=custom?roomFrames(mood,plan.frames,id):plan.frames;
+  const motion=card.querySelector('.dust-art').animate(frames.map(f=>({...f,easing:'cubic-bezier(.42,0,.58,1)'})),{duration:1450,fill:'both'});
+  motion.pause();return {id,base,plan,face,glow,motion};
+ });
+ for(const b of all('[data-key]'))b.setAttribute('aria-pressed',b.dataset.key===mood);
+ for(const b of all('[data-size]'))b.setAttribute('aria-pressed',+b.dataset.size===size);
+ q('#old').setAttribute('aria-pressed',!custom);q('#fresh').setAttribute('aria-pressed',custom);
+ play.disabled=reduced.matches;light.disabled=!custom||reduced.matches;
+ light.textContent=light.disabled?'기본 원화':on?'발광 켜짐':'발광 꺼짐';
+ draw(time);
+}
+function peak(){draw(1450*({happy:.36,angry:.55,sad:.52,surprise:.23,love:.65}[mood]));stop()}
+function run(){
+ if(reduced.matches)return peak();
+ const origin=performance.now()-(time===1450?0:time);
+ play.textContent='일시정지';
+ function tick(now){draw(now-origin);if(time===1450)stop();else frame=requestAnimationFrame(tick)}
+ frame=requestAnimationFrame(tick);
+}
+for(const b of all('[data-key]'))b.onclick=()=>{mood=b.dataset.key;time=0;rebuild();run()};
+for(const b of all('[data-size]'))b.onclick=()=>{size=+b.dataset.size;rebuild()};
+q('#old').onclick=()=>{custom=false;rebuild()};q('#fresh').onclick=()=>{custom=true;rebuild()};
+light.onclick=()=>{on=!on;rebuild()};q('#peak').onclick=peak;
+bar.oninput=()=>{draw(+bar.value);stop()};play.onclick=()=>frame?stop():run();
+document.onvisibilitychange=()=>{if(document.hidden)stop()};
+reduced.onchange=()=>{rebuild();peak()};rebuild();peak();
+</script></html>

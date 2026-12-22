@@ -1,0 +1,22 @@
+codex/solar-329 · e97af1be735b4901f6365f375c172a54e14d5739
+npm test
+ℹ tests 1142
+ℹ suites 0
+ℹ pass 1142
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2265.401
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-a1f31776453f6029.mjs 1756340 bytes
+node scripts/check-solar-motion.mjs
+320 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+390 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+1280 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+390px 로컬 빌드 · denseLife 9마리 · UID 3 (63,65) 첫 선택, 1 (50,65) · 자동 생활 감정과 복귀
+built game · social happy triggered without API 3
+clean PASS

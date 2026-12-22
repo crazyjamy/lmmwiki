@@ -31,6 +31,16 @@
 | 430 안전 영역 아래 7건(skyEnd·farewellReady) | 측정 오탐. 접힌 `details` 안의 숨은 행이 잡혔다. 펼쳐서 끝까지 스크롤하면 마지막 행 아래 끝 858·874px로 안전 영역(898px) 안 |
 | 밀집 공간에서 별 누름 영역이 설치물을 가림 | 지속(QA-014 남은 관찰). 별 50마리 장면에서 설치물마다 직접 누를 수 있는 가장 큰 정사각형이 320에서 2~26px이다. 별을 그린 모양에서만 누르게 바꾸는 방법은 그림이 누름 영역과 크기가 비슷해(PC는 52px 대 44px) 효과가 작거나 오히려 줄어 적용하지 않았다 |
 
+<a id="star-room-live-source"></a>
+
+## 2026-12-22 · 여섯 별의 표정과 빛 3-30단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/room330-request.md) · [디자인 위키](design/motion.md#star-room-live) · [비교 화면 생성](../scripts/build-room-comparison.mjs) · [검사 기록](../raw/2026-12-22-star-glow/room330-checks.txt) · [로컬 게임 화면](../raw/2026-12-22-star-glow/room330-live.png)
+
+- 공개 기준 <code>44b5d9c</code>, 테스트 브랜치 <code>d2603fe</code>까지 통합한 로컬 <code>codex/solar-329</code> 커밋 <code>e97af1be735b4901f6365f375c172a54e14d5739</code>. 기존 솔라 모듈을 web/room-expression.mjs로 확장했다. 위키 생성 스크립트에 게임 작업 폴더 경로를 넘기면 같은 코드와 원화로 독립 문서를 만든다.
+- <code>npm test</code> 1,142개 통과, 실패·건너뜀 0개. <code>npm run build:web</code> 성공. 로컬 Chrome에서 <code>node scripts/check-solar-motion.mjs</code>로 320·390·1280px 구성마다 선택 상태와 감정을 직접 지정해 30가지 재생과 정지 자세를 검사했다. 320px에서는 SVG 폭을 34px로 지정하고 390px에서는 50마리 배치의 실제 표시 너비 28.56px를 확인했다. 임시 표정 제거, 셀레네의 원화 경로와 추가 선 제거, 기본 경로 복귀 및 저장된 골드·반짝이·개체별 경험치 일치를 검사했다.
+- 별도의 390px 로컬 웹 빌드에서는 9마리 중 로제타를 먼저 선택한 상태로 솔라 곁에 배치했다. 직접 감정을 호출하지 않아도 친구 놀이로 기쁨이 재생되고 종료 후 임시 표정이 제거됐다. Vercel 일반·DEV 플레이, 휴대폰 실기기, 재접속과 보상 수령 전 과정은 미검증이다.
+
 <a id="star-solar-live-source"></a>
 
 ## 2026-12-22 · 선택한 Lv.5 솔라의 다섯 감정 3-29단계

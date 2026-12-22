@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,27 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-room-live"></a>
+
+### 여섯 별의 표정과 빛 · 3-30단계
+
+2026-12-22 · 고양이 개발자 제니 · **로컬 게임 구현과 비교** · 테스트판 및 공개판 미배포
+
+[여섯 별 함께 재생](../../docs/design-examples/solar/room330.html) · [게임 속 로제타](../../raw/2026-12-22-star-glow/room330-live.png) · [솔라 단독 비교](#star-solar-live) · [검사 근거](../sources.md#star-room-live-source)
+
+**기쁨**을 눌러 루나가 먼저 윙크하고 해왕성이 뒤늦게 눈을 뜨는 모습을 비교한다. **애정**의 대표 순간에서 34px와 28.56px를 번갈아 보면 눈과 입이 작은 화면에서도 구분되는지 살필 수 있다. 시간 막대를 멈추고 **기존**과 **개선안**을 바꾸면 비교 시점을 유지한다.
+
+| 별 | 표정과 움직임 | 빛이 머무는 곳 |
+|---|---|---|
+| 솔라 | 점눈을 살짝 좁히고 입꼬리를 올리며 도약한다. | 중심의 금빛이 착지 때 바깥으로 퍼진다. |
+| 루나 | 한쪽 눈을 찡긋하며 옆으로 가볍게 뛴다. | 은빛 반사가 위에서 아래로 흐른다. |
+| 움브라 | 긴 눈과 작은 입으로 천천히 반응하며 몸을 낮춘다. | 보랏빛 윤곽과 아래쪽 빛이 부드럽게 남는다. |
+| 로제타 | 고개를 빼꼼 내밀고 입꼬리를 조금만 올린다. | 분홍빛이 양 볼에 나뉘어 맺힌다. |
+| 해왕성 | 초승달 안쪽에서 한쪽 눈을 뜨며 늦게 기운다. | 푸른빛이 아래쪽을 가로지른다. |
+| 셀레네 | 동그란 눈과 작은 입을 유지하며 두 번 튄다. | 원화 안쪽 물방울 끝에 오팔빛을 모으고 추가 테두리는 그리지 않는다. |
+
+게임에서는 **은하계에서 선택한 Lv.5 한 마리**의 기존 생활·귀환 감정에만 적용한다. 기쁨·화남·슬픔·놀람·애정의 1.45초 안에서 표정과 몸짓, 빛의 정점을 함께 앞당기거나 늦춘다. 동작 줄이기에서는 추가 발광 없이 정지 표정으로 답한다. 다른 44종과 나머지 감정, 선물과 이야기, 성장 및 보상 규칙은 유지한다.
 
 <a id="star-solar-live"></a>
 
