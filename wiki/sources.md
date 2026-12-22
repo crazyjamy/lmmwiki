@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="solar-opal-source"></a>
+
+## 2026-12-22 · 솔라 색감과 눈 모양 비교 3-7-1단계
+
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/opal-request.md) · [위키 시안](design/motion.md#solar-glow) · [색상과 호흡 표현](../docs/design-examples/solar/glow.js)
+
+대화에서 제공한 참고 이미지 5장의 밝은 중심, 부드러운 색 전환, 둥근 눈과 가장자리 반사광을 참고했다. 참고 이미지 원본은 게시하지 않았다. 색 배합과 0.18초의 시차는 위키 비교용 제안이다. [기존 비교](#solar-glow-source)의 금빛은 남기고 시간대 구분은 제거했다.
+
 <a id="solar-glow-source"></a>
 
 ## 2026-12-22 · 솔라 자체 발광 비교 3-7단계
