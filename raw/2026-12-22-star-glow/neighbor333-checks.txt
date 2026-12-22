@@ -1,0 +1,26 @@
+codex/solar-329 799b2b6 · npm test
+ℹ tests 1146
+ℹ suites 0
+ℹ pass 1146
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1986.789875
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-337c14b394d79879.mjs 1766226 bytes
+node scripts/check-room-touch.mjs --friends
+390 one nearest friend, cleanup, records and balances PASS
+320 one nearest friend, cleanup, records and balances PASS
+1280 one nearest friend, cleanup, records and balances PASS
+node scripts/check-room-touch.mjs
+390 reply and reward restoration PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS

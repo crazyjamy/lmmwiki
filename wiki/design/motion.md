@@ -21,7 +21,7 @@
 | 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -202,6 +202,26 @@
 ## 별 교감과 감정 모션
 
 별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.
+
+<a id="star-neighbor-live"></a>
+
+### 생활과 가까운 친구의 반응 · 3-33단계
+
+2026-12-22 · 고양이 개발자 제니 · 로컬 게임 적용 · 미배포
+
+[솔라와 루나의 게임 화면](../../docs/design-examples/solar/neighbor333-390.png) · [거리와 성격 비교 시안](#star-neighbor) · [두 번의 손길](#star-touch-live) · [검사 기록](../sources.md#star-neighbor-live-source)
+
+솔라가 두 번째 손길에 답하고 돌아오면 오른쪽 루나가 솔라 쪽으로 시선을 돌린 뒤 찡긋한다. 왼쪽 움브라는 평소처럼 쉰다. 이때 움브라를 누르면 루나의 동작이 멈추고 움브라가 인사한다. 두 번째 손길 없이 기다리면 주변 별도 반응하지 않는다.
+
+| 상황 | 적용 기준 |
+|---|---|
+| 친구가 여럿일 때 | 같은 공간에서 첫 만남이 기록된 개체 중 기존 생활 거리 14 이내의 가장 가까운 한 마리를 고른다. 같은 종류도 개체 번호로 구분한다. 같은 거리에서는 번호가 작은 쪽을 고른다. |
+| 원래 행동을 유지할 때 | Lv.1~2, 보관·탐험 중, 좋아하는 설치물 근처, 패널에 가려진 후보는 건너뛴다. 후보가 없으면 조용히 끝난다. |
+| 반응할 때 | 루나 130ms, 솔라 230ms, 셀레네 310ms, 로제타 410ms, 움브라 560ms, 해왕성 720ms를 기다린다. 다른 별은 표정 유형에 따라 속도와 자세를 고른다. 자리는 유지하고 추가 발광은 생략한다. |
+| 중단할 때 | 반응 전 다시 후보를 확인한다. 새 입력, 화면 전환, 선택 변경 시 기다림이나 재생을 취소한다. 친구의 친구에게 이어지지 않는다. |
+| 작은 화면과 접근성 | 10마리 이상이면 몸짓과 표정 변화 폭을 65%로 줄인다. 동작 줄이기에서는 850ms 동안 정지 표정을 보여 준다. |
+
+생활 기록을 남기는 순서와 평소 행동 주기는 유지한다. 친구 반응은 새 만남, 경험치, 보상을 만들지 않는다. 다음 3-34에서는 9·24·50마리의 장시간 성능과 입력 지연을 비교한다.
 
 <a id="star-touch-live"></a>
 

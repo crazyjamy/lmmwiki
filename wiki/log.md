@@ -34,6 +34,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 지평선에 가려지던 [공통 테두리](design/components.md#shop-tab-states)를 배경 위에 표시했다. [테스트판 fb2faff 비교](sources.md#shop-cover-edge) · 공개판 미반영.
 
+## 2026-12-22 · 생활과 가까운 친구의 반응 3-33단계
+
+[두 번째 손길 뒤 친구 한 마리의 반응](design/motion.md#star-neighbor-live)을 로컬 게임 <code>799b2b6</code>에 연결했다. [검사 기록](sources.md#star-neighbor-live-source)에 친구 선택, 생활 기록과 수령 상태, 새 손길에 의한 중단을 정리했다. 원격 업로드 및 배포는 하지 않았다.
+
 ## 2026-12-22 · 선택과 직접 교감 3-32단계
 
 [별에게 두 번 손길을 건네는 흐름](design/motion.md#star-touch-live)을 로컬 게임 <code>75a5e95</code>에 적용했다. 전체 테스트 1,143개 통과. [세 화면에서 교감과 보상 수령 확인](sources.md#star-touch-live-source)을 기록했다. 업로드와 배포는 하지 않았다.
