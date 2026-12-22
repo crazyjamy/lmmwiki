@@ -41,14 +41,14 @@
 <tr>
 <td>QA-023</td>
 <td>P2 · UI</td>
-<td>미해결</td>
-<td>2026-12-22 화면 정보량 검토에서 발견. 테스트판 cc64abe 배포, 모바일 390 한국어, Lv.20 저장(zones) 주입. 진입 시 열린 생활 수첩을 닫으면 상단 설정 버튼의 안내 말풍선 ‘설정과 저장 기록 열기’가 표시되어 오른쪽 위 달 캐릭터를 가린다. 기대: 창을 닫은 뒤 홈 캐릭터를 가리는 안내가 자동으로 뜨지 않는다. 창을 닫으면서 설정 버튼으로 포커스가 돌아가 생기는 것으로 추정(미확인). 다른 너비·영어·실기기 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/home-tooltip-after-journal-390.jpg">캡처</a> · <a href="ux-roadmap.html#ux14">14단계</a></td>
+<td>공개 대기</td>
+<td>2026-12-22 화면 정보량 검토에서 발견. 테스트판 cc64abe, 390 한국어, Lv.20 저장. 진입 때 열린 생활 수첩을 닫으면 설정 버튼 안내 말풍선 ‘설정과 저장 기록 열기’가 떠서 달 캐릭터를 가렸다. <strong>원인</strong> · 모바일 폭에서 수첩 닫기 버튼과 상단 설정 버튼이 같은 자리에 있어, 마우스로 닫으면 커서가 설정 버튼 위에 남고 <code>pointerover</code>가 안내를 띄웠다. 터치로 닫으면 재현되지 않았고 PC 1280은 위치가 달라 재현되지 않았다(좁은 창 + 마우스에서만 발생). <strong>수정</strong> · 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/482bb64">482bb64</a>에서 커서를 실제로 움직였을 때(<code>pointermove</code>)만 안내를 띄운다. 키보드 포커스 안내는 그대로다. <code>npm test</code> 1129건 통과, Vercel 성공. 배포판 한국어 320·375·390·430·1280, 영어 390·1280에서 마우스로 닫은 직후 안내 없음, 커서를 움직여 올리면 안내 표시 확인. 실기기 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-1/qa023-repro.mjs">재현 스크립트</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/home-tooltip-after-journal-390.jpg">수정 전</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-1/after-482bb64-home-ko-320.jpg">수정 후 320</a></td>
 </tr>
 <tr>
 <td>QA-024</td>
 <td>P2 · UI</td>
-<td>미해결</td>
-<td>2026-12-22 화면 정보량 검토에서 발견. 테스트판 cc64abe 배포, 모바일 390 한국어. 상단 바 골드는 <code>200000</code>처럼 쉼표 없이, 작은 상점 재화 카드는 <code>200,000</code>으로 표시된다. 기대: 같은 재화를 같은 숫자 형식으로 표시한다. 영어·PC 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/home-star-popup-390.jpg">상단 바</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/shop-top-390.jpg">상점</a> · <a href="ux-roadmap.html#ux14">14단계</a></td>
+<td>공개 대기</td>
+<td>2026-12-22 화면 정보량 검토에서 발견. 상단 바 골드·반짝이는 <code>200000</code>처럼 쉼표 없이, 상점 재화 카드는 <code>200,000</code>으로 표시됐다. <strong>수정</strong> · 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/482bb64">482bb64</a>에서 상단 숫자를 갱신하는 9곳을 <code>walletCount</code>(언어별 자릿수 구분)로 모았다. 상점 재화 카드는 같은 커밋에서 없앴다(<a href="ux-roadmap.html#ux14-1">14-1</a>). <code>npm test</code> 1129건 통과(회귀 테스트 <code>tests/ux14-display.test.mjs</code>), Vercel 성공. 배포판 한영 7개 환경에서 <code>200,000</code> 표시, 320에서도 가로 넘침·잘림 없음. 실기기 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-1/after-482bb64-shop-ko-390.jpg">수정 후 상점</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-1/after-482bb64-home-en-1280.jpg">수정 후 PC 영어</a></td>
 </tr>
 </tbody>
 </table></div>
