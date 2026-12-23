@@ -18,15 +18,25 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="qa030"></a>
+
+## 2026-12-23 · QA-030 나리 본문 스크롤과 진행도 (테스트판)
+
+[화면 기준](design/screens.md#qa030) · [출처](sources.md#qa030). 탭을 없앤 뒤 남아 있던 본문 스크롤 차단을 제거했다. codex/vercel-preview `af159addf7a28b3811efbe8c3de61b83832f52d8` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4EUGjASRmjjXcqHkab2dT7yaegSQ). 공개 미반영.
+
+- `npm test` 1,177 통과, 실패 0, 건너뜀 0. `npm run build:web` 성공. `npm run test:design:browser` 한영 5개 너비씩 통과.
+- `node scripts/check-nari-scroll.mjs`에 [일반 테스트 URL](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=af159ad)을 전달해 game-b639405f1218ab6e.mjs에서 확인. 진입 → 나리의 부탁과 쉼터 펼치기, 도감 → 별 단서, 보관함 → 보유 설치물 → 획득 조건, 상점 → 은하계 성장 → 단계 펼치기. Chrome 한국어 375×568과 영어 320×568은 터치 모의 입력, 한국어 1280×600은 휠로 12건 모두 끝 도달, 가로 넘침 0. 375px에서 나리는 수정 전 33/322px에서 수정 후 351/351px, 성장 지도는 163/1845px에서 1845/1845px. 실제 iPhone Safari 미확인.
+- 별도 테스트 저장으로 행성 고리 수령 후 재진입 시 첫 탐험 추천, 부탁 1/1과 기억 1/3 확인. 고마움 반짝이 6→9, 새로고침 후 9 유지 및 재수령 버튼 없음.
+
 ## 2026-12-23 · 루미와 나리의 손짓과 몸짓
 
 [기본 원화와 대표 자세](design/art-icons.md#guide-gestures)를 등록하고 [세 요정 비교 화면](../docs/design-examples/guide-gestures/index.html)에 루미와 나리의 동작을 각각 8종씩 추가했다. [검토 기록](sources.md#guide-gestures) · 게임 미반영.
 
-<a id="nari-next"></a>
-
 ## 2026-12-23 · 3-49 하루 반짝이 낙하와 안착
 
 [볼 옆에서 바닥까지](design/motion.md#room349) 새 반짝이에만 짧은 연출을 적용했다. [테스트판 검증](sources.md#room349)과 4개 시점의 화면을 기록했다. 공개 게임 미반영.
+
+<a id="nari-next"></a>
 
 ## 2026-12-23 · 나리의 다음 행동 안내 (테스트판)
 

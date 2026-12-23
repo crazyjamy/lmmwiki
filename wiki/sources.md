@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="qa030"></a>
+
+## 2026-12-23 · QA-030 나리 본문 스크롤과 진행도 (테스트판)
+
+프로젝트 담당자의 스크롤 차단 제보와 미션 사례 4장에 따른 진행도 표시 개선. [게임 변경](https://github.com/crazyjamy/dustgame/commit/af159addf7a28b3811efbe8c3de61b83832f52d8) · [기존 화면](../raw/2026-12-23-qa030/beforenari375.png) · [수정 화면](design/screens.md#qa030)
+
 <a id="guide-gestures"></a>
 
 ## 2026-12-23 · 세 요정의 손짓 비교
