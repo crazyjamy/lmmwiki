@@ -1,0 +1,16 @@
+1 ko [402, 714, 3, 'game-84f46a141e06851f.mjs', True, None, None]
+measured [44, '44px', 'action']
+final1ko {'height': 714, 'pay': [], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 1, 'overflow': []}
+1 ko PASS
+10 ko [402, 714, 3, 'game-84f46a141e06851f.mjs', True, None, None]
+measured [44, '44px', 'action']
+final10ko {'height': 714, 'pay': [], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 1, 'overflow': []}
+10 ko PASS
+1 en [402, 714, 3, 'game-84f46a141e06851f.mjs', True, None, None]
+measured [44, '44px', 'action']
+final1en {'height': 714, 'pay': [], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 1, 'overflow': []}
+1 en PASS
+10 en [402, 714, 3, 'game-84f46a141e06851f.mjs', True, None, None]
+measured [44, '44px', 'action']
+final10en {'height': 714, 'pay': [], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 1, 'overflow': []}
+10 en PASS

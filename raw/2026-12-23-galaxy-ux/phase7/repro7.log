@@ -1,0 +1,54 @@
+375-99-ko-nari-2 FAIL locator.waitFor: Timeout 9000ms exceeded.
+Call log:
+[2m  - waiting for locator('.galaxy-archive[open]') to be visible[22m
+
+    at check (/private/tmp/dgux7/repeat7.mjs:69:43)
+    at async file:///private/tmp/dgux7/repeat7.mjs:87:25
+375-99-ko-nari-2 FAIL locator.waitFor: Timeout 9000ms exceeded.
+Call log:
+[2m  - waiting for locator('.galaxy-archive[open]') to be visible[22m
+
+    at check (/private/tmp/dgux7/repeat7.mjs:69:43)
+    at async file:///private/tmp/dgux7/repeat7.mjs:87:25
+375-99-ko-nari-2 FAIL locator.waitFor: Timeout 9000ms exceeded.
+Call log:
+[2m  - waiting for locator('.galaxy-archive[open]') to be visible[22m
+
+    at check (/private/tmp/dgux7/repeat7.mjs:69:43)
+    at async file:///private/tmp/dgux7/repeat7.mjs:87:25
+375-99-ko-nari-2 FAIL AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'game-aeaef8ac5d1fc063.mjs'
+- 'game-49030ee3be7a69ed.mjs'
+        ^
+
+    at check (file:///private/tmp/dgux7/repeat7.mjs:27:16)
+    at async file:///private/tmp/dgux7/repeat7.mjs:87:25
+375-99-ko-nari-2 FAIL AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'game-aeaef8ac5d1fc063.mjs'
+- 'game-49030ee3be7a69ed.mjs'
+        ^
+
+    at check (file:///private/tmp/dgux7/repeat7.mjs:27:16)
+    at async file:///private/tmp/dgux7/repeat7.mjs:87:25
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+5 !== 0
+
+    at file:///private/tmp/dgux7/repeat7.mjs:88:8 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 5,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

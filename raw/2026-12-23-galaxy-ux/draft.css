@@ -1,0 +1,35 @@
+#modal #missionProgress:has(#draft){padding:0;background:none;box-shadow:none;border:0}
+#modal #draft{display:grid;gap:12px;text-align:left;color:#edf3fa;font-size:14px;line-height:1.5;width:100%;min-width:0}
+#draft>section,#draft>.now{position:relative;isolation:isolate;overflow:hidden;background:#20252c;border-radius:16px;box-shadow:inset 0 0 0 1px #ffffff0a;padding:16px}
+#draft summary{display:flex;align-items:center;min-height:44px;cursor:pointer}
+#draft summary::marker{content:''}
+#draft .now,#draft .read,#draft .road{padding-block:6px}
+#draft .now summary,#draft header,#draft .gains{display:flex;align-items:center;justify-content:space-between}
+#draft strong{font-size:16px;font-weight:700}
+#draft span,#draft details div,#draft .cost{font-size:13px;color:#b9c3cf}
+#draft details div{padding:0 0 10px;line-height:1.7}
+#draft .level-horizon{height:84px;z-index:-2;opacity:.84}
+#draft .head{position:relative;display:grid;gap:2px;margin-bottom:22px}
+#draft .head:before{content:'';position:absolute;inset:-16px -16px -20px;background:linear-gradient(90deg,#141a23f5,transparent),linear-gradient(transparent 55%,#20252c);z-index:-1}
+#draft .head strong{font-size:20px}
+#draft small,#draft .more summary,#draft footer{font-size:13px;color:#9ecaff}
+#draft .gains b{font-size:15px}
+#draft .cost{border-top:1px solid #ffffff1c;padding:12px 0 8px}
+#modal #draft .room-payment-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#modal #draft button{min-width:0;padding:8px 2px;min-height:60px}
+#modal #draft button span{color:inherit;font-size:14px}
+#modal #draft button small{color:inherit;opacity:.9;font-size:12px}
+#draft .read header{padding:8px 0}
+#draft .entry{display:flex;gap:12px;align-items:center;padding:10px 0 16px}
+#draft .entry svg{width:20px;height:20px;color:#a7ceff}
+#draft .entry div{display:grid;gap:2px;flex:1}
+#draft footer{border-top:1px solid #ffffff1c;text-align:center;line-height:44px}
+#draft .road b{display:block;margin:8px 0 4px}
+#draft .road div{color:#b9c3cf;margin-bottom:12px}
+@media(max-width:350px){#draft .gains span{font-size:12px}#draft .gains b{font-size:13px}#draft>section,#draft>.now{padding-inline:12px}#draft .head{margin-bottom:18px}#draft .now strong{font-size:14px}}
+#draft .skyDraft.gl-cover{position:absolute;inset:0 0 auto;height:86px;width:100%;padding:0;z-index:-2;border:0;border-radius:0;box-shadow:none;min-height:0}
+#draft .head:before{background:linear-gradient(90deg,#151b23f0,transparent 90%),linear-gradient(transparent 42%,#20252c 97%);bottom:-23px}
+#draft .road footer:first-child{border:0}
+#draft details[open] summary{color:#a9d3ff}
+#draft .entry small{color:#a9d3ff}
+#draft .read:has(+.road b) .entry small{color:#ffcf83}

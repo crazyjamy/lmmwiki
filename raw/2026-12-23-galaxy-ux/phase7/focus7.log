@@ -1,0 +1,16 @@
+browser <details class="ui-disclosure galaxy-archive" data-story-section="galaxy-stories">
+  <summary class="ui-disclosure-summary"><span><b>전체 이야기 보기</b></span><svg class="ui-icon" data-icon="next" viewBox="0 0 24 24" fill="none" stroke= false 44
+browser pointerdown SUMMARY BUTTON [["",133,711,18],["",131,673,0]]
+browser pointerup SUMMARY SUMMARY [["",133,711,18],["",131,673,0]]
+browser click SUMMARY SUMMARY [["",133,711,18],["",131,673,0]]
+browser toggle DETAILS SUMMARY [["",133,711,18],["",131,1261,0]]
+browser after true true false
+browser after true true false
+browser after true true false
+browser after true true false
+[
+  true,
+  748,
+  '<details class="ui-disclosure galaxy-archive" data-story-section="galaxy-stories" open="">\n' +
+    '  <summary class="ui-disclosu'
+]
