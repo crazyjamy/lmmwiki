@@ -9,7 +9,7 @@
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-12-22
+- 최종 수정일: 2026-12-23
 - 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 위키의 모든 문서를 분류별로 모았습니다. 날짜별 소식은 아래 [최근 업데이트](#recent-updates)에 있습니다.
@@ -100,7 +100,7 @@
 
 - [우주 배경 1단계 · 레벨 테마와 날씨](design/color.md#sky-horizon) · [여섯 별과 다섯 하늘 비교 · 지평선 빛 조정](../docs/design-examples/solar/horizon.html)
 
-- [교감 테스트판 검증](design/motion.md#star-preview-live) · [iPhone 실측과 적용 검토](design/motion.md#star-device-live) · [밀집도와 반복 교감](design/motion.md#star-density-live) · [가까운 친구의 반응](design/motion.md#star-neighbor-live) · [선택과 직접 교감](design/motion.md#star-touch-live) · [50종 성장 비교](design/motion.md#star-growth-live) · [여섯 별의 표정과 빛](design/motion.md#star-room-live) · [솔라 다섯 감정 적용](design/motion.md#star-solar-live) · [게임 적용 전 통합 설계](design/motion.md#star-integration) · [밀집도별 생활](design/motion.md#star-habitat) · [여섯 별의 생활](design/motion.md#star-life) · [주변 별의 공감](design/motion.md#star-neighbor) · [자연 행동과 여운](design/motion.md#star-rest) · [성장별 답례](design/motion.md#star-age) · [여섯 별의 답례](design/motion.md#star-reply) · [두 번의 손길](design/motion.md#star-touch) · [한 별에 집중하기](design/motion.md#star-focus) · [성격별 떠오르기](design/motion.md#star-tempo) · [패널 위로 떠오르기](design/motion.md#star-lift) · [은하계와 교감 패널](design/motion.md#star-room) · [34px 표정 비교](design/motion.md#star-compact) · [모션 종합 검증](design/motion.md#star-audit) · [먼저 건네는 인사](design/motion.md#star-encounter) · [성운 속 두 별](design/motion.md#star-nebula) · [별 50종의 색과 표정](design/motion.md#star-profiles) · [여섯 별의 성장 기록](design/motion.md#star-continuity) · [어린 별 색과 기쁨](design/motion.md#star-palette) · [어린 별 50종](design/motion.md#star-nursery) · [밀집 비교](design/motion.md#star-density) · [솔라의 성장과 빛](design/motion.md#solar-radiance) · [여섯 별의 감정과 빛](design/motion.md#star-reactions) · [눈 표정 12종](design/motion.md#star-eyes) · [여섯 별의 고유 재질](design/motion.md#star-materials) · [솔라 원근감과 그림자](design/motion.md#solar-depth) · [여섯 별의 빛과 표정](design/motion.md#star-light) · [솔라 발광·색감과 눈 모양 비교](design/motion.md#solar-glow) · [여섯 별의 30초 대기 모션](design/motion.md#star-idle) · [별 6종의 얼굴과 모션 비교](design/motion.md#star-shapes) · [솔라 화면별 표시 크기](design/motion.md#solar-sizes) · [솔라 Lv.1~6 성장 비교](design/motion.md#solar-growth) · [솔라 대표 감정 5종 비교 · 얼굴 비율과 호흡](design/motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 눈웃음과 감정색 비교](design/motion.md#solar-demo) (2026-12-21 검토 중) · [표정 6쌍](design/art-icons.md#face-variants-21) · [선물 반응 시간표](design/motion.md#star-timing-21)
+- [교감 성능 비교](design/motion.md#star-perf337) · [교감 테스트판 검증](design/motion.md#star-preview-live) · [iPhone 실측과 적용 검토](design/motion.md#star-device-live) · [밀집도와 반복 교감](design/motion.md#star-density-live) · [가까운 친구의 반응](design/motion.md#star-neighbor-live) · [선택과 직접 교감](design/motion.md#star-touch-live) · [50종 성장 비교](design/motion.md#star-growth-live) · [여섯 별의 표정과 빛](design/motion.md#star-room-live) · [솔라 다섯 감정 적용](design/motion.md#star-solar-live) · [게임 적용 전 통합 설계](design/motion.md#star-integration) · [밀집도별 생활](design/motion.md#star-habitat) · [여섯 별의 생활](design/motion.md#star-life) · [주변 별의 공감](design/motion.md#star-neighbor) · [자연 행동과 여운](design/motion.md#star-rest) · [성장별 답례](design/motion.md#star-age) · [여섯 별의 답례](design/motion.md#star-reply) · [두 번의 손길](design/motion.md#star-touch) · [한 별에 집중하기](design/motion.md#star-focus) · [성격별 떠오르기](design/motion.md#star-tempo) · [패널 위로 떠오르기](design/motion.md#star-lift) · [은하계와 교감 패널](design/motion.md#star-room) · [34px 표정 비교](design/motion.md#star-compact) · [모션 종합 검증](design/motion.md#star-audit) · [먼저 건네는 인사](design/motion.md#star-encounter) · [성운 속 두 별](design/motion.md#star-nebula) · [별 50종의 색과 표정](design/motion.md#star-profiles) · [여섯 별의 성장 기록](design/motion.md#star-continuity) · [어린 별 색과 기쁨](design/motion.md#star-palette) · [어린 별 50종](design/motion.md#star-nursery) · [밀집 비교](design/motion.md#star-density) · [솔라의 성장과 빛](design/motion.md#solar-radiance) · [여섯 별의 감정과 빛](design/motion.md#star-reactions) · [눈 표정 12종](design/motion.md#star-eyes) · [여섯 별의 고유 재질](design/motion.md#star-materials) · [솔라 원근감과 그림자](design/motion.md#solar-depth) · [여섯 별의 빛과 표정](design/motion.md#star-light) · [솔라 발광·색감과 눈 모양 비교](design/motion.md#solar-glow) · [여섯 별의 30초 대기 모션](design/motion.md#star-idle) · [별 6종의 얼굴과 모션 비교](design/motion.md#star-shapes) · [솔라 화면별 표시 크기](design/motion.md#solar-sizes) · [솔라 Lv.1~6 성장 비교](design/motion.md#solar-growth) · [솔라 대표 감정 5종 비교 · 얼굴 비율과 호흡](design/motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 눈웃음과 감정색 비교](design/motion.md#solar-demo) (2026-12-21 검토 중) · [표정 6쌍](design/art-icons.md#face-variants-21) · [선물 반응 시간표](design/motion.md#star-timing-21)
 
 - [모션과 접근성](design/motion.md)
 
@@ -170,7 +170,12 @@
 
 ## 최근 업데이트
 
-2026-12-22 · [공개 70](release-history.md#public70) · 은하계 지평선과 작은 상점
+2026-12-23 · [별 50종의 성장](design/motion.md#star-growth-live) · [교감 테스트판 화면](design/motion.md#star-preview-live) · [별 수와 효과에 따른 성능 비교](design/motion.md#star-perf337)
+
+2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens.md#qa026) · [검증과 다음 작업](log.md#qa026)
+
+2026-12-22 · [공개 71](release-history.md#public71) · 앱 상태 표시줄 아래 상점 탭 고정
+2026-12-22 · [공개 70](release-history.md#public70) · 지평선·별빛 공방 배경·상점 탭 정리
 2026-12-22 · [공개 69](release-history.md#public69) · 첫 화면·정보량 정리(UX 14단계)
 2026-12-22 · [공개 68](release-history.md#public68) · 수첩 닫기 안내와 상단 재화 표시 수정
 

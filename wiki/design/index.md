@@ -6,6 +6,10 @@
 
 # 디자인 가이드
 
+## 별의 표정과 빛 · 2026-12-23
+
+[여섯 별의 표정](motion.md#star-room-live)에서 [50종 성장 비교](motion.md#star-growth-live)로 이어진다. [교감 화면](motion.md#star-preview-live)에서 선택과 답례를 보고 [성능 비교](motion.md#star-perf337)에서 배경 흐림과 감정 발광의 영향을 확인할 수 있다. 교감 개선은 테스트판에 적용했다.
+
 ## 테스트판 · 우주 배경 6단계 (2026-12-22)
 
 [홈과 공방 적용 화면](color.md#sky-live) · [플레이 검증](../sources.md#sky-live-source)
@@ -32,7 +36,7 @@
 
 ## 검토안 · 별의 표정과 움직임, 발광 (2026-12-22)
 
-[교감 테스트판 검증](motion.md#star-preview-live) · [iPhone 실측과 적용 검토](motion.md#star-device-live) · [밀집도와 반복 교감](motion.md#star-density-live) · [가까운 친구의 반응](motion.md#star-neighbor-live) · [선택과 직접 교감](motion.md#star-touch-live) · [50종 성장 비교](motion.md#star-growth-live) · [여섯 별의 표정과 빛](motion.md#star-room-live) · [솔라 다섯 감정 적용](motion.md#star-solar-live) · [게임 적용 전 통합 설계](motion.md#star-integration) · [밀집도별 생활](motion.md#star-habitat) · [여섯 별의 생활](motion.md#star-life) · [주변 별의 공감](motion.md#star-neighbor) · [자연 행동과 여운](motion.md#star-rest) · [성장별 답례](motion.md#star-age) · [여섯 별의 답례](motion.md#star-reply) · [두 번의 손길](motion.md#star-touch) · [한 별에 집중하기](motion.md#star-focus) · [성격별 떠오르기](motion.md#star-tempo) · [패널 위로 떠오르기](motion.md#star-lift) · [은하계와 교감 패널](motion.md#star-room) · [34px 표정 비교](motion.md#star-compact) · [모션 종합 검증](motion.md#star-audit) · [먼저 건네는 인사](motion.md#star-encounter) · [성운 속 두 별](motion.md#star-nebula) · [별 50종의 색과 표정](motion.md#star-profiles) · [여섯 별의 성장 기록](motion.md#star-continuity) · [어린 별 색과 기쁨](motion.md#star-palette) · [어린 별 50종](motion.md#star-nursery) · [밀집 비교](motion.md#star-density) · [솔라의 성장과 빛](motion.md#solar-radiance) · [여섯 별의 감정과 빛](motion.md#star-reactions) · [눈 표정 12종](motion.md#star-eyes) · [여섯 별의 고유 재질](motion.md#star-materials) · [솔라 원근감과 그림자](motion.md#solar-depth) · [여섯 별의 빛과 표정](motion.md#star-light) · [솔라 발광·색감과 눈 모양 비교](motion.md#solar-glow) · [여섯 별의 30초 대기 모션](motion.md#star-idle) · [별 6종의 얼굴과 모션 비교](motion.md#star-shapes) · [솔라 화면별 표시 크기](motion.md#solar-sizes) · [솔라 Lv.1~6 성장 비교](motion.md#solar-growth) · [솔라 대표 감정 5종 비교](motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 시선과 감정색 비교](motion.md#solar-demo) · [작은 별에서도 읽히는 표정 6쌍](art-icons.md#face-variants-21)과 [선물을 알아보고 뛰어오른 뒤 미소가 남는 과정](motion.md#star-timing-21)을 함께 본다. [제안 근거](../sources.md#star-expression-21) · 게임 미적용
+[교감 성능 비교](motion.md#star-perf337) · [교감 테스트판 검증](motion.md#star-preview-live) · [iPhone 실측과 적용 검토](motion.md#star-device-live) · [밀집도와 반복 교감](motion.md#star-density-live) · [가까운 친구의 반응](motion.md#star-neighbor-live) · [선택과 직접 교감](motion.md#star-touch-live) · [50종 성장 비교](motion.md#star-growth-live) · [여섯 별의 표정과 빛](motion.md#star-room-live) · [솔라 다섯 감정 적용](motion.md#star-solar-live) · [게임 적용 전 통합 설계](motion.md#star-integration) · [밀집도별 생활](motion.md#star-habitat) · [여섯 별의 생활](motion.md#star-life) · [주변 별의 공감](motion.md#star-neighbor) · [자연 행동과 여운](motion.md#star-rest) · [성장별 답례](motion.md#star-age) · [여섯 별의 답례](motion.md#star-reply) · [두 번의 손길](motion.md#star-touch) · [한 별에 집중하기](motion.md#star-focus) · [성격별 떠오르기](motion.md#star-tempo) · [패널 위로 떠오르기](motion.md#star-lift) · [은하계와 교감 패널](motion.md#star-room) · [34px 표정 비교](motion.md#star-compact) · [모션 종합 검증](motion.md#star-audit) · [먼저 건네는 인사](motion.md#star-encounter) · [성운 속 두 별](motion.md#star-nebula) · [별 50종의 색과 표정](motion.md#star-profiles) · [여섯 별의 성장 기록](motion.md#star-continuity) · [어린 별 색과 기쁨](motion.md#star-palette) · [어린 별 50종](motion.md#star-nursery) · [밀집 비교](motion.md#star-density) · [솔라의 성장과 빛](motion.md#solar-radiance) · [여섯 별의 감정과 빛](motion.md#star-reactions) · [눈 표정 12종](motion.md#star-eyes) · [여섯 별의 고유 재질](motion.md#star-materials) · [솔라 원근감과 그림자](motion.md#solar-depth) · [여섯 별의 빛과 표정](motion.md#star-light) · [솔라 발광·색감과 눈 모양 비교](motion.md#solar-glow) · [여섯 별의 30초 대기 모션](motion.md#star-idle) · [별 6종의 얼굴과 모션 비교](motion.md#star-shapes) · [솔라 화면별 표시 크기](motion.md#solar-sizes) · [솔라 Lv.1~6 성장 비교](motion.md#solar-growth) · [솔라 대표 감정 5종 비교](motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 시선과 감정색 비교](motion.md#solar-demo) · [작은 별에서도 읽히는 표정 6쌍](art-icons.md#face-variants-21)과 [선물을 알아보고 뛰어오른 뒤 미소가 남는 과정](motion.md#star-timing-21)을 함께 본다. [제안 근거](../sources.md#star-expression-21) · 게임 미적용
 
 ## 테스트 반영 · 튜토리얼 분리 (2026-12-13)
 [나리 오늘과 보관함 다시 읽기](screens.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).
@@ -60,7 +64,7 @@
 「별이 머무는 곳」 게임 화면의 색상·글자·여백·모션 기준과 컴포넌트, 화면별 적용 기록을 주제별로 나눠 정리합니다.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-22
+- 최종 수정일: 2026-12-23
 - 출처: 하위 문서의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)를 내용 변경 없이 주제별 문서로 나눴습니다.
 
 ## 한눈에 보기

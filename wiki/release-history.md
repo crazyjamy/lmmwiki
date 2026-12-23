@@ -6,6 +6,25 @@
 
 # 배포 이력
 
+<a id="public71"></a>
+
+## 2026-12-22 · 공개 71 · 앱 상태 표시줄 아래 상점 탭 고정
+
+프로젝트 담당자가 실기기 iOS 앱에서 상점 분류 탭이 위에 고정될 때 시간·LTE 표시와 겹치고, 탭 위로 목록 글자가 비치는 화면을 보고했다. 앱은 `viewport-fit=cover`로 상태 표시줄 영역까지 그리는데, 탭이 `top: 0`에 고정되어 있었다. 담당자가 시뮬레이터에서 수정본을 확인한 뒤 공개를 승인했다.
+
+테스트판 [065478c](https://github.com/crazyjamy/dustgame/commit/065478c)·[45a82d2](https://github.com/crazyjamy/dustgame/commit/45a82d2)를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [570c6e7](https://github.com/crazyjamy/dustgame/commit/570c6e7)·[7c45bba](https://github.com/crazyjamy/dustgame/commit/7c45bba)이고, 빌드 값은 별도 커밋 [c3976f1](https://github.com/crazyjamy/dustgame/commit/c3976f1)에 넣었다.
+
+- 바뀐 점:
+  - 상점 분류 탭을 `top: env(safe-area-inset-top, 0px)`에 고정한다. 웹 브라우저에서는 이 값이 0px이라 위치가 이전과 같다.
+  - 고정된 동안 상태 표시줄 뒤 영역을 탭과 같은 색으로 불투명하게 덮는다. 탭 줄은 가로 스크롤 영역이라 `::before`가 잘려서 위쪽 `box-shadow`를 쓴다.
+  - 고정 여부는 계산된 `top` 값과 비교해 판단한다.
+  - 디자인 가이드(`COMPONENT-GUIDE.md`)에 상태 표시줄 영역 고정 기준을 추가했다.
+- 빌드: 1.13.81-7c45bbae-public.71 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51016291099) · [검증 자료](sources.md#public71)
+- 공개판 `npm test`: 1124/1124 · `build:web` 진입 파일 `game-6b8e7d7a1d219558.mjs` · 디자인 브라우저 검사 10환경 통과
+- iOS 앱: 담당자 작업 폴더를 공개 71로 맞추고 `npm run ios:sync` 후 시뮬레이터(iPhone 18 Pro)에 Debug 빌드 설치. 실기기·TestFlight는 담당자가 Xcode로 진행한다.
+
+테스트판은 [d1a2f3f](https://github.com/crazyjamy/dustgame/commit/d1a2f3f)로 공개 71을 병합하고 테스트판 전용 빌드·캐시 값을 유지했다(병합 전후 파일 차이 0, `npm test` 1146/1146). [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/EjL6oohqN68pS7NMQgSUzvnuTayj)
+
 <a id="public70"></a>
 
 ## 2026-12-22 · 공개 70 · 은하계 지평선과 작은 상점

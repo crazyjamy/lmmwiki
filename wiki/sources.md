@@ -6,6 +6,31 @@
 
 # 자료 목록과 출처
 
+<a id="star-perf337-source"></a>
+
+## 2026-12-23 · 교감 성능 측정 3-37A
+
+[요청 원문](../raw/2026-12-23-star-performance/request.md) · [재현 스크립트](../scripts/measure-star-337.mjs) · [회차별 측정값](../raw/2026-12-23-star-performance/measurements.txt) · [비교표](design/motion.md#star-perf337)
+
+- [테스트판 소스](https://github.com/crazyjamy/dustgame/commit/bad59f069fb51415056515330988edcdc7acaa0a)로 만든 game-cfdbad59d65b47d2.mjs와 Vercel 응답이 바이트 단위로 일치했다. 성능 측정은 로컬 모듈을 사용했다.
+- [밀집도 검사](https://github.com/crazyjamy/dustgame/blob/bad59f069fb51415056515330988edcdc7acaa0a/scripts/check-room-density.mjs)의 denseRewards 장면에서 첫 9·24·50마리를 남기고 반짝이 1개와 친구 쌍 1개를 설정했다. 매회 새 Chrome 세션에서 1초 준비 후 2.4초 대기, 솔라 선택과 2.1초 뒤 재선택을 포함한 6.8초를 기록했다. 입력은 pointerdown·pointerup과 프로그램 클릭으로 모사했다.
+- normal은 기본 설정이다. clear는 배경 흐림만 CSS로 해제하고 dark는 mountRoomLight 호출만 생략했다. off는 게임의 효과 끄기 설정이다. 두 단일 효과 비교는 검사 중에만 적용했다. 측정 순서는 표 위에서 아래로 한 번, 역순으로 한 번이다.
+- 각 구간의 첫 간격을 제외했다. clicks는 클릭부터 두 번째 화면 갱신 콜백까지의 시간이다. cpu는 Chrome DevTools Protocol의 Performance.getMetrics 차이를 ms로 변환했다. TaskDuration에 다른 하위 항목이 포함되므로 합산하지 않는다.
+
+<a id="public71"></a>
+
+## 2026-12-22 · 공개 71 앱 상태 표시줄 상점 탭 대조
+
+| 항목 | 결과 |
+| --- | --- |
+| 보고 화면 | 담당자 실기기 iOS 앱 스크린샷. 고정된 상점 분류 탭 이름이 시간·LTE 표시와 겹치고 탭 위로 설치물 이름이 비침 |
+| 공개판 커밋 | 공개 70(`09ca687`) 다음 커밋 3개. 2개는 테스트판 cherry-pick(`-x` 표기 있음), 1개는 빌드 값 |
+| 자동 검사 | 공개판 `npm test` 1124/1124, 테스트판 1138/1138(병합 후 1146/1146), 디자인 브라우저 검사 한영 × 390·430·1280 등 10환경 통과 |
+| 안전 영역 흉내 | 로컬 Chrome 390px에서 위쪽 안전 영역을 47px로 두고 스크롤: 탭 `top` 47px·고정 표시, 위 47px 영역 불투명(`rgb(from … / 1)`), 맨 위로 돌아오면 고정 해제 |
+| 실서버 | `VERSION.json` = `1.13.81-7c45bbae-public.71`, `shop-compact.css?v=ux14-3-sky70-safetop` 연결. 390px 상점 스크롤 시 탭 `top` 0px·고정, 위쪽 그림자 0px |
+| iOS 시뮬레이터 | 담당자 작업 폴더 `ios:sync` 후 설치본 `VERSION.json` public.71, `shop-compact.css`에 안전 영역 규칙 포함 |
+| 미확인 | 실기기 재확인(담당자가 수정본을 시뮬레이터에서 확인함), Android |
+
 <a id="shop-story-keep"></a>
 
 ## 2026-12-22 · 설치물 이야기 버튼 유지
@@ -1717,7 +1742,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 2026-11-27 · 제니의 사진과 개발 위키 반영 요청을 바탕으로 공개 작성자명과 캐릭터 설정을 확정했다.
 
 - 기준 날짜: 2026-11-24 · v1.13.75
-- 최종 수정일: 2026-12-22
+- 최종 수정일: 2026-12-23
 - 출처: 아래 원본 자료. 문서에 날짜가 없으면 보관일과 작성일을 구분합니다.
 
 | ID | 자료 | 자료 작성일 | 보관일 | 성격과 확인 범위 |
