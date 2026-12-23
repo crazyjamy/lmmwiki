@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#f5f5ff;font:16px/1.55 system-ui,sans-serif;word-break:keep-all}
+main{width:min(100%,660px);margin:auto;padding:24px 18px}
+a{color:#bad0ff;text-underline-offset:4px}
+header,nav,footer,.time{display:flex;gap:8px;align-items:center;justify-content:space-between}
+header span{border:1px solid #536098;color:#c8cfff;padding:3px 10px;border-radius:32px;font-size:.85em}
+h1{margin:22px 0 4px;font-size:clamp(25px,5vw,34px)}
+p{margin:0 0 20px;color:#c4d0ef}
+button{flex:1;cursor:pointer;font:inherit;font-weight:600;color:inherit;background:#1d2949;border:1px solid #43557d;min-height:44px;padding:8px 4px;border-radius:14px}
+button[aria-pressed=true],#pause{color:#302133;background:#ffdc9e;border-color:#ffdc9e}
+.scenes{margin:12px 0 14px;border-bottom:1px solid #39496d}
+.scenes button{border:0;border-radius:0;border-bottom:2px solid transparent;background:transparent;color:#abbad9}
+.scenes button[aria-pressed=true]{border-color:#ffe0ae;color:#ffe0ae}
+section{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+article{position:relative;text-align:center;isolation:isolate;border:1px solid #39496d;border-radius:22px;background:radial-gradient(ellipse at 50% 110%,#26385e,transparent 70%),#121a31}
+article:before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:-1;background-image:radial-gradient(#fffffb77 1px,transparent 1.4px),radial-gradient(#bbcaff55 1px,transparent 1.3px);background-position:0 0,24px 27px;background-size:89px 113px,73px 61px}
+h2{font-size:1em;margin:15px auto 0;color:#d4def6}.warm h2{color:#ffda99}
+.art{height:clamp(160px,39vw,260px);display:grid;place-items:center}
+.art svg{overflow:visible;width:min(72%,174px);position:static!important}
+.small .art svg{width:52px}
+.time{margin:12px 0 8px;gap:14px;color:#cedbfc;font-variant-numeric:tabular-nums}
+input{width:100%;min-width:0;accent-color:#ffda99;height:36px;cursor:pointer}output{white-space:nowrap}
+#note{margin:17px 0 14px;color:#fff1d8}small{display:block;color:#aebfdd;border-top:1px solid #354463;padding-top:14px}
+@media(max-width:480px){body{font-size:14px}main{padding:14px 12px}footer,section{gap:5px}footer button{font-size:13px}h1{margin-top:12px}}
+/* Keep both columns on the same review clock. */
+.dust-room *{transition:none!important}
+.warm .fairy-pose{transform-origin:26px 38px}
+.warm .moa-right{transform-origin:26px 38px}
+.warm .lumi-star{transform-origin:37px 13px}
+.warm .nari-gem{transform-origin:43px 29px}
+.warm .new-face{display:none}
+.warm.expressive .new-face{display:inline}
+.warm.expressive :is(.fairy-expression,.fairy-base,.nari-wink){display:none!important}
+button:disabled{opacity:.55;cursor:default}

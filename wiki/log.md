@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-23 · 세 요정 환영 동작 비교 시안
+
+[6단계 점검표](design/motion.md#guide-review-6)에 [재방문과 보상 수령 시안](../docs/design-examples/guide-welcome/index.html)과 [저장 비교 결과](sources.md#guide-welcome)를 추가했다. 기존 기록으로 요정별 친밀도를 구분하기 어려워 게임 자동 적용은 보류했다.
+
 ## 2026-12-23 · 아침 기지개와 밤 하품을 테스트판에 적용
 
 [5단계 점검표](design/motion.md#guide-review-5)에 [시간대별 비교 화면](../docs/design-examples/guide-routine/index.html)과 [검증 기록](sources.md#guide-routine)을 추가했다. 공개 게임은 변경하지 않았다.

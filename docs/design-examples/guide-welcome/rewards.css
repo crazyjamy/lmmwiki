@@ -1,0 +1,175 @@
+:root {
+  --motion-easing-step-end: step-end;
+  --motion-nari-celebrate: 2700ms;
+  --motion-lumi-return: 2700ms;
+  --motion-moa-collect: 2700ms;
+}
+/* Moa's saved collect-all response. Keep the badge and the hit target stationary. */
+.room-fairy .comet-moa[data-mood="proud"] .moa-freckles { display: inline; }
+.room-fairy .comet-moa[data-mood="proud"] .moa-warm { stop-color: var(--moa-gold); }
+.room-fairy .comet-moa[data-mood="proud"] .moa-left { translate: -3px 1px; rotate: 42deg; }
+.room-fairy .comet-moa[data-mood="proud"] .moa-right { translate: 3px 1px; rotate: -42deg; }
+.room-fairy .moa-glint { transform-origin: 30px 17px; }
+.room-fairy .moa-rest { transform-origin: 22px 43px; }
+.dust-room .room-fairy .comet-moa :is(.moa-left,.moa-right,.moa-tail) { stroke: none; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .room-fairy .comet-moa[data-mood="proud"] {
+    --moa-response: var(--motion-moa-collect) var(--motion-easing-gesture) var(--moa-elapsed) both;
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy .comet-moa[data-mood="proud"] .moa-warm {
+    stop-color: var(--moa-base);
+    animation: moa-gold var(--moa-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy .comet-moa[data-mood="proud"] .moa-rest {
+    animation: moa-proud var(--moa-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy .comet-moa[data-mood="proud"] .moa-glint {
+    animation: moa-glint var(--moa-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy .comet-moa[data-mood="proud"] .moa-star {
+    animation: moa-heart var(--moa-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy .comet-moa[data-mood="proud"] .moa-spark {
+    animation: moa-spark var(--moa-response);
+  }
+}
+@keyframes moa-gold {
+  8% { stop-color: var(--moa-base); }
+  34%, 64% { stop-color: var(--moa-gold); }
+}
+@keyframes moa-proud {
+  0%, 8%, 93%, 100% { scale: 1; rotate: 0deg; }
+  16% { scale: 1.03 .95; }
+  39% { scale: 1.025 1.055; rotate: -4deg; }
+  55% { scale: 1.01 1.035; rotate: 2deg; }
+}
+@keyframes moa-glint {
+  0%, 34%, 78%, 100% { translate: 0 0; rotate: 0deg; scale: 1; }
+  53% { translate: 1px -1.5px; rotate: 18deg; scale: 1.4 1.55; }
+}
+@keyframes moa-heart {
+  0%, 24%, 87%, 100% { scale: 1; rotate: 0deg; }
+  46% { scale: 1.36; rotate: -10deg; }
+  62% { scale: 1.1; rotate: 4deg; }
+}
+@keyframes moa-spark {
+  0%, 20%, 90%, 100% { translate: 0 0; opacity: 1; }
+  55% { translate: 2px -2px; opacity: 0; }
+  60% { translate: -3px 2px; opacity: 0; }
+}
+
+/* A saved return plays once after the report closes. Leave the door and count in place. */
+.keeper-character [data-fairy="keeper"] { overflow: visible; pointer-events: none; }
+.keeper-character [data-fairy="keeper"] :is(.lumi-left,.lumi-right) { stroke: none; }
+.keeper-character [data-homecoming] .lumi-light { stop-color: #acf0ff; }
+.keeper-character [data-homecoming] .lumi-left { translate: 4.3px -2.5px; }
+.keeper-character [data-homecoming] .lumi-right { translate: -4.3px -2.5px; }
+.keeper-character [data-homecoming] .lumi-wings {
+  transform-origin: 23px 34px;
+  scale: 1.1 1.16;
+}
+.keeper-character [data-homecoming] .lumi-star { transform-origin: 37px 13.5px; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] {
+    --lumi-response: var(--motion-lumi-return) var(--motion-easing-gesture) var(--lumi-elapsed) both;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] .fairy-attitude {
+    animation: lumi-rise var(--lumi-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] .lumi-wings {
+    animation: lumi-open var(--lumi-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] .lumi-left {
+    animation: lumi-left var(--lumi-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] .lumi-right {
+    animation: lumi-right var(--lumi-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] .lumi-light {
+    animation: lumi-moonlight var(--lumi-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] .lumi-star {
+    animation: lumi-beacon var(--lumi-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character [data-homecoming] .lumi-dust {
+    animation: lumi-dust var(--lumi-response);
+  }
+}
+@keyframes lumi-rise {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  12% { translate: 0 1px; }
+  36% { translate: 0 -2.2px; rotate: -5deg; }
+  65% { translate: 0 -1px; rotate: -2deg; }
+}
+@keyframes lumi-open {
+  0%, 100% { scale: 1; }
+  13% { scale: .94 .87; }
+  32% { scale: 1.16 1.26; }
+  51% { scale: 1.04 1.02; }
+  67% { scale: 1.08 1.16; }
+}
+@keyframes lumi-left {
+  0%, 9%, 94%, 100% { translate: 0 0; }
+  30%, 69% { translate: 4.3px -2.5px; }
+}
+@keyframes lumi-right {
+  0%, 13%, 98%, 100% { translate: 0 0; }
+  35%, 73% { translate: -4.3px -2.5px; }
+}
+@keyframes lumi-moonlight {
+  0%, 100% { stop-color: #77ddff; }
+  30%, 65% { stop-color: #acf0ff; }
+}
+@keyframes lumi-beacon {
+  0%, 12%, 69%, 100% { translate: 0 0; rotate: 0deg; scale: 1; }
+  35% { translate: .8px -1.8px; rotate: 16deg; scale: 1.23 1.32; }
+}
+@keyframes lumi-dust {
+  0%, 28%, 100% { translate: 0 0; opacity: 1; }
+  58% { translate: 6px -4px; opacity: 0; }
+  65% { translate: -3px 2px; opacity: 0; }
+}
+/* Nari celebrates the saved mission after returning to the room. */
+.quest-guide [data-celebrating] .fairy-expression { display: none; }
+.quest-guide [data-celebrating] .nari-wink { display: inline; }
+.quest-guide [data-celebrating] .nari-left { --clap-x: 3.5px; }
+.quest-guide [data-celebrating] .nari-right { --clap-x: -3.5px; }
+.quest-guide [data-celebrating] :is(.nari-left,.nari-right) {
+  translate: var(--clap-x) -2px;
+  stroke: none;
+}
+.quest-guide [data-celebrating] .nari-gem {
+  transform-origin: 43px 29px;
+  scale: 1.18;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .dust-room .quest-guide [data-celebrating] {
+    --nari-response: var(--motion-nari-celebrate) var(--motion-easing-gesture) var(--nari-elapsed) both;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .quest-guide [data-celebrating] :is(.nari-left,.nari-right) {
+    animation: nari-clap var(--nari-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .quest-guide [data-celebrating] .nari-gem {
+    animation: nari-flash var(--nari-response);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .quest-guide [data-celebrating] .fairy-expression {
+    display: inline;
+    animation: nari-smile var(--nari-response);
+    animation-timing-function: var(--motion-easing-step-end);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .quest-guide [data-celebrating] .nari-wink {
+    animation: nari-wink var(--nari-response);
+    animation-timing-function: var(--motion-easing-step-end);
+  }
+}
+@keyframes nari-clap {
+  0%, 94%, 100% { translate: 0 0; }
+  14%, 40%, 67% { translate: calc(-.45 * var(--clap-x)) -1px; }
+  28%, 54% { translate: var(--clap-x) -2px; }
+}
+@keyframes nari-flash {
+  0%, 22%, 44%, 76%, 100% { scale: 1; rotate: 0deg; }
+  32%, 58% { scale: 1.42; rotate: 22deg; }
+}
+@keyframes nari-smile { 0%, 52%, 85%, 100% { opacity: 1; } 56%, 81% { opacity: 0; } }
+@keyframes nari-wink { 0%, 52%, 85%, 100% { opacity: 0; } 56%, 81% { opacity: 1; } }

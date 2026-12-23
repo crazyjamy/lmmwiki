@@ -1,0 +1,1 @@
+PASS 18 comparisons, seek, 52px, 0.5x, pause, resume, reduced

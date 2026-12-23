@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="guide-welcome"></a>
+
+## 2026-12-23 · 세 요정 모션 6단계 시안과 저장 기록 검토
+
+[게임 기준 743423e](https://github.com/crazyjamy/dustgame/tree/743423ecb2acfd84b3c942f57039e9015612edd3/web) · [점검표](design/motion.md#guide-review-6) · [장면 6종](design/art-icons.md#guide-welcome)
+
+- `web/economy.mjs`의 `fairyOwned`는 모아 보유 여부다. `moaGold`는 당일 첫 골드 보너스 정산용이며 개별 수령과 모두 받기가 공유한다. `web/star-trips.mjs`와 `web/adventures.mjs`의 `adventureCount`는 탐험을 완료할 때 증가한다. `web/dust.mjs`의 `nariObservation`은 관측 엽서 진행도 0~2로, 누락 시 `web/star-lifecycle.mjs`에서 0으로 복원한다.
+- [저장 비교 코드](../raw/2026-12-23-guide-welcome/welcomecheck.mjs) · [결과](../raw/2026-12-23-guide-welcome/welcomechecks.txt) · 게임 루트에서 합성한 신규·진행·엽서 항목 누락·내보낸 파일 복원 상태로 기본 환영과 종료를 확인했다. 신규 방에는 미보유 모아가 나오지 않았다. 나머지 세 상태에서 같은 행동을 각각 실행하니 골드 모두 받기 후 골드 62, 탐험 보상 수령 후 골드 65와 탐험 7회, 임무 보상 수령 후 램프 보유로 일치했다. 각 반응 재생 전후 저장값도 같았다. 실제 이용자의 과거 저장 파일은 사용하지 않았다.
+- `node --test tests/fairy-*.test.mjs tests/save-lock.test.mjs` 28건 통과, 실패·건너뜀 0건. 게임 변경과 신규 게임 배포는 없다.
+- [브라우저 검사 코드](../raw/2026-12-23-guide-welcome/checkwelcome.mjs) · [검사 결과](../raw/2026-12-23-guide-welcome/welcome-ui-check.txt) · [위키 비교 화면](../docs/design-examples/guide-welcome/index.html)은 게임 SVG와 기본 반응 코드를 사용한다. 오른쪽의 표정과 추가 동작은 시안이다. 320·375·980px에서 요정 3명과 장면 2종을 조합한 18개 화면을 확인했다. 루미의 손을 가슴 쪽으로 옮기고 나리의 고리가 입을 가리지 않도록 낮췄다. 52px, 시간 이동, 일시정지·재생, 반속, 동작 줄이기도 확인했다. 실기와 게임 내 친밀도 판정은 검증 대상에 포함하지 않았다.
+
 <a id="guide-routine"></a>
 
 ## 2026-12-23 · 세 요정 모션 5단계 검증

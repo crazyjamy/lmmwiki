@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-23 · [세 요정 모션 6단계](design/motion.md#guide-review-6) 위키 시안 · [기본과 더 반가운 환영 비교하기](../docs/design-examples/guide-welcome/index.html) · [저장 기록 검토](sources.md#guide-welcome)
+
 - 2026-12-23 · [세 요정 모션 5단계](design/motion.md#guide-review-5) 테스트판 적용 · [아침·낮·밤 비교하기](../docs/design-examples/guide-routine/index.html) · [확대 화면](design/art-icons.md#guide-routine)
 
 2026-12-23 · [별 교감 최적화와 30분 검사부터 공개 후 확인까지](sources.md#bond-checks-337)

@@ -303,6 +303,20 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-welcome"></a>
+
+### 2026-12-23 · 다시 만나 반가워 (위키 시안)
+
+[표정과 손짓을 함께 재생하기](../../docs/design-examples/guide-welcome/index.html) · [6단계 점검표](motion.md#guide-review-6)
+
+각 그림의 왼쪽은 테스트판의 기본 반응, 오른쪽은 더 반가운 표정과 손짓을 더한 시안이다. 비교 화면을 375px 너비로 캡처했다. 게임에 친밀도 판정을 추가한 화면은 아니다.
+
+| 요정 | 재방문 | 보상 수령 |
+|---|---|---|
+| 모아 | ![모아의 눈웃음과 손짓](../../raw/2026-12-23-guide-welcome/welcome-visit-fairy.png) | ![골드 모두 받기](../../raw/2026-12-23-guide-welcome/welcome-reward-fairy.png) |
+| 루미 | ![루미의 두 손과 고개 기울이기](../../raw/2026-12-23-guide-welcome/welcome-visit-keeper.png) | ![탐험 보상 받기](../../raw/2026-12-23-guide-welcome/welcome-reward-keeper.png) |
+| 나리 | ![나리의 반짝이는 눈](../../raw/2026-12-23-guide-welcome/welcome-visit-nari.png) | ![임무 보상 받기](../../raw/2026-12-23-guide-welcome/welcome-reward-nari.png) |
+
 <a id="guide-routine"></a>
 
 ### 2026-12-23 · 아침 기지개와 밤 하품 (테스트판)
