@@ -1,0 +1,40 @@
+2026-12-23 KST · 공개 74 · Chrome · 모바일 터치 에뮬레이션, PC 마우스
+npm run build:web · game-56afcebe54623598.mjs
+npm test · 1133 통과 / 0 실패 / 0 건너뜀
+Vercel d8fa092 및 02168cf success · Pages b645969 success
+공개 VERSION.json, galaxy-theme-1.css, live-star-motion.css, 게임 JS가 후보와 바이트 일치
+버전/화면/단계 · 별과 개별 골드의 dust-drift 상태와 시각(ms)
+73 390 start [[['dust-drift', 'running', 1166.5829999989833]], [['dust-drift', 'running', 1166.5829999989833]]]
+73 390 down [[['dust-drift', 'paused', 1283.282999998983]], [['dust-drift', 'running', 1283.282999998983]]]
+73 390 rub [[['dust-drift', 'paused', 1283.282999998983]], [['dust-drift', 'running', 1566.582999998983]]]
+74 390 start [[['dust-drift', 'running', 1299.9779999888035]], [['dust-drift', 'running', 1299.9779999888035]]]
+74 390 down [[['dust-drift', 'paused', 1433.2779999888037]], [['dust-drift', 'paused', 1433.2779999888037]]]
+74 390 rub [[['dust-drift', 'paused', 1433.2779999888037]], [['dust-drift', 'paused', 1433.2779999888037]]]
+74 390 away [[['dust-drift', 'running', 3633.2799999846607]], [['dust-drift', 'running', 3633.2799999846607]]]
+74 390 again [[['dust-drift', 'running', 3916.5799999846613]], [['dust-drift', 'running', 3916.5799999846613]]]
+73 1280 start [[['dust-drift', 'running', 1133.2250000091585]], [['dust-drift', 'running', 1133.2250000091585]]]
+73 1280 hover [[['dust-drift', 'paused', 1249.9590000091587]], [['dust-drift', 'running', 1283.2910000091586]]]
+73 1280 down [[['dust-drift', 'paused', 1249.9590000091587]], [['dust-drift', 'running', 1316.6590000091585]]]
+73 1280 rub [[['dust-drift', 'paused', 1249.9590000091587]], [['dust-drift', 'running', 1466.6250000091586]]]
+74 1280 start [[['dust-drift', 'running', 1149.9159999972674]], [['dust-drift', 'running', 1149.9159999972674]]]
+74 1280 hover [[['dust-drift', 'paused', 1300.0159999972675]], [['dust-drift', 'paused', 1300.0159999972675]]]
+74 1280 leave [[['dust-drift', 'running', 1816.7459999965495]], [['dust-drift', 'running', 1816.7459999965495]]]
+74 1280 down [[['dust-drift', 'paused', 1833.4119999965496]], [['dust-drift', 'paused', 1833.4119999965496]]]
+74 1280 rub [[['dust-drift', 'paused', 1833.4119999965496]], [['dust-drift', 'paused', 1833.4119999965496]]]
+74 1280 away [[['dust-drift', 'running', 5316.699999991435]], [['dust-drift', 'running', 5316.699999991435]]]
+74 1280 again [[['dust-drift', 'running', 5600.021999991435]], [['dust-drift', 'running', 5600.021999991435]]]
+공개 74 · 화면/← 간격/× 간격/닫기 너비·높이(px)/복귀한 제목/닫힘
+pub-en-1280-edge [0, 0, 44, 44] Settings and saves True
+pub-en-1920-edge [0, 0, 44, 44] Settings and saves True
+pub-en-320-edge [0, 0, 44, 44] Settings and saves True
+pub-en-375-edge [0, 0, 44, 44] Settings and saves True
+pub-en-390-edge [0, 0, 44, 44] Settings and saves True
+pub-en-430-edge [0, 0, 44, 44] Settings and saves True
+pub-ko-1280-edge [0, 0, 44, 44] 작은 기록과 설정 True
+pub-ko-1920-edge [0, 0, 44, 44] 작은 기록과 설정 True
+pub-ko-320-edge [0, 0, 44, 44] 작은 기록과 설정 True
+pub-ko-375-edge [0, 0, 44, 44] 작은 기록과 설정 True
+pub-ko-390-edge [0, 0, 44, 44] 작은 기록과 설정 True
+pub-ko-430-edge [0, 0, 44, 44] 작은 기록과 설정 True
+iPhone Safari · 로컬 공개 후보, 스크립트 입력
+{"view":[402,714],"edge":[0,0,44,44],"back":"작은 기록과 설정","closed":true,"gold":true,"before":["running","running"],"hold":["paused","paused"],"after":["running","running"]}

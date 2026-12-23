@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources.md#public74)
+
 2026-12-23 · [모아 손짓과 몸짓 8종](design/art-icons.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)
 
 2026-12-23 · [세 요정의 기본 원화와 성격](design/art-icons.md#fairy-moods) · [표정 도감 24종](../docs/design-examples/fairy-moods/index.html)
