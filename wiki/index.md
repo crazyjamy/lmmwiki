@@ -172,6 +172,8 @@
 
 2026-12-23 · [별과 골드·반짝이 수령 위치](log.md#qa028)
 
+2026-12-23 · [교감 공개 전 점검과 보류 사유](design/motion.md#star-review338)
+
 2026-12-23 · [QA 번호 발급과 QA-027 검증 대기](log.md#qa027) · [진행 목록](qa.md#issues)
 
 2026-12-23 · [iPhone에서 별 50마리와 30분 연속 교감](design/motion.md#star-soak337)
