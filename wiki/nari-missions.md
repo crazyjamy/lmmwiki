@@ -6,6 +6,8 @@
 
 # 별빛 임무지기 나리
 
+2026-12-23 · 6단계까지의 임무 개편은 [공개 78](release-history.md#public78)에 반영했다.
+
 <a id="nari-phase6"></a>
 
 ## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)

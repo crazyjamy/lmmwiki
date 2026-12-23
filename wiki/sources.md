@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="nari-public78"></a>
+
+## 2026-12-23 · [나리 공개 78](release-history.md#public78) 브라우저 검증
+
+공개 URL에 격리된 Chrome 테스트 기록으로 진입해 시작 버튼과 나리를 눌렀다. scripts/check-nari-*.mjs 6종 모두 성공했다.
+
+- [focus](../raw/2026-12-23-nari-public78/focus.txt) 28건에서 상단 행동 1개가 스크롤 없이 보였다. [scroll](../raw/2026-12-23-nari-public78/scroll.txt) 12건에서 나리·단서·설치물·성장 지도 끝까지 도달했다. [return](../raw/2026-12-23-nari-public78/return.txt) 6건에서 복귀 알림 중 나리를 열었다.
+- [journey](../raw/2026-12-23-nari-public78/journey.txt) · [growth](../raw/2026-12-23-nari-public78/growth.txt) · [rewards](../raw/2026-12-23-nari-public78/rewards.txt) 각 4개 한영 화면 조합에서 행성 고리 수령, 강화 확인·취소, 장식 획득과 재접속 후 중복 수령 방지를 확인했다.
+- 공개판은 모의 터치와 휠로 검사했다. 실제 손가락 스와이프는 미확인이다. [아이폰 Safari 기록](sources.md#nari-phase6)은 배포 전 테스트판에 해당한다.
+
 <a id="guide-follow"></a>
 
 ## 2026-12-23 · 세 요정 모션 3단계 검증

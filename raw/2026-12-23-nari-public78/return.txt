@@ -1,0 +1,6 @@
+320 ko { x: 282, y: 375, gap: 8, hit: true, fits: true }
+375 en { x: 337, y: 562, gap: 8, hit: true, fits: true }
+402 ko { x: 364, y: 609, gap: 8, hit: true, fits: true }
+700 ko { x: 662, y: 695, gap: 107, hit: true, fits: true }
+768 en { x: 697.5, y: 654.5, gap: 27, hit: true, fits: true }
+1280 ko { x: 1209.5, y: 594.5, gap: 27, hit: true, fits: true }

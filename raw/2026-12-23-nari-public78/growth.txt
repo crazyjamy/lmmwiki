@@ -1,0 +1,16 @@
+375 chosen 내가 고른 별 움브라의 단서 포근 1/1 특별 1/1 혜성 얼음 5/5  조합에 필요한 재료가 모두 있어요.  별 단서 보기 다른 일 보기
+375 upgrade 지금 할 일 행성 고리 Lv.2 강화하기 설치물 보유 비용 준비 3 강화 강화 비용 · 100골드 쉼터의 기억 조각 해금 강화 효과 보기 다른 일 보기
+375 memory 지금 할 일 작은 쉼터의 기억 읽은 이야기 2/5 3 4 5  다음 이야기 · 고리의 작은 조각들  다섯 편을 읽으면 귀가의 별모빌 이야기 읽기 다른 일 보기
+OK 375 ko
+320 chosen My star goal Umbra · Clues Cozy 1/1 Special 1/1 Comet ice 5/5  All ingredients are ready.  View star clues Another task
+320 upgrade Next step Upgrade Planet Ring to Lv.2 Owned Gold ready 3 Upgrade Upgrade · 100 gold Unlock a shelter memory piece Preview upgrade Another task
+320 expansion Next step Expand to galaxy Lv.4 Gold 100/2400 or Sparkles 6/480  Collect gold or pet a star for sparkles.  Pet a star Another task
+OK 320 en
+390 chosen 내가 고른 별 움브라의 단서 포근 1/1 특별 1/1 혜성 얼음 5/5  조합에 필요한 재료가 모두 있어요.  별 단서 보기 다른 일 보기
+390 upgrade 지금 할 일 행성 고리 Lv.2 강화하기 설치물 보유 비용 준비 3 강화 강화 비용 · 100골드 쉼터의 기억 조각 해금 강화 효과 보기 다른 일 보기
+390 expansion 지금 할 일 은하계 Lv.51로 확장하기 골드 100/62830 또는 반짝이 6/11625  골드를 모으거나 별을 쓰다듬어 반짝이를 얻어요.  별 쓰다듬기 다른 일 보기
+OK 390 ko
+1280 chosen My star goal Umbra · Clues Cozy 1/1 Special 1/1 Comet ice 5/5  All ingredients are ready.  View star clues Another task
+1280 upgrade Next step Upgrade Planet Ring to Lv.2 Owned Gold ready 3 Upgrade Upgrade · 100 gold Unlock a shelter memory piece Preview upgrade Another task
+1280 expansion Next step Expand to galaxy Lv.4 Gold 100/2400 or Sparkles 6/480  Collect gold or pet a star for sparkles.  Pet a star Another task
+OK 1280 en
