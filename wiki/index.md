@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [3-39 별 위 수령 버튼과 교감 후 복귀](design/motion.md#pickup339) · [QA-028 비교 화면](sources.md#qa028)
+
 2026-12-23 · [별과 골드·반짝이 수령 위치](log.md#qa028)
 
 2026-12-23 · [교감 공개 전 점검과 보류 사유](design/motion.md#star-review338)
