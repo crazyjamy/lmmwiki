@@ -6,6 +6,21 @@
 
 # 자료 목록과 출처
 
+<a id="fairy-soft"></a>
+
+## 2026-12-23 · 세 요정 원화와 움직임 테스트판
+
+[게임 276ef20726334aa377267bf7fd8d70d2aca5e1a5](https://github.com/crazyjamy/dustgame/commit/276ef20726334aa377267bf7fd8d70d2aca5e1a5)의 SVG와 모션 스타일을 사용해 [원화](design/art-icons.md#fairy-soft)와 [비교 화면](../docs/design-examples/fairy-motion/index.html)을 만들었다. 이전 원화는 변경 직전 테스트판 0b5cbee 기준이다. Chrome 375·1080px에서 보상 전환, 0.35배속, 일시정지와 재생, 52px 전환을 확인했다.
+
+`npm test` 1,168개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. 공개 73 유지.
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 별도 저장으로 은하계 진입 후 골드 3개, 탐험 귀환 1건, 임무 보상 4개에 맞춰 세 요정이 웃고 모션 감소 시에도 표정이 유지됐다. 모아를 누르면 골드가 60에서 63으로 늘고 대기로 돌아왔다. 실제 휴대폰과 루미·나리의 수령 후 상태는 미확인이다.
+
+| Chrome | 수령 전 | 모아 수령 후 |
+| --- | --- | --- |
+| 375px 한국어 | [준비](../docs/design-examples/fairy-motion/softReady375.png) | [대기](../docs/design-examples/fairy-motion/softWait375.png) |
+| 1280px 영어 | [준비](../docs/design-examples/fairy-motion/softReady1280.png) | [대기](../docs/design-examples/fairy-motion/softWait1280.png) |
+
 <a id="room346"></a>
 
 ## 2026-12-23 · 3-46 공개 73 기반 통합 검사

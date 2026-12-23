@@ -1,0 +1,525 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>세 요정의 움직임 비교</title>
+<style>
+/* Material 3 web duration and easing scales. Keep duration literals in ms for JS consumers. */
+:root {
+  --motion-duration-short1: 50ms;
+  --motion-duration-short2: 100ms;
+  --motion-duration-short3: 150ms;
+  --motion-duration-short4: 200ms;
+  --motion-duration-medium1: 250ms;
+  --motion-duration-medium2: 300ms;
+  --motion-duration-medium3: 350ms;
+  --motion-duration-medium4: 400ms;
+  --motion-duration-long1: 450ms;
+  --motion-duration-long2: 500ms;
+  --motion-duration-long3: 550ms;
+  --motion-duration-long4: 600ms;
+  --motion-duration-extra-long1: 700ms;
+  --motion-duration-extra-long2: 800ms;
+  --motion-duration-extra-long3: 900ms;
+  --motion-duration-extra-long4: 1000ms;
+
+  --motion-easing-standard: cubic-bezier(.2, 0, 0, 1);
+  --motion-easing-standard-decelerate: cubic-bezier(0, 0, 0, 1);
+  --motion-easing-standard-accelerate: cubic-bezier(.3, 0, 1, 1);
+  --motion-easing-emphasized: var(--motion-easing-standard);
+  --motion-easing-emphasized-decelerate: cubic-bezier(.05, .7, .1, 1);
+  --motion-easing-emphasized-accelerate: cubic-bezier(.3, 0, .8, .15);
+  --motion-easing-linear: linear;
+
+  /* Shared controls and reading effects retain their play-tested timings. */
+  --motion-press: 80ms;
+  --motion-settle: 160ms;
+  --motion-state: 180ms;
+  --motion-nav-selection: 340ms;
+  --motion-icon-gesture: 420ms;
+  --motion-icon-stagger: 40ms;
+  --motion-icon-rest: 70ms;
+  --motion-command-reflection: 480ms;
+  --motion-postcard-reveal: 1250ms;
+  --motion-story-shimmer: 2000ms;
+  --motion-cue-shimmer: 3200ms;
+  --motion-easing-settle: ease-out;
+  --motion-easing-state: ease;
+  --motion-easing-gesture: ease-in-out;
+  --motion-easing-nav-selection: cubic-bezier(.22, .8, .32, 1);
+
+  /* Game effects and their synchronized animation phases. */
+  --motion-adventure-hop: 1200ms;
+  --motion-birth-infinity: 4000ms;
+  --motion-blink: 5800ms;
+  --motion-character-dance: 2000ms;
+  --motion-character-knead: 2200ms;
+  --motion-character-notes: 2000ms;
+  --motion-character-notes-slow: 5000ms;
+  --motion-character-peek: 4000ms;
+  --motion-character-roll: 4800ms;
+  --motion-character-sleep: 5000ms;
+  --motion-cozy-eyes: 5000ms;
+  --motion-currency-flight: 660ms;
+  --motion-currency-gain-fade: 1350ms;
+  --motion-daily-sparkle-arrive: var(--motion-duration-extra-long1);
+  --motion-dust-breathe: 3000ms;
+  --motion-dust-drift: 20000ms;
+  --motion-dust-float: 3400ms;
+  --motion-easing-check: cubic-bezier(.3, 0, .3, 1);
+  --motion-easing-currency-flight: cubic-bezier(.28,.2,.38,1);
+  --motion-easing-nav-drop: cubic-bezier(.33,.12,.24,1);
+  --motion-easing-step-end: step-end;
+  --motion-europa-lean: var(--motion-duration-long4);
+  --motion-fairy-float: 3000ms;
+  --motion-fairy-float-slow: 3500ms;
+  --motion-fairy-wings: var(--motion-duration-extra-long2);
+  --motion-friend-dance: 1600ms;
+  --motion-galaxy-star-drift: 120000ms;
+  --motion-galaxy-star-drift-far: 84000ms;
+  --motion-glow-breathe: 2700ms;
+  --motion-glow-orbit-busy: var(--motion-duration-extra-long4);
+  --motion-glow-ring: 2700ms;
+  --motion-glow-twinkle: 2700ms;
+  --motion-gold-coin-spin: 3000ms;
+  --motion-happy-squish: var(--motion-duration-long1);
+  --motion-happy-squish-idle: 850ms;
+  --motion-heart-float: 1500ms;
+  --motion-hold-intent: 650ms;
+  --motion-instant: 0ms;
+  --motion-memory-sway: 6000ms;
+  --motion-merge-arrive: var(--motion-duration-extra-long1);
+  --motion-mission-page-turn: 4200ms;
+  --motion-mission-wing-flap: 1500ms;
+  --motion-mix-pulse: var(--motion-duration-extra-long1);
+  --motion-nav-drop-in: 480ms;
+  --motion-nav-drop-rest: 68ms;
+  --motion-nav-drop-stagger: 36ms;
+  --motion-orbit: 1400ms;
+  --motion-orbit-offset-second: -450ms;
+  --motion-orbit-offset-third: -900ms;
+  --motion-pet-curl: var(--motion-duration-extra-long4);
+  --motion-pet-hop: var(--motion-duration-extra-long1);
+  --motion-pet-peek: var(--motion-duration-extra-long3);
+  --motion-pet-peek-invite: 850ms;
+  --motion-pet-rock: var(--motion-duration-extra-long2);
+  --motion-pet-rock-reply: 420ms;
+  --motion-pet-roll: 750ms;
+  --motion-pet-settle: var(--motion-duration-extra-long3);
+  --motion-pet-turn: 650ms;
+  --motion-portrait-hop: 520ms;
+  --motion-portrait-hop-reply: 380ms;
+  --motion-portrait-look: 320ms;
+  --motion-portrait-peek: 1150ms;
+  --motion-rare-breathe: 5000ms;
+  --motion-rg-twinkle: 4000ms;
+  --motion-room-drift-base: 10000ms;
+  --motion-room-drift-step: 1300ms;
+  --motion-room-phase-step: -1700ms;
+  --motion-rub-progress: 90ms;
+  --motion-rub-squish: 340ms;
+  --motion-rub-squish-slow: 420ms;
+  --motion-selection-glow: 2800ms;
+  --motion-sleep-breathe: 4000ms;
+  --motion-soft-wobble: 2800ms;
+  --motion-soft-wobble-slow: 3000ms;
+  --motion-trip-arrival: var(--motion-duration-medium3);
+  --motion-trip-homecoming: var(--motion-duration-extra-long1);
+  --motion-window-twinkle-offset: -600ms;
+
+  /* Component + action. Each value pairs a duration with its easing curve. */
+  --motion-button-hover: var(--motion-duration-short2) var(--motion-easing-settle);
+  --motion-button-scale: .95;
+  --motion-secondary-label-scale: var(--motion-button-scale);
+  --motion-button-press: var(--motion-press) var(--motion-easing-settle);
+  --motion-button-release: var(--motion-settle) var(--motion-easing-settle);
+  --motion-button-state: var(--motion-state) var(--motion-easing-state);
+  --motion-star-hover: var(--motion-duration-short2) var(--motion-easing-settle);
+  --motion-star-press: var(--motion-press) var(--motion-easing-settle);
+  --motion-content-enter: var(--motion-duration-short3) var(--motion-easing-standard-decelerate);
+  /* Popup sections share the content arrival curve and cap the last start time. */
+  --motion-section-enter: var(--motion-content-enter);
+  --section-lead: 0ms;
+  --motion-section-stagger: var(--motion-duration-short1);
+  --motion-section-max-delay: var(--motion-duration-short3);
+  --motion-section-start-opacity: .4;
+  --motion-section-offset-y: 3px;
+  --motion-notebook-tabs-hide: var(--motion-duration-short3) var(--motion-easing-standard-accelerate);
+  --motion-notebook-tabs-show: var(--motion-duration-short4) var(--motion-easing-standard-decelerate);
+  --motion-tab-select: var(--motion-duration-short3) var(--motion-easing-settle);
+  --motion-filter-select: var(--motion-duration-short3) var(--motion-easing-settle);
+  --motion-switch-toggle: var(--motion-duration-short3) var(--motion-easing-settle);
+  --motion-field-open: var(--motion-duration-short3) var(--motion-easing-settle);
+  --motion-disclosure-toggle: var(--motion-duration-short3) var(--motion-easing-settle);
+  --motion-modal-enter: var(--motion-duration-medium3) var(--motion-easing-emphasized-decelerate);
+  --motion-modal-exit: var(--motion-duration-short2) var(--motion-easing-standard-accelerate);
+  --motion-blanket-enter: var(--motion-duration-short4) var(--motion-easing-state);
+  --motion-blanket-exit: var(--motion-duration-short2) var(--motion-easing-state);
+  --motion-popup-enter: var(--motion-duration-medium3) var(--motion-easing-settle);
+  --motion-popup-exit: var(--motion-duration-short2) var(--motion-easing-standard-accelerate);
+  --motion-tooltip-enter: var(--motion-duration-short2) var(--motion-easing-settle);
+  --motion-tooltip-exit: var(--motion-duration-short1) var(--motion-easing-state);
+  --motion-toast-enter: var(--motion-state) var(--motion-easing-settle);
+  --motion-toast-exit: var(--motion-duration-short2) var(--motion-easing-state);
+  --motion-check-complete: var(--motion-duration-long3) var(--motion-easing-check);
+  --motion-postcard-tilt: var(--motion-settle) var(--motion-easing-settle);
+  --motion-postcard-highlight: var(--motion-state) var(--motion-easing-settle);
+  --motion-settings-icon: var(--motion-duration-medium2) var(--motion-easing-gesture);
+  --motion-nav-icon-press: var(--motion-duration-short3) var(--motion-easing-settle);
+  --motion-star-label: var(--motion-duration-short4) var(--motion-easing-state);
+  --motion-growth-progress: var(--motion-duration-medium3) var(--motion-easing-state);
+  --motion-button-highlight: var(--motion-duration-short3) var(--motion-easing-state);
+  --motion-toast-base: var(--motion-duration-short4) var(--motion-easing-state);
+  --motion-pet-hint: var(--motion-duration-short3) var(--motion-easing-state);
+  --motion-room-theme: var(--motion-duration-medium4) var(--motion-easing-state);
+  --motion-star-select: var(--motion-duration-medium2) var(--motion-easing-state);
+  --motion-trip-progress: var(--motion-duration-medium2) var(--motion-easing-linear);
+  --motion-furniture-highlight: var(--motion-duration-medium2) var(--motion-easing-state);
+  --motion-star-speech: var(--motion-duration-medium2) var(--motion-easing-state);
+  --motion-merge-feedback: var(--motion-duration-short3) var(--motion-easing-state);
+  --motion-memory-reveal: var(--motion-duration-long2) var(--motion-easing-state);
+  --motion-fairy-hover: var(--motion-duration-short4) var(--motion-easing-settle);
+  --motion-drag-pickup: var(--motion-duration-short2) var(--motion-easing-settle);
+  --motion-drop-target: var(--motion-duration-short2) var(--motion-easing-settle);
+  --motion-field-close: var(--motion-duration-short2) var(--motion-easing-standard-accelerate);
+  --motion-disclosure-close: var(--motion-duration-short2) var(--motion-easing-state);
+
+  /* Feedback windows and direct-manipulation actions. */
+  --motion-pet-invite-window: 2600ms;
+  --motion-pet-reply-display: 850ms;
+  --motion-star-happy-display: 1800ms;
+  --motion-postcard-flip: var(--motion-duration-medium4) var(--motion-easing-gesture);
+  --motion-postcard-touch-linger: var(--motion-state);
+  --motion-tooltip-hover-wait: var(--motion-duration-medium3);
+  --motion-tooltip-leave-grace: var(--motion-duration-short3);
+  --motion-toast-read-time: 2500ms;
+  --motion-scroll-to-target: smooth;
+  --motion-refresh-hint: var(--motion-duration-short2) var(--motion-easing-settle);
+  --motion-choice-change: var(--motion-duration-short3) var(--motion-easing-settle);
+  --motion-input-direct: var(--motion-instant);
+
+  /* Canvas periods and lifetimes are read once when a desk expedition opens. */
+  --motion-desk-walk-cycle: 534ms;
+  --motion-desk-sway-cycle: 628ms;
+  --motion-desk-idle-cycle: 3644ms;
+  --motion-desk-blink-cycle: 4400ms;
+  --motion-desk-blink-hold: 190ms;
+  --motion-desk-item-pulse: 2513ms;
+  --motion-desk-target-pulse: 1131ms;
+  --motion-desk-push-pose: 650ms;
+  --motion-desk-crate-settle: 111ms;
+  --motion-desk-collect-burst: 667ms;
+  --motion-desk-walk-trail: 833ms;
+}
+html:is(.reduce-motion, .simple-effects) { --motion-scroll-to-target: instant; }
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion-scroll-to-target: instant; }
+}
+
+:root { --motion-star-static-expression: 1100ms; }
+
+/* The stagger index belongs to the section, never to its descendants. */
+@property --section-order {
+  syntax: "<integer>";
+  inherits: false;
+  initial-value: 0;
+}
+
+
+.dust-room :is(.room-fairy[data-badge="◉"], .adventure-keeper[data-badge]:not([data-badge=""]), .quest-guide.has-reward) .fairy-joy { display: inline; }
+.dust-room :is(.room-fairy[data-badge="◉"], .adventure-keeper[data-badge]:not([data-badge=""]), .quest-guide.has-reward) .fairy-eyes { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .dust-room .fairy-eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: fairy-blink var(--motion-blink) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character .fairy-eyes { animation-delay: calc(-1 * var(--motion-fairy-float)); }
+  html:not(.reduce-motion, .simple-effects) .dust-room .quest-guide .fairy-eyes { animation-delay: calc(-1 * var(--motion-fairy-wings)); }
+  html:not(.reduce-motion, .simple-effects) .dust-room .quest-guide > svg {
+    animation: nari-listen var(--motion-character-notes-slow) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .keeper-character {
+    animation: lumi-drift var(--motion-blink) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .lumi-wings {
+    transform-origin: 26px 30px;
+    animation: lumi-breathe var(--motion-fairy-float-slow) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .nari-ring {
+    transform-origin: 28px 22px;
+    animation: nari-orbit var(--motion-blink) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .room-fairy > .comet-moa {
+    animation: moa-drift var(--motion-character-notes-slow) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy :is(.moa-left,.moa-right,.moa-star) {
+    transition: translate var(--motion-duration-long1) var(--motion-easing-gesture),
+                rotate var(--motion-duration-long1) var(--motion-easing-gesture),
+                scale var(--motion-duration-long1) var(--motion-easing-gesture);
+  }
+  .room-fairy { --fairy-response: moa-hop; }
+  .adventure-keeper { --fairy-response: lumi-welcome; }
+  .quest-guide { --fairy-response: nari-nod; }
+  html:not(.reduce-motion, .simple-effects) .dust-room :is(.room-fairy[data-badge="◉"], .adventure-keeper[data-badge]:not([data-badge=""]), .quest-guide.has-reward) .fairy-pose {
+    transform-origin: 27px 24px;
+    animation: var(--fairy-response) var(--motion-duration-extra-long4) var(--motion-easing-gesture);
+  }
+}
+@keyframes fairy-blink { 0%, 46%, 50%, 100% { scale: 1; } 48% { scale: 1 .08; } }
+@keyframes nari-listen { 50% { translate: 0 -1.6px; rotate: 1.5deg; } }
+@keyframes nari-orbit { 50% { rotate: 4deg; } }
+@keyframes lumi-drift { 50% { translate: 0 -2.5px; rotate: 2deg; } }
+@keyframes lumi-breathe { 50% { scale: .93 1.04; } }
+@keyframes moa-drift { 50% { translate: 0 -2px; rotate: -1.5deg; } }
+@keyframes moa-hop {
+  12% { translate: 0 .6px; scale: 1.02 .97; }
+  35% { translate: 0 -3px; rotate: 2deg; scale: .99 1.02; }
+  56% { translate: 0 .5px; scale: 1.02 .98; }
+  74% { translate: 0 -1.3px; rotate: -.8deg; }
+}
+@keyframes lumi-welcome { 39% { translate: 0 -2.8px; rotate: 5deg; } 75% { translate: 0 .4px; rotate: -1deg; } }
+@keyframes nari-nod { 28% { translate: 0 1.8px; scale: 1.015 .96; } 51% { translate: 0 -.4px; } 72% { translate: 0 .8px; scale: 1.01 .98; } }
+
+/* Leave room for the gold badge without shifting the button. */
+.dust-room .room-fairy > .comet-moa { position: relative; left: -4px; }
+.room-fairy .moa-left { transform-origin: 16px 38px; }
+.room-fairy .moa-right { transform-origin: 26px 38px; }
+.room-fairy .moa-star { transform-origin: 20.5px 37.5px; }
+.room-fairy[data-badge="◉"] .moa-left { translate: -3px -2px; rotate: 34deg; }
+.room-fairy[data-badge="◉"] .moa-right { translate: 3px -2px; rotate: -34deg; }
+.room-fairy[data-badge="◉"] .moa-star { scale: 1.12; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .room-fairy .moa-tail {
+    transform-origin: 30px 17px;
+    animation: moa-trail var(--motion-character-notes-slow) var(--motion-duration-medium4) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy[data-badge="◉"] .moa-star {
+    animation: moa-shine var(--motion-fairy-float) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy:disabled .moa-rest {
+    transform-origin: 22px 46px;
+    animation: moa-doze var(--motion-dust-drift) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room .room-fairy:disabled .fairy-eyes {
+    animation: moa-eyelids var(--motion-dust-drift) var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion, .simple-effects) .room-fairy:disabled .moa-sleep {
+    animation: moa-sleep var(--motion-dust-drift) var(--motion-easing-gesture) infinite;
+  }
+}
+@keyframes moa-trail { 50% { rotate: 5deg; scale: .99 .97; } }
+@keyframes moa-shine { 50% { rotate: 9deg; opacity: .83; } }
+@keyframes moa-doze { 0%, 54%, 77%, 100% { scale: 1; rotate: 0deg; } 65% { scale: 1.025 .92; rotate: -3deg; } }
+@keyframes moa-eyelids {
+  0%, 17%, 19%, 41%, 43%, 56%, 73%, 91%, 93%, 100% { scale: 1; }
+  18%, 42%, 92% { scale: 1 .12; }
+  56%, 73% { opacity: 1; }
+  58%, 71% { scale: 1 .12; opacity: 0; }
+}
+@keyframes moa-sleep { 0%, 56%, 73%, 100% { opacity: 0; } 58%, 71% { opacity: 1; } }
+
+body{background:#101328;color:#fff;font:16px/1.6 system-ui;margin:0 auto;padding:24px 14px;max-width:900px;word-break:keep-all}h1{font-size:26px;margin:12px 0}p,small,a{color:#c1caef}nav,.former,section{display:flex;gap:10px;justify-content:center;align-items:center}nav{flex-wrap:wrap;position:sticky;top:0;z-index:1;background:#101328;padding:12px 0}nav button{background:#2a3356;color:white;font:inherit;border:1px solid #6975a3;border-radius:22px;min-height:44px;padding:6px 15px}nav button[aria-pressed=true]{background:#dbdeff;color:#101328}article{flex:1;min-width:0;text-align:center;background:#1b2140;border-radius:18px;padding:12px 0}h2{font-size:20px;margin:4px}article button{display:block;margin:auto;background:none;border:none;opacity:1;padding:0;width:95%;height:238px}.former svg{width:65px}.former *{animation:none!important}article button svg{width:min(100%,220px);overflow:visible}.keeper-character{display:block}.small article button svg{width:52px}.small article button{height:100px}.paused *{animation-play-state:paused!important}article a{display:inline-block;padding:10px}button:enabled{cursor:pointer}
+@media(max-width:620px){section{flex-direction:column}article{width:100%}article button{height:188px}article button svg{width:180px}}
+</style>
+<a href="../../wiki/design/art-icons.html#fairy-soft">← 원화와 아이콘</a><h1>세 요정의 움직임 비교</h1><p>작은 그림은 이전 원화입니다. 보상 준비를 눌러 새 동작을 보고 다시 누르면 평소로 돌아갑니다.</p>
+<nav><button aria-pressed="false">보상 준비</button><button aria-pressed="false">느리게</button><button aria-pressed="false">52px</button><button aria-pressed="false">일시정지</button></nav>
+<section class="dust-room"><article><h2>모아</h2><div class="former"><svg class="material-icon fairy-art comet-moa " data-fairy="fairy" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs>
+  <radialGradient id="before-fairy-1" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#693667"/><stop offset=".44" stop-color="#ad476b"/><stop offset=".76" stop-color="#ff8163"/><stop offset=".92" stop-color="#ffc262"/><stop offset="1" stop-color="#fff1ac"/>
+  </radialGradient>
+  <radialGradient id="before-fairy-1-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff5ad"/><stop offset=".38" stop-color="#ffbb6b"/><stop offset=".72" stop-color="#ff7c73" stop-opacity=".62"/><stop offset="1" stop-color="#f2799d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="before-fairy-1-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff7c0"/><stop offset=".32" stop-color="#ffb755"/><stop offset=".67" stop-color="#f17375"/><stop offset="1" stop-color="#ffe59a"/>
+  </linearGradient>
+  <linearGradient id="before-fairy-1-plume" x2=".2" y2="1">
+   <stop stop-color="#fff492"/><stop offset=".22" stop-color="#ff9760"/><stop offset=".51" stop-color="#9d406d"/><stop offset=".77" stop-color="#67316d"/><stop offset="1" stop-color="#ff9e69"/>
+  </linearGradient>
+ </defs>
+ <g class="fairy-pose"><g class="moa-rest">
+  <g stroke="#ffe7a3" stroke-width=".65" fill="url(#before-fairy-1-jelly)">
+   <ellipse cx="20" cy="46" rx="2.8" ry="4.1" transform="rotate(-20 20 46)"/>
+   <ellipse cx="28" cy="45" rx="2.7" ry="3.9" transform="rotate(-26 28 45)"/>
+   <path d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#before-fairy-1)"/>
+  </g>
+  <g class="moa-tail" stroke="#ffdc8c" stroke-width=".8" fill="url(#before-fairy-1-plume)">
+   <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"/>
+   <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
+   <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"/>
+   <ellipse cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#before-fairy-1-jelly)"/>
+   <circle cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"/>
+  </g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#before-fairy-1)" stroke="#ffe7a2" stroke-width=".7"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#before-fairy-1-glow)"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
+  <g fill="#ff5367" opacity=".56"><ellipse cx="10" cy="29" rx="3" ry="1.7"/><ellipse cx="31" cy="29" rx="3" ry="1.7"/></g>
+  <path class="moa-sleep" opacity="0" d="M11.5 25q2.5 2 5 0M24 25q2.5 2 5 0" stroke="#501738" stroke-width="1.5" stroke-linecap="round"/>
+  <g class="fairy-eyes" fill="#431937">
+   <ellipse cx="14" cy="25" rx="2.2" ry="3.6"/><ellipse cx="26.5" cy="25" rx="2.2" ry="3.6"/>
+   <g fill="white"><circle cx="13.4" cy="23.7" r=".92"/><circle cx="25.9" cy="23.7" r=".92"/></g>
+  </g>
+  <g class="fairy-joy" display="none"><path d="M11 25Q14 19 17 25M23.5 25Q26.5 19 29.5 25" stroke="#501738" stroke-linecap="round" stroke-width="2"/></g>
+  <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/>
+  <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width="1"/></g>
+  <g fill="url(#before-fairy-1-jelly)" stroke="#fff1a1" stroke-width=".65">
+   <path class="moa-left" d="M17 40C11 43 10 37 15 35Q20 33 17 40Z"/>
+   <path class="moa-right" d="M25 40C31 44 32 38 26 35Q21 33 25 40Z"/>
+  </g>
+ </g></g></svg><small>이전</small></div><button class="room-fairy" disabled><svg class="material-icon fairy-art comet-moa " data-fairy="fairy" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs>
+  <radialGradient id="fairy-fairy-1" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#693667"/><stop offset=".44" stop-color="#ad476b"/><stop offset=".76" stop-color="#ff8163"/><stop offset=".92" stop-color="#ffc262"/><stop offset="1" stop-color="#fff1ac"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-1-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff5ad"/><stop offset=".38" stop-color="#ffbb6b"/><stop offset=".72" stop-color="#ff7c73" stop-opacity=".62"/><stop offset="1" stop-color="#f2799d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-1-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff7c0"/><stop offset=".32" stop-color="#ffb755"/><stop offset=".67" stop-color="#f17375"/><stop offset="1" stop-color="#ffe59a"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-1-plume" x2=".2" y2="1">
+   <stop stop-color="#fff492"/><stop offset=".22" stop-color="#ff9760"/><stop offset=".51" stop-color="#9d406d"/><stop offset=".77" stop-color="#67316d"/><stop offset="1" stop-color="#ff9e69"/>
+  </linearGradient>
+ </defs>
+ <g class="fairy-pose"><g class="moa-rest">
+  <g stroke="#ffe7a3" stroke-width=".25" fill="url(#fairy-fairy-1-jelly)">
+   <ellipse cx="20" cy="46" rx="2.8" ry="4.1" transform="rotate(-20 20 46)"/>
+   <ellipse cx="28" cy="45" rx="2.7" ry="3.9" transform="rotate(-26 28 45)"/>
+   <path d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-1)"/>
+  </g>
+  <g class="moa-tail" stroke="#ffdc8c" stroke-width=".25" fill="url(#fairy-fairy-1-plume)">
+   <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"/>
+   <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
+   <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"/>
+   <ellipse cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#fairy-fairy-1-jelly)"/>
+   <circle cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"/>
+  </g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1)" stroke="#ffe7a2" stroke-width=".25"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1-glow)"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
+  <g fill="#ff5367" opacity=".56"><ellipse cx="10" cy="29" rx="3" ry="1.7"/><ellipse cx="31" cy="29" rx="3" ry="1.7"/></g>
+  <path class="moa-sleep" opacity="0" d="M11.5 25q2.5 2 5 0M24 25q2.5 2 5 0" stroke="#501738" stroke-width="1.5" stroke-linecap="round"/>
+  <g class="fairy-eyes" fill="#431937">
+   <ellipse cx="14" cy="25" rx="2.2" ry="3.6"/><ellipse cx="26.5" cy="25" rx="2.2" ry="3.6"/>
+   <g fill="white"><circle cx="13.4" cy="23.7" r=".92"/><circle cx="25.9" cy="23.7" r=".92"/></g>
+  </g>
+  <g class="fairy-joy" display="none"><path d="M11 25Q14 19 17 25M23.5 25Q26.5 19 29.5 25" stroke="#501738" stroke-linecap="round" stroke-width="2"/></g>
+  <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/>
+  <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+  <g fill="url(#fairy-fairy-1-jelly)" stroke="#fff1a1" stroke-width=".25">
+   <path class="moa-left" d="M17 40C11 43 10 37 15 35Q20 33 17 40Z"/>
+   <path class="moa-right" d="M25 40C31 44 32 38 26 35Q21 33 25 40Z"/>
+  </g>
+ </g></g></svg></button><a href="fairy.svg">원화 SVG</a></article><article><h2>루미</h2><div class="former"><svg class="material-icon fairy-art " data-fairy="keeper" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="before-keeper-2" cx="32%" cy="23%" r="84%"><stop stop-color="#f4fbff"/><stop offset=".55" stop-color="#b9dcf5"/><stop offset="1" stop-color="#887ad1"/></radialGradient><linearGradient id="before-keeper-2-wing" x2="0" y2="1"><stop stop-color="#f4fbff" stop-opacity=".85"/><stop offset="1" stop-color="#887ad1" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#before-keeper-2-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <path d="M32 6C19 3 8 14 8 27C8 40 20 47 32 42C39 39 43 32 41 27C40 24 37 29 32 25C23 19 25 10 32 6Z" fill="url(#before-keeper-2)"/>
+ <g class="fairy-eyes" fill="#554467"><ellipse cx="19" cy="30" rx="1.6" ry="2.2"/><ellipse cx="27" cy="30" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy" display="none">
+  <path d="M17 31q2 -4 4 0M25 31q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="17" cy="34" rx="2.6" ry="1.5"/><ellipse cx="29" cy="34" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M21 34q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg><small>이전</small></div><button class="adventure-keeper" disabled><span class="keeper-character"><svg class="material-icon fairy-art " data-fairy="keeper" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs>
+  <radialGradient id="fairy-keeper-2" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#5551a5"/><stop offset=".43" stop-color="#5551a5"/><stop offset=".79" stop-color="#77ddff"/><stop offset="1" stop-color="#efffff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-2-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#efffff"/><stop offset=".45" stop-color="#77ddff"/><stop offset="1" stop-color="#77ddff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-2-ring" x2="1" y2="0"><stop stop-color="#ad97ff"/><stop offset=".45" stop-color="#fff3ce"/><stop offset="1" stop-color="#ffc4eb"/></linearGradient>
+ </defs>
+ <g class="fairy-pose">
+  <g class="lumi-wings" fill="url(#fairy-keeper-2-light)" opacity=".84"><path d="M16 34C0 37 -3 11 12 23Z"/><path d="M32 26C59 3 55 34 32 34Z"/></g>
+  <g fill="url(#fairy-keeper-2)">
+   <ellipse cx="20" cy="46" rx="2.7" ry="4"/><ellipse cx="27" cy="45" rx="2.65" ry="3.8"/>
+   <ellipse cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-2)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-2-light)"/>
+  <ellipse cx="15" cy="10" rx="4.3" ry="1.3" transform="rotate(-30 15 10)" fill="#fff" opacity=".9"/>
+  <g fill="#fffbd5"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <path class="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z"/><circle cx="44" cy="7" r=".9"/></g>
+  <g transform="translate(23 25)">
+   <g fill="#ff7494" opacity=".64"><ellipse cx="-10" cy="4" rx="3" ry="1.7"/><ellipse cx="10" cy="4" rx="3" ry="1.7"/></g>
+   <g class="fairy-eyes" fill="#301d4d">
+    <ellipse cx="-6" rx="2.1" ry="3.45"/><ellipse cx="6" rx="2.1" ry="3.45"/>
+    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"/><circle cx="5.5" cy="-1.3" r=".92"/></g>
+   </g>
+   <g class="fairy-joy" display="none"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"/></g>
+   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
+   <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/>
+  </g>
+
+  <g fill="url(#fairy-keeper-2)" stroke="#efffff" stroke-width=".25">
+   <ellipse cx="16" cy="38" rx="3" ry="4.4" transform="rotate(38 16 38)"/>
+   <ellipse cx="30" cy="38" rx="3" ry="4.4" transform="rotate(-38 30 38)"/>
+  </g>
+ </g></svg></span></button><a href="keeper.svg">원화 SVG</a></article><article><h2>나리</h2><div class="former"><svg class="material-icon fairy-art " data-fairy="nari" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="before-nari-3" cx="32%" cy="23%" r="84%"><stop stop-color="#fff4ff"/><stop offset=".55" stop-color="#d0bdf0"/><stop offset="1" stop-color="#9578ce"/></radialGradient><linearGradient id="before-nari-3-wing" x2="0" y2="1"><stop stop-color="#fff4ff" stop-opacity=".85"/><stop offset="1" stop-color="#9578ce" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#before-nari-3-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <path d="M30 5C35 3 38 9 34 12C27 17 40 20 43 29C47 41 37 46 30 43C26 48 17 46 14 41C6 41 5 32 10 25C15 17 25 15 25 9Q26 5 30 5Z" fill="url(#before-nari-3)"/>
+ <g class="fairy-eyes" fill="#554467"><ellipse cx="20" cy="29" rx="1.6" ry="2.2"/><ellipse cx="30" cy="29" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy" display="none">
+  <path d="M18 30q2 -4 4 0M28 30q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="18" cy="33" rx="2.6" ry="1.5"/><ellipse cx="32" cy="33" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M23 33q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg><small>이전</small></div><button class="quest-guide" disabled><svg class="material-icon fairy-art " data-fairy="nari" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs>
+  <radialGradient id="fairy-nari-3" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#693d9f"/><stop offset=".43" stop-color="#693d9f"/><stop offset=".79" stop-color="#e4a6fc"/><stop offset="1" stop-color="#fff2ff"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-3-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#fff2ff"/><stop offset=".45" stop-color="#e4a6fc"/><stop offset="1" stop-color="#e4a6fc" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-3-ring" x2="1" y2="0"><stop stop-color="#ad97ff"/><stop offset=".45" stop-color="#fff3ce"/><stop offset="1" stop-color="#ffc4eb"/></linearGradient>
+ </defs>
+ <g class="fairy-pose">
+  <g class="nari-ring"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-3-ring)" stroke-width="3.1"/>
+
+ </g></g>
+  <g fill="url(#fairy-nari-3)">
+   <ellipse cx="25" cy="46" rx="2.7" ry="4"/><ellipse cx="32" cy="45" rx="2.65" ry="3.8"/>
+   <ellipse cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-3)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-3-light)"/>
+  <ellipse cx="20" cy="10" rx="4.3" ry="1.3" transform="rotate(-30 20 10)" fill="#fff" opacity=".9"/>
+  <g fill="#fffbd5"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z"/></g>
+  <g transform="translate(28 19)">
+   <g fill="#ff7494" opacity=".64"><ellipse cx="-10" cy="4" rx="3" ry="1.7"/><ellipse cx="10" cy="4" rx="3" ry="1.7"/></g>
+   <g class="fairy-eyes" fill="#301d4d">
+    <ellipse cx="-6" rx="2.1" ry="3.45"/><ellipse cx="6" rx="2.1" ry="3.45"/>
+    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"/><circle cx="5.5" cy="-1.3" r=".92"/></g>
+   </g>
+   <g class="fairy-joy" display="none"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"/></g>
+   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
+   <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/>
+  </g>
+  <g class="nari-ring"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-3-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><path fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z"/>
+ </g></g>
+  <g fill="url(#fairy-nari-3)" stroke="#fff2ff" stroke-width=".25">
+   <ellipse cx="21" cy="38" rx="3" ry="4.4" transform="rotate(38 21 38)"/>
+   <ellipse cx="35" cy="38" rx="3" ry="4.4" transform="rotate(-38 35 38)"/>
+  </g>
+ </g></svg></button><a href="nari.svg">원화 SVG</a></article></section>
+<script>
+const [reward,slow,size,pause]=document.querySelectorAll('nav button');
+const stage=document.querySelector('section');
+const toggle=b=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);return on};
+function speed(){stage.getAnimations({subtree:true}).forEach(a=>a.updatePlaybackRate(slow.getAttribute('aria-pressed')==='true'?.35:1))}
+reward.onclick=()=>{const on=toggle(reward);const [m,l,n]=stage.querySelectorAll('button');m.disabled=!on;m.dataset.badge=on?'◉':'';l.dataset.badge=on?'1':'';n.classList.toggle('has-reward',on);speed()};
+slow.onclick=()=>{toggle(slow);speed()};
+size.onclick=()=>stage.classList.toggle('small',toggle(size));
+pause.onclick=()=>{const on=toggle(pause);stage.getAnimations({subtree:true}).forEach(a=>on?a.pause():a.play());reward.disabled=on;pause.textContent=on?'재생':'일시정지'};
+</script></html>
