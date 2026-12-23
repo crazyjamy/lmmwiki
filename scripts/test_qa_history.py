@@ -27,8 +27,9 @@ class HistoryTest(unittest.TestCase):
             self.assertIn('아직 종료', render_qa(folder, 'qa.md', source))
             for month in ['2026-12', '2027-01']:
                 path = folder / f'qa-{month}.md'
+                link = '' if month == '2026-12' else '[이전](qa-2026-12.md#closed-qa-00{i}-2026-12-0{i})'
                 path.write_text('---\n목차: 월별\n---\n# 이력\n' + ''.join(
-                    f'## {month}-0{i} · QA-00{i} · 검증\n' for i in [3, 2, 1]))
+                    f'## {month}-0{i} · QA-00{i} · 검증\n' + link.format(i=i) + '\n' for i in [3, 2, 1]))
             recent = render_qa(folder, 'qa.md', source).splitlines()
             self.assertEqual(len(recent), 5)
             self.assertIn('2027-01-03', recent[0])
@@ -46,6 +47,20 @@ class HistoryTest(unittest.TestCase):
             path.write_text('## 2026-12-15 · QA-009 · 검증')
             with self.assertRaises(ValueError):
                 render_qa(folder, 'qa.md', source)
+
+    def test_reopen_requires_previous_link(self):
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            record = '## 2026-12-01 · QA-010 · 첫 해결\n'
+            path = folder / 'qa-2026-12.md'
+            path.write_text(record)
+            with self.assertRaises(ValueError):
+                render_qa(folder, 'qa.md', OPEN)
+            link = '[이전](qa-2026-12.md#closed-qa-010-2026-12-01)'
+            render_qa(folder, 'qa.md', OPEN.replace('수정 중', link))
+            path.write_text('## 2026-12-02 · QA-010 · 다른 원인\n' + record)
+            with self.assertRaises(ValueError):
+                render_qa(folder, 'qa.md', '')
 
     def test_index_and_next_number(self):
         with TemporaryDirectory() as tmp:

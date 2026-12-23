@@ -97,10 +97,24 @@ def render_qa(folder, name, markdown):
         for month, path, _, records in months)
 
     items = open_items(markdown)
+    # 같은 번호의 재사용은 직전 해결 기록을 명시한 재발에만 허용한다.
+    previous = {}
+    for _, _, lines, records in reversed(months):
+        for i, record in sorted(enumerate(records), key=lambda pair: pair[1]['day']):
+            number = qa_number(record['number'])
+            end = records[i+1]['line'] if i+1 < len(records) else len(lines)
+            body = '\n'.join(lines[record['line']:end])
+            if number in previous and '(' + previous[number] + ')' not in body:
+                raise ValueError(f'{number} 중복 해결 또는 직전 이력 링크 누락: {previous[number]}')
+            previous[number] = record['file'] + '#' + record['anchor']
     seen = set()
     for _, number, _, _ in items:
         if number in seen:
             raise ValueError(f'qa.md 진행 목록·점검 계획에 {number} 중복')
+        if number in previous:
+            row = next(line for line in markdown.splitlines() if line.startswith('| ' + number + ' | P'))
+            if '(' + previous[number] + ')' not in row:
+                raise ValueError(f'{number} 재사용 또는 재발 링크 누락: {previous[number]}')
         seen.add(number)
     issues = [i for i in items if i[0] == 'issues']
     plans = [i for i in items if i[0] == 'plans']
