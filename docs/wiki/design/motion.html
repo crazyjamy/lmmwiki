@@ -530,6 +530,52 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="room352"></a></p>
+<h3 id="50마리-방에서-교감-시작-지연-줄이기--3-52">50마리 방에서 교감 시작 지연 줄이기 · 3-52</h3>
+<p>2026-12-23 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="../sources.html#room352">비교 조건과 원자료</a> · <a href="#room351">3-51 연출 정리</a></p>
+<p>반짝이를 줍고 바로 별을 누르는 상황에서 <strong>교감 시작 대기 시간의 중앙값이 73.5ms에서 49.5ms로 24ms 줄었다.</strong> Chrome 390×844 모의 화면에서 50마리 방을 버전별로 4회씩 번갈아 검사했다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>측정 항목</th>
+<th style="text-align: right;">3-51</th>
+<th style="text-align: right;">3-52</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수령 클릭 후 두 번째 화면 갱신 콜백까지 중앙값</td>
+<td style="text-align: right;">27.5ms</td>
+<td style="text-align: right;">27ms</td>
+</tr>
+<tr>
+<td>교감 클릭 후 두 번째 화면 갱신 콜백까지 중앙값</td>
+<td style="text-align: right;">73.5ms</td>
+<td style="text-align: right;">49.5ms</td>
+</tr>
+<tr>
+<td>교감 4회 측정값</td>
+<td style="text-align: right;">73 · 74 · 85 · 72ms</td>
+<td style="text-align: right;">51 · 53 · 48 · 48ms</td>
+</tr>
+<tr>
+<td>프레임 간격 p95의 중앙값</td>
+<td style="text-align: right;">18.9ms</td>
+<td style="text-align: right;">19.35ms</td>
+</tr>
+<tr>
+<td>각 회차에서 가장 길었던 프레임 간격의 중앙값</td>
+<td style="text-align: right;">68.65ms</td>
+<td style="text-align: right;">39.9ms</td>
+</tr>
+</tbody>
+</table></div>
+<p>개선이 뚜렷한 구간은 교감을 시작하는 순간이다. 수령과 교감 초반 1.6초 동안 전반적인 프레임 간격은 비슷했다. 기기에서 손가락을 댄 순간부터 화면에 그려질 때까지의 시간은 별도 확인이 필요하다.</p>
+<ul>
+<li>밀집된 방에서 고정된 별은 패널 때문에 자리를 옮길 때 이전 중심 좌표를 읽는다. 별이 처음 눌린 자리에서 출발하도록 했다.</li>
+<li>진행 중인 반짝이 낙하와 재화 이동 효과를 직접 추적한다. 교감할 때 방 전체에서 애니메이션을 다시 찾는 작업을 줄였다.</li>
+<li>별과 패널의 위치를 먼저 읽은 뒤 배경 흐림과 수령 버튼의 상태를 바꾼다. 화면 크기가 바뀌면 위치를 다시 계산한다. 기존 블러, 표정과 몸짓의 시간, 재화와 저장 정책은 그대로다.</li>
+</ul>
 <p><a id="room351"></a></p>
 <h3 id="반짝이를-줍고-곧바로-별을-누를-때--3-51">반짝이를 줍고 곧바로 별을 누를 때 · 3-51</h3>
 <p>2026-12-23 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="../sources.html#room351">측정 기록</a> · <a href="#room350">반짝이 답례</a></p>

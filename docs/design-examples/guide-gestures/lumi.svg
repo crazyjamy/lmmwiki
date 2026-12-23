@@ -21,7 +21,7 @@
   <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#moon-art-light)"></path>
   <ellipse cx="15" cy="10" rx="4.3" ry="1.3" transform="rotate(-30 15 10)" fill="#fff" opacity=".9"></ellipse>
   <g fill="#fffbd5"><circle cx="11" cy="15" r=".75"></circle><circle cx="24" cy="9" r=".5"></circle>
-  <path class="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(37 13.5) rotate(0) scale(1 1) translate(-37 -13.5)"></path></g>
+  <path class="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" opacity="1"></path></g>
   <g class="face" transform="translate(23 25)">
    <g><g class="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1 1)"><ellipse rx="2.08" ry="3.15"></ellipse><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"></ellipse><circle cx="0.52" cy="-1.16" r=".89" fill="#fff"></circle></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1 1)"><ellipse rx="2.08" ry="3.15"></ellipse><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"></ellipse><circle cx="-0.52" cy="-1.16" r=".89" fill="#fff"></circle></g></g></g></g>
    <g class="fairy-base" style="display: inline;"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"></path>
@@ -39,5 +39,5 @@
   C2.92 0.6200000000000001 2.66 1.054 2.66 1.55
   C2.66 5.114400000000001 -2.66 5.114400000000001 -2.66 1.55
   C-2.66 1.054 -2.92 0.6200000000000001 -2.92 0Z" transform="translate(29.8 38) rotate(-32)"></path></g>
-  <g class="glints" fill="#fff4c1"><circle r="1.3" opacity="0" transform="translate(47.883581040821795 5.810218978102194) scale(0.7507202649149287)"></circle><circle r=".92" opacity="0"></circle></g>
+  <g class="glints" fill="#fff4c1"><circle r="1.3" opacity="0" transform="translate(44.4375560830163 10.015748031496065) scale(1.05)"></circle><circle r=".92" opacity="0" transform="translate(39.512533466532844 15.653543307086615) scale(0.33035132710386683)"></circle></g>
  </g></g></svg>

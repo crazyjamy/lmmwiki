@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="room352"></a>
+
+## 2026-12-23 · 3-52 밀집된 방의 교감 시작 시간
+
+[QA-028](#qa028) 후속 · [비교표](design/motion.md#room352) · [6c4f104](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- Chrome 추적에서 교감 시작 시 약 2,800개 요소의 스타일 갱신이 반복됐다. web/dust.mjs에서 낙하와 지갑 이동 애니메이션을 직접 관리하고, 패널을 열 때 별의 원래 좌표를 필요한 시점에 읽도록 변경했다. web/room-touch.mjs에서 위치 측정과 화면 변경 순서를 조정했다.
+- npm run build:web 및 npm test 1,180건 통과, 실패·건너뜀 0. Vercel success 및 game-68b02119d023261d.mjs 일치. 일반 진입 후 골드 60→61과 재접속, DEV 50마리 골드·반짝이 60·6→91·7과 일반 61 복원, 친구 한 명 응답, 영어 320·1280px 설정 복원을 확인했다.
+- [입력 측정 8회](../raw/2026-12-23-room352/latency.jsonl). node scripts/check-room-density.mjs latency에 154e676의 web 폴더를 넘겨 실행했다. old가 true면 3-51이다. 390×844, 기기 픽셀 비율 2, 50마리, 한국어, 기본 효과로 고정했다. 낙하 시작 약 180ms 뒤 1번 반짝이를 줍고 두 번째 화면 갱신 콜백으로부터 약 160ms 뒤 별을 눌렀다. ms 배열은 수령 및 교감 클릭부터 각각 두 번째 requestAnimationFrame 콜백까지 걸린 시간이다. 실제 화면 출력 시점과는 차이가 있다.
+- node scripts/check-room-density.mjs matrix [로컬 54조합](../raw/2026-12-23-room352/matrix.jsonl)과 node scripts/check-room-touch.mjs --seat를 실행했다. 패널에 가릴 별을 화면 아래에 둔 상태로 320·390·1280px에서 클릭 직전과 준비 단계의 별 중심이 일치하고 교감 중에는 패널 위에 보였다.
+- [테스트판 연속 동작](../raw/2026-12-23-room352/flow.jsonl). 격리된 저장에서 9·24·50마리 모두 수령 → 1번 답례 → 교감 → 한 번 더 톡 → 복귀 → 도감 이동 후 60골드와 반짝이 7개, 임시 요소 제거를 확인했다. 테스트판 50마리 단일 검사에서 교감 시작은 61ms였다. 320·390·1280px에서 패널에 가리는 별의 출발점, 화면 크기 변경과 수령을 재확인했다. 390px에서는 화면 숨김·별 변경·길게 누르기·드래그 취소 후 정리도 통과했다. 연결된 iPhone은 잠겨 있어 실기기에서의 지연과 발열은 미확인이다. 공개 게임은 변경하지 않았다.
+
 <a id="room351"></a>
 
 ## 2026-12-23 · 3-51 반짝이 수령과 교감 연속 검사
@@ -48,6 +60,8 @@
 <a id="guide-gestures"></a>
 
 ## 2026-12-23 · 세 요정의 손짓 비교
+
+[솔라의 감정색](design/art-icons.md#solar-light)을 참고해 [요정의 몸색과 별 장식](design/art-icons.md#guide-light)을 조정했다. 요정의 색은 원화 그라데이션에 섞고 별 장식의 크기와 각도는 동작에 맞춰 바꾼다. Chrome에서 8종의 동작별로 확대 및 52px 그림의 효과 전환, 일시정지 위치 유지, 반복 끝에서의 기본색 복귀를 검사했다.
 
 위키 6c3d1b8에서 루미의 눈과 홍조를 수정한 뒤 [루미 표정 8종](../docs/design-examples/guide-gestures/lumi-poses.png)을 동작별 대표 시점에서 캡처했다.
 

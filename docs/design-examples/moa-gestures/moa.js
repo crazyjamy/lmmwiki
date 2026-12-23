@@ -34,7 +34,7 @@ const artwork=`<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fair
   <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1-glow)"/>
   <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
   <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
-  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
 <g class="face">
    <g transform="translate(20.25 25)"><g class="fairy-eyes"></g></g>
    <g class="fairy-base"><path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
@@ -283,6 +283,73 @@ function drift(t,k,state=movement(t,k),roots=hairAt(t,k,state).roots){
   return null;
  });
 }
+// Keep the original gradient stops so seeking never accumulates tint.
+const lighting={tint:true,twinkle:true};
+const tones=[
+ ['#ffe4ac',.14],['#fff29a',.39],['#ff91b8',.42],['#fffbe5',.4],
+ ['#ffa6a6',.39],['#9982d5',.42],['#8ce6de',.26],['#ffb547',.36]
+];
+const channels=hex=>hex.slice(1).match(/../g).map(v=>parseInt(v,16));
+const colors=tones.map(([hex])=>channels(hex));
+function tintBody(n,k,amount){
+ if(!n.paint){
+  n.moon=!!n["lumi-star"];
+  n.paint=Array.from(n.head.ownerSVGElement.querySelectorAll('defs stop'))
+   .filter(stop=>!stop.parentNode.id.endsWith('-ring'))
+   .map(stop=>{
+    const hex=stop.getAttribute('stop-color');
+    const rgb=channels(hex);
+    // Preserve the white edge and the shadows beneath it.
+    const weight=Math.max(...rgb)-Math.min(...rgb)<48 ? .3 : Math.max(...rgb)<180 ? .63 : 1;
+    return {stop,hex,rgb,weight};
+   });
+ }
+ const strength=lighting.tint?Math.round(amount*tones[k][1]*100):0;
+ if(n.tint===strength&&n.tone===k)return;
+ n.tint=strength;n.tone=k;
+ for(const {stop,hex,rgb,weight} of n.paint){
+  const color=strength?'#'+rgb.map((v,i)=>{
+   // On the moon, warm light keeps the blue channel of the icy rim.
+   const target=n.moon&&k!==5&&i===2?Math.max(v,colors[k][i]):colors[k][i];
+   return Math.round(mix(v,target,weight*strength/100)).toString(16).padStart(2,'0');
+  }).join(''):hex;
+  stop.setAttribute('stop-color',color);
+ }
+}
+// The second beat follows Nari's clap or Moa's smaller second jump.
+function lightCue(t,k,id){
+ const moon=id==='lumi',planet=id==='nari';
+ const active=envelope(t,.15,k===3 ? .48 : .86,2.04,3.06);
+ let beat=0;
+ switch(k){
+  case 0:beat=.55*pulse(t,planet?1.38:1.1,.51);break;
+  case 1:beat=moon?pulse(t,1.04,.66):pulse(t,.99,.32)+.8*pulse(t,planet?1.65:1.8,.31);break;
+  case 2:beat=.72*pulse(t,.83,.39)+pulse(t,1.45,.47);break;
+  case 3:beat=pulse(t,moon ? .61 : .53,.34)+.28*pulse(t,.99,.24);break;
+  case 4:beat=.35*pulse(t,1.94,.53);break;
+  case 5:beat=-.46*active;break;
+  case 6:beat=.67*pulse(t,moon?1.19:planet?1.84:1.35,.52);break;
+  case 7:beat=.85*pulse(t,1.56,.58);break;
+ }
+ return {amount:active*(.8+.2*Math.max(0,beat)),beat:lighting.twinkle?beat:0};
+}
+function glimmer(star,x,y,beat,lift,base=''){
+ const scale=1+.32*beat;
+ const turn=beat*(lift>1?18:-15);
+ const pose=beat?`translate(${beat*lift*.43} ${-beat*lift}) `+around(x,y,turn,scale,scale+.16*beat):'';
+ if(base||pose)transform(star,(base+' '+pose).trim());
+ else star.removeAttribute('transform');
+ star.setAttribute('opacity',1+Math.min(0,beat));
+}
+
+for(const option of document.querySelectorAll('[data-light]')){
+ option.onclick=()=>{
+  const key=option.dataset.light;
+  lighting[key]=!lighting[key];
+  option.setAttribute('aria-pressed',String(lighting[key]));
+  draw(ms);
+ };
+}
 function draw(time){
  const t=time/1000,k=selected,state=movement(t,k);
  const {a,sway,left,right,y,lean,tilt,press,feet,gazeX,gazeY,starX,starY,starAngle,starSize}=state;
@@ -291,7 +358,10 @@ function draw(time){
  const expressive=t>.16&&t<2.79;
  const hips=k===7?a:0;
  const arms={armL:armPose(left,-1,hips),armR:armPose(right,1,hips)};
+ const cue=lightCue(t,k,'moa');
  for(const n of actors){
+  tintBody(n,k,cue.amount);
+  glimmer(n.twinkle,30,17,cue.beat,1.65);
   transform(n.body,`translate(0 ${y}) `+around(22,43,lean,1+.5*press,1-press));
   transform(n.head,around(22,32,tilt));
   const tail=n['moa-tail'].children;
@@ -304,7 +374,7 @@ function draw(time){
   });
   transform(n.face,`translate(${gazeX} ${gazeY})`);
   transform(n.footL,around(20,44,-15+feet+4*sway));transform(n.footR,around(28,44,-22-feet-4*sway));
-  transform(n['moa-star'],`translate(${starX-20.5} ${starY-37.5}) `+around(20.5,37.5,starAngle,starSize,starSize));
+  glimmer(n['moa-star'],20.5,37.5,cue.beat*(k===6 ? .78 : .48),0,`translate(${starX-20.5} ${starY-37.5}) `+around(20.5,37.5,starAngle,starSize,starSize));
   for(const side of ['armL','armR']){
    n[side].setAttribute('d',arms[side].outline);
    transform(n[side],arms[side].pose);

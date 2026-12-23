@@ -57,7 +57,7 @@ const guideArt=[
   <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#GUIDE-light)"/>
   <ellipse cx="20" cy="10" rx="4.3" ry="1.3" transform="rotate(-30 20 10)" fill="#fff" opacity=".9"/>
   <g fill="#fffbd5"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
-  <path d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z"/></g>
+  <path class="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z"/></g>
   <g class="face" transform="translate(28 19)">
    <g><g class="fairy-eyes"></g></g>
    <g class="fairy-base"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
@@ -180,7 +180,7 @@ function guideMotion(t,k,moon){
 }
 
 // Each wing bends at its tip, with a delayed trailing edge.
-function wings(n,t,v){
+function wings(n,t,v,beat){
  const {open,fold}=v;
  for(const dir of [-1,1]){
   const flutter=sin(t*PI*1.25+dir*.23)*(1-.68*fold);
@@ -197,20 +197,24 @@ function wings(n,t,v){
   const tip=x-side*13*fold;
   n.veil.children[i].setAttribute('d',`M${x} 31 Q${x+side*4} 45 ${tip} 43 Q${tip+side*3} 36 ${x} 31Z`);
  }
- transform(n['lumi-star'],around(37,13.5,9*sin(t*PI/1.6),1+.08*open,1+.08*open));
+ glimmer(n['lumi-star'],37,13.5,beat,2.45);
 }
-function ring(n,t,k,v){
+function ring(n,t,k,v,beat){
  const lag=guideMotion((t+3.06)%3.2,k,false);
  const pose=`translate(0 ${mix(v.rise,lag.rise,.4)}) `+around(28,22,mix(v.angle,lag.angle,.45));
  transform(n.back,pose);transform(n.front,pose);
  const orbit=k===6?envelope(t,.42,1.83,2.07,2.99):0;
  const theta=PI*(.29+.41*orbit+.04*sin(t*PI/1.6));
- transform(n.gem,`translate(${28+25*cos(theta)-43} ${22+9*sin(theta)-29})`);
+ glimmer(n.gem,43,29,beat,.4,`translate(${28+25*cos(theta)-43} ${22+9*sin(theta)-29})`);
 }
 function lightTrail(n,t,k,moon){
- const amount=k===5?.55:1;
+ // Small lights drift off after the reaction, with a quiet pause between bursts.
+ const amount=k===5 ? .28 : k===4 ? .6 : 1;
+ const start=[.68,moon ? .82 : .94,.68,.37,1.46,.88,.94,1.24][k];
+ const life=k===5 ? 1.96 : k===1 ? .99 : 1.27;
  for(const [i,spot] of [...n.glints.children].entries()){
-  const u=((t+3.2-(i?1.43:.12))%3.2)/1.37;
+  const delay=i*(k===1&&!moon ? .65 : .42);
+  const u=(t-start-delay)/life;
   const opacity=envelope(u,0,.26,.55,1)*amount;
   spot.setAttribute('opacity',opacity);
   if(!opacity)continue;
@@ -224,6 +228,7 @@ function drawCompanions(t,k,blink){
  companions.forEach((pair,i)=>{
   const moon=i===0;
   const v=guideMotion(t,k,moon);
+  const cue=lightCue(t,k,moon?'lumi':'nari');
   const {c,lean,tilt,y,press,kick,look,lookY}=v;
   const arms=[armPose(v.l,-1,0,c),armPose(v.r,1,0,c)];
   for(const n of pair){
@@ -232,7 +237,12 @@ function drawCompanions(t,k,blink){
    transform(n.face,`translate(${c+look} ${(moon?25:19)+lookY})`);
    transform(n.footL,around(c-3,44,9+kick));
    transform(n.footR,around(c+4,44,-8-kick));
-   if(moon)wings(n,t,v);else ring(n,t,k,v);
+   tintBody(n,k,cue.amount);
+   if(moon)wings(n,t,v,cue.beat);
+   else{
+    ring(n,t,k,v,cue.beat);
+    glimmer(n.twinkle,35,11,lightCue(t-.11,k,'nari').beat*.86,1.8);
+   }
    lightTrail(n,t,k,moon);
    arms.forEach(({outline,pose},j)=>{
     const arm=j?n.armR:n.armL;
