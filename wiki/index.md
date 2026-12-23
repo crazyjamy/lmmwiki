@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [3-45 iPhone 별 교감 검증](design/motion.md#room345) · [연속 교감과 앱 복귀 기록](sources.md#room345)
+
 2026-12-23 · [3-44 화면 크기 변경 중 별 교감 유지](design/motion.md#room344) · [Safari 전후 비교와 보상 검사](sources.md#room344)
 
 2026-12-23 · [3-43 별 교감 공개 후보 점검](design/motion.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
