@@ -303,6 +303,18 @@
 
 ## 요정과 수령용 골드
 
+<a id="nari-clap"></a>
+
+### 2026-12-23 · 나리의 임무 보상 축하 (요정 모션 1단계, 테스트판)
+
+[6단계 점검표](motion.md#guide-review) · [검증 기록](../sources.md#guide-review)
+
+임무 창에서 첫 설치물인 행성 고리를 받고 방으로 돌아왔을 때의 모습이다. 기존 뿌듯한 표정에서 두 손이 맞닿고 고리의 별빛이 따라온다. 두 번째 박수 무렵 한쪽 눈을 감고, 2.7초 뒤 대기 상태로 돌아온다.
+
+| 손을 벌림 | 박수 | 윙크 | 대기 복귀 |
+|---|---|---|---|
+| ![손을 벌린 나리](../../raw/2026-12-23-guide-review/nari-clap.png) | ![손이 만난 모습](../../raw/2026-12-23-guide-review/nari-apart.png) | ![윙크하는 나리](../../raw/2026-12-23-guide-review/nari-wink.png) | ![다시 대기](../../raw/2026-12-23-guide-review/nari-end.png) |
+
 [세 요정 대기 동작 비교](../../docs/design-examples/guide-idle/index.html)에서 기본 표정과 보상 대기 표정을 바꿔 볼 수 있다. [호흡 주기와 적용 조건](motion.md#guide-idle)
 
 <a id="lumi-return"></a>
@@ -329,7 +341,7 @@
 |---|---|---|---|
 | ![받을 골드가 있는 모습](../../raw/2026-12-23-moa-gold/moa-before.png) | ![금빛 모아와 획득량](../../raw/2026-12-23-moa-gold/moa-proud.png) | ![이마와 가슴 별빛](../../raw/2026-12-23-moa-gold/moa-star.png) | ![기본 자세](../../raw/2026-12-23-moa-gold/moa-rest.png) |
 
-[여섯 상황 시안](#guide-room) 중 모아의 골드 수령과 [루미의 탐험 복귀](#lumi-return)를 테스트 게임에 반영했다.
+[여섯 상황 시안](#guide-room) 중 모아의 골드 수령, [루미의 탐험 복귀](#lumi-return), [나리의 임무 보상](#nari-clap)을 테스트 게임에 반영했다. 나리는 시안의 팔짱을 두 번의 박수로 바꿨다.
 
 <a id="guide-room"></a>
 

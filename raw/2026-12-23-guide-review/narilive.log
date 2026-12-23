@@ -1,0 +1,60 @@
+375 first {
+  hands: '-1.22079px -1.0698px',
+  gap: 5.991973876953125,
+  wink: '0',
+  smile: '1',
+  count: 2
+}
+375 second {
+  hands: '-1.21595px -0.772034px',
+  gap: 5.981048583984375,
+  wink: '1',
+  smile: '0',
+  count: 2
+}
+OK 375 ko
+320 first {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+320 second {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+OK 320 en
+390 first {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+390 second {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+OK 390 ko
+1280 first {
+  hands: '3.13768px -1.92861px',
+  gap: -3.14599609375,
+  wink: '0',
+  smile: '1',
+  count: 2
+}
+1280 second {
+  hands: '2.486px -1.8002px',
+  gap: -1.4525146484375,
+  wink: '1',
+  smile: '0',
+  count: 2
+}
+OK 1280 en

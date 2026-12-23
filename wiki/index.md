@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/motion.md#guide-review) · [나리 축하 화면](design/art-icons.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
+
 - 2026-12-23 · [나리 4단계](nari-missions.md#nari-phase4) · [진행과 획득 화면](design/screens.md#nari-phase4) · 테스트판
 
 2026-12-23 · [세 요정의 호흡과 시선](design/motion.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)

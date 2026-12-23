@@ -1,0 +1,25 @@
+360 dismiss PASS
+350 failed save PASS
+live 320 reduce {"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.3px -2.5px","anim":0,"gold":"65"}
+live 390 simple {"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.3px -2.5px","anim":0,"gold":"65"}
+live 375 batch {"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.3px -2.5px","anim":1,"gold":"65"}
+live 1280 batch {"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.3px -2.5px","anim":1,"gold":"65"}
+320 PASS
+390 PASS
+1280 PASS
+reload 별이 머무는 곳 65
+6
+손님
+5
+공간
+1/4
+별빛 창가
+✦
+·
+✧
+·
+내 옆이 제일 따뜻해.
+♡
+♡
+● 이 브라우저에 저장했어요 []
+375 PASS

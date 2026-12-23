@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="guide-review"></a>
+
+## 2026-12-23 · 요정 모션 6단계와 나리 축하 동작
+
+[단계별 계획](design/motion.md#guide-review) · [실제 화면](design/art-icons.md#nari-clap) · [게임 84edc52](https://github.com/crazyjamy/dustgame/commit/84edc528e6dfad7e39466d96589f288d9a9c2ae0)
+
+프로젝트 담당자가 요청한 공개 전 단계별 검토를 바탕으로 작성했다. 2~6단계의 세부 동작과 판정 방식은 제안이다. 1단계는 테스트판의 기존 임무 수령 성공 신호를 사용한다. [나리 임무 진행 표시](nari-missions.md#nari-phase4)와 별개로 방 안의 나리만 바뀐다.
+
+- npm test 1,203 통과, 실패 0, 건너뜀 0. npm run test:design:browser 한영 5개 너비 10조합 통과. npm run build:web 성공. Vercel 성공과 일반 테스트판의 game-95266485e2dda53d.mjs 파일명, dust-growth.css 일치를 확인했다. 공개 76은 변경하지 않았다.
+- [검사 코드](../raw/2026-12-23-guide-review/nariclap.mjs)를 게임 폴더에서 node nariclap.mjs 뒤에 일반 테스트 주소를 붙여 실행했다. 독립 브라우저에 합칠 별 한 쌍을 준비하고 시작 → 나리 → 합치기 → 첫 이야기 → 오늘 → 행성 고리 수령 → 안내 닫기 → 방 복귀 → 새로고침으로 검사했다. 처음 로컬 새로고침 때 시작 화면에서 대기 시간이 초과되어 재진입 버튼을 누르는 절차를 추가했다.
+- [배포 후 결과](../raw/2026-12-23-guide-review/narilive.log) · 375 한국어와 1280 영어에서 두 손의 박수 키프레임, 윙크, 버튼 영역 유지를 확인했다. 320 영어 동작 줄이기와 390 한국어 효과 간소화에서는 애니메이션 없이 정지 자세였다. 390에서는 저장 실패를 한 번 재현하고 보상 미지급과 재시도를 확인했다. 320·390·1280에서는 연속 두 번 눌러도 행성 고리 한 개만 저장됐다. 네 조건에서 새로고침 후 재축하가 없었다.
+- 같은 빌드에서 [대기](../raw/2026-12-23-guide-review/clap-idleproof.log), [모아 수령](../raw/2026-12-23-guide-review/clap-goldproof.log), [루미 복귀](../raw/2026-12-23-guide-review/clap-lumiproof.log)를 재검사했다. Chrome 화면 크기 기준이며 DEV와 실제 휴대폰, 나머지 임무별 수령 경로는 미확인이다.
+
 <a id="room356"></a>
 
 ## 2026-12-23 · 3-56 아이폰과 공개 후보 검증
