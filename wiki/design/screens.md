@@ -6,6 +6,14 @@
 
 # 화면별 기준
 
+<a id="nari-phase4"></a>
+
+## 2026-12-23 · 나리 4단계 진행 표시와 보상 연출 (테스트판)
+
+[조합 재료](../../raw/2026-12-23-nari-phase4/chosen.png)는 칸마다 준비한 수와 필요한 수를 표시한다. [강화](../../raw/2026-12-23-nari-phase4/upgrade.png)와 [성장 이야기](../../raw/2026-12-23-nari-phase4/chapter.png)는 끝낸 단계를 민트 체크로, 다음 순서를 보라색 숫자로 표시한다. [수령 가능](../../raw/2026-12-23-nari-phase4/ready.png) 상태에서는 한 곳에만 수령 버튼을 둔다.
+
+[쉼터 이야기](../../raw/2026-12-23-nari-phase4/memory.png) · [마지막 편](../../raw/2026-12-23-nari-phase4/last.png) · [별모빌 획득](../../raw/2026-12-23-nari-phase4/mobile.png) · [테마 완성](../../raw/2026-12-23-nari-phase4/theme.png) · [액자 수령](../../raw/2026-12-23-nari-phase4/frame.png) · [은하계 장식 수령](../../raw/2026-12-23-nari-phase4/ornament.png)
+
 <a id="nari-phase3"></a>
 
 ## 2026-12-23 · 나리 3단계 성장 추천 (테스트판)

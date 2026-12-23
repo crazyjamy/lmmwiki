@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="nari-phase4"></a>
+
+## 2026-12-23 · 나리 4단계 진행 표시와 보상 연출 (테스트판)
+
+[게임 16508f3](https://github.com/crazyjamy/dustgame/commit/16508f3b5284a0b1ae252590b3da7aca3381e0ba) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/DueVcc3FN5bWvSqjGDZMXEmnFw3A) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=16508f3)의 game-8063a73b05c2557d.mjs와 npm run build:web 결과 일치. 공개판 미변경.
+
+- npm test 1,202건 통과, 실패·건너뜀 0. npm run test:design:browser 10건 통과. 재료별 체크와 읽은 편, 장 보상·쉼터·테마, 확장 비용에 대한 회귀 검사 6건 추가.
+- 배포 주소에서 node scripts/check-nari-rewards.mjs 4건 통과. 격리된 Chrome 기록으로 한국어 375·390, 영어 320·1280 입장 → 나리 → Lv.10 이야기 읽기 → 나리 재진입 → 수령 연속 두 번 → 쉼터 마지막 편 → 테마 액자 → 재접속. 햇살 정수 3개만 증가하고 장식·모빌·액자 기록 유지. 390에서 별모빌 저장 실패 시 지급·연출이 없고 재시도 성공. 320 동작 줄이기에서 입자 없음.
+- 배포 주소에서 node scripts/check-nari-growth.mjs 4건, node scripts/check-nari-journey.mjs 4건, node scripts/check-nari-scroll.mjs 12건 통과. 375에서 행성 고리 강화 후 조각 획득 안내와 다음 편 연결 확인. [화면 기록](design/screens.md#nari-phase4). 실제 iPhone Safari와 DEV 전환은 이번 점검에 포함하지 않았다.
+
 <a id="room355"></a>
 
 ## 2026-12-23 · 3-55 밀집 방 골드 배치
