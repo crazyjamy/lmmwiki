@@ -6,6 +6,21 @@
 
 # 자료 목록과 출처
 
+<a id="moa-comet"></a>
+
+## 2026-12-23 · 혜성 정령 모아 테스트판
+
+프로젝트 담당자가 선택한 [생성 원화](../docs/design-examples/assets/moa-comet/concept.png)를 바탕으로 그린 [게임용 SVG와 표정](design/art-icons.md#moa-comet). [게임 a014c6911ca8f6f212f9e60e2b88c2303bc13baa](https://github.com/crazyjamy/dustgame/commit/a014c6911ca8f6f212f9e60e2b88c2303bc13baa)의 SVG와 모션 스타일을 사용해 정지 장면을 추출했다.
+
+`npm test` 1,167개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 별도 저장으로 진입 버튼을 누르고 확인했다. 공개판은 72 유지.
+
+| Chrome 화면 | 은하계 → 모아 누르기 | 모아가 없는 저장 → 상점 |
+| --- | --- | --- |
+| 한국어 375px | [수령 전](../docs/design-examples/assets/moa-comet/moaReady375.png) · [수령 후](../docs/design-examples/assets/moa-comet/moaWait375.png) | [상점](../docs/design-examples/assets/moa-comet/moaShop375.png) |
+| 영어 1280px | [수령 전](../docs/design-examples/assets/moa-comet/moaReady1280.png) · [수령 후](../docs/design-examples/assets/moa-comet/moaWait1280.png) | [상점](../docs/design-examples/assets/moa-comet/moaShop1280.png) |
+
+두 화면 모두 모션 감소 시 웃는 표정은 남고 동작이 멈췄다. 모아를 누르면 예상대로 골드가 60에서 63으로 늘고 대기 상태로 돌아왔다. 상점에서 혜성 정령과 반짝이 80개 가격을 확인했다. 실제 구매와 휴대폰 실기기 확인은 하지 않았다.
+
 <a id="room345"></a>
 
 ## 2026-12-23 · 3-45 별 교감 실기기 검사

@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
 2026-12-23 · [3-45 iPhone 별 교감 검증](design/motion.md#room345) · [연속 교감과 앱 복귀 기록](sources.md#room345)
 
 2026-12-23 · [3-44 화면 크기 변경 중 별 교감 유지](design/motion.md#room344) · [Safari 전후 비교와 보상 검사](sources.md#room344)
