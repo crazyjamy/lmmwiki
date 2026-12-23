@@ -1,0 +1,2 @@
+#beginPlaying ['visible', [['pointerdown', 'beginPlaying', 666, True], ['touchstart', 'beginPlaying', None, True]]]
+[402, 714, 3, 'game-9c338c86bb36a7fc.mjs', True, 46, '별과 함께하는 첫날']

@@ -1,0 +1,5 @@
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-940356192f52b342.mjs 1768954 bytes

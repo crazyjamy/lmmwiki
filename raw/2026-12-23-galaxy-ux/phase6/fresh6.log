@@ -1,0 +1,15 @@
+game-567dccb9a4985920.mjs
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('#beginPlaying').first()[22m
+
+    at /private/tmp/dgux6/fresh6.mjs:10:36 {
+  log: [ "  - waiting for locator('#beginPlaying').first()" ],
+  name: 'TimeoutError'
+}
+
+Node.js v26.13.1

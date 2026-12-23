@@ -1,0 +1,60 @@
+3-44 preview 81c0602
+ℹ tests 1166
+ℹ suites 0
+ℹ pass 1166
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5810.016916
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-2970792892913ca2.mjs 1773204 bytes
+390 reply and reward restoration PASS
+resize, pagehide and visibility cleanup PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS
+390 reply and reward restoration PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS
+390 one nearest friend, cleanup, records and balances PASS
+320 one nearest friend, cleanup, records and balances PASS
+1280 one nearest friend, cleanup, records and balances PASS
+Lv. 1 PASS 50 × 5 start/stop
+Lv. 2 PASS 50 × 5 start/stop
+Lv. 3 PASS 50 × 5 start/stop
+Lv. 4 PASS 50 × 5 start/stop
+Lv. 5 PASS 50 × 5 start/stop
+Lv. 6 PASS 50 × 5 start/stop
+3-43 local candidate + 3-44
+ℹ tests 1148
+ℹ suites 0
+ℹ pass 1148
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8236.218666
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-eeaf7d891f3a27c5.mjs 1764210 bytes
+390 reply and reward restoration PASS
+resize, pagehide and visibility cleanup PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS

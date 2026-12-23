@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세 요정의 표정과 움직임 · 원화 검토</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1020;color:#f2f3ff;font:16px/1.6 -apple-system,BlinkMacSystemFont,sans-serif;word-break:keep-all}main{max-width:1080px;margin:auto;padding:40px 22px}header,nav,footer,.line,.compare{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header,footer,.line{justify-content:space-between}a{color:#c6cefb;text-underline-offset:4px}small,footer,header{font-size:14px;color:#b1bdd8}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em;margin:24px 0 4px}p{margin:0;color:#bac6e1}nav{margin:26px 0 12px}button{background:#202940;color:#e5eaff;font:inherit;min-height:44px;padding:6px 15px;border-radius:24px;border:1px solid #34405d;cursor:pointer}button[aria-pressed=true]{background:#d9dcff;color:#171c36}button:hover,a:hover{filter:brightness(1.25)}button:focus-visible,a:focus-visible{outline:3px solid #ffdc92}section{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}article{padding:20px;border-radius:22px;background:linear-gradient(155deg,#1d253e,#151c32);border:1px solid #303853;min-width:0}h2{font-size:23px;margin:0}h2 span{font-size:15px;margin-left:10px;font-weight:500}article a{font-size:14px}.stage{height:234px;display:grid;place-items:center;background:radial-gradient(ellipse,#ffffff09,transparent 65%)}.stage svg{width:210px;max-width:100%;overflow:visible}article p{min-height:3.5em;font-size:15px}.compare{border-top:1px solid #36405a;margin-top:14px;padding-top:14px;justify-content:space-around;text-align:center}.compare svg,.compare img{display:block;width:52px;height:52px;margin:auto}.compare div:last-child svg{width:72px;height:72px;margin:-10px auto}footer{margin:20px 0}#control{display:flex;gap:8px}#control button{font-size:14px;padding:6px 12px}
+@media(max-width:840px){section{grid-template-columns:1fr}main{padding:22px 16px}nav{gap:6px;margin-top:16px}button{padding:6px 12px}.stage{height:194px}.stage svg{width:182px}article p{min-height:0}article{padding:16px}.line{gap:8px}.tools{position:sticky;top:0;background:#0c1020f5;padding:2px 0 10px;z-index:2}}
+.body,.gesture,.ring,.wings{transform-box:view-box;transform-origin:28px 26px}
+[data-id=moa] .body{animation:drift 3.6s ease-in-out infinite}
+[data-id=lumi] .body{animation:float 5s ease-in-out infinite}
+[data-id=nari] .body{animation:listen 4.2s ease-in-out infinite}
+.tail{transform-origin:21px 30px;animation:wave 2.6s ease-in-out infinite}
+.ring{animation:ring 5s ease-in-out infinite}
+.wings{animation:wings 2s ease-in-out infinite}
+.spark{transform-box:fill-box;transform-origin:center;animation:twinkle 2.1s ease-in-out infinite}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+[data-id=lumi] .eyes{animation-delay:-2s}[data-id=nari] .eyes{animation-delay:-3.4s}
+[data-mood=joy] .gesture{animation:hop 1.1s ease-in-out}
+[data-mood=joy] [data-id=lumi] .gesture{animation:welcome 1.4s ease-in-out}
+[data-mood=joy] [data-id=nari] .gesture{animation:nod 1.2s ease-in-out}
+[data-mood=joy] .spark,[data-mood=eager] .spark{animation-duration:.9s}
+[data-mood=eager] .gesture{animation:peek 1.6s ease-in-out infinite}
+[data-mood=shock] .gesture{animation:jump .85s ease-out}
+[data-mood=shy] .gesture{animation:shy 3s ease-in-out infinite}
+[data-mood=sleep] .body{animation:doze 5.8s ease-in-out infinite}
+[data-mood=sleep] .tail,[data-mood=sleep] .wings{animation-duration:6s}
+[data-mood=proud] .gesture{animation:proud 1.6s ease-in-out}
+[data-mood=joy] .tail{animation-duration:1s}
+[data-mood=shock] .ring{animation:tilt 1s ease-out}
+[data-mood=shy] .ring{translate:0 -3px}
+[data-mood=shy] .wings{scale:.83 1}
+[data-mood=sleep] [data-id=lumi] .gesture{rotate:-18deg}
+[data-mood=proud] .spark{scale:1.2}
+.paused svg *{animation-play-state:paused!important}
+.still svg *{animation:none!important}
+@keyframes blink{0%,45%,49%,100%{scale:1}47%{scale:1 .08}}
+@keyframes drift{50%{translate:2px -2px}}
+@keyframes wave{50%{rotate:7deg;scale:.97 1.01}}
+@keyframes ring{50%{rotate:9deg;scale:1 .94}}
+@keyframes wings{50%{scale:.89 1.06}}
+@keyframes twinkle{50%{opacity:.48;scale:.7}}
+@keyframes float{50%{translate:0 -3px;rotate:4deg}}
+@keyframes listen{50%{rotate:-5deg;translate:0 -1px}}
+@keyframes hop{25%,70%{translate:0 -5px;rotate:6deg}48%{translate:0 1px}}
+@keyframes welcome{35%{translate:0 -5px;rotate:12deg}72%{rotate:-4deg}}
+@keyframes nod{25%,70%{translate:0 3px;scale:1 .91}50%{translate:0 -1px}}
+@keyframes peek{50%{translate:0 -2px;scale:1.04}}
+@keyframes jump{20%{translate:-1px -4px;scale:1.04}65%{translate:0 1px}}
+@keyframes tilt{30%{rotate:-18deg}65%{rotate:6deg}}
+@keyframes shy{50%{rotate:-7deg;translate:0 2px}}
+@keyframes doze{50%{translate:0 3px;rotate:5deg}}
+@keyframes proud{40%,65%{translate:0 -3px;scale:1.055}}
+</style>
+<main><header><a href="../../wiki/design/art-icons.html#fairy-review">← 원화와 아이콘</a><span>검토용 시안 · 2026.12.23</span></header>
+<h1>세 요정의 표정과 움직임</h1><p>감정을 선택해 세 요정의 반응을 비교하세요. 아래 작은 그림은 게임에서 보이는 크기입니다.</p>
+<div class="tools"><nav aria-label="감정"></nav><div class="line"><small id="status" aria-live="polite"></small><div id="control"><button id="replay">다시 보기</button><button id="pause">일시정지</button><button id="still" aria-pressed="false">정지 원화</button></div></div></div>
+<section></section>
+<footer>기존 원화는 12월 23일 테스트판 기준입니다. 새 시안은 게임에 적용되지 않았습니다.<a href="../../wiki/design/art-icons.html#fairy-review">검토 기록 보기</a></footer></main>
+<script src="review.js"></script></html>

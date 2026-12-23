@@ -38,6 +38,10 @@
 
   별 50종의 첫인사, 성장 이야기, 후일담 원문 · 게임 반영
 
+- [은하계 성장 UX 점검](design/galaxy-growth-ux.md)
+
+  1~8차 화면 비교, 공통 컴포넌트와 iPhone Safari 검증 · 테스트판
+
 - [은하계 성장 이야기](galaxy-stories.md)
 
   은하계 Lv.1~100의 성장 이야기 공개 정책과 원고, 초기 원고와 검토 이력
@@ -170,7 +174,13 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [3-44 화면 크기 변경 중 별 교감 유지](design/motion.md#room344) · [Safari 전후 비교와 보상 검사](sources.md#room344)
+
 2026-12-23 · [3-43 별 교감 공개 후보 점검](design/motion.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
+
+2026-12-23 · [세 요정의 원화와 모션 검토안](design/art-icons.md#fairy-review) · [감정 7가지 비교](../docs/design-examples/fairies/index.html)
+
+2026-12-23 · [세 요정의 표정별 SVG 원화와 모아 변경 전후](design/art-icons.md#fairy-originals)
 
 2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
 

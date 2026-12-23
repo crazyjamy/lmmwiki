@@ -6,6 +6,63 @@
 
 # 자료 목록과 출처
 
+<a id="room344"></a>
+
+## 2026-12-23 · 3-44 화면 변경과 별 교감
+
+[변경 81c0602](https://github.com/crazyjamy/dustgame/commit/81c0602fd313e85caff9e1911cfd0ea318d269bc) · [모션 기준](design/motion.md#room344) · [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- [빌드 및 자동 검사](../raw/2026-12-23-room344/checks.txt). npm run build:web 및 npm test 통과. 테스트판 1,166건, 공개 72에 3-43 후보와 이번 차이를 적용한 로컬 조합 1,148건. 공개 게임 배포 없음.
+- node scripts/check-room-touch.mjs --resize 실행. 수정 전 Chrome에서 인사 중 resize를 보내자 단계가 즉시 해제됐다. 수정 후 390·320·1280px에서 인사·안내·답례 도중 화면 크기를 바꿔도 중앙 위치, 패널 간격, 답례와 수령을 확인했다. 390px에서 pagehide와 visibilitychange 모의 이벤트로 정리 확인. 기본 검사와 --friends, check-solar-motion.mjs --growth 50종 × 6단계 × 감정 5종도 통과했다.
+- [check-room-density.mjs matrix](../raw/2026-12-23-room344/matrix.jsonl) 54개 통과. 9·24·50마리, 320·390·1280px, 한영, 기본·동작 줄이기·효과 끔 조합.
+- [배포 확인](../raw/2026-12-23-room344/preview.txt). Vercel 성공 후 game-2970792892913ca2.mjs가 로컬과 일치했다. 일반 골드 60 → 61, DEV 50마리 골드·반짝이 60·6 → 91·7, 재접속과 DEV 종료 후 일반 기록 유지. 임시 저장 5개 조합에서도 높이를 바꾸며 두 보상을 각각 같은 위치에서 연속 탭했다. 최종 88·7 및 재접속 상태 일치. 안내와 패널 간격 최소 43.5px.
+- [iPhone 16 Pro 시뮬레이터 Safari](../raw/2026-12-23-room344/safari.jsonl). iOS 27.2, 402×714, 로컬 빌드, 임시 저장과 자동 입력. b97f557은 9마리 인사 중 resize 이벤트를 보내자 화면이 보이는 상태에서 안내 대기 8초 초과. 수정 후 9·24·50마리 인사·안내·답례에 같은 이벤트를 보냈으며 모두 통과했다. 패널 간격 약 10.5px. 앱 전환 첫 시도에서 8초 안에 숨김을 관찰하지 못했다. 대기 한도를 18초로 늘려 재검사했다. 별이 돌아가는 도중과 안내 표시 중 각각 설정 앱으로 이동한 뒤 복귀했다. 두 경우 모두 숨김과 복귀가 기록됐고 복귀 시 남은 안내·가림막·보상 입력 잠금과 잔액 변화가 없었다.
+- 실제 iPhone은 잠금으로 Safari 실행이 거절됐다. 합성 이벤트는 실제 도구 막대 변화를 재현하는 데 한계가 있다. [3-43](#room343)의 누락 원인 확정과 공개 전환은 보류한다.
+
+<a id="fairy-review"></a>
+
+## 2026-12-23 · 요정 원화와 모션 검토안
+
+프로젝트 담당자의 요청에 따라 [테스트판의 기존 원화](#fairy-originals)를 기준으로 [우주 모티브 검토안](design/art-icons.md#fairy-review)을 제작했다. [비교 화면](../docs/design-examples/fairies/index.html)에서 평온·기쁨·설렘·놀람·수줍음·졸림·뿌듯함을 직접 선택한다. Chrome 320·375·1080px에서 감정 전환, 가로 넘침, 정지 원화와 재생을 확인했다. 실제 게임 화면과 실기기에서의 동작은 미확인이다.
+
+## 2026-12-23 · 은하계 iPhone Safari 8차 점검
+
+[은하계 성장 UX](design/galaxy-growth-ux.md) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [iPhone 및 WebKit 화면 12장](../docs/design-examples/galaxy-ux/phase8/index.html) · [변경 코드 b97f557](https://github.com/crazyjamy/dustgame/commit/b97f5573cae4551814ca2dbcf9d88bfe52a781fe) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/H77gjiGGi837hNANgFcJWp8ELd9H)
+
+첫 이야기와 보상 버튼을 공통 44px 높이로 맞췄다. iPhone Safari 화면 검사 4건, WebKit 터치 검사 75건을 통과했다. 실기기 직접 탭은 미확인이다. 검증 자료는 raw/2026-12-23-galaxy-ux/phase8에 보관했다.
+
+## 2026-12-23 · 은하계 종합 점검 7차 테스트판
+
+[은하계 성장 UX](design/galaxy-growth-ux.md) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [변경 전후와 실제 화면 15장](../docs/design-examples/galaxy-ux/phase7/index.html) · [변경 코드 9b1933a](https://github.com/crazyjamy/dustgame/commit/9b1933a29532f6ba283b5895ec4773dfe37fcfe7) · [상점 배포](https://vercel.com/star-1fcf/dustgame-web/5dmf5GDFyKjR7QLcT263XqwT1cqV) · [탭 수정 0160b08](https://github.com/crazyjamy/dustgame/commit/0160b087e390b60eb4794be7948e16003b4cfa38) · [최종 Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4cxXfyyp8YE6NQa5AX5wmBpwsAqd)
+
+상점에서 반짝이만 충분한 경우의 요약 가격과 펼쳤을 때의 중복 표시를 수정했다. Lv.99 목록을 누를 때 화면이 움직이는 현상도 수정했다. 전체 1,164건, 디자인 10건, 배포판 70건을 확인했다. 검증 자료는 raw/2026-12-23-galaxy-ux/phase7에 보관했다.
+
+## 2026-12-23 · 은하계 확장 완료 6차 테스트판
+
+[은하계 성장 UX](design/galaxy-growth-ux.md) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [변경 전후와 실제 화면 9장](../docs/design-examples/galaxy-ux/phase6/index.html) · [변경 코드 1f3a1d5](https://github.com/crazyjamy/dustgame/commit/1f3a1d507a0e6a658ebda3a4ac0f680dc0f5a86a) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/CZX5g161uTkfC98PxF2FtGuViyj8)
+
+증가량과 새 이야기를 다음 비용 앞에 배치했다. 전체 1,154건, 디자인 10건, 배포판 새 게임과 레벨별 경로 7건을 확인했다. 검증 자료는 raw/2026-12-23-galaxy-ux/phase6에 보관했다.
+
+## 2026-12-23 · 성장 지도와 뒤로가기 5차 테스트판
+
+[경로별 검증](design/galaxy-growth-ux.md) · [버튼과 화살표 전후 비교](../docs/design-examples/galaxy-ux/phase5/index.html) · 테스트판 7181a75, 공개판 미반영.
+
+## 2026-12-23 · 은하계 이야기와 보상 4차 테스트판
+
+[회차 목록과 보상 검증](design/galaxy-growth-ux.md) · [실제 화면](../docs/design-examples/galaxy-ux/phase4/index.html) · 테스트판 a757aa7, 공개판 미반영.
+
+## 2026-12-23 · 은하계 확장 카드 3차 테스트판
+
+[공통 확장 카드와 검증 결과](design/galaxy-growth-ux.md) · [실제 화면](../docs/design-examples/galaxy-ux/phase3/index.html) · 테스트판 50ce9e8, 공개판 미반영.
+
+## 2026-12-23 · 은하계 성장 UX 2차 시안
+
+[나리의 성장 탭 전후 비교](../docs/design-examples/galaxy-ux/phase2/index.html) · [측정 결과](design/galaxy-growth-ux.md). 로컬 시안이며 게임 미반영.
+
+## 2026-12-23 · 은하계 성장 UX
+
+[점검 근거](design/galaxy-growth-ux.md) · [Chrome 화면 12장](../docs/design-examples/galaxy-ux/index.html) · 테스트 브랜치 f808fcf 로컬 실행
+
 <a id="room343"></a>
 
 ## 2026-12-23 · 3-43 별 교감 공개 후보와 공개 72 호환성
@@ -18,6 +75,12 @@
 - [54개 조합](../raw/2026-12-23-room343/matrix.jsonl). Chrome 320·390·1280px, 9·24·50마리, 한국어·영어, 기본·동작 줄이기·효과 끔. 교감 중 보상 숨김, 취소, 수령 및 이탈 모두 통과했다.
 - [공개 72 → 후보 → 공개 72](../raw/2026-12-23-room343/compatibility.txt). 분리된 브라우저의 동일 임시 주소에서 모의 저장으로 검사했다. 1마리 390px, 9마리 320·390px, 24마리 390px, 50마리 390·1280px. 기존 진행도, 별 목록, 재료, 설치물, 도감, 탐험 및 보상 상태를 비교했다. 수령 후 후보에서 새로고침하고 공개 72로 복귀해도 비교 항목이 일치했다. 첫 실행에서 솔라 1마리에 움브라의 잔액 88을 적용해 실패했다. 솔라의 31골드를 반영한 91로 기대값을 바로잡고 1마리 경로를 다시 검사했다. 반짝이는 모두 7이었다.
 - [iPhone Safari 402×714 자동 입력](../raw/2026-12-23-room343/safari.txt). 9마리 최초 두 번과 추가 한 번에서 안내 대기 8초를 넘겼다. 상태 기록을 켠 9·24·50마리와 9마리 연속 4회는 답례, 연속 수령 보호 및 이후 수령을 통과했다. 이때 화면 크기 관찰 알림 지연 경고가 있었다. 별도 시도에서 페이지가 숨겨진 상태를 확인했고 일부 비교 실행은 결과 보고가 중단돼 판정에서 제외했다. 시간 초과와 경고의 인과관계, 실기기에서 주소창 높이 변화, Android 실기기 및 네이티브 앱은 미확인이다.
+
+<a id="fairy-originals"></a>
+
+## 2026-12-23 · 요정 원화 보관
+
+[테스트판 c193aec](https://github.com/crazyjamy/dustgame/blob/c193aec0d41956a15c309ca96141e40e3870d456/web/icons.mjs)과 [공개 72 9c8588d](https://github.com/crazyjamy/dustgame/blob/9c8588d/web/icons.mjs)의 `fairyArt()`에서 [요정 원화](design/art-icons.md#fairy-originals)를 추출했다. 기본 좌표계 56×52와 색상, 그라데이션을 유지하고 [홈의 표정 규칙](https://github.com/crazyjamy/dustgame/blob/c193aec/web/dust-growth.css)에 맞춰 눈과 홍조를 표시했다. 비교 그림의 배경과 글자는 위키에서 추가했다.
 
 <a id="fairy-bell"></a>
 
@@ -155,7 +218,8 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 | 배포 전 | 공개판 코드를 Chrome 390px 한국어로 실행. 설정, 별 상세, 선물, 좋아하는 설치물, 별명, 합치기, 설치물 획득 조건, 성장 지도, 별자리, 별빛 창가, 생활 수첩, 쉼터의 기억, 재료 가방에서 ×와 브라우저 뒤로가기를 확인했다. 하위 화면에서는 Esc도 확인했다 |
 | 실서버 | `VERSION.json` = `1.13.81-000fbc06-public.72`. `dust.css`, `galaxy-looks.css`, `galaxy-theme-1.css`, `galaxy-theme-3.css`가 커밋과 바이트 단위로 같음 |
 | 실서버 조작 | 새 브라우저에 모의 저장을 넣고 설정, 별 상세, 선물, 좋아하는 설치물, 설치물 획득 조건에서 뒤로가기, Esc, ×가 기준대로 동작. 새로고침 후 별 2마리 유지 |
-| 미확인 | iPhone·Android 실기기, Android 앱의 뒤로가기, 첫 엽서에서 귀환 결과로 이어지는 화면. iOS 앱에는 아직 반영하지 않음 |
+| 미확인 | iPhone·Android 실기기, Android 앱의 뒤로가기, 첫 엽서에서 귀환 결과로 이어지는 화면, iOS 앱 안의 팝업 조작 |
+| iOS 시뮬레이터 | iPhone 18 Pro에 Debug 빌드를 덮어 설치. 설치본 `VERSION.json` public.72, 홈 화면과 하단 탭 바 표시 확인 |
 
 <a id="public71"></a>
 

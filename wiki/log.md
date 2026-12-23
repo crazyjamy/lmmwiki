@@ -18,13 +18,65 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="room344"></a>
+
+## 2026-12-23 · 3-44 화면 변경 중 별 교감 유지
+
+[교감 중 안내 재배치](design/motion.md#room344)를 테스트판 81c0602에 적용했다. [Safari 시뮬레이터 전후 비교와 테스트판 보상 검사](sources.md#room344)를 기록했다. 실기기 재검사는 남아 있으며 공개 게임은 72를 유지한다.
+
+## 2026-12-23 · 은하계 iPhone Safari 8차 점검
+
+[은하계 성장 UX](design/galaxy-growth-ux.md) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [iPhone 및 WebKit 화면 12장](../docs/design-examples/galaxy-ux/phase8/index.html) · [변경 코드 b97f557](https://github.com/crazyjamy/dustgame/commit/b97f5573cae4551814ca2dbcf9d88bfe52a781fe) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/H77gjiGGi837hNANgFcJWp8ELd9H)
+
+첫 이야기와 보상 버튼을 공통 44px 높이로 맞췄다. iPhone Safari 화면 검사 4건, WebKit 터치 검사 75건을 통과했다. 실기기 직접 탭은 미확인이다. 검증 자료는 raw/2026-12-23-galaxy-ux/phase8에 보관했다.
+
+## 2026-12-23 · 은하계 종합 점검 7차 테스트판
+
+[은하계 성장 UX](design/galaxy-growth-ux.md) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [변경 전후와 실제 화면 15장](../docs/design-examples/galaxy-ux/phase7/index.html) · [변경 코드 9b1933a](https://github.com/crazyjamy/dustgame/commit/9b1933a29532f6ba283b5895ec4773dfe37fcfe7) · [상점 배포](https://vercel.com/star-1fcf/dustgame-web/5dmf5GDFyKjR7QLcT263XqwT1cqV) · [탭 수정 0160b08](https://github.com/crazyjamy/dustgame/commit/0160b087e390b60eb4794be7948e16003b4cfa38) · [최종 Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4cxXfyyp8YE6NQa5AX5wmBpwsAqd)
+
+상점에서 반짝이만 충분한 경우의 요약 가격과 펼쳤을 때의 중복 표시를 수정했다. Lv.99 목록을 누를 때 화면이 움직이는 현상도 수정했다. 전체 1,164건, 디자인 10건, 배포판 70건을 확인했다. 검증 자료는 raw/2026-12-23-galaxy-ux/phase7에 보관했다.
+
+## 2026-12-23 · 은하계 확장 완료 6차 테스트판
+
+[은하계 성장 UX](design/galaxy-growth-ux.md) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [변경 전후와 실제 화면 9장](../docs/design-examples/galaxy-ux/phase6/index.html) · [변경 코드 1f3a1d5](https://github.com/crazyjamy/dustgame/commit/1f3a1d507a0e6a658ebda3a4ac0f680dc0f5a86a) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/CZX5g161uTkfC98PxF2FtGuViyj8)
+
+증가량과 새 이야기를 다음 비용 앞에 배치했다. 전체 1,154건, 디자인 10건, 배포판 새 게임과 레벨별 경로 7건을 확인했다. 검증 자료는 raw/2026-12-23-galaxy-ux/phase6에 보관했다.
+
+## 2026-12-23 · 성장 지도와 뒤로가기 5차 테스트판
+
+[경로별 검증](design/galaxy-growth-ux.md) · [버튼과 화살표 전후 비교](../docs/design-examples/galaxy-ux/phase5/index.html) · 테스트판 7181a75, 공개판 미반영.
+
+## 2026-12-23 · 은하계 이야기와 보상 4차 테스트판
+
+[회차 목록과 보상 검증](design/galaxy-growth-ux.md) · [실제 화면](../docs/design-examples/galaxy-ux/phase4/index.html) · 테스트판 a757aa7, 공개판 미반영.
+
+## 2026-12-23 · 은하계 확장 카드 3차 테스트판
+
+[공통 확장 카드와 검증 결과](design/galaxy-growth-ux.md) · [실제 화면](../docs/design-examples/galaxy-ux/phase3/index.html) · 테스트판 50ce9e8, 공개판 미반영.
+
+## 2026-12-23 · 은하계 성장 UX 2차 시안
+
+[나리의 성장 탭 전후 비교](../docs/design-examples/galaxy-ux/phase2/index.html) · [측정 결과](design/galaxy-growth-ux.md). 로컬 시안이며 게임 미반영.
+
+## 2026-12-23 · 은하계 성장 UX 1차 점검
+
+[나리, 상점, 성장 지도와 이야기 화면](design/galaxy-growth-ux.md)을 비교했다. 게임 변경 없이 개선안을 분리했다.
+
 <a id="room343"></a>
+
+## 2026-12-23 · 세 요정의 원화와 모션 검토안
+
+[혜성·초승달·고리 행성 시안](design/art-icons.md#fairy-review)을 기존 원화와 비교하는 화면을 추가했다. [검토 범위](sources.md#fairy-review). 게임 변경 없음.
 
 ## 2026-12-23 · 3-43 별 교감 공개 후보 점검
 
 공개 72를 기준으로 별 교감과 수령 관련 변경만 분리해 로컬에서 검사했다. 저장 전환과 팝업 복귀는 통과했다. iPhone Safari에서 안내 대기가 끝나지 않은 회차가 있어 공개 보류를 권한다. [후보 범위](design/motion.md#room343) · [측정 기록](sources.md#room343). 게임 저장소 원격 브랜치와 서비스는 변경하지 않았다.
 
 <a id="dialog-navigation"></a>
+
+## 2026-12-23 · 요정 원화 보관
+
+[세 요정의 기본·웃는 원화 6점과 모아의 이전 원화](design/art-icons.md#fairy-originals)를 같은 배율로 비교할 수 있게 정리했다. [출처](sources.md#fairy-originals)
 
 ## 2026-12-23 · 요정 반응 테스트판
 

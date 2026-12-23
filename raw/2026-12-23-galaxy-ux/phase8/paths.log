@@ -1,0 +1,15 @@
+9 ko [402, 714, 3, 'game-9c338c86bb36a7fc.mjs', True, None, None]
+shop9 {'height': 714, 'pay': [False, True], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}
+pay9 {'height': 714, 'pay': [False, True], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}
+result10 {'height': 714, 'pay': [False, False], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}
+read10 {'height': 714, 'pay': [], 'min': 43, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}
+claim10 {'height': 714, 'pay': [], 'min': 43, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}
+PASS purchase + reward reload
+100 en [402, 714, 3, 'game-9c338c86bb36a7fc.mjs', True, None, None]
+map100 {'height': 714, 'pay': [], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 1, 'overflow': []}
+PASS settings
+49 en [402, 714, 3, 'game-9c338c86bb36a7fc.mjs', True, None, None]
+nari49 {'height': 714, 'pay': [False, True], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}
+99 ko [402, 714, 3, 'game-9c338c86bb36a7fc.mjs', True, None, None]
+nari99 {'height': 714, 'pay': [False, True], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}
+archive99 {'height': 714, 'pay': [False, True], 'min': 44, 'visible': 'visible', 'width': 402, 'back': 0, 'overflow': []}

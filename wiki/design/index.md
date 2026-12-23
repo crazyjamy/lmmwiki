@@ -10,6 +10,10 @@
 
 [교감 최적화 전후 측정](motion.md#star-render337)
 
+## 은하계 성장 UX · 2026-12-23
+
+[1~8차 점검 기록과 화면 비교](galaxy-growth-ux.md)에서 확장 비용, 이야기·보상, 성장 지도, 레벨업 결과와 모바일 검증을 확인할 수 있다.
+
 ## 별의 표정과 빛 · 2026-12-23
 
 [여섯 별의 표정](motion.md#star-room-live)에서 [50종 성장 비교](motion.md#star-growth-live)로 이어진다. [교감 화면](motion.md#star-preview-live)에서 선택과 답례를 보고 [성능 비교](motion.md#star-perf337)에서 배경 흐림과 감정 발광의 영향을 확인할 수 있다. 교감 개선은 테스트판에 적용했다.
