@@ -6,6 +6,42 @@
 
 # 자료 목록과 출처
 
+<a id="room354"></a>
+
+## 2026-12-23 · 3-54 공개 전 통합 검증
+
+[판정과 거리표](design/motion.md#room354) · [공개 76](https://github.com/crazyjamy/dustgame/commit/d4bb162832bf3db32b22f2d721973f54c76251e1) · [3-52](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4)
+
+- 공개 76 번들 game-a949943093cf331f와 로컬 후보 game-264455151e1a4b69를 사용했다. 3-48까지의 통합 검증본에 8cbf0ff, 8465984, 154e676, 6c4f104의 모션 관련 변경을 합치고 공개 76의 모바일 표시와 버전 값을 유지했다. 나리·루미 등 별도 테스트판 작업은 제외했다. 후보는 미배포이며 공개 승인 후 실제 이식 커밋에서 재검증한다.
+- npm run build:web, npm test 1,159건 통과, 실패·건너뜀 0건. node scripts/check-room-touch.mjs의 --seat, --floor, --pickups, --thanks, --arrival, --resize, --friends를 각각 실행했다. 세 화면 너비에서 바닥 반짝이의 지정 지점 오차는 최대 0.018px 미만이었다.
+- [Chrome 54조건](../raw/2026-12-23-room354/matrix.jsonl) · node scripts/check-room-density.mjs matrix. 9·24·50마리 × 320·390·1280px × 한국어·영어 × 일반·동작 줄이기·효과 끔. 교감 중 중복 초상과 보상 숨김, 취소 후 재화 보존, 수령과 화면 이탈을 확인했다.
+- [반짝이 수령 직후 교감](../raw/2026-12-23-room354/flow.jsonl) · 같은 스크립트의 flow. 9·24·50마리에서 각각 반짝이 6→7, 골드 60 유지. 수령 직후 남은 낙하 애니메이션과 교감 종료 뒤 남은 효과는 없었다.
+- [임시 저장 왕복](../raw/2026-12-23-room354/roundtrip.jsonl) · Chrome에서 같은 주소에 공개 76 → 후보 → 후보 재로딩 → 공개 76을 순서대로 제공했다. 3-46의 왕복 검사를 수정해 교감 뒤 선택한 별의 골드와 바닥 반짝이를 받고, 같은 위치에 다음 보상이 보이면 140ms 뒤 다시 눌렀다. 재화, 별 목록·경험치·저장량, 선택, 재료·설치물, 남은 반짝이와 탐험 기록을 비교했다. 6조건과 50마리 390px 재현 1회 모두 통과했다. g는 골드, s는 반짝이, d는 별 중심까지의 거리(px)다.
+- 로컬 후보 390px에서 일반 시작 → 교감 → 골드 60→61 → 재로딩 → DEV 50마리 60·6→91·7 → 종료 후 일반 61·6 유지, 친구 한 명 답례 후 기록 보존을 확인했다. 320·1280px 영어 설정 복원도 통과했다. 최초 로컬 HTTP 검사에서 재로딩 대기 6.5초를 넘겼고 원인은 미확정이다. 동일 번들을 직접 제공하고 대기 한도를 15초로 늘려 재검사했다. DEV 장면 열기는 테스트판 전용 선택자를 공개 76의 폼 제출 버튼으로 바꿔 검사했다.
+- [아이폰 Safari](../raw/2026-12-23-room354/iphone.jsonl) · 402×714, 50마리, 일회용 주소와 합성 입력. 교감 1회와 답례 후 수령한 골드 91, 반짝이 7과 선택한 별이 새로고침 뒤에도 유지됐다. 최대 프레임 간격은 61ms였다. 장시간 결과는 [3-53](#room353)의 별도 빌드에서 측정했다.
+
+<a id="lumi-return"></a>
+
+## 2026-12-23 · 루미의 탐험 복귀 환영 · 테스트판
+
+[환영 동작 e9d2ba8](https://github.com/crazyjamy/dustgame/commit/e9d2ba8f120cf9150f8b615b4b1c9722e6177489) · [날개 끝 보정 da7a82d](https://github.com/crazyjamy/dustgame/commit/da7a82d39bb2e1079e104a24a54416a8c22318ff) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/FqBvjjZyLz4pBbCYYoMu6QcbMUrW) · [테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- npm test 최초 1,183건, 후속 변경을 포함한 최종 1,187건 통과. 모두 실패·건너뜀 0건. npm run test:design:browser 한영 5개 너비 10조합 및 npm run build:web 통과. 최종 테스트 주소의 game-81b0cbdac45745ce.mjs와 dust-growth.css가 로컬 빌드와 일치했다.
+- [Chrome 검사 코드](../raw/2026-12-23-lumi-return/lumiproof.mjs)를 게임 루트에서 node lumiproof.mjs 뒤에 테스트 주소를 붙여 실행했다. 새 브라우저 컨텍스트마다 완료된 지정 탐험 저장을 준비했다. [최종 결과](../raw/2026-12-23-lumi-return/lumiverified.log).
+- [375 한국어](../raw/2026-12-23-lumi-return/live-lumi-375.png)와 [1280 영어](../raw/2026-12-23-lumi-return/live-lumi-1280.png)에서 시작 → 루미 → 지정 탐험 보상 받기 → 결과 창 닫기 → 환영 → 기본 자세 복귀를 확인했다. 수령 전과 결과 창 안에서는 환영하지 않았다. 첫 배포의 375 새로고침 검사에서 한 차례 대기 시간이 초과됐다. 후속 검사와 최종 배포에서는 65골드 유지, 환영 재생 및 보상 버튼 중복 없음이 확인됐다.
+- 360에서 받지 않고 닫기, 350에서 테스트 저장 쓰기 실패를 재현해 환영이 나오지 않음을 확인했다. [320 동작 줄이기](../raw/2026-12-23-lumi-return/live-lumi-320.png)와 [390 효과 간소화](../raw/2026-12-23-lumi-return/live-lumi-390.png)에서는 별 애니메이션 없이 자세와 색만 바뀌었다. 실기와 탐험 출발부터의 자연 대기, 다른 탐험 경로는 미확인이다. 공개판은 변경하지 않았다.
+
+<a id="nari-phase2"></a>
+
+## 2026-12-23 · 나리 2단계와 QA-031 (테스트판)
+
+[게임 00269ab](https://github.com/crazyjamy/dustgame/commit/00269ab411e7dce227ccbfc96fcd76f2044a9183) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/8dqduwG8Cp54AjsgHg6KD7pfdRAG) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=00269ab-2)에서 npm run build:web 결과 game-81b0cbdac45745ce.mjs 일치. 공개판 변경 없음.
+
+- npm test 1,187 통과, 실패·건너뜀 0. npm run test:design:browser 10건 통과. 초기 작업 폴더 의존성·버전 경로 및 테스트 보완 후 최신 루미 변경을 포함해 다시 실행했다.
+- 배포 주소에서 node scripts/check-nari-journey.mjs 4건 통과. Chrome 375·390 한국어, 320·1280 영어. 별 한 쌍이 있는 격리 기록으로 입장 → 나리 → 합치기 → 첫 이야기 → 고리 연속 클릭 → 탐험 출발 → 브라우저 시간 23초 진행 → 귀환 보상 → 재접속. 읽음 1편, 고리 1개, 귀환 1회, 골드 65 유지. 390에서 저장 실패를 한 번 모의했을 때 연출과 지급이 없었고 재시도에 성공했다. 320은 동작 줄이기. 화면 캡처 폴더 충돌을 해결하고 재실행했다.
+- node scripts/check-nari-scroll.mjs 배포 주소 12건 통과. 새 기록의 첫 진입과 별도 모의 기록에서 수령 전후를 비교했다. 고마움 수령으로 반짝이 6 → 9, 재접속 후 9 유지와 수령 버튼 없음 확인. QA-031 항법 비콘은 363·320·1280에서 위 12px, 아래 16px, 높이 44px, 가로 초과 0px.
+- 실제 기기 Safari, 사용자 인지 시간, DEV 전환은 이번 브라우저 점검에서 제외했다. [화면](design/screens.md#nari-phase2)
+
 <a id="room353"></a>
 
 ## 2026-12-23 · 3-53 장시간 교감 검사

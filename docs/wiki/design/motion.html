@@ -530,11 +530,64 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="lumi-return"></a></p>
+<h3 id="루미의-탐험-복귀-환영--테스트판">루미의 탐험 복귀 환영 · 테스트판</h3>
+<p>2026-12-23 · <a href="art-icons.html#lumi-return">동작별 캡처</a> · <a href="../sources.html#lumi-return">검증 기록</a></p>
+<p>탐험 보상이 저장되고 결과 창이 닫힌 뒤 방에서 2.7초간 한 번 재생한다. 살짝 몸을 낮췄다가 날개를 펴고 두 손을 차례로 모은다. 하늘색에 달빛이 번지고 초승달 옆의 별이 올라갔다가 천천히 돌아온다. 날개 끝은 원화 경계 밖까지 보이며 버튼 영역은 유지한다.</p>
+<p>수령 대기와 재접속의 웃는 표정에는 복귀 동작이 붙지 않는다. 미처리 복귀는 재접속 인사보다 우선하고 120초가 지나면 만료된다. 방을 다시 그리면 남은 구간만 재생한다. 동작 줄이기와 효과 간소화에서는 손을 모은 자세와 밝은 몸색으로 표시한다.</p>
 <p><a id="moa-gold"></a></p>
 <h3 id="모아의-골드-모두-받기--테스트판">모아의 골드 모두 받기 · 테스트판</h3>
 <p>2026-12-23 · <a href="art-icons.html#moa-gold">동작별 캡처</a> · <a href="../sources.html#moa-gold">검증 기록</a></p>
 <p>골드 모두 받기가 저장까지 성공하면 기존 뿌듯함 신호에 맞춰 2.7초간 한 번 움직인다. 반응 시작 약 0.22초 뒤부터 몸에 금빛이 번진다. 가슴의 별이 먼저 커지고 이마의 별이 이어서 회전한다. 뒤쪽 빛점은 흐르며 사라졌다가 돌아온다. 획득 숫자는 버튼 왼쪽에 표시하고 지갑으로 날아가는 동전은 누른 자리에서 출발한다.</p>
 <p>방을 다시 그리면 경과 시간만큼 이어 재생한다. 동작 줄이기와 간소화 설정에서는 금빛과 뿌듯한 자세만 표시한다. 개별 수령과 저장 실패에는 이 동작을 시작하지 않는다.</p>
+<p><a id="room354"></a></p>
+<h3 id="공개-76과-별-모션-통합-검증--3-54">공개 76과 별 모션 통합 검증 · 3-54</h3>
+<p>2026-12-23 · <a href="../sources.html#room354">검사 조건과 원자료</a> · <a href="#room353">장시간 교감 검사</a></p>
+<p><strong>저장 왕복 6건과 교감·수령 54조건이 통과했다. 공개 전에는 밀집한 방에서 골드 위치를 한 번 더 다듬는다.</strong> 공개 76에 이미 들어간 선택 창 가림 방지 처리는 후보의 통합 배치 로직 한 곳에서 처리했다. 게임 배포와 저장 형식 변경은 없었다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: right;">별 수</th>
+<th style="text-align: right;">화면 너비</th>
+<th style="text-align: right;">선택한 별과 골드의 중심 거리</th>
+<th style="text-align: right;">공개 76으로 돌아온 뒤 골드 / 반짝이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">390px</td>
+<td style="text-align: right;">52px</td>
+<td style="text-align: right;">91 / 7</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">320px·390px</td>
+<td style="text-align: right;">각 52px</td>
+<td style="text-align: right;">각 88 / 7</td>
+</tr>
+<tr>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">390px</td>
+<td style="text-align: right;">52px</td>
+<td style="text-align: right;">88 / 7</td>
+</tr>
+<tr>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">390px</td>
+<td style="text-align: right;">118px</td>
+<td style="text-align: right;">88 / 7</td>
+</tr>
+<tr>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">1280px</td>
+<td style="text-align: right;">80px</td>
+<td style="text-align: right;">88 / 7</td>
+</tr>
+</tbody>
+</table></div>
+<p>390×844에서 움브라를 선택하고 교감한 뒤 창 높이를 바꾸고 복원했다. 두 번 모두 골드가 별 중심에서 왼쪽 17px, 위쪽 117px에 놓였다. ‘움브라’ 이름이 표시되고 수령은 됐지만, 별과 버튼 사이에 반짝이와 다른 별의 이름이 보여 한눈에 연결하기 어렵다. <strong>반짝이는 별이 흘린 바닥 위치를 유지한다.</strong> 별과의 거리는 골드에만 적용한다.</p>
+<p><strong>3-55 제안</strong> · 선택 창을 연 상태에서도 선택한 별과 골드가 함께 들어갈 빈자리를 먼저 찾는다. 위 사례의 중심 거리 100px 이내를 목표로, 자리가 부족하면 이름을 남긴다. 직접 배치한 좌표와 반짝이 위치를 보존하고, 버튼 겹침·연속 탭·창 닫기 후 복귀를 다시 검사한다.</p>
 <p><a id="room353"></a></p>
 <h3 id="50마리-방에서-교감-90회-반복--3-53">50마리 방에서 교감 90회 반복 · 3-53</h3>
 <p>2026-12-23 · <a href="../sources.html#room353">검사 조건과 원자료</a> · <a href="#room352">3-52 시작 지연 개선</a></p>

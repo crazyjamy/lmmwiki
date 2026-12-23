@@ -174,6 +174,10 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/art-icons.md#lumi-return) · [검증 기록](sources.md#lumi-return)
+
+- 2026-12-23 · [나리 2단계](nari-missions.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
+
 2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources.md#public76)
 
 2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/art-icons.md#moa-gold) · [플레이 검증](sources.md#moa-gold)
@@ -215,6 +219,8 @@
 2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
+2026-12-23 · [3-54 공개 전 통합 검증](design/motion.md#room354) · [저장 왕복과 골드 위치](sources.md#room354)
 
 2026-12-23 · [3-53 장시간 교감 검사](design/motion.md#room353) · [아이폰과 Chrome 원자료](sources.md#room353)
 
