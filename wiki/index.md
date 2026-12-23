@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-23 · [나리 3단계 성장 추천](nari-missions.md#nari-phase3) · [강화와 지정 목표 유지 확인](log.md#nari-phase3) · 테스트판
+
 2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/art-icons.md#lumi-return) · [검증 기록](sources.md#lumi-return)
 
 - 2026-12-23 · [나리 2단계](nari-missions.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판

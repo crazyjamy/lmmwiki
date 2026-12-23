@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="nari-phase3"></a>
+
+## 2026-12-23 · 나리 3단계 성장 추천 (테스트판)
+
+[게임 aa8c1b2](https://github.com/crazyjamy/dustgame/commit/aa8c1b21f3b9430a0277cc2eddc92bf335483aea) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/4S6PaaGR94Rqysm3SPZT9XRT4Mrq) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=aa8c1b2)의 game-1c7f1ec6785b8bbd.mjs와 npm run build:web 결과 일치. 공개 게임은 변경하지 않았다.
+
+- npm test 1,194건 통과, 실패·건너뜀 0. 새 회귀 검사 7건에는 보상 장 정산 뒤 Lv.1~100의 지정 목표 우선순위와 저장 불변 검사가 포함된다. npm run test:design:browser 10건 통과.
+- 배포 주소에서 node scripts/check-nari-growth.mjs 4건 통과. Chrome 격리 모의 기록으로 입장 후 375·390 한국어와 320·1280 영어에서 도감 지정 목표 움브라 → 별 단서 → 나리 → 다른 일 보기 → 행성 고리 강화 관리로 이동했다. 390은 Lv.50, 나머지는 Lv.3으로 시작했다. 초기 점검에서 강화 정보가 접혀 있던 문제를 수정하고 다시 실행했다.
+- 미리보기 직후 골드 100 유지. 375에서 직접 강화 후 재접속하니 골드 0, 고리 Lv.2, 지정 목표 유지. 다른 일 보기가 쉼터 3편으로 바뀌고 읽음이 저장됐다. 다른 세 환경은 재접속 후에도 골드 100과 Lv.1 유지.
+- 배포판에서 node scripts/check-nari-journey.mjs 첫 귀환 4건, node scripts/check-nari-scroll.mjs 스크롤 12건 통과. 실제 기기 Safari, DEV 전환, 사용자 인지 시간은 별도 확인 대상이다. [화면 기록](design/screens.md#nari-phase3)
+
 <a id="room354"></a>
 
 ## 2026-12-23 · 3-54 공개 전 통합 검증
