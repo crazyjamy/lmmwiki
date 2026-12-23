@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="room355"></a>
+
+## 2026-12-23 · 3-55 밀집 방 골드 배치
+
+[거리 비교](design/motion.md#room355) · [변경 전](../raw/2026-12-23-room355/before.png) · [변경 후](../raw/2026-12-23-room355/after.png) · [테스트판 화면](../raw/2026-12-23-room355/preview.png)
+
+- [61f411b](https://github.com/crazyjamy/dustgame/commit/61f411bef34c8f1f02b1373e1e2097fed8a6b9e6) · npm test 1,195건 통과, 실패·건너뜀 0. npm run build:web 결과 game-efa408472bd81450과 [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 일치, Vercel 성공. node scripts/check-room-touch.mjs의 --seat, --pickups, --floor 통과. node scripts/check-room-density.mjs matrix [54조건 통과](../raw/2026-12-23-room355/matrix.jsonl).
+- 390px Chrome에서 은하계로 가기 → 솔라 교감 → 골드 60→61 → 재로딩 후 61 → DEV 50마리 수령 60·6→91·7 → 종료 후 일반 61·6 유지. 검사 도중 [후속 요정 모션](https://github.com/crazyjamy/dustgame/commit/facd5a5f14a0be093c73c6b82d50b2ff36561503)이 배포돼 이전 번들 확인에서 영어·밀집 검사 두 건이 멈췄다. 후속 빌드 game-ca8141d5ec82a938과 Vercel 성공을 확인하고 재실행했다. 영어 320·1280px 설정 복원과 정적 교감, 390px 친구 답례, 움브라 수령과 재로딩 88·7 유지가 통과했다.
+- [좌표 원자료](../raw/2026-12-23-room355/positions.jsonl) · probe는 이전 후보, round는 개선 후보, trygame은 61f411b 로컬 빌드, newer는 후속 테스트판이다. 임시 저장의 2번 별을 선택하고 교감한 뒤 높이 660→790→844px 순서로 조정했다. g2는 골드, s2는 반짝이, d는 별과의 중심 거리다.
+- 공개 76에 3-54 후보와 이번 변경만 합친 로컬 빌드 game-0fa75073427e8ddf에서 npm test 1,160건 통과, 실패·건너뜀 0. [이전 검사](#room354)와 같은 6조건의 공개 76 → 후보 → 수령·연속 탭 → 재로딩 → 공개 76 저장 왕복 통과. 실제 게임 공개판은 변경하지 않았다.
+- [로컬 HTTP 재로딩 5회](../raw/2026-12-23-room355/reload.jsonl) · 390px 일반 플레이에서 골드 61 수령 후 매번 새로고침 시작부터 선택한 별이 보일 때까지 123~180ms. 지난 6.5초 초과는 재현되지 않았으며 원인은 미확정이다. 이번 단계에서는 실기기 재검사를 하지 않았다.
+
 <a id="guide-idle"></a>
 
 ## 2026-12-23 · 세 요정의 대기 동작
