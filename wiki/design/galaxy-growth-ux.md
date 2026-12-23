@@ -6,7 +6,9 @@
 
 # 은하계 성장 UX 점검
 
-기준일과 최종 수정일 2026-12-23 · 고양이 개발자 제니 · 8차 테스트판 적용 · 공개판 미반영
+기준일과 최종 수정일 2026-12-23 · 고양이 개발자 제니 · 웹 공개 73 반영
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 73 배포 커밋](https://github.com/crazyjamy/dustgame/commit/23346383243fba519d09f9932948647adff50295) · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51252859608) · [공개 화면 9장](../../docs/design-examples/galaxy-ux/public73/index.html) · [검증 결과](../sources.md#public73)
 
 나리, 상점, 설정에서 은하계 성장 정보를 읽는 순서와 같은 동작을 반복하는 버튼을 점검했다. 1~2차는 조사와 시안, 3~8차는 테스트판 적용 및 검증 기록이다. 화면을 비교하려면 아래에서 단계를 선택한다.
 

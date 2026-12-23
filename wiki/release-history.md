@@ -6,6 +6,19 @@
 
 # 배포 이력
 
+<a id="public73"></a>
+
+## 2026-12-23 · 공개 73 · 은하계 성장과 이야기
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 73 배포 커밋](https://github.com/crazyjamy/dustgame/commit/23346383243fba519d09f9932948647adff50295) · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51252859608)
+
+프로젝트 담당자 승인으로 [은하계 성장 UX 1~8차](design/galaxy-growth-ux.md) 중 실제 기능을 변경한 3~8차 커밋 9개만 공개했다. 공개 72의 공통 뒤로가기와 닫기를 유지했다. 별 교감과 요정 원화 변경은 포함하지 않았다.
+
+- 나리, 상점, 설정에서 같은 확장 카드를 사용한다. 도달한 레벨, 실제 증가량과 새 이야기를 다음 결제보다 먼저 보여준다. 성장 단계와 비용은 나리에서 바로 펼친다.
+- 상점에서 반짝이만 충분하면 반짝이 가격을 먼저 표시한다. 이야기와 보상 바로가기를 정리하고 읽던 회차로 돌아간다. 첫 이야기와 보상 버튼에 공통 최소 높이 44px를 적용했다.
+- 빌드 1.13.81-4283e0b6-public.73 · [기능 커밋](https://github.com/crazyjamy/dustgame/commit/4283e0b66c828299a84c7de4b00a30d40d53fa44) · [배포 검증](sources.md#public73)
+- [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/0b5cbeec2bdb18ea0e92ba291e3f9698db0d6c5d) 후 기존 테스트판과 파일 차이가 없었다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/FW3MsC6BHRQTuMVaHVDKSgFXCgtV). 이번 배포는 웹에 한정했다.
+
 <a id="public72"></a>
 
 ## 2026-12-23 · 공개 72 · 팝업의 뒤로가기와 닫기 통일

@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="public73"></a>
+
+## 2026-12-23 · 공개 73 · 은하계 성장과 이야기
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 73 배포 커밋](https://github.com/crazyjamy/dustgame/commit/23346383243fba519d09f9932948647adff50295) · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51252859608)
+
+[공개 화면 9장](../docs/design-examples/galaxy-ux/public73/index.html) · [검증 로그와 커밋 대응표](https://github.com/crazyjamy/lmmwiki/tree/main/raw/2026-12-23-galaxy-public73)
+
+공개 후보 npm test 1,131건 통과, 실패와 건너뜀 0건. npm run build:web 성공. npm run test:design:browser 한영 10건 통과. 첫 로컬 동시 실행에서 연결이 초기화되어 서버 대기열을 늘리고 동시 실행 수를 줄였다. 재검사 78건 통과. 공개 72에서 만든 독립 Lv.9 저장 기록을 공개 73으로 불러온 뒤 9,720골드로 확장했다. 새로고침 후 Lv.10, 280골드, 반짝이 2,050개와 10화 보상 수령·장식 유지 확인.
+
+공개 주소에서 버전 파일, game-56afcebe54623598.mjs와 변경한 스타일 두 파일이 후보와 일치했다. 새 게임 1건, 레벨·재화·경로 66건, 이야기와 보상 3건, 확장 완료와 동작 설정 6건, WebKit 터치 8건으로 총 84건 통과. 실제 휴대폰에서 공개 73을 다시 검사하지 않았다. 테스트판 병합 후 npm test 1,167건 통과, 실패와 건너뜀 0건.
+
 <a id="moa-comet"></a>
 
 ## 2026-12-23 · 혜성 정령 모아 테스트판

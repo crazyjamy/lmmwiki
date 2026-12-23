@@ -40,7 +40,7 @@
 
 - [은하계 성장 UX 점검](design/galaxy-growth-ux.md)
 
-  1~8차 화면 비교, 공통 컴포넌트와 iPhone Safari 검증 · 테스트판
+  1~8차 화면 비교, 공통 컴포넌트와 iPhone Safari 검증 · 웹 공개 73
 
 - [은하계 성장 이야기](galaxy-stories.md)
 
@@ -203,6 +203,8 @@
 2026-12-23 · [별 50종의 성장](design/motion.md#star-growth-live) · [교감 테스트판 화면](design/motion.md#star-preview-live) · [별 수와 효과에 따른 성능 비교](design/motion.md#star-perf337)
 
 2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens.md#qa026) · [검증과 다음 작업](log.md#qa026)
+
+2026-12-23 · [공개 73](release-history.md#public73) · [은하계 성장과 이야기](design/galaxy-growth-ux.md)
 
 2026-12-23 · [공개 72](release-history.md#public72) · 팝업의 뒤로가기와 닫기 통일
 2026-12-22 · [공개 71](release-history.md#public71) · 앱 상태 표시줄 아래 상점 탭 고정
