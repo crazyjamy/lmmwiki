@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public76"></a>
+
+## 2026-12-23 · 공개 76 · 선택 창이 가리는 별 옮기기
+
+프로젝트 담당자가 [QA-028](qa.md#issues) 중 창 가림만 공개판용으로 이식하도록 승인했다. 테스트판 [3-40](design/motion.md#dock340)의 자리 찾기를 공개판 구조에 맞게 옮겼다. 선택 창과 겹치거나 12px 안에 있는 선택한 별을 창이 열린 동안 창 위 빈자리에 표시한다. 별의 골드 자리도 함께 옮기고, 말풍선은 옮긴 별 기준으로 맞춘다. 창을 닫거나 다른 화면으로 가면 해제하며 저장 위치와 보상은 바꾸지 않는다. 길게 눌러 옮길 때는 보이는 자리에서 시작한다. 직접 교감, 밀집 공간 수령, 보상 재배치는 제외했다.
+
+- [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-e401187c-public.76 · [기능 커밋 e401187](https://github.com/crazyjamy/dustgame/commit/e401187) · [빌드 값 d4bb162](https://github.com/crazyjamy/dustgame/commit/d4bb162) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51276205039) · [실서버 확인](sources.md#public76)
+- npm test 1,136건 통과. [테스트판 병합 d9010b5](https://github.com/crazyjamy/dustgame/commit/d9010b5)는 테스트판의 3-40 원본 구현을 유지해 파일 변화가 없고 1,182건 통과.
+
 <a id="public75"></a>
 
 ## 2026-12-23 · 공개 75 · 모바일 별 선택 버튼 글자 숨김

@@ -1,0 +1,39 @@
+공개 76 실서버 확인 · 2026-12-23 KST
+대상 https://crazyjamy.github.io/dustgame/ · 1.13.81-e401187c-public.76 · main d4bb162 (기능 e401187) · Pages 51276205039 success · 실서버 game-a949943093cf331f.mjs = 로컬 빌드
+npm test 공개 1136/1136 · 테스트판 병합 d9010b5(-s ours, 파일 변화 없음) 1182/1182
+
+[별 선택 창, 신규 저장 첫 별, 한영 × 320·375·390·430·1280·1920]
+en-1280  버튼이름=OOO 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+en-1920  버튼이름=OOO 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+en-320   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+en-375   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+en-390   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+en-430   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+ko-1280  버튼이름=OOO 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+ko-1920  버튼이름=OOO 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+ko-320   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+ko-375   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+ko-390   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+ko-430   버튼이름=XXX 말풍선-창겹침=0 가로넘침=0 페이지오류=0
+(공개 74·75: 320 ko·en 겹침 1)
+
+[선택한 별 위치 ko, CSS px top/bottom · seat=임시 자리]
+320 {"star":[169,247,109,187],"seat":"side","bubble":[124,166,33,263],"dock":[56,56,0,320]}
+375 {"star":[268,346,65,143],"seat":"above","bubble":[221,263,12,260],"dock":[56,56,0,375]}
+390 {"star":[493,571,72,150],"seat":"above","bubble":[386,428,12,260],"dock":[56,56,0,390]}
+430 {"star":[572,650,155,233],"seat":null,"bubble":[430,472,70,318],"dock":[56,56,0,430]}
+1280 {"star":[446,536,499,589],"seat":"above","bubble":[347,389,420,668],"dock":[72,72,0,1280]}
+1920 {"star":[661,751,819,909],"seat":null,"bubble":[615,656,740,988],"dock":[72,72,0,1920]}
+(공개 75 320: 별 322~400, seat 없음)
+
+[320 창 열기→다른 탭→복귀→다시 열기→길게 눌러 옮기기, 별 중심 y]
+{"open":["side",208,true],"navBack":["-",361,false],"open2":["side",208,true],"holding":["-",208,false],"dragging":["-",188,false],"dropped":["-",188,false]} []
+[새로고침 뒤 저장 위치]
+before {'seat': None, 'starY': 361, 'goldLeft': '144px', 'starLeft': '144px', 'popup': False, 'saved': 1}
+open {'seat': 'side', 'starY': 208, 'goldLeft': '148px', 'starLeft': '148px', 'popup': True, 'saved': 1}
+closed {'seat': 'side', 'starY': 208, 'goldLeft': '148px', 'starLeft': '148px', 'popup': True, 'saved': 1}
+again {'seat': 'side', 'starY': 208, 'goldLeft': '148px', 'starLeft': '148px', 'popup': True, 'saved': 1}
+reload {'seat': None, 'starY': 361, 'goldLeft': '144px', 'starLeft': '144px', 'popup': False, 'saved': 1}
+errs []
+
+[로컬 DEV 420화면 v3 측정] 실패 0 · 가로넘침 0 · 페이지 오류 0 · 공개 74 대비 차이 0

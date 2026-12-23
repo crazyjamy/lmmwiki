@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources.md#public76)
+
 2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/art-icons.md#moa-gold) · [플레이 검증](sources.md#moa-gold)
 
 2026-12-23 · [나리 퀘스트 1단계 설계 검토](nari-missions.md#nari-plan-1) · [100레벨 분기 점검](sources.md#nari-plan-1)
