@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="moa-gestures"></a>
+
+## 2026-12-23 · 모아 손짓과 몸짓 검토
+
+[게임 d8fa092의 기본 원화](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/icons.mjs)와 [표정](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/fairy-moods.mjs)을 바탕으로 [동작 8종](design/art-icons.md#moa-gestures)을 만들었다. [비교 화면](../docs/design-examples/moa-gestures/index.html)은 동작당 3.2초다. [대표 자세](../docs/design-examples/moa-gestures/poses.png)는 동작 줄이기 설정에서 보이는 장면을 추출했다.
+
+Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 기본 정지와 가로 넘침 여부를 확인했다. 375px에서 재생, 일시정지, 0.35배속, 반복 해제 후 종료와 재생 위치 이동을 확인했다. 휴대폰 실기기는 미확인이다. 위키 검토용이며 게임 변경과 배포는 없다.
+
 <a id="fairy-moods"></a>
 
 ## 2026-12-23 · 세 요정의 성격과 표정 도감

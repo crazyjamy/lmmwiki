@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="room347"></a>
 
+## 2026-12-23 · 모아의 손짓과 몸짓 검토안
+
+[손짓과 몸짓 8종](design/art-icons.md#moa-gestures)과 [재생 검증 기록](sources.md#moa-gestures)을 추가했다. 게임 반영 전 검토 단계다.
+
 ## 2026-12-23 · 기본 원화와 성격별 감정 반응
 
 [세 요정의 기본 원화와 표정 도감](design/art-icons.md#fairy-moods), [복귀·합치기·보상 수령 검증](sources.md#fairy-moods)을 추가했다.

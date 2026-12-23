@@ -1,0 +1,226 @@
+// 모아 기본 원화와 표정 원본은 게임 d8fa092 기준이다.
+const artwork=`<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fairy-art comet-moa " data-fairy="fairy" viewBox="0 0 56 52" role="img" fill="none" stroke="none" aria-label="모아">
+ <defs>
+  <radialGradient id="fairy-fairy-1" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#693667"/><stop offset=".44" stop-color="#ad476b"/><stop offset=".76" stop-color="#ff8163"/><stop offset=".92" stop-color="#ffc262"/><stop offset="1" stop-color="#fff1ac"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-1-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff5ad"/><stop offset=".38" stop-color="#ffbb6b"/><stop offset=".72" stop-color="#ff7c73" stop-opacity=".62"/><stop offset="1" stop-color="#f2799d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-1-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff7c0"/><stop offset=".32" stop-color="#ffb755"/><stop offset=".67" stop-color="#f17375"/><stop offset="1" stop-color="#ffe59a"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-1-plume" x2=".2" y2="1">
+   <stop stop-color="#fff492"/><stop offset=".22" stop-color="#ff9760"/><stop offset=".51" stop-color="#9d406d"/><stop offset=".77" stop-color="#67316d"/><stop offset="1" stop-color="#ff9e69"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-1-arm" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="25" y2="41">
+   <stop stop-color="#ffdc8c"/><stop offset=".56" stop-color="#ff9e64"/><stop offset="1" stop-color="#f4797a"/>
+  </linearGradient>
+ </defs>
+ <g class="body">
+  <g fill="url(#fairy-fairy-1-jelly)" stroke="#ffe7a3" stroke-width=".25">
+   <ellipse class="footL" cx="20" cy="46" rx="2.8" ry="4.1"/>
+   <ellipse class="footR" cx="28" cy="45" rx="2.7" ry="3.9"/>
+   <path d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-1)"/>
+  </g>
+  <g class="head">
+  <g class="moa-tail" stroke="#ffdc8c" stroke-width=".25" fill="url(#fairy-fairy-1-plume)">
+   <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"/>
+   <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
+   <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"/>
+   <ellipse cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#fairy-fairy-1-jelly)"/>
+   <circle cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"/>
+  </g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1)" stroke="#ffe7a2" stroke-width=".25"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1-glow)"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
+<g class="face">  <g fill="#ff5367" opacity=".56"><ellipse cx="10" cy="29" rx="3" ry="1.7"/><ellipse cx="31" cy="29" rx="3" ry="1.7"/></g>
+  <g class="fairy-base"><g class="fairy-eyes" fill="#431937">
+   <ellipse cx="14" cy="25" rx="2.2" ry="3.6"/><ellipse cx="26.5" cy="25" rx="2.2" ry="3.6"/>
+   <g fill="white"><circle cx="13.4" cy="23.7" r=".92"/><circle cx="25.9" cy="23.7" r=".92"/></g>
+  </g>
+  <g class="fairy-joy" display="none"><path d="M11 25Q14 19 17 25M23.5 25Q26.5 19 29.5 25" stroke="#501738" stroke-linecap="round" stroke-width="2"/></g>
+  <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/></g><g class="fairy-expression" transform="translate(20.25 25)"></g>
+</g></g>
+ <g fill="none" stroke-linecap="round"><path class="armL" stroke="url(#fairy-fairy-1-arm)" stroke-width="3.35"/><path class="armR" stroke="url(#fairy-fairy-1-arm)" stroke-width="3.35"/></g>
+  <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-1-jelly)" stroke="#fff2b7" stroke-width=".28">
+  <ellipse class="handL" rx="3.15" ry="4.05"/><ellipse class="handR" rx="3.15" ry="4.05"/>
+ </g></g></svg>`;
+function expression(id,mood){
+ const moa=id==='fairy',lumi=id==='keeper',ink=moa?'#431937':'#301d4d';
+ const path=(d,w=1.55)=>`<path d="${d}" stroke="${ink}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+ const open=(rx,ry,spark=false)=>[-6,6].map(x=>`<ellipse cx="${x}" rx="${rx}" ry="${ry}" fill="${ink}"/>`+
+ (spark?`<path d="M${x} -3l.65 1.7 1.55 .55-1.55 .55L${x} 1.5l-.65 -1.7-1.55 -.55 1.55 -.55Z" fill="#fffac2"/>`:`<circle cx="${x-.5}" cy="-.7" r=".76" fill="white"/>`)).join('');
+ const smile=path('M-2 3Q0 5.6 2 3',1.25);
+ const closed=path('M-8.6 0q2.6 2.4 5.2 0M3.4 0q2.6 2.4 5.2 0');
+ switch(mood){
+  case 'eager':return open(2.7,3.8,true)+`<path d="M-2.1 3Q0 4 2.1 3Q0 8 -2.1 3" fill="${ink}"/>`;
+  case 'surprise':return open(moa?3.2:2.65,lumi?3.5:3.1)+`<ellipse cy="4" rx="1.4" ry="1.7" fill="${ink}"/>`;
+  case 'shy':return closed+smile+[-9,9].map(x=>`<ellipse cx="${x}" cy="3" rx="3.3" ry="1.65" fill="#ff657f" opacity=".8"/>`).join('');
+  case 'sleep':return closed+`<ellipse cy="4" rx="1.1" ry=".85" fill="${ink}"/>`;
+  case 'bored':return `<g transform="translate(${moa?-1.6:1.4} ${lumi?-1:0})">${open(1.9,2.45)}</g>`+path('M-1.2 3.6h2.4',1.2);
+  case 'proud':return lumi?closed+smile:moa?path('M-9 0Q-6 -4 -3 0M3 0Q6 -4 9 0',1.9)+smile:path('M-8 0l2 -1.6 2 1.6M4 0l2 -1.6 2 1.6',1.9)+path('M-2.7 3Q0 6.2 2.7 2.5',1.4);
+  default:return '';
+ }
+}
+const actions=[
+ ['인사','두 손 흔들기','눈을 맞추고 한 손씩 들어 반겨요. 꼬리가 뒤늦게 살랑여요.','calm',1140],
+ ['기쁨','두 팔 벌려 만세','살짝 웅크렸다가 힘껏 뛰어요. 두 번째 도약은 조금 더 낮아요.','joy',940],
+ ['설렘','두 손을 볼에','눈에 별빛이 번지고, 두 손이 볼에 닿으면 발끝이 들려요.','eager',1400],
+ ['놀람','입 가리기','눈이 먼저 커지고 몸이 움찔한 뒤 두 손으로 입을 가려요.','surprise',1000],
+ ['수줍음','손 사이로 빼꼼','얼굴을 가렸다가 한 손을 슬며시 내려 밖을 봐요.','shy',1880],
+ ['졸림','한쪽 눈 비비기','고개가 기울고 손등으로 눈을 두 번 비벼요.','sleep',1480],
+ ['심심함','별빛 던지고 받기','별빛을 한 손에서 다른 손으로 던져요. 시선이 별빛을 따라가요.','bored',1150],
+ ['뿌듯함','두 손을 허리에','팔꿈치를 바깥으로 내밀고 가슴을 편 뒤 고개를 끄덕여요.','proud',1470]
+];
+const $=q=>document.querySelector(q);
+function puppet(container,id){
+ const host=$(container);
+ host.innerHTML=artwork.replaceAll('fairy-fairy-1',id+'-paint');
+ const svg=host.firstElementChild;
+ svg.id=id;
+ const nodes={};
+ for(const el of svg.querySelectorAll('[class]'))nodes[el.getAttribute('class')]=el;
+ return nodes;
+}
+const actors=[puppet('#large','actor'),puppet('#tiny','mini')];
+const {sin,cos,PI}=Math,clamp=x=>Math.max(0,Math.min(1,x));
+function ease(x){x=clamp(x);return x*x*(3-2*x)}
+const ramp=(t,a,b)=>ease((t-a)/(b-a));
+const envelope=(t,a,b,c,d)=>ramp(t,a,b)*(1-ramp(t,c,d));
+const pulse=(t,center,r)=>envelope(t,center-r,center,center,center+r);
+const arc=(t,a,b)=>{const u=clamp((t-a)/(b-a));return 4*u*(1-u)};
+const mix=(a,b,t)=>a+(b-a)*t;
+const around=(x,y,a,sx=1,sy=1)=>`translate(${x} ${y}) rotate(${a}) scale(${sx} ${sy}) translate(${-x} ${-y})`;
+const transform=(el,v)=>el.setAttribute('transform',v);
+let selected=0,ms=0,paused=false,slow=false,loop=true,frame=0,last=0;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const duration=3200;
+function draw(time){
+ const t=time/1000,k=selected;
+ const a=envelope(t,.23,.84,2.22,2.93),lead=envelope(t,.08,.48,2.34,3.03);
+ const sway=sin(t*PI/1.6),float=-.75*(1-cos(t*PI/1.6));
+ let y=float,lean=0,tilt=0,press=0,feet=0,gazeX=0,gazeY=0,starX=20.5,starY=37.5,starAngle=0,starSize=1-.33*a;
+ const left=[15,38,34],right=[26.5,38,-34];
+ function to(hand,x,y,angle,v=a){hand[0]=mix(hand[0],x,v);hand[1]=mix(hand[1],y,v);hand[2]=mix(hand[2],angle,v)}
+ const jump=u=>5*arc(u,.57,1.27)+2.65*arc(u,1.48,2.02);
+ switch(k){
+  case 0:{
+   const wave=u=>sin((u-.66)*PI*3.25);
+   const w=wave(t),v=wave(t-.14);
+   to(left,6+2.35*w,28+.9*w,22*w-17,envelope(t,.22,.73,2.20,2.81));
+   to(right,37+2.55*v,27-.9*v,22*v+17,envelope(t,.34,.85,2.32,2.93));
+   lean=4*a*sin(t*PI*1.5);tilt=-4*lead;feet=10*a*w;gazeX=-.65*lead;break;
+  }
+  case 1:{
+   const h=jump(t);
+   press=.11*pulse(t,.47,.28)+.095*pulse(t,1.36,.2)+.06*pulse(t,2.11,.2)-.011*h;
+   y+=press*8-h;feet=h*4.2;tilt=2.6*h/5;
+   const up=envelope(t,.44,.86,1.05,1.53)+.82*envelope(t,1.53,1.75,1.92,2.39);
+   to(left,5,33-11*up,-46+21*up,envelope(t,.28,.64,2.05,2.66));
+   to(right,39,33-11*up,46-21*up,envelope(t,.35,.71,2.12,2.73));
+   starSize=1+.25*h/5;break;
+  }
+  case 2:{
+   const bob=sin(t*PI*4)*a;
+   to(left,11,30+.55*bob,14);to(right,30.5,30-.55*bob,-14,envelope(t,.31,.92,2.27,2.99));
+   y-=a+.45*bob;feet=17*a+5*bob;tilt=3*lead;gazeY=-.75*lead;break;
+  }
+  case 3:{
+   const recoil=pulse(t,.41,.31);
+   lean=6*recoil;tilt=2*lead;press=-.05*recoil+.04*pulse(t,.8,.26);y-=2.2*recoil;
+   to(left,17,30,18,envelope(t,.32,.69,1.85,2.78));to(right,23.5,30,-19,envelope(t,.38,.76,1.93,2.86));
+   gazeY=-.7*lead;feet=-14*recoil;break;
+  }
+  case 4:{
+   const peek=envelope(t,1.29,1.85,2.12,2.65);
+   tilt=-5*a;lean=-3*a;y+=1.4*a;
+   to(left,14,26,12);to(right,26.7+2*peek,25+7*peek,-13-25*peek,envelope(t,.33,.91,2.22,2.87));
+   gazeX=peek;break;
+  }
+  case 5:{
+   const rub=sin((t-.87)*PI*3.5)*envelope(t,.8,1,1.96,2.21);
+   tilt=-8*lead;press=.055*a;y+=a*1.7;
+   to(left,14+1.2*rub,27-.9*rub,39+14*rub);
+   to(right,25,39,-45);starX+=1.8*a;gazeY=.4*a;break;
+  }
+  case 6:{
+   const u=clamp((t-.8)/1.04),air=4*u*(1-u),load=pulse(t,.63,.26),catching=pulse(t,1.96,.23);
+   const l=envelope(t,.15,.63,.86,1.5),r=envelope(t,1.21,1.79,2.04,2.87);
+   starX=mix(20.5,6+30*u,envelope(t,.13,.65,2.04,2.83));
+   starY=37.5-3*(l+r)-18*air+2*(load+catching);
+   starAngle=180*u;starSize=1-.2*(l+r)-.15*air;
+   to(left,6,38+2*load-2*pulse(t,.87,.18),56,l);
+   to(right,36,38+2*catching,-56,r);
+   gazeX=(starX-20.5)*.15;gazeY=1.35*lead-2.8*air;
+   tilt=4*(r-l);press=.06*(load+catching);feet=9*air;break;
+  }
+  case 7:{
+   to(left,14.7,40,32);to(right,30,40,-32);
+   tilt=-5*a+7*pulse(t,1.77,.36);lean=3*a;press=-.042*a;gazeY=-.7*a;
+   y-=a;starSize=1+.16*a;break;
+  }
+ }
+ const lag=sin((t-.18)*PI/1.6)*2+((k===1)?(jump(t-.13)-jump(t))*2:0)+lean*.48;
+ const blink=1-.95*pulse(t,2.98,.085);
+ const expressive=t>.16&&t<2.79;
+ for(const n of actors){
+  transform(n.body,`translate(0 ${y}) `+around(22,43,lean,1+.5*press,1-press));
+  transform(n.head,around(22,32,tilt));
+  transform(n['moa-tail'],around(30,16,lag,1,1-.03*sway));
+  transform(n.face,`translate(${gazeX} ${gazeY})`);
+  transform(n.footL,around(20,44,-15+feet+4*sway));transform(n.footR,around(28,44,-22-feet-4*sway));
+  transform(n['moa-star'],`translate(${starX-20.5} ${starY-37.5}) `+around(20.5,37.5,starAngle,starSize,starSize));
+  for(const [side,hand,dir] of [['L',left,-1],['R',right,1]]){
+   const [x,hy,angle]=hand,base=dir<0?16:29;
+   const bend=dir*(1.6+Math.max(0,37-hy)*.32+(k===7?6*a:0));
+   n['arm'+side].setAttribute('d',`M${base} 39 Q${(base+x)/2+bend} ${(39+hy)/2+1.6} ${x} ${hy}`);
+   transform(n['hand'+side],`translate(${x} ${hy}) rotate(${angle})`);
+  }
+  let mood=expressive?actions[k][3]:'calm';
+  if(k===4&&t>1.58&&t<2.32)mood='peek';
+  if(n.current!==mood){
+   n.current=mood;
+   n['fairy-base'].style.display=['joy','calm'].includes(mood)?'inline':'none';
+   n['fairy-eyes'].style.display=mood==='joy'?'none':'inline';
+   n['fairy-joy'].style.display=mood==='joy'?'inline':'none';
+   n['fairy-expression'].innerHTML=mood==='peek'?expression('fairy','bored').replace('M-1.2 3.6h2.4','M-1.7 3q1.7 2 3.4 0'):expression('fairy',mood);
+  }
+  transform(n['fairy-eyes'],around(20,25,0,1,blink));
+ }
+ $('input').value=time;
+ $('output').value=(time/1000).toFixed(2)+' / 3.20초';
+}
+function animate(now){
+ if(last)ms+=Math.min(80,now-last)*(slow?.35:1);
+ last=now;
+ if(ms>=duration){
+  if(loop)ms%=duration;
+  else{ms=duration;draw(ms);return run(false)}
+ }
+ draw(ms);frame=requestAnimationFrame(animate);
+}
+function run(play){
+ cancelAnimationFrame(frame);last=0;paused=!play;
+ $('#pause').textContent=paused?'재생':'일시정지';
+ if(play)frame=requestAnimationFrame(animate);
+}
+function choose(i){
+ selected=i;
+ const [label,title,desc,,pose]=actions[i];
+ $('h2').textContent=label+' · '+title;$('p').textContent=desc;
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+ ms=reduced.matches?pose:0;draw(ms);run(!reduced.matches);
+}
+actions.forEach(([name],i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>choose(i);$('nav').append(b)});
+$('input').oninput=e=>{run(false);ms=Number(e.target.value);draw(ms)};
+$('#pause').onclick=()=>{if(ms===duration)ms=0;run(paused)};
+$('#again').onclick=()=>{ms=0;draw(ms);run(true)};
+$('#slow').onclick=e=>{slow=!slow;e.target.setAttribute('aria-pressed',String(slow))};
+$('#loop').onclick=e=>{loop=!loop;e.target.setAttribute('aria-pressed',String(loop))};
+reduced.addEventListener('change',()=>choose(selected));
+choose(0);
