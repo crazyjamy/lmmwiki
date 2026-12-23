@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-23 · 솔라 교감과 나리 공개 후 재검사
+
+[아이폰 Safari와 공개 78의 검사 결과](sources.md#qa78-review)를 대조했다. QA-026·030·031을 해결 이력으로 옮겼다.
+
 ## 2026-12-23 · 세 요정 인사와 화답을 테스트판에 적용
 
 [4단계 점검표](design/motion.md#guide-review-4)에 [두 조합 비교 화면](../docs/design-examples/guide-greeting/index.html)과 [검증 기록](sources.md#guide-greeting)을 추가했다. 공개 78은 변경하지 않았다.

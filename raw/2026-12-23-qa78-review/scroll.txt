@@ -1,0 +1,15 @@
+game-6c5d9919b0b412ff.mjs
+375 nari [ 'auto', 612, 612, 0 ]
+375 clues [ 'auto', 9, 9, 0 ]
+375 furniture [ 'auto', 1126, 1126, 0 ]
+375 map [ 'auto', 1845, 1845, 0 ]
+game-6c5d9919b0b412ff.mjs
+320 nari [ 'auto', 694, 694, 0 ]
+320 clues [ 'auto', 81, 81, 0 ]
+320 furniture [ 'auto', 1394, 1394, 0 ]
+320 map [ 'auto', 2147, 2147, 0 ]
+game-6c5d9919b0b412ff.mjs
+1280 nari [ 'auto', 636, 636, 0 ]
+1280 clues [ 'auto', 7, 7, 0 ]
+1280 furniture [ 'auto', 1075, 1075, 0 ]
+1280 map [ 'auto', 1712, 1712, 0 ]

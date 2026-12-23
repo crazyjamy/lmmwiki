@@ -1,0 +1,25 @@
+{"event": "start", "h": 714}
+{"phase": "rest", "h": 714, "v": 714, "w": 402}
+{"phase": "prepare", "h": 714, "v": 714, "w": 402}
+{"phase": "greet", "h": 714, "v": 714, "w": 402}
+{"phase": "invite", "h": 714, "v": 714, "w": 402, "gap": 168, "hit": true, "inside": true}
+{"phase": "reply", "h": 714, "v": 714, "w": 402}
+{"phase": "return", "h": 714, "v": 714, "w": 402}
+{"phase": "rest", "h": 714, "v": 714, "w": 402}
+{"phase": "prepare", "h": 714, "v": 714, "w": 402}
+{"phase": "greet", "h": 714, "v": 714, "w": 402}
+{"phase": "invite", "h": 714, "v": 714, "w": 402, "gap": 168, "hit": true, "inside": true}
+{"phase": "invite", "h": 754, "v": 754, "w": 402, "gap": 8, "hit": true, "inside": true}
+{"phase": "reply", "h": 754, "v": 754, "w": 402}
+{"phase": "return", "h": 754, "v": 754, "w": 402}
+{"phase": "rest", "h": 754, "v": 754, "w": 402}
+{"phase": "prepare", "h": 754, "v": 754, "w": 402}
+{"phase": "greet", "h": 754, "v": 754, "w": 402}
+{"phase": "invite", "h": 754, "v": 754, "w": 402, "gap": 8, "hit": true, "inside": true}
+{"phase": "reply", "h": 754, "v": 754, "w": 402}
+{"phase": "return", "h": 754, "v": 754, "w": 402}
+{"phase": "rest", "h": 754, "v": 754, "w": 402}
+{"phase": "rest", "h": 715, "v": 715, "w": 402}
+{"phase": "rest", "h": 714, "v": 714, "w": 402}
+{"phase": "prepare", "h": 714, "v": 714, "w": 402}
+{"phase": "rest", "h": 714, "v": 714, "w": 402}
