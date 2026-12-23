@@ -174,6 +174,16 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [나리의 다음 행동 안내](nari-missions.md#nari-next) · [테스트 결과](log.md#nari-next)
+
+2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
+
+2026-12-23 · [모아의 팔 길이와 머리카락 조정](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=flow-2)
+
+2026-12-23 · [모아 외곽선 변경 전후](design/art-icons.md#moa-gestures) · [새 기본 원화와 동작](../docs/design-examples/moa-gestures/index.html?v=soft-body-1)
+
+2026-12-23 · [모아의 손목 경계 수정 전후](design/art-icons.md#moa-gestures) · [동작 확인](../docs/design-examples/moa-gestures/index.html?v=continuous-arm-1)
+
 2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources.md#public74)
 
 2026-12-23 · [모아 손짓과 몸짓 8종](design/art-icons.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)
@@ -185,6 +195,8 @@
 2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
+2026-12-23 · [3-49 하루 반짝이 낙하와 안착](design/motion.md#room349) · [생성·재진입 검증](sources.md#room349)
 
 2026-12-23 · [3-48 별이 흘린 반짝이와 골드 분리](design/motion.md#room348) · [아이폰 및 저장 검증](sources.md#room348)
 

@@ -6,6 +6,23 @@
 
 # 자료 목록과 출처
 
+<a id="room349"></a>
+
+## 2026-12-23 · 3-49 하루 반짝이 생성 모션
+
+[QA-028](#qa028) 후속 · [연출 비교](design/motion.md#room349) · [8cbf0ff](https://github.com/crazyjamy/dustgame/commit/8cbf0ff3391123bdfbfe9835682b05cbcbf1d6e8) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- web/dust.mjs의 방 렌더링 및 날짜 갱신 시 생성 결과만 사용한다. web/dust.css의 버튼 생성마다 실행되던 등장 효과를 제거했다. 기존 반짝이와 골드의 지급·저장 정책은 유지했다.
+- 나리 안내 변경 2c96507을 포함해 web/index.html의 CSS 버전을 병합했다. npm run build:web 및 npm test 1,177건 통과, 실패·건너뜀 0. Vercel success와 game-0f41a4313ea23b41.mjs 일치 확인.
+- node scripts/check-room-touch.mjs --arrival과 동일한 Chrome 검사를 배포 주소에서도 수행했다. 격리된 저장에서 390px 솔라의 애니메이션을 네 시점에 정지해 버튼 위치와 크기가 동일함을 확인했다. 350ms에 정지 후 바닥 버튼 탭으로 반짝이만 1개 증가했고 재접속 시 중복이 없었다. 320px 시스템 동작 줄이기 및 390px 장식 효과 끄기는 0회, 1280px 50마리 방은 3회, 재진입은 모두 0회였다.
+- 배포 주소에서 --floor 시나리오로 별을 옮긴 뒤의 좌표 유지와 수령 후 저장을 320·390·1280px에서 확인했다. 일반 시작 → 골드 60에서 61 → 재접속 → DEV 50마리 골드·반짝이 60·6에서 91·7 → 종료 후 일반 61 유지. 친구 한 명 응답과 기록 유지 확인. 아이폰은 잠겨 있어 이번 단계의 실기기 검증은 보류했다. 공개 게임에는 배포하지 않았다.
+
+<a id="nari-next"></a>
+
+## 2026-12-23 · 나리의 다음 행동 안내 (테스트판)
+
+프로젝트 담당자 요청 요약. 나리를 열었을 때 다음 행동을 바로 알 수 있도록 탭과 긴 카드를 개편한다. [게임 변경분](https://github.com/crazyjamy/dustgame/commit/2c96507dfd20bb3b5c4415b11e5ee4d935a8ce63) · [검증](log.md#nari-next)
+
 <a id="room348"></a>
 
 ## 2026-12-23 · 3-48 하루 반짝이 위치와 연속 수령
@@ -27,6 +44,14 @@
 <a id="moa-gestures"></a>
 
 ## 2026-12-23 · 모아 손짓과 몸짓 검토
+
+[빛방울 움직임](design/art-icons.md#moa-gestures) · [직전 검토안](https://github.com/crazyjamy/lmmwiki/commit/45580af)의 두 점에 생성과 소멸, 머리카락에서 떨어져 흐르는 움직임을 추가했다. Chrome에서 8개 동작을 20ms 간격으로 확인했다. 확대 화면과 52px 화면에서 두 빛방울의 위치와 투명도가 일치했고 3.2초 주기마다 약 0.3초간 둘 다 사라졌다. 검토 화면에만 적용했다.
+
+[팔 길이와 두 갈래 머리카락 검토](design/art-icons.md#moa-gestures) · [직전 검토안](https://github.com/crazyjamy/lmmwiki/commit/034ff32)과 비교해 인사·만세의 팔 뻗기를 줄이고 별빛을 던지고 받는 위치를 손에 맞췄다. Chrome에서 8개 동작의 머리카락 곡선을 20ms 간격으로 검사했다. 확대와 52px의 좌표가 일치하며, 처음과 끝의 곡선이 같고 재생 막대로 같은 시점에 돌아왔을 때 모양이 유지됐다. 320·375·960px에서 동작 선택과 52px 표시도 확인했다. 게임 변경은 없다.
+
+[몸 전체 외곽선 수정](design/art-icons.md#moa-gestures) · [이전 검토안](https://github.com/crazyjamy/lmmwiki/commit/1b0986f)에서 머리·몸통·다리·꼬리의 선을 제거했다. Chrome에서 8개 동작을 100ms 간격으로 각각 33회, 확대와 52px 화면에서 총 528회 검사해 몸의 외곽선이 남지 않았음을 확인했다. 검토용 기본 SVG도 같은 원화에서 추출했다. 게임은 변경하지 않았다.
+
+팔 윤곽 수정 · [초기 버전](https://github.com/crazyjamy/lmmwiki/blob/ac9b1f8/docs/design-examples/moa-gestures/moa.js)의 팔 선과 손 타원을 [연속된 곡선](../docs/design-examples/moa-gestures/moa.js)으로 교체했다. 8가지 동작을 각 7개 시점에서 비교하고 20ms 간격으로 회전 변화를 확인했다. 눈 비비기와 별빛 주고받기의 손 위치도 다듬었다. 검토 화면에서만 변경했다.
 
 [게임 d8fa092의 기본 원화](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/icons.mjs)와 [표정](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/fairy-moods.mjs)을 바탕으로 [동작 8종](design/art-icons.md#moa-gestures)을 만들었다. [비교 화면](../docs/design-examples/moa-gestures/index.html)은 동작당 3.2초다. [대표 자세](../docs/design-examples/moa-gestures/poses.png)는 동작 줄이기 설정에서 보이는 장면을 추출했다.
 

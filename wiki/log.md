@@ -18,7 +18,37 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="nari-next"></a>
+
+## 2026-12-23 · 3-49 하루 반짝이 낙하와 안착
+
+[볼 옆에서 바닥까지](design/motion.md#room349) 새 반짝이에만 짧은 연출을 적용했다. [테스트판 검증](sources.md#room349)과 4개 시점의 화면을 기록했다. 공개 게임 미반영.
+
+## 2026-12-23 · 나리의 다음 행동 안내 (테스트판)
+
+[나리와 기능별 이동 경로](nari-missions.md#nari-next) · [출처](sources.md#nari-next). codex/vercel-preview `2c96507dfd20bb3b5c4415b11e5ee4d935a8ce63` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4AMWm59WnNcWYzECiiYmkrKW1JMN). 공개판 미반영.
+
+- `npm test` 1,177 통과, 실패·건너뜀 0. `npm run build:web` 성공. 로컬 공통 디자인 검사 `npm run test:design:browser` 5개 너비 × 한영 통과.
+- [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=2c96507)에서 빌드 game-5b8aee451295a510.mjs 확인. 한국어 375·1280, 영어 320에서 은하계로 가기 → 나리 → 추천 버튼으로 관측 화면을 열었다. 부탁 펼치기, 별 도감 단서, 추억 앨범 첫 관측 엽서 간직하기, 보유 설치물 획득 조건, 상점 성장 지도 진입 확인.
+- 격리한 375px 테스트 기록에서 행성 고리 수령 뒤 새로고침하면 보유 유지, 중복 버튼 없음, 첫 탐험 추천. 부탁 보상 수령 시 반짝이 6→9, 다시 불러온 뒤 9 유지, 배지와 수령 버튼 사라짐. 모든 후반 목표와 실기기 터치는 미확인.
+
 <a id="public74"></a>
+
+## 2026-12-23 · 모아의 빛방울 움직임
+
+[모아 동작 검토안](design/art-icons.md#moa-gestures)의 두 점을 흐르는 빛방울로 바꾸고 [크기별 확인 결과](sources.md#moa-gestures)를 기록했다.
+
+## 2026-12-23 · 모아의 팔 길이와 머리카락 조정
+
+[모아 검토안](design/art-icons.md#moa-gestures)에 짧은 팔과 두 갈래 머리카락의 움직임을 추가하고 [반복 재생 확인 결과](sources.md#moa-gestures)를 남겼다.
+
+## 2026-12-23 · 모아의 몸 전체 외곽선 제거
+
+[손짓 검토 화면과 기본 원화](design/art-icons.md#moa-gestures)를 갱신하고 [두 크기의 검사 결과](sources.md#moa-gestures)를 남겼다.
+
+## 2026-12-23 · 모아의 팔 윤곽 개선
+
+[손짓과 몸짓 검토안](design/art-icons.md#moa-gestures)의 손목 경계를 없애고 [수정 전후와 확인 결과](sources.md#moa-gestures)를 기록했다.
 
 ## 2026-12-23 · 3-48 하루 반짝이 위치 복원
 
