@@ -1,0 +1,5 @@
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "round", "round": 1, "seconds": 8, "nodes": 3025, "heap": null, "phase": "prepare", "clicks": [84, 27], "p95": 17, "max": 61, "over50": 1}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "collected", "gold": 91, "sparkles": 7}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [402, 714, 3]}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "reload-ok", "gold": 91, "sparkles": 7}

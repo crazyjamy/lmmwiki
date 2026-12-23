@@ -1,0 +1,4 @@
+{"mode": "flow", "browser": "159.0.8154.113"}
+{"n": 9, "old": false, "before": [60, 6], "falling": 2, "overlap": 0, "owner": "1", "focus": true, "stale": false, "flights": 0, "ms": [26, 23], "active": {"count": 96, "p50": 16.9, "p95": 18.8, "max": 24.3, "over50": 0}, "after": [60, 7], "left": [false, false, false, 0]}
+{"n": 24, "old": false, "before": [60, 6], "falling": 2, "overlap": 0, "owner": "1", "focus": true, "stale": false, "flights": 0, "ms": [31, 46], "active": {"count": 94, "p50": 16.7, "p95": 19.4, "max": 38.7, "over50": 0}, "after": [60, 7], "left": [false, false, false, 0]}
+{"n": 50, "old": false, "before": [60, 6], "falling": 1, "overlap": 0, "owner": "1", "focus": true, "stale": false, "flights": 0, "ms": [29, 53], "active": {"count": 94, "p50": 16.8, "p95": 18.8, "max": 48.8, "over50": 0}, "after": [60, 7], "left": [false, false, false, 0]}
