@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="nari-phase5"></a>
+
+## 2026-12-23 · 나리 5단계 첫 화면 사용성 (테스트판)
+
+[게임 016e73c](https://github.com/crazyjamy/dustgame/commit/016e73cad46bc99d5cb7306a22748a42bed67912) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/CThLZSRc1yAqpd6foMMNNSEttD1K) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=016e73c)과 npm run build:web의 game-49383ef83f81bfd0.mjs 일치. 공개 게임 미변경.
+
+- npm test 1,206건 통과, 실패·건너뜀 0. npm run test:design:browser 10건 통과. 초기 디자인 검사에서 지적한 고정 터치 크기를 공통 토큰으로 바꾸고 보상 문구 기대값, 테스트의 가구 공간 조건과 펼치기 대기 처리를 수정했다.
+- 배포 주소에서 node scripts/check-nari-focus.mjs 28건 통과. Chrome 격리 기록으로 입장 → 나리. 320×480 한국어, 320×568 영어, 375×667 한국어, 1280×600 영어에 각각 신규·합치기·고리·탐험·지정 목표·장 보상·마지막 기억을 확인했다. 주 버튼 1개, 높이 44px 이상, 첫 진입 스크롤 0, 가로 초과 0. [변경 전 20건](../raw/2026-12-23-nari-phase5/before.txt) · [배포판 28건](../raw/2026-12-23-nari-phase5/preview.txt).
+- 배포판에서 node scripts/check-nari-scroll.mjs 터치·휠 12건, node scripts/check-nari-journey.mjs 첫 귀환 4건, node scripts/check-nari-growth.mjs 성장 4건, node scripts/check-nari-rewards.mjs 보상 4건 통과. 고마움 수령 후 반짝이 6 → 9, 재접속 후 9 유지와 수령 버튼 제거도 확인했다. 실제 iPhone Safari, DEV 전환과 사용자 인지 시간은 측정하지 않았다.
+
 <a id="guide-review"></a>
 
 ## 2026-12-23 · 요정 모션 6단계와 나리 축하 동작

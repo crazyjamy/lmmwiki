@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-23 · [나리 5단계](nari-missions.md#nari-phase5) · [작은 화면 전후 비교](design/screens.md#nari-phase5) · 테스트판
+
 2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/motion.md#guide-review) · [나리 축하 화면](design/art-icons.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
 
 - 2026-12-23 · [나리 4단계](nari-missions.md#nari-phase4) · [진행과 획득 화면](design/screens.md#nari-phase4) · 테스트판

@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="nari-phase5"></a>
+
+## 2026-12-23 · 나리 5단계 첫 화면 사용성 (테스트판)
+
+[첫 행동과 완료 내역 배치](nari-missions.md#nari-phase5)를 개선하고 고마움 경로를 통합했다. [016e73c 배포와 검증](sources.md#nari-phase5) · npm test 1,206건, 디자인 10건, 배포판 52건 통과. 공개 게임 미변경.
+
 ## 2026-12-23 · 요정 모션 공개 전 6단계 점검
 
 [검토 순서와 보류 기준](design/motion.md#guide-review)을 정리했다. 1단계 [나리의 박수와 윙크](design/art-icons.md#nari-clap)는 테스트판 84edc52에서 확인했다. [검증 기록](sources.md#guide-review) · npm test 1,203 통과, 실패·건너뜀 0. 공개판 변경 없음.
