@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="dialog-navigation"></a>
 
+## 2026-12-23 · 요정 반응 테스트판
+
+[모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)을 기록했다. 공개 72 유지.
+
 ## 2026-12-23 · 팝업의 뒤로가기와 닫기 통일
 
 선물하기, 별명, 합치기, 설치물 획득 조건처럼 다른 팝업에서 연 화면에 ×만 있던 문제를 고쳤다. 설정과 별 상세 등에서 브라우저 뒤로가기를 누르면 게임을 벗어나던 문제도 함께 고쳤다. [현재 기준](design/components.md#dialog-navigation). 담당자 승인을 받아 [공개 72](release-history.md#public72)로 배포했다.

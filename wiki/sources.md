@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="fairy-bell"></a>
+
+## 2026-12-23 · 요정 원화와 반응 테스트판
+
+[게임 c193aec](https://github.com/crazyjamy/dustgame/commit/c193aec0d41956a15c309ca96141e40e3870d456)에서 npm test 1,165개 통과, 실패와 건너뜀 각 0개. GitHub Vercel success 및 [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 확인. 공개판은 유지했다.
+
+Chrome에서 별도 테스트 저장으로 은하계에 진입했다. [한국어 375px](../raw/2026-12-23-fairies/home375.png)와 [영어 1280px](../raw/2026-12-23-fairies/home1280.png) 모두 골드 3개, 귀환 1건, 임무 보상 4개에 맞춰 [세 요정의 웃는 표정과 동작](design/art-icons.md#fairy-bell)이 적용됐다. 모션 감소 시 웃는 표정은 유지되고 동작은 멈췄다. 모아를 누르면 골드가 모이는 중으로 돌아왔다. 루미와 나리 보상 수령 후 동작과 실기기는 미확인이다.
+
 <a id="room342"></a>
 
 ## 2026-12-23 · QA-028 연속 수령 방지 · 3-42

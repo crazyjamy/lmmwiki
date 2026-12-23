@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
+
 2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/motion.md#room342) · [iPhone과 테스트판 결과](sources.md#room342)
 
 2026-12-23 · [3-41 교감과 수령 통합 검증](design/motion.md#room341) · [연속 입력 재현과 성능 기록](sources.md#room341)
