@@ -351,7 +351,14 @@ for(const option of document.querySelectorAll('[data-light]')){
  };
 }
 function draw(time){
- const t=time/1000,k=selected,state=movement(t,k);
+ const t=time/1000,k=selected;
+ drawMoa(t,k);
+ if(typeof drawCompanions==='function')drawCompanions(t,k,1-.95*pulse(t,2.98,.085));
+ $('input').value=time;
+ $('output').value=(time/1000).toFixed(2)+' / 3.20초';
+}
+function drawMoa(t,k){
+ const state=movement(t,k);
  const {a,sway,left,right,y,lean,tilt,press,feet,gazeX,gazeY,starX,starY,starAngle,starSize}=state;
  const hair=hairAt(t,k,state),drops=drift(t,k,state,hair.roots);
  const blink=1-.95*pulse(t,2.98,.085);
@@ -383,9 +390,7 @@ function draw(time){
   if(k===4&&t>1.58&&t<2.32)mood='peek';
   setPortrait(n,'moa',mood,blink);
  }
- if(typeof drawCompanions==='function')drawCompanions(t,k,blink);
- $('input').value=time;
- $('output').value=(time/1000).toFixed(2)+' / 3.20초';
+
 }
 function animate(now){
  if(last)ms+=Math.min(80,now-last)*(slow?.35:1);
@@ -409,6 +414,7 @@ function choose(i){
  document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
  ms=reduced.matches?pose:0;draw(ms);run(!reduced.matches);
 }
+if(!document.querySelector('[data-room-preview]')){
 actions.forEach(([name],i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>choose(i);$('nav').append(b)});
 $('input').oninput=e=>{run(false);ms=Number(e.target.value);draw(ms)};
 $('#pause').onclick=()=>{if(ms===duration)ms=0;run(paused)};
@@ -417,3 +423,4 @@ $('#slow').onclick=e=>{slow=!slow;e.target.setAttribute('aria-pressed',String(sl
 $('#loop').onclick=e=>{loop=!loop;e.target.setAttribute('aria-pressed',String(loop))};
 reduced.addEventListener('change',()=>choose(selected));
 choose(0);
+}

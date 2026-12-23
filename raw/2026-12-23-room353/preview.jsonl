@@ -1,0 +1,4 @@
+{"mode":"flow","browser":"159.0.8154.113"}
+{"n":9,"old":false,"before":[60,6],"falling":2,"overlap":0,"owner":"1","focus":true,"stale":false,"flights":0,"ms":[30,28],"active":{"count":96,"p50":16.6,"p95":18.7,"max":31.1,"over50":0},"after":[60,7],"left":[0]}
+{"n":24,"old":false,"before":[60,6],"falling":2,"overlap":0,"owner":"1","focus":true,"stale":false,"flights":0,"ms":[20,39],"active":{"count":95,"p50":16.8,"p95":18.5,"max":42.1,"over50":0},"after":[60,7],"left":[0]}
+{"n":50,"old":false,"before":[60,6],"falling":1,"overlap":0,"owner":"1","focus":true,"stale":false,"flights":0,"ms":[18,80],"active":{"count":93,"p50":16.7,"p95":23.4,"max":58,"over50":1},"after":[60,7],"left":[0]}

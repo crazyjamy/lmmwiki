@@ -6,6 +6,44 @@
 
 # 자료 목록과 출처
 
+<a id="room353"></a>
+
+## 2026-12-23 · 3-53 장시간 교감 검사
+
+[측정표](design/motion.md#room353) · [대상 6c4f104](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4) · [이전 단계](#room352)
+
+- 50마리 denseRewards 임시 저장에 솔라를 선택하고 1·2번 별의 친구 관계를 설정했다. 기본 효과와 모션을 켜고 기존 검사 도구의 임시 복사본에서 반복 횟수를 90회로 늘렸다. 첫 탭 → 약 2.1초 후 한 번 더 톡 → 답례와 복귀 → 다음 회차 순이다. 손가락 대신 합성 입력을 사용했다. 첫 회에는 패널을 열고 이후 같은 별의 열린 패널에서 반복했다. 매번 새 패널을 여는 3-52와 구분한다.
+- [실제 아이폰 Safari 기록](../raw/2026-12-23-room353/iphone.jsonl) · 402×714, 배율 3, 610초. 3-52의 로컬 번들 game-68b02119d023261d.mjs를 일회용 주소로 열었다. scripts/room-device-probe.js에 화면 요소 수와 회차별 경과 시간 기록을 추가했다. 화면이 숨겨지거나 답례가 빠지거나 잔액이 바뀌거나 임시 효과가 남으면 중단하도록 했다. 90회 전체에서 50ms를 초과한 프레임 간격은 1회였다. 회차 종료 시 화면 요소 수 범위는 3097~3097개였다.
+- [Instruments 집계](../raw/2026-12-23-room353/instruments.jsonl) · 실제 아이폰에서 Safari 앱 프로세스에 Activity Monitor와 Thermal State를 연결했다. 약 10회, 43회, 85회 시점에 12초씩 기록을 요청했다. 각 표본의 실제 기록 시간 및 물리 메모리 바이트 수를 첨부했다. 기기 식별자와 원본 트레이스는 제외했다.
+- [Chrome 기록](../raw/2026-12-23-room353/chrome.jsonl) · Chrome 159.0.8154.113, 390×844 모바일 모사, 배율 2, 616초. scripts/check-room-density.mjs의 soak 검사에 CDP HeapProfiler.collectGarbage, Runtime.getHeapUsage, Memory.getDOMCounters 측정을 추가했다. 수집은 회차가 끝난 뒤 수행했다. 50ms 초과는 전체 7회였고 가장 긴 간격은 259.2ms였다. 1회와 90회 후 DOM 노드 4576→4576개, 이벤트 리스너 141→141개였다. 마지막 추가 교감 중 도감으로 이동해 임시 요소 제거도 확인했다.
+- 검사 도중 [테스트판 d9010b5](https://github.com/crazyjamy/dustgame/commit/d9010b5141ffaecdd93ca0f99a663d6b36a6799a)에 모아의 골드 일괄 수령 연출과 공개 76 병합이 들어왔다. Vercel success와 game-e7cb254215ec5822.mjs 확인 후 [별도 Chrome 검사](../raw/2026-12-23-room353/preview.jsonl)를 했다. 9·24·50마리에서 각각 반짝이 수령 → 교감 → 답례 → 도감 이동을 한 번씩 실행했다. 모두 60골드 유지, 반짝이 6→7, 임시 요소 0개였다. 이 버전의 장시간 반복 및 모아의 일괄 수령은 이번 검사 범위에 포함하지 않았다.
+- 두 장시간 검사는 별도의 임시 저장에서 병행했다. iPhone은 포인터 이벤트부터, Chrome은 클릭부터 측정했다. 두 환경 간 수치의 직접 비교나 발열 원인 추정에는 사용하지 않는다. 게임 코드와 실제 사용자 기록을 변경하지 않았으며 이번 단계에서는 테스트판이나 공개 게임에 새로 배포하지 않았다.
+
+<a id="moa-gold"></a>
+
+## 2026-12-23 · 모아 골드 수령 반응 · 테스트판
+
+[게임 004ef93](https://github.com/crazyjamy/dustgame/commit/004ef9301e1e7a5ad21b840fa683eb32802bdc93) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/9H8ZXp85vD5Bo9GDG8CKCiA9Ki9X) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [원화와 동작](design/art-icons.md#moa-gold)
+
+- npm test 1,182건 통과, 실패 0, 건너뜀 0. 저장 실패, 개별·빈 수령, 중복 신호, 화면 재생성 회귀 검사를 포함한다. npm run test:design:browser 한영 5개 너비 총 10조합 통과. npm run build:web 성공. 테스트 주소에서 로컬과 동일한 game-e7cb254215ec5822.mjs를 확인했다.
+- [검사 스크립트](../raw/2026-12-23-moa-gold/goldproof.mjs)를 게임 작업 폴더 루트에서 node goldproof.mjs 뒤에 테스트 주소를 지정해 실행했다. [배포 후 결과](../raw/2026-12-23-moa-gold/moalive.log). 새 브라우저 컨텍스트에 모아를 보유한 테스트 저장을 넣고 시작 버튼부터 진행했다.
+- [375 한국어](../raw/2026-12-23-moa-gold/livemoa375.png)와 [1280 영어](../raw/2026-12-23-moa-gold/livemoa1280.png)에서 모두 받기 후 60 → 63골드, 모아의 금빛·별 반짝임과 기본색 복귀를 확인했다. 비활성 버튼을 다시 눌러도 금액이 유지되고 375에서 새로고침 후에도 63골드가 남았다.
+- [360 개별 동전](../raw/2026-12-23-moa-gold/livemoa360.png)에는 반응이 없었다. [320 동작 줄이기](../raw/2026-12-23-moa-gold/livemoa320.png)와 [390 효과 간소화](../raw/2026-12-23-moa-gold/livemoa390.png)는 금빛만 유지하고 별 애니메이션은 실행되지 않았다. Chrome 화면 크기 기준이며 실제 휴대폰, 자연 해금 및 저장 실패의 실기 재현은 미확인이다. 공개판 변경 없음.
+
+<a id="nari-plan-1"></a>
+
+## 2026-12-23 · 나리 퀘스트 1단계 설계 (검토안)
+
+프로젝트 담당자 요청 요약. 기존 콘텐츠를 확인해 나리의 메인·일일·성장 목표와 보상 구조를 설계한다. [작성한 검토안](../raw/2026-12-23-nari-plan/Nari-Plan.md) · [점검 코드](../raw/2026-12-23-nari-plan/audit.mjs) · [관측 결과](../raw/2026-12-23-nari-plan/audit.json) · [게임 기준](https://github.com/crazyjamy/dustgame/tree/6c4f1047f5af434b1dab66808ebe28cd138cbcf4/web). 모의 상태는 실제 플레이 통계가 아니다.
+
+<a id="guide-room"></a>
+
+## 2026-12-23 · 방에서 만나는 세 요정 적용 제안
+
+[테스트판의 감정 처리](https://github.com/crazyjamy/dustgame/blob/6c4f1047f5af434b1dab66808ebe28cd138cbcf4/web/fairy-moods.mjs)와 [성공 신호](https://github.com/crazyjamy/dustgame/blob/6c4f1047f5af434b1dab66808ebe28cd138cbcf4/web/dust.mjs)를 확인했다. 로컬 Chrome 375×812 한국어 테스트 저장에서 시작 버튼 → 방 → 모아 골드 수령 시 60에서 63골드가 되고 모아만 기쁨에서 뿌듯함으로 바뀌었다. 기존 코드에서 node --test tests/fairy-moods.test.mjs 3건 통과, 실패와 건너뜀 0건.
+
+[방 배경](../docs/design-examples/guide-room/room.png)은 같은 테스트판에서 요정 버튼을 가리고 캡처했다. [적용 시안](../docs/design-examples/guide-room/index.html)은 여기에 위키 fa7242f의 동작과 고정 배지를 올렸다. 배지를 피하도록 위치를 소폭 조정했다. Chrome 320·375·1024px에서 상황 6개와 요정 선택, 동작 줄이기, 일시정지·배속·구간 이동을 검토했다. 실제 탐험 복귀와 임무 수령은 코드 경로만 확인했다. 게임 소스 변경과 Vercel 배포는 없었다.
+
 <a id="room352"></a>
 
 ## 2026-12-23 · 3-52 밀집된 방의 교감 시작 시간
@@ -28,6 +66,17 @@
 - node scripts/check-room-density.mjs flow와 이전 버전 8465984의 web 폴더로 [9·24·50마리 비교](../raw/2026-12-23-room351/flow2.jsonl)를 실행했다. 첫 낙하가 시작된 뒤 약 180ms에 1번 별의 반짝이를 받고 두 번째 화면 갱신 콜백에서 약 160ms 뒤 별을 눌렀다. 첫 1.6초의 프레임 간격을 기록하고 한 번 더 톡 → 복귀 → 도감 이동으로 마쳤다. 50마리만 순서를 바꿔 [3회씩 추가](../raw/2026-12-23-room351/repeat.jsonl)했다. old가 true인 행이 이전 버전이다.
 - [테스트판 격리 저장](../raw/2026-12-23-room351/flow.jsonl)에서도 세 밀집도에서 1번만 답하고 교감 진입 시 답례 정리, 60골드 유지와 반짝이 6→7, 도감 이동 뒤 임시 요소 제거를 확인했다. 일반 시작 → 골드 60→61 → 재진입 → DEV 50마리 60·6→91·7 → 종료 후 일반 61 유지. 친구 한 명의 응답과 영어 320·1280px 설정 복원 확인.
 - node scripts/check-room-density.mjs matrix [54개 조합](../raw/2026-12-23-room351/matrix.jsonl)과 node scripts/check-room-touch.mjs --arrival 및 --thanks 통과. iPhone은 잠겨 있어 실기기 검증은 보류했다. 공개 게임은 변경하지 않았다.
+
+<a id="public76"></a>
+
+## 2026-12-23 · 공개 76 확인
+
+[배포 이력](release-history.md#public76) · [측정 기록](../raw/2026-12-23-public76/checks.txt). 공개 주소에서 신규 저장으로 첫 별을 선택했고, 한국어·영어 × 320·375·390·430·1280·1920px로 측정했다.
+
+- **창 가림:** 말풍선과 선택 창의 겹침이 320px 한영 1에서 12개 환경 모두 0이 됐다. 320px에서는 별이 위 322~400px에서 169~247px로 올라와 창 위에 보인다. 375·390·1280px도 창에 가려져 옮겼고, 430·1920px은 원래 자리를 유지했다. [320px](../raw/2026-12-23-public76/ko320-public76.png) · [1280px](../raw/2026-12-23-public76/en1280-public76.png)
+- **해제와 저장:** 320px에서 다른 탭에 다녀오면 원래 자리로 돌아오고, 새로고침하면 저장 위치(중심 361px)가 그대로다. 골드 자리는 별과 같은 좌표로 이동한다. 길게 눌러 옮기면 보이는 자리(208px)에서 시작해 놓은 자리에 둔다.
+- **회귀:** 페이지 오류, 가로 넘침, 버튼 44px 미만 모두 0. 로컬 DEV 420화면 측정은 공개 74와 차이가 없다.
+- **미확인:** 실기기, 골드가 쌓인 상태의 수령, 빈 곳을 눌러 창이 닫히는 경로는 확인하지 않았다. 빈 곳 클릭은 공개 74에서도 창이 닫히지 않는 위치였다.
 
 <a id="public75"></a>
 
