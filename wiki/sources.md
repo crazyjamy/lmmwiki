@@ -267,6 +267,12 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 - **원인** · [galaxy-theme-1.css 612행](https://github.com/crazyjamy/dustgame/blob/9c8588d/web/galaxy-theme-1.css#L612)의 `margin-inline-end` 음수 여백이 적용됐지만 `.modal-heading`이 grid라 버튼 위치가 바뀌지 않는다. 공개 70에서는 [배경 상자](../raw/2026-12-23-qa029/ko390-settings-public70.jpg)의 끝이 본문 끝에 맞았다. 공개 72에서 배경을 없애며 드러났다.
 - **조작** · 44px 터치 영역과 ←·Esc·브라우저 뒤로가기·× 동작은 24개 환경에서 정상이다.
 
+**테스트판 수정 검증** · [커밋 46af843](https://github.com/crazyjamy/dustgame/commit/46af843f8623c6bc70901fcab1774d351e47b342) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 닫기 버튼을 grid 칸 끝에 정렬(`justify-self: end`)해 음수 여백이 바깥으로 작동하게 했다. 정본과 배포 조각에 같은 한 줄만 넣고 조각 경계를 유지했다. `npm test` 1,172개 통과, 실패·건너뜀 0개. 새 회귀 테스트는 수정 전 코드에서 실패한다. Vercel success, GitHub test success, 배포된 테마 CSS가 커밋과 일치했다.
+
+- 설정과 설정 밖 팝업 20개 화면 × 24개 환경에서 ← 0px, × 모바일 0px·PC 0~1px(반올림). Esc·브라우저 뒤로가기·× 동작과 44px 영역 유지. [ko 390 수정 후](../raw/2026-12-23-qa029/ko390-licenses-after.png) · [en 1280 수정 후](../raw/2026-12-23-qa029/en1280-licenses-after.png)
+- DEV 포함 552화면에서 헤더 정렬 어긋남 0종. 수정 전 배포 대비 새로 잡힌 화면 문제 0건. [측정 기록](../raw/2026-12-23-qa029/measurements.txt)
+- 미확인: 공개판 반영, 실기기, RTL. 공개 73 실서버는 수정 전 상태다.
+
 <a id="qa028"></a>
 
 ## 2026-12-23 · 골드와 반짝이 위치

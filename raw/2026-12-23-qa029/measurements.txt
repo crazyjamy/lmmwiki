@@ -28,3 +28,14 @@ DEV 포함 전체 화면(측정 v3 headerEdge, 테스트판 a014c69 552화면)
 
 이전: 공개 70(12-22)에는 × 버튼에 배경 상자가 있었고 상자 오른쪽 끝이 본문 끝(374px)에 맞았다(ko390-settings-public70.jpg). 공개 72에서 배경을 없애며 아이콘이 12px 안쪽에 남았다.
 원자료: DG-QA-results/2026-12-23/design/run-1319/dialog-nav, run-1400/dialog-nav2, run-1400/preview-deploy/집계.txt
+
+--- 테스트판 수정 검증 (2026-12-23, 46af843 배포본) ---
+수정: galaxy-theme.css / galaxy-theme-1.css  #modal .modal-heading > .close { justify-self: end; ... }
+npm test 1172/1172 통과, 실패·건너뜀 0. 새 회귀 테스트는 수정 전 코드에서 실패.
+Vercel success, GitHub test success. 배포 galaxy-theme.css·galaxy-theme-1.css가 커밋과 바이트 동일.
+설정·설정 밖 팝업 20개 패널 × 24개 환경(dialog-nav·dialog-nav2)
+  back 0, close 모바일 0 / PC 0~1(반올림)
+  Esc 한 단계 복귀 12/12, 브라우저 뒤로가기 1회 설정·2회 닫기, × 전체 닫기 정상, 44×44 유지, 제목 잘림·겹침 0
+DEV 포함 552화면(측정 v3): headerEdge 0종, 열기 실패 0, 페이지 오류 0
+  수정 전 배포(a014c69) 대비 새로 잡힌 값 0, 사라진 값은 headerEdge 312건뿐
+원자료: DG-QA-results/2026-12-23/design/run-qa029

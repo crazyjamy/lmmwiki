@@ -265,6 +265,12 @@
 <li><strong>원인</strong> · <a href="https://github.com/crazyjamy/dustgame/blob/9c8588d/web/galaxy-theme-1.css#L612">galaxy-theme-1.css 612행</a>의 <code>margin-inline-end</code> 음수 여백이 적용됐지만 <code>.modal-heading</code>이 grid라 버튼 위치가 바뀌지 않는다. 공개 70에서는 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa029/ko390-settings-public70.jpg">배경 상자</a>의 끝이 본문 끝에 맞았다. 공개 72에서 배경을 없애며 드러났다.</li>
 <li><strong>조작</strong> · 44px 터치 영역과 ←·Esc·브라우저 뒤로가기·× 동작은 24개 환경에서 정상이다.</li>
 </ul>
+<p><strong>테스트판 수정 검증</strong> · <a href="https://github.com/crazyjamy/dustgame/commit/46af843f8623c6bc70901fcab1774d351e47b342">커밋 46af843</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">Vercel 일반 테스트</a>. 닫기 버튼을 grid 칸 끝에 정렬(<code>justify-self: end</code>)해 음수 여백이 바깥으로 작동하게 했다. 정본과 배포 조각에 같은 한 줄만 넣고 조각 경계를 유지했다. <code>npm test</code> 1,172개 통과, 실패·건너뜀 0개. 새 회귀 테스트는 수정 전 코드에서 실패한다. Vercel success, GitHub test success, 배포된 테마 CSS가 커밋과 일치했다.</p>
+<ul>
+<li>설정과 설정 밖 팝업 20개 화면 × 24개 환경에서 ← 0px, × 모바일 0px·PC 0~1px(반올림). Esc·브라우저 뒤로가기·× 동작과 44px 영역 유지. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa029/ko390-licenses-after.png">ko 390 수정 후</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa029/en1280-licenses-after.png">en 1280 수정 후</a></li>
+<li>DEV 포함 552화면에서 헤더 정렬 어긋남 0종. 수정 전 배포 대비 새로 잡힌 화면 문제 0건. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa029/measurements.txt">측정 기록</a></li>
+<li>미확인: 공개판 반영, 실기기, RTL. 공개 73 실서버는 수정 전 상태다.</li>
+</ul>
 <p><a id="qa028"></a></p>
 <h2 id="2026-12-23--골드와-반짝이-위치"><span class="heading-date">2026-12-23</span>골드와 반짝이 위치</h2>
 <p>프로젝트 담당자 직접 제보 요약. 골드와 반짝이가 별 위에 보이지 않고 누를 때 엉뚱한 곳에 보인다. 개별 골드의 부유 동기화(QA-027), 감지기 가림(QA-022)과 구분해 두 재화의 배치 및 선택 전후 수령 대상 변경을 확인한다. <a href="https://github.com/crazyjamy/dustgame/blob/50ce9e8/web/star-directory.mjs">검사 기준 코드</a>.</p>
