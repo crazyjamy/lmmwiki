@@ -6,6 +6,27 @@
 
 # 자료 목록과 출처
 
+<a id="room351"></a>
+
+## 2026-12-23 · 3-51 반짝이 수령과 교감 연속 검사
+
+[QA-028](#qa028) 후속 · [변경 기준과 수치](design/motion.md#room351) · [154e676](https://github.com/crazyjamy/dustgame/commit/154e6764d81805ec036be739e2e7a5575c3b580e) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- web/dust.mjs에서 낙하 개수와 연출 종료 시점, 별 선택 시 보상 배치를 조정했다. 기존 테스트에서 직접 호출 횟수를 확인하던 한 건을 새 호출 경로에 맞추고 재계산 없이 배치하는 검사를 추가했다. npm run build:web 및 npm test 1,179건 통과, 실패·건너뜀 0. Vercel success, game-a0b78c5f8fbf034d.mjs 일치.
+- node scripts/check-room-density.mjs flow와 이전 버전 8465984의 web 폴더로 [9·24·50마리 비교](../raw/2026-12-23-room351/flow2.jsonl)를 실행했다. 첫 낙하가 시작된 뒤 약 180ms에 1번 별의 반짝이를 받고 두 번째 화면 갱신 콜백에서 약 160ms 뒤 별을 눌렀다. 첫 1.6초의 프레임 간격을 기록하고 한 번 더 톡 → 복귀 → 도감 이동으로 마쳤다. 50마리만 순서를 바꿔 [3회씩 추가](../raw/2026-12-23-room351/repeat.jsonl)했다. old가 true인 행이 이전 버전이다.
+- [테스트판 격리 저장](../raw/2026-12-23-room351/flow.jsonl)에서도 세 밀집도에서 1번만 답하고 교감 진입 시 답례 정리, 60골드 유지와 반짝이 6→7, 도감 이동 뒤 임시 요소 제거를 확인했다. 일반 시작 → 골드 60→61 → 재진입 → DEV 50마리 60·6→91·7 → 종료 후 일반 61 유지. 친구 한 명의 응답과 영어 320·1280px 설정 복원 확인.
+- node scripts/check-room-density.mjs matrix [54개 조합](../raw/2026-12-23-room351/matrix.jsonl)과 node scripts/check-room-touch.mjs --arrival 및 --thanks 통과. iPhone은 잠겨 있어 실기기 검증은 보류했다. 공개 게임은 변경하지 않았다.
+
+<a id="public75"></a>
+
+## 2026-12-23 · 공개 75 확인
+
+[배포 이력](release-history.md#public75) · [측정 기록](../raw/2026-12-23-public75/checks.txt). 공개 주소와 테스트판 배포본에서 신규 저장으로 첫 별을 선택했다. 한국어·영어 × 320·375·390·430·1280·1920px로 측정했다.
+
+- **QA-026 버튼 글자:** 공개 75는 모바일 4개 폭에서 글자를 숨기고 버튼 44×44px를 유지한다. PC는 글자를 표시한다. 공개 74는 12개 환경 모두 표시였다. [390px 공개 75](../raw/2026-12-23-public75/ko390-public75.png)
+- **QA-028 창 가림:** 공개 74·75 모두 320px 한영에서 선택한 별(위 322~400px)이 창 밑에 놓이고 말풍선(235~276px)이 창 위쪽 끝에 가린다. 테스트판은 3-40이 별을 창 위 빈자리(120~208px)로 옮겨 가리지 않는다. [공개 74](../raw/2026-12-23-public75/ko320-public74.png) · [공개 75](../raw/2026-12-23-public75/ko320-public75.png) · [테스트판](../raw/2026-12-23-public75/ko320-preview.png)
+- **미확인:** 실기기와 iOS 주소창 변화는 확인하지 않았다.
+
 <a id="room350"></a>
 
 ## 2026-12-23 · 3-50 하루 반짝이 수령 답례
@@ -27,6 +48,8 @@
 <a id="guide-gestures"></a>
 
 ## 2026-12-23 · 세 요정의 손짓 비교
+
+위키 6c3d1b8에서 루미의 눈과 홍조를 수정한 뒤 [루미 표정 8종](../docs/design-examples/guide-gestures/lumi-poses.png)을 동작별 대표 시점에서 캡처했다.
 
 위키 dea47c5의 비교 화면에서 눈과 볼을 캐릭터별로 다시 그렸다. 세 요정의 기본 SVG와 동작별 대표 자세를 새로 추출했다. 기존 표정 도감은 이전 버전 자료로 유지한다.
 

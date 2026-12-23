@@ -174,6 +174,10 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [공개 75 · 모바일 별 선택 버튼](release-history.md#public75) · [QA-026·028 확인](sources.md#public75)
+
+2026-12-23 · [루미의 눈과 볼터치 수정](../docs/design-examples/guide-gestures/lumi-poses.png) · [동작 재생](../docs/design-examples/guide-gestures/index.html?v=lumi-2)
+
 2026-12-23 · [세 요정의 눈매와 볼터치](design/art-icons.md#guide-gestures) · [표정과 손짓 비교](../docs/design-examples/guide-gestures/index.html?v=faces-1)
 
 2026-12-23 · [나리 본문 스크롤과 진행도](design/screens.md#qa030) · [테스트 기록](log.md#qa030)
@@ -201,6 +205,8 @@
 2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
+2026-12-23 · [3-51 반짝이 수령에서 교감까지](design/motion.md#room351) · [밀집도별 검사](sources.md#room351)
 
 2026-12-23 · [3-50 반짝이를 흘린 별의 답례](design/motion.md#room350) · [수령 대상과 저장 검증](sources.md#room350)
 

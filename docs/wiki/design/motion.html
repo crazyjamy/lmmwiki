@@ -530,6 +530,44 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="room351"></a></p>
+<h3 id="반짝이를-줍고-곧바로-별을-누를-때--3-51">반짝이를 줍고 곧바로 별을 누를 때 · 3-51</h3>
+<p>2026-12-23 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="../sources.html#room351">측정 기록</a> · <a href="#room350">반짝이 답례</a></p>
+<p>새 반짝이가 여럿 생겨도 선택한 별부터 차례로 보여 준다. 방에 보이는 별이 <strong>9마리 이하면 3개, 10~24마리면 2개, 25마리 이상이면 1개</strong>까지만 움직인다. 나머지도 처음부터 그 자리에서 주울 수 있다.</p>
+<ol type="1">
+<li>반짝이를 주우면 다른 반짝이의 낙하를 끝내고 바닥 위치에 표시한다. 흘린 별이 답하고 수령한 빛이 지갑으로 이동한다.</li>
+<li>바로 별과 교감을 시작하면 답례와 지갑으로 이동하던 아이콘을 정리한다. 획득 수량과 화면 읽기 안내는 유지한다.</li>
+<li>별을 선택할 때 골드 생산량을 한 번만 계산해 보상 배치에 재사용한다. 버튼의 수령 범위와 저장 좌표는 유지한다.</li>
+</ol>
+<p><strong>Chrome 390×844 모의 화면에서 50마리 방을 버전별 4회 측정했다.</strong> 단위는 ms다. 앞의 두 열은 클릭부터 두 번째 화면 갱신 콜백까지 걸린 시간의 중앙값이다. 세 번째 열은 각 회차 프레임 간격의 95백분위 값 중 중앙값이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>버전</th>
+<th style="text-align: right;">수령</th>
+<th style="text-align: right;">교감 시작</th>
+<th style="text-align: right;">프레임 간격 p95</th>
+<th style="text-align: right;">최장 프레임 간격</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3-50</td>
+<td style="text-align: right;">30.5</td>
+<td style="text-align: right;">76.5</td>
+<td style="text-align: right;">19.6</td>
+<td style="text-align: right;">71.4</td>
+</tr>
+<tr>
+<td>3-51</td>
+<td style="text-align: right;">33.0</td>
+<td style="text-align: right;">79.0</td>
+<td style="text-align: right;">19.0</td>
+<td style="text-align: right;">180.6</td>
+</tr>
+</tbody>
+</table></div>
+<p>수령 직후 다른 낙하 1~2개가 남았고 교감 진입 뒤에도 지갑 이동 아이콘이 1개 남던 현상은 9·24·50마리 모두 0개로 줄었다. 50마리 첫 비교에서 교감 입력에 228ms가 걸린 사례가 있어 속도 개선을 확정하지 않는다. 실제 기기의 발열과 장기 사용 피로도는 추가 관찰이 필요하다.</p>
 <p><a id="room350"></a></p>
 <h3 id="반짝이를-주우면-흘린-별이-답해요--3-50">반짝이를 주우면 흘린 별이 답해요 · 3-50</h3>
 <p>2026-12-23 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="../sources.html#room350">검증 기록</a> · <a href="#room349">반짝이 낙하</a></p>
@@ -584,7 +622,7 @@
 </tbody>
 </table></div>
 <ul>
-<li>처음 생성된 드롭 중 화면에 보이는 버튼 최대 3개를 선택한 별부터 50ms 간격으로 연출한다. 나머지는 바로 표시한다. 이미 있던 반짝이는 재입장하거나 별을 선택해도 다시 떨어지지 않는다.</li>
+<li><a href="#room351">3-51 방 인원별 상한</a>에 따라 처음 생성된 드롭 중 화면에 보이는 버튼 1~3개를 선택한 별부터 50ms 간격으로 연출한다. 나머지는 바로 표시한다. 이미 있던 반짝이는 재입장하거나 별을 선택해도 다시 떨어지지 않는다.</li>
 <li>별과 도착점이 110px 이내이고 도착점이 26px 넘게 아래에 있을 때 낙하한다. 다른 경우에는 도착점에서 빛이 한 번 작게 커졌다 돌아온다.</li>
 <li>아이콘만 움직인다. 48px 수령 영역, 이름과 저장 좌표는 그대로 둔다. 동작 줄이기나 장식 효과 끄기에서는 바로 표시한다. 교감·배치 중에는 연출을 생략한다.</li>
 </ul>

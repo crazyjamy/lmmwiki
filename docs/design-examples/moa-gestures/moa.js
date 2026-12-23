@@ -54,7 +54,7 @@ function portrait(id,mood){
  const path=(d,w=1.55)=>`<path d="${d}" stroke="${ink}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
  const pair=make=>[-1,1].map(side=>`<g transform="scale(${side} 1)">${make(side)}</g>`).join('');
  const cheeks=pair(()=>lumi?
-  Array.from({length:10},(_,i)=>`<ellipse cx="10.35" cy="4.7" rx="${4.6-i*.32}" ry="${2.65-i*.2}" fill="#ff5989" opacity="${bright ? .145 : .085}"/>`).join(''):
+  `<g fill="#ff87ac" opacity="${shy ? .9 : bright ? .7 : .54}"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g>`:
   moa?`<circle cx="10" cy="4" r="2.35" fill="#ff4563" opacity="${bright ? .76 : .48}"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g>`:
   `<path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2${bright?'M13 4.8l1.4 -2.2':''}" stroke="#f04377" opacity="${bright ? .95 : .76}" stroke-width="1.32" stroke-linecap="round"/>`);
  const smile=path('M-2 3Q0 5.6 2 3',1.25);
@@ -67,22 +67,28 @@ function portrait(id,mood){
   proud:lumi||moa?smile:path('M-2.7 3Q0 6.2 2.7 2.5',1.4)
  }[mood]||'';
  const eyes=pair(side=>{
-  if(mood==='joy')return lumi?path('M3 .3Q6 -3.3 9.7 .9',1.8):moa?path('M3 0Q6 -6 9 0',2):path('M8.6 -2.3L3.8 0 8.6 1.7',1.85);
-  if(mood==='sleep'||mood==='shy')return lumi?path('M3 -.4Q5 2.7 9.8 .4',1.35):moa?path('M3.8 0Q6 3.6 8.2 0'):path(mood==='sleep'?'M3.7 .2Q6 1.5 9 -.6':'M8 -1.9L3.7 .1 8 1.4');
+  if(mood==='joy')return lumi?path('M3.7 .25Q6 -4.2 8.3 .25',1.65):moa?path('M3 0Q6 -6 9 0',2):path('M8.6 -2.3L3.8 0 8.6 1.7',1.85);
+  if(mood==='sleep'||mood==='shy')return lumi?path(mood==='sleep'?'M3.8 0Q6 1.8 8.3 0':'M3.9 -.35Q6 2.9 8.1 -.35',1.4):moa?path('M3.8 0Q6 3.6 8.2 0'):path(mood==='sleep'?'M3.7 .2Q6 1.5 9 -.6':'M8 -1.9L3.7 .1 8 1.4');
   if(mood==='proud'){
-   if(lumi)return path('M3 .1Q6 2.6 9.5 -.8');
+   if(lumi)return path('M3.5 .25Q6 -2.8 8.5 .25',1.55);
    if(moa)return path('M3 0Q6 -4 9 0',1.9);
    if(side===1)return path('M8 -2L3.5 0 8.6 1',1.9);
   }
   const eager=mood==='eager',wide=mood==='surprise',small=mood==='bored'||mood==='peek';
-  const shape=lumi?'<path d="M-2.6 -.4C-2.6 -4.6 2.6 -3.6 2.9 .9Q3 2.8 .5 2.7Q-2.7 2.6 -2.6 -.4Z"/>':
+  const shape=lumi?'<ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/>':
    moa?'<circle r="3.1"/>':'<path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/>';
-  const shine=lumi?'<path d="M-1.5 -.3Q-1.2 -2.9 .8 -1.1Q-.6 -1.5 -1.5 .8Z" fill="white"/>':
+  const shine=lumi?`<circle cx="${-.52*side}" cy="-1.16" r=".89" fill="#fff"/>`:
    moa?'<circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/>':
    '<circle cx="-.25" cy="-.65" r=".97" fill="white"/>';
   const star='<path d="M0 -2.4L.5 -.55 2 0 .5 .55 0 2.2 -.5 .55 -2 0 -.5 -.55Z" fill="#fffac2"/>';
+  if(lumi){
+   const x=5.65+(small ? side*.7 : 0);
+   const sx=wide ? 1.26 : eager ? 1.15 : small ? .92 : 1;
+   const sy=wide ? 1.13 : small ? .76 : 1;
+   return `<g fill="${ink}" transform="translate(${x} ${small ? -.45 : 0}) scale(${sx} ${sy})">${shape}${eager?star:shine}</g>`;
+  }
   const x=6+(small?side*(moa?-1.6:1.4):0);
-  return `<g fill="${ink}" transform="translate(${x} ${small&&lumi?-1:0}) scale(${wide?1.14:small ? .82:1} ${wide?1.35:eager?1.12:small ? .68:1})">${shape}${eager?star:shine}</g>`;
+  return `<g fill="${ink}" transform="translate(${x} 0) scale(${wide?1.14:small ? .82:1} ${wide?1.35:eager?1.12:small ? .68:1})">${shape}${eager?star:shine}</g>`;
  });
  return {eyes,details:cheeks+mouth};
 }

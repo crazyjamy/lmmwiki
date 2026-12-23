@@ -311,11 +311,11 @@
 
 | 요정 | 눈매와 표정 | 볼터치 |
 |---|---|---|
-| 루미 | 바깥이 처진 눈에 초승달처럼 빛이 맺힌다. 웃을 때는 완만한 곡선을 그린다. | 가장자리가 부드럽게 번지고 수줍을 때 진해진다. |
+| 루미 | 세로로 둥근 눈에 작은 빛점이 맺힌다. 기쁠 때는 눈이 높게 휘고 졸릴 때는 살짝 감긴다. | 작고 옅은 타원형 홍조가 수줍을 때 진해진다. |
 | 나리 | 눈꼬리가 살짝 올라간다. 기쁘면 두 눈을 꼭 감고 뿌듯하면 윙크한다. | 짧은 사선 두 줄이 감정에 따라 세 줄로 늘어난다. |
 | 모아 | 동그란 눈에 큰빛과 작은빛이 함께 맺힌다. 웃을 때는 눈이 높게 휜다. | 둥근 홍조 위에 작은 별빛 주근깨가 세 점씩 있다. |
 
-[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html?v=faces-1) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources.md#guide-gestures)
+[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html?v=lumi-2) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg?v=lumi-2) · [루미 표정 8종 확대](../../docs/design-examples/guide-gestures/lumi-poses.png) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources.md#guide-gestures)
 
 루미는 감정이 날개 끝까지 번지고 나리는 몸을 움직인 뒤 고리가 한 박자 늦게 따라온다. 모아처럼 팔은 짧고 둥글게 이어지며 몸과 손목의 테두리를 없앴다. 달빛과 별빛은 잠깐 떠올랐다가 흐르듯 사라진다.
 
@@ -332,7 +332,7 @@
 | 심심함 | 날개를 펴며 기지개 켜기 | 고리 위로 별빛 굴리기 |
 | 뿌듯함 | 손 모아 끄덕이기 | 팔짱 끼고 가슴 펴기 |
 
-![루미, 나리, 모아의 동작별 대표 자세](../../docs/design-examples/guide-gestures/poses.png?v=faces-1)
+![루미, 나리, 모아의 동작별 대표 자세](../../docs/design-examples/guide-gestures/poses.png?v=lumi-2)
 
 위키 검토용이며 게임에는 아직 반영하지 않았다.
 

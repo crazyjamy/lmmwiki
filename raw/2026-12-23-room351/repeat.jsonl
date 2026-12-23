@@ -1,0 +1,7 @@
+{"mode":"flow","browser":"159.0.8154.113"}
+{"n":50,"old":false,"before":[60,6],"falling":1,"overlap":0,"owner":"1","focus":true,"stale":false,"flights":0,"ms":[25,72],"active":{"count":93,"p50":16.6,"p95":19.4,"max":70.2,"over50":1},"after":[60,7],"left":[false,false,false,0]}
+{"n":50,"old":true,"before":[60,6],"falling":3,"overlap":2,"owner":"1","focus":true,"stale":false,"flights":1,"ms":[28,74],"active":{"count":93,"p50":16.5,"p95":19.6,"max":70.3,"over50":1},"after":[60,7],"left":[false,false,false,0]}
+{"n":50,"old":true,"before":[60,6],"falling":3,"overlap":2,"owner":"1","focus":true,"stale":false,"flights":1,"ms":[26,85],"active":{"count":93,"p50":16.7,"p95":19.6,"max":66.4,"over50":1},"after":[60,7],"left":[false,false,false,0]}
+{"n":50,"old":false,"before":[60,6],"falling":1,"overlap":0,"owner":"1","focus":true,"stale":false,"flights":0,"ms":[35,81],"active":{"count":91,"p50":16.6,"p95":18.7,"max":73.5,"over50":1},"after":[60,7],"left":[false,false,false,0]}
+{"n":50,"old":false,"before":[60,6],"falling":1,"overlap":0,"owner":"1","focus":true,"stale":false,"flights":0,"ms":[31,77],"active":{"count":94,"p50":16.6,"p95":18.4,"max":61.2,"over50":1},"after":[60,7],"left":[false,false,false,0]}
+{"n":50,"old":true,"before":[60,6],"falling":3,"overlap":2,"owner":"1","focus":true,"stale":false,"flights":1,"ms":[37,73],"active":{"count":93,"p50":16.7,"p95":18.4,"max":71.4,"over50":1},"after":[60,7],"left":[false,false,false,0]}
