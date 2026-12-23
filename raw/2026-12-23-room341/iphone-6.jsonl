@@ -1,0 +1,10 @@
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797992381125}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.5990295410156,"y":576.1903686523438,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797992386584}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[1,2],"gold":88,"sparkles":8,"stamp":1797992388049}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797992388563}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"layout","inviteGap":10.546875,"home":{"x":100.45833587646484,"y":448.3802185058594,"hit":true},"now":{"x":80.95833587646484,"y":393.9739685058594,"hit":true},"lengths":[58,58],"points":[{"x":55,"y":342.015625,"hit":true},{"x":107,"y":342.015625,"hit":true}],"gap":60,"stamp":1797992394017}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[1,2],"gold":88,"sparkles":8,"stamp":1797992395483}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797992395995}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":82.109375,"y":459.171875,"hit":true},"now":{"x":93,"y":382.015625,"hit":true},"lengths":[58,58],"points":[{"x":67,"y":330.015625,"hit":true},{"x":119,"y":330.015625,"hit":true}],"gap":77,"stamp":1797992401459}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[1,2],"gold":88,"sparkles":8,"stamp":1797992402920}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"complete","stamp":1797992402923}

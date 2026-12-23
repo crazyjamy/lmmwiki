@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [3-41 교감과 수령 통합 검증](design/motion.md#room341) · [연속 입력 재현과 성능 기록](sources.md#room341)
+
 2026-12-23 · [3-40 선택 창과 별의 위치](design/motion.md#dock340) · [iPhone Safari 검증](sources.md#dock340)
 
 2026-12-23 · [3-39 별 위 수령 버튼과 교감 후 복귀](design/motion.md#pickup339) · [QA-028 비교 화면](sources.md#qa028)
