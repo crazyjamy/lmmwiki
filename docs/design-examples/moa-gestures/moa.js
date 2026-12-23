@@ -19,20 +19,20 @@ const artwork=`<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fair
   </radialGradient>
  </defs>
  <g class="body">
-  <g fill="url(#fairy-fairy-1-jelly)" stroke="#ffe7a3" stroke-width=".25">
+  <g fill="url(#fairy-fairy-1-jelly)">
    <ellipse class="footL" cx="20" cy="46" rx="2.8" ry="4.1"/>
    <ellipse class="footR" cx="28" cy="45" rx="2.7" ry="3.9"/>
    <path d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-1)"/>
   </g>
   <g class="head">
-  <g class="moa-tail" stroke="#ffdc8c" stroke-width=".25" fill="url(#fairy-fairy-1-plume)">
+  <g class="moa-tail" fill="url(#fairy-fairy-1-plume)">
    <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"/>
    <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
    <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"/>
    <ellipse cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#fairy-fairy-1-jelly)"/>
    <circle cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"/>
   </g>
-  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1)" stroke="#ffe7a2" stroke-width=".25"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1)"/>
   <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1-glow)"/>
   <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
   <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>

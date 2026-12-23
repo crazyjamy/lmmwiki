@@ -28,6 +28,8 @@
 
 ## 2026-12-23 · 모아 손짓과 몸짓 검토
 
+[몸 전체 외곽선 수정](design/art-icons.md#moa-gestures) · [이전 검토안](https://github.com/crazyjamy/lmmwiki/commit/1b0986f)에서 머리·몸통·다리·꼬리의 선을 제거했다. Chrome에서 8개 동작을 100ms 간격으로 각각 33회, 확대와 52px 화면에서 총 528회 검사해 몸의 외곽선이 남지 않았음을 확인했다. 검토용 기본 SVG도 같은 원화에서 추출했다. 게임은 변경하지 않았다.
+
 팔 윤곽 수정 · [초기 버전](https://github.com/crazyjamy/lmmwiki/blob/ac9b1f8/docs/design-examples/moa-gestures/moa.js)의 팔 선과 손 타원을 [연속된 곡선](../docs/design-examples/moa-gestures/moa.js)으로 교체했다. 8가지 동작을 각 7개 시점에서 비교하고 20ms 간격으로 회전 변화를 확인했다. 눈 비비기와 별빛 주고받기의 손 위치도 다듬었다. 검토 화면에서만 변경했다.
 
 [게임 d8fa092의 기본 원화](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/icons.mjs)와 [표정](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/fairy-moods.mjs)을 바탕으로 [동작 8종](design/art-icons.md#moa-gestures)을 만들었다. [비교 화면](../docs/design-examples/moa-gestures/index.html)은 동작당 3.2초다. [대표 자세](../docs/design-examples/moa-gestures/poses.png)는 동작 줄이기 설정에서 보이는 장면을 추출했다.
