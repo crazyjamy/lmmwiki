@@ -24,6 +24,14 @@
 <li>9마리. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028/realprev3389-320-before.png">320px</a>에서 선택 전 18개 버튼 중 3개는 중심을 눌러도 해당 버튼에 닿지 않는다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028/realprev3389-390-after.png">390px</a>에서는 답례 후 열린 패널이 움브라의 두 버튼 중심을 가렸다.</li>
 <li>390px · 1마리. 골드는 별 위 35px, 반짝이는 오른쪽 20px·아래 51px였다. 누르는 동안 둘 다 좌표가 유지됐다. 개별 반짝이는 생성 좌표를 사용한다. 밀집 화면은 근처 배치가 불가능할 때 공용 위치로 돌아간다. 두 경우를 나눠 수정하고 아이콘 중심과 실제 수령 대상이 일치하는지 확인해야 한다.</li>
 </ul>
+<p><strong>3-39 수정 검증</strong> · <a href="design/motion.html#pickup339">배치 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/6cae355245102d00e42b7bf4ea9c83bef585a144">테스트판 커밋 6cae355</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">Vercel 일반 테스트</a>. GitHub의 Vercel 상태 success. 배포된 게임 스크립트와 모션 CSS가 로컬 빌드와 일치했다. 공개 게임은 변경하지 않았다.</p>
+<ul>
+<li>로컬 Chrome에서 공개 71 형식의 모의 저장을 불러와 게임이 생성한 반짝이를 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028-fix/invite.png">50마리 교감 중</a>에는 버튼이 숨었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028-fix/50-390.png">답례 후</a> 움브라와 골드·반짝이의 중심 거리는 각각 180 → 83px, 217 → 65px였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028-fix/1-390.png">1마리</a>는 위쪽 공간이 부족해 양옆 52px에 놓였다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028-fix/9-320.png">9마리 320px</a>에서 선택 전 중심이 가려진 버튼은 3개에서 0개로 줄었다. 공유 배치로 노출 버튼 수도 18개에서 4개로 줄었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028-fix/9-390.png">9마리 390px</a>에서도 선택 창이 열린 뒤 두 보상을 누를 수 있었다. 다만 별 자체가 창 뒤에 있으면 320px에서 최대 329px, 390px에서 210px까지 떨어져 이름표로 대상을 구분한다.</li>
+<li>배포된 테스트판의 별도 브라우저 세션에서 9마리(320·390px), 50마리(390px) 모의 저장으로 움브라를 선택했다. 답례 후 창을 연 채 표시한 버튼의 중심 가림은 세 조건 모두 0개였다. 움브라의 두 버튼을 눌러 골드 60 → 88, 반짝이 6 → 7, 해당 반짝이 제거 및 새로고침 후 잔액 유지를 확인했다.</li>
+<li>npm test 1,154건 통과, 실패 0, 건너뜀 0. npm run build:web 통과. node scripts/check-room-touch.mjs 기본 및 --friends 실행에서 320·390·1280px 통과. 초기 검사에서 고정 CSS 값과 버튼 순서에 의존한 비교가 실패해 공통 토큰을 적용하고 선택한 별의 식별자로 비교했다. 로컬 1·9·24·50마리 장면에서 수령과 다시 불러오기를 확인했다.</li>
+<li>일반 진입 후 솔라와 교감하고 골드 60 → 61 및 새로고침을 확인했다. DEV 50마리에서 두 보상 수령 후 91·7, 종료 후 일반 잔액 61·6을 확인했다. 친구 답례와 영문 320·1280px 동작 줄이기도 통과했다. iPhone Safari 실기기에서 선택 창 전후의 거리와 터치 대상 확인은 남았다.</li>
+</ul>
 <p><a id="qa027"></a></p>
 <h2 id="2026-12-23--qa-번호-관리와-개별-골드-동기화"><span class="heading-date">2026-12-23</span>QA 번호 관리와 개별 골드 동기화</h2>
 <ul>
