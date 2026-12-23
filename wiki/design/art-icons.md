@@ -303,6 +303,18 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-routine"></a>
+
+### 2026-12-23 · 아침 기지개와 밤 하품 (테스트판)
+
+[세 요정의 아침·낮·밤 비교](../../docs/design-examples/guide-routine/index.html) · [5단계 점검표](motion.md#guide-review-5)
+
+모아는 팔 길이를 유지하며 손을 양옆으로 펼친다. 루미와 나리는 입의 위치에 맞춰 손을 올리는 높이가 다르다. 아래는 테스트판에서 서로 다른 시간과 화면 너비로 확인한 장면이다.
+
+| 모아 · 07시 기지개 | 루미 · 23시 하품 | 나리 · 22시 하품 |
+|---|---|---|
+| ![기지개를 켜는 모아](../../raw/2026-12-23-guide-routine/live-day-fairy.png) | ![하품하는 루미](../../raw/2026-12-23-guide-routine/live-day-keeper.png) | ![손을 올려 하품하는 나리](../../raw/2026-12-23-guide-routine/live-day-nari.png) |
+
 <a id="guide-greeting"></a>
 
 ### 2026-12-23 · 모아의 손짓과 두 가지 화답 (테스트판)

@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="guide-routine"></a>
+
+## 2026-12-23 · 세 요정 모션 5단계 검증
+
+[테스트판 82a93ad](https://github.com/crazyjamy/dustgame/commit/82a93ad9d2d9d66263703c355669c672bf6f2fa2) · [불빛 잘림 수정 743423e](https://github.com/crazyjamy/dustgame/commit/743423ecb2acfd84b3c942f57039e9015612edd3) · [점검표](design/motion.md#guide-review-5) · [확대 화면](design/art-icons.md#guide-routine)
+
+- `web/fairy-moods.mjs`에서 대기 차례와 보상 상태를 확인한다. `web/dust.mjs`에서 요정 재생 간격은 경과 시간으로 계산하고 아침과 밤 판정에는 현지 시각을 쓴다. `web/dust-growth.css`에서 기지개와 하품을 적용했다. 기지개를 켤 때 잘리던 모아 머리 위 불빛도 보이게 했다.
+- 첫 `npm test`에서 저장 검사 환경에 `performance`가 없어 1건 실패했다. 검사 환경에 해당 시계를 제공하고 재실행했다. 최종 1,217건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한국어·영어 10개 조합 통과. Vercel 성공, 번들 `game-e6e766d1dadf60fa.mjs`와 CSS 일치 확인.
+- [브라우저 검사 코드](../raw/2026-12-23-guide-routine/dayproof.mjs) · [시간대별 결과](../raw/2026-12-23-guide-routine/live-day-final.log) · 격리한 저장 상태에서 일반 진입 버튼을 눌렀다. Chrome 시간대 설정이 두 번 적용된 첫 검사 오류를 고치고 브라우저 안에서만 시간대를 바꿨다. 375px 오전 7시 모아의 기지개와 드래그 전환, 390px 밤 10시 나리의 하품, 1280px 밤 11시 루미의 하품을 확인했다. 자정으로 전환하고 화면 복귀 이벤트를 보낸 뒤 오전 7시로 바꿔도 곧바로 반복하지 않았다. 360px 낮, 320px 동작 줄이기, 380px 효과 간소화에서 추가 동작이 없었다.
+- [탐험 종료 검사 코드](../raw/2026-12-23-guide-routine/dayreturn.mjs) · [수령 결과](../raw/2026-12-23-guide-routine/live-day-return-final.log) · 밤 10시의 검사 저장본에서 탐험 종료가 하품 도중 오도록 시간을 미리 설정했다. 루미의 하품에서 보상 미소로 전환하고, 탐험 수첩에서 수령한 뒤 저장본에서 진행 중 탐험이 사라지고 환영 동작이 끝나는 것을 확인했다.
+- [인사 회귀 검사](../raw/2026-12-23-guide-greeting/pairproof.mjs) · [82a93ad 결과](../raw/2026-12-23-guide-routine/live-day-pair.log) · 두 상대의 화답과 설치물 수령 확인. [비교 화면](../docs/design-examples/guide-routine/index.html)은 게임 그림과 동작을 사용하며 각 요정의 대기 차례를 동시에 시작한다. 실제 기기의 화면 잠금과 장시간 대기, 실시간 자정 통과는 미확인이다.
+
 <a id="guide-greeting"></a>
 
 ## 2026-12-23 · 세 요정 모션 4단계 검증

@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-23 · 아침 기지개와 밤 하품을 테스트판에 적용
+
+[5단계 점검표](design/motion.md#guide-review-5)에 [시간대별 비교 화면](../docs/design-examples/guide-routine/index.html)과 [검증 기록](sources.md#guide-routine)을 추가했다. 공개 게임은 변경하지 않았다.
+
 ## 2026-12-23 · 별 교감 검증 기록 보완
 
 [3-37B·3-37C·3-38의 측정 자료](sources.md#bond-checks-337)를 공개 위키에 보완했다. [모션과 접근성](design/motion.md#current-preview)에서 당시 보류 사유와 공개 77의 적용 결과, 공개 78의 재검사를 함께 확인할 수 있다.

@@ -1,0 +1,165 @@
+// Temporary expressions only. Reward availability stays on the existing buttons.
+const moods=['calm','joy','eager','surprise','shy','sleep','bored','proud'];
+const reactions={
+ welcome:{fairy:'eager',keeper:'joy',nari:'shy'},
+ merge:{fairy:'surprise',keeper:'eager',nari:'proud'},
+ gold:{fairy:'proud'},return:{keeper:'joy'},mission:{nari:'proud'}
+};
+const idle={
+ fairy:['bored','shy','eager','sleep','surprise'],
+ keeper:['eager','bored','surprise','sleep','shy'],
+ nari:['shy','surprise','bored','eager','sleep']
+};
+// Only the choice of pose uses local time. All intervals use elapsed time.
+function fairyRoutine(hour){
+ if(hour>=6&&hour<10)return 'stretch';
+ if(hour>=21||hour<6)return 'yawn';
+}
+function fairyDirector(now,localHour){
+ const ids=Object.keys(idle),pending=new Map(),active=new Map(),turns={fairy:0,keeper:0,nari:0};
+ let next=now+8000,cursor=0,nextRoutine=0,nextGreeting=0,preferred='keeper';
+ function touch(t){
+  next=t+8000;
+  let interrupted=false;
+  for(const [id,item] of active)if(item.idle){
+   active.delete(id);
+   interrupted=true;
+  }
+  return interrupted;
+ }
+ function signal(event,t){
+  touch(t);
+  for(const [id,mood] of Object.entries(reactions[event])){
+   const last=pending.get(id);
+   if(event==='welcome'&&last?.event==='return'&&last.expiry>=t)continue;
+   pending.set(id,{event,mood,expiry:t+120000});
+  }
+ }
+ function frame(t,visible,ready,allowMotion=true){
+  const available=id=>visible.has(id)&&!ready.has(id);
+  // A new badge or a missing partner cancels both halves of the same exchange.
+  const partner=active.get('fairy')?.partner;
+  if(partner&&(!allowMotion||!available('fairy')||!available(partner))){
+   active.delete('fairy');
+   active.delete(partner);
+  }
+  for(const [id,item] of active)if(t>=item.until||!visible.has(id)||(item.idle&&(ready.has(id)||(!allowMotion&&item.event))))active.delete(id);
+  for(const [id,item] of pending){
+   pending.delete(id);
+   if(t>item.expiry||!visible.has(id))continue;
+   active.set(id,{event:item.event,mood:item.mood,started:t,until:t+2700});
+   next=t+8000;
+  }
+  if(t>=next&&!active.size){
+   next=t+6500;
+   for(let n=0;n<ids.length;n++){
+    const id=ids[cursor++%ids.length];
+    if(!available(id))continue;
+    if(id==='fairy'&&allowMotion&&t>=nextGreeting){
+     const partner=[preferred,preferred==='keeper'?'nari':'keeper'].find(available);
+     if(partner){
+      const timing={idle:true,started:t,until:t+2000};
+      active.set(id,{...timing,event:'wave',mood:'eager',partner});
+      active.set(partner,{...timing,event:'reply',mood:'calm'});
+      preferred=partner==='keeper'?'nari':'keeper';
+      nextGreeting=t+32000;
+      break;
+     }
+    }
+    if(allowMotion&&localHour&&t>=nextRoutine){
+     const event=fairyRoutine(localHour());
+     if(event){
+      active.set(id,{event,mood:event==='stretch'?'joy':'sleep',idle:true,started:t,until:t+3000});
+      nextRoutine=t+45000;
+      break;
+     }
+    }
+    active.set(id,{mood:idle[id][turns[id]++%idle[id].length],until:t+3300,idle:true});
+    break;
+   }
+  }
+  return Object.fromEntries([...visible].map(id=>[id,active.get(id)?.mood||(ready.has(id)?'joy':'calm')]));
+ }
+ // A rebuilt room should resume the one-shot gesture rather than replay it.
+ return {signal,touch,frame,started:id=>active.get(id)?.started,event:id=>active.get(id)?.event};
+}
+
+// Face coordinates are relative to the centre of the eyes.
+function expression(id,mood){
+ const moa=id==='fairy',lumi=id==='keeper',ink=moa?'#431937':'#301d4d';
+ const path=(d,w=1.55)=>`<path d="${d}" stroke="${ink}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+ const open=(rx,ry,spark=false)=>[-6,6].map(x=>`<ellipse cx="${x}" rx="${rx}" ry="${ry}" fill="${ink}"/>`+
+ (spark?`<path d="M${x} -3l.65 1.7 1.55 .55-1.55 .55L${x} 1.5l-.65 -1.7-1.55 -.55 1.55 -.55Z" fill="#fffac2"/>`:`<circle cx="${x-.5}" cy="-.7" r=".76" fill="white"/>`)).join('');
+ const smile=path('M-2 3Q0 5.6 2 3',1.25);
+ const closed=path('M-8.6 0q2.6 2.4 5.2 0M3.4 0q2.6 2.4 5.2 0');
+ switch(mood){
+  case 'eager':return open(2.7,3.8,true)+`<path d="M-2.1 3Q0 4 2.1 3Q0 8 -2.1 3" fill="${ink}"/>`;
+  case 'surprise':return open(moa?3.2:2.65,lumi?3.5:3.1)+`<ellipse cy="4" rx="1.4" ry="1.7" fill="${ink}"/>`;
+  case 'shy':return closed+smile+[-9,9].map(x=>`<ellipse cx="${x}" cy="3" rx="3.3" ry="1.65" fill="#ff657f" opacity=".8"/>`).join('');
+  case 'sleep':return closed+`<ellipse cy="4" rx="1.1" ry=".85" fill="${ink}"/>`;
+  case 'bored':return `<g transform="translate(${moa?-1.6:1.4} ${lumi?-1:0})">${open(1.9,2.45)}</g>`+path('M-1.2 3.6h2.4',1.2);
+  case 'proud':return lumi?closed+smile:moa?path('M-9 0Q-6 -4 -3 0M3 0Q6 -4 9 0',1.9)+smile:path('M-8 0l2 -1.6 2 1.6M4 0l2 -1.6 2 1.6',1.9)+path('M-2.7 3Q0 6.2 2.7 2.5',1.4);
+  default:return '';
+ }
+}
+function showMood(svg,mood){
+ if(svg.dataset.mood===mood)return;
+ const face=svg.querySelector('.fairy-expression');
+ face.innerHTML=expression(svg.dataset.fairy,mood);
+ svg.dataset.mood=mood;
+}
+
+function updateFairies(root,director,t,allowMotion=true){
+ const icons=['fairyCollect','adventureDoor','roomQuestGuide'].map(id=>root.getElementById(id)?.querySelector('svg[data-fairy]')).filter(Boolean);
+ const ready=new Set(),visible=new Set();
+ for(const svg of icons){
+  const button=svg.closest('button');
+  visible.add(svg.dataset.fairy);
+  if(button?.dataset.badge||button?.classList.contains('has-reward'))ready.add(svg.dataset.fairy);
+ }
+ const frame=director.frame(t,visible,ready,allowMotion);
+ for(const svg of icons){
+  const id=svg.dataset.fairy,mood=frame[id];
+  const event=director.event(id);
+  if(event==='stretch'||event==='yawn'){
+   if(svg.dataset.routine!==event){
+    svg.style.setProperty('--routine-elapsed',(director.started(id)-t)+'ms');
+    svg.dataset.routine=event;
+   }
+  }else if(svg.dataset.routine!==undefined)delete svg.dataset.routine;
+  if(event==='wave'||event==='reply'){
+   if(svg.dataset.greeting!==event){
+    svg.style.setProperty('--greeting-elapsed',(director.started(id)-t)+'ms');
+    svg.dataset.greeting=event;
+   }
+  }else if(svg.dataset.greeting!==undefined)delete svg.dataset.greeting;
+  if(id==='fairy'&&mood==='proud'&&svg.dataset.mood!==mood){
+   svg.style.setProperty('--moa-elapsed',(director.started(id)-t)+'ms');
+  }
+  if(id==='keeper'){
+   // A badge and a welcome also use joy, but only returns get this gesture.
+   const start=director.event(id)==='return'?director.started(id):undefined;
+   if(start===undefined){
+    if(svg.dataset.homecoming!==undefined)delete svg.dataset.homecoming;
+   }else if(svg.dataset.homecoming!==String(start)){
+    svg.style.setProperty('--lumi-elapsed',(start-t)+'ms');
+    svg.dataset.homecoming=String(start);
+   }
+  }
+  if(id==='nari'){
+   // Merge and mission share the proud face. Only a saved mission gets applause.
+   const start=director.event(id)==='mission'?director.started(id):undefined;
+   if(start===undefined){
+    if(svg.dataset.celebrating!==undefined)delete svg.dataset.celebrating;
+   }else if(svg.dataset.celebrating!==String(start)){
+    svg.style.setProperty('--nari-elapsed',(start-t)+'ms');
+    svg.dataset.celebrating=String(start);
+   }
+  }
+  // Joy can be a persistent badge or a one-shot return. Only the former can idle.
+  const resting=!director.event(id)&&(mood==='calm'||mood==='joy');
+  if(resting&&svg.dataset.resting===undefined)svg.dataset.resting='';
+  if(!resting&&svg.dataset.resting!==undefined)delete svg.dataset.resting;
+  showMood(svg,mood);
+ }
+}
