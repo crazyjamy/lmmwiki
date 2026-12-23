@@ -1,0 +1,19 @@
+공개 75 실서버 확인 · 2026-12-23 KST
+대상: https://crazyjamy.github.io/dustgame/ · VERSION 1.13.81-274d57de-public.75 · main 5c1dc43 (QA-026 반영분 274d57d = d265216 cherry-pick -x, 버튼 글자 숨김만)
+Pages run 51272264698 success · wayfinding.css?v=ux14-5c 실서버 파일 = 커밋 바이트 동일
+npm test: 공개 1133/1133 · 테스트판 병합 97fff08 1177/1177 (파일 차이 없음)
+측정: Playwright + Chrome, 신규 저장, 첫 별 선택, reducedMotion reduce, DPR 2, 모바일 터치 에뮬레이션
+
+[별 선택 창 버튼] 상세·보관·합치기 (O=이름 표시, X=숨김), 버튼 크기 CSS px
+ko/en 320 375 390 430 : XXX, 44x44 ×3
+ko/en 1280 1920       : OOO, 44x44·44x44·44~46x46
+공개 74 같은 측정: 12개 환경 모두 OOO
+
+[선택한 별 말풍선(life-bubble)과 선택 창 겹침]
+공개 74·75: ko/en 320에서 겹침 1, 나머지 0
+테스트판 8cbf0ff: 12개 환경 0
+
+[320×568 ko 위치, CSS px top/bottom]
+공개 75: 별 322~400 (선택 창 위쪽 끝 약 258 아래) · 말풍선 235~276 · data-dock-seat 없음
+테스트판: 별 120~208 · 말풍선 70~116 · data-dock-seat="side" (3-40 9edb5e2)
+390×844 공개 75: 말풍선은 보이나 별 아래쪽 일부가 선택 창에 걸림 (ko390-public75.png)

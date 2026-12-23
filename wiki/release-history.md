@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public75"></a>
+
+## 2026-12-23 · 공개 75 · 모바일 별 선택 버튼 글자 숨김
+
+프로젝트 담당자가 [QA-026](qa.md#issues) 수정 중 공개판에 적용할 수 있는 부분만 승인했다. 640px 이하 별 선택 창의 상세·보관·합치기는 아이콘만 표시하고 접근성 이름과 44px 터치 영역을 유지한다. ‘한 번 더 톡’ 위치 수정은 공개판에 없는 직접 교감 기능에 속해 제외했다. 320px 말풍선 가림은 [QA-028](qa.md#issues)의 3-40과 같은 원인이라 남아 있다.
+
+- [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-274d57de-public.75 · [반영 커밋 274d57d](https://github.com/crazyjamy/dustgame/commit/274d57d) · [빌드 값 5c1dc43](https://github.com/crazyjamy/dustgame/commit/5c1dc43) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51272264698) · [실서버 확인](sources.md#public75)
+- npm test 1,133건 통과. [테스트판 병합 97fff08](https://github.com/crazyjamy/dustgame/commit/97fff08)은 파일 차이 없이 테스트판 값을 유지했고 1,177건 통과.
+
 <a id="public74"></a>
 
 ## 2026-12-23 · 공개 74 · 개별 골드와 팝업 닫기 정렬
