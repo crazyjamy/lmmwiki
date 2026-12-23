@@ -6,6 +6,16 @@
 
 # 배포 이력
 
+<a id="public77"></a>
+
+## 2026-12-23 · 공개 77 · 별 50종의 교감과 보상 배치
+
+프로젝트 담당자가 [3-56에서 검증한 범위](design/motion.md#room356)를 승인했다. 별 성장에 따른 표정·빛, 직접 교감과 친구 반응, 선택 창 집중 효과, 골드 위치와 하루 반짝이의 낙하·수령 답례를 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다.
+
+- 1.13.81-92fca33b-public.77 · [기능 최종 커밋](https://github.com/crazyjamy/dustgame/commit/92fca33b4a47b16907e94c6247b51a6524a53bf6) · [배포 값](https://github.com/crazyjamy/dustgame/commit/8baac2fe094bb93ebc5fb68f5610fed2b148a004) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51283690015)
+- 공개 74의 골드 동기화는 유지했다. 나머지 18건은 git cherry-pick -x로 옮겨 공개 75·76과 중복되는 부분을 정리했다. 배포 값을 갱신하기 전 28개 파일의 차이가 3-56 검증본과 일치했다. npm test 1,160건 통과. [실서버 검증](sources.md#room357)
+- [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/b8d1d693aefe22003855a5adab80b1a111145cc9) · 기존 테스트판과 파일 차이 없음. npm test 1,206건 통과. 나리·요정의 별도 작업과 테스트판 전용 값을 유지했다.
+
 <a id="public76"></a>
 
 ## 2026-12-23 · 공개 76 · 선택 창이 가리는 별 옮기기
