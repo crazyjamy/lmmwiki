@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="guide-follow"></a>
+
+## 2026-12-23 · 세 요정 모션 3단계 검증
+
+[테스트판 30eb57a](https://github.com/crazyjamy/dustgame/commit/30eb57a190d762fc4908cc9558ba19924dc06aa9) · [점검표](design/motion.md#guide-review-3) · [확대 화면](design/art-icons.md#guide-follow)
+
+- `web/icons.mjs`와 `web/dust-growth.css`에서 대기 중 장식에 회전축을 추가했다. 별을 따라 몸이 0.45초 동안 기울 때 루미 날개는 0.60초, 모아 머리카락은 0.70초, 나리 고리는 0.80초에 같은 방향으로 기울기를 마친다. 판정 영역과 저장 데이터는 그대로다.
+- `npm test` 1,210건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10개 조합 통과. Vercel 성공과 일반 테스트판 번들 `game-dc1352d87bbc34c0.mjs`, CSS 일치 확인.
+- Chrome의 별 2개·모아 보유 검사 기록으로 일반 진입 버튼 → 별 드래그 → 취소 → 배치 모드 → 위치 이동 → 루미 수첩 → 별 합치기를 확인했다. 375px 한국어와 1280px 영어에서 몸과 장식 사이에 각도 차이가 있었고 나리 고리 양쪽은 일치했다. 320px 동작 줄이기와 390px 효과 간소화에서는 추가 애니메이션이 없었다. [검사 코드](../raw/2026-12-23-guide-follow/followproof.mjs) · [결과](../raw/2026-12-23-guide-follow/live-follow.log) · [별 1·9·24·50개 터치 모의 검사](../raw/2026-12-23-guide-gaze/gazetouch.mjs) · [터치 결과](../raw/2026-12-23-guide-follow/live-followtouch.log)
+- [비교 화면](../docs/design-examples/guide-follow/index.html)은 테스트판 그림과 동작을 별도 배치했다. [방향 전환 검사](../raw/2026-12-23-guide-follow/reverse.mjs)와 [결과](../raw/2026-12-23-guide-follow/follow-reverse.log)에서 52px·0.5배속 좌우 반전과 복귀를 확인했다. 검사 도중 SVG 행렬 변환 함수가 지원되지 않아 여섯 성분을 직접 읽었다. 회전으로 달라지는 외곽 폭 대신 CSS 너비를 검사했다. 실제 기기 성능과 탐험 출발·복귀는 미확인이다.
+
 <a id="nari-phase6"></a>
 
 ## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)

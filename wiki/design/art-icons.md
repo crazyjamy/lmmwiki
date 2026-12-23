@@ -303,6 +303,18 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-follow"></a>
+
+### 2026-12-23 · 몸을 뒤따르는 장식 (테스트판)
+
+[0.5배속과 52px로 비교하기](../../docs/design-examples/guide-follow/index.html) · [3단계 점검표](motion.md#guide-review-3)
+
+한국어 375px 테스트판에서 노란 별을 끌 때의 모습이다. 정지 화면에서는 머리카락과 날개의 연결, 고리와 배지 사이의 간격을 살펴본다. 움직이는 순서는 비교 화면에서 확인한다.
+
+| 모아 · 머리끝 | 루미 · 날개 | 나리 · 고리 |
+|---|---|---|
+| ![모아의 머리카락](../../raw/2026-12-23-guide-follow/live-follow-moa.png) | ![루미의 날개](../../raw/2026-12-23-guide-follow/live-follow-lumi.png) | ![나리의 고리와 배지](../../raw/2026-12-23-guide-follow/live-follow-nari.png) |
+
 <a id="guide-gaze"></a>
 
 ### 2026-12-23 · 별을 따라가는 시선 (테스트판)

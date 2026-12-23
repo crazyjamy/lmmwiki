@@ -1,0 +1,10 @@
+adventureDoor -1 0.9s, 1.2s 1.1699799615275046
+adventureDoor 1 0.9s, 1.2s -0.8546581763817676
+adventureDoor -1 0.9s, 1.2s 0.7498555260293733
+fairyCollect -1 0.9s, 1.4s 0.9341742266280281
+fairyCollect 1 0.9s, 1.4s -0.6085701651582481
+fairyCollect -1 0.9s, 1.4s 0.600097362263321
+roomQuestGuide -1 0.9s, 1.6s 1.0990931057186566
+roomQuestGuide 1 0.9s, 1.6s -0.6551716221362657
+roomQuestGuide -1 0.9s, 1.6s 0.7169129099275682
+PASS

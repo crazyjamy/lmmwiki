@@ -1,0 +1,64 @@
+:root {
+  --motion-duration-short2: 100ms;
+  --motion-duration-long4: 600ms;
+  --motion-duration-extra-long1: 700ms;
+}
+:root.slow {
+  --motion-duration-short1: 100ms;
+  --motion-duration-short4: 400ms;
+  --motion-duration-medium4: 800ms;
+  --motion-duration-long1: 900ms;
+  --motion-duration-extra-long2: 1600ms;
+  --motion-duration-extra-long4: 2000ms;
+  --motion-blink: 11600ms;
+  --motion-character-notes-slow: 10000ms;
+  --motion-moa-breath: 7400ms;
+  --motion-lumi-breath: 9600ms;
+  --motion-nari-breath: 6400ms;
+  --motion-fairy-glance: 24600ms;
+  --motion-nari-float: 8600ms;
+  --motion-fairy-float: 6000ms;
+  --motion-fairy-float-slow: 7000ms;
+  --motion-duration-short2: 200ms;
+  --motion-duration-short3: 300ms;
+  --motion-duration-long4: 1200ms;
+  --motion-duration-extra-long1: 1400ms;
+  --motion-nari-celebrate: 5400ms;
+  --motion-lumi-return: 5400ms;
+  --motion-moa-collect: 5400ms;
+  --motion-rg-twinkle: 8000ms;
+}
+/* Cancel the body's 450ms turn locally, then replay it more slowly at the joint.
+   Both angles settle together even when the player reverses or releases. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .dust-room [data-resting] .guide-follow {
+    rotate: calc(-1 * var(--look-tilt, 0deg));
+    transform: rotate(var(--look-tilt, 0deg));
+    transition: rotate var(--motion-duration-long1) var(--motion-easing-gesture),
+                transform var(--follow-time) var(--motion-easing-gesture);
+    animation: guide-settle var(--rest-period) var(--motion-easing-gesture)
+               calc(var(--follow-lag) - .5 * var(--look-offset)) infinite;
+  }
+  .moa-tail > .guide-follow {
+    transform-origin: 30px 17px;
+    --follow-time: var(--motion-duration-extra-long1);
+    --follow-lag: var(--motion-duration-short3);
+    --follow-stretch: 1.025 1.045;
+  }
+  .lumi-wings > .guide-follow {
+    transform-origin: 26px 30px;
+    --follow-time: var(--motion-duration-long4);
+    --follow-lag: var(--motion-duration-short2);
+    --follow-stretch: 1.012 1.06;
+  }
+  .nari-ring > .guide-follow {
+    transform-origin: 28px 22px;
+    --follow-time: var(--motion-duration-extra-long2);
+    --follow-lag: var(--motion-duration-short4);
+    --follow-stretch: 1 1.08;
+  }
+}
+@keyframes guide-settle {
+  0%, 78%, 100% { scale: 1; }
+  41% { scale: var(--follow-stretch); }
+}

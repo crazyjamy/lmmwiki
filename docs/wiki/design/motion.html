@@ -534,7 +534,7 @@
 <p><a id="guide-review"></a></p>
 <h3 id="세-요정-모션-6단계--공개-전-점검표">세 요정 모션 6단계 · 공개 전 점검표</h3>
 <p>기준·수정 2026-12-23 · <a href="art-icons.html#nari-clap">1단계 실제 화면</a> · <a href="../sources.html#guide-review">테스트판 검증 기록</a> · <a href="../../design-examples/guide-idle/index.html">대기 모션 비교</a> · <a href="../../design-examples/guide-gestures/index.html">감정 8종 시안</a></p>
-<p><strong>현재 위치</strong> · 1단계는 테스트판에서 첫 설치물 보상 경로를 확인했다. 2단계 시선 반응도 테스트판에 적용했다. 3~6단계는 검토 제안이다. <a href="../nari-missions.html#nari-phase4">나리 임무 진행 단계</a>와 별개로 요정의 움직임만 다룬다. 공개 77과 별도로 각 단계의 결과와 남은 문제를 기록한 뒤 공개 범위를 따로 결정한다.</p>
+<p><strong>현재 위치</strong> · 1단계는 테스트판에서 첫 설치물 보상 경로를 확인했다. 2단계 시선 반응과 3단계 몸을 따라오는 장식까지 테스트판에 적용했다. 4~6단계는 검토 제안이다. <a href="../nari-missions.html#nari-phase4">나리 임무 진행 단계</a>와 별개로 요정의 움직임만 다룬다. 공개 77과 별도로 각 단계의 결과와 남은 문제를 기록한 뒤 공개 범위를 따로 결정한다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -555,7 +555,7 @@
 <td>드래그와 터치 취소 시 원래 시선으로 복귀</td>
 </tr>
 <tr>
-<td>3 · <a href="#guide-review-3">몸과 장식</a> · 제안</td>
+<td>3 · <a href="#guide-review-3">몸과 장식</a> · 테스트판</td>
 <td>몸을 따라 살짝 늦게 움직이는 머리와 날개, 고리</td>
 <td>몸에서 분리되거나 배지를 가리지 않기</td>
 </tr>
@@ -595,8 +595,38 @@
 </ul>
 <p><a id="guide-review-3"></a></p>
 <h4 id="3-몸을-따라오는-머리카락과-장식">3. 몸을 따라오는 머리카락과 장식</h4>
-<p><a href="../../design-examples/moa-gestures/index.html">모아 손짓 시안</a>에서 머리카락의 뿌리와 끝을 비교한다. 모아의 머리 끝, 루미 날개 끝, 나리 고리가 차례로 몸의 방향을 따라오도록 검토한다. 고리 앞뒤는 같은 중심과 각도를 사용한다.</p>
-<p><strong>검사</strong> · 급히 방향을 바꾸고 0.5배속과 52px에서 살핀다. 손이 얼굴과 겹치거나 날개 끝이 잘리거나 고리 앞뒤가 어긋나면 흔들림 폭을 먼저 줄인다.</p>
+<p><a href="../../design-examples/guide-follow/index.html">이전 동작과 비교하기</a> · <a href="art-icons.html#guide-follow">테스트판 확대 화면</a> · <a href="../sources.html#guide-follow">검증 기록</a> · <a href="../../design-examples/moa-gestures/index.html">모아 손짓 시안</a></p>
+<p>노란 별을 요정 옆에서 좌우로 움직인다. <strong>0.5배속</strong>을 켜고 <strong>이전 동작</strong>을 번갈아 눌러 기울어지는 순서를 비교한다. <strong>52px 보기</strong>에서 다시 방향을 바꾸고 별을 놓아 본다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>요정</th>
+<th>몸이 기운 뒤 살펴볼 곳</th>
+<th>평소 숨을 쉴 때 몸보다 늦게 움직이는 시간</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모아</td>
+<td>머리카락 뿌리는 붙어 있고 끝이 부드럽게 따라온다.</td>
+<td>0.15초</td>
+</tr>
+<tr>
+<td>루미</td>
+<td>양쪽 날개가 등에서 떨어지지 않고 가볍게 펴진다.</td>
+<td>0.10초</td>
+</tr>
+<tr>
+<td>나리</td>
+<td>고리 앞뒤가 한 중심으로 돌아 별 장식까지 함께 움직인다.</td>
+<td>0.20초</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>확인</strong> · 방향 전환 중 고리 앞뒤의 좌표 변환이 일치했다. 손을 놓으면 남은 기울기가 사라졌다. 동작 줄이기와 효과 간소화에서는 추가 움직임을 껐다.</li>
+<li><strong>남은 점검</strong> · 실제 휴대폰에서 작은 화면의 날개 끝과 배지 간격을 확인한다. 보상 박수나 탐험 복귀로 넘어갈 때 손이 얼굴을 가리거나 장식이 튀는지도 살핀다.</li>
+</ul>
 <p><a id="guide-review-4"></a></p>
 <h4 id="4-요정끼리-인사하기">4. 요정끼리 인사하기</h4>
 <p>기존 대기 차례에만 한 명이 인사하고 상대가 한 번 고개를 끄덕이는 짧은 장면부터 본다. 모아가 없는 방이나 상대가 보상 대기 중이면 생략한다.</p>
