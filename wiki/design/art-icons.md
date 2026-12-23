@@ -303,6 +303,18 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-greeting"></a>
+
+### 2026-12-23 · 모아의 손짓과 두 가지 화답 (테스트판)
+
+[인사 상대 선택과 0.5배속 재생](../../docs/design-examples/guide-greeting/index.html) · [4단계 점검표](motion.md#guide-review-4)
+
+테스트판에서 모아와 루미는 375px, 나리는 390px 화면을 확대했다. 모아는 별을 든 채 오른쪽 손을 흔들고, 상대는 한 번만 답한다. 나리의 인사에서는 임무 수령 때의 박수와 윙크를 쓰지 않는다.
+
+| 모아 · 손 흔들기 | 루미 · 눈웃음과 끄덕임 | 나리 · 짧은 점프 |
+|---|---|---|
+| ![손을 흔드는 모아](../../raw/2026-12-23-guide-greeting/live-pair-moa.png) | ![미소 짓는 루미](../../raw/2026-12-23-guide-greeting/live-pair-lumi.png) | ![가볍게 뛰는 나리](../../raw/2026-12-23-guide-greeting/live-pair-nari.png) |
+
 <a id="guide-follow"></a>
 
 ### 2026-12-23 · 몸을 뒤따르는 장식 (테스트판)

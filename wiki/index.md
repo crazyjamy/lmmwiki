@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-23 · [세 요정 모션 4단계](design/motion.md#guide-review-4) 테스트판 적용 · [모아와 인사할 요정 고르기](../docs/design-examples/guide-greeting/index.html) · [확대 화면](design/art-icons.md#guide-greeting)
+
 2026-12-23 · [공개 78 · 나리 임무 개편](release-history.md#public78) · [공개판 검증](sources.md#nari-public78)
 
 - 2026-12-23 · [세 요정 모션 3단계](design/motion.md#guide-review-3) 테스트판 적용 · [머리카락·날개·고리 비교하기](../docs/design-examples/guide-follow/index.html) · [확대 화면](design/art-icons.md#guide-follow)

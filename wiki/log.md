@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-23 · 세 요정 인사와 화답을 테스트판에 적용
+
+[4단계 점검표](design/motion.md#guide-review-4)에 [두 조합 비교 화면](../docs/design-examples/guide-greeting/index.html)과 [검증 기록](sources.md#guide-greeting)을 추가했다. 공개 78은 변경하지 않았다.
+
 ## 2026-12-23 · 나리 임무 개편 공개
 
 [공개 78](release-history.md#public78) 배포와 [공개 게임 검증](sources.md#nari-public78)을 마쳤다. 테스트판에 공개 이력을 병합했다.

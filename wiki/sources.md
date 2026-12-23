@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="guide-greeting"></a>
+
+## 2026-12-23 · 세 요정 모션 4단계 검증
+
+[테스트판 2ce7ff1](https://github.com/crazyjamy/dustgame/commit/2ce7ff17f0002bdf34a3de655e26fe91b85f7085) · [점검표](design/motion.md#guide-review-4) · [확대 화면](design/art-icons.md#guide-greeting)
+
+- `web/fairy-moods.mjs`에서 모아와 상대 한 명이 같은 시작 시각을 쓴다. 기존 대기 순서를 따르고 화답이 다른 인사를 예약하지 않는다. `web/dust.mjs`에서 누르는 즉시 두 동작을 취소한다. 저장 형식과 보상 조건은 그대로다.
+- `npm test` 1,213건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10개 조합 통과. Vercel 성공과 테스트판 번들 `game-2b5967d512472c00.mjs`, CSS 일치를 확인했다.
+- [Chrome 검사 코드](../raw/2026-12-23-guide-greeting/pairproof.mjs)와 [배포판 결과](../raw/2026-12-23-guide-greeting/live-pair.log) · 별 두 개를 넣은 격리된 저장 상태에서 일반 진입 버튼을 눌렀다. 375px에서 루미가 답할 때 별을 눌러 인사를 취소하고 드래그 시선으로 전환했다. 390px에서 루미 다음 나리의 화답, 1280px 영어에서 자연 종료를 확인했다. 360px 모아 미보유, 320px 동작 줄이기, 390px 효과 간소화에서는 인사가 없었다.
+- 380px에서 모아의 손짓 중 나리 열기 → 받을 보상 펼치기 → 설치물 수령 → 저장된 보유 목록에 `lamp` 포함을 확인했다. 첫 검사에서 접힌 버튼을 기다리다 시간 초과가 발생해 목록을 여는 단계를 추가했다. [기존 조작 검사](../raw/2026-12-23-guide-gaze/gazeproof.mjs)와 [이번 결과](../raw/2026-12-23-guide-greeting/live-pair-gaze.log)에서 별 합치기, 배치, 루미 수첩 열기도 통과했다.
+- [비교 화면](../docs/design-examples/guide-greeting/index.html)은 같은 그림과 인사 코드를 사용하고 두 명을 나란히 배치해 대기 시간을 생략했다. 실기 검증과 장시간 관찰은 남아 있다.
+
 <a id="nari-public78"></a>
 
 ## 2026-12-23 · [나리 공개 78](release-history.md#public78) 브라우저 검증
