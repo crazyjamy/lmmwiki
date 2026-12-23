@@ -93,6 +93,17 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 - normal은 기본 설정이다. clear는 배경 흐림만 CSS로 해제하고 dark는 mountRoomLight 호출만 생략했다. off는 게임의 효과 끄기 설정이다. 두 단일 효과 비교는 검사 중에만 적용했다. 측정 순서는 표 위에서 아래로 한 번, 역순으로 한 번이다.
 - 각 구간의 첫 간격을 제외했다. clicks는 클릭부터 두 번째 화면 갱신 콜백까지의 시간이다. cpu는 Chrome DevTools Protocol의 Performance.getMetrics 차이를 ms로 변환했다. TaskDuration에 다른 하위 항목이 포함되므로 합산하지 않는다.
 
+<a id="public72"></a>
+
+## 2026-12-23 · 공개 72 팝업 뒤로가기와 닫기 대조
+
+| 항목 | 결과 |
+| --- | --- |
+| 배포 전 | 공개판 코드를 Chrome 390px 한국어로 실행. 설정, 별 상세, 선물, 좋아하는 설치물, 별명, 합치기, 설치물 획득 조건, 성장 지도, 별자리, 별빛 창가, 생활 수첩, 쉼터의 기억, 재료 가방에서 ×와 브라우저 뒤로가기를 확인했다. 하위 화면에서는 Esc도 확인했다 |
+| 실서버 | `VERSION.json` = `1.13.81-000fbc06-public.72`. `dust.css`, `galaxy-looks.css`, `galaxy-theme-1.css`, `galaxy-theme-3.css`가 커밋과 바이트 단위로 같음 |
+| 실서버 조작 | 새 브라우저에 모의 저장을 넣고 설정, 별 상세, 선물, 좋아하는 설치물, 설치물 획득 조건에서 뒤로가기, Esc, ×가 기준대로 동작. 새로고침 후 별 2마리 유지 |
+| 미확인 | iPhone·Android 실기기, Android 앱의 뒤로가기, 첫 엽서에서 귀환 결과로 이어지는 화면. iOS 앱에는 아직 반영하지 않음 |
+
 <a id="public71"></a>
 
 ## 2026-12-22 · 공개 71 앱 상태 표시줄 상점 탭 대조

@@ -6,6 +6,22 @@
 
 # 배포 이력
 
+<a id="public72"></a>
+
+## 2026-12-23 · 공개 72 · 팝업의 뒤로가기와 닫기 통일
+
+프로젝트 담당자 승인. 테스트판 [b8e22e7](https://github.com/crazyjamy/dustgame/commit/b8e22e7)을 `cherry-pick -x`했다. 공개판 커밋은 [000fbc0](https://github.com/crazyjamy/dustgame/commit/000fbc0)이고, 빌드와 캐시 값은 별도 커밋 [9c8588d](https://github.com/crazyjamy/dustgame/commit/9c8588d)에 넣었다. 테스트판에만 있는 다른 변경은 제외했다.
+
+- 바뀐 점([현재 기준](design/components.md#dialog-navigation)):
+  - 다른 팝업에서 연 화면은 모두 ←와 ×를 함께 보여준다.
+  - ←, 브라우저 뒤로가기, Esc는 한 단계 전으로 돌아간다. 첫 팝업에서 브라우저 뒤로가기를 눌러도 게임을 벗어나지 않는다.
+  - 헤더의 ←와 겹치는 본문 복귀 버튼을 없앴다. 전체 성장 지도의 ‘별빛 임무로 돌아가기’도 포함한다.
+  - ←와 ×를 배경 없는 같은 크기로 맞췄다.
+- 빌드: 1.13.81-000fbc06-public.72 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51228275598) · [검증 자료](sources.md#public72)
+- 공개판 `npm test`: 1128/1128 · 디자인 브라우저 검사 10환경 통과
+
+테스트판은 [47967d4](https://github.com/crazyjamy/dustgame/commit/47967d4)로 공개 72를 병합하고 테스트판 파일을 그대로 유지했다(병합 전후 파일 차이 0, `npm test` 1164/1164). [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/5PFAXtJnBMu6ZfqgCy7uutao3eqX)
+
 <a id="public71"></a>
 
 ## 2026-12-22 · 공개 71 · 앱 상태 표시줄 아래 상점 탭 고정

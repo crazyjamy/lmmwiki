@@ -186,6 +186,7 @@
 
 2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens.md#qa026) · [검증과 다음 작업](log.md#qa026)
 
+2026-12-23 · [공개 72](release-history.md#public72) · 팝업의 뒤로가기와 닫기 통일
 2026-12-22 · [공개 71](release-history.md#public71) · 앱 상태 표시줄 아래 상점 탭 고정
 2026-12-22 · [공개 70](release-history.md#public70) · 지평선·별빛 공방 배경·상점 탭 정리
 2026-12-22 · [공개 69](release-history.md#public69) · 첫 화면·정보량 정리(UX 14단계)
