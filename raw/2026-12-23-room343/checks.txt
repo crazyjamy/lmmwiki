@@ -1,0 +1,34 @@
+Lv. 1 PASS 50 × 5 start/stop
+Lv. 2 PASS 50 × 5 start/stop
+Lv. 3 PASS 50 × 5 start/stop
+Lv. 4 PASS 50 × 5 start/stop
+Lv. 5 PASS 50 × 5 start/stop
+Lv. 6 PASS 50 × 5 start/stop
+320 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+390 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+1280 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+390 reply and reward restoration PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS
+390 one nearest friend, cleanup, records and balances PASS
+320 one nearest friend, cleanup, records and balances PASS
+1280 one nearest friend, cleanup, records and balances PASS
+390 56 56 92 92 777 780
+320 56 56 92 92 777 780
+1280 72 72 108 108 761 764
+realdialog9-320 detail 움브라
+realdialog9-390 detail 움브라
+realdialog9-1280 detail 움브라
+realdialog9-320 gift 움브라에게 선물하기
+realdialog9-390 gift 움브라에게 선물하기
+realdialog9-1280 gift 움브라에게 선물하기
+realdialog9-320 back to detail
+realdialog9-390 back to detail
+realdialog9-1280 back to detail
+realdialog9-320 PASS
+realdialog9-390 PASS
+realdialog9-1280 PASS

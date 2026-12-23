@@ -1,0 +1,124 @@
+[phone]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993082185}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"failed","reason":"invite","stamp":1797993091780}
+[phone2]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993126696}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993128059}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"failed","reason":"invite","stamp":1797993136342}
+[diag2]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993189319}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"err","message":"ResizeObserver loop completed with undelivered notifications.","stamp":1797993189599}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"prepare",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993190305}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"greet",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993190552}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993190656}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"reply",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993191976}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"return",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993193824}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,null,false,true,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993194160}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.5377197265625,"y":576.1408081054688,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993194764}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,null,false,false,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993194918}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993196236}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"later","sparkles":8,"stamp":1797993196770}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993197243}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"trace","status":[true,"prepare",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993198232}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"trace","status":[true,"greet",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993198473}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993198586}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"trace","status":[true,"reply",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993199892}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"trace","status":[true,"return",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993201740}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"trace","status":[true,null,false,true,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993202076}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"layout","inviteGap":64.71875,"home":{"x":100.45833587646484,"y":448.3802185058594,"hit":true},"now":{"x":80.95833587646484,"y":393.9739685058594,"hit":true},"lengths":[58,58],"points":[{"x":55,"y":342.015625,"hit":true},{"x":107,"y":342.015625,"hit":true}],"gap":60,"stamp":1797993202673}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"trace","status":[true,null,false,false,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993202833}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"repeated","ms":131,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993204137}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"later","sparkles":8,"stamp":1797993204669}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993205201}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"trace","status":[true,"prepare",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993206214}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"trace","status":[true,"greet",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993206456}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993206578}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"trace","status":[true,"reply",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993207880}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"trace","status":[true,"return",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993209728}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"trace","status":[true,null,false,true,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993210065}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"layout","inviteGap":11.296875,"home":{"x":82.109375,"y":459.171875,"hit":true},"now":{"x":93,"y":382.015625,"hit":true},"lengths":[58,58],"points":[{"x":67,"y":330.015625,"hit":true},{"x":119,"y":330.015625,"hit":true}],"gap":77,"stamp":1797993210682}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"trace","status":[true,null,false,false,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993210819}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993212156}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"later","sparkles":8,"stamp":1797993212687}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"complete","stamp":1797993212690}
+[repeat9]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993225265}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"err","message":"ResizeObserver loop completed with undelivered notifications.","stamp":1797993225523}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"prepare",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993226258}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"greet",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993226507}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993226792}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"invite",true,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993227957}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"reply",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993228008}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,"return",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993229790}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,null,false,true,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993230122}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.53289794921875,"y":576.1425170898438,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993230748}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"trace","status":[true,null,false,false,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993230864}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993232209}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"later","sparkles":8,"stamp":1797993232742}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993233269}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"err","message":"ResizeObserver loop completed with undelivered notifications.","stamp":1797993233543}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"trace","status":[true,"prepare",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993234262}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"trace","status":[true,"greet",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993234510}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993234615}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"trace","status":[true,"reply",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993235937}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"trace","status":[true,"return",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993237785}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"trace","status":[true,null,false,true,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993238121}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"layout","inviteGap":10.671875,"home":{"x":279.5367736816406,"y":576.1409301757812,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993238726}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"trace","status":[true,null,false,false,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993238876}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"repeated","ms":132,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993240193}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"later","sparkles":8,"stamp":1797993240733}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993241454}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"err","message":"ResizeObserver loop completed with undelivered notifications.","stamp":1797993241690}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"trace","status":[true,"prepare",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993242468}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"trace","status":[true,"greet",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993242759}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993242817}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"trace","status":[true,"reply",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993244137}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"trace","status":[true,"return",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993245996}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"trace","status":[true,null,false,true,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993246321}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"layout","inviteGap":10.640625,"home":{"x":279.57794189453125,"y":576.1732788085938,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993246933}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"trace","status":[true,null,false,false,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993247081}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993248395}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"later","sparkles":8,"stamp":1797993248927}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993249416}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"err","message":"ResizeObserver loop completed with undelivered notifications.","stamp":1797993249705}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"trace","status":[true,"prepare",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993250429}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"trace","status":[true,"greet",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993250670}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"focus","phase":"greet","dock":true,"modal":false,"selected":"2","hidden":false,"stamp":1797993250761}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"trace","status":[true,"reply",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993252092}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"trace","status":[true,"return",false,true,false,true,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993253953}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"trace","status":[true,null,false,true,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993254273}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.53289794921875,"y":576.1425170898438,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993254882}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"trace","status":[true,null,false,false,false,false,false,"visible","● 이 브라우저에 저장했어요"],"stamp":1797993255029}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993256349}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"later","sparkles":8,"stamp":1797993256879}
+{"version":"new","n":9,"i":3,"variant":"standard","event":"complete","stamp":1797993256882}
+[clean9]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993269131}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"failed","reason":"invite","stamp":1797993278163}
+[probe9]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993453308}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"failed","same":false,"phase":"none","modal":false,"hidden":true,"vis":"hidden","dock":false,"reason":".room-dust[data-dust=\"2\"]","stamp":1797993454264}
+[passive]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993296694}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.5352478027344,"y":576.1415405273438,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993302163}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993303637}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"later","sparkles":8,"stamp":1797993304170}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993304663}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.5982360839844,"y":576.189697265625,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993310132}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993311604}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"later","sparkles":8,"stamp":1797993312139}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993312620}
+{"version":"new","n":9,"i":2,"variant":"standard","event":"layout","inviteGap":10.671875,"home":{"x":279.6005859375,"y":576.1915893554688,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993318099}
+[compare]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993363636}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"outcome","status":"ok","selection":"2","phase":"none","panel":true,"modal":false,"hidden":false,"visibility":"visible","elapsed":5775,"stamp":1797993369073}
+{"version":"prior","n":9,"i":1,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993369536}
+[final9]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993416106}
+[visible]
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993471448}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":278.6644592285156,"y":576.5014038085938,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797993476913}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797993478386}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"later","sparkles":8,"stamp":1797993478918}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797993479412}
+{"version":"new","n":9,"i":1,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.53741455078125,"y":576.140625,"hit":true},"now":{"x":321,"y":418.78125,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.78125,"hit":true},{"x":347,"y":366.78125,"hit":true}],"gap":35,"stamp":1797993483448}

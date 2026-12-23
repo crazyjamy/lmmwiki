@@ -1,0 +1,65 @@
+realpublic72-9-320 target 2 <button class="room-dust character-active character-soot cozy    " data-dust="2" data-room-item="dust" da []
+realpublic72-9-390 target 2 <button class="room-dust character-active character-soot cozy    " data-dust="2" data-room-item="dust" da []
+realpublic72-24-390 target 2 <button class="room-dust     " data-dust="2" data-room-item="dust" data-room-id="2" aria-pressed="false"  []
+{"tag":"realpublic72-9-390","height":660,"gap":198,"pts":[{"id":"g2","x":241,"y":150,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":293,"y":150,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-9-320","height":660,"gap":132,"pts":[{"id":"g2","x":108,"y":198,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":212,"y":198,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-24-390","height":660,"gap":42,"pts":[{"id":"g2","x":49,"y":306,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":101,"y":306,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-9-390","height":790,"gap":54,"pts":[{"id":"g2","x":289,"y":424,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":341,"y":424,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-9-320","height":790,"gap":30,"pts":[{"id":"g2","x":218,"y":378,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":270,"y":378,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-24-390","height":790,"gap":31,"pts":[{"id":"g2","x":59,"y":447,"dx":-39,"dy":-52,"d":65,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":111,"y":447,"dx":13,"dy":-52,"d":54,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-9-390","height":844,"gap":72,"pts":[{"id":"g2","x":289,"y":460,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":341,"y":460,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-9-320","height":640,"gap":120,"pts":[{"id":"g2","x":108,"y":190,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":212,"y":190,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-2"}]}
+realpublic72-9-390 after [{"id":"g2","x":289,"y":460,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":341,"y":460,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-2"}]
+{"tag":"realpublic72-9-390","total":5,"far":2,"max":210,"sample":[{"id":"g1","x":256,"y":450,"dx":26,"dy":-195,"d":197,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":308,"y":450,"dx":78,"dy":-195,"d":210,"hit":true,"visible":true,"key":"sparkle-1"}],"afterBlocked":0,"blocked":0,"visible":0,"gap":75,"move":20,"after":6,"changed":2,"errors":[]}
+realpublic72-9-320 after [{"id":"g2","x":108,"y":190,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":212,"y":190,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-2"}]
+{"tag":"realpublic72-9-320","total":4,"far":2,"max":152,"sample":[{"id":"g1","x":215,"y":348,"dx":26,"dy":-130,"d":133,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":267,"y":348,"dx":78,"dy":-130,"d":152,"hit":true,"visible":true,"key":"sparkle-1"}],"afterBlocked":0,"blocked":0,"visible":0,"gap":151,"move":156,"after":4,"changed":3,"errors":[]}
+{"tag":"realpublic72-24-390","height":844,"gap":49,"pts":[{"id":"g2","x":59,"y":483,"dx":-39,"dy":-52,"d":65,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":111,"y":483,"dx":13,"dy":-52,"d":54,"hit":true,"visible":true,"key":"sparkle-2"}]}
+realpublic72-9-390 under data-collect-gold [null,null,null]
+realpublic72-9-320 under data-collect-gold [null,null,null]
+realpublic72-24-390 after [{"id":"g2","x":59,"y":483,"dx":-39,"dy":-52,"d":65,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":111,"y":483,"dx":13,"dy":-52,"d":54,"hit":true,"visible":true,"key":"sparkle-2"}]
+{"tag":"realpublic72-24-390","total":5,"far":2,"max":116,"sample":[{"id":"g1","x":35,"y":486,"dx":0,"dy":-104,"d":104,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":87,"y":486,"dx":52,"dy":-104,"d":116,"hit":true,"visible":true,"key":"sparkle-1"}],"afterBlocked":0,"blocked":0,"visible":0,"gap":84,"move":0,"after":5,"changed":2,"errors":[]}
+realpublic72-24-390 under data-collect-gold [null,null,null]
+realpublic72-9-320 under data-daily-sparkle ["daily-sparkle",null,"1"]
+realpublic72-9-390 under data-daily-sparkle ["daily-sparkle",null,"1"]
+realpublic72-24-390 under data-daily-sparkle ["daily-sparkle",null,"1"]
+realpublic72-9-320 PASS storage + pickups + reload [ 88, 7 ]
+realpublic72-9-390 PASS storage + pickups + reload [ 88, 7 ]
+realpublic72-24-390 PASS storage + pickups + reload [ 88, 7 ]
+realpublic72-50-1280 target 2 <button class="room-dust social-nap    " data-dust="2" data-room-item="dust" data-room-id="2" aria-presse [{"id":"g2","x":232,"y":464,"dx":-26,"dy":-78,"d":82,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":284,"y":464,"dx":26,"dy":-78,"d":82,"hit":true,"visible":true,"key":"sparkle-2"}]
+realpublic72-1-390 target 1 <button class="room-dust story-speaking positioned selected pickup-space" data-dust="1" data-room-item="d [{"id":"g1","x":135,"y":386,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":239,"y":386,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-1"}]
+realpublic72-50-390 target 2 <button class="room-dust social-nap    " data-dust="2" data-room-item="dust" data-room-id="2" aria-presse []
+{"tag":"realpublic72-1-390","height":660,"gap":98,"pts":[]}
+{"tag":"realpublic72-50-1280","height":660,"gap":-34,"pts":[{"id":"g2","x":128,"y":391,"dx":-130,"dy":-26,"d":133,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":180,"y":391,"dx":-78,"dy":-26,"d":82,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-50-390","height":660,"gap":59,"pts":[{"id":"g2","x":61,"y":294,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":113,"y":294,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-1-390","height":790,"gap":169,"pts":[]}
+{"tag":"realpublic72-50-390","height":790,"gap":24,"pts":[{"id":"g2","x":28,"y":446,"dx":-52,"dy":-65,"d":83,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":80,"y":446,"dx":0,"dy":-65,"d":65,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-50-1280","height":790,"gap":7,"pts":[{"id":"g2","x":128,"y":492,"dx":-130,"dy":-13,"d":131,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":180,"y":492,"dx":-78,"dy":-13,"d":79,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-1-390","height":844,"gap":198,"pts":[]}
+realpublic72-1-390 after [{"id":"g1","x":135,"y":386,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":239,"y":386,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-1"}]
+{"tag":"realpublic72-1-390","total":2,"far":0,"max":52,"sample":[{"id":"g1","x":135,"y":386,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":239,"y":386,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-1"}],"afterBlocked":0,"blocked":0,"visible":0,"gap":75,"move":0,"after":2,"changed":0,"errors":[]}
+{"tag":"realpublic72-50-390","height":844,"gap":41,"pts":[{"id":"g2","x":28,"y":483,"dx":-52,"dy":-65,"d":83,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":80,"y":483,"dx":0,"dy":-65,"d":65,"hit":true,"visible":true,"key":"sparkle-2"}]}
+{"tag":"realpublic72-50-1280","height":844,"gap":25,"pts":[{"id":"g2","x":128,"y":529,"dx":-130,"dy":-13,"d":131,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":180,"y":529,"dx":-78,"dy":-13,"d":79,"hit":true,"visible":true,"key":"sparkle-2"}]}
+realpublic72-50-390 after [{"id":"g2","x":28,"y":483,"dx":-52,"dy":-65,"d":83,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":80,"y":483,"dx":0,"dy":-65,"d":65,"hit":true,"visible":true,"key":"sparkle-2"}]
+{"tag":"realpublic72-50-390","total":5,"far":2,"max":128,"sample":[{"id":"g1","x":35,"y":473,"dx":0,"dy":-117,"d":117,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":87,"y":473,"dx":52,"dy":-117,"d":128,"hit":true,"visible":true,"key":"sparkle-1"}],"afterBlocked":0,"blocked":0,"visible":0,"gap":89,"move":58,"after":6,"changed":2,"errors":[]}
+realpublic72-1-390 under data-collect-gold [null,null,null]
+realpublic72-50-1280 after [{"id":"g2","x":128,"y":529,"dx":-130,"dy":-13,"d":131,"hit":true,"visible":true,"key":"gold-2"},{"id":"s2","x":180,"y":529,"dx":-78,"dy":-13,"d":79,"hit":true,"visible":true,"key":"sparkle-2"}]
+{"tag":"realpublic72-50-1280","total":24,"far":0,"max":83,"sample":[{"id":"g1","x":88,"y":531,"dx":-26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":140,"y":531,"dx":26,"dy":-52,"d":58,"hit":true,"visible":true,"key":"sparkle-1"}],"afterBlocked":0,"blocked":0,"visible":0,"gap":65,"move":136,"after":23,"changed":2,"errors":[]}
+realpublic72-50-390 under data-collect-gold [null,null,null]
+realpublic72-50-1280 under data-collect-gold ["daily-sparkle paired-icon",null,"1"]
+realpublic72-1-390 FAIL Expected values to be strictly equal:
+
+91 !== 88
+ undefined []
+realpublic72-50-390 under data-daily-sparkle [null,null,null]
+realpublic72-50-1280 under data-daily-sparkle ["daily-sparkle",null,"10"]
+realpublic72-50-390 PASS storage + pickups + reload [ 88, 7 ]
+realpublic72-50-1280 PASS storage + pickups + reload [ 88, 7 ]
+realpublic72-1-390 target 1 <button class="room-dust story-speaking positioned selected pickup-space" data-dust="1" data-room-item="d [{"id":"g1","x":135,"y":386,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":239,"y":386,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-1"}]
+{"tag":"realpublic72-1-390","height":660,"gap":98,"pts":[]}
+{"tag":"realpublic72-1-390","height":790,"gap":169,"pts":[]}
+{"tag":"realpublic72-1-390","height":844,"gap":198,"pts":[]}
+realpublic72-1-390 after [{"id":"g1","x":135,"y":386,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":239,"y":386,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-1"}]
+{"tag":"realpublic72-1-390","total":2,"far":0,"max":52,"sample":[{"id":"g1","x":135,"y":386,"dx":-52,"dy":0,"d":52,"hit":true,"visible":true,"key":"gold-1"},{"id":"s1","x":239,"y":386,"dx":52,"dy":0,"d":52,"hit":true,"visible":true,"key":"sparkle-1"}],"afterBlocked":0,"blocked":0,"visible":0,"gap":75,"move":0,"after":2,"changed":0,"errors":[]}
+realpublic72-1-390 under data-collect-gold [null,null,null]
+realpublic72-1-390 under data-daily-sparkle [null,null,null]
+realpublic72-1-390 PASS storage + pickups + reload [ 91, 7 ]
