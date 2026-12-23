@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [별 교감 최적화와 30분 검사부터 공개 후 확인까지](sources.md#bond-checks-337)
+
 - 2026-12-23 · [세 요정 모션 4단계](design/motion.md#guide-review-4) 테스트판 적용 · [모아와 인사할 요정 고르기](../docs/design-examples/guide-greeting/index.html) · [확대 화면](design/art-icons.md#guide-greeting)
 
 2026-12-23 · [솔라 교감과 나리 공개 후 재검사](sources.md#qa78-review) · [QA 해결 이력](qa-2026-12.md)

@@ -18,12 +18,12 @@
 
 ## 현재 기준 · 2026-12-23
 
-모션 묶음마다 공개판 기준이 되는 가장 최근 절과, 그 뒤에 나온 테스트판·검토 중 절을 연결한다. 본문은 아래 묶음별로 모았고, 묶음 안에서는 날짜 역순이며 날짜가 없는 절은 원래 순서대로 뒤에 둔다. 각 절의 상태 표기는 기록 당시 그대로다.
+모션 묶음마다 최근 공개 기준과 관련 검증 기록, 비교 시안을 연결한다. 본문은 아래 묶음별로 모았고, 묶음 안에서는 날짜 역순이며 날짜가 없는 절은 원래 순서대로 뒤에 둔다. 각 절의 상태 표기는 기록 당시 그대로다.
 
-| 모션 | 가장 최근 공개 기준 | 그 뒤의 테스트판·검토 중 |
+| 모션 | 가장 최근 공개 기준 | 검증 기록과 비교 시안 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [2026-12-16 · 7단계 생활 관찰·장시간 안정성 (공개 적용)](#bond-public38) | [30분 실기기 검사](#star-soak337) · [표정 갱신 최적화](#star-render337) · [교감 성능 비교](#star-perf337) · [교감 테스트판 검증](#star-preview-live) · [iPhone 실측과 적용 검토](#star-device-live) · [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
+| [별 교감과 감정 모션](#motion-bond) | [공개 77 · 별 50종 교감과 보상 배치](#room357) · [공개 78 · 아이폰 재검사](../sources.md#qa78-review) | [이전 공개 기준](#bond-public38) · [공개 전 점검](#star-review338) · [30분 실기기 검사](#star-soak337) · [표정 갱신 최적화](#star-render337) · [교감 성능 비교](#star-perf337) · [교감 테스트판 검증](#star-preview-live) · [iPhone 실측과 적용 검토](#star-device-live) · [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
@@ -673,6 +673,8 @@ Chrome에서는 50ms를 넘긴 간격이 총 7회 있었다. 7회차의 259.2ms�
 <a id="star-review338"></a>
 
 ### 교감 공개 전 점검 · 3-38
+
+**후속 결과** · 아래는 공개 71과 당시 테스트판을 비교한 기록이다. 이후 [공개 77](#room357)에서 골드와 반짝이의 수령 위치를 바로잡았고, [공개 78 재검사](../sources.md#qa78-review)에서 아이폰 주소창 높이가 바뀌어도 답례 버튼이 가려지지 않는 것을 확인했다.
 
 2026-12-23 · 고양이 개발자 제니 · **공개 보류 권고** · [검사 근거](../sources.md#star-review338-source)
 

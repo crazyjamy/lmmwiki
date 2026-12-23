@@ -18,6 +18,18 @@
 - 380px에서 모아의 손짓 중 나리 열기 → 받을 보상 펼치기 → 설치물 수령 → 저장된 보유 목록에 `lamp` 포함을 확인했다. 첫 검사에서 접힌 버튼을 기다리다 시간 초과가 발생해 목록을 여는 단계를 추가했다. [기존 조작 검사](../raw/2026-12-23-guide-gaze/gazeproof.mjs)와 [이번 결과](../raw/2026-12-23-guide-greeting/live-pair-gaze.log)에서 별 합치기, 배치, 루미 수첩 열기도 통과했다.
 - [비교 화면](../docs/design-examples/guide-greeting/index.html)은 같은 그림과 인사 코드를 사용하고 두 명을 나란히 배치해 대기 시간을 생략했다. 실기 검증과 장시간 관찰은 남아 있다.
 
+<a id="bond-checks-337"></a>
+
+## 2026-12-23 · 별 교감 검증 이력
+
+| 단계 | 확인한 내용 | 근거 |
+| --- | --- | --- |
+| [3-37B](design/motion.md#star-render337) | SVG 속성 변경 횟수가 평균 73.7% 줄었다. 프레임 간격의 95백분위는 19.28ms에서 19.27ms로 거의 같았다. | [변경 전후 측정](#star-render337-source) |
+| [3-37C](design/motion.md#star-soak337) | 별 50마리와 30분간 교감했다. 저장 복귀 재시도와 발열 측정이 비어 있는 구간도 기록했다. | [회차별 기록](#star-soak337-source) |
+| [3-38](design/motion.md#star-review338) | 작은 화면에서 겹친 반짝이를 누르면 다른 반짝이를 받을 수 있어 공개를 보류했다. | [공개 전 검사](#star-review338-source) |
+| [공개 77](design/motion.md#room357) | 골드는 별 가까이, 하루 반짝이는 흘린 자리에 표시하고 수령 대상을 확인했다. | [QA-028 해결](#room357) |
+| [공개 78](release-history.md#public78) | 아이폰 Safari 주소창을 펼치거나 접은 상태에서 모두 직접 답례를 받았다. | [QA-026 해결](#qa78-review) |
+
 <a id="qa78-review"></a>
 
 ## 2026-12-23 · 공개 78 솔라 교감과 나리 재검사

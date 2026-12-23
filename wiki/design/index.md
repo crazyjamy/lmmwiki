@@ -6,17 +6,15 @@
 
 # 디자인 가이드
 
-[별 50마리와 30분 연속 교감](motion.md#star-soak337)
-
-[교감 최적화 전후 측정](motion.md#star-render337)
-
 ## 은하계 성장 UX · 2026-12-23
 
 [1~8차 점검 기록과 화면 비교](galaxy-growth-ux.md)에서 확장 비용, 이야기·보상, 성장 지도, 레벨업 결과와 모바일 검증을 확인할 수 있다.
 
 ## 별의 표정과 빛 · 2026-12-23
 
-[여섯 별의 표정](motion.md#star-room-live)에서 [50종 성장 비교](motion.md#star-growth-live)로 이어진다. [교감 화면](motion.md#star-preview-live)에서 선택과 답례를 보고 [성능 비교](motion.md#star-perf337)에서 배경 흐림과 감정 발광의 영향을 확인할 수 있다. 교감 개선은 테스트판에 적용했다.
+[여섯 별의 표정](motion.md#star-room-live)에서 [50종 성장 비교](motion.md#star-growth-live)로 이어진다. [교감 화면](motion.md#star-preview-live)에서 선택과 답례를 보고 [성능 비교](motion.md#star-perf337)에서 배경 흐림과 감정 발광의 영향을 확인할 수 있다.
+
+[공개 77](motion.md#room357)부터 별 50종의 교감과 보상 배치를 적용했다. 골드는 별 가까이에, 하루 반짝이는 별이 흘린 자리에 남는다. [공개 78 아이폰 검사](../sources.md#qa78-review)에서는 Safari 주소창을 펼치거나 접어도 ‘한 번 더 톡’을 누르면 별이 답례했다.
 
 ## 테스트판 · 우주 배경 6단계 (2026-12-22)
 
