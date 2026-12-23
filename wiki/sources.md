@@ -6,6 +6,46 @@
 
 # 자료 목록과 출처
 
+<a id="room346"></a>
+
+## 2026-12-23 · 3-46 공개 73 기반 통합 검사
+
+검사 중 [공개 73](#public73)이 배포되어 [2334638](https://github.com/crazyjamy/dustgame/commit/23346383243fba519d09f9932948647adff50295)에 [3-43 후보](#room343)와 [3-44 수정](https://github.com/crazyjamy/dustgame/commit/81c0602fd313e85caff9e1911cfd0ea318d269bc)을 합쳐 다시 검사했다. 두 파일에서 한 줄에 겹친 변경을 병합했다. dust.mjs는 은하계 이동과 보상 입력 처리를 모두 유지했고 index.html은 공개 73의 상점·지도 CSS 버전과 교감 변경을 유지했다. Git 트리 1c2bd43b9f06a2227e34f2afb3c7d4ba20a7ac61, 번들 game-cfb53b989fe2618c.mjs. 모아 원화 변경은 제외했다. 이번 작업에는 게임 배포가 없다.
+
+- [빌드와 검사 기록](../raw/2026-12-23-room346/checks.txt). npm run build:web 및 npm test 1,151건 통과. 공개 72 예비 검사에서는 누락된 3-43 테스트 파일 6개를 복원해 1,148건 통과했다.
+- check-solar-motion.mjs --growth로 50종 × 성장 6단계 × 감정 5종의 시작·정리 및 발광 조건을 확인했다. 기본 검사에서는 320·390·1280px별 모션 30건, 정지 30건을 확인했다. check-room-touch.mjs 기본·--friends·--resize와 check-dev-room-toolbar.mjs 통과. [check-room-density.mjs matrix](../raw/2026-12-23-room346/matrix.jsonl) 54개 조합 통과.
+- Chrome 임시 주소에서 공개 73 → 후보 → 후보 새로고침 → 공개 73 순으로 저장을 확인했다. 1마리 390px, 9마리 320·390px, 24마리 390px, 50마리 390·1280px에서 보상 수령 후 재화, 별별 경험치, 방 단계, 재료, 설치물, 도감, 탐험 등 비교 항목이 유지됐다. 솔라 31골드, 움브라 28골드를 구분해 측정했다. 상세 → 선물 → 뒤로가기와 교감 정리도 세 너비에서 확인했다.
+- 병렬 실행 중 저장 왕복 검사 6건 중 4건에서 예상보다 재화가 더 들어왔다. 첫 검사에서 실제 입력 간격을 기록하지 않아 300ms 안에 발생했는지 확정할 수 없다. 교감 단계 확인과 친구 응답 대기, 두 화면의 다시 불러오기도 실패했다. 순차 재검사에서는 저장 왕복 6건이 통과했고, 같은 위치에 수령 버튼이 있어 두 번 클릭된 경우 간격은 165~208ms였다. 9마리 방에서 반짝이 버튼을 같은 자리에서 두 번 누르는 별도 검사도 진행했다. 실제 간격 151ms에서는 2번만 수령해 6개에서 7개로, 450ms에서는 2번과 1번을 수령해 8개로 바뀌었다. 두 경우 모두 재접속과 공개 73 복귀 결과가 일치했다. 세 화면씩 병렬로 재검사한 6건도 통과했다. 두 번 입력된 경우의 간격은 약 166~195ms였다. 첫 병렬 실행과 기기 부하가 동일했는지는 확인하지 못했다.
+- [iPhone Safari 자동 입력](../raw/2026-12-23-room346/iphone.jsonl). 402×714, 임시 주소와 모의 저장 사용. 9마리 10회, 24·50마리 각 2회 모두 답례까지 완료했다. 안내 확인은 1.704~1.764초였다. 세 방에서 방 높이 변경, 반짝이 연속 입력, 별도 새로고침 후 별 수와 재화 유지도 통과했다. 9마리 안내 중 시계 앱 전환과 Safari 복귀 뒤 새 교감도 통과했다. 실제 도구 막대 접힘, 손가락 입력과 장시간 성능은 이번 범위에 포함하지 않았다.
+- [보상 거리](../raw/2026-12-23-room346/distance.jsonl)와 [화면 비교](design/motion.md#room346). denseRewards에서 1번 솔라를 누르기 전과 답례 후 화면 높이 변경을 거쳐 원래 크기로 복귀한 상태를 비교했다. 100px를 넘긴 버튼에 별 이름이 있고 중심을 누를 수 있었다. 공개 72 예비 검사 중 50마리 1280px에서 세로만 비교하면 실패하는 사례가 있었다. 좌우 간격은 176.66px였다. 공개 73 검사에서는 두 축을 함께 확인했다. 모바일 초기 보상 거리는 다음 단계에서 개선을 권장한다.
+
+<a id="public73"></a>
+
+## 2026-12-23 · 공개 73 · 은하계 성장과 이야기
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 73 배포 커밋](https://github.com/crazyjamy/dustgame/commit/23346383243fba519d09f9932948647adff50295) · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51252859608)
+
+[공개 화면 9장](../docs/design-examples/galaxy-ux/public73/index.html) · [검증 로그와 커밋 대응표](https://github.com/crazyjamy/lmmwiki/tree/main/raw/2026-12-23-galaxy-public73)
+
+공개 후보 npm test 1,131건 통과, 실패와 건너뜀 0건. npm run build:web 성공. npm run test:design:browser 한영 10건 통과. 첫 로컬 동시 실행에서 연결이 초기화되어 서버 대기열을 늘리고 동시 실행 수를 줄였다. 재검사 78건 통과. 공개 72에서 만든 독립 Lv.9 저장 기록을 공개 73으로 불러온 뒤 9,720골드로 확장했다. 새로고침 후 Lv.10, 280골드, 반짝이 2,050개와 10화 보상 수령·장식 유지 확인.
+
+공개 주소에서 버전 파일, game-56afcebe54623598.mjs와 변경한 스타일 두 파일이 후보와 일치했다. 새 게임 1건, 레벨·재화·경로 66건, 이야기와 보상 3건, 확장 완료와 동작 설정 6건, WebKit 터치 8건으로 총 84건 통과. 실제 휴대폰에서 공개 73을 다시 검사하지 않았다. 테스트판 병합 후 npm test 1,167건 통과, 실패와 건너뜀 0건.
+
+<a id="moa-comet"></a>
+
+## 2026-12-23 · 혜성 정령 모아 테스트판
+
+프로젝트 담당자가 선택한 [생성 원화](../docs/design-examples/assets/moa-comet/concept.png)를 바탕으로 그린 [게임용 SVG와 표정](design/art-icons.md#moa-comet). [게임 a014c6911ca8f6f212f9e60e2b88c2303bc13baa](https://github.com/crazyjamy/dustgame/commit/a014c6911ca8f6f212f9e60e2b88c2303bc13baa)의 SVG와 모션 스타일을 사용해 정지 장면을 추출했다.
+
+`npm test` 1,167개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 별도 저장으로 진입 버튼을 누르고 확인했다. 공개판은 72 유지.
+
+| Chrome 화면 | 은하계 → 모아 누르기 | 모아가 없는 저장 → 상점 |
+| --- | --- | --- |
+| 한국어 375px | [수령 전](../docs/design-examples/assets/moa-comet/moaReady375.png) · [수령 후](../docs/design-examples/assets/moa-comet/moaWait375.png) | [상점](../docs/design-examples/assets/moa-comet/moaShop375.png) |
+| 영어 1280px | [수령 전](../docs/design-examples/assets/moa-comet/moaReady1280.png) · [수령 후](../docs/design-examples/assets/moa-comet/moaWait1280.png) | [상점](../docs/design-examples/assets/moa-comet/moaShop1280.png) |
+
+두 화면 모두 모션 감소 시 웃는 표정은 남고 동작이 멈췄다. 모아를 누르면 예상대로 골드가 60에서 63으로 늘고 대기 상태로 돌아왔다. 상점에서 혜성 정령과 반짝이 80개 가격을 확인했다. 실제 구매와 휴대폰 실기기 확인은 하지 않았다.
+
 <a id="room345"></a>
 
 ## 2026-12-23 · 3-45 별 교감 실기기 검사

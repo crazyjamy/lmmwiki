@@ -1,0 +1,37 @@
+320-9-en-shop {
+  animation: 'none',
+  focused: true,
+  overflow: 0,
+  title: 'Lv.9 → Lv.10'
+}
+390-9-ko-receipt {
+  animation: 'growth-sunrise',
+  focused: true,
+  overflow: 0,
+  title: 'Lv.9 → Lv.10'
+}
+320-9-en-shop PASS
+375-99-ko-settings {
+  animation: 'none',
+  focused: true,
+  overflow: 0,
+  title: 'Lv.99 → Lv.100'
+}
+375-99-ko-settings PASS
+390-9-ko-receipt PASS
+320-99-en-shop {
+  animation: 'growth-sunrise',
+  focused: true,
+  overflow: 0,
+  title: 'Lv.99 → Lv.100'
+}
+320-99-en-shop PASS
+430-1-ko-nari { animation: 'none', focused: true, overflow: 0, title: 'Lv.1 → Lv.2' }
+1280-49-en-nari {
+  animation: 'growth-sunrise',
+  focused: true,
+  overflow: 0,
+  title: 'Lv.49 → Lv.50'
+}
+430-1-ko-nari PASS
+1280-49-en-nari PASS

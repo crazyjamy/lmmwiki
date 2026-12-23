@@ -1,0 +1,48 @@
+<svg class="material-icon fairy-art comet-moa " data-fairy="fairy" viewBox="0 0 56 52" fill="none" stroke="none" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <radialGradient id="fairy-fairy-3" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#693667"></stop><stop offset=".44" stop-color="#ad476b"></stop><stop offset=".76" stop-color="#ff8163"></stop><stop offset=".92" stop-color="#ffc262"></stop><stop offset="1" stop-color="#fff1ac"></stop>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-3-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff5ad"></stop><stop offset=".38" stop-color="#ffbb6b"></stop><stop offset=".72" stop-color="#ff7c73" stop-opacity=".62"></stop><stop offset="1" stop-color="#f2799d" stop-opacity="0"></stop>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-3-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff7c0"></stop><stop offset=".32" stop-color="#ffb755"></stop><stop offset=".67" stop-color="#f17375"></stop><stop offset="1" stop-color="#ffe59a"></stop>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-3-plume" x2=".2" y2="1">
+   <stop stop-color="#fff492"></stop><stop offset=".22" stop-color="#ff9760"></stop><stop offset=".51" stop-color="#9d406d"></stop><stop offset=".77" stop-color="#67316d"></stop><stop offset="1" stop-color="#ff9e69"></stop>
+  </linearGradient>
+ </defs>
+ <g class="fairy-pose" style="scale: none; rotate: none; translate: none; transform-origin: 27px 24px; display: inline; opacity: 1;"><g class="moa-rest" style="scale: none; rotate: none; translate: none; transform-origin: 0px 0px; display: inline; opacity: 1;">
+  <g stroke="#ffe7a3" stroke-width=".65" fill="url(#fairy-fairy-3-jelly)">
+   <ellipse cx="20" cy="46" rx="2.8" ry="4.1" transform="rotate(-20 20 46)"></ellipse>
+   <ellipse cx="28" cy="45" rx="2.7" ry="3.9" transform="rotate(-26 28 45)"></ellipse>
+   <path d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-3)"></path>
+  </g>
+  <g class="moa-tail" stroke="#ffdc8c" stroke-width=".8" fill="url(#fairy-fairy-3-plume)" style="scale: 0.960576 0.921153; rotate: 7.88474deg; translate: none; transform-origin: 30px 17px; display: inline; opacity: 1;">
+   <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"></path>
+   <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"></path>
+   <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"></path>
+   <ellipse cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#fairy-fairy-3-jelly)"></ellipse>
+   <circle cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"></circle>
+  </g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-3)" stroke="#ffe7a2" stroke-width=".7"></ellipse>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-3-glow)"></ellipse>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"></path>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"></ellipse>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"></circle><circle cx="24" cy="14" r=".56"></circle><circle cx="34" cy="16" r=".5"></circle><path d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"></path></g>
+  <g fill="#ff5367" opacity=".56"><ellipse cx="10" cy="29" rx="3" ry="1.7"></ellipse><ellipse cx="31" cy="29" rx="3" ry="1.7"></ellipse></g>
+  <path class="moa-sleep" opacity="0" d="M11.5 25q2.5 2 5 0M24 25q2.5 2 5 0" stroke="#501738" stroke-width="1.5" stroke-linecap="round" style="scale: none; rotate: none; translate: none; transform-origin: 0px 0px; display: inline; opacity: 0;"></path>
+  <g class="fairy-eyes" fill="#431937" style="scale: none; rotate: none; translate: none; transform-origin: 8.45px 3.6px; display: none; opacity: 1;">
+   <ellipse cx="14" cy="25" rx="2.2" ry="3.6"></ellipse><ellipse cx="26.5" cy="25" rx="2.2" ry="3.6"></ellipse>
+   <g fill="white"><circle cx="13.4" cy="23.7" r=".92"></circle><circle cx="25.9" cy="23.7" r=".92"></circle></g>
+  </g>
+  <g class="fairy-joy" display="none" style="scale: none; rotate: none; translate: none; transform-origin: 0px 0px; display: inline; opacity: 1;"><path d="M11 25Q14 19 17 25M23.5 25Q26.5 19 29.5 25" stroke="#501738" stroke-linecap="round" stroke-width="2"></path></g>
+  <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"></path>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"></path>
+  <g class="moa-star" style="scale: 0.986853; rotate: 15.3466deg; translate: none; transform-origin: 20.5px 37.5px; display: inline; opacity: 1;"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width="1"></path></g>
+  <g fill="url(#fairy-fairy-3-jelly)" stroke="#fff1a1" stroke-width=".65">
+   <path class="moa-left" d="M17 40C11 43 10 37 15 35Q20 33 17 40Z" style="scale: none; rotate: 74deg; translate: -5px -4px; transform-origin: 16px 38px; display: inline; opacity: 1;"></path>
+   <path class="moa-right" d="M25 40C31 44 32 38 26 35Q21 33 25 40Z" style="scale: none; rotate: -74deg; translate: 6px -4px; transform-origin: 26px 38px; display: inline; opacity: 1;"></path>
+  </g>
+ </g></g></svg>

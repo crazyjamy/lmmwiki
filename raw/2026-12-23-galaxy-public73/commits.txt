@@ -1,0 +1,19 @@
+46b06bf268ec5bcd313d6b3d82df4981d5f991f3 은하계 다음 확장과 재화 선택을 상점·나리·성장 지도에서 통일 (cherry picked from commit 9284d063432b76b2432cf008dc2d7412178aa4ca)
+
+eadf8298e840ba280c594c20eebed00bc2ed0bf1 작은 화면에서 확장 비용과 부족 문구의 줄바꿈 및 여백 조정 (cherry picked from commit 50ce9e884f1282d253634c6ff5a79aa2eaa2e645)
+
+d1a2ba1c38e9ad497fbd628afe991435a77d3a8c 은하계 이야기와 받을 보상을 공통 회차 목록으로 통합하고 읽던 위치 복원 (cherry picked from commit 16e2f8acb1ce8b36c8a385c232c79ab5f8e8c637)
+
+dad9213ffca19ac96a198c0ee43c19fd2b0c1870 좁은 화면에서 은하계 회차 제목이 단어 단위로 읽히도록 조정 (cherry picked from commit a757aa759867c2fbd31504e8f30acca1955f381c)
+
+8ea01dce5bf70ae28e8ce15e87c8b8c22f7b843a 나리에서 성장 단계와 비용을 바로 펼치고 지도 이동·뒤로가기 중복 제거 (cherry picked from commit 7181a75c1955bbbb7c1d961aacdb24333706f983)
+
+7e87caac4128d9cb2e6a4bd88bb9e71fe4b8da1a 은하계 확장 완료 시 도달한 하늘과 증가량, 새 이야기를 먼저 표시 (cherry picked from commit 1f3a1d507a0e6a658ebda3a4ac0f680dc0f5a86a)
+
+e92c12f505c401af98089cf98359ddd58a224ae4 상점 은하계 요약에 사용 가능한 확장 재화를 표시하고 펼쳤을 때 가격 중복 제거 (cherry picked from commit 9b1933a29532f6ba283b5895ec4773dfe37fcfe7)
+
+da978166c839854587ba4fcbd1e832e1922bfbe5 은하계 이야기 목록을 누르는 순간 초점이 빠진 탭이 접히는 현상 수정 (cherry picked from commit 0160b087e390b60eb4794be7948e16003b4cfa38)
+
+4283e0b66c828299a84c7de4b00a30d40d53fa44 은하계 첫 이야기와 보상 버튼에 공통 44px 터치 영역 적용 (cherry picked from commit b97f5573cae4551814ca2dbcf9d88bfe52a781fe)
+
+23346383243fba519d09f9932948647adff50295 공개 73 은하계 성장과 이야기 개선 캐시 및 빌드 값 갱신 

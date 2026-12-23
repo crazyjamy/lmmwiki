@@ -1,0 +1,136 @@
+public 73 2334638 + 3-43 + 81c0602
+Git tree 1c2bd43b9f06a2227e34f2afb3c7d4ba20a7ac61
+../public73
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-56afcebe54623598.mjs 1740921 bytes
+../build73
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-cfb53b989fe2618c.mjs 1764427 bytes
+testfull
+ℹ tests 1151
+ℹ suites 0
+ℹ pass 1151
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10484.725375
+matrix
+54 passed
+solar
+320 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+390 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+1280 PASS · 30 animated / 30 static, selection loss, fallback, completion, saved gold/sparkles/XP
+growth
+Lv. 1 PASS 50 × 5 start/stop
+Lv. 2 PASS 50 × 5 start/stop
+Lv. 3 PASS 50 × 5 start/stop
+Lv. 4 PASS 50 × 5 start/stop
+Lv. 5 PASS 50 × 5 start/stop
+Lv. 6 PASS 50 × 5 start/stop
+toolbar
+390 56 56 92 92 777 780
+320 56 56 92 92 777 780
+1280 72 72 108 108 761 764
+dialoglog
+realdialog9-1280 detail 움브라
+realdialog9-320 detail 움브라
+realdialog9-1280 gift 움브라에게 선물하기
+realdialog9-320 gift 움브라에게 선물하기
+realdialog9-390 detail 움브라
+realdialog9-1280 back to detail
+realdialog9-320 back to detail
+realdialog9-390 gift 움브라에게 선물하기
+realdialog9-390 back to detail
+realdialog9-1280 PASS
+realdialog9-320 PASS
+realdialog9-390 PASS
+first/compatlog
+realpublic73-24-390 FAIL Expected values to be strictly deep-equal:
+realpublic73-9-390 FAIL Expected values to be strictly deep-equal:
+realpublic73-9-320 PASS storage + pickups + reload [ 88, 7 ]
+realpublic73-1-390 FAIL Expected values to be strictly equal:
+realpublic73-50-1280 FAIL Expected values to be strictly equal:
+realpublic73-50-390 PASS storage + pickups + reload [ 88, 7 ]
+compatlog
+times realpublic73-9-320 data-collect-gold [9587.79999999702]
+times realpublic73-9-320 data-daily-sparkle [10576.699999988079,10769.79999999702]
+realpublic73-9-320 PASS storage + pickups + reload [ 88, 7 ]
+times realpublic73-9-390 data-collect-gold [7630.20000000298]
+times realpublic73-9-390 data-daily-sparkle [8362.70000000298,8527.70000000298]
+realpublic73-9-390 PASS storage + pickups + reload [ 88, 7 ]
+times realpublic73-24-390 data-collect-gold [7719.5]
+times realpublic73-24-390 data-daily-sparkle [8453.800000011921,8619.10000000894]
+realpublic73-24-390 PASS storage + pickups + reload [ 88, 7 ]
+times realpublic73-50-390 data-collect-gold [7818.9000000059605]
+times realpublic73-50-390 data-daily-sparkle [8631.90000000596]
+realpublic73-50-390 PASS storage + pickups + reload [ 88, 7 ]
+times realpublic73-50-1280 data-collect-gold [8028.5999999940395,8236.59999999404]
+times realpublic73-50-1280 data-daily-sparkle [8828.20000000298,8994.90000000596]
+realpublic73-50-1280 PASS storage + pickups + reload [ 88, 7 ]
+times realpublic73-1-390 data-collect-gold [7593.20000000298]
+times realpublic73-1-390 data-daily-sparkle [8309.79999999702]
+realpublic73-1-390 PASS storage + pickups + reload [ 91, 7 ]
+resize
+390 reply and reward restoration PASS
+resize, pagehide and visibility cleanup PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS
+friends
+390 one nearest friend, cleanup, records and balances PASS
+320 one nearest friend, cleanup, records and balances PASS
+1280 one nearest friend, cleanup, records and balances PASS
+touch
+390 reply and reward restoration PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS
+t140
+times timing140 data-collect-gold [7715]
+times timing140 data-daily-sparkle [8429.59999999404,8580.79999999702]
+result 6 7 [ 2 ]
+timing140 PASS storage + pickups + reload [ 88, 7 ]
+t420
+times timing420 data-collect-gold [7655.600000008941]
+times timing420 data-daily-sparkle [8387.5,8837.60000000894]
+result 6 8 [ 1, 2 ]
+timing420 PASS storage + pickups + reload [ 88, 8 ]
+parallel
+times realrecheck-9-390 data-collect-gold [7859]
+times realrecheck-9-320 data-collect-gold [7976.399999991059]
+times realrecheck-24-390 data-collect-gold [8021.4000000059605]
+times realrecheck-9-390 data-daily-sparkle [8604.20000000298,8771.29999999702]
+times realrecheck-9-320 data-daily-sparkle [8701.699999988079,8868]
+times realrecheck-24-390 data-daily-sparkle [8769.70000000298,8935.300000011921]
+realrecheck-9-390 PASS storage + pickups + reload [ 88, 7 ]
+realrecheck-9-320 PASS storage + pickups + reload [ 88, 7 ]
+realrecheck-24-390 PASS storage + pickups + reload [ 88, 7 ]
+times realrecheck-1-390 data-collect-gold [7604.300000011921]
+times realrecheck-50-390 data-collect-gold [7888.29999999702]
+times realrecheck-50-1280 data-collect-gold [8025.4000000059605,8220.20000000298]
+times realrecheck-1-390 data-daily-sparkle [8318.800000011921]
+times realrecheck-50-390 data-daily-sparkle [8653.59999999404]
+times realrecheck-50-1280 data-daily-sparkle [8809,8977.20000000298]
+realrecheck-1-390 PASS storage + pickups + reload [ 91, 7 ]
+realrecheck-50-390 PASS storage + pickups + reload [ 88, 7 ]
+realrecheck-50-1280 PASS storage + pickups + reload [ 88, 7 ]
+desktoplog
+realpublic73-9-320 PASS
+realpublic73-9-390 PASS
+realpublic73-24-390 PASS
+realpublic73-50-390 PASS
+realpublic73-50-1280 PASS
+realpublic73-1-390 PASS

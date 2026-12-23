@@ -18,7 +18,25 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="room346"></a>
+
+## 2026-12-23 · 3-46 별 교감 공개 후보 통합 검증
+
+공개 73에 교감 변경을 합친 로컬 후보에서 [표정·발광·저장·실기기 동작](sources.md#room346)을 확인했다. [9마리 방의 솔라 보상](design/motion.md#room346)이 처음에 최대 210px 떨어지는 사례를 기록했다. 게임 배포는 진행하지 않았다.
+
+<a id="public73"></a>
+
+## 2026-12-23 · 공개 73 · 은하계 성장과 이야기
+
+프로젝트 담당자 승인으로 [은하계 성장 UX 1~8차](design/galaxy-growth-ux.md) 중 실제 기능을 변경한 3~8차 커밋 9개만 공개했다. 공개 72의 공통 뒤로가기와 닫기를 유지했다. 별 교감과 요정 원화 변경은 포함하지 않았다.
+
+[배포 이력](release-history.md#public73) · [검증 결과](sources.md#public73) · [공개 화면 9장](../docs/design-examples/galaxy-ux/public73/index.html) · [검증 로그와 커밋 대응표](https://github.com/crazyjamy/lmmwiki/tree/main/raw/2026-12-23-galaxy-public73)
+
 <a id="room345"></a>
+
+## 2026-12-23 · 혜성 정령 모아 테스트판
+
+[원화와 표정 3종](design/art-icons.md#moa-comet), [상점과 은하계 수령 검증](sources.md#moa-comet)을 추가했다. 이전 원화는 이력으로 유지한다.
 
 ## 2026-12-23 · 3-45 iPhone Safari에서 별 교감 재검사
 
