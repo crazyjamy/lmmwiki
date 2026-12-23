@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="nari-plan-1"></a>
+
+## 2026-12-23 · 나리 퀘스트 1단계 설계 (검토안)
+
+프로젝트 담당자 요청 요약. 기존 콘텐츠를 확인해 나리의 메인·일일·성장 목표와 보상 구조를 설계한다. [작성한 검토안](../raw/2026-12-23-nari-plan/Nari-Plan.md) · [점검 코드](../raw/2026-12-23-nari-plan/audit.mjs) · [관측 결과](../raw/2026-12-23-nari-plan/audit.json) · [게임 기준](https://github.com/crazyjamy/dustgame/tree/6c4f1047f5af434b1dab66808ebe28cd138cbcf4/web). 모의 상태는 실제 플레이 통계가 아니다.
+
 <a id="guide-room"></a>
 
 ## 2026-12-23 · 방에서 만나는 세 요정 적용 제안
