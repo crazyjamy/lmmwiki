@@ -172,6 +172,8 @@
 
 2026-12-23 · [3-43 별 교감 공개 후보 점검](design/motion.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
 
+2026-12-23 · [세 요정의 표정별 SVG 원화와 모아 변경 전후](design/art-icons.md#fairy-originals)
+
 2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
 
 2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/motion.md#room342) · [iPhone과 테스트판 결과](sources.md#room342)

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="642" viewBox="0 0 720 642" font-family="Pretendard, Apple SD Gothic Neo, sans-serif" text-anchor="middle" fill="#f2f4ff"><title>모아, 루미, 나리의 기본 표정과 보상이 준비됐을 때의 표정</title><rect width="720" height="642" rx="24" fill="#15192c"/><text x="330" y="48" font-size="23" font-weight="600" fill="#f5f4ff">평소</text><text x="578" y="48" font-size="23" font-weight="600" fill="#f5f4ff">보상 준비</text><path d="M32 72H688" stroke="#343a55"/><text x="113" y="157" font-size="30" font-weight="600" fill="#f5f4ff">모아</text><text x="113" y="193" font-size="21" font-weight="600" fill="#b9c4dd">골드 수령</text><svg xmlns="http://www.w3.org/2000/svg" x="246" y="84" width="168" height="156" class="material-icon fairy-art " data-fairy="fairy" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="fairy-fairy-1" cx="32%" cy="23%" r="84%"><stop stop-color="#fff9ce"/><stop offset=".55" stop-color="#ffcd58"/><stop offset="1" stop-color="#dd782c"/></radialGradient><linearGradient id="fairy-fairy-1-wing" x2="0" y2="1"><stop stop-color="#fff9ce" stop-opacity=".85"/><stop offset="1" stop-color="#dd782c" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#fairy-fairy-1-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <circle cx="27" cy="44" r="5" fill="#ffac39"/>
+      <path fill="#ff9040" d="M27 17Q18 14 23 7L25 10Q29 6 28 1Q40 12 27 17Z"/>
+      <path fill="#fff29a" d="M27 16Q24 14 29 9Q32 14 27 16Z"/><path d="M10 37C18 30 10 13 27 13S36 30 44 37Q48 42 40 43Q27 46 14 43Q6 42 10 37Z" fill="url(#fairy-fairy-1)"/>
+ <path d="M12 38Q27 42 42 38" stroke="#fff4ae" stroke-width="3" stroke-linecap="round"/>
+      <path d="M27 13L30 18L27 23L24 18Z" fill="#fffcee"/>
+ <g class="fairy-eyes" fill="#554467"><ellipse cx="21" cy="28" rx="1.6" ry="2.2"/><ellipse cx="33" cy="28" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy" display="none">
+  <path d="M19 29q2 -4 4 0M31 29q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="19" cy="32" rx="2.6" ry="1.5"/><ellipse cx="35" cy="32" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M25 32q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg><svg xmlns="http://www.w3.org/2000/svg" x="494" y="84" width="168" height="156" class="material-icon fairy-art " data-fairy="fairy" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="fairy-fairy-2" cx="32%" cy="23%" r="84%"><stop stop-color="#fff9ce"/><stop offset=".55" stop-color="#ffcd58"/><stop offset="1" stop-color="#dd782c"/></radialGradient><linearGradient id="fairy-fairy-2-wing" x2="0" y2="1"><stop stop-color="#fff9ce" stop-opacity=".85"/><stop offset="1" stop-color="#dd782c" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#fairy-fairy-2-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <circle cx="27" cy="44" r="5" fill="#ffac39"/>
+      <path fill="#ff9040" d="M27 17Q18 14 23 7L25 10Q29 6 28 1Q40 12 27 17Z"/>
+      <path fill="#fff29a" d="M27 16Q24 14 29 9Q32 14 27 16Z"/><path d="M10 37C18 30 10 13 27 13S36 30 44 37Q48 42 40 43Q27 46 14 43Q6 42 10 37Z" fill="url(#fairy-fairy-2)"/>
+ <path d="M12 38Q27 42 42 38" stroke="#fff4ae" stroke-width="3" stroke-linecap="round"/>
+      <path d="M27 13L30 18L27 23L24 18Z" fill="#fffcee"/>
+ <g class="fairy-eyes" display="none" fill="#554467"><ellipse cx="21" cy="28" rx="1.6" ry="2.2"/><ellipse cx="33" cy="28" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy">
+  <path d="M19 29q2 -4 4 0M31 29q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="19" cy="32" rx="2.6" ry="1.5"/><ellipse cx="35" cy="32" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M25 32q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg><path d="M32 258H688" stroke="#343a55"/><text x="113" y="343" font-size="30" font-weight="600" fill="#f5f4ff">루미</text><text x="113" y="379" font-size="21" font-weight="600" fill="#b9c4dd">탐험 귀환</text><svg xmlns="http://www.w3.org/2000/svg" x="246" y="270" width="168" height="156" class="material-icon fairy-art " data-fairy="keeper" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="fairy-keeper-3" cx="32%" cy="23%" r="84%"><stop stop-color="#f4fbff"/><stop offset=".55" stop-color="#b9dcf5"/><stop offset="1" stop-color="#887ad1"/></radialGradient><linearGradient id="fairy-keeper-3-wing" x2="0" y2="1"><stop stop-color="#f4fbff" stop-opacity=".85"/><stop offset="1" stop-color="#887ad1" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#fairy-keeper-3-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <path d="M32 6C19 3 8 14 8 27C8 40 20 47 32 42C39 39 43 32 41 27C40 24 37 29 32 25C23 19 25 10 32 6Z" fill="url(#fairy-keeper-3)"/>
+
+ <g class="fairy-eyes" fill="#554467"><ellipse cx="19" cy="30" rx="1.6" ry="2.2"/><ellipse cx="27" cy="30" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy" display="none">
+  <path d="M17 31q2 -4 4 0M25 31q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="17" cy="34" rx="2.6" ry="1.5"/><ellipse cx="29" cy="34" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M21 34q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg><svg xmlns="http://www.w3.org/2000/svg" x="494" y="270" width="168" height="156" class="material-icon fairy-art " data-fairy="keeper" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="fairy-keeper-4" cx="32%" cy="23%" r="84%"><stop stop-color="#f4fbff"/><stop offset=".55" stop-color="#b9dcf5"/><stop offset="1" stop-color="#887ad1"/></radialGradient><linearGradient id="fairy-keeper-4-wing" x2="0" y2="1"><stop stop-color="#f4fbff" stop-opacity=".85"/><stop offset="1" stop-color="#887ad1" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#fairy-keeper-4-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <path d="M32 6C19 3 8 14 8 27C8 40 20 47 32 42C39 39 43 32 41 27C40 24 37 29 32 25C23 19 25 10 32 6Z" fill="url(#fairy-keeper-4)"/>
+
+ <g class="fairy-eyes" display="none" fill="#554467"><ellipse cx="19" cy="30" rx="1.6" ry="2.2"/><ellipse cx="27" cy="30" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy">
+  <path d="M17 31q2 -4 4 0M25 31q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="17" cy="34" rx="2.6" ry="1.5"/><ellipse cx="29" cy="34" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M21 34q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg><path d="M32 444H688" stroke="#343a55"/><text x="113" y="529" font-size="30" font-weight="600" fill="#f5f4ff">나리</text><text x="113" y="565" font-size="21" font-weight="600" fill="#b9c4dd">임무 보상</text><svg xmlns="http://www.w3.org/2000/svg" x="246" y="456" width="168" height="156" class="material-icon fairy-art " data-fairy="nari" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="fairy-nari-5" cx="32%" cy="23%" r="84%"><stop stop-color="#fff4ff"/><stop offset=".55" stop-color="#d0bdf0"/><stop offset="1" stop-color="#9578ce"/></radialGradient><linearGradient id="fairy-nari-5-wing" x2="0" y2="1"><stop stop-color="#fff4ff" stop-opacity=".85"/><stop offset="1" stop-color="#9578ce" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#fairy-nari-5-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <path d="M30 5C35 3 38 9 34 12C27 17 40 20 43 29C47 41 37 46 30 43C26 48 17 46 14 41C6 41 5 32 10 25C15 17 25 15 25 9Q26 5 30 5Z" fill="url(#fairy-nari-5)"/>
+
+ <g class="fairy-eyes" fill="#554467"><ellipse cx="20" cy="29" rx="1.6" ry="2.2"/><ellipse cx="30" cy="29" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy" display="none">
+  <path d="M18 30q2 -4 4 0M28 30q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="18" cy="33" rx="2.6" ry="1.5"/><ellipse cx="32" cy="33" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M23 33q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg><svg xmlns="http://www.w3.org/2000/svg" x="494" y="456" width="168" height="156" class="material-icon fairy-art " data-fairy="nari" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="fairy-nari-6" cx="32%" cy="23%" r="84%"><stop stop-color="#fff4ff"/><stop offset=".55" stop-color="#d0bdf0"/><stop offset="1" stop-color="#9578ce"/></radialGradient><linearGradient id="fairy-nari-6-wing" x2="0" y2="1"><stop stop-color="#fff4ff" stop-opacity=".85"/><stop offset="1" stop-color="#9578ce" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#fairy-nari-6-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <path d="M30 5C35 3 38 9 34 12C27 17 40 20 43 29C47 41 37 46 30 43C26 48 17 46 14 41C6 41 5 32 10 25C15 17 25 15 25 9Q26 5 30 5Z" fill="url(#fairy-nari-6)"/>
+
+ <g class="fairy-eyes" display="none" fill="#554467"><ellipse cx="20" cy="29" rx="1.6" ry="2.2"/><ellipse cx="30" cy="29" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy">
+  <path d="M18 30q2 -4 4 0M28 30q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="18" cy="33" rx="2.6" ry="1.5"/><ellipse cx="32" cy="33" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M23 33q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg></svg>

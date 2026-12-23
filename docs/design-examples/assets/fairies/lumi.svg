@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="520" class="material-icon fairy-art " data-fairy="keeper" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs><radialGradient id="fairy-keeper-3" cx="32%" cy="23%" r="84%"><stop stop-color="#f4fbff"/><stop offset=".55" stop-color="#b9dcf5"/><stop offset="1" stop-color="#887ad1"/></radialGradient><linearGradient id="fairy-keeper-3-wing" x2="0" y2="1"><stop stop-color="#f4fbff" stop-opacity=".85"/><stop offset="1" stop-color="#887ad1" stop-opacity=".38"/></linearGradient></defs>
+ <g class="fairy-pose"><g class="fairy-wings" fill="url(#fairy-keeper-3-wing)"><path class="mission-wing mission-wing-left" d="M15 25C3 9 0 19 5 30Q9 35 15 31Z"/><path class="mission-wing mission-wing-right" d="M39 25C51 9 54 19 49 30Q45 35 39 31Z"/></g>
+ <path d="M32 6C19 3 8 14 8 27C8 40 20 47 32 42C39 39 43 32 41 27C40 24 37 29 32 25C23 19 25 10 32 6Z" fill="url(#fairy-keeper-3)"/>
+
+ <g class="fairy-eyes" fill="#554467"><ellipse cx="19" cy="30" rx="1.6" ry="2.2"/><ellipse cx="27" cy="30" rx="1.6" ry="2.2"/></g>
+ <g class="fairy-joy" display="none">
+  <path d="M17 31q2 -4 4 0M25 31q2 -4 4 0" fill="none" stroke="#554467" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#ff807c" opacity=".72"><ellipse cx="17" cy="34" rx="2.6" ry="1.5"/><ellipse cx="29" cy="34" rx="2.6" ry="1.5"/></g>
+ </g>
+ <path d="M21 34q2 2 4 0" stroke="#554467" stroke-width="1.2" stroke-linecap="round"/></g>
+ </svg>

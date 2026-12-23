@@ -309,6 +309,26 @@
 
 작은 화면에서 솔라와 구분하도록 모아의 몸을 넓은 밑단과 방울이 있는 금빛 종으로 바꿨다. 꼭대기의 작은 불꽃은 태양에서 태어난 설정을 잇는다. 홈에서 세 요정은 서로 다른 때에 눈을 깜박인다. 골드가 준비되면 모아는 좌우로 흔들리고, 귀환한 별이 있으면 루미는 떠오르고, 임무 보상이 있으면 나리는 두 번 끄덕인다. 받을 것이 있는 동안에는 눈웃음과 볼 홍조가 남는다. 모션 줄이기에서는 표정으로만 알린다. [근거와 화면](../sources.md#fairy-bell)
 
+<a id="fairy-originals"></a>
+
+#### 세 요정의 원화와 표정
+
+![위에서부터 모아, 루미, 나리. 왼쪽은 평소 표정이고 오른쪽은 보상이 준비됐을 때의 눈웃음과 홍조다.](../../docs/design-examples/assets/fairies/expressions.svg)
+
+테스트판의 `fairyArt()`가 그린 SVG에서 표정별로 눈과 볼의 표시 상태를 고정했다. 아래 파일은 배경이 투명하며 날개와 몸의 움직임은 정지한 상태다.
+
+| 요정 | 기본 원화 | 웃는 원화 |
+| --- | --- | --- |
+| 모아 | [금빛 종](../../docs/design-examples/assets/fairies/moa.svg) | [골드가 모였을 때](../../docs/design-examples/assets/fairies/moa-happy.svg) |
+| 루미 | [초승달](../../docs/design-examples/assets/fairies/lumi.svg) | [별이 돌아왔을 때](../../docs/design-examples/assets/fairies/lumi-happy.svg) |
+| 나리 | [봉오리](../../docs/design-examples/assets/fairies/nari.svg) | [임무 보상이 생겼을 때](../../docs/design-examples/assets/fairies/nari-happy.svg) |
+
+#### 모아의 실루엣 변화
+
+![공개 72의 불꽃 모아와 테스트판의 금빛 종 모아를 같은 배율로 비교](../../docs/design-examples/assets/fairies/moa-comparison.svg)
+
+[공개 72 원화](../../docs/design-examples/assets/fairies/moa-public72.svg)에서 몸 전체를 이루던 불꽃을 종 꼭대기로 옮겼다. 넓게 퍼지는 밑단과 아래로 드러나는 방울이 솔라와 구별되는 부분이다. [게임 원본과 추출 기준](../sources.md#fairy-originals)
+
 <a id="collectible-gold-size"></a>
 
 ### 2026-12-10 · 수령용 골드 크기 조정 (공개판)

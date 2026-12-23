@@ -26,6 +26,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="dialog-navigation"></a>
 
+## 2026-12-23 · 요정 원화 보관
+
+[세 요정의 기본·웃는 원화 6점과 모아의 이전 원화](design/art-icons.md#fairy-originals)를 같은 배율로 비교할 수 있게 정리했다. [출처](sources.md#fairy-originals)
+
 ## 2026-12-23 · 요정 반응 테스트판
 
 [모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)을 기록했다. 공개 72 유지.
