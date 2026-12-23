@@ -1,0 +1,13 @@
+{"version":"new","n":9,"i":0,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797992754453}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"layout","inviteGap":10.515625,"home":{"x":279.59747314453125,"y":576.1890869140625,"hit":true},"now":{"x":321,"y":418.015625,"hit":true},"lengths":[58,58],"points":[{"x":295,"y":366.015625,"hit":true},{"x":347,"y":366.015625,"hit":true}],"gap":36,"stamp":1797992759898}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797992761363}
+{"version":"new","n":9,"i":0,"variant":"standard","event":"later","gold":119,"stamp":1797992761896}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797992762342}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"layout","inviteGap":10.546875,"home":{"x":100.45833587646484,"y":448.3802185058594,"hit":true},"now":{"x":80.95833587646484,"y":393.9739685058594,"hit":true},"lengths":[58,58],"points":[{"x":55,"y":342.015625,"hit":true},{"x":107,"y":342.015625,"hit":true}],"gap":60,"stamp":1797992767787}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797992769247}
+{"version":"new","n":24,"i":1,"variant":"standard","event":"later","gold":119,"stamp":1797992769779}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"start","size":[402,714,3],"stamp":1797992770282}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"layout","inviteGap":10.671875,"home":{"x":82.109375,"y":459.171875,"hit":true},"now":{"x":93,"y":382.015625,"hit":true},"lengths":[58,58],"points":[{"x":67,"y":330.015625,"hit":true},{"x":119,"y":330.015625,"hit":true}],"gap":77,"stamp":1797992775760}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"repeated","ms":133,"next":"1","claimed":[2],"gold":88,"sparkles":7,"stamp":1797992777232}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"later","gold":119,"stamp":1797992777767}
+{"version":"new","n":50,"i":2,"variant":"standard","event":"complete","stamp":1797992777771}
