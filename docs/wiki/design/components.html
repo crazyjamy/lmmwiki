@@ -18,7 +18,7 @@
 <p>버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름.</p>
 <ul>
 <li>기준 날짜: 항목별 표기</li>
-<li>최종 수정일: 2026-12-22</li>
+<li>최종 수정일: 2026-12-23</li>
 <li>출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 <a href="https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md">디자인 가이드</a>에서 내용을 바꾸지 않고 주제별로 옮겼습니다.</li>
 </ul>
 <p><a id="current-preview"></a></p>
@@ -681,6 +681,42 @@
 <p><a id="story-chapter-row"></a></p>
 <h3 id="이야기-진행선과-행">이야기 진행선과 행</h3>
 <p>열린 편은 채운 점과 책 아이콘, 잠긴 편은 빈 점과 자물쇠로 구분한다. 행에는 제목과 읽기 상태 또는 해금 조건을 표시한다. 모바일에서 열린 편과 잠긴 편은 같은 좌우 여백을 사용한다. 본문을 여는 행, 구간을 펼치는 행, 조건을 달성하는 행동 버튼은 각각 독립적으로 조작할 수 있다. <a href="screens.html#story-chapter-list">화면별 적용 기준</a></p>
+<p><a id="dialog-navigation"></a></p>
+<h3 id="팝업-헤더의-와---공개-기준">팝업 헤더의 ←와 × · 공개 기준</h3>
+<p>2026-12-23 프로젝트 담당자 요청. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/b8e22e7a477a56b3f1580e6f8d5044efe06fc138">b8e22e7</a>에 적용한 뒤 담당자 승인을 받아 <a href="../release-history.html#public72">공개 72</a>로 배포했다. 아래 문서의 날짜별 기록과 다르면 이 기준을 따른다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>조작</th>
+<th>동작</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>게임 화면에서 바로 연 팝업</td>
+<td>오른쪽 ×만 둔다</td>
+</tr>
+<tr>
+<td>다른 팝업에서 연 화면</td>
+<td>왼쪽 ←와 오른쪽 ×를 함께 둔다</td>
+</tr>
+<tr>
+<td>←, 브라우저 뒤로가기, Esc</td>
+<td>한 단계 전으로 돌아간다. 돌아갈 팝업이 없으면 닫고 게임으로 간다</td>
+</tr>
+<tr>
+<td>×, 바깥 영역</td>
+<td>팝업을 모두 닫고 게임으로 간다</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>본문에 ‘○○로 돌아가기’ 버튼을 따로 두지 않는다. 확인 창의 ‘취소’와 ‘다시 고르기’는 선택지로 남긴다.</li>
+<li>두 버튼은 배경 없는 44×44px 터치 영역과 20px 아이콘을 쓰고, 아이콘을 본문 좌우 끝에 맞춘다.</li>
+<li>첫 엽서의 ×는 이어지는 귀환 결과를 보여준다. 합치기 결과와 귀환 결과에는 ←를 두지 않는다.</li>
+<li>별 상세에서 연 골드 안내에도 ←를 둔다.</li>
+</ul>
+<p><a href="../log.html#dialog-navigation">검증 결과</a></p>
 <p><a id="comp-sec-405"></a></p>
 <h3 id="이야기-팝업의-이동과-종료">이야기 팝업의 이동과 종료</h3>
 <p>성장 이야기, 함께 쓴 이야기, 후일담, 가구 이야기, 은하계 성장과 쉼터의 기억, 월간 별자리 회차에 적용한다. 헤더 왼쪽의 뒤로가기는 들어온 화면으로 한 단계 돌아가며 가능한 경우 스크롤 위치와 선택한 버튼의 포커스를 복원한다. 부모 팝업 없이 열었으면 닫는다. 오른쪽 닫기는 이야기 탐색을 종료한다. 본문 아래의 이전·다음은 회차 이동으로 처리한다. 여러 회차를 읽어도 뒤로가기는 읽기 전의 목록이나 상세 화면으로 돌아간다.</p>
@@ -790,7 +826,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>첫 방문 안내와 별 상세에서 직접 연 골드 안내에는 닫기를 제공한다. <a href="../sources.html#settings-popup-back-test">설정 탐색 확인 기록</a> · <a href="../sources.html#furniture-effects-popup-test">설치물 효과표 확인 기록</a></p>
+<p>첫 방문 안내에는 닫기를 제공한다. 별 상세에서 연 골드 안내는 <a href="#dialog-navigation">팝업 헤더 기준</a>을 따른다. <a href="../sources.html#settings-popup-back-test">설정 탐색 확인 기록</a> · <a href="../sources.html#furniture-effects-popup-test">설치물 효과표 확인 기록</a></p>
 <p><a id="settings-action-rows"></a></p>
 <h3 id="설정의-공통-목록-행--공개-기준">설정의 공통 목록 행 · 공개 기준</h3>
 <p>2026-12-09 · 공개 빌드 <strong>1.13.81</strong>. <a href="https://github.com/crazyjamy/dustgame/commit/f66e47a72a35745f4491c4a3f71b3e86ff421ca3">공개 커밋</a> · 이전 검증: <a href="../sources.html#settings-ui-public">2026-12-04</a></p>

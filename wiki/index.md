@@ -170,6 +170,10 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [3-43 별 교감 공개 후보 점검](design/motion.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
+
+2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
+
 2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/motion.md#room342) · [iPhone과 테스트판 결과](sources.md#room342)
 
 2026-12-23 · [3-41 교감과 수령 통합 검증](design/motion.md#room341) · [연속 입력 재현과 성능 기록](sources.md#room341)
@@ -192,6 +196,7 @@
 
 2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens.md#qa026) · [검증과 다음 작업](log.md#qa026)
 
+2026-12-23 · [공개 72](release-history.md#public72) · 팝업의 뒤로가기와 닫기 통일
 2026-12-22 · [공개 71](release-history.md#public71) · 앱 상태 표시줄 아래 상점 탭 고정
 2026-12-22 · [공개 70](release-history.md#public70) · 지평선·별빛 공방 배경·상점 탭 정리
 2026-12-22 · [공개 69](release-history.md#public69) · 첫 화면·정보량 정리(UX 14단계)
