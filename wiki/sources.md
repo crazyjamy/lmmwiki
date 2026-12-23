@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="room348"></a>
+
+## 2026-12-23 · 3-48 하루 반짝이 위치와 연속 수령
+
+[QA-028](#qa028) 후속 · [배치 원칙](design/motion.md#room348) · [8a946a6](https://github.com/crazyjamy/dustgame/commit/8a946a6f533eb103c42927e86af4bc783d9a581a) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- 재화와 모험의 하루 반짝이 정책 및 v1.4.1 기록과 web/daily-sparkles.mjs를 대조했다. 3-47에서는 web/dust.mjs가 저장된 좌표보다 현재 별 위치를 우선했다. 표시 기준과 web/star-directory.mjs의 충돌 처리를 수정했다.
+- 공개 74가 합쳐진 테스트판에서 npm run build:web, npm test 1,175건 통과, 실패·건너뜀 0. Vercel success, game-c885ca847772ec8b.mjs 일치. Chrome 일반 시작 → 골드 60에서 61 → 새로고침 → DEV 50마리 골드·반짝이 60·6에서 91·7 → 새로고침 → 종료 후 일반 61 유지. 친구 한 명 응답과 기록 유지, 영어 320·1280px 설정 복원과 동작 줄이기 확인.
+- node scripts/check-room-touch.mjs의 --floor, --pickups를 로컬과 배포 주소의 격리된 저장으로 확인했다. [화면 좌표](../raw/2026-12-23-room348/browser.txt). 320·390·1280px에서 별의 저장 위치를 옮겨 재진입해도 빈 곳의 드롭 중심은 동일했고, 1개 수령 후 골드 유지와 재진입 시 드롭 제거를 확인했다. 9마리 솔라 골드 중심 거리 52px. 로컬 --resize, --friends 및 [밀집도 54조합](../raw/2026-12-23-room348/matrix.jsonl) 통과(node scripts/check-room-density.mjs matrix).
+- [iPhone Safari 402×714](../raw/2026-12-23-room348/iphone.jsonl)에서 로컬 빌드와 임시 저장으로 9·24·50마리를 검사했다. 2번 별 교감 중 높이 변경 및 보상 숨김 → 복귀 후 골드 거리 52px → 골드와 반짝이 수령 → 같은 자리에서 132~133ms 후 1번으로 바뀐 버튼에 추가 클릭. 모두 2번만 차감되고 88골드·7반짝이로 마쳤다. 스크립트 입력이며 손가락으로 직접 누른 검사는 미실시. 구버전 대조 실행 중 임시 저장을 읽지 못해 전후 수치 비교는 제외했다.
+- 공개 74(b645969) 기반 로컬 통합 후보는 병합 표시와 길 찾기 CSS 버전을 정리한 뒤 npm run build:web, npm test 1,156건 통과, 실패·건너뜀 0. --floor와 --pickups 통과. 공개 게임에는 배포하지 않았다.
+
 <a id="public74"></a>
 
 ## 2026-12-23 · 공개 74 확인
