@@ -174,7 +174,13 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [별과 골드의 움직임, 수령과 팝업 점검](sources.md#play1223) · [QA 진행 목록](qa.md#issues)
+
+2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
+
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
+2026-12-23 · [3-47 솔라 보상 거리와 연속 수령 개선](design/motion.md#room347) · [지연 입력 재현](sources.md#room347)
 
 2026-12-23 · [3-46 공개 후보 통합 검증](design/motion.md#room346) · [보상 거리와 저장 호환성](sources.md#room346)
 

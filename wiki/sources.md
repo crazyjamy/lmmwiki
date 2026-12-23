@@ -6,6 +6,46 @@
 
 # 자료 목록과 출처
 
+<a id="room347"></a>
+
+## 2026-12-23 · 3-47 보상 위치와 입력 지연 검사
+
+[QA-028](#qa028) 후속 · [배치 및 지연 입력 2b68dcd](https://github.com/crazyjamy/dustgame/commit/2b68dcdbbc129c94b7f1038a6fb504c6441b73fe) · [같은 별의 보상 이동 7738bfd](https://github.com/crazyjamy/dustgame/commit/7738bfdcbb798552bc13012fb58b6df20534f678) · [전후 화면](design/motion.md#room347) · [검사 출력](../raw/2026-12-23-room347/checks.txt)
+
+- 자동 배치와 연속 수령 방지는 web/star-directory.mjs, 실제 별·말풍선 배치는 web/dust.mjs에서 변경했다. 저장 형태와 지급량은 유지했다. 처음 로컬 검사에서 초기화 순서와 말풍선 겹침, PC 탐색 범위를 수정했다. npm run build:web 및 npm test 1,173건 통과, 실패·건너뜀 0건.
+- node scripts/check-room-touch.mjs --pickups로 9마리 320·390·1280px에서 두 버튼 중심 터치와 말풍선 충돌을 확인했다. [밀집도 검사](../raw/2026-12-23-room347/matrix.jsonl)는 node scripts/check-room-density.mjs matrix로 너비 3종, 별 수 3종, 한영, 동작 설정 3종의 54개 조합을 2b68dcd에서 확인했다. 최종 7738bfd에서 --pickups와 전체 단위 검사를 다시 통과했다.
+- Vercel 성공 후 game-660190d33cecd2ef.mjs와 로컬 번들이 일치했다. 첫 브라우저 접속에서 새 번들을 확인하지 못해 다시 접속했다. [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 일반 골드 60 → 61, DEV 50마리 60·6 → 91·7. 새로고침과 DEV 종료 뒤 일반 기록 유지. 2b68dcd의 [별 수별 배치](../raw/2026-12-23-room347/geometry.jsonl)에서 1마리 390px은 양옆 52px, 나머지 5개 조합은 각각 58px였다. 로컬 PC 첫 검사에서 안내 탭이 시간 초과됐으나 배포된 6개 조합은 모두 통과했다.
+- [3-46](#room346)의 증상을 분리하기 위해 9마리 방에서 2번 반짝이 수령 후 1번으로 바뀐 같은 위치에 클릭 이벤트를 만들고 전달을 늦췄다. 이전 빌드에서는 142.5ms에 생성해 504ms에 전달한 클릭으로 6 → 8개가 됐다. 테스트판에서는 약 142ms에 생성해 약 504ms에 전달해도 6 → 7개로 끝났다. 이 실험만으로 지난 병렬 검사 실패의 원인을 확정할 수 없다.
+- 첫 테스트판에서 같은 별의 골드 자리에 반짝이가 이동하면서 200ms 간격의 연속 입력에 둘 다 수령됐다. 기존의 같은 별 즉시 수령 검사를 유지하며 이동 전 좌표를 확인하도록 좁혔다. 최종 테스트판에서 버튼을 해당 위치로 옮긴 모의 검사로 약 143ms 간격의 입력을 막고, 이후 약 448ms 간격의 반짝이 입력은 두 건 모두 처리했다. 최종 잔액은 각각 88·7과 88·8이었고 다시 불러와도 일치했다.
+- [iPhone 시뮬레이터 Safari](../raw/2026-12-23-room347/safari.jsonl)는 최종 말풍선 여백과 PC 탐색 범위 조정 전 중간 빌드에서 9·24·50마리 방 높이 변경, 답례, 재화 수령을 확인했다. 실제 iPhone은 잠금 상태로 표시됐고 검사 시작 기록을 받지 못했다. 최종 실기기 검증과 공개 게임 배포는 남아 있다.
+
+<a id="play1223"></a>
+
+## 2026-12-23 · 별 교감과 수령, 팝업 재검사
+
+[진행 목록](qa.md#issues) · [변경 기록](log.md#play1223) · 15시 플레이 검사와 오전 정합성 검사, 디자인 run-1319·1400을 대조했다. Chrome 새 프로필에서 실제 공개 73과 [테스트판 2b68dcd](https://github.com/crazyjamy/dustgame/commit/2b68dcd)를 확인했다. 모바일은 터치 에뮬레이션이다.
+
+- QA-026 · 테스트판 한국어 홈에서 솔라 Lv.1을 눌렀다. ‘한 번 더 톡’ 하단이 선택 창보다 [402×690](../raw/2026-12-23-qa/invite402.png)에서 162px, [360×640](../raw/2026-12-23-qa/invite360.png)에서 162px 위에 있었다. 가운데를 누르면 안내가 사라지고 다음 단서가 남았다. iOS Safari 주소창을 펼치고 접는 검사는 남았다.
+- QA-027 · 테스트판에서 별 5마리와 골드가 있는 임시 기록을 열었다. 390×844 한국어 터치와 1280×800 영어 마우스로 개별 골드가 붙은 별을 누르고 좌우로 5px씩 움직였다. 두 애니메이션이 같은 시점에 멈췄고 선택을 해제한 뒤 같은 시각으로 진행했다. PC에서는 포인터를 올리고 벗어날 때도 일치했다. [측정값](../raw/2026-12-23-qa/motion.json)은 폭, 별 번호, 입력 단계, 별과 골드의 애니메이션 이름·상태·시각(ms) 순이다.
+- QA-028 · 공개 73은 10마리부터 공유 버튼 하나를 표시했다. 테스트판 [0b5cbee 기준 배치](https://github.com/crazyjamy/dustgame/blob/0b5cbee/web/star-directory.mjs)는 개별 배치를 시도하고 가까운 같은 종류를 묶는다. 자리가 없으면 전체 공유 방식으로 돌아간다. 360 한국어·390 영어·1280 한국어에서 별 9·10·24·50마리로 한 번씩 받았을 때 양쪽 모두 수령 가능 수가 하나씩 줄고 골드가 재접속 후 유지됐다. 테스트 전용 동작이며 공개 기준은 유지한다.
+- QA-029 · [디자인 측정](#qa029)에 이어 공개 73과 수정 전 테스트판에서 설정 → 라이선스와 출처를 열었다. [공개 73 한국어 390×844](../raw/2026-12-23-qa/public73.png)에서 본문 오른쪽은 374px, × 끝은 362px였다. 영어 1280×800에서도 12px 차이가 났다. 버튼 크기는 44×44px였다.
+- [QA-029 수정 46af843](https://github.com/crazyjamy/dustgame/commit/46af843) 배포 후 같은 경로를 양쪽에서 한국어·영어로 320·375·390·430·1280·1920px에서 대조했다. ←는 24개 모두 0px, ×는 공개 12개에서 12px, [테스트 12개에서 0px](../raw/2026-12-23-qa/preview.png)였다. 뒤로가기로 설정에 돌아와 ×로 닫혔다.
+
+<a id="fairy-soft"></a>
+
+## 2026-12-23 · 세 요정 원화와 움직임 테스트판
+
+[게임 276ef20726334aa377267bf7fd8d70d2aca5e1a5](https://github.com/crazyjamy/dustgame/commit/276ef20726334aa377267bf7fd8d70d2aca5e1a5)의 SVG와 모션 스타일을 사용해 [원화](design/art-icons.md#fairy-soft)와 [비교 화면](../docs/design-examples/fairy-motion/index.html)을 만들었다. 이전 원화는 변경 직전 테스트판 0b5cbee 기준이다. Chrome 375·1080px에서 보상 전환, 0.35배속, 일시정지와 재생, 52px 전환을 확인했다.
+
+`npm test` 1,168개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. 공개 73 유지.
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 별도 저장으로 은하계 진입 후 골드 3개, 탐험 귀환 1건, 임무 보상 4개에 맞춰 세 요정이 웃고 모션 감소 시에도 표정이 유지됐다. 모아를 누르면 골드가 60에서 63으로 늘고 대기로 돌아왔다. 실제 휴대폰과 루미·나리의 수령 후 상태는 미확인이다.
+
+| Chrome | 수령 전 | 모아 수령 후 |
+| --- | --- | --- |
+| 375px 한국어 | [준비](../docs/design-examples/fairy-motion/softReady375.png) | [대기](../docs/design-examples/fairy-motion/softWait375.png) |
+| 1280px 영어 | [준비](../docs/design-examples/fairy-motion/softReady1280.png) | [대기](../docs/design-examples/fairy-motion/softWait1280.png) |
+
 <a id="room346"></a>
 
 ## 2026-12-23 · 3-46 공개 73 기반 통합 검사
@@ -202,6 +242,18 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 - 공개 71(e88f9ec)과 테스트판 50ce9e8을 대조했다. 테스트판 npm test 1,151건 통과, npm run build:web 성공, Vercel success, 게임 JS game-940356192f52b342.mjs 일치. 실제 테스트판 일반 모드 골드 60 → 61, DEV 50마리 골드 60 → 91과 반짝이 6 → 7, 종료 후 일반 모드 재접속 유지. 영어 320·1280px 및 친구 반응 확인.
 - 로컬에서 공개 71 위에 53222aa, 76508e9, 29198be, d265216, 22baf68, f808fcf 변경만 조합했다. 가져오기 경로의 캐시 문자열과 CSS 버전 충돌을 분리해 npm test 1,134건과 웹 빌드를 통과했다. 밀집 보상 재배치와 확장 안내 변경은 분리했다. 실제 공개 시 최종 조합과 버전으로 재검사해야 한다.
 - 기존 공개 빌드에서 생성한 1·9·24·50마리 모의 저장을 같은 임시 주소의 두 빌드로 각각 전환했다. 각 5건에서 저장 항목 대조와 교감 후 잔액 보존을 확인했다. 첫 반짝이 수령과 재접속까지 각 4건 통과, 320px 9마리의 중첩 반짝이 수령 대상 불일치 각 1건. 실제 사용자의 저장은 사용하지 않았다.
+
+<a id="qa029"></a>
+
+## 2026-12-23 · 팝업 헤더 × 아이콘 정렬
+
+프로젝트 담당자 직접 제보 요청. 12-23 정기 디자인 QA(design run-1319·run-1400)가 임시 키로 보고한 건을 등록했다. [측정 기록](../raw/2026-12-23-qa029/measurements.txt)
+
+- **기준** · [팝업 헤더의 ←와 ×](design/components.md#dialog-navigation): 두 버튼은 44×44px, 아이콘 20px이며 아이콘을 본문 좌우 끝에 맞춘다.
+- **현상** · 공개 72 실서버와 테스트판에서 ← 아이콘은 본문 왼쪽 끝과 0px이다. × 아이콘은 본문 오른쪽 끝보다 모바일 12px, PC 12~13px 안쪽이다. [ko 390 라이선스](../raw/2026-12-23-qa029/ko390-licenses-before.png) · [en 1280](../raw/2026-12-23-qa029/en1280-licenses-before.png)
+- **범위** · 설정과 하위 7종, 생활 수첩, 나리, 루미 수첩, 별빛 창가, 새 별 만나기와 그 하위 화면, DEV 장면의 마지막 관측·공방·성장 지도·합치기 결과 등 22종이다. 헤더가 flex인 [별 상세](../raw/2026-12-23-qa029/ko390-star-detail-aligned.png)만 0px이다.
+- **원인** · [galaxy-theme-1.css 612행](https://github.com/crazyjamy/dustgame/blob/9c8588d/web/galaxy-theme-1.css#L612)의 `margin-inline-end` 음수 여백이 적용됐지만 `.modal-heading`이 grid라 버튼 위치가 바뀌지 않는다. 공개 70에서는 [배경 상자](../raw/2026-12-23-qa029/ko390-settings-public70.jpg)의 끝이 본문 끝에 맞았다. 공개 72에서 배경을 없애며 드러났다.
+- **조작** · 44px 터치 영역과 ←·Esc·브라우저 뒤로가기·× 동작은 24개 환경에서 정상이다.
 
 <a id="qa028"></a>
 
