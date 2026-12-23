@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="nari-next"></a>
+
+## 2026-12-23 · 나리의 다음 행동 안내 (테스트판)
+
+프로젝트 담당자 요청 요약. 나리를 열었을 때 다음 행동을 바로 알 수 있도록 탭과 긴 카드를 개편한다. [게임 변경분](https://github.com/crazyjamy/dustgame/commit/2c96507dfd20bb3b5c4415b11e5ee4d935a8ce63) · [검증](log.md#nari-next)
+
 <a id="room348"></a>
 
 ## 2026-12-23 · 3-48 하루 반짝이 위치와 연속 수령

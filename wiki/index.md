@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [나리의 다음 행동 안내](nari-missions.md#nari-next) · [테스트 결과](log.md#nari-next)
+
 2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
 
 2026-12-23 · [모아의 팔 길이와 머리카락 조정](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=flow-2)
