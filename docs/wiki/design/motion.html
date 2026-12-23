@@ -530,6 +530,37 @@
 <p><a id="motion-bond"></a></p>
 <h2 id="별-교감과-감정-모션">별 교감과 감정 모션</h2>
 <p>별 50종의 교감·감정 모션, 성장 단계별 표현, 밀집 공간 성능, 생활 모션 충돌 정책.</p>
+<p><a id="guide-idle"></a></p>
+<h3 id="가만히-있을-때의-세-요정--테스트판">가만히 있을 때의 세 요정 · 테스트판</h3>
+<p>2026-12-23 · <a href="../../design-examples/guide-idle/index.html">대기 모션 비교</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트 게임</a> · <a href="../sources.html#guide-idle">검증 기록</a></p>
+<p>방을 열면 가슴과 몸이 천천히 오르내리고 시선이 가끔 옆으로 움직인다. 숨을 들이쉬는 시점을 서로 어긋나게 했다. 보상이 준비돼 웃는 얼굴일 때도 움직인다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>요정</th>
+<th>호흡 주기</th>
+<th>살펴볼 부분</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>루미</td>
+<td>4.8초</td>
+<td>양손이 약간의 시차를 두고 따라온다. 날개가 크게 한 번, 작게 한 번 펴지고 달 옆 별이 기운다.</td>
+</tr>
+<tr>
+<td>나리</td>
+<td>3.2초</td>
+<td>고개를 기울이며 가볍게 들썩인다. 고리 위의 작은 별이 안쪽으로 굴렀다가 돌아온다.</td>
+</tr>
+<tr>
+<td>모아</td>
+<td>3.7초</td>
+<td>꼬리의 빛방울 두 개가 번갈아 떠오르다 작아지며 사라진다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>8초간 조작이 없을 때부터 한 명씩 보여 주는 기존 감정 동작은 따로 유지한다. 해당 요정이 다른 동작을 시작하면 짧은 호흡과 시선 이동은 쉬었다가 기본 상태로 돌아올 때 다시 시작한다. 창을 열면 대기 동작이 일시정지된다. 동작 줄이기나 효과 간소화를 사용하면 새 대기 모션이 재생되지 않는다.</p>
 <p><a id="lumi-return"></a></p>
 <h3 id="루미의-탐험-복귀-환영--테스트판">루미의 탐험 복귀 환영 · 테스트판</h3>
 <p>2026-12-23 · <a href="art-icons.html#lumi-return">동작별 캡처</a> · <a href="../sources.html#lumi-return">검증 기록</a></p>
@@ -540,6 +571,42 @@
 <p>2026-12-23 · <a href="art-icons.html#moa-gold">동작별 캡처</a> · <a href="../sources.html#moa-gold">검증 기록</a></p>
 <p>골드 모두 받기가 저장까지 성공하면 기존 뿌듯함 신호에 맞춰 2.7초간 한 번 움직인다. 반응 시작 약 0.22초 뒤부터 몸에 금빛이 번진다. 가슴의 별이 먼저 커지고 이마의 별이 이어서 회전한다. 뒤쪽 빛점은 흐르며 사라졌다가 돌아온다. 획득 숫자는 버튼 왼쪽에 표시하고 지갑으로 날아가는 동전은 누른 자리에서 출발한다.</p>
 <p>방을 다시 그리면 경과 시간만큼 이어 재생한다. 동작 줄이기와 간소화 설정에서는 금빛과 뿌듯한 자세만 표시한다. 개별 수령과 저장 실패에는 이 동작을 시작하지 않는다.</p>
+<p><a id="room355"></a></p>
+<h3 id="선택-창을-열어도-골드는-별-가까이에--3-55">선택 창을 열어도 골드는 별 가까이에 · 3-55</h3>
+<p>2026-12-23 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> 적용 · <a href="../sources.html#room355">비교 화면과 검증 기록</a> · 공개 76 유지</p>
+<p><strong>움브라의 골드가 별 중심에서 118px 떨어져 있던 장면을 52px 바로 위로 조정했다.</strong> 50마리 방에서 움브라를 누르고 한 번 더 톡 한 뒤, 선택 창을 열어 둔 채 높이를 바꿔 비교했다. 반짝이는 별이 흘린 바닥에 남는다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>화면 크기</th>
+<th style="text-align: right;">이전 골드 거리</th>
+<th style="text-align: right;">개선 후</th>
+<th style="text-align: right;">바닥 반짝이 중심 좌표, 전후 동일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>390×660</td>
+<td style="text-align: right;">52px</td>
+<td style="text-align: right;">52px</td>
+<td style="text-align: right;">(37, 353)</td>
+</tr>
+<tr>
+<td>390×790</td>
+<td style="text-align: right;">120px</td>
+<td style="text-align: right;">52px</td>
+<td style="text-align: right;">(50, 444)</td>
+</tr>
+<tr>
+<td>390×844</td>
+<td style="text-align: right;">118px</td>
+<td style="text-align: right;">52px</td>
+<td style="text-align: right;">(50, 483)</td>
+</tr>
+</tbody>
+</table></div>
+<p>선택 창이 별을 가리지 않아도 골드가 100px보다 멀어지면 반짝이와 다른 조작 영역을 피해 별과 골드가 함께 들어갈 자리를 찾는다. 누른 위치에서 이동을 시작하고 저장 좌표는 바꾸지 않는다. 직접 배치한 별, 이동·교감 중인 별과 창에 가려져 이미 자리를 옮긴 별은 다시 옮기지 않는다. 빈자리가 없으면 기존 이름 표시를 유지한다. 52px는 이번 장면의 결과이며 모든 배치에 대한 상한은 아니다.</p>
+<p><strong>공개 전 남은 일</strong> · <a href="#room354">3-54</a>의 거리 문제는 위 조건에서 해결됐다. 공개할 모션 변경분과 기존 공개 76의 중복 범위를 확정하고, 승인 후 실제 이식본에서 저장 왕복·교감·모바일 가독성을 마지막으로 확인한다. 다른 테스트판 기능은 별도로 검토한다.</p>
 <p><a id="room354"></a></p>
 <h3 id="공개-76과-별-모션-통합-검증--3-54">공개 76과 별 모션 통합 검증 · 3-54</h3>
 <p>2026-12-23 · <a href="../sources.html#room354">검사 조건과 원자료</a> · <a href="#room353">장시간 교감 검사</a></p>

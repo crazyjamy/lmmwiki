@@ -6,6 +6,40 @@
 
 # 자료 목록과 출처
 
+<a id="room355"></a>
+
+## 2026-12-23 · 3-55 밀집 방 골드 배치
+
+[거리 비교](design/motion.md#room355) · [변경 전](../raw/2026-12-23-room355/before.png) · [변경 후](../raw/2026-12-23-room355/after.png) · [테스트판 화면](../raw/2026-12-23-room355/preview.png)
+
+- [61f411b](https://github.com/crazyjamy/dustgame/commit/61f411bef34c8f1f02b1373e1e2097fed8a6b9e6) · npm test 1,195건 통과, 실패·건너뜀 0. npm run build:web 결과 game-efa408472bd81450과 [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 일치, Vercel 성공. node scripts/check-room-touch.mjs의 --seat, --pickups, --floor 통과. node scripts/check-room-density.mjs matrix [54조건 통과](../raw/2026-12-23-room355/matrix.jsonl).
+- 390px Chrome에서 은하계로 가기 → 솔라 교감 → 골드 60→61 → 재로딩 후 61 → DEV 50마리 수령 60·6→91·7 → 종료 후 일반 61·6 유지. 검사 도중 [후속 요정 모션](https://github.com/crazyjamy/dustgame/commit/facd5a5f14a0be093c73c6b82d50b2ff36561503)이 배포돼 이전 번들 확인에서 영어·밀집 검사 두 건이 멈췄다. 후속 빌드 game-ca8141d5ec82a938과 Vercel 성공을 확인하고 재실행했다. 영어 320·1280px 설정 복원과 정적 교감, 390px 친구 답례, 움브라 수령과 재로딩 88·7 유지가 통과했다.
+- [좌표 원자료](../raw/2026-12-23-room355/positions.jsonl) · probe는 이전 후보, round는 개선 후보, trygame은 61f411b 로컬 빌드, newer는 후속 테스트판이다. 임시 저장의 2번 별을 선택하고 교감한 뒤 높이 660→790→844px 순서로 조정했다. g2는 골드, s2는 반짝이, d는 별과의 중심 거리다.
+- 공개 76에 3-54 후보와 이번 변경만 합친 로컬 빌드 game-0fa75073427e8ddf에서 npm test 1,160건 통과, 실패·건너뜀 0. [이전 검사](#room354)와 같은 6조건의 공개 76 → 후보 → 수령·연속 탭 → 재로딩 → 공개 76 저장 왕복 통과. 실제 게임 공개판은 변경하지 않았다.
+- [로컬 HTTP 재로딩 5회](../raw/2026-12-23-room355/reload.jsonl) · 390px 일반 플레이에서 골드 61 수령 후 매번 새로고침 시작부터 선택한 별이 보일 때까지 123~180ms. 지난 6.5초 초과는 재현되지 않았으며 원인은 미확정이다. 이번 단계에서는 실기기 재검사를 하지 않았다.
+
+<a id="guide-idle"></a>
+
+## 2026-12-23 · 세 요정의 대기 동작
+
+[게임 facd5a5](https://github.com/crazyjamy/dustgame/commit/facd5a5f14a0be093c73c6b82d50b2ff36561503) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BSNi22Bc37CXxhhxQYkL8U7j1qUZ) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [모션 비교](../docs/design-examples/guide-idle/index.html)
+
+- npm test 최종 1,196건 통과, 실패와 건너뜀 0건. npm run build:web 성공. 일반 테스트 주소의 game-ca8141d5ec82a938.mjs 파일명과 dust-growth.css 내용이 로컬 빌드와 일치했다. npm run test:design:browser 한영 5개 너비 10조합 통과.
+- [검사 코드](../raw/2026-12-23-guide-idle/idleproof.mjs)를 게임 루트에서 node idleproof.mjs 뒤에 테스트 주소를 붙여 실행했다. 모아가 있는 격리된 저장으로 시작 → [방](../raw/2026-12-23-guide-idle/live-idle-375.png) → 루미 탐험 창 열기와 닫기 → 모아의 골드 모두 받기 → 기본 상태 복귀를 검사했다.
+- [배포 후 측정](../raw/2026-12-23-guide-idle/idlelive.log)에서 375 한국어와 1280 영어의 세 호흡 주기와 버튼 위치 유지를 확인했다. 첫 로컬 검사에서 창 뒤의 모션 정지가 누락돼 수정했다. 320 동작 줄이기, 390 효과 간소화는 신규 대기 동작 0건이다. [루미의 복귀 회귀 검사](../raw/2026-12-23-guide-idle/idle-return.log)도 통과했다. Chrome에서 확인했으며 실제 휴대폰과 장시간 전력 소모는 미측정이다. 공개판 변경 없음.
+- 비교 화면은 이 커밋의 SVG와 관련 CSS를 추출한 것이다. 실제 보상과 대기 감정 전환은 테스트 게임에서 확인한다.
+
+<a id="nari-phase3"></a>
+
+## 2026-12-23 · 나리 3단계 성장 추천 (테스트판)
+
+[게임 aa8c1b2](https://github.com/crazyjamy/dustgame/commit/aa8c1b21f3b9430a0277cc2eddc92bf335483aea) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/4S6PaaGR94Rqysm3SPZT9XRT4Mrq) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=aa8c1b2)의 game-1c7f1ec6785b8bbd.mjs와 npm run build:web 결과 일치. 공개 게임은 변경하지 않았다.
+
+- npm test 1,194건 통과, 실패·건너뜀 0. 새 회귀 검사 7건에는 보상 장 정산 뒤 Lv.1~100의 지정 목표 우선순위와 저장 불변 검사가 포함된다. npm run test:design:browser 10건 통과.
+- 배포 주소에서 node scripts/check-nari-growth.mjs 4건 통과. Chrome 격리 모의 기록으로 입장 후 375·390 한국어와 320·1280 영어에서 도감 지정 목표 움브라 → 별 단서 → 나리 → 다른 일 보기 → 행성 고리 강화 관리로 이동했다. 390은 Lv.50, 나머지는 Lv.3으로 시작했다. 초기 점검에서 강화 정보가 접혀 있던 문제를 수정하고 다시 실행했다.
+- 미리보기 직후 골드 100 유지. 375에서 직접 강화 후 재접속하니 골드 0, 고리 Lv.2, 지정 목표 유지. 다른 일 보기가 쉼터 3편으로 바뀌고 읽음이 저장됐다. 다른 세 환경은 재접속 후에도 골드 100과 Lv.1 유지.
+- 배포판에서 node scripts/check-nari-journey.mjs 첫 귀환 4건, node scripts/check-nari-scroll.mjs 스크롤 12건 통과. 실제 기기 Safari, DEV 전환, 사용자 인지 시간은 별도 확인 대상이다. [화면 기록](design/screens.md#nari-phase3)
+
 <a id="room354"></a>
 
 ## 2026-12-23 · 3-54 공개 전 통합 검증
