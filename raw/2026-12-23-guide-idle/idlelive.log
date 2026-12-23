@@ -1,0 +1,10 @@
+live 390 [{"id":"fairy","box":[324,581.65625,58,60],"scale":"none","effects":[]},{"id":"keeper","box":[323,65,58,62],"scale":"none","effects":[]},{"id":"nari","box":[324,679,56,56],"scale":"none","effects":[]}]
+live 375 [{"id":"fairy","box":[309,581.65625,58,60],"scale":"1.00343 0.994859","duration":3700,"phase":"running","effects":["guide-breath","moa-ember","guide-look"]},{"id":"keeper","box":[308,65,58,62],"scale":"1.01038 1.02372","duration":4800,"phase":"running","effects":["guide-breath","lumi-sway","guide-look","lumi-hand"]},{"id":"nari","box":[309,679,56,56],"scale":"1.0043 0.995151","duration":3200,"phase":"running","effects":["guide-breath","guide-look","nari-roll"]}]
+modal 375 [ 'paused', 'paused', 'paused' ]
+live 1280 [{"id":"fairy","box":[1075.75,488,126,126],"scale":"1.00333 0.995002","duration":3700,"phase":"running","effects":["guide-breath","moa-ember","guide-look"]},{"id":"keeper","box":[1062.0625,91.703125,165,168],"scale":"1.01055 1.02412","duration":4800,"phase":"running","effects":["guide-breath","lumi-sway","guide-look","lumi-hand"]},{"id":"nari","box":[1172,622,75,89],"scale":"1.00424 0.994896","duration":3200,"phase":"running","effects":["guide-breath","guide-look","nari-roll"]}]
+live 320 [{"id":"fairy","box":[254,581.65625,58,60],"scale":"none","effects":[]},{"id":"keeper","box":[253,65,58,62],"scale":"none","effects":[]},{"id":"nari","box":[254,679,56,56],"scale":"none","effects":[]}]
+modal 1280 [ 'paused', 'paused', 'paused' ]
+390 PASS
+375 PASS
+320 PASS
+1280 PASS

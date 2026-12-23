@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [세 요정의 호흡과 시선](design/motion.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)
+
 - 2026-12-23 · [나리 3단계 성장 추천](nari-missions.md#nari-phase3) · [강화와 지정 목표 유지 확인](log.md#nari-phase3) · 테스트판
 
 2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/art-icons.md#lumi-return) · [검증 기록](sources.md#lumi-return)

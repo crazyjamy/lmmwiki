@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="guide-idle"></a>
+
+## 2026-12-23 · 세 요정의 대기 동작
+
+[게임 facd5a5](https://github.com/crazyjamy/dustgame/commit/facd5a5f14a0be093c73c6b82d50b2ff36561503) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BSNi22Bc37CXxhhxQYkL8U7j1qUZ) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [모션 비교](../docs/design-examples/guide-idle/index.html)
+
+- npm test 최종 1,196건 통과, 실패와 건너뜀 0건. npm run build:web 성공. 일반 테스트 주소의 game-ca8141d5ec82a938.mjs 파일명과 dust-growth.css 내용이 로컬 빌드와 일치했다. npm run test:design:browser 한영 5개 너비 10조합 통과.
+- [검사 코드](../raw/2026-12-23-guide-idle/idleproof.mjs)를 게임 루트에서 node idleproof.mjs 뒤에 테스트 주소를 붙여 실행했다. 모아가 있는 격리된 저장으로 시작 → [방](../raw/2026-12-23-guide-idle/live-idle-375.png) → 루미 탐험 창 열기와 닫기 → 모아의 골드 모두 받기 → 기본 상태 복귀를 검사했다.
+- [배포 후 측정](../raw/2026-12-23-guide-idle/idlelive.log)에서 375 한국어와 1280 영어의 세 호흡 주기와 버튼 위치 유지를 확인했다. 첫 로컬 검사에서 창 뒤의 모션 정지가 누락돼 수정했다. 320 동작 줄이기, 390 효과 간소화는 신규 대기 동작 0건이다. [루미의 복귀 회귀 검사](../raw/2026-12-23-guide-idle/idle-return.log)도 통과했다. Chrome에서 확인했으며 실제 휴대폰과 장시간 전력 소모는 미측정이다. 공개판 변경 없음.
+- 비교 화면은 이 커밋의 SVG와 관련 CSS를 추출한 것이다. 실제 보상과 대기 감정 전환은 테스트 게임에서 확인한다.
+
 <a id="nari-phase3"></a>
 
 ## 2026-12-23 · 나리 3단계 성장 추천 (테스트판)

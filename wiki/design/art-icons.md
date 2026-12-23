@@ -303,6 +303,8 @@
 
 ## 요정과 수령용 골드
 
+[세 요정 대기 동작 비교](../../docs/design-examples/guide-idle/index.html)에서 기본 표정과 보상 대기 표정을 바꿔 볼 수 있다. [호흡 주기와 적용 조건](motion.md#guide-idle)
+
 <a id="lumi-return"></a>
 
 ### 2026-12-23 · 루미가 탐험에서 돌아온 별을 반길 때 (테스트판 2단계)
