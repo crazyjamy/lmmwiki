@@ -1,0 +1,56 @@
+공개 76 기준 d4bb162832bf3db32b22f2d721973f54c76251e1
+검증한 후보 game-0fa75073427e8ddf.mjs
+
+변경 출처 19건 · 이전 공개 반영분은 중복 적용하지 않는다.
+53222aa03638b5078b6fc5b8594fbcda41c4da53 별 50종의 성장별 표정·빛과 직접 교감, 친구 반응을 은하계에 연결
+76508e93c358af898130670a3dd4adf7a323d331 별 교감·밀집도와 iPhone Safari 비교 검사 도구 추가
+29198bef067eb16a8fd6d0db3620c02fe3d6e677 DEV 장면 도구를 방 위로 분리해 하단 메뉴에 가리지 않도록 수정
+d265216315a4a24098c3800fc9e472189277687d QA-026 모바일 별 선택 버튼 글자 숨김 및 교감 말풍선 가림 방지
+  선택 버튼 글자 숨김은 공개 75에 포함. 교감 안내와 검사만 대조
+22baf68b4ccf04e3e6a0a858cacbc8ece8015bdc QA-027 별 교감 중 개별 골드 수령 아이콘의 움직임 동기화
+  공개 74에 골드 동기화 반영. 같은 내용은 생략
+bad59f069fb51415056515330988edcdc7acaa0a 밀집 공간에서도 별 주변 수령을 우선하고 가까운 보상만 순차 수령
+f808fcfc7927573e2026140a91398d5ebe0feca1 별 교감 중 동일한 표정과 발광 SVG 속성 갱신 생략
+6cae355245102d00e42b7bf4ea9c83bef585a144 QA-028 별 위에 골드와 반짝이를 함께 배치하고 교감 후 수령 대상 유지
+9edb5e2d1d25ce672071c64b28cb03c53b6f7df3 3-40 선택 창이 가리는 별과 보상을 함께 빈자리로 이동
+  공개 76에 가림 방지 반영. 통합 배치 함수와 교감 시작점으로 연결
+b2114583fdeb8437267d11b2754e3e1e3aef2e58 QA-028 같은 자리에서 다른 별의 보상으로 바뀔 때 300ms 연속 수령 방지
+81c0602fd313e85caff9e1911cfd0ea318d269bc 3-44 화면 크기 변경 시 교감 유지와 안내 재배치, 페이지 이탈 정리
+2b68dcdbbc129c94b7f1038a6fb504c6441b73fe 3-47 자동 배치 별과 보상 거리 단축 및 지연된 연속 입력 보호
+7738bfdcbb798552bc13012fb58b6df20534f678 3-47 같은 별의 다른 재화가 이전 버튼 자리로 이동했을 때만 연속 탭 보호
+8a946a6f533eb103c42927e86af4bc783d9a581a QA-028 하루 반짝이는 저장된 자리에 두고 골드만 별에 연결
+8cbf0ff3391123bdfbfe9835682b05cbcbf1d6e8 3-49 새 하루 반짝이만 별 옆에서 내려와 안착하도록 연출
+8465984ae8f2cd80675fff8de47c4e761301dd90 3-50 하루 반짝이를 주우면 흘린 별만 짧게 답례
+154e6764d81805ec036be739e2e7a5575c3b580e 3-51 밀집도별 반짝이 등장 수 조절과 수령·교감 중복 연출 정리
+6c4f1047f5af434b1dab66808ebe28cd138cbcf4 3-52 밀집 방 교감 시작 시 반복 레이아웃 계산 줄이기
+61f411bef34c8f1f02b1373e1e2097fed8a6b9e6 QA-028 밀집 방 선택 창에서 반짝이를 피해 별과 골드 자리를 함께 확보
+
+후보 파일 28개 · 웹 15개, 테스트 7개, 검사 도구 6개
+scripts/check-dev-room-toolbar.mjs
+scripts/check-room-density.mjs
+scripts/check-room-device.mjs
+scripts/check-room-touch.mjs
+scripts/check-solar-motion.mjs
+scripts/room-device-probe.js
+tests/live-motion-lifecycle.test.mjs
+tests/room-neighbor.test.mjs
+tests/room-pickup-clear.test.mjs
+tests/room-pickup-repeat.test.mjs
+tests/save-lock.test.mjs
+tests/scroll-performance.test.mjs
+tests/solar-motion.test.mjs
+web/dust-life.mjs
+web/dust.css
+web/dust.mjs
+web/gift-face-tween.mjs
+web/gift-motion-art.mjs
+web/gift-motion.mjs
+web/live-star-motion.css
+web/live-star-motion.mjs
+web/monthly-sky.css
+web/room-expression.mjs
+web/room-neighbor.mjs
+web/room-star-growth.mjs
+web/room-touch.mjs
+web/star-directory.mjs
+web/star-eyes.mjs

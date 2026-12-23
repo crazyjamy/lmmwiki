@@ -6,6 +6,29 @@
 
 # 자료 목록과 출처
 
+<a id="room356"></a>
+
+## 2026-12-23 · 3-56 아이폰과 공개 후보 검증
+
+[반영 범위와 남은 확인 사항](design/motion.md#room356) · [변경 출처 19건과 파일 28개](../raw/2026-12-23-room356/scope.txt) · [아이폰 측정값](../raw/2026-12-23-room356/iphone.jsonl)
+
+- [공개 76](https://github.com/crazyjamy/dustgame/commit/d4bb162832bf3db32b22f2d721973f54c76251e1)에서 [3-55](#room355) 검증본의 차이를 분리하고 새 작업 폴더에서 git apply --check 후 재구성했다. npm run build:web 결과 game-0fa75073427e8ddf가 기존 후보와 일치했다. npm test 1,160건 통과, 실패·건너뜀 0건. node scripts/check-dev-room-toolbar.mjs로 320·390·1280px를 확인했다.
+- node scripts/check-solar-motion.mjs --growth로 [50종 × 6단계 × 5감정](../raw/2026-12-23-room356/growth.txt)의 시작·종료 조건을 확인했다. node scripts/check-room-density.mjs matrix로 [54조건](../raw/2026-12-23-room356/matrix.jsonl)을 검사했다. 두 검사 모두 통과했다.
+- 공개 후보의 웹 파일 15개, 테스트 7개, 검사 도구 6개를 대조했다. 변경 출처에는 이미 공개된 수정이 포함된다. 실제 이식 시 22baf68은 기존 반영분과 대조하고 d265216, 9edb5e2의 중복 부분은 제외한다. 기존 dock-seat.mjs와 star-directory.mjs의 dockSeat를 동시에 호출하지 않는다. 공개판의 팝업 이동과 DEV 폼 제출 방식은 유지하고 버전과 캐시는 따로 처리한다.
+- 실기기는 Safari 402×714, 배율 3이다. 일회용 로컬 주소에 실제 번들을 제공하고 임시 저장과 합성 입력을 사용했다. 50마리 방에서 두 번째 별 선택 → 교감 → 답례 후 효과 정리 → 별·골드·반짝이 중심의 터치 대상 확인 → 두 재화 수령 → 새로고침 5회 순이다. 각 검사가 끝나면 임시 게임 저장과 설정을 제거했다. 실제 손가락 조작감과 앱 내 웹뷰는 확인하지 않았다.
+
+| 원자료 구분 | 빌드와 조건 | 첫 입력 / 답례 입력(ms) | 최대 프레임 간격(ms) | 수령 후 골드 / 반짝이 |
+| --- | --- | ---: | ---: | ---: |
+| candidate | 공개 후보 한국어 | 120 / 31 | 64 | 88 / 7 |
+| english | 공개 후보 영어·동작 줄이기 | 174 / 35 | 110 | 88 / 7 |
+| repeat | 공개 후보 한국어 5회 중 첫 회 | 114 / 30 | 64 | 94 / 7 |
+| preview | 테스트판 facd5a5 | 115 / 31 | 62 | 88 / 7 |
+| latest | 테스트판 16508f3 | 64 / 25 | 72 | 88 / 7 |
+
+각 검사는 골드 60과 반짝이 6으로 시작했다. 5회 반복에서는 마지막 교감 뒤에 한 번씩 수령했다. 입력 시간은 합성 입력부터 두 번째 requestAnimationFrame 콜백까지다. 원자료의 load는 검사 스크립트 시작부터 선택한 별을 찾기까지이며 네트워크 전체 로딩 시간이 아니다.
+
+검사 중 테스트판이 [facd5a5](https://github.com/crazyjamy/dustgame/commit/facd5a5f14a0be093c73c6b82d50b2ff36561503)에서 [16508f3](https://github.com/crazyjamy/dustgame/commit/16508f3b5284a0b1ae252590b3da7aca3381e0ba)로 바뀌어 두 빌드를 구분했다. [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)의 game-8063a73b05c2557d를 대조했다. 최초 검사 도구의 숫자로 시작하는 CSS 선택자를 정정한 뒤 Chrome 390px에서 높이 660·790·844px 모두 골드 거리 52px, 수령 후 재로딩 88·7을 확인했다. 이번 단계에서 게임 커밋과 배포는 없었다.
+
 <a id="nari-phase4"></a>
 
 ## 2026-12-23 · 나리 4단계 진행 표시와 보상 연출 (테스트판)

@@ -226,6 +226,8 @@
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
 
+2026-12-23 · [3-56 아이폰 검증과 공개 범위](design/motion.md#room356) · [후보 파일과 실기기 기록](sources.md#room356)
+
 2026-12-23 · [3-55 밀집 방 골드 배치](design/motion.md#room355) · [비교 화면과 검사](sources.md#room355)
 
 2026-12-23 · [3-54 공개 전 통합 검증](design/motion.md#room354) · [저장 왕복과 골드 위치](sources.md#room354)
