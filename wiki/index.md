@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [QA 번호 발급과 QA-027 검증 대기](log.md#qa027) · [진행 목록](qa.md#issues)
+
 2026-12-23 · [별의 표정과 빛 갱신 최적화](design/motion.md#star-render337)
 
 2026-12-23 · [별 50종의 성장](design/motion.md#star-growth-live) · [교감 테스트판 화면](design/motion.md#star-preview-live) · [별 수와 효과에 따른 성능 비교](design/motion.md#star-perf337)
