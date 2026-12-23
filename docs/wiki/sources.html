@@ -18,6 +18,12 @@
 <p><a id="qa028"></a></p>
 <h2 id="2026-12-23--골드와-반짝이-위치"><span class="heading-date">2026-12-23</span>골드와 반짝이 위치</h2>
 <p>프로젝트 담당자 직접 제보 요약. 골드와 반짝이가 별 위에 보이지 않고 누를 때 엉뚱한 곳에 보인다. 개별 골드의 부유 동기화(QA-027), 감지기 가림(QA-022)과 구분해 두 재화의 배치 및 선택 전후 수령 대상 변경을 확인한다. <a href="https://github.com/crazyjamy/dustgame/blob/50ce9e8/web/star-directory.mjs">검사 기준 코드</a>.</p>
+<p><strong>재현</strong> · 테스트판 50ce9e8과 동일한 로컬 웹 빌드에서 공개 71용 모의 저장을 불러왔다. Chrome에서 게임이 직접 반짝이를 생성하도록 했다. 좌표는 화면 왼쪽 위 기준 CSS px이며 별 터치 영역과 수령 버튼의 중심을 비교했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028/measurements.txt">측정값</a></p>
+<ul>
+<li>390px · 50마리. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028/realprev33850-390-before.png">솔라 선택</a>에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028/realprev33850-390-after.png">움브라 답례 후</a>까지 골드는 (163, 388), 반짝이는 (227, 388)로 고정됐다. 지급 대상은 1번에서 2번으로 바뀌었다. 움브라와 각각 180px·217px 떨어졌다. 교감 중에는 두 버튼이 숨었다. 창을 닫고 수령한 뒤 골드 60 → 88, 반짝이 6 → 7이 저장됐다.</li>
+<li>9마리. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028/realprev3389-320-before.png">320px</a>에서 선택 전 18개 버튼 중 3개는 중심을 눌러도 해당 버튼에 닿지 않는다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa028/realprev3389-390-after.png">390px</a>에서는 답례 후 열린 패널이 움브라의 두 버튼 중심을 가렸다.</li>
+<li>390px · 1마리. 골드는 별 위 35px, 반짝이는 오른쪽 20px·아래 51px였다. 누르는 동안 둘 다 좌표가 유지됐다. 개별 반짝이는 생성 좌표를 사용한다. 밀집 화면은 근처 배치가 불가능할 때 공용 위치로 돌아간다. 두 경우를 나눠 수정하고 아이콘 중심과 실제 수령 대상이 일치하는지 확인해야 한다.</li>
+</ul>
 <p><a id="qa027"></a></p>
 <h2 id="2026-12-23--qa-번호-관리와-개별-골드-동기화"><span class="heading-date">2026-12-23</span>QA 번호 관리와 개별 골드 동기화</h2>
 <ul>
