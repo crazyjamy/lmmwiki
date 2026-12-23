@@ -1,0 +1,79 @@
+{"build": "candidate", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "candidate", "n": 50, "event": "round", "round": 1, "seconds": 8, "nodes": 3013, "phase": "prepare", "clicks": [120, 31], "p95": 17, "max": 64, "over50": 2}
+{"build": "candidate", "n": 50, "event": "placement", "star": {"x": 93, "y": 382, "hit": true}, "gold": {"x": 93, "y": 330, "hit": true}, "drop": {"x": 24, "y": 444, "hit": true}, "d": 52, "selected": 2, "initial": [60, 6]}
+{"build": "candidate", "n": 50, "event": "collected", "gold": 88, "sparkles": 7}
+{"build": "candidate", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "candidate", "n": 50, "event": "reload", "count": 1, "load": 980, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "candidate", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "candidate", "n": 50, "event": "reload", "count": 2, "load": 779, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "candidate", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "candidate", "n": 50, "event": "reload", "count": 3, "load": 806, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "candidate", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "candidate", "n": 50, "event": "reload", "count": 4, "load": 894, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "candidate", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "candidate", "n": 50, "event": "reload", "count": 5, "load": 592, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "candidate", "n": 50, "event": "reload-ok"}
+{"build": "english", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "english", "n": 50, "event": "round", "round": 1, "seconds": 8, "nodes": 3013, "phase": "prepare", "clicks": [174, 35], "p95": 17, "max": 110, "over50": 2}
+{"build": "english", "n": 50, "event": "placement", "star": {"x": 93, "y": 384, "hit": true}, "gold": {"x": 93, "y": 332, "hit": true}, "drop": {"x": 24, "y": 418, "hit": true}, "d": 52, "selected": 2, "initial": [60, 6]}
+{"build": "english", "n": 50, "event": "collected", "gold": 88, "sparkles": 7}
+{"build": "english", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "english", "n": 50, "event": "reload", "count": 1, "load": 820, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "english", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "english", "n": 50, "event": "reload", "count": 2, "load": 744, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "english", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "english", "n": 50, "event": "reload", "count": 3, "load": 932, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "english", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "english", "n": 50, "event": "reload", "count": 4, "load": 886, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "english", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "english", "n": 50, "event": "reload", "count": 5, "load": 834, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "english", "n": 50, "event": "reload-ok"}
+{"build": "repeat", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "repeat", "n": 50, "event": "round", "round": 1, "seconds": 8, "nodes": 3013, "phase": "prepare", "clicks": [114, 30], "p95": 17, "max": 64, "over50": 3}
+{"build": "repeat", "n": 50, "event": "round", "round": 2, "seconds": 15, "nodes": 3013, "phase": "rest", "clicks": [26, 16], "p95": 17, "max": 25, "over50": 0}
+{"build": "repeat", "n": 50, "event": "round", "round": 3, "seconds": 22, "nodes": 3013, "phase": "greet", "clicks": [26, 17], "p95": 17, "max": 22, "over50": 0}
+{"build": "repeat", "n": 50, "event": "round", "round": 4, "seconds": 28, "nodes": 3013, "phase": "reply", "clicks": [26, 17], "p95": 17, "max": 30, "over50": 0}
+{"build": "repeat", "n": 50, "event": "round", "round": 5, "seconds": 35, "nodes": 3013, "phase": "reply", "clicks": [24, 17], "p95": 17, "max": 20, "over50": 0}
+{"build": "repeat", "n": 50, "event": "placement", "star": {"x": 93, "y": 382, "hit": true}, "gold": {"x": 93, "y": 330, "hit": true}, "drop": {"x": 24, "y": 444, "hit": true}, "d": 52, "selected": 2, "initial": [60, 6]}
+{"build": "repeat", "n": 50, "event": "collected", "gold": 94, "sparkles": 7}
+{"build": "repeat", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "repeat", "n": 50, "event": "reload", "count": 1, "load": 866, "gold": 94, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "repeat", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "repeat", "n": 50, "event": "reload", "count": 2, "load": 655, "gold": 94, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "repeat", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "repeat", "n": 50, "event": "reload", "count": 3, "load": 815, "gold": 94, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "repeat", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "repeat", "n": 50, "event": "reload", "count": 4, "load": 574, "gold": 94, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "repeat", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "repeat", "n": 50, "event": "reload", "count": 5, "load": 809, "gold": 94, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "repeat", "n": 50, "event": "reload-ok"}
+{"build": "preview", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "preview", "n": 50, "event": "round", "round": 1, "seconds": 8, "nodes": 3089, "phase": "prepare", "clicks": [115, 31], "p95": 17, "max": 62, "over50": 3}
+{"build": "preview", "n": 50, "event": "placement", "star": {"x": 93, "y": 382, "hit": true}, "gold": {"x": 93, "y": 330, "hit": true}, "drop": {"x": 24, "y": 444, "hit": true}, "d": 52, "selected": 2, "initial": [60, 6]}
+{"build": "preview", "n": 50, "event": "collected", "gold": 88, "sparkles": 7}
+{"build": "preview", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "preview", "n": 50, "event": "reload", "count": 1, "load": 880, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "preview", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "preview", "n": 50, "event": "reload", "count": 2, "load": 696, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "preview", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "preview", "n": 50, "event": "reload", "count": 3, "load": 717, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "preview", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "preview", "n": 50, "event": "reload", "count": 4, "load": 688, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "preview", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "preview", "n": 50, "event": "reload", "count": 5, "load": 743, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "preview", "n": 50, "event": "reload-ok"}
+{"build": "latest", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "latest", "n": 50, "event": "round", "round": 1, "seconds": 8, "nodes": 3089, "phase": "prepare", "clicks": [64, 25], "p95": 17, "max": 72, "over50": 1}
+{"build": "latest", "n": 50, "event": "placement", "star": {"x": 93, "y": 382, "hit": true}, "gold": {"x": 93, "y": 330, "hit": true}, "drop": {"x": 24, "y": 444, "hit": true}, "d": 52, "selected": 2, "initial": [60, 6]}
+{"build": "latest", "n": 50, "event": "collected", "gold": 88, "sparkles": 7}
+{"build": "latest", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "latest", "n": 50, "event": "reload", "count": 1, "load": 855, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "latest", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "latest", "n": 50, "event": "reload", "count": 2, "load": 619, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "latest", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "latest", "n": 50, "event": "reload", "count": 3, "load": 669, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "latest", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "latest", "n": 50, "event": "reload", "count": 4, "load": 806, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "latest", "n": 50, "event": "start", "size": [402, 714, 3]}
+{"build": "latest", "n": 50, "event": "reload", "count": 5, "load": 842, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"build": "latest", "n": 50, "event": "reload-ok"}

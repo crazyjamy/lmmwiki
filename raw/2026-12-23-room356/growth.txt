@@ -1,0 +1,6 @@
+Lv. 1 PASS 50 × 5 start/stop
+Lv. 2 PASS 50 × 5 start/stop
+Lv. 3 PASS 50 × 5 start/stop
+Lv. 4 PASS 50 × 5 start/stop
+Lv. 5 PASS 50 × 5 start/stop
+Lv. 6 PASS 50 × 5 start/stop
