@@ -6,13 +6,23 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-prototypes-20261224"></a>
+
+## 2026-12-24 · 단일 은하계 시안 실행 자료
+
+기준일·최종 수정일 2026-12-24. 프로젝트 담당자가 제공을 요청한 2-1과 2-1B 독립 HTML을 최초 기획 자료 등록 후 추가했다. [체험 순서](stellar-life-backlog.md#prototype-handoff) · [변경 기록](log.md#stellar-prototypes-20261224)
+
+- 웹 위키에서 실행 · [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)
+- 보존 원본 · [2-1 직접 돌봄](../raw/2026-12-24-stellar-life/stellar-2-1.html) · [2-1B 자율 생활](../raw/2026-12-24-stellar-life/stellar-2-1B.html)
+- 최초 등록본의 실행 파일과 보존 원본은 각각 동일하다. 브라우저 저장 키는 2-1이 `stellar-proposal-21b`, 2-1B가 `stellar-21b-life-v2`다. 시안 간 기록을 합치지 않는다.
+
 <a id="stellar-life-20261224"></a>
 
 ## 2026-12-24 · 차기 기획 1-1~2-1B 자료
 
 기준일·최종 수정일 2026-12-24. 프로젝트 담당자가 단일 은하계와 반복 부담 완화를 요청하고 현행 기획 보존을 명시했다. [단계별 백로그](stellar-life-backlog.md) · [2026-12-23~24 작성 기획 자료와 화면](../raw/2026-12-24-stellar-life/) · [비교 기준 공개 78](https://github.com/crazyjamy/dustgame/tree/28719087578e2bf7f530f52f62790e8462a4837b/web)
 
-기획서·점검표·시안은 대화에서 작성한 검토 자료다. 1-2H의 365일 경제 모형과 2-1B의 10분 단위 행동 모형은 서로 다른 실험이다. 2-1의 화면 두 장은 독립 시안이며 실제 공개판을 촬영한 자료가 아니다. 실행용 게임 파일과 비공개 테스트 주소는 포함하지 않았다.
+기획서·점검표·시안은 대화에서 작성한 검토 자료다. 1-2H의 365일 경제 모형과 2-1B의 10분 단위 행동 모형은 서로 다른 실험이다. 2-1의 화면 두 장은 독립 시안이며 실제 공개판을 촬영한 자료가 아니다. 최초 등록 당시에는 실행 파일을 제외했고 이후 [독립 시안 두 개](#stellar-prototypes-20261224)를 추가했다. 비공개 테스트 주소는 포함하지 않았다.
 
 <a id="guide-welcome"></a>
 

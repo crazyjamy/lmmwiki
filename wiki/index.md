@@ -24,6 +24,10 @@
 
 게임 변경 작업은 [Vercel 기반 개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다. · [2026-12-08 확정 기록](log-2026-12-01.md#vercel-test-workflow)
 
+## 차기 기획 시안
+
+[Orca 인수인계와 체험 순서](stellar-life-backlog.md#prototype-handoff) · [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)
+
 ## 게임 기획
 
 - [차기 기획 백로그 · 한 은하계에서 함께 사는 별](stellar-life-backlog.md) — 신규 검토안. 아래 현행 문서와 구분한다.

@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="stellar-prototypes-20261224"></a>
+
+## 2026-12-24 · 차기 기획 시안 두 개 등록
+
+프로젝트 담당자의 Orca 인수인계 요청에 따라 [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)을 [차기 기획 백로그](stellar-life-backlog.md#prototype-handoff)에 연결했다. [실행 파일과 보존 원본](sources.md#stellar-prototypes-20261224)은 독립 시안이며 현재 서비스의 기획·게임 코드·저장 데이터는 그대로 유지한다.
+
 <a id="stellar-life-20261224"></a>
 
 ## 2026-12-24 · 차기 기획을 현행 게임과 분리해 등록

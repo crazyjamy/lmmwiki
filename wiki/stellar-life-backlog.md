@@ -14,6 +14,21 @@
 
 프로젝트 담당자가 제시한 방향은 하나의 은하계에서 좋아하는 별에게 애정을 쏟을 수 있게 하고, 반복 활동을 숙제처럼 느끼지 않게 하는 것이다. 생활 수, 비용, 발견 주기, 성장 조건은 검토 중이다. 별 3~6마리는 화면 실험 규모다. 기존에 모은 별의 보유 상한으로 사용하지 않는다.
 
+<a id="prototype-handoff"></a>
+
+## Orca에서 이어서 보기
+
+**먼저 두 시안을 따로 열어 비교한다.** 아래 실행 링크는 GitHub에서 이 문서를 읽을 때도 휴대폰 브라우저에서 바로 열린다. 기존 공개 게임과 별개이며 저장 기록은 각 시안을 연 브라우저에 따로 남는다.
+
+| 시안 | 체험 순서 | 수정용 파일 |
+|---|---|---|
+| [2-1 생활과 돌봄 실행](https://crazyjamy.github.io/lmmwiki/design-examples/stellar-life/stellar-2-1.html) | 오른쪽 위 설정 또는 아래 비교 영역에서 ‘첫 만남’ 선택 → 솔라 쓰다듬기 → 1화 읽기 → 행성 고리 놓기 → 움브라 만나기. ‘다음 날로’로 이전 손길을 기억하는지 확인한다. 초기화 확인 시 이 시안의 기록만 지워진다. | [stellar-2-1.html](https://github.com/crazyjamy/lmmwiki/blob/main/docs/design-examples/stellar-life/stellar-2-1.html) |
+| [2-1B 별들의 하루 실행](https://crazyjamy.github.io/lmmwiki/design-examples/stellar-life/stellar-2-1B.html) | 30~60초 동안 조작 없이 관찰 → 친구나 손님이 등장했을 때 별 선택 → 직접 교감. 설정에서 3·6마리, 시간대, 장면을 바꿔 본다. | [stellar-2-1B.html](https://github.com/crazyjamy/lmmwiki/blob/main/docs/design-examples/stellar-life/stellar-2-1B.html) |
+
+**다음 작업은 2-1C 돌봄의 반복 피로도와 선택의 재미 검토다.** 2-1은 직접 돌봄과 성장, 2-1B는 자율 생활을 분리한 독립 시안이다. 두 번째 파일은 첫 번째의 모든 기능을 포함하지 않는다. 같은 세 마리로 관찰만 하는 경우와 직접 참여하는 경우를 비교하고, 여섯 마리에서도 매일 챙겨야 한다는 부담이 생기는지 확인한다. 보상 없이도 다시 하고 싶은 행동과 생략해도 좋은 안내를 구분한다.
+
+별도의 빌드나 게임 계정 없이 HTML 한 파일씩 열 수 있다. [원본과 실행 경로](sources.md#stellar-prototypes-20261224)를 참고한다. 현행 게임과 기존 기획은 보존하고 승인 전에는 차기 기획을 게임 코드나 배포에 적용하지 않는다.
+
 ## 현행 기획과 변경 후보
 
 | 현행 기준 바로가기 | 차기 제안 | 구현 전 확인할 사항 |
@@ -61,4 +76,5 @@
 
 ## 변경 이력
 
+- 2026-12-24 · [독립 시안 두 개와 후속 검토 순서](#prototype-handoff)를 추가했다.
 - 2026-12-24 · 프로젝트 담당자가 기존 기획을 보존하고 신규 기획을 따로 볼 수 있도록 요청했다. 1-1~2-1B를 차기 백로그로 등록했다. [검토 항목](open-questions.md#proposals) · [변경 기록](log.md#stellar-life-20261224)
