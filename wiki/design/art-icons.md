@@ -307,7 +307,15 @@
 
 ### 2026-12-23 · 루미와 나리의 손짓과 몸짓 8종 (검토안)
 
-[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources.md#guide-gestures)
+**눈매와 볼터치** · 인사에서 기본 눈매를 보고, 기쁨과 뿌듯함을 번갈아 선택해 웃는 눈을 비교할 수 있다. 입 모양과 몸짓은 유지했다.
+
+| 요정 | 눈매와 표정 | 볼터치 |
+|---|---|---|
+| 루미 | 바깥이 처진 눈에 초승달처럼 빛이 맺힌다. 웃을 때는 완만한 곡선을 그린다. | 가장자리가 부드럽게 번지고 수줍을 때 진해진다. |
+| 나리 | 눈꼬리가 살짝 올라간다. 기쁘면 두 눈을 꼭 감고 뿌듯하면 윙크한다. | 짧은 사선 두 줄이 감정에 따라 세 줄로 늘어난다. |
+| 모아 | 동그란 눈에 큰빛과 작은빛이 함께 맺힌다. 웃을 때는 눈이 높게 휜다. | 둥근 홍조 위에 작은 별빛 주근깨가 세 점씩 있다. |
+
+[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html?v=faces-1) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources.md#guide-gestures)
 
 루미는 감정이 날개 끝까지 번지고 나리는 몸을 움직인 뒤 고리가 한 박자 늦게 따라온다. 모아처럼 팔은 짧고 둥글게 이어지며 몸과 손목의 테두리를 없앴다. 달빛과 별빛은 잠깐 떠올랐다가 흐르듯 사라진다.
 
@@ -324,7 +332,7 @@
 | 심심함 | 날개를 펴며 기지개 켜기 | 고리 위로 별빛 굴리기 |
 | 뿌듯함 | 손 모아 끄덕이기 | 팔짱 끼고 가슴 펴기 |
 
-![루미, 나리, 모아의 동작별 대표 자세](../../docs/design-examples/guide-gestures/poses.png)
+![루미, 나리, 모아의 동작별 대표 자세](../../docs/design-examples/guide-gestures/poses.png?v=faces-1)
 
 위키 검토용이며 게임에는 아직 반영하지 않았다.
 
@@ -340,7 +348,7 @@
 
 머리·몸통·다리·꼬리의 외곽선을 빼고 팔과 같은 방식으로 색과 명암으로만 형태를 구분했다. 표정과 손에 든 별빛의 선은 유지했다. 검토 화면의 기본 원화와 움직이는 모아에 모두 적용했다.
 
-[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=drift-1) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=drift-1) · [제작 및 검증 기록](../sources.md#moa-gestures)
+[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=drift-1) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=faces-1) · [제작 및 검증 기록](../sources.md#moa-gestures)
 
 [손목 수정 전](../../docs/design-examples/moa-gestures/poses-before.png) → [손과 팔을 이은 모습](../../docs/design-examples/moa-gestures/poses-arm-only.png) → [몸 전체의 윤곽선을 뺀 모습](../../docs/design-examples/moa-gestures/poses-before-flow.png)
 

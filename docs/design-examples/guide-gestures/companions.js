@@ -23,13 +23,8 @@ const guideArt=[
   <g fill="#fffbd5"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
   <path class="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z"/></g>
   <g class="face" transform="translate(23 25)">
-   <g fill="#ff7494" opacity=".64"><ellipse cx="-10" cy="4" rx="3" ry="1.7"/><ellipse cx="10" cy="4" rx="3" ry="1.7"/></g>
-   <g class="fairy-base"><g class="fairy-eyes" fill="#301d4d">
-    <ellipse cx="-6" rx="2.1" ry="3.45"/><ellipse cx="6" rx="2.1" ry="3.45"/>
-    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"/><circle cx="5.5" cy="-1.3" r=".92"/></g>
-   </g>
-   <g class="fairy-joy" display="none"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"/></g>
-   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
+   <g><g class="fairy-eyes"></g></g>
+   <g class="fairy-base"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
    <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g><g class="fairy-expression"></g>
   </g>
 
@@ -64,13 +59,8 @@ const guideArt=[
   <g fill="#fffbd5"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
   <path d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z"/></g>
   <g class="face" transform="translate(28 19)">
-   <g fill="#ff7494" opacity=".64"><ellipse cx="-10" cy="4" rx="3" ry="1.7"/><ellipse cx="10" cy="4" rx="3" ry="1.7"/></g>
-   <g class="fairy-base"><g class="fairy-eyes" fill="#301d4d">
-    <ellipse cx="-6" rx="2.1" ry="3.45"/><ellipse cx="6" rx="2.1" ry="3.45"/>
-    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"/><circle cx="5.5" cy="-1.3" r=".92"/></g>
-   </g>
-   <g class="fairy-joy" display="none"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"/></g>
-   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
+   <g><g class="fairy-eyes"></g></g>
+   <g class="fairy-base"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
    <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g><g class="fairy-expression"></g>
   </g>
   </g><g class="front"><g transform="rotate(-14 28 22)">
@@ -249,14 +239,7 @@ function drawCompanions(t,k,blink){
     arm.setAttribute('d',outline);transform(arm,pose);
    });
    const mood=t>.16&&t<2.79?actions[k][3]:'calm';
-   if(n.current!==mood){
-    n.current=mood;
-    n['fairy-base'].style.display=['joy','calm'].includes(mood)?'inline':'none';
-    n['fairy-eyes'].style.display=mood==='joy'?'none':'inline';
-    n['fairy-joy'].style.display=mood==='joy'?'inline':'none';
-    n['fairy-expression'].innerHTML=expression(moon?'keeper':'nari',mood);
-   }
-   transform(n['fairy-eyes'],around(0,0,0,1,blink));
+   setPortrait(n,moon?'lumi':'nari',mood,blink);
   }
  });
 }

@@ -24,14 +24,9 @@
   <g fill="#fffbd5"><circle cx="16" cy="15" r=".75"></circle><circle cx="29" cy="9" r=".5"></circle>
   <path d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z"></path></g>
   <g class="face" transform="translate(28 19)">
-   <g fill="#ff7494" opacity=".64"><ellipse cx="-10" cy="4" rx="3" ry="1.7"></ellipse><ellipse cx="10" cy="4" rx="3" ry="1.7"></ellipse></g>
-   <g class="fairy-base" style="display: inline;"><g class="fairy-eyes" fill="#301d4d" transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)" style="display: inline;">
-    <ellipse cx="-6" rx="2.1" ry="3.45"></ellipse><ellipse cx="6" rx="2.1" ry="3.45"></ellipse>
-    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"></circle><circle cx="5.5" cy="-1.3" r=".92"></circle></g>
-   </g>
-   <g class="fairy-joy" display="none" style="display: none;"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"></path></g>
-   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"></path>
-   <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"></path></g><g class="fairy-expression"></g>
+   <g><g class="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1 1)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"></path><circle cx="-.25" cy="-.65" r=".97" fill="white"></circle></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1 1)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"></path><circle cx="-.25" cy="-.65" r=".97" fill="white"></circle></g></g></g></g>
+   <g class="fairy-base" style="display: inline;"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"></path>
+   <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"></path></g><g class="fairy-expression"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"></path></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"></path></g></g>
   </g>
   </g><g class="front" transform="translate(0 0) translate(28 22) rotate(-0.34201496682999355) scale(1 1) translate(-28 -22)"><g transform="rotate(-14 28 22)">
   <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#planet-art-ring)" stroke-width="3.1"></path>

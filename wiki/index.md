@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [세 요정의 눈매와 볼터치](design/art-icons.md#guide-gestures) · [표정과 손짓 비교](../docs/design-examples/guide-gestures/index.html?v=faces-1)
+
 2026-12-23 · [나리 본문 스크롤과 진행도](design/screens.md#qa030) · [테스트 기록](log.md#qa030)
 
 2026-12-23 · [루미와 나리의 손짓과 몸짓 8종](design/art-icons.md#guide-gestures) · [모아와 함께 재생](../docs/design-examples/guide-gestures/index.html)

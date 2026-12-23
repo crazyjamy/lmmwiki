@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="qa030"></a>
 
+## 2026-12-23 · 세 요정의 눈매와 볼터치
+
+[동작 비교 화면](../docs/design-examples/guide-gestures/index.html?v=faces-1)과 [기본 원화](design/art-icons.md#guide-gestures)에 루미의 부드러운 홍조, 나리의 사선, 모아의 별빛 주근깨를 반영했다. 입과 몸짓은 그대로 두었다. 게임 미반영.
+
 ## 2026-12-23 · QA-030 나리 본문 스크롤과 진행도 (테스트판)
 
 [화면 기준](design/screens.md#qa030) · [출처](sources.md#qa030). 탭을 없앤 뒤 남아 있던 본문 스크롤 차단을 제거했다. codex/vercel-preview `af159addf7a28b3811efbe8c3de61b83832f52d8` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4EUGjASRmjjXcqHkab2dT7yaegSQ). 공개 미반영.
