@@ -1,0 +1,89 @@
+{"run": "init", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000281358}
+{"run": "init", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "greeting", "phase": "greet", "trace": [["resize", "greet", false, 3018]], "stamp": 1798000282777}
+{"run": "init", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "failed", "reason": "null is not an object (evaluating 'read().gold')", "hidden": false, "stamp": 1798000286872}
+{"run": "second", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000312271}
+{"run": "second", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000313182}
+{"run": "second", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "greeting", "phase": "greet", "trace": [["resize", "greet", false, 1738]], "stamp": 1798000313657}
+{"run": "second", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "pass", "gap": 10.515625, "trace": [["resize", "greet", false, 1738], ["resize", "invite", false, 3032], ["resize", "reply", false, 3062]], "hidden": false, "stamp": 1798000317613}
+{"run": "second", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000318077}
+{"run": "second", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000318994}
+{"run": "second", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "greeting", "phase": "greet", "trace": [["resize", "greet", false, 1734]], "stamp": 1798000319496}
+{"run": "second", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "pass", "gap": 10.515625, "trace": [["resize", "greet", false, 1734], ["resize", "invite", false, 2974], ["resize", "reply", false, 3003]], "hidden": false, "stamp": 1798000323409}
+{"run": "second", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000323897}
+{"run": "second", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000324822}
+{"run": "second", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "greeting", "phase": "greet", "trace": [["resize", "greet", false, 1796]], "stamp": 1798000325341}
+{"run": "second", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "pass", "gap": 10.515625, "trace": [["resize", "greet", false, 1796], ["resize", "invite", false, 3045], ["resize", "reply", false, 3073]], "hidden": false, "stamp": 1798000329262}
+{"run": "second", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "complete", "stamp": 1798000329273}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "start", "size": [402, 714, 3], "stamp": 1798000451108}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000452075}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 1, "elapsed": 1740, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000456556}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 2, "elapsed": 1739, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000461230}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 3, "elapsed": 1726, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000465830}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 4, "elapsed": 1739, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000470312}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 5, "elapsed": 1739, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000474765}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 6, "elapsed": 1729, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000479228}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 7, "elapsed": 1740, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000483687}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 8, "elapsed": 1733, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000488286}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 9, "elapsed": 1736, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000492844}
+{"run": "rounds", "version": "new", "n": 9, "i": 0, "variant": 10, "event": "pass", "round": 10, "elapsed": 1740, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 9], "errors": [], "stamp": 1798000497349}
+{"run": "rounds", "version": "new", "n": 24, "i": 1, "variant": 2, "event": "start", "size": [402, 714, 3], "stamp": 1798000498089}
+{"run": "rounds", "version": "new", "n": 24, "i": 1, "variant": 2, "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000499026}
+{"run": "rounds", "version": "new", "n": 24, "i": 1, "variant": 2, "event": "pass", "round": 1, "elapsed": 1744, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 24], "errors": [], "stamp": 1798000503476}
+{"run": "rounds", "version": "new", "n": 24, "i": 1, "variant": 2, "event": "pass", "round": 2, "elapsed": 1727, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 24], "errors": [], "stamp": 1798000508197}
+{"run": "rounds", "version": "new", "n": 50, "i": 2, "variant": 2, "event": "start", "size": [402, 714, 3], "stamp": 1798000509148}
+{"run": "rounds", "version": "new", "n": 50, "i": 2, "variant": 2, "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000510094}
+{"run": "rounds", "version": "new", "n": 50, "i": 2, "variant": 2, "event": "pass", "round": 1, "elapsed": 1756, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 50], "errors": [], "stamp": 1798000514577}
+{"run": "rounds", "version": "new", "n": 50, "i": 2, "variant": 2, "event": "pass", "round": 2, "elapsed": 1745, "gap": 10.515625, "trace": [], "hidden": false, "wallet": [60, 6, 50], "errors": [], "stamp": 1798000519035}
+{"run": "rounds", "version": "new", "n": 50, "i": 2, "variant": 2, "event": "complete", "stamp": 1798000519041}
+{"run": "sizes", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000544807}
+{"run": "sizes", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "bounds", "h": 591, "h1": 527, "h2": 559, "y": 335.734375, "target": 335.5, "stamp": 1798000547952}
+{"run": "sizes", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "layout", "inviteGap": 174.515625, "home": {"x": 279.595947265625, "y": 576.1878662109375, "hit": true}, "now": {"x": 321, "y": 418.015625, "hit": true}, "lengths": [58, 58], "points": [{"x": 295, "y": 366.015625, "hit": true}, {"x": 347, "y": 366.015625, "hit": true}], "gap": 36, "stamp": 1798000550756}
+{"run": "sizes", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "repeated", "ms": 133, "next": "1", "claimed": [2], "gold": 88, "sparkles": 7, "stamp": 1798000552230}
+{"run": "sizes", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "later", "sparkles": 8, "stamp": 1798000552763}
+{"run": "sizes", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000553210}
+{"run": "sizes", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "bounds", "h": 591, "h1": 527, "h2": 559, "y": 335.0648956298828, "target": 335.5, "stamp": 1798000556327}
+{"run": "sizes", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "layout", "inviteGap": 174.515625, "home": {"x": 100.45833587646484, "y": 448.3802185058594, "hit": true}, "now": {"x": 80.95833587646484, "y": 393.9739685058594, "hit": true}, "lengths": [58, 58], "points": [{"x": 55, "y": 342.015625, "hit": true}, {"x": 107, "y": 342.015625, "hit": true}], "gap": 60, "stamp": 1798000559136}
+{"run": "sizes", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "repeated", "ms": 134, "next": "1", "claimed": [2], "gold": 88, "sparkles": 7, "stamp": 1798000560598}
+{"run": "sizes", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "later", "sparkles": 8, "stamp": 1798000561131}
+{"run": "sizes", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000561672}
+{"run": "sizes", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "bounds", "h": 591, "h1": 527, "h2": 559, "y": 335.734375, "target": 335.5, "stamp": 1798000564828}
+{"run": "sizes", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "layout", "inviteGap": 174.515625, "home": {"x": 82.109375, "y": 459.171875, "hit": true}, "now": {"x": 93, "y": 382.015625, "hit": true}, "lengths": [58, 58], "points": [{"x": 67, "y": 330.015625, "hit": true}, {"x": 119, "y": 330.015625, "hit": true}], "gap": 77, "stamp": 1798000567957}
+{"run": "sizes", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "repeated", "ms": 135, "next": "1", "claimed": [2], "gold": 88, "sparkles": 7, "stamp": 1798000569912}
+{"run": "sizes", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "later", "sparkles": 8, "stamp": 1798000570643}
+{"run": "sizes", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "complete", "stamp": 1798000570823}
+{"run": "bg", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "start", "size": [402, 714, 3], "stamp": 1798000529652}
+{"run": "bg", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000530594}
+{"run": "bg", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "greeting", "phase": "greet", "trace": [], "stamp": 1798000531108}
+{"run": "bg", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "ready", "stamp": 1798000532391}
+{"run": "bg", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "restored", "gap": 10.515625, "trace": [["visibilitychange", "none", true, 7387], ["visibilitychange", "none", false, 9088]], "hidden": true, "stamp": 1798000538226}
+{"run": "bg", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "pass", "gap": 10.515625, "trace": [["visibilitychange", "none", true, 7387], ["visibilitychange", "none", false, 9088]], "hidden": true, "gold": 60, "sparkles": 6, "stamp": 1798000542196}
+{"run": "bg", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "complete", "stamp": 1798000542208}
+{"run": "bg2", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "start", "size": [402, 714, 3], "stamp": 1798000603956}
+{"run": "bg2", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000604868}
+{"run": "bg2", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "greeting", "phase": "greet", "trace": [], "stamp": 1798000605342}
+{"run": "bg2", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "ready", "stamp": 1798000606632}
+{"run": "bg2", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "restored", "gap": 10.515625, "trace": [["visibilitychange", "invite", true, 4100], ["visibilitychange", "none", false, 4534]], "hidden": true, "stamp": 1798000608586}
+{"run": "bg2", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "pass", "gap": 10.515625, "trace": [["visibilitychange", "invite", true, 4100], ["visibilitychange", "none", false, 4534]], "hidden": true, "gold": 60, "sparkles": 6, "stamp": 1798000612532}
+{"run": "bg2", "version": "new", "n": 9, "i": 0, "variant": "background", "event": "complete", "stamp": 1798000612534}
+{"run": "saved", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000614621}
+{"run": "saved", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000615533}
+{"run": "saved", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "greeting", "phase": "greet", "trace": [["resize", "greet", false, 1741]], "stamp": 1798000616011}
+{"run": "saved", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "pass", "gap": 10.515625, "trace": [["resize", "greet", false, 1741], ["resize", "invite", false, 3003], ["resize", "reply", false, 3022]], "hidden": false, "stamp": 1798000619925}
+{"run": "saved", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000621037}
+{"run": "saved", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000621963}
+{"run": "saved", "version": "new", "n": 9, "i": 0, "variant": "standard", "event": "reloaded", "gold": 60, "sparkles": 6, "count": 9, "stamp": 1798000621967}
+{"run": "saved", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000622490}
+{"run": "saved", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000623425}
+{"run": "saved", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "greeting", "phase": "greet", "trace": [["resize", "greet", false, 1807]], "stamp": 1798000623926}
+{"run": "saved", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "pass", "gap": 10.515625, "trace": [["resize", "greet", false, 1807], ["resize", "invite", false, 3050], ["resize", "reply", false, 3074]], "hidden": false, "stamp": 1798000627813}
+{"run": "saved", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000628565}
+{"run": "saved", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000629492}
+{"run": "saved", "version": "new", "n": 24, "i": 1, "variant": "standard", "event": "reloaded", "gold": 60, "sparkles": 6, "count": 24, "stamp": 1798000629495}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000630074}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000631020}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "greeting", "phase": "greet", "trace": [["resize", "greet", false, 1891]], "stamp": 1798000631556}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "pass", "gap": 10.515625, "trace": [["resize", "greet", false, 1891], ["resize", "invite", false, 3137], ["resize", "reply", false, 3164]], "hidden": false, "stamp": 1798000635473}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1798000636249}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "balance", "gold": 60, "sparkles": 6, "stamp": 1798000637193}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "reloaded", "gold": 60, "sparkles": 6, "count": 50, "stamp": 1798000637198}
+{"run": "saved", "version": "new", "n": 50, "i": 2, "variant": "standard", "event": "complete", "stamp": 1798000637201}
