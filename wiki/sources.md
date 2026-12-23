@@ -6,6 +6,20 @@
 
 # 자료 목록과 출처
 
+<a id="fairy-moods"></a>
+
+## 2026-12-23 · 세 요정의 성격과 표정 도감
+
+[게임 d8fa092fbcb7789682af27a13679afa0f9febb74](https://github.com/crazyjamy/dustgame/commit/d8fa092fbcb7789682af27a13679afa0f9febb74)의 실제 SVG와 표정 함수, CSS를 사용해 [기본 원화](design/art-icons.md#fairy-moods)와 [비교 화면](../docs/design-examples/fairy-moods/index.html)을 만들었다. Chrome 320·375·1080px에서 감정 8종과 52px 보기, 저속 재생, 정지 원화를 확인했다.
+
+첫 `npm test`에서 새 모듈의 버전 누락으로 1,174개 통과, 1개 실패, 건너뜀 0개. 버전 표기 수정 후 최종 `npm test` 1,175개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. 공개 73은 유지했다.
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 별도 저장 기록과 실제 진입 버튼을 사용했다. Chrome 한국어 375px와 영어 1280px에서 다음 결과를 확인했다.
+
+- 마지막 접속을 2분 전으로 설정한 기록에서 모아는 설렘, 루미는 기쁨, 나리는 수줍음을 보였다. 솔라 두 마리를 끌어서 합친 후 결과 창을 닫으면 각각 놀람·설렘·뿌듯함으로 바뀌었다.
+- [모아 골드 수령](../docs/design-examples/fairy-moods/feelingProud375.png) 후 골드가 60에서 63으로 늘었다. 기쁨에서 뿌듯함, 평온, 심심함 순으로 바뀌었고 모션 감소 시 동작은 멈췄다.
+- [한국어 루미 귀환 보상](../docs/design-examples/fairy-moods/guide375.png)과 [영어 나리 설치물 임무 보상](../docs/design-examples/fairy-moods/guide1280.png)을 각각 받고 창을 닫자 해당 요정만 뿌듯함을 보였다. 반대 언어 조합과 실제 휴대폰은 미확인이다. 저장 형식과 지급 기준은 변경하지 않았다.
+
 <a id="room347"></a>
 
 ## 2026-12-23 · 3-47 보상 위치와 입력 지연 검사

@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [세 요정의 기본 원화와 성격](design/art-icons.md#fairy-moods) · [표정 도감 24종](../docs/design-examples/fairy-moods/index.html)
+
 2026-12-23 · [별과 골드의 움직임, 수령과 팝업 점검](sources.md#play1223) · [QA 진행 목록](qa.md#issues)
 
 2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
