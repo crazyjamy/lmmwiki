@@ -38,6 +38,8 @@
 
 ## 2026-12-23 · 세 요정의 손짓 비교
 
+위키 6c3d1b8에서 루미의 눈과 홍조를 수정한 뒤 [루미 표정 8종](../docs/design-examples/guide-gestures/lumi-poses.png)을 동작별 대표 시점에서 캡처했다.
+
 위키 dea47c5의 비교 화면에서 눈과 볼을 캐릭터별로 다시 그렸다. 세 요정의 기본 SVG와 동작별 대표 자세를 새로 추출했다. 기존 표정 도감은 이전 버전 자료로 유지한다.
 
 [동작 비교 화면](../docs/design-examples/guide-gestures/index.html)은 게임 테스트판 d8fa092의 표정과 위키 613750c의 모아 동작을 바탕으로 만들었다. 루미와 나리의 기본 원화는 첫 프레임에서, [비교표](../docs/design-examples/guide-gestures/poses.png)는 감정별 대표 시점에서 추출했다.
