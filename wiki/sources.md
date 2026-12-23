@@ -6,6 +6,42 @@
 
 # 자료 목록과 출처
 
+<a id="room357"></a>
+
+## 2026-12-23 · 3-57 공개 77 배포 확인
+
+[배포 이력](release-history.md#public77) · [커밋별 원본](../raw/2026-12-23-room357/commits.txt) · [검사 기록](../raw/2026-12-23-room357/checks.txt) · [화면 좌표](../raw/2026-12-23-room357/public.jsonl)
+
+- [공개판](https://crazyjamy.github.io/dustgame/)에서 VERSION.json의 1.13.81-92fca33b-public.77과 game-0fa75073427e8ddf.mjs, dust·monthly-sky·live-star-motion의 room77 캐시 값을 확인했다. npm run build:web 및 npm test 통과. 공개판 1,160건과 병합 테스트판 1,206건 모두 실패·건너뜀 0건.
+- 배포 전 공개 76 → 77 → 76으로 같은 임시 저장을 열었다. 1마리 390px, 9마리 320·390px, 24마리 390px, 50마리 390·1280px에서 교감과 수령 후 재화·별·재료·설치물·탐험 기록이 유지됐다.
+- 공개 주소의 Chrome 390px에서 일반 시작 → 솔라 선택 → 한 번 더 톡 → 답례 → 골드 60→61 → 새로고침 후 61 유지와 DEV 메뉴 미노출을 확인했다. [320px 영어 동작 줄이기](../raw/2026-12-23-room357/en320.png)와 [1280px 영어 효과 끔](../raw/2026-12-23-room357/en1280.png)에서 설정 복원과 터치·키보드 답례를 확인했다.
+- [움브라 수령 화면](../raw/2026-12-23-room357/umbra.png) · 공개 주소의 별도 브라우저에 임시 50마리 기록을 넣었다. 390px 너비에서 높이를 660→790→844px로 바꿔도 골드는 별 위 52px에 있었다. 바닥 반짝이를 받은 자리에 다른 별의 반짝이가 나타나 140ms 후 다시 눌렀다. 반짝이는 6→7로 한 번만 늘었고 새로고침 후 골드 88·반짝이 7을 유지했다.
+- [실제 아이폰 Safari 측정](../raw/2026-12-23-room357/iphone.jsonl) · 공개 77과 같은 로컬 빌드를 402×714에서 합성 입력으로 검사했다. 움브라와 골드 거리 52px, 수령 후 5회 재로딩에서 선택과 88·7 유지. 첫 교감 입력부터 두 번째 화면 갱신 콜백까지 114ms, 최대 프레임 간격 62ms였다. 솔라 Lv.1의 안내와 선택 창 간격은 168px였다. [공개판 Chrome 높이 변경](../raw/2026-12-23-room357/solar.png)에서 714→790→714px로 바꿔도 최소 26px가 남았고 답례했다. 실제 Safari 주소창을 직접 접고 펴는 검사는 남아 있다.
+- [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · b8d1d69의 Vercel 성공과 game-49383ef83f81bfd0 확인. 일반 골드 61 재로딩 → DEV 50마리에서 60·6→91·7 → 종료 후 일반 61·6 유지.
+
+<a id="nari-phase5"></a>
+
+## 2026-12-23 · 나리 5단계 첫 화면 사용성 (테스트판)
+
+[게임 016e73c](https://github.com/crazyjamy/dustgame/commit/016e73cad46bc99d5cb7306a22748a42bed67912) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/CThLZSRc1yAqpd6foMMNNSEttD1K) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=016e73c)과 npm run build:web의 game-49383ef83f81bfd0.mjs 일치. 공개 게임 미변경.
+
+- npm test 1,206건 통과, 실패·건너뜀 0. npm run test:design:browser 10건 통과. 초기 디자인 검사에서 지적한 고정 터치 크기를 공통 토큰으로 바꾸고 보상 문구 기대값, 테스트의 가구 공간 조건과 펼치기 대기 처리를 수정했다.
+- 배포 주소에서 node scripts/check-nari-focus.mjs 28건 통과. Chrome 격리 기록으로 입장 → 나리. 320×480 한국어, 320×568 영어, 375×667 한국어, 1280×600 영어에 각각 신규·합치기·고리·탐험·지정 목표·장 보상·마지막 기억을 확인했다. 주 버튼 1개, 높이 44px 이상, 첫 진입 스크롤 0, 가로 초과 0. [변경 전 20건](../raw/2026-12-23-nari-phase5/before.txt) · [배포판 28건](../raw/2026-12-23-nari-phase5/preview.txt).
+- 배포판에서 node scripts/check-nari-scroll.mjs 터치·휠 12건, node scripts/check-nari-journey.mjs 첫 귀환 4건, node scripts/check-nari-growth.mjs 성장 4건, node scripts/check-nari-rewards.mjs 보상 4건 통과. 고마움 수령 후 반짝이 6 → 9, 재접속 후 9 유지와 수령 버튼 제거도 확인했다. 실제 iPhone Safari, DEV 전환과 사용자 인지 시간은 측정하지 않았다.
+
+<a id="guide-review"></a>
+
+## 2026-12-23 · 요정 모션 6단계와 나리 축하 동작
+
+[단계별 계획](design/motion.md#guide-review) · [실제 화면](design/art-icons.md#nari-clap) · [게임 84edc52](https://github.com/crazyjamy/dustgame/commit/84edc528e6dfad7e39466d96589f288d9a9c2ae0)
+
+프로젝트 담당자가 요청한 공개 전 단계별 검토를 바탕으로 작성했다. 2~6단계의 세부 동작과 판정 방식은 제안이다. 1단계는 테스트판의 기존 임무 수령 성공 신호를 사용한다. [나리 임무 진행 표시](nari-missions.md#nari-phase4)와 별개로 방 안의 나리만 바뀐다.
+
+- npm test 1,203 통과, 실패 0, 건너뜀 0. npm run test:design:browser 한영 5개 너비 10조합 통과. npm run build:web 성공. Vercel 성공과 일반 테스트판의 game-95266485e2dda53d.mjs 파일명, dust-growth.css 일치를 확인했다. 공개 76은 변경하지 않았다.
+- [검사 코드](../raw/2026-12-23-guide-review/nariclap.mjs)를 게임 폴더에서 node nariclap.mjs 뒤에 일반 테스트 주소를 붙여 실행했다. 독립 브라우저에 합칠 별 한 쌍을 준비하고 시작 → 나리 → 합치기 → 첫 이야기 → 오늘 → 행성 고리 수령 → 안내 닫기 → 방 복귀 → 새로고침으로 검사했다. 처음 로컬 새로고침 때 시작 화면에서 대기 시간이 초과되어 재진입 버튼을 누르는 절차를 추가했다.
+- [배포 후 결과](../raw/2026-12-23-guide-review/narilive.log) · 375 한국어와 1280 영어에서 두 손의 박수 키프레임, 윙크, 버튼 영역 유지를 확인했다. 320 영어 동작 줄이기와 390 한국어 효과 간소화에서는 애니메이션 없이 정지 자세였다. 390에서는 저장 실패를 한 번 재현하고 보상 미지급과 재시도를 확인했다. 320·390·1280에서는 연속 두 번 눌러도 행성 고리 한 개만 저장됐다. 네 조건에서 새로고침 후 재축하가 없었다.
+- 같은 빌드에서 [대기](../raw/2026-12-23-guide-review/clap-idleproof.log), [모아 수령](../raw/2026-12-23-guide-review/clap-goldproof.log), [루미 복귀](../raw/2026-12-23-guide-review/clap-lumiproof.log)를 재검사했다. Chrome 화면 크기 기준이며 DEV와 실제 휴대폰, 나머지 임무별 수령 경로는 미확인이다.
+
 <a id="room356"></a>
 
 ## 2026-12-23 · 3-56 아이폰과 공개 후보 검증

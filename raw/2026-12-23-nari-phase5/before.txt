@@ -1,0 +1,20 @@
+320 ko new {"buttons":1,"top":298,"space":70,"height":44,"overflow":0,"scroll":0,"label":"무료로 별 만나기"}
+320 en new {"buttons":1,"top":298,"space":158,"height":44,"overflow":0,"scroll":0,"label":"Meet a star for free"}
+375 ko new {"buttons":1,"top":309,"space":246,"height":44,"overflow":0,"scroll":0,"label":"무료로 별 만나기"}
+1280 en new {"buttons":1,"top":339,"space":123,"height":44,"overflow":0,"scroll":0,"label":"Meet a star for free"}
+320 ko ring {"buttons":1,"top":411,"space":-43,"height":44,"overflow":0,"scroll":0,"label":"받아서 놓기"}
+320 en ring {"buttons":1,"top":411,"space":45,"height":44,"overflow":0,"scroll":0,"label":"Claim and place"}
+375 ko ring {"buttons":1,"top":422,"space":133,"height":44,"overflow":0,"scroll":0,"label":"받아서 놓기"}
+320 ko trip {"buttons":1,"top":266,"space":102,"height":44,"overflow":0,"scroll":0,"label":"탐험 수첩 열기"}
+320 en trip {"buttons":1,"top":266,"space":190,"height":44,"overflow":0,"scroll":0,"label":"Open trip journal"}
+1280 en ring {"buttons":1,"top":452,"space":10,"height":44,"overflow":0,"scroll":0,"label":"Claim and place"}
+375 ko trip {"buttons":1,"top":277,"space":278,"height":44,"overflow":0,"scroll":0,"label":"탐험 수첩 열기"}
+320 ko target {"buttons":1,"top":269,"space":99,"height":44,"overflow":0,"scroll":0,"label":"별 단서 보기"}
+320 en target {"buttons":1,"top":269,"space":187,"height":44,"overflow":0,"scroll":0,"label":"View star clues"}
+320 ko chapter {"buttons":1,"top":269,"space":99,"height":44,"overflow":0,"scroll":0,"label":"보상 받기"}
+1280 en trip {"buttons":1,"top":307,"space":155,"height":44,"overflow":0,"scroll":0,"label":"Open trip journal"}
+375 ko target {"buttons":1,"top":284,"space":271,"height":44,"overflow":0,"scroll":0,"label":"별 단서 보기"}
+320 en chapter {"buttons":1,"top":310,"space":146,"height":44,"overflow":0,"scroll":0,"label":"Claim reward"}
+375 ko chapter {"buttons":1,"top":284,"space":271,"height":44,"overflow":0,"scroll":0,"label":"보상 받기"}
+1280 en target {"buttons":1,"top":299,"space":163,"height":44,"overflow":0,"scroll":0,"label":"View star clues"}
+1280 en chapter {"buttons":1,"top":299,"space":163,"height":44,"overflow":0,"scroll":0,"label":"Claim reward"}

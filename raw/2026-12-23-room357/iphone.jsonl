@@ -1,0 +1,17 @@
+{"n": 50, "event": "start", "size": [402, 714, 3]}
+{"n": 50, "event": "round", "round": 1, "seconds": 8, "nodes": 3013, "phase": "prepare", "clicks": [114, 19], "p95": 17, "max": 62, "over50": 2}
+{"n": 50, "event": "placement", "star": {"x": 93, "y": 382, "hit": true}, "gold": {"x": 93, "y": 330, "hit": true}, "drop": {"x": 24, "y": 444, "hit": true}, "d": 52, "selected": 2, "initial": [60, 6]}
+{"n": 50, "event": "collected", "gold": 88, "sparkles": 7}
+{"n": 50, "event": "start", "size": [402, 714, 3]}
+{"n": 50, "event": "reload", "count": 1, "load": 1228, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"n": 50, "event": "start", "size": [402, 714, 3]}
+{"n": 50, "event": "reload", "count": 2, "load": 700, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"n": 50, "event": "start", "size": [402, 714, 3]}
+{"n": 50, "event": "reload", "count": 3, "load": 789, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"n": 50, "event": "start", "size": [402, 714, 3]}
+{"n": 50, "event": "reload", "count": 4, "load": 688, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"n": 50, "event": "start", "size": [402, 714, 3]}
+{"n": 50, "event": "reload", "count": 5, "load": 781, "gold": 88, "sparkles": 7, "selected": 2, "remaining": false}
+{"n": 1, "event": "start", "size": [402, 714, 3]}
+{"n": 1, "event": "hint", "gap": 168.125, "inside": true, "hit": true, "id": "crumb", "xp": 0}
+{"n": 1, "event": "round", "round": 1, "seconds": 9, "nodes": 440, "phase": "prepare", "clicks": [51, 20], "p95": 17, "max": 39, "over50": 0}

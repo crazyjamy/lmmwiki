@@ -1,0 +1,28 @@
+320 ko new {"buttons":1,"top":166,"space":202,"height":44,"overflow":0,"scroll":0,"label":"무료로 별 만나기"}
+320 en new {"buttons":1,"top":166,"space":290,"height":44,"overflow":0,"scroll":0,"label":"Meet a star for free"}
+375 ko new {"buttons":1,"top":177,"space":378,"height":44,"overflow":0,"scroll":0,"label":"무료로 별 만나기"}
+1280 en new {"buttons":1,"top":207,"space":255,"height":44,"overflow":0,"scroll":0,"label":"Meet a star for free"}
+320 ko pair {"buttons":1,"top":166,"space":202,"height":44,"overflow":0,"scroll":0,"label":"합칠 두 별 확인하기"}
+320 en pair {"buttons":1,"top":188,"space":268,"height":44,"overflow":0,"scroll":0,"label":"Review the pair"}
+375 ko pair {"buttons":1,"top":177,"space":378,"height":44,"overflow":0,"scroll":0,"label":"합칠 두 별 확인하기"}
+1280 en pair {"buttons":1,"top":207,"space":255,"height":44,"overflow":0,"scroll":0,"label":"Review the pair"}
+320 en ring {"buttons":1,"top":300,"space":156,"height":44,"overflow":0,"scroll":0,"label":"Claim and place"}
+320 ko ring {"buttons":1,"top":300,"space":68,"height":44,"overflow":0,"scroll":0,"label":"받아서 놓기"}
+375 ko ring {"buttons":1,"top":311,"space":244,"height":44,"overflow":0,"scroll":0,"label":"받아서 놓기"}
+1280 en ring {"buttons":1,"top":341,"space":121,"height":44,"overflow":0,"scroll":0,"label":"Claim and place"}
+320 ko trip {"buttons":1,"top":166,"space":202,"height":44,"overflow":0,"scroll":0,"label":"탐험 수첩 열기"}
+320 en trip {"buttons":1,"top":166,"space":290,"height":44,"overflow":0,"scroll":0,"label":"Open trip journal"}
+375 ko trip {"buttons":1,"top":177,"space":378,"height":44,"overflow":0,"scroll":0,"label":"탐험 수첩 열기"}
+1280 en trip {"buttons":1,"top":207,"space":255,"height":44,"overflow":0,"scroll":0,"label":"Open trip journal"}
+320 en target {"buttons":1,"top":269,"space":187,"height":44,"overflow":0,"scroll":0,"label":"View star clues"}
+320 ko target {"buttons":1,"top":269,"space":99,"height":44,"overflow":0,"scroll":0,"label":"별 단서 보기"}
+320 en chapter {"buttons":1,"top":310,"space":146,"height":44,"overflow":0,"scroll":0,"label":"Claim reward"}
+320 ko chapter {"buttons":1,"top":269,"space":99,"height":44,"overflow":0,"scroll":0,"label":"보상 받기"}
+375 ko target {"buttons":1,"top":284,"space":271,"height":44,"overflow":0,"scroll":0,"label":"별 단서 보기"}
+1280 en target {"buttons":1,"top":299,"space":163,"height":44,"overflow":0,"scroll":0,"label":"View star clues"}
+320 en memory {"buttons":1,"top":308,"space":148,"height":44,"overflow":0,"scroll":0,"label":"Read final chapter"}
+320 ko memory {"buttons":1,"top":308,"space":60,"height":44,"overflow":0,"scroll":0,"label":"마지막 이야기 읽기"}
+375 ko chapter {"buttons":1,"top":284,"space":271,"height":44,"overflow":0,"scroll":0,"label":"보상 받기"}
+1280 en chapter {"buttons":1,"top":299,"space":163,"height":44,"overflow":0,"scroll":0,"label":"Claim reward"}
+375 ko memory {"buttons":1,"top":322,"space":233,"height":44,"overflow":0,"scroll":0,"label":"마지막 이야기 읽기"}
+1280 en memory {"buttons":1,"top":338,"space":124,"height":44,"overflow":0,"scroll":0,"label":"Read final chapter"}

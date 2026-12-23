@@ -174,6 +174,10 @@
 
 ## 최근 업데이트
 
+- 2026-12-23 · [나리 5단계](nari-missions.md#nari-phase5) · [작은 화면 전후 비교](design/screens.md#nari-phase5) · 테스트판
+
+2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/motion.md#guide-review) · [나리 축하 화면](design/art-icons.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
+
 - 2026-12-23 · [나리 4단계](nari-missions.md#nari-phase4) · [진행과 획득 화면](design/screens.md#nari-phase4) · 테스트판
 
 2026-12-23 · [세 요정의 호흡과 시선](design/motion.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)
@@ -225,6 +229,8 @@
 2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
+2026-12-23 · [공개 77 · 별 모션과 보상 배치](release-history.md#public77) · [3-57 검증](sources.md#room357)
 
 2026-12-23 · [3-56 아이폰 검증과 공개 범위](design/motion.md#room356) · [후보 파일과 실기기 기록](sources.md#room356)
 

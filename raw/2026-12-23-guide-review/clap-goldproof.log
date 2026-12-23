@@ -1,0 +1,10 @@
+live 390 simple {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":5.391021728515625,"gold":"63","disabled":true}
+live 375 batch {"mood":"proud","shade":"rgb(195, 102, 84)","anim":1,"gap":6.6541748046875,"gold":"63","disabled":true}
+live 360 single {"mood":"calm","shade":"rgb(173, 71, 107)","anim":0,"gap":174.4578857421875,"gold":"63","disabled":true}
+live 320 reduce {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 1280 batch {"mood":"proud","shade":"rgb(195, 102, 84)","anim":1,"gap":30.3563232421875,"gold":"63","disabled":true}
+390 PASS
+360 PASS
+320 PASS
+1280 PASS
+375 PASS

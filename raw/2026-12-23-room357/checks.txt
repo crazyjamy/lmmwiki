@@ -1,0 +1,50 @@
+공개 77 · npm test
+ℹ tests 1160
+ℹ suites 0
+ℹ pass 1160
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2303.049416
+
+테스트판 병합 · npm test
+ℹ tests 1206
+ℹ suites 0
+ℹ pass 1206
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2548.754125
+
+공개 76 → 77 → 76 저장 왕복
+realpublic76-9-320 PASS storage + pickups + reload [ 88, 7 ]
+realpublic76-9-390 PASS storage + pickups + reload [ 88, 7 ]
+realpublic76-24-390 PASS storage + pickups + reload [ 88, 7 ]
+realpublic76-50-390 PASS storage + pickups + reload [ 88, 7 ]
+realpublic76-50-1280 PASS storage + pickups + reload [ 88, 7 ]
+realpublic76-1-390 PASS storage + pickups + reload [ 91, 7 ]
+
+publiclive.cjs.out
+normal start [ 60, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal collected [ 61, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal reload ok
+public normal reload and DEV hidden PASS
+
+publicaccess.cjs.out
+320 EN settings reload and static interaction PASS
+1280 EN settings reload and static interaction PASS
+
+public.mjs.out
+realpublic77-50-390 under data-collect-gold [null,null,null]
+realpublic77-50-390 under data-daily-sparkle ["daily-sparkle",null,"1"]
+realpublic77-50-390 PASS storage + pickups + reload [ 88, 7 ]
+
+preview.out
+normal start [ 60, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal collected [ 61, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal reload ok
+DEV 50 rewards [ 60, 6 ] [ 91, 7 ]
+DEV exit normal preserved
+PASS Vercel normal and DEV reload
