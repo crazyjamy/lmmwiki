@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="room351"></a>
+
+## 2026-12-23 · 3-51 반짝이 수령과 교감 연속 검사
+
+[QA-028](#qa028) 후속 · [변경 기준과 수치](design/motion.md#room351) · [154e676](https://github.com/crazyjamy/dustgame/commit/154e6764d81805ec036be739e2e7a5575c3b580e) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- web/dust.mjs에서 낙하 개수와 연출 종료 시점, 별 선택 시 보상 배치를 조정했다. 기존 테스트에서 직접 호출 횟수를 확인하던 한 건을 새 호출 경로에 맞추고 재계산 없이 배치하는 검사를 추가했다. npm run build:web 및 npm test 1,179건 통과, 실패·건너뜀 0. Vercel success, game-a0b78c5f8fbf034d.mjs 일치.
+- node scripts/check-room-density.mjs flow와 이전 버전 8465984의 web 폴더로 [9·24·50마리 비교](../raw/2026-12-23-room351/flow2.jsonl)를 실행했다. 첫 낙하가 시작된 뒤 약 180ms에 1번 별의 반짝이를 받고 두 번째 화면 갱신 콜백에서 약 160ms 뒤 별을 눌렀다. 첫 1.6초의 프레임 간격을 기록하고 한 번 더 톡 → 복귀 → 도감 이동으로 마쳤다. 50마리만 순서를 바꿔 [3회씩 추가](../raw/2026-12-23-room351/repeat.jsonl)했다. old가 true인 행이 이전 버전이다.
+- [테스트판 격리 저장](../raw/2026-12-23-room351/flow.jsonl)에서도 세 밀집도에서 1번만 답하고 교감 진입 시 답례 정리, 60골드 유지와 반짝이 6→7, 도감 이동 뒤 임시 요소 제거를 확인했다. 일반 시작 → 골드 60→61 → 재진입 → DEV 50마리 60·6→91·7 → 종료 후 일반 61 유지. 친구 한 명의 응답과 영어 320·1280px 설정 복원 확인.
+- node scripts/check-room-density.mjs matrix [54개 조합](../raw/2026-12-23-room351/matrix.jsonl)과 node scripts/check-room-touch.mjs --arrival 및 --thanks 통과. iPhone은 잠겨 있어 실기기 검증은 보류했다. 공개 게임은 변경하지 않았다.
+
 <a id="public75"></a>
 
 ## 2026-12-23 · 공개 75 확인
