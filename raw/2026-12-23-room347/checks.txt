@@ -1,0 +1,80 @@
+build3
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-660190d33cecd2ef.mjs 1780177 bytes
+suite3
+ℹ tests 1173
+ℹ suites 0
+ℹ pass 1173
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 71891.086833
+latest
+390 {"points":[{"hit":true,"distance":58},{"hit":true,"distance":58}],"conflicts":[]}
+320 {"points":[{"hit":true,"distance":58},{"hit":true,"distance":58}],"conflicts":[]}
+1280 {"points":[{"hit":true,"distance":58},{"hit":true,"distance":58}],"conflicts":[]}
+last/deploy
+7738bfdcbb798552bc13012fb58b6df20534f678 success
+game-660190d33cecd2ef.mjs matched
+last/live.out
+normal start [ 60, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal collected [ 61, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal reload ok
+DEV 50 rewards [ 60, 6 ] [ 91, 7 ]
+DEV exit normal preserved
+PASS Vercel normal and DEV reload
+last/access.out
+320 EN settings reload and static interaction PASS
+1280 EN settings reload and static interaction PASS
+last/friend.out
+[ [ '1:2' ], [ 3, 2, 1 ], 60, 6 ]
+{ '1': { x: 50, y: -27.5 }, '2': { x: 62.8, y: -29.1 } }
+PASS one friend reply, records and balances unchanged
+delayoldgame
+times busyoldgame data-collect-gold [14116.89999999106]
+delayed {"start":"2","end":"1","interval":142.5,"handled":504}
+times busyoldgame data-daily-sparkle [14994.39999999106,15498.39999999106]
+result 6 8 [ 1, 2 ]
+busyoldgame PASS storage + pickups + reload [ 88, 8 ]
+last/delay
+times busybase data-collect-gold [7936.100000008941]
+delayed {"start":"2","end":"1","interval":141.8999999910593,"handled":504.3999999910593}
+times busybase data-daily-sparkle [8626,9130.5]
+result 6 7 [ 2 ]
+busybase PASS storage + pickups + reload [ 88, 7 ]
+last/move
+moved {"hit":true,"elapsed":142.90000000596046}
+times timing420 data-collect-gold [7772.0999999940395,7914.29999999702]
+times timing420 data-daily-sparkle [8583,9031.09999999404]
+result 6 8 [ 1, 2 ]
+timing420 PASS storage + pickups + reload [ 88, 8 ]
+livegeo
+preview-9-320 speech overlaps []
+preview-9-320 PASS
+preview-9-390 speech overlaps []
+preview-9-390 PASS
+preview-24-390 speech overlaps []
+preview-24-390 PASS
+preview-50-390 speech overlaps []
+preview-50-390 PASS
+preview-50-1280 speech overlaps []
+preview-50-1280 PASS
+preview-1-390 speech overlaps []
+preview-1-390 PASS
+resizefinal
+390 reply and reward restoration PASS
+resize, pagehide and visibility cleanup PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS
+friends
+390 one nearest friend, cleanup, records and balances PASS
+320 one nearest friend, cleanup, records and balances PASS
+1280 one nearest friend, cleanup, records and balances PASS
