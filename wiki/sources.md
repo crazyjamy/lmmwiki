@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="lumi-return"></a>
+
+## 2026-12-23 · 루미의 탐험 복귀 환영 · 테스트판
+
+[환영 동작 e9d2ba8](https://github.com/crazyjamy/dustgame/commit/e9d2ba8f120cf9150f8b615b4b1c9722e6177489) · [날개 끝 보정 da7a82d](https://github.com/crazyjamy/dustgame/commit/da7a82d39bb2e1079e104a24a54416a8c22318ff) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/FqBvjjZyLz4pBbCYYoMu6QcbMUrW) · [테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- npm test 최초 1,183건, 후속 변경을 포함한 최종 1,187건 통과. 모두 실패·건너뜀 0건. npm run test:design:browser 한영 5개 너비 10조합 및 npm run build:web 통과. 최종 테스트 주소의 game-81b0cbdac45745ce.mjs와 dust-growth.css가 로컬 빌드와 일치했다.
+- [Chrome 검사 코드](../raw/2026-12-23-lumi-return/lumiproof.mjs)를 게임 루트에서 node lumiproof.mjs 뒤에 테스트 주소를 붙여 실행했다. 새 브라우저 컨텍스트마다 완료된 지정 탐험 저장을 준비했다. [최종 결과](../raw/2026-12-23-lumi-return/lumiverified.log).
+- [375 한국어](../raw/2026-12-23-lumi-return/live-lumi-375.png)와 [1280 영어](../raw/2026-12-23-lumi-return/live-lumi-1280.png)에서 시작 → 루미 → 지정 탐험 보상 받기 → 결과 창 닫기 → 환영 → 기본 자세 복귀를 확인했다. 수령 전과 결과 창 안에서는 환영하지 않았다. 첫 배포의 375 새로고침 검사에서 한 차례 대기 시간이 초과됐다. 후속 검사와 최종 배포에서는 65골드 유지, 환영 재생 및 보상 버튼 중복 없음이 확인됐다.
+- 360에서 받지 않고 닫기, 350에서 테스트 저장 쓰기 실패를 재현해 환영이 나오지 않음을 확인했다. [320 동작 줄이기](../raw/2026-12-23-lumi-return/live-lumi-320.png)와 [390 효과 간소화](../raw/2026-12-23-lumi-return/live-lumi-390.png)에서는 별 애니메이션 없이 자세와 색만 바뀌었다. 실기와 탐험 출발부터의 자연 대기, 다른 탐험 경로는 미확인이다. 공개판은 변경하지 않았다.
+
 <a id="nari-phase2"></a>
 
 ## 2026-12-23 · 나리 2단계와 QA-031 (테스트판)

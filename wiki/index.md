@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/art-icons.md#lumi-return) · [검증 기록](sources.md#lumi-return)
+
 - 2026-12-23 · [나리 2단계](nari-missions.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
 
 2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources.md#public76)
