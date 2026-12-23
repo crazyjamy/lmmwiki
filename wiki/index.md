@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-23 · [나리 2단계](nari-missions.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
+
 2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources.md#public76)
 
 2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/art-icons.md#moa-gold) · [플레이 검증](sources.md#moa-gold)

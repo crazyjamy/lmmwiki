@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="nari-phase2"></a>
+
+## 2026-12-23 · 나리 2단계와 QA-031 (테스트판)
+
+[게임 00269ab](https://github.com/crazyjamy/dustgame/commit/00269ab411e7dce227ccbfc96fcd76f2044a9183) · [Vercel success](https://vercel.com/star-1fcf/dustgame-web/8dqduwG8Cp54AjsgHg6KD7pfdRAG) · [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=00269ab-2)에서 npm run build:web 결과 game-81b0cbdac45745ce.mjs 일치. 공개판 변경 없음.
+
+- npm test 1,187 통과, 실패·건너뜀 0. npm run test:design:browser 10건 통과. 초기 작업 폴더 의존성·버전 경로 및 테스트 보완 후 최신 루미 변경을 포함해 다시 실행했다.
+- 배포 주소에서 node scripts/check-nari-journey.mjs 4건 통과. Chrome 375·390 한국어, 320·1280 영어. 별 한 쌍이 있는 격리 기록으로 입장 → 나리 → 합치기 → 첫 이야기 → 고리 연속 클릭 → 탐험 출발 → 브라우저 시간 23초 진행 → 귀환 보상 → 재접속. 읽음 1편, 고리 1개, 귀환 1회, 골드 65 유지. 390에서 저장 실패를 한 번 모의했을 때 연출과 지급이 없었고 재시도에 성공했다. 320은 동작 줄이기. 화면 캡처 폴더 충돌을 해결하고 재실행했다.
+- node scripts/check-nari-scroll.mjs 배포 주소 12건 통과. 새 기록의 첫 진입과 별도 모의 기록에서 수령 전후를 비교했다. 고마움 수령으로 반짝이 6 → 9, 재접속 후 9 유지와 수령 버튼 없음 확인. QA-031 항법 비콘은 363·320·1280에서 위 12px, 아래 16px, 높이 44px, 가로 초과 0px.
+- 실제 기기 Safari, 사용자 인지 시간, DEV 전환은 이번 브라우저 점검에서 제외했다. [화면](design/screens.md#nari-phase2)
+
 <a id="room353"></a>
 
 ## 2026-12-23 · 3-53 장시간 교감 검사
