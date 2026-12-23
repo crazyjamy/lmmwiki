@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="guide-room"></a>
+
+## 2026-12-23 · 방에서 만나는 세 요정 적용 제안
+
+[테스트판의 감정 처리](https://github.com/crazyjamy/dustgame/blob/6c4f1047f5af434b1dab66808ebe28cd138cbcf4/web/fairy-moods.mjs)와 [성공 신호](https://github.com/crazyjamy/dustgame/blob/6c4f1047f5af434b1dab66808ebe28cd138cbcf4/web/dust.mjs)를 확인했다. 로컬 Chrome 375×812 한국어 테스트 저장에서 시작 버튼 → 방 → 모아 골드 수령 시 60에서 63골드가 되고 모아만 기쁨에서 뿌듯함으로 바뀌었다. 기존 코드에서 node --test tests/fairy-moods.test.mjs 3건 통과, 실패와 건너뜀 0건.
+
+[방 배경](../docs/design-examples/guide-room/room.png)은 같은 테스트판에서 요정 버튼을 가리고 캡처했다. [적용 시안](../docs/design-examples/guide-room/index.html)은 여기에 위키 fa7242f의 동작과 고정 배지를 올렸다. 배지를 피하도록 위치를 소폭 조정했다. Chrome 320·375·1024px에서 상황 6개와 요정 선택, 동작 줄이기, 일시정지·배속·구간 이동을 검토했다. 실제 탐험 복귀와 임무 수령은 코드 경로만 확인했다. 게임 소스 변경과 Vercel 배포는 없었다.
+
 <a id="room352"></a>
 
 ## 2026-12-23 · 3-52 밀집된 방의 교감 시작 시간

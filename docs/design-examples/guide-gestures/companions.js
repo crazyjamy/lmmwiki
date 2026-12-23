@@ -224,8 +224,9 @@ function lightTrail(n,t,k,moon){
   transform(spot,`translate(${x} ${y}) scale(${.3+.75*opacity})`);
  }
 }
-function drawCompanions(t,k,blink){
+function drawCompanions(t,k,blink,only){
  companions.forEach((pair,i)=>{
+  if(only!==undefined&&only!==i)return;
   const moon=i===0;
   const v=guideMotion(t,k,moon);
   const cue=lightCue(t,k,moon?'lumi':'nari');

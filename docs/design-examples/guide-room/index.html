@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>방에서 만나는 세 요정 · 적용 시안</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1121;color:#f2f4ff;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}
+main{display:grid;grid-template-columns:375px minmax(310px,410px);justify-content:center;align-items:center;gap:4vw;min-height:100vh;padding:24px}
+.room{position:relative;width:100%;aspect-ratio:375/812;background:center/cover url(room.png);border-radius:24px;box-shadow:0 0 0 1px #34405e;overflow:hidden}
+button{background:#202a45;color:inherit;font:inherit;border:1px solid #374668;border-radius:14px;min-height:44px;padding:7px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #fff1af}
+.room button{position:absolute;background:none;border:0;padding:0;width:13.867%;aspect-ratio:1;min-height:0}
+svg{width:100%;display:block;overflow:visible}
+#moonMini{left:83.73%;top:8.62%}#tiny{left:80.8%;top:72.12%}#planetMini{left:82.4%;top:84.4%}
+.room button:after{content:attr(data-count);position:absolute;right:-3px;top:-3px;background:#ffdc97;border-radius:50%;color:#231d25;width:18px;line-height:18px;font-size:12px;font-weight:750}
+.room #planetMini:after{top:-9px;right:-4px}.room #tiny:after{right:-8px;background:none;color:#d5dcea}
+.info{display:grid;gap:16px}nav,.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+button[aria-pressed=true]{background:#ffe1ab;color:#322032;border-color:#ffe1ab}
+a{color:#b8cafe;text-underline-offset:4px}h1,h2,p{margin:0}h1{font-size:30px}h2{font-size:19px;color:#ffdfa1}
+small{color:#abbadc}header{display:flex;justify-content:space-between;font-size:14px}
+.detail{border-radius:22px;background:#1b233c;padding:18px;min-height:290px}
+.zoom{width:142px;margin:0 auto 12px}.detail p{font-size:15px;color:#d3ddfc;margin-top:6px}
+input{width:100%;accent-color:#ffda94}output{font-variant-numeric:tabular-nums;text-align:center}
+@media(max-width:790px){
+main{display:flex;flex-direction:column-reverse;gap:14px;padding:12px;justify-content:flex-end}
+.info{width:min(100%,375px);gap:9px}.viewport{width:min(100%,375px);height:clamp(200px,calc(100svh - 422px),660px);overflow:auto;border-radius:18px;border:1px solid #34405e}.room{border-radius:0}h1{font-size:21px}
+.detail{min-height:100px;padding:10px}.zoom{float:left;width:76px;margin:4px 10px 0 0}h2{font-size:16px}.detail p{font-size:13px;margin:2px 0 0}
+nav,.tools{gap:5px}button{font-size:14px}small{font-size:12px}
+}
+</style>
+<main data-room-preview>
+<div class="viewport"><div class="room" aria-label="375px 테스트 방 배치">
+<button id="moonMini" aria-label="루미 복귀 반응" data-count="1"></button>
+<button id="tiny" aria-label="모아 골드 반응" data-count="◉"></button>
+<button id="planetMini" aria-label="나리 임무 반응" data-count="4"></button>
+</div></div>
+<section class="info">
+<header><a href="../../wiki/design/art-icons.html#guide-room">← 적용 방향</a><a href="../guide-gestures/index.html?v=light-1">8종 비교</a></header>
+<h1>방에서 만나는 세 요정</h1>
+<nav aria-label="상황 선택"></nav>
+<div class="detail">
+<div class="zoom"><div id="large"></div><div id="moon"></div><div id="planet"></div></div>
+<div aria-live="polite"><h2></h2><p></p></div>
+</div>
+<div class="tools"><button id="again">다시 보기</button><button id="pause">일시정지</button><button id="slower" aria-pressed="false">0.5배속</button></div>
+<input type="range" min="0" max="2700" step="1" value="0" aria-label="재생 위치">
+<small>테스트 방 캡처를 활용한 시안입니다. 방을 스크롤하거나 요정을 눌러 보세요. 재화와 배지는 고정돼요.</small>
+</section></main>
+<script src="../guide-gestures/companions.js?v=room-1"></script>
+<script src="../moa-gestures/moa.js?v=room-1"></script>
+<script src="room.js"></script></html>
