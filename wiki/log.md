@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="qa030"></a>
 
+## 2026-12-23 · 3-50 반짝이를 흘린 별의 답례
+
+[직접 수령 답례](design/motion.md#room350)를 테스트판에 적용했다. [수령 대상과 저장 검증](sources.md#room350)을 기록했다. 공개 게임은 유지했다.
+
 ## 2026-12-23 · 세 요정의 눈매와 볼터치
 
 [동작 비교 화면](../docs/design-examples/guide-gestures/index.html?v=faces-1)과 [기본 원화](design/art-icons.md#guide-gestures)에 루미의 부드러운 홍조, 나리의 사선, 모아의 별빛 주근깨를 반영했다. 입과 몸짓은 그대로 두었다. 게임 미반영.

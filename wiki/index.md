@@ -202,6 +202,8 @@
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
 
+2026-12-23 · [3-50 반짝이를 흘린 별의 답례](design/motion.md#room350) · [수령 대상과 저장 검증](sources.md#room350)
+
 2026-12-23 · [3-49 하루 반짝이 낙하와 안착](design/motion.md#room349) · [생성·재진입 검증](sources.md#room349)
 
 2026-12-23 · [3-48 별이 흘린 반짝이와 골드 분리](design/motion.md#room348) · [아이폰 및 저장 검증](sources.md#room348)
