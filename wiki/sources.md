@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="moa-gold"></a>
+
+## 2026-12-23 · 모아 골드 수령 반응 · 테스트판
+
+[게임 004ef93](https://github.com/crazyjamy/dustgame/commit/004ef9301e1e7a5ad21b840fa683eb32802bdc93) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/9H8ZXp85vD5Bo9GDG8CKCiA9Ki9X) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [원화와 동작](design/art-icons.md#moa-gold)
+
+- npm test 1,182건 통과, 실패 0, 건너뜀 0. 저장 실패, 개별·빈 수령, 중복 신호, 화면 재생성 회귀 검사를 포함한다. npm run test:design:browser 한영 5개 너비 총 10조합 통과. npm run build:web 성공. 테스트 주소에서 로컬과 동일한 game-e7cb254215ec5822.mjs를 확인했다.
+- [검사 스크립트](../raw/2026-12-23-moa-gold/goldproof.mjs)를 게임 작업 폴더 루트에서 node goldproof.mjs 뒤에 테스트 주소를 지정해 실행했다. [배포 후 결과](../raw/2026-12-23-moa-gold/moalive.log). 새 브라우저 컨텍스트에 모아를 보유한 테스트 저장을 넣고 시작 버튼부터 진행했다.
+- [375 한국어](../raw/2026-12-23-moa-gold/livemoa375.png)와 [1280 영어](../raw/2026-12-23-moa-gold/livemoa1280.png)에서 모두 받기 후 60 → 63골드, 모아의 금빛·별 반짝임과 기본색 복귀를 확인했다. 비활성 버튼을 다시 눌러도 금액이 유지되고 375에서 새로고침 후에도 63골드가 남았다.
+- [360 개별 동전](../raw/2026-12-23-moa-gold/livemoa360.png)에는 반응이 없었다. [320 동작 줄이기](../raw/2026-12-23-moa-gold/livemoa320.png)와 [390 효과 간소화](../raw/2026-12-23-moa-gold/livemoa390.png)는 금빛만 유지하고 별 애니메이션은 실행되지 않았다. Chrome 화면 크기 기준이며 실제 휴대폰, 자연 해금 및 저장 실패의 실기 재현은 미확인이다. 공개판 변경 없음.
+
 <a id="nari-plan-1"></a>
 
 ## 2026-12-23 · 나리 퀘스트 1단계 설계 (검토안)

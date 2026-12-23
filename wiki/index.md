@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/art-icons.md#moa-gold) · [플레이 검증](sources.md#moa-gold)
+
 2026-12-23 · [나리 퀘스트 1단계 설계 검토](nari-missions.md#nari-plan-1) · [100레벨 분기 점검](sources.md#nari-plan-1)
 
 2026-12-23 · [방에서 만나는 세 요정 적용 제안](design/art-icons.md#guide-room) · [여섯 상황 재생](../docs/design-examples/guide-room/index.html)
