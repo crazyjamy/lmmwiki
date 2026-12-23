@@ -1,0 +1,30 @@
+QA-029 측정 기록 (2026-12-23 design 정기 QA run-1319·run-1400에서 옮김)
+
+측정: Playwright + Chrome, 신규 저장, 시각 고정 2026-12-18T09:00Z, reducedMotion reduce.
+값: 헤더 아이콘(svg)과 .modal-body 콘텐츠 끝(padding 안쪽)의 거리(CSS px).
+  backIconDx  = ← 아이콘 왼쪽 - 본문 콘텐츠 왼쪽
+  closeIconDx = 본문 콘텐츠 오른쪽 - × 아이콘 오른쪽
+기대: 둘 다 0 (components.md#dialog-navigation "아이콘을 본문 좌우 끝에 맞춘다")
+
+대상: 공개 72 실서버(9c8588d, 1.13.81-000fbc06-public.72), 테스트판 81c0602·a014c69 배포본
+
+설정 최상위와 하위 7종(성장 지도, 처음 안내, 소리, 설치물 효과, 성장과 골드, 자세한 설명, 라이선스)
+  폭      320 375 390 430 1280 1920
+  back     0   0   0   0    0    0
+  close   12  12  12  12   13   13   (ko·en, 두 빌드 동일)
+  예 ko 390: × 버튼 (330,71) 44×44, 아이콘 x 342~362, 본문 콘텐츠 16~374
+
+설정 밖 팝업(run-1400, 24개 환경, 두 빌드 동일)
+  별 상세(헤더 display:flex)            close 0
+  생활 수첩·나리·루미 수첩·별빛 창가·새 별 만나기(헤더 display:grid)  close 12
+  하위 화면 5종(함께 쓴 이야기, 어제의 별빛, 기린자리, 루미 수첩, 작은 재료 가방)  back 0, close 12
+
+DEV 포함 전체 화면(측정 v3 headerEdge, 테스트판 a014c69 552화면)
+  back 0건, close dx=12 22종 312화면
+  설정, 첫날 안내, 생활 수첩, 나리, 루미 수첩, 마지막 관측, 별빛 공방, 성장 지도, 함께 쓴 이야기, 별 이야기, 합치기 결과 등
+
+계산된 스타일(ko 390 라이선스): #modal .modal-heading > .close margin-right -12px 적용, .modal-heading display grid.
+판단: grid 항목은 칸 시작에 정렬되어 끝쪽 음수 여백이 위치를 바꾸지 못한다. 별 상세(flex)에서는 같은 규칙이 효과를 낸다.
+
+이전: 공개 70(12-22)에는 × 버튼에 배경 상자가 있었고 상자 오른쪽 끝이 본문 끝(374px)에 맞았다(ko390-settings-public70.jpg). 공개 72에서 배경을 없애며 아이콘이 12px 안쪽에 남았다.
+원자료: DG-QA-results/2026-12-23/design/run-1319/dialog-nav, run-1400/dialog-nav2, run-1400/preview-deploy/집계.txt

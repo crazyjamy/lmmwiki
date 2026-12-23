@@ -193,6 +193,18 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 - npm test 1,156건 통과, 실패 0, 건너뜀 0. npm run build:web 통과. node scripts/check-room-touch.mjs 기본 및 --friends에서 320·390·1280px 통과. 로컬 1·9·24·50마리 수령과 다시 불러오기를 확인했다.
 - 일반 진입 → 솔라 교감 → 골드 수령 → 새로고침에서 60 → 61을 확인했다. DEV 50마리에서 두 보상을 받은 뒤 91·7, 종료 후 일반 기록 61·6을 확인했다. 친구 답례와 320·1280px 영문 정적 교감 검사도 통과했다.
 
+<a id="qa029"></a>
+
+## 2026-12-23 · 팝업 헤더 × 아이콘 정렬
+
+프로젝트 담당자 직접 제보 요청. 12-23 정기 디자인 QA(design run-1319·run-1400)가 임시 키로 보고한 건을 등록했다. [측정 기록](../raw/2026-12-23-qa029/measurements.txt)
+
+- **기준** · [팝업 헤더의 ←와 ×](design/components.md#dialog-navigation): 두 버튼은 44×44px, 아이콘 20px이며 아이콘을 본문 좌우 끝에 맞춘다.
+- **현상** · 공개 72 실서버와 테스트판에서 ← 아이콘은 본문 왼쪽 끝과 0px이다. × 아이콘은 본문 오른쪽 끝보다 모바일 12px, PC 12~13px 안쪽이다. [ko 390 라이선스](../raw/2026-12-23-qa029/ko390-licenses-before.png) · [en 1280](../raw/2026-12-23-qa029/en1280-licenses-before.png)
+- **범위** · 설정과 하위 7종, 생활 수첩, 나리, 루미 수첩, 별빛 창가, 새 별 만나기와 그 하위 화면, DEV 장면의 마지막 관측·공방·성장 지도·합치기 결과 등 22종이다. 헤더가 flex인 [별 상세](../raw/2026-12-23-qa029/ko390-star-detail-aligned.png)만 0px이다.
+- **원인** · [galaxy-theme-1.css 612행](https://github.com/crazyjamy/dustgame/blob/9c8588d/web/galaxy-theme-1.css#L612)의 `margin-inline-end` 음수 여백이 적용됐지만 `.modal-heading`이 grid라 버튼 위치가 바뀌지 않는다. 공개 70에서는 [배경 상자](../raw/2026-12-23-qa029/ko390-settings-public70.jpg)의 끝이 본문 끝에 맞았다. 공개 72에서 배경을 없애며 드러났다.
+- **조작** · 44px 터치 영역과 ←·Esc·브라우저 뒤로가기·× 동작은 24개 환경에서 정상이다.
+
 <a id="qa028"></a>
 
 ## 2026-12-23 · 골드와 반짝이 위치
