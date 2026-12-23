@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public74"></a>
+
+## 2026-12-23 · 공개 74 · 개별 골드와 팝업 닫기 정렬
+
+프로젝트 담당자가 별 교감과 분리 가능한 수정만 승인했다. [골드 동기화](qa-2026-12.md#closed-qa-027-2026-12-23)와 [팝업 정렬](qa-2026-12.md#closed-qa-029-2026-12-23)을 공개했다. 별 교감과 보상 재배치, 요정 변경, DEV 도구는 제외했다. [QA-026·028](qa.md#issues)은 남아 있다.
+
+- [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-5c968835-public.74 · [빌드 및 캐시 b645969](https://github.com/crazyjamy/dustgame/commit/b645969) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51266362836) · [실서버 검사](sources.md#public74)
+- [테스트판 병합 02168cf](https://github.com/crazyjamy/dustgame/commit/02168cf). 병합 직전 d8fa092와 파일 차이 없음. Vercel 성공.
+
 <a id="public73"></a>
 
 ## 2026-12-23 · 공개 73 · 은하계 성장과 이야기

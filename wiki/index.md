@@ -174,11 +174,19 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources.md#public74)
+
+2026-12-23 · [모아 손짓과 몸짓 8종](design/art-icons.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)
+
+2026-12-23 · [세 요정의 기본 원화와 성격](design/art-icons.md#fairy-moods) · [표정 도감 24종](../docs/design-examples/fairy-moods/index.html)
+
 2026-12-23 · [별과 골드의 움직임, 수령과 팝업 점검](sources.md#play1223) · [QA 진행 목록](qa.md#issues)
 
 2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
+2026-12-23 · [3-48 별이 흘린 반짝이와 골드 분리](design/motion.md#room348) · [아이폰 및 저장 검증](sources.md#room348)
 
 2026-12-23 · [3-47 솔라 보상 거리와 연속 수령 개선](design/motion.md#room347) · [지연 입력 재현](sources.md#room347)
 

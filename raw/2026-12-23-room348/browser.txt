@@ -1,0 +1,45 @@
+390 {
+  x: 105.296875,
+  y: 597.03125,
+  id: 'dailySparkleDrops',
+  hit: true,
+  error: 0.003416950248359634
+}
+390 {
+  x: 105.296875,
+  y: 597.03125,
+  id: 'dailySparkleDrops',
+  hit: true,
+  error: 0.003416950248359634
+}
+320 {
+  x: 86.390625,
+  y: 443.9375,
+  id: 'dailySparkleDrops',
+  hit: true,
+  error: 0.01782799823314235
+}
+320 {
+  x: 86.390625,
+  y: 443.9375,
+  id: 'dailySparkleDrops',
+  hit: true,
+  error: 0.01782799823314235
+}
+1280 {
+  x: 341.546875,
+  y: 604.484375,
+  id: 'dailySparkleDrops',
+  hit: true,
+  error: 0.011829239451423258
+}
+1280 {
+  x: 341.546875,
+  y: 604.484375,
+  id: 'dailySparkleDrops',
+  hit: true,
+  error: 0.011829239451423258
+}
+390 {"points":[{"floor":false,"hit":true,"distance":52},{"floor":true,"hit":true,"distance":72}],"conflicts":[]}
+320 {"points":[{"floor":false,"hit":true,"distance":52},{"floor":true,"hit":true,"distance":140}],"conflicts":[]}
+1280 {"points":[{"floor":false,"hit":true,"distance":52},{"floor":true,"hit":true,"distance":217}],"conflicts":[]}

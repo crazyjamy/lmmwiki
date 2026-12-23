@@ -6,6 +6,46 @@
 
 # 자료 목록과 출처
 
+<a id="room348"></a>
+
+## 2026-12-23 · 3-48 하루 반짝이 위치와 연속 수령
+
+[QA-028](#qa028) 후속 · [배치 원칙](design/motion.md#room348) · [8a946a6](https://github.com/crazyjamy/dustgame/commit/8a946a6f533eb103c42927e86af4bc783d9a581a) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- 재화와 모험의 하루 반짝이 정책 및 v1.4.1 기록과 web/daily-sparkles.mjs를 대조했다. 3-47에서는 web/dust.mjs가 저장된 좌표보다 현재 별 위치를 우선했다. 표시 기준과 web/star-directory.mjs의 충돌 처리를 수정했다.
+- 공개 74가 합쳐진 테스트판에서 npm run build:web, npm test 1,175건 통과, 실패·건너뜀 0. Vercel success, game-c885ca847772ec8b.mjs 일치. Chrome 일반 시작 → 골드 60에서 61 → 새로고침 → DEV 50마리 골드·반짝이 60·6에서 91·7 → 새로고침 → 종료 후 일반 61 유지. 친구 한 명 응답과 기록 유지, 영어 320·1280px 설정 복원과 동작 줄이기 확인.
+- node scripts/check-room-touch.mjs의 --floor, --pickups를 로컬과 배포 주소의 격리된 저장으로 확인했다. [화면 좌표](../raw/2026-12-23-room348/browser.txt). 320·390·1280px에서 별의 저장 위치를 옮겨 재진입해도 빈 곳의 드롭 중심은 동일했고, 1개 수령 후 골드 유지와 재진입 시 드롭 제거를 확인했다. 9마리 솔라 골드 중심 거리 52px. 로컬 --resize, --friends 및 [밀집도 54조합](../raw/2026-12-23-room348/matrix.jsonl) 통과(node scripts/check-room-density.mjs matrix).
+- [iPhone Safari 402×714](../raw/2026-12-23-room348/iphone.jsonl)에서 로컬 빌드와 임시 저장으로 9·24·50마리를 검사했다. 2번 별 교감 중 높이 변경 및 보상 숨김 → 복귀 후 골드 거리 52px → 골드와 반짝이 수령 → 같은 자리에서 132~133ms 후 1번으로 바뀐 버튼에 추가 클릭. 모두 2번만 차감되고 88골드·7반짝이로 마쳤다. 스크립트 입력이며 손가락으로 직접 누른 검사는 미실시. 구버전 대조 실행 중 임시 저장을 읽지 못해 전후 수치 비교는 제외했다.
+- 공개 74(b645969) 기반 로컬 통합 후보는 병합 표시와 길 찾기 CSS 버전을 정리한 뒤 npm run build:web, npm test 1,156건 통과, 실패·건너뜀 0. --floor와 --pickups 통과. 공개 게임에는 배포하지 않았다.
+
+<a id="public74"></a>
+
+## 2026-12-23 · 공개 74 확인
+
+[배포 이력](release-history.md#public74) · [전후 애니메이션과 12개 화면 측정](../raw/2026-12-23-public74/checks.txt). 테스트판, 로컬 공개 후보, 공개 웹에서 격리 프로필을 사용했다. 설정은 일반 시작 버튼부터, 개별 골드는 별 5마리의 임시 기록으로 확인했다. iPhone 18 Pro 실기기 Safari(402×714)에서는 로컬 공개 후보를 열어 자동 입력으로 ←와 × 간격 0px, 설정 복귀와 닫기, 골드와 별의 정지·재개를 확인했다. 공개판의 게임 JS와 저장 형식은 공개 73과 같다. CSS 두 파일과 진입 JS를 실제 주소에서 받아 후보와 바이트 단위로 대조했다. [이전 측정](#play1223)
+
+<a id="moa-gestures"></a>
+
+## 2026-12-23 · 모아 손짓과 몸짓 검토
+
+[게임 d8fa092의 기본 원화](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/icons.mjs)와 [표정](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/fairy-moods.mjs)을 바탕으로 [동작 8종](design/art-icons.md#moa-gestures)을 만들었다. [비교 화면](../docs/design-examples/moa-gestures/index.html)은 동작당 3.2초다. [대표 자세](../docs/design-examples/moa-gestures/poses.png)는 동작 줄이기 설정에서 보이는 장면을 추출했다.
+
+Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 기본 정지와 가로 넘침 여부를 확인했다. 375px에서 재생, 일시정지, 0.35배속, 반복 해제 후 종료와 재생 위치 이동을 확인했다. 휴대폰 실기기는 미확인이다. 위키 검토용이며 게임 변경과 배포는 없다.
+
+<a id="fairy-moods"></a>
+
+## 2026-12-23 · 세 요정의 성격과 표정 도감
+
+[게임 d8fa092fbcb7789682af27a13679afa0f9febb74](https://github.com/crazyjamy/dustgame/commit/d8fa092fbcb7789682af27a13679afa0f9febb74)의 실제 SVG와 표정 함수, CSS를 사용해 [기본 원화](design/art-icons.md#fairy-moods)와 [비교 화면](../docs/design-examples/fairy-moods/index.html)을 만들었다. Chrome 320·375·1080px에서 감정 8종과 52px 보기, 저속 재생, 정지 원화를 확인했다.
+
+첫 `npm test`에서 새 모듈의 버전 누락으로 1,174개 통과, 1개 실패, 건너뜀 0개. 버전 표기 수정 후 최종 `npm test` 1,175개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. 공개 73은 유지했다.
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 별도 저장 기록과 실제 진입 버튼을 사용했다. Chrome 한국어 375px와 영어 1280px에서 다음 결과를 확인했다.
+
+- 마지막 접속을 2분 전으로 설정한 기록에서 모아는 설렘, 루미는 기쁨, 나리는 수줍음을 보였다. 솔라 두 마리를 끌어서 합친 후 결과 창을 닫으면 각각 놀람·설렘·뿌듯함으로 바뀌었다.
+- [모아 골드 수령](../docs/design-examples/fairy-moods/feelingProud375.png) 후 골드가 60에서 63으로 늘었다. 기쁨에서 뿌듯함, 평온, 심심함 순으로 바뀌었고 모션 감소 시 동작은 멈췄다.
+- [한국어 루미 귀환 보상](../docs/design-examples/fairy-moods/guide375.png)과 [영어 나리 설치물 임무 보상](../docs/design-examples/fairy-moods/guide1280.png)을 각각 받고 창을 닫자 해당 요정만 뿌듯함을 보였다. 반대 언어 조합과 실제 휴대폰은 미확인이다. 저장 형식과 지급 기준은 변경하지 않았다.
+
 <a id="room347"></a>
 
 ## 2026-12-23 · 3-47 보상 위치와 입력 지연 검사
@@ -254,6 +294,12 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 - **범위** · 설정과 하위 7종, 생활 수첩, 나리, 루미 수첩, 별빛 창가, 새 별 만나기와 그 하위 화면, DEV 장면의 마지막 관측·공방·성장 지도·합치기 결과 등 22종이다. 헤더가 flex인 [별 상세](../raw/2026-12-23-qa029/ko390-star-detail-aligned.png)만 0px이다.
 - **원인** · [galaxy-theme-1.css 612행](https://github.com/crazyjamy/dustgame/blob/9c8588d/web/galaxy-theme-1.css#L612)의 `margin-inline-end` 음수 여백이 적용됐지만 `.modal-heading`이 grid라 버튼 위치가 바뀌지 않는다. 공개 70에서는 [배경 상자](../raw/2026-12-23-qa029/ko390-settings-public70.jpg)의 끝이 본문 끝에 맞았다. 공개 72에서 배경을 없애며 드러났다.
 - **조작** · 44px 터치 영역과 ←·Esc·브라우저 뒤로가기·× 동작은 24개 환경에서 정상이다.
+
+**테스트판 수정 검증** · [커밋 46af843](https://github.com/crazyjamy/dustgame/commit/46af843f8623c6bc70901fcab1774d351e47b342) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). 닫기 버튼을 grid 칸 끝에 정렬(`justify-self: end`)해 음수 여백이 바깥으로 작동하게 했다. 정본과 배포 조각에 같은 한 줄만 넣고 조각 경계를 유지했다. `npm test` 1,172개 통과, 실패·건너뜀 0개. 새 회귀 테스트는 수정 전 코드에서 실패한다. Vercel success, GitHub test success, 배포된 테마 CSS가 커밋과 일치했다.
+
+- 설정과 설정 밖 팝업 20개 화면 × 24개 환경에서 ← 0px, × 모바일 0px·PC 0~1px(반올림). Esc·브라우저 뒤로가기·× 동작과 44px 영역 유지. [ko 390 수정 후](../raw/2026-12-23-qa029/ko390-licenses-after.png) · [en 1280 수정 후](../raw/2026-12-23-qa029/en1280-licenses-after.png)
+- DEV 포함 552화면에서 헤더 정렬 어긋남 0종. 수정 전 배포 대비 새로 잡힌 화면 문제 0건. [측정 기록](../raw/2026-12-23-qa029/measurements.txt)
+- 미확인: 공개판 반영, 실기기, RTL. 공개 73 실서버는 수정 전 상태다.
 
 <a id="qa028"></a>
 

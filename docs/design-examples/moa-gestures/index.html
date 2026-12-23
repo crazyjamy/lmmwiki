@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모아의 손짓과 몸짓 · 동작 검토</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0d1122;color:#f5f2fe;font:16px/1.55 system-ui,sans-serif;margin:0;word-break:keep-all}
+main{max-width:960px;margin:auto;padding:32px 20px}a{color:#c1cefb;text-underline-offset:4px}
+header,.bar,nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header,.bar{justify-content:space-between}
+header,small,footer{color:#b6c1df;font-size:14px}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.05em;margin:22px 0 14px}
+button{font:inherit;color:inherit;background:#222b47;border:1px solid #3b4665;border-radius:16px;min-height:44px;padding:7px 16px;cursor:pointer}button[aria-pressed=true]{background:#ffe0ae;color:#281b32;border-color:#ffcc8a}
+button:hover{filter:brightness(1.2)}:focus-visible{outline:3px solid #ffdcb0;outline-offset:3px}
+section{background:linear-gradient(140deg,#212744,#161c32);border-radius:24px;padding:20px;margin:18px 0}
+.stage{padding-top:20px;display:grid;grid-template-columns:1fr 2fr 1fr;align-items:center;text-align:center}
+.stage svg,.stage img{display:block;margin:auto;max-width:100%}#actor{width:350px;overflow:visible}.stage img{width:122px}
+#mini{width:52px;height:52px;overflow:visible}.side{display:grid;gap:14px;justify-items:center;align-content:center}
+h2{font-size:21px;margin:4px 0;color:#ffdaa4}p{margin:0;color:#d2d9f0}
+.timeline{display:flex;align-items:center;gap:14px;margin:12px 0}input{width:100%;min-width:0;accent-color:#ffd392;height:36px;cursor:pointer}output{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px;color:#dce3ff}.bar button{font-size:15px}footer{margin-top:18px}
+@media(max-width:620px){main{padding:16px 12px}h1{margin:12px 0}button{padding:6px 12px;font-size:14px}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}nav button{padding:4px}section{padding:12px;margin:12px 0}.stage{grid-template-columns:1fr 1fr}.stage #large{grid-column:1/-1;grid-row:1}.stage #actor{width:min(64vw,246px)}.side{gap:7px;display:flex;align-items:center;justify-content:center}.stage img{width:54px}.side small{font-size:12px}.bar .row{gap:5px}.bar button{padding:6px 9px;font-size:13px}h2{font-size:18px;margin-top:12px}p{font-size:14px;min-height:44px}.timeline{margin:4px 0}header{font-size:13px}}
+</style>
+<main>
+<header><a href="../../wiki/design/art-icons.html#moa-gestures">← 원화와 아이콘</a><span>모션 검토안 · 게임 적용 전</span></header>
+<h1>모아의 손짓과 몸짓</h1>
+<nav aria-label="동작 선택"></nav>
+<section>
+<div class="stage">
+<div class="side"><img src="../fairy-moods/moa.svg" alt="모아 기본 원화"><small>기본 원화</small></div>
+<div id="large"></div>
+<div class="side"><div id="tiny"></div><small>게임 크기<br>52px</small></div>
+</div>
+<div aria-live="polite"><h2></h2><p></p></div>
+<div class="timeline"><input type="range" aria-label="재생 위치" min="0" max="3200" step="1" value="0"><output></output></div>
+<div class="bar"><div class="row"><button id="pause">일시정지</button><button id="again">처음부터</button></div><div class="row"><button id="slow" aria-pressed="false">0.35배속</button><button id="loop" aria-pressed="true">반복</button></div></div>
+</section>
+<footer>재생 막대를 움직이면 원하는 순간에 멈춥니다. 동작 줄이기를 사용하면 대표 자세부터 보여줍니다. <a href="../fairy-moods/index.html">세 요정 표정 도감</a></footer>
+</main>
+<script src="moa.js"></script>
+</html>
