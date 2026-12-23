@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="nari-next"></a>
 
+## 2026-12-23 · 3-49 하루 반짝이 낙하와 안착
+
+[볼 옆에서 바닥까지](design/motion.md#room349) 새 반짝이에만 짧은 연출을 적용했다. [테스트판 검증](sources.md#room349)과 4개 시점의 화면을 기록했다. 공개 게임 미반영.
+
 ## 2026-12-23 · 나리의 다음 행동 안내 (테스트판)
 
 [나리와 기능별 이동 경로](nari-missions.md#nari-next) · [출처](sources.md#nari-next). codex/vercel-preview `2c96507dfd20bb3b5c4415b11e5ee4d935a8ce63` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4AMWm59WnNcWYzECiiYmkrKW1JMN). 공개판 미반영.

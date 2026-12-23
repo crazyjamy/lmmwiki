@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="room349"></a>
+
+## 2026-12-23 · 3-49 하루 반짝이 생성 모션
+
+[QA-028](#qa028) 후속 · [연출 비교](design/motion.md#room349) · [8cbf0ff](https://github.com/crazyjamy/dustgame/commit/8cbf0ff3391123bdfbfe9835682b05cbcbf1d6e8) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- web/dust.mjs의 방 렌더링 및 날짜 갱신 시 생성 결과만 사용한다. web/dust.css의 버튼 생성마다 실행되던 등장 효과를 제거했다. 기존 반짝이와 골드의 지급·저장 정책은 유지했다.
+- 나리 안내 변경 2c96507을 포함해 web/index.html의 CSS 버전을 병합했다. npm run build:web 및 npm test 1,177건 통과, 실패·건너뜀 0. Vercel success와 game-0f41a4313ea23b41.mjs 일치 확인.
+- node scripts/check-room-touch.mjs --arrival과 동일한 Chrome 검사를 배포 주소에서도 수행했다. 격리된 저장에서 390px 솔라의 애니메이션을 네 시점에 정지해 버튼 위치와 크기가 동일함을 확인했다. 350ms에 정지 후 바닥 버튼 탭으로 반짝이만 1개 증가했고 재접속 시 중복이 없었다. 320px 시스템 동작 줄이기 및 390px 장식 효과 끄기는 0회, 1280px 50마리 방은 3회, 재진입은 모두 0회였다.
+- 배포 주소에서 --floor 시나리오로 별을 옮긴 뒤의 좌표 유지와 수령 후 저장을 320·390·1280px에서 확인했다. 일반 시작 → 골드 60에서 61 → 재접속 → DEV 50마리 골드·반짝이 60·6에서 91·7 → 종료 후 일반 61 유지. 친구 한 명 응답과 기록 유지 확인. 아이폰은 잠겨 있어 이번 단계의 실기기 검증은 보류했다. 공개 게임에는 배포하지 않았다.
+
 <a id="nari-next"></a>
 
 ## 2026-12-23 · 나리의 다음 행동 안내 (테스트판)
