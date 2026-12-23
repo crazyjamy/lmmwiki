@@ -13,9 +13,10 @@ const artwork=`<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fair
   <linearGradient id="fairy-fairy-1-plume" x2=".2" y2="1">
    <stop stop-color="#fff492"/><stop offset=".22" stop-color="#ff9760"/><stop offset=".51" stop-color="#9d406d"/><stop offset=".77" stop-color="#67316d"/><stop offset="1" stop-color="#ff9e69"/>
   </linearGradient>
-  <linearGradient id="fairy-fairy-1-arm" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="25" y2="41">
-   <stop stop-color="#ffdc8c"/><stop offset=".56" stop-color="#ff9e64"/><stop offset="1" stop-color="#f4797a"/>
-  </linearGradient>
+  <radialGradient id="fairy-fairy-1-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#ffefa9"/><stop offset=".29" stop-color="#ffbf60"/>
+   <stop offset=".74" stop-color="#f87a69"/><stop offset="1" stop-color="#ffbb7b"/>
+  </radialGradient>
  </defs>
  <g class="body">
   <g fill="url(#fairy-fairy-1-jelly)" stroke="#ffe7a3" stroke-width=".25">
@@ -45,10 +46,9 @@ const artwork=`<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fair
   <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
   <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/></g><g class="fairy-expression" transform="translate(20.25 25)"></g>
 </g></g>
- <g fill="none" stroke-linecap="round"><path class="armL" stroke="url(#fairy-fairy-1-arm)" stroke-width="3.35"/><path class="armR" stroke="url(#fairy-fairy-1-arm)" stroke-width="3.35"/></g>
   <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
- <g fill="url(#fairy-fairy-1-jelly)" stroke="#fff2b7" stroke-width=".28">
-  <ellipse class="handL" rx="3.15" ry="4.05"/><ellipse class="handR" rx="3.15" ry="4.05"/>
+ <g fill="url(#fairy-fairy-1-arm)" stroke="none">
+  <path class="armL"/><path class="armR"/>
  </g></g></svg>`;
 function expression(id,mood){
  const moa=id==='fairy',lumi=id==='keeper',ink=moa?'#431937':'#301d4d';
@@ -100,6 +100,26 @@ const transform=(el,v)=>el.setAttribute('transform',v);
 let selected=0,ms=0,paused=false,slow=false,loop=true,frame=0,last=0;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const duration=3200;
+// One closed contour per arm. Local +Y points from the palm to the shoulder.
+// When folded, follow the hand angle so crossing the shoulder cannot flip the arm.
+function armPose([x,y,angle],side,hips){
+ const dx=(side<0?16:28)-x,dy=39-y;
+ const length=Math.hypot(dx,dy),reach=ramp(length,2,7);
+ const extended=Math.atan2(-dx,dy)*180/PI;
+ const rotation=mix(angle,extended,reach);
+ const end=mix(1.55,length,reach),width=mix(2.66,1.85,reach);
+ const bow=side*(reach*Math.min(4.7,length*.34)+hips*.24);
+ const h=2.92,base=width*1.34;
+ const offset=bow*.32,curve=bow*.86;
+ // Match the tangent at both ends of the rounded shoulder.
+ const capX=offset-(curve-offset)*base/(end*.32);
+ const outline=`M${-h} 0
+  C${-h} -5.06 ${h} -5.06 ${h} 0
+  C${h} ${end*.4} ${curve+width} ${end*.68} ${offset+width} ${end}
+  C${capX+width} ${end+base} ${capX-width} ${end+base} ${offset-width} ${end}
+  C${curve-width} ${end*.68} ${-h} ${end*.4} ${-h} 0Z`;
+ return {outline,pose:`translate(${x} ${y}) rotate(${rotation})`};
+}
 function draw(time){
  const t=time/1000,k=selected;
  const a=envelope(t,.23,.84,2.22,2.93),lead=envelope(t,.08,.48,2.34,3.03);
@@ -145,17 +165,17 @@ function draw(time){
   case 5:{
    const rub=sin((t-.87)*PI*3.5)*envelope(t,.8,1,1.96,2.21);
    tilt=-8*lead;press=.055*a;y+=a*1.7;
-   to(left,14+1.2*rub,27-.9*rub,39+14*rub);
+   to(left,13+1.2*rub,26.5-.9*rub,39+14*rub);
    to(right,25,39,-45);starX+=1.8*a;gazeY=.4*a;break;
   }
   case 6:{
    const u=clamp((t-.8)/1.04),air=4*u*(1-u),load=pulse(t,.63,.26),catching=pulse(t,1.96,.23);
    const l=envelope(t,.15,.63,.86,1.5),r=envelope(t,1.21,1.79,2.04,2.87);
    starX=mix(20.5,6+30*u,envelope(t,.13,.65,2.04,2.83));
-   starY=37.5-3*(l+r)-18*air+2*(load+catching);
+   starY=37.5-4.2*(l+r)-18*air+2*(load+catching);
    starAngle=180*u;starSize=1-.2*(l+r)-.15*air;
-   to(left,6,38+2*load-2*pulse(t,.87,.18),56,l);
-   to(right,36,38+2*catching,-56,r);
+   to(left,6,38+2*load-2*pulse(t,.87,.18),-45,l);
+   to(right,36,38+2*catching,45,r);
    gazeX=(starX-20.5)*.15;gazeY=1.35*lead-2.8*air;
    tilt=4*(r-l);press=.06*(load+catching);feet=9*air;break;
   }
@@ -168,6 +188,8 @@ function draw(time){
  const lag=sin((t-.18)*PI/1.6)*2+((k===1)?(jump(t-.13)-jump(t))*2:0)+lean*.48;
  const blink=1-.95*pulse(t,2.98,.085);
  const expressive=t>.16&&t<2.79;
+ const hips=k===7?a:0;
+ const arms={armL:armPose(left,-1,hips),armR:armPose(right,1,hips)};
  for(const n of actors){
   transform(n.body,`translate(0 ${y}) `+around(22,43,lean,1+.5*press,1-press));
   transform(n.head,around(22,32,tilt));
@@ -175,11 +197,9 @@ function draw(time){
   transform(n.face,`translate(${gazeX} ${gazeY})`);
   transform(n.footL,around(20,44,-15+feet+4*sway));transform(n.footR,around(28,44,-22-feet-4*sway));
   transform(n['moa-star'],`translate(${starX-20.5} ${starY-37.5}) `+around(20.5,37.5,starAngle,starSize,starSize));
-  for(const [side,hand,dir] of [['L',left,-1],['R',right,1]]){
-   const [x,hy,angle]=hand,base=dir<0?16:29;
-   const bend=dir*(1.6+Math.max(0,37-hy)*.32+(k===7?6*a:0));
-   n['arm'+side].setAttribute('d',`M${base} 39 Q${(base+x)/2+bend} ${(39+hy)/2+1.6} ${x} ${hy}`);
-   transform(n['hand'+side],`translate(${x} ${hy}) rotate(${angle})`);
+  for(const side of ['armL','armR']){
+   n[side].setAttribute('d',arms[side].outline);
+   transform(n[side],arms[side].pose);
   }
   let mood=expressive?actions[k][3]:'calm';
   if(k===4&&t>1.58&&t<2.32)mood='peek';

@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [모아의 손목 경계 수정 전후](design/art-icons.md#moa-gestures) · [동작 확인](../docs/design-examples/moa-gestures/index.html?v=continuous-arm-1)
+
 2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources.md#public74)
 
 2026-12-23 · [모아 손짓과 몸짓 8종](design/art-icons.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)

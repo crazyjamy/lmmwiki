@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="public74"></a>
 
+## 2026-12-23 · 모아의 팔 윤곽 개선
+
+[손짓과 몸짓 검토안](design/art-icons.md#moa-gestures)의 손목 경계를 없애고 [수정 전후와 확인 결과](sources.md#moa-gestures)를 기록했다.
+
 ## 2026-12-23 · 3-48 하루 반짝이 위치 복원
 
 [별이 흘린 자리](design/motion.md#room348)를 기준으로 반짝이를 표시하고 골드는 별을 따라가게 했다. [테스트판과 iPhone 검증](sources.md#room348)을 기록했다. 공개 게임 미반영.

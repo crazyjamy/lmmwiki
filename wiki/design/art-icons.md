@@ -307,9 +307,11 @@
 
 ### 2026-12-23 · 모아의 손짓과 몸짓 8종 (검토안)
 
-[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html) · [기본 SVG](../../docs/design-examples/fairy-moods/moa.svg) · [제작 및 검증 기록](../sources.md#moa-gestures)
+손목을 가로지르던 밝은 선을 없애고 어깨부터 손끝까지 한 덩어리로 그렸다. 손끝의 밝은 금빛이 팔 쪽으로 부드럽게 이어진다. [수정 전 8종](../../docs/design-examples/moa-gestures/poses-before.png) · [수정 후 8종](../../docs/design-examples/moa-gestures/poses.png?v=continuous-arm-1)
 
-![인사, 만세, 두 손을 볼에 대기, 입 가리기, 손 사이로 보기, 눈 비비기, 별빛 던지고 받기, 허리에 손 얹기](../../docs/design-examples/moa-gestures/poses.png)
+[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=continuous-arm-1) · [기본 SVG](../../docs/design-examples/fairy-moods/moa.svg) · [제작 및 검증 기록](../sources.md#moa-gestures)
+
+![인사, 만세, 두 손을 볼에 대기, 입 가리기, 손 사이로 보기, 눈 비비기, 별빛 던지고 받기, 허리에 손 얹기](../../docs/design-examples/moa-gestures/poses.png?v=continuous-arm-1)
 
 모아의 머리와 몸통, 양팔과 손, 두 발, 꼬리, 별빛을 나눠 움직인다. 확대 화면과 52px 화면은 같은 순간을 보여 준다. 재생 막대를 움직이면 그 시점에 멈춘다.
 

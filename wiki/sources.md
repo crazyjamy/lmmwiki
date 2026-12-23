@@ -28,6 +28,8 @@
 
 ## 2026-12-23 · 모아 손짓과 몸짓 검토
 
+팔 윤곽 수정 · [초기 버전](https://github.com/crazyjamy/lmmwiki/blob/ac9b1f8/docs/design-examples/moa-gestures/moa.js)의 팔 선과 손 타원을 [연속된 곡선](../docs/design-examples/moa-gestures/moa.js)으로 교체했다. 8가지 동작을 각 7개 시점에서 비교하고 20ms 간격으로 회전 변화를 확인했다. 눈 비비기와 별빛 주고받기의 손 위치도 다듬었다. 검토 화면에서만 변경했다.
+
 [게임 d8fa092의 기본 원화](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/icons.mjs)와 [표정](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/fairy-moods.mjs)을 바탕으로 [동작 8종](design/art-icons.md#moa-gestures)을 만들었다. [비교 화면](../docs/design-examples/moa-gestures/index.html)은 동작당 3.2초다. [대표 자세](../docs/design-examples/moa-gestures/poses.png)는 동작 줄이기 설정에서 보이는 장면을 추출했다.
 
 Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 기본 정지와 가로 넘침 여부를 확인했다. 375px에서 재생, 일시정지, 0.35배속, 반복 해제 후 종료와 재생 위치 이동을 확인했다. 휴대폰 실기기는 미확인이다. 위키 검토용이며 게임 변경과 배포는 없다.
