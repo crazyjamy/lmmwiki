@@ -1,0 +1,43 @@
+375 batch [
+  [ 'nari', 'joy', undefined, undefined ],
+  [ 'keeper', 'calm', 'reply', '' ],
+  [ 'fairy', 'eager', 'wave', '' ]
+]
+390 nari [
+  [ 'nari', 'calm', undefined, undefined ],
+  [ 'keeper', 'calm', 'reply', '' ],
+  [ 'fairy', 'eager', 'wave', '' ]
+]
+1280 batch [
+  [ 'nari', 'joy', undefined, undefined ],
+  [ 'keeper', 'calm', 'reply', '' ],
+  [ 'fairy', 'eager', 'wave', '' ]
+]
+320 reduce [
+  [ 'nari', 'joy', undefined, undefined ],
+  [ 'keeper', 'calm', undefined, '' ],
+  [ 'fairy', 'bored', undefined, '' ]
+]
+320 PASS
+390 simple [
+  [ 'nari', 'joy', undefined, undefined ],
+  [ 'keeper', 'calm', undefined, '' ],
+  [ 'fairy', 'bored', undefined, '' ]
+]
+390 PASS
+360 absent [
+  [ 'nari', 'joy', undefined, undefined ],
+  [ 'keeper', 'eager', undefined, '' ]
+]
+360 PASS
+saved reward lamp
+380 PASS
+375 [ 'guide-open', '0' ]
+375 PASS
+1280 PASS
+Nari second exchange [
+  [ 'nari', 'calm', 'reply', undefined ],
+  [ 'keeper', 'calm', undefined, '' ],
+  [ 'fairy', 'eager', 'wave', '' ]
+]
+390 PASS

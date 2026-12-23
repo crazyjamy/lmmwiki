@@ -1,0 +1,5 @@
+{"width":402,"height":754,"gap":8.125,"hit":true}
+{"width":402,"height":714,"gap":168.125,"hit":true}
+{"width":402,"height":754,"gap":8.125,"hit":true}
+{"width":402,"height":714,"gap":168.125,"hit":true}
+reply OK

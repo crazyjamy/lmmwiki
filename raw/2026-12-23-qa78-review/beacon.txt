@@ -1,0 +1,12 @@
+game-6c5d9919b0b412ff.mjs
+before 402 { bottom: 16, gap: 12, height: 44, overflow: 0 }
+402 [ 1, 1 ] [ 1, 1 ]
+game-6c5d9919b0b412ff.mjs
+before 363 { bottom: 16, gap: 12, height: 44, overflow: 0 }
+363 [ 1, 1 ] [ 1, 1 ]
+game-6c5d9919b0b412ff.mjs
+before 320 { bottom: 16, gap: 12, height: 44, overflow: 0 }
+320 [ 1, 1 ] [ 1, 1 ]
+game-6c5d9919b0b412ff.mjs
+before 1280 { bottom: 16, gap: 12, height: 44, overflow: 0 }
+1280 [ 1, 1 ] [ 1, 1 ]

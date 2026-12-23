@@ -6,6 +6,71 @@
 
 # 자료 목록과 출처
 
+<a id="guide-greeting"></a>
+
+## 2026-12-23 · 세 요정 모션 4단계 검증
+
+[테스트판 2ce7ff1](https://github.com/crazyjamy/dustgame/commit/2ce7ff17f0002bdf34a3de655e26fe91b85f7085) · [점검표](design/motion.md#guide-review-4) · [확대 화면](design/art-icons.md#guide-greeting)
+
+- `web/fairy-moods.mjs`에서 모아와 상대 한 명이 같은 시작 시각을 쓴다. 기존 대기 순서를 따르고 화답이 다른 인사를 예약하지 않는다. `web/dust.mjs`에서 누르는 즉시 두 동작을 취소한다. 저장 형식과 보상 조건은 그대로다.
+- `npm test` 1,213건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10개 조합 통과. Vercel 성공과 테스트판 번들 `game-2b5967d512472c00.mjs`, CSS 일치를 확인했다.
+- [Chrome 검사 코드](../raw/2026-12-23-guide-greeting/pairproof.mjs)와 [배포판 결과](../raw/2026-12-23-guide-greeting/live-pair.log) · 별 두 개를 넣은 격리된 저장 상태에서 일반 진입 버튼을 눌렀다. 375px에서 루미가 답할 때 별을 눌러 인사를 취소하고 드래그 시선으로 전환했다. 390px에서 루미 다음 나리의 화답, 1280px 영어에서 자연 종료를 확인했다. 360px 모아 미보유, 320px 동작 줄이기, 390px 효과 간소화에서는 인사가 없었다.
+- 380px에서 모아의 손짓 중 나리 열기 → 받을 보상 펼치기 → 설치물 수령 → 저장된 보유 목록에 `lamp` 포함을 확인했다. 첫 검사에서 접힌 버튼을 기다리다 시간 초과가 발생해 목록을 여는 단계를 추가했다. [기존 조작 검사](../raw/2026-12-23-guide-gaze/gazeproof.mjs)와 [이번 결과](../raw/2026-12-23-guide-greeting/live-pair-gaze.log)에서 별 합치기, 배치, 루미 수첩 열기도 통과했다.
+- [비교 화면](../docs/design-examples/guide-greeting/index.html)은 같은 그림과 인사 코드를 사용하고 두 명을 나란히 배치해 대기 시간을 생략했다. 실기 검증과 장시간 관찰은 남아 있다.
+
+<a id="qa78-review"></a>
+
+## 2026-12-23 · 공개 78 솔라 교감과 나리 재검사
+
+[공개 78](release-history.md#public78) · [진행 목록](qa.md#issues) · [12월 해결 기록](qa-2026-12.md)
+
+- **솔라 Lv.1** · 아이폰 Safari에서 공개 78과 같은 game-6c5d9919b0b412ff 번들을 임시 주소로 열었다. 직접 누를 수 있도록 안내 대기 시간만 연장하고 자동으로 첫 인사를 시작했다. 화면은 주소창이 보일 때 402×714, 숨겼을 때 402×754였다. 말풍선과 선택 창 사이 간격은 각각 168px, 8px였다. 두 상태 모두 말풍선 전체가 보였고 중앙의 터치 대상이 일치했다. 두 높이 모두 직접 누른 뒤 답례를 확인했다. [실기기 기록](../raw/2026-12-23-qa78-review/safari.jsonl)
+- **공개 주소 교차 확인** · Chrome에서 기본 대기 시간으로 높이를 754→714→754→714px로 바꿨다. 최소 간격 8.125px, 마지막 탭과 답례 정상. [714px](../raw/2026-12-23-qa78-review/714.png) · [754px](../raw/2026-12-23-qa78-review/754.png) · [측정값](../raw/2026-12-23-qa78-review/viewport.txt)
+- **나리 스크롤** · 공개 주소에서 node scripts/check-nari-scroll.mjs로 375px 한국어·320px 영어 터치 모사와 1280px 한국어 휠 입력을 확인했다. 나리·단서·설치물·성장 지도 12건 모두 끝까지 이동했다. [기록](../raw/2026-12-23-qa78-review/scroll.txt)
+- **항법 비콘** · 은하계 Lv.2 임시 기록에서 시작 → 나리 → 받을 보상 → 항법 비콘 → 받아서 놓기 순서로 검사했다. 320px 영어와 363·402·1280px 한국어에서 버튼 위 12px, 아래 16px, 높이 44px, 가로 초과 0px였다. 새로고침 후에도 보유·설치 각 1개를 유지했다. [측정값](../raw/2026-12-23-qa78-review/beacon.txt)
+- **검사 기준** · 공개 78의 실제 배포 커밋 2871908에서 npm test 1,183건 통과, 실패·건너뜀 0건. 공개 전환 도중 임시로 조합한 공개 77 기반 검사본에서 디자인 기준과 모바일 스크롤 테스트 두 건이 실패했다. 이후 실제 배포 커밋으로 교체해 재검사했다. 공개 주소에서 node scripts/check-nari-journey.mjs 4건도 통과했다.
+
+<a id="nari-public78"></a>
+
+## 2026-12-23 · [나리 공개 78](release-history.md#public78) 브라우저 검증
+
+공개 URL에 격리된 Chrome 테스트 기록으로 진입해 시작 버튼과 나리를 눌렀다. scripts/check-nari-*.mjs 6종 모두 성공했다.
+
+- [focus](../raw/2026-12-23-nari-public78/focus.txt) 28건에서 상단 행동 1개가 스크롤 없이 보였다. [scroll](../raw/2026-12-23-nari-public78/scroll.txt) 12건에서 나리·단서·설치물·성장 지도 끝까지 도달했다. [return](../raw/2026-12-23-nari-public78/return.txt) 6건에서 복귀 알림 중 나리를 열었다.
+- [journey](../raw/2026-12-23-nari-public78/journey.txt) · [growth](../raw/2026-12-23-nari-public78/growth.txt) · [rewards](../raw/2026-12-23-nari-public78/rewards.txt) 각 4개 한영 화면 조합에서 행성 고리 수령, 강화 확인·취소, 장식 획득과 재접속 후 중복 수령 방지를 확인했다.
+- 공개판은 모의 터치와 휠로 검사했다. 실제 손가락 스와이프는 미확인이다. [아이폰 Safari 기록](sources.md#nari-phase6)은 배포 전 테스트판에 해당한다.
+
+<a id="guide-follow"></a>
+
+## 2026-12-23 · 세 요정 모션 3단계 검증
+
+[테스트판 30eb57a](https://github.com/crazyjamy/dustgame/commit/30eb57a190d762fc4908cc9558ba19924dc06aa9) · [점검표](design/motion.md#guide-review-3) · [확대 화면](design/art-icons.md#guide-follow)
+
+- `web/icons.mjs`와 `web/dust-growth.css`에서 대기 중 장식에 회전축을 추가했다. 별을 따라 몸이 0.45초 동안 기울 때 루미 날개는 0.60초, 모아 머리카락은 0.70초, 나리 고리는 0.80초에 같은 방향으로 기울기를 마친다. 판정 영역과 저장 데이터는 그대로다.
+- `npm test` 1,210건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10개 조합 통과. Vercel 성공과 일반 테스트판 번들 `game-dc1352d87bbc34c0.mjs`, CSS 일치 확인.
+- Chrome의 별 2개·모아 보유 검사 기록으로 일반 진입 버튼 → 별 드래그 → 취소 → 배치 모드 → 위치 이동 → 루미 수첩 → 별 합치기를 확인했다. 375px 한국어와 1280px 영어에서 몸과 장식 사이에 각도 차이가 있었고 나리 고리 양쪽은 일치했다. 320px 동작 줄이기와 390px 효과 간소화에서는 추가 애니메이션이 없었다. [검사 코드](../raw/2026-12-23-guide-follow/followproof.mjs) · [결과](../raw/2026-12-23-guide-follow/live-follow.log) · [별 1·9·24·50개 터치 모의 검사](../raw/2026-12-23-guide-gaze/gazetouch.mjs) · [터치 결과](../raw/2026-12-23-guide-follow/live-followtouch.log)
+- [비교 화면](../docs/design-examples/guide-follow/index.html)은 테스트판 그림과 동작을 별도 배치했다. [방향 전환 검사](../raw/2026-12-23-guide-follow/reverse.mjs)와 [결과](../raw/2026-12-23-guide-follow/follow-reverse.log)에서 52px·0.5배속 좌우 반전과 복귀를 확인했다. 검사 도중 SVG 행렬 변환 함수가 지원되지 않아 여섯 성분을 직접 읽었다. 회전으로 달라지는 외곽 폭 대신 CSS 너비를 검사했다. 실제 기기 성능과 탐험 출발·복귀는 미확인이다.
+
+<a id="nari-phase6"></a>
+
+## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)
+
+[간격 수정](https://github.com/crazyjamy/dustgame/commit/ba9e6dfd15e59b6c10e29b95a2e136d61f99db86) · [복귀 알림 닫기](https://github.com/crazyjamy/dustgame/commit/9e67ff650763c72615e5ee45cd8553cacfac83d1) · [검증 배포](https://vercel.com/star-1fcf/dustgame-web/7Pn8jegQN29m6xjmCNbDJ2zvL7dH)
+
+- 테스트판 9e67ff6에서 iOS 27.2.1 Safari 27.2, 402×714 @3x로 [8건 통과](../raw/2026-12-23-nari-phase6/results.jsonl). 첫 관측, 합치기, 행성 고리 수령, 탐험 수첩, 영문 별 단서, 장 보상 +3, 마지막 이야기, 재접속을 확인했다.
+- 격리된 자동화 세션에 테스트 저장값을 사용했다. 버튼 중앙에 실제로 닿는 요소를 확인한 뒤 DOM 클릭으로 실행했다. 첫 임무 버튼 높이는 44px이며 목록은 scrollTop으로 끝까지 이동했다(473/473). 실제 손가락 스와이프와 DEV는 미검증이다.
+- npm test 1,209건 통과, 실패와 건너뜀 0건. npm run build:web 성공, npm run test:design:browser 10건 통과. Chrome에서 scripts/check-nari-focus.mjs 28건, check-nari-scroll.mjs 모의 터치와 휠 12건, check-nari-return.mjs 6건 통과. 320·375·402px에서 나리 중앙 입력이 [수정 전](../raw/2026-12-23-nari-phase6/before.txt) 실패했고 [수정 후](../raw/2026-12-23-nari-phase6/after.txt) 모두 성공했다.
+
+<a id="guide-gaze"></a>
+
+## 2026-12-23 · 세 요정 모션 2단계 검증
+
+[테스트판 d002806](https://github.com/crazyjamy/dustgame/commit/d002806d14cb57dd44124aa5fbb87f973cb03a57) · [점검표](design/motion.md#guide-review-2) · [화면 기록](design/art-icons.md#guide-gaze)
+
+- 게임의 `web/fairy-moods.mjs`에서 드래그 시작 시 세 요정의 위치를 한 번 읽는다. 반응 반경은 그림 너비의 3배, 나리는 2.15배다. 현재 대상에는 너비의 32%만큼 여유를 둔다. [비교 화면](../docs/design-examples/guide-gaze/index.html)은 게임 SVG와 같은 시선 함수를 쓰며 배치는 비교용이다.
+- 전체 테스트 1,208건과 한국어·영어 디자인 브라우저 검사 10개 조합 통과. 웹 빌드 후 Vercel 배포 성공과 번들 `game-239cf5654e9b6675.mjs`, CSS 일치를 확인했다.
+- 배포판 Chrome에서 [조작 검사](../raw/2026-12-23-guide-gaze/gazeproof.mjs)와 [결과](../raw/2026-12-23-guide-gaze/live-gazeproof.log), [터치 모의 검사](../raw/2026-12-23-guide-gaze/gazetouch.mjs)와 [결과](../raw/2026-12-23-guide-gaze/live-gazetouch.log)를 남겼다. 스크립트는 해당 커밋의 게임 루트에서 실행한다. 합치기는 즉시 나타나는 결과와 남은 별 수로 확인했다. 터치는 화면 갱신 뒤에 판정했다. 실기 성능과 탐험 출발은 미확인이다.
+
 <a id="room357"></a>
 
 ## 2026-12-23 · 3-57 공개 77 배포 확인

@@ -18,6 +18,32 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-23 · 솔라 교감과 나리 공개 후 재검사
+
+[아이폰 Safari와 공개 78의 검사 결과](sources.md#qa78-review)를 대조했다. QA-026·030·031을 해결 이력으로 옮겼다.
+
+## 2026-12-23 · 세 요정 인사와 화답을 테스트판에 적용
+
+[4단계 점검표](design/motion.md#guide-review-4)에 [두 조합 비교 화면](../docs/design-examples/guide-greeting/index.html)과 [검증 기록](sources.md#guide-greeting)을 추가했다. 공개 78은 변경하지 않았다.
+
+## 2026-12-23 · 나리 임무 개편 공개
+
+[공개 78](release-history.md#public78) 배포와 [공개 게임 검증](sources.md#nari-public78)을 마쳤다. 테스트판에 공개 이력을 병합했다.
+
+## 2026-12-23 · 몸과 장식의 움직임을 테스트판에 적용
+
+[세 요정 3단계](design/motion.md#guide-review-3)에 [이전 동작과 비교하는 화면](../docs/design-examples/guide-follow/index.html)과 [검증 기록](sources.md#guide-follow)을 추가했다. 공개 게임은 변경하지 않았다.
+
+<a id="nari-phase6"></a>
+
+## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)
+
+[나리](nari-missions.md#nari-phase6)를 가리던 복귀 알림을 옮기고 임무 화면을 열 때 닫도록 했다. [실기기 검증 기록](sources.md#nari-phase6) · 공개판 배포 없음.
+
+## 2026-12-23 · 세 요정 시선 반응 테스트판 적용
+
+[2단계 점검표](design/motion.md#guide-review-2)에 별 드래그와 터치 취소 결과를 반영하고 [비교 화면](../docs/design-examples/guide-gaze/index.html)과 [검증 기록](sources.md#guide-gaze)을 추가했다. 공개 게임은 변경하지 않았다.
+
 ## 2026-12-23 · 3-57 별 모션 공개 77 배포
 
 [별 50종의 교감과 보상 배치](design/motion.md#room357)를 [공개 77](release-history.md#public77)에 반영하고 [실서버와 테스트판](sources.md#room357)을 확인했다. QA-028은 해결 이력으로 옮겼다. QA-026은 Safari 주소창을 접고 펴는 확인이 남았다.

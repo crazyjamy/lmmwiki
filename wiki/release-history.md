@@ -6,6 +6,16 @@
 
 # 배포 이력
 
+<a id="public78"></a>
+
+## 2026-12-23 · 공개 78 · 나리의 다음 행동과 임무 보상
+
+담당자 승인으로 [나리 6단계](nari-missions.md#nari-phase6)까지의 임무 개편을 [공개 게임](https://crazyjamy.github.io/dustgame/)에 적용했다. 첫 행동 하나, 진행과 완료 상태, 성장과 보상 미리보기, 저장 후 획득 연출, 목록 스크롤, 복귀 알림 가림 수정이 포함된다. 별도 요정 모션 작업은 테스트판에 유지했다.
+
+- 테스트판 2c96507, af159ad, 00269ab, aa8c1b2, 16508f3, 016e73c, ba9e6df, 9e67ff6을 git cherry-pick -x로 옮겼다. [기능 최종](https://github.com/crazyjamy/dustgame/commit/d388bb202162c87b6ef9a719efecab19dc91e247) · [배포 값](https://github.com/crazyjamy/dustgame/commit/28719087578e2bf7f530f52f62790e8462a4837b) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51286773975)
+- 1.13.81-d388bb20-public.78 · npm run build:web 성공. 공개 주소의 game-6c5d9919b0b412ff.mjs와 nari78 스타일 5개가 로컬 빌드와 일치했다. 첫 npm test에서 스타일 버전 검사 1건이 실패해 새 키를 등록한 뒤 1,183건 통과, 실패·건너뜀 0건. npm run test:design:browser 10건 통과. 로컬 빌드에서 DEV 밀집 방 → 나리 → 연습 종료 후 일반 기록의 골드 12,345 유지.
+- [실제 공개판 검사](sources.md#nari-public78) · [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/494c8a40a096f0bb7d57a03a1b9610e3b01d23a9) 전후 파일 동일. npm test 1,210건 통과, 실패·건너뜀 0건. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/Le8JoV4JqihQmbAcc1nSb31G8iSR).
+
 <a id="public77"></a>
 
 ## 2026-12-23 · 공개 77 · 별 50종의 교감과 보상 배치

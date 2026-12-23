@@ -303,6 +303,42 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-greeting"></a>
+
+### 2026-12-23 · 모아의 손짓과 두 가지 화답 (테스트판)
+
+[인사 상대 선택과 0.5배속 재생](../../docs/design-examples/guide-greeting/index.html) · [4단계 점검표](motion.md#guide-review-4)
+
+테스트판에서 모아와 루미는 375px, 나리는 390px 화면을 확대했다. 모아는 별을 든 채 오른쪽 손을 흔들고, 상대는 한 번만 답한다. 나리의 인사에서는 임무 수령 때의 박수와 윙크를 쓰지 않는다.
+
+| 모아 · 손 흔들기 | 루미 · 눈웃음과 끄덕임 | 나리 · 짧은 점프 |
+|---|---|---|
+| ![손을 흔드는 모아](../../raw/2026-12-23-guide-greeting/live-pair-moa.png) | ![미소 짓는 루미](../../raw/2026-12-23-guide-greeting/live-pair-lumi.png) | ![가볍게 뛰는 나리](../../raw/2026-12-23-guide-greeting/live-pair-nari.png) |
+
+<a id="guide-follow"></a>
+
+### 2026-12-23 · 몸을 뒤따르는 장식 (테스트판)
+
+[0.5배속과 52px로 비교하기](../../docs/design-examples/guide-follow/index.html) · [3단계 점검표](motion.md#guide-review-3)
+
+한국어 375px 테스트판에서 노란 별을 끌 때의 모습이다. 정지 화면에서는 머리카락과 날개의 연결, 고리와 배지 사이의 간격을 살펴본다. 움직이는 순서는 비교 화면에서 확인한다.
+
+| 모아 · 머리끝 | 루미 · 날개 | 나리 · 고리 |
+|---|---|---|
+| ![모아의 머리카락](../../raw/2026-12-23-guide-follow/live-follow-moa.png) | ![루미의 날개](../../raw/2026-12-23-guide-follow/live-follow-lumi.png) | ![나리의 고리와 배지](../../raw/2026-12-23-guide-follow/live-follow-nari.png) |
+
+<a id="guide-gaze"></a>
+
+### 2026-12-23 · 별을 따라가는 시선 (테스트판)
+
+[직접 움직여 보기](../../docs/design-examples/guide-gaze/index.html) · [2단계 점검표](motion.md#guide-review-2)
+
+한국어 375px 화면에서 별을 끌고 있는 장면을 확대했다. 비교 화면에서 **보상 대기 표정**을 켜면 웃는 눈을 유지한 채 몸만 기울이는 모습도 볼 수 있다.
+
+| 모아 · 넓게 움직이는 눈 | 루미 · 깊은 기울기 | 나리 · 가까운 별에 반응 |
+|---|---|---|
+| ![모아가 별을 바라보는 장면](../../raw/2026-12-23-guide-gaze/live-zoom-moa.png) | ![루미가 별 쪽으로 기울어지는 장면](../../raw/2026-12-23-guide-gaze/live-zoom-lumi.png) | ![나리가 가까운 별에 반응하는 장면](../../raw/2026-12-23-guide-gaze/live-zoom-nari.png) |
+
 <a id="nari-clap"></a>
 
 ### 2026-12-23 · 나리의 임무 보상 축하 (요정 모션 1단계, 테스트판)

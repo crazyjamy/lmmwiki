@@ -1,0 +1,18 @@
+:root {
+  --motion-duration-short3: 150ms;
+}
+/* Keep the idle blink, but let the dragged star guide the open eyes. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .dust-room [data-resting] .fairy-eyes {
+    transition: translate var(--motion-duration-short3) var(--motion-easing-gesture);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room [data-resting][data-watching] .fairy-base {
+    animation-play-state: paused;
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room [data-resting][data-watching] .fairy-eyes {
+    translate: var(--look-x) var(--look-y);
+  }
+  html:not(.reduce-motion, .simple-effects) .dust-room [data-resting][data-watching] .fairy-attitude {
+    rotate: var(--look-tilt);
+  }
+}
