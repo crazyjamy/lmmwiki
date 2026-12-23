@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [세 요정의 감정색과 별 반짝임](design/art-icons.md#guide-light) · [동작 비교](../docs/design-examples/guide-gestures/index.html?v=light-1)
+
 2026-12-23 · [공개 75 · 모바일 별 선택 버튼](release-history.md#public75) · [QA-026·028 확인](sources.md#public75)
 
 2026-12-23 · [루미의 눈과 볼터치 수정](../docs/design-examples/guide-gestures/lumi-poses.png) · [동작 재생](../docs/design-examples/guide-gestures/index.html?v=lumi-2)

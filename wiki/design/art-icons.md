@@ -307,6 +307,25 @@
 
 ### 2026-12-23 · 루미와 나리의 손짓과 몸짓 8종 (검토안)
 
+<a id="guide-light"></a>
+
+**감정색과 별 반짝임** · [세 요정 함께 재생](../../docs/design-examples/guide-gestures/index.html?v=light-1)에서 기쁨을 0.35배속으로 보면 루미의 달 옆 별이 떠오르고, 나리는 두 번 박수칠 때마다 고리의 별이 먼저 빛난 뒤 이마의 별이 따라온다. 모아는 두 번째 점프에서 별이 조금 작게 반짝인다.
+
+일시정지한 채 **감정색**과 **별 반짝임**을 따로 눌러 같은 자세를 비교할 수 있다. 반짝임을 꺼도 고리를 따라 별이 구르거나 모아가 별을 던지는 동작은 유지된다.
+
+| 감정 | 몸에 섞이는 빛 | 별 장식의 반응 |
+|---|---|---|
+| 인사 | 옅은 살구 | 손을 흔들거나 인사할 때 한 번 |
+| 기쁨 | 연노랑 | 날갯짓과 박수, 점프에 맞춰 커졌다 작아짐 |
+| 설렘 | 분홍 | 두 번째 박동이 더 크게 보임 |
+| 놀람 | 크림 | 짧게 커진 뒤 작게 한 번 더 흔들림 |
+| 수줍음 | 살구 | 잠시 뒤 작게 반짝임 |
+| 졸림 | 보라 | 천천히 작아지고 어두워짐 |
+| 심심함 | 민트 | 기지개와 별을 굴리거나 던지는 시점에 반응 |
+| 뿌듯함 | 금빛 | 자세를 잡을 때 한 번 빛남 |
+
+몸색은 동작이 끝나면 기본 원화 색으로 돌아온다. 눈과 입, 볼터치의 색은 유지한다. 방에서 줍는 반짝이는 이번 변경 대상에 포함하지 않았다.
+
 **눈매와 볼터치** · 인사에서 기본 눈매를 보고, 기쁨과 뿌듯함을 번갈아 선택해 웃는 눈을 비교할 수 있다. 입 모양과 몸짓은 유지했다.
 
 | 요정 | 눈매와 표정 | 볼터치 |
@@ -315,7 +334,7 @@
 | 나리 | 눈꼬리가 살짝 올라간다. 기쁘면 두 눈을 꼭 감고 뿌듯하면 윙크한다. | 짧은 사선 두 줄이 감정에 따라 세 줄로 늘어난다. |
 | 모아 | 동그란 눈에 큰빛과 작은빛이 함께 맺힌다. 웃을 때는 눈이 높게 휜다. | 둥근 홍조 위에 작은 별빛 주근깨가 세 점씩 있다. |
 
-[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html?v=lumi-2) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg?v=lumi-2) · [루미 표정 8종 확대](../../docs/design-examples/guide-gestures/lumi-poses.png) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources.md#guide-gestures)
+[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html?v=light-1) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg?v=lumi-2) · [루미 표정 8종 확대](../../docs/design-examples/guide-gestures/lumi-poses.png?v=light-1) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources.md#guide-gestures)
 
 루미는 감정이 날개 끝까지 번지고 나리는 몸을 움직인 뒤 고리가 한 박자 늦게 따라온다. 모아처럼 팔은 짧고 둥글게 이어지며 몸과 손목의 테두리를 없앴다. 달빛과 별빛은 잠깐 떠올랐다가 흐르듯 사라진다.
 
@@ -332,7 +351,7 @@
 | 심심함 | 날개를 펴며 기지개 켜기 | 고리 위로 별빛 굴리기 |
 | 뿌듯함 | 손 모아 끄덕이기 | 팔짱 끼고 가슴 펴기 |
 
-![루미, 나리, 모아의 동작별 대표 자세](../../docs/design-examples/guide-gestures/poses.png?v=lumi-2)
+![루미, 나리, 모아의 동작별 대표 자세](../../docs/design-examples/guide-gestures/poses.png?v=light-1)
 
 위키 검토용이며 게임에는 아직 반영하지 않았다.
 
@@ -342,13 +361,13 @@
 
 머리 뒤의 두 점은 두 갈래 머리카락에서 번갈아 피어나는 빛방울이다. 처음에는 머리카락을 따라 움직이다가 뒤로 흘러가며 작아지고 사라진다. 두 빛방울이 모두 사라진 뒤 잠깐 쉬었다가 다시 나타난다. **기쁨**을 0.35배속으로 재생하면 점프하는 동안 빛방울이 떨어져 나가는 모습을 볼 수 있다.
 
-[모아의 머리카락과 빛방울 움직임 보기](../../docs/design-examples/moa-gestures/index.html?v=drift-1) · [수정 전](../../docs/design-examples/moa-gestures/poses-before-flow.png) · [수정 후](../../docs/design-examples/moa-gestures/poses.png?v=drift-1)
+[모아의 머리카락과 빛방울 움직임 보기](../../docs/design-examples/moa-gestures/index.html?v=light-1) · [수정 전](../../docs/design-examples/moa-gestures/poses-before-flow.png) · [수정 후](../../docs/design-examples/moa-gestures/poses.png?v=drift-1)
 
 인사와 만세에서는 손이 몸에서 너무 멀어지지 않도록 팔을 줄였다. 얼굴을 가리거나 눈을 비빌 때는 손이 닿는 위치를 유지했다. 두 갈래 머리카락은 머리 쪽에서 끝으로 갈수록 크게 휘며, 긴 쪽이 조금 더 늦게 따라온다. 기쁨에서는 착지한 뒤의 흔들림을, 졸림에서는 잔잔하게 흐르는 머리카락을 비교할 수 있다.
 
 머리·몸통·다리·꼬리의 외곽선을 빼고 팔과 같은 방식으로 색과 명암으로만 형태를 구분했다. 표정과 손에 든 별빛의 선은 유지했다. 검토 화면의 기본 원화와 움직이는 모아에 모두 적용했다.
 
-[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=drift-1) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=faces-1) · [제작 및 검증 기록](../sources.md#moa-gestures)
+[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=light-1) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=faces-1) · [제작 및 검증 기록](../sources.md#moa-gestures)
 
 [손목 수정 전](../../docs/design-examples/moa-gestures/poses-before.png) → [손과 팔을 이은 모습](../../docs/design-examples/moa-gestures/poses-arm-only.png) → [몸 전체의 윤곽선을 뺀 모습](../../docs/design-examples/moa-gestures/poses-before-flow.png)
 
