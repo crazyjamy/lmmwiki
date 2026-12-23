@@ -19,6 +19,7 @@
   - ←와 ×를 배경 없는 같은 크기로 맞췄다.
 - 빌드: 1.13.81-000fbc06-public.72 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51228275598) · [검증 자료](sources.md#public72)
 - 공개판 `npm test`: 1128/1128 · 디자인 브라우저 검사 10환경 통과
+- iOS 앱: 담당자 작업 폴더를 공개 72로 맞추고 `npm run ios:sync` 후 시뮬레이터(iPhone 18 Pro)에 Debug 빌드 설치. 실기기와 TestFlight에는 설치하지 않았다.
 
 테스트판은 [47967d4](https://github.com/crazyjamy/dustgame/commit/47967d4)로 공개 72를 병합하고 테스트판 파일을 그대로 유지했다(병합 전후 파일 차이 0, `npm test` 1164/1164). [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/5PFAXtJnBMu6ZfqgCy7uutao3eqX)
 

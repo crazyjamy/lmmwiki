@@ -129,7 +129,8 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 | 배포 전 | 공개판 코드를 Chrome 390px 한국어로 실행. 설정, 별 상세, 선물, 좋아하는 설치물, 별명, 합치기, 설치물 획득 조건, 성장 지도, 별자리, 별빛 창가, 생활 수첩, 쉼터의 기억, 재료 가방에서 ×와 브라우저 뒤로가기를 확인했다. 하위 화면에서는 Esc도 확인했다 |
 | 실서버 | `VERSION.json` = `1.13.81-000fbc06-public.72`. `dust.css`, `galaxy-looks.css`, `galaxy-theme-1.css`, `galaxy-theme-3.css`가 커밋과 바이트 단위로 같음 |
 | 실서버 조작 | 새 브라우저에 모의 저장을 넣고 설정, 별 상세, 선물, 좋아하는 설치물, 설치물 획득 조건에서 뒤로가기, Esc, ×가 기준대로 동작. 새로고침 후 별 2마리 유지 |
-| 미확인 | iPhone·Android 실기기, Android 앱의 뒤로가기, 첫 엽서에서 귀환 결과로 이어지는 화면. iOS 앱에는 아직 반영하지 않음 |
+| 미확인 | iPhone·Android 실기기, Android 앱의 뒤로가기, 첫 엽서에서 귀환 결과로 이어지는 화면, iOS 앱 안의 팝업 조작 |
+| iOS 시뮬레이터 | iPhone 18 Pro에 Debug 빌드를 덮어 설치. 설치본 `VERSION.json` public.72, 홈 화면과 하단 탭 바 표시 확인 |
 
 <a id="public71"></a>
 
