@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="guide-gaze"></a>
+
+## 2026-12-23 · 세 요정 모션 2단계 검증
+
+[테스트판 d002806](https://github.com/crazyjamy/dustgame/commit/d002806d14cb57dd44124aa5fbb87f973cb03a57) · [점검표](design/motion.md#guide-review-2) · [화면 기록](design/art-icons.md#guide-gaze)
+
+- 게임의 `web/fairy-moods.mjs`에서 드래그 시작 시 세 요정의 위치를 한 번 읽는다. 반응 반경은 그림 너비의 3배, 나리는 2.15배다. 현재 대상에는 너비의 32%만큼 여유를 둔다. [비교 화면](../docs/design-examples/guide-gaze/index.html)은 게임 SVG와 같은 시선 함수를 쓰며 배치는 비교용이다.
+- 전체 테스트 1,208건과 한국어·영어 디자인 브라우저 검사 10개 조합 통과. 웹 빌드 후 Vercel 배포 성공과 번들 `game-239cf5654e9b6675.mjs`, CSS 일치를 확인했다.
+- 배포판 Chrome에서 [조작 검사](../raw/2026-12-23-guide-gaze/gazeproof.mjs)와 [결과](../raw/2026-12-23-guide-gaze/live-gazeproof.log), [터치 모의 검사](../raw/2026-12-23-guide-gaze/gazetouch.mjs)와 [결과](../raw/2026-12-23-guide-gaze/live-gazetouch.log)를 남겼다. 스크립트는 해당 커밋의 게임 루트에서 실행한다. 합치기는 즉시 나타나는 결과와 남은 별 수로 확인했다. 터치는 화면 갱신 뒤에 판정했다. 실기 성능과 탐험 출발은 미확인이다.
+
 <a id="room357"></a>
 
 ## 2026-12-23 · 3-57 공개 77 배포 확인
