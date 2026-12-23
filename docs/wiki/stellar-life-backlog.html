@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>차기 기획 백로그 · 한 은하계에서 함께 사는 별 · 별이 머무는 곳</title>
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
+<a href="../index.html" class="wiki-brand">별이 머무는 곳</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
+<a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
+</nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li><li><a href="stellar-life-backlog.html" aria-current="page">차기 기획 백로그</a><ul class="side-sections"><li><a href="#현행-기획과-변경-후보">현행 기획과 변경 후보</a></li><li><a href="#처음부터-다시-읽는-순서">처음부터 다시 읽는 순서</a></li><li><a href="#달라진-제안과-아직-정하지-않은-것">달라진 제안과 아직 정하지 않은 것</a></li><li><a href="#다음-검토-순서">다음 검토 순서</a></li><li><a href="#변경-이력">변경 이력</a></li></ul></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/galaxy-growth-ux.html">은하계 성장 UX 점검</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="qa.html">QA 및 정합성 관리</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="log-2026-12-11.html">변경 기록 · 12월 11~20일</a></li><li><a href="log-2026-12-01.html">변경 기록 · 12월 1~10일</a></li><li><a href="log-2026-11.html">변경 기록 · 11월</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<main><h1 id="차기-기획-백로그--한-은하계에서-함께-사는-별">차기 기획 백로그 · 한 은하계에서 함께 사는 별</h1>
+<ul>
+<li>기준 날짜: 2026-12-24</li>
+<li>최종 수정일: 2026-12-24</li>
+<li>출처: <a href="sources.html#stellar-life-20261224">기획 자료와 검토 범위</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-gameplay-roadmap.md">초기 로드맵</a></li>
+</ul>
+<p><strong>현재 게임 작업은 <a href="overview.html">현행 게임 개요</a>와 <a href="release-history.html#public78">공개 이력</a>을 따른다.</strong> 이 문서는 차기 기획을 검토하는 공간이다. 기존 정책과 저장 규칙을 계속 유지한다. 기획 등록은 게임 변경이나 배포 승인을 뜻하지 않는다.</p>
+<p>프로젝트 담당자가 제시한 방향은 하나의 은하계에서 좋아하는 별에게 애정을 쏟을 수 있게 하고, 반복 활동을 숙제처럼 느끼지 않게 하는 것이다. 생활 수, 비용, 발견 주기, 성장 조건은 검토 중이다. 별 3~6마리는 화면 실험 규모다. 기존에 모은 별의 보유 상한으로 사용하지 않는다.</p>
+<h2 id="현행-기획과-변경-후보">현행 기획과 변경 후보</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>현행 기준 바로가기</th>
+<th>차기 제안</th>
+<th>구현 전 확인할 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="room-furniture.html">은하계·공간·가구</a></td>
+<td>하나의 하늘과 지평선에 3~6마리, 화면에 설치물 최대 5개</td>
+<td>기존 11공간을 쓰는 저장의 좌표·테마·구매 기록 보존. 효과 적용과 화면 표시를 분리</td>
+</tr>
+<tr>
+<td><a href="dust-growth.html">성장·합치기</a></td>
+<td>한 마리로 첫 이야기부터 성장 가능. 합치기는 선택하고 추억이 있는 별 보호</td>
+<td>중복 개체와 읽은 이야기, 선물, 친구 기록, 일일 보상 보전</td>
+</tr>
+<tr>
+<td><a href="dust-growth.html">도감과 배웅</a></td>
+<td>발견한 50종과 실제 함께 키운 개체 구분. 방문만 해도 초대를 미룰 수 있음</td>
+<td>종 발견으로 마지막 관측을 처리하지 않기. 재초대는 같은 개체로 복귀</td>
+</tr>
+<tr>
+<td><a href="galaxy-stories.html">은하계 이야기</a></td>
+<td>Lv.1~100에서 배경·공동 생활·귀환·회고 장면으로 성장 표현</td>
+<td>기존 이야기 원고, 수령 상태와 이전 배경 선택권 유지</td>
+</tr>
+<tr>
+<td><a href="currency-adventure.html">재화와 모험</a></td>
+<td>공통 골드 생산, 인원에 따른 수입 격차 완화, 파견 중 생활 자리 예약</td>
+<td>이미 쌓인 생산 주기와 소수 잔액, 모아·수신기·탐험 귀환의 이중 지급 방지</td>
+</tr>
+<tr>
+<td><a href="nari-missions.html">나리 임무</a> · <a href="shelter-tutorial.html">튜토리얼</a></td>
+<td>첫 교감 → 솔라 1화 → 행성 고리 → 선택 방문. 추천은 한 건만</td>
+<td>기존 합치기 안내, 받을 수 없는 보상 버튼, 미완료 배지 점검</td>
+</tr>
+<tr>
+<td><a href="design/motion.html">행동과 접근성</a></td>
+<td>직접 입력이 우선이고 손을 떼면 별들이 스스로 생활</td>
+<td>조작 중단, 동작 줄이기, 친구·손님의 실제 출현과 기억 일치</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="처음부터-다시-읽는-순서">처음부터 다시 읽는 순서</h2>
+<p>단계별 자료는 작성 당시의 판단을 보존한다. 이후 제안이 달라진 곳은 아래 변경 이력에서 대조한다. 기존 <a href="ux-roadmap.html">주간 UX 로드맵</a>은 별도로 유지한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>논점과 결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-1-audit.html">1-1 별 50종 전수 점검</a></td>
+<td>개별 표정·설치물·교감 경로와 서로 다른 종 1,225쌍 점검. 모든 쌍에 전용 원고가 있다는 뜻은 아니다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-galaxy-audit.md">1-2 공간 점검</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-2B.md">1-2B 도감과 보관</a></td>
+<td>소수 표시와 총 보유 제한을 구분하고 같은 종류의 개체를 다르게 키울 여지를 남긴다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-2C.md">1-2C 경제 실험</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-2D.md">1-2D 성장 지도 100단계</a></td>
+<td>공간 확장에 묶인 비용과 장기 성장 보상을 분리한다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-2E.html">1-2E 배치도</a></td>
+<td>별 3·6·9마리 × 설치물 3·5·8개를 360·390px로 계산했다. 3+3과 6+5가 우선 비교안이다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-2F.md">1-2F 돌봄과 성격</a></td>
+<td>먹이·쓰다듬기·놀이·휴식, 종 고유 성격·개체 습관·친구에게 배운 행동을 구분한다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-2G.md">1-2G 기존 정책 충돌</a></td>
+<td>합치기·배웅·환생·생산·파견·강화와 설치물 23종을 대조했다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-1-2H.md">1-2H 첫 5분과 365일</a></td>
+<td>8가지 경제안, 3,240회 모의 실행. V안에서 매일 1회 접속한 3마리와 6마리의 365일 중앙값은 모두 은하계 Lv.80이다</td>
+</tr>
+<tr>
+<td>2-1 생활 시안 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-2-1-3.png">3마리</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-2-1-6.png">6마리</a></td>
+<td>솔라의 첫 성장과 편지, 움브라와 함께 놀기, 단체 식사와 인원별 화면을 비교했다. 사진은 독립 시안이다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-2-1A.md">2-1A 방문과 수집</a></td>
+<td>관측 기록과 정식 초대를 분리한다. 3종으로 시작해 4일마다 중복 없이 발견하면 188일이 걸린다는 가정이다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-life/stellar-2-1B.md">2-1B 자율 생활</a></td>
+<td>스스로 먹기·놀이·휴식·친구·손님·관찰. 800회 모형에서 분당 약 4.9장면. 체감 속도는 미확인이다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="달라진-제안과-아직-정하지-않은-것">달라진 제안과 아직 정하지 않은 것</h2>
+<ul>
+<li><strong>성장 속도.</strong> 1-2F~H의 13일 성장, 60일 호감, 7일 공동 행동은 속도 비교용이다. 2-1A~B에서는 같은 날 반복하거나 출석을 채울 필요 없이 실제로 함께한 경험을 우선한다. 자동 식사가 직접 먹이 주기를 잠그지 않는다. 화면을 계속 켜 두는 행동에 추가 보상을 붙이지 않는다.</li>
+<li><strong>손님과 기억.</strong> 기존 Lv.30 손님의 정수 선물과 신규 50종 발견은 별도다. 돌아왔을 때 루미의 관측 기록은 모아 볼 수 있지만 보지 않은 친구 활동을 실제 추억으로 만들지 않는다. 친구와의 기록은 장면이 끝난 경우만 남긴다.</li>
+<li><strong>경제 가정.</strong> 1-2H는 매일 한 종 발견을 가정했다. 2-1A의 4일 간격을 적용하면 설치물 해금 시점이 바뀐다. V안의 가격·드롭·모아·수신기 조건을 그대로 확정하지 않는다. Lv.80 이후 강화 집중, 만렙 잔액과 주말 방문자를 다시 검토한다.</li>
+<li><strong>화면과 저장.</strong> 2-1은 직접 돌봄과 성장, 2-1B는 성숙한 별의 자율 생활을 따로 시험했다. 두 시안의 통합, 실기기 장시간 플레이와 공개 저장 전환은 미검증이다.</li>
+</ul>
+<h2 id="다음-검토-순서">다음 검토 순서</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>결정할 질문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2-1C</td>
+<td>가만히 보기와 직접 교감 모두 즐거운가. 설명을 처음에만 보일 때와 매번 보일 때, 분당 3회와 5회를 비교한다</td>
+</tr>
+<tr>
+<td>2-1D~E</td>
+<td>50종 고유 행동이 남는가. 같은 세 마리와 100일·365일 지낼 이유가 생기는가</td>
+</tr>
+<tr>
+<td>2-1F~G</td>
+<td>배경과 설치물 변화가 별의 선택에 드러나는가. 루미·나리·모아와 탐험은 어떤 역할을 맡는가</td>
+</tr>
+<tr>
+<td>2-1H~I</td>
+<td>평상시와 선택 시 화면을 비교하고, 저장 호환과 경제 재검증 뒤 실제 개발 범위를 정한다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="변경-이력">변경 이력</h2>
+<ul>
+<li>2026-12-24 · 프로젝트 담당자가 기존 기획을 보존하고 신규 기획을 따로 볼 수 있도록 요청했다. 1-1~2-1B를 차기 백로그로 등록했다. <a href="open-questions.html#proposals">검토 항목</a> · <a href="log.html#stellar-life-20261224">변경 기록</a></li>
+</ul>
+</main>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#현행-기획과-변경-후보">현행 기획과 변경 후보</a></li><li><a href="#처음부터-다시-읽는-순서">처음부터 다시 읽는 순서</a></li><li><a href="#달라진-제안과-아직-정하지-않은-것">달라진 제안과 아직 정하지 않은 것</a></li><li><a href="#다음-검토-순서">다음 검토 순서</a></li><li><a href="#변경-이력">변경 이력</a></li></ul></aside>
+</div>
+<script src="../wiki.js" defer></script>
+</body></html>

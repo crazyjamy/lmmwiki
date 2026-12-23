@@ -9,7 +9,7 @@
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-12-23
+- 최종 수정일: 2026-12-24
 - 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 위키의 모든 문서를 분류별로 모았습니다. 날짜별 소식은 아래 [최근 업데이트](#recent-updates)에 있습니다.
@@ -25,6 +25,8 @@
 게임 변경 작업은 [Vercel 기반 개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 따른다. · [2026-12-08 확정 기록](log-2026-12-01.md#vercel-test-workflow)
 
 ## 게임 기획
+
+- [차기 기획 백로그 · 한 은하계에서 함께 사는 별](stellar-life-backlog.md) — 신규 검토안. 아래 현행 문서와 구분한다.
 
 - [게임 개요](overview.md)
 
@@ -173,6 +175,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-24 · [차기 기획 1-1~2-1B](stellar-life-backlog.md) · [기획 원자료](sources.md#stellar-life-20261224) · 현행 게임 변경 없음
 
 - 2026-12-23 · [세 요정 모션 6단계](design/motion.md#guide-review-6) 위키 시안 · [기본과 더 반가운 환영 비교하기](../docs/design-examples/guide-welcome/index.html) · [저장 기록 검토](sources.md#guide-welcome)
 
