@@ -1,0 +1,22 @@
+game-2970792892913ca2.mjs matched
+reallive9-402 invite gap 43.515625
+reallive24-390 invite gap 43.515625
+reallive9-390 invite gap 43.515625
+reallive50-390 invite gap 43.515625
+reallive9-320 invite gap 162
+reallive24-390 PASS storage + pickups + reload [ 88, 7 ]
+reallive9-402 PASS storage + pickups + reload [ 88, 7 ]
+reallive9-390 PASS storage + pickups + reload [ 88, 7 ]
+reallive50-390 PASS storage + pickups + reload [ 88, 7 ]
+reallive9-320 PASS storage + pickups + reload [ 88, 7 ]
+normal start [ 60, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal collected [ 61, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal reload ok
+DEV 50 rewards [ 60, 6 ] [ 91, 7 ]
+DEV exit normal preserved
+PASS Vercel normal and DEV reload
+320 EN settings reload and static interaction PASS
+1280 EN settings reload and static interaction PASS
+[ [ '1:2' ], [ 3, 2, 1 ], 60, 6 ]
+{ '1': { x: 50, y: -27.5 }, '2': { x: 62.8, y: -29.1 } }
+PASS one friend reply, records and balances unchanged

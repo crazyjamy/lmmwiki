@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="room344"></a>
+
+## 2026-12-23 · 3-44 화면 변경과 별 교감
+
+[변경 81c0602](https://github.com/crazyjamy/dustgame/commit/81c0602fd313e85caff9e1911cfd0ea318d269bc) · [모션 기준](design/motion.md#room344) · [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+- [빌드 및 자동 검사](../raw/2026-12-23-room344/checks.txt). npm run build:web 및 npm test 통과. 테스트판 1,166건, 공개 72에 3-43 후보와 이번 차이를 적용한 로컬 조합 1,148건. 공개 게임 배포 없음.
+- node scripts/check-room-touch.mjs --resize 실행. 수정 전 Chrome에서 인사 중 resize를 보내자 단계가 즉시 해제됐다. 수정 후 390·320·1280px에서 인사·안내·답례 도중 화면 크기를 바꿔도 중앙 위치, 패널 간격, 답례와 수령을 확인했다. 390px에서 pagehide와 visibilitychange 모의 이벤트로 정리 확인. 기본 검사와 --friends, check-solar-motion.mjs --growth 50종 × 6단계 × 감정 5종도 통과했다.
+- [check-room-density.mjs matrix](../raw/2026-12-23-room344/matrix.jsonl) 54개 통과. 9·24·50마리, 320·390·1280px, 한영, 기본·동작 줄이기·효과 끔 조합.
+- [배포 확인](../raw/2026-12-23-room344/preview.txt). Vercel 성공 후 game-2970792892913ca2.mjs가 로컬과 일치했다. 일반 골드 60 → 61, DEV 50마리 골드·반짝이 60·6 → 91·7, 재접속과 DEV 종료 후 일반 기록 유지. 임시 저장 5개 조합에서도 높이를 바꾸며 두 보상을 각각 같은 위치에서 연속 탭했다. 최종 88·7 및 재접속 상태 일치. 안내와 패널 간격 최소 43.5px.
+- [iPhone 16 Pro 시뮬레이터 Safari](../raw/2026-12-23-room344/safari.jsonl). iOS 27.2, 402×714, 로컬 빌드, 임시 저장과 자동 입력. b97f557은 9마리 인사 중 resize 이벤트를 보내자 화면이 보이는 상태에서 안내 대기 8초 초과. 수정 후 9·24·50마리 인사·안내·답례에 같은 이벤트를 보냈으며 모두 통과했다. 패널 간격 약 10.5px. 앱 전환 첫 시도에서 8초 안에 숨김을 관찰하지 못했다. 대기 한도를 18초로 늘려 재검사했다. 별이 돌아가는 도중과 안내 표시 중 각각 설정 앱으로 이동한 뒤 복귀했다. 두 경우 모두 숨김과 복귀가 기록됐고 복귀 시 남은 안내·가림막·보상 입력 잠금과 잔액 변화가 없었다.
+- 실제 iPhone은 잠금으로 Safari 실행이 거절됐다. 합성 이벤트는 실제 도구 막대 변화를 재현하는 데 한계가 있다. [3-43](#room343)의 누락 원인 확정과 공개 전환은 보류한다.
+
 <a id="fairy-review"></a>
 
 ## 2026-12-23 · 요정 원화와 모션 검토안

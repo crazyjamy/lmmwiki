@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="room344"></a>
+
+## 2026-12-23 · 3-44 화면 변경 중 별 교감 유지
+
+[교감 중 안내 재배치](design/motion.md#room344)를 테스트판 81c0602에 적용했다. [Safari 시뮬레이터 전후 비교와 테스트판 보상 검사](sources.md#room344)를 기록했다. 실기기 재검사는 남아 있으며 공개 게임은 72를 유지한다.
+
 ## 2026-12-23 · 은하계 iPhone Safari 8차 점검
 
 [은하계 성장 UX](design/galaxy-growth-ux.md) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [iPhone 및 WebKit 화면 12장](../docs/design-examples/galaxy-ux/phase8/index.html) · [변경 코드 b97f557](https://github.com/crazyjamy/dustgame/commit/b97f5573cae4551814ca2dbcf9d88bfe52a781fe) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/H77gjiGGi837hNANgFcJWp8ELd9H)
