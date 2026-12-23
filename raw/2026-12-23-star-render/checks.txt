@@ -1,0 +1,36 @@
+f808fcfc7927573e2026140a91398d5ebe0feca1 Vercel success · game-a37b4871596e4895.mjs matched
+ℹ tests 1151
+ℹ suites 0
+ℹ pass 1151
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1952.448042
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-a37b4871596e4895.mjs 1769203 bytes
+{ frames: 11000 }
+390 reply and reward restoration PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS
+390 one nearest friend, cleanup, records and balances PASS
+320 one nearest friend, cleanup, records and balances PASS
+1280 one nearest friend, cleanup, records and balances PASS
+normal start [ 60, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal collected [ 61, 6, [ [ 1, 'crumb', 0 ] ] ]
+normal reload ok
+DEV 50 rewards [ 60, 6 ] [ 91, 7 ]
+DEV exit normal preserved
+PASS Vercel normal and DEV reload
+[ [ '1:2' ], [ 3, 2, 1 ], 60, 6 ]
+{ '1': { x: 50, y: -27.5 }, '2': { x: 62.8, y: -29.1 } }
+PASS one friend reply, records and balances unchanged
+320 EN settings reload and static interaction PASS
+1280 EN settings reload and static interaction PASS

@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="star-render337-source"></a>
+
+## 2026-12-23 · 교감 SVG 갱신 최적화 3-37B
+
+[요청](../raw/2026-12-23-star-render/request.md) · [회차별 수치](../raw/2026-12-23-star-render/ab.txt) · [검증 기록](../raw/2026-12-23-star-render/checks.txt) · [비교표](design/motion.md#star-render337)
+
+- [변경 전 bad59f0](https://github.com/crazyjamy/dustgame/commit/bad59f0)과 [변경 후 f808fcf](https://github.com/crazyjamy/dustgame/commit/f808fcfc7927573e2026140a91398d5ebe0feca1)를 로컬에서 비교했다. [3-37A](#star-perf337-source)의 기본 설정과 같은 조건으로 실행했다. MutationObserver로 방 안 SVG의 속성 변경을 세고, 솔라의 답례와 발광, 배경 흐림 2px 적용을 확인했다. 관측 작업 자체의 비용도 포함된다.
+- Chrome에서 두 버전의 표정과 발광을 같은 SVG 바탕에 그렸다. 50종 × Lv.3~6 × 감정 5개 × 11개 시점에서 불투명도 0인 요소를 제외한 SVG 마크업 11,000쌍이 일치했다. 완성 화면의 픽셀 비교나 실제 기기 성능 검사는 별도다.
+- npm test 1,151건 통과, 실패·건너뜀 0건. npm run build:web 성공. 로컬 320·390·1280px에서 교감 종료와 보상 복귀, 친구 한 마리의 반응과 기록 보존을 확인했다.
+- Vercel success. 배포 JS와 빌드가 일치했다. 일반 모드에서 솔라를 선택해 답례 후 골드를 60에서 61로 늘리고 새로고침했다. DEV 50마리에서 골드 60 → 91, 반짝이 6 → 7을 확인했다. 종료 후 일반 기록은 61과 6으로 유지됐다. 영어 320px 동작 줄이기와 1280px 효과 끄기에서 설정 복귀와 정지 답례를 확인했다. 게임 공개판에는 반영하지 않았다.
+
 <a id="star-perf337-source"></a>
 
 ## 2026-12-23 · 교감 성능 측정 3-37A
