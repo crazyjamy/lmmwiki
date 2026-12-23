@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-23 · [나리 6단계](nari-missions.md#nari-phase6) · [실기기 전후 비교](design/screens.md#nari-phase6) · 테스트판
+
 - 2026-12-23 · [세 요정 모션 2단계](design/motion.md#guide-review-2) 테스트판 적용 · [별을 직접 움직여 보기](../docs/design-examples/guide-gaze/index.html) · [세 요정 확대 화면](design/art-icons.md#guide-gaze)
 
 - 2026-12-23 · [나리 5단계](nari-missions.md#nari-phase5) · [작은 화면 전후 비교](design/screens.md#nari-phase5) · 테스트판

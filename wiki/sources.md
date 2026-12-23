@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="nari-phase6"></a>
+
+## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)
+
+[간격 수정](https://github.com/crazyjamy/dustgame/commit/ba9e6dfd15e59b6c10e29b95a2e136d61f99db86) · [복귀 알림 닫기](https://github.com/crazyjamy/dustgame/commit/9e67ff650763c72615e5ee45cd8553cacfac83d1) · [검증 배포](https://vercel.com/star-1fcf/dustgame-web/7Pn8jegQN29m6xjmCNbDJ2zvL7dH)
+
+- 테스트판 9e67ff6에서 iOS 27.2.1 Safari 27.2, 402×714 @3x로 [8건 통과](../raw/2026-12-23-nari-phase6/results.jsonl). 첫 관측, 합치기, 행성 고리 수령, 탐험 수첩, 영문 별 단서, 장 보상 +3, 마지막 이야기, 재접속을 확인했다.
+- 격리된 자동화 세션에 테스트 저장값을 사용했다. 버튼 중앙에 실제로 닿는 요소를 확인한 뒤 DOM 클릭으로 실행했다. 첫 임무 버튼 높이는 44px이며 목록은 scrollTop으로 끝까지 이동했다(473/473). 실제 손가락 스와이프와 DEV는 미검증이다.
+- npm test 1,209건 통과, 실패와 건너뜀 0건. npm run build:web 성공, npm run test:design:browser 10건 통과. Chrome에서 scripts/check-nari-focus.mjs 28건, check-nari-scroll.mjs 모의 터치와 휠 12건, check-nari-return.mjs 6건 통과. 320·375·402px에서 나리 중앙 입력이 [수정 전](../raw/2026-12-23-nari-phase6/before.txt) 실패했고 [수정 후](../raw/2026-12-23-nari-phase6/after.txt) 모두 성공했다.
+
 <a id="guide-gaze"></a>
 
 ## 2026-12-23 · 세 요정 모션 2단계 검증

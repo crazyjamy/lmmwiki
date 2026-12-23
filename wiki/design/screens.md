@@ -6,6 +6,14 @@
 
 # 화면별 기준
 
+<a id="nari-phase6"></a>
+
+## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)
+
+iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 나리 중앙을 누르면 복귀 알림이 입력을 받았다. [수정 후](../../raw/2026-12-23-nari-phase6/welcome.png) 알림과 나리 사이가 8px이고, [받아서 놓기](../../raw/2026-12-23-nari-phase6/ring.png) 아래 목록도 가리지 않는다.
+
+[첫 임무](../../raw/2026-12-23-nari-phase6/new.png) · [목록 끝](../../raw/2026-12-23-nari-phase6/bottom.png) · [행성 고리 획득](../../raw/2026-12-23-nari-phase6/ring-received.png)
+
 <a id="nari-phase5"></a>
 
 ## 2026-12-23 · 나리 5단계 첫 화면 사용성 (테스트판)

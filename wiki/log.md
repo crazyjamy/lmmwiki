@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="nari-phase6"></a>
+
+## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)
+
+[나리](nari-missions.md#nari-phase6)를 가리던 복귀 알림을 옮기고 임무 화면을 열 때 닫도록 했다. [실기기 검증 기록](sources.md#nari-phase6) · 공개판 배포 없음.
+
 ## 2026-12-23 · 세 요정 시선 반응 테스트판 적용
 
 [2단계 점검표](design/motion.md#guide-review-2)에 별 드래그와 터치 취소 결과를 반영하고 [비교 화면](../docs/design-examples/guide-gaze/index.html)과 [검증 기록](sources.md#guide-gaze)을 추가했다. 공개 게임은 변경하지 않았다.
