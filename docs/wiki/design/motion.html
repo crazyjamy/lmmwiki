@@ -535,6 +535,88 @@
 <p>2026-12-23 · <a href="art-icons.html#moa-gold">동작별 캡처</a> · <a href="../sources.html#moa-gold">검증 기록</a></p>
 <p>골드 모두 받기가 저장까지 성공하면 기존 뿌듯함 신호에 맞춰 2.7초간 한 번 움직인다. 반응 시작 약 0.22초 뒤부터 몸에 금빛이 번진다. 가슴의 별이 먼저 커지고 이마의 별이 이어서 회전한다. 뒤쪽 빛점은 흐르며 사라졌다가 돌아온다. 획득 숫자는 버튼 왼쪽에 표시하고 지갑으로 날아가는 동전은 누른 자리에서 출발한다.</p>
 <p>방을 다시 그리면 경과 시간만큼 이어 재생한다. 동작 줄이기와 간소화 설정에서는 금빛과 뿌듯한 자세만 표시한다. 개별 수령과 저장 실패에는 이 동작을 시작하지 않는다.</p>
+<p><a id="room353"></a></p>
+<h3 id="50마리-방에서-교감-90회-반복--3-53">50마리 방에서 교감 90회 반복 · 3-53</h3>
+<p>2026-12-23 · <a href="../sources.html#room353">검사 조건과 원자료</a> · <a href="#room352">3-52 시작 지연 개선</a></p>
+<p><strong>50마리 방에서 실제 아이폰으로 10분 10초 동안 90회 교감했다.</strong> 첫 15회와 마지막 15회에 교감 시작은 27→26ms, 답례는 17→17ms였다. 아이폰에서 50ms를 초과한 프레임 간격은 첫 회 준비 단계의 65ms 한 번이었다. 두 환경 모두 90회 내내 교감 후 잔액과 화면 요소 수가 유지됐고 다음 교감을 방해하는 임시 효과가 남지 않았다.</p>
+<p>Chrome에서는 50ms를 넘긴 간격이 총 7회 있었다. 7회차의 259.2ms가 가장 길었다. 후반 15회에는 같은 지연이 없었다. <strong>현재 블러와 발광은 유지</strong>하고 Chrome의 간헐적인 지연은 별도로 추적할 것을 권한다. 이번 검사로 원인은 확정할 수 없다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>환경</th>
+<th>구간</th>
+<th style="text-align: right;">교감 시작</th>
+<th style="text-align: right;">한 번 더 톡</th>
+<th style="text-align: right;">프레임 간격 p95</th>
+<th style="text-align: right;">최장 간격</th>
+<th style="text-align: right;">50ms 초과 횟수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>iPhone Safari</td>
+<td>1~15회</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>iPhone Safari</td>
+<td>38~52회</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>iPhone Safari</td>
+<td>76~90회</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Chrome</td>
+<td>1~15회</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">259.2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Chrome</td>
+<td>38~52회</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">19.3</td>
+<td style="text-align: right;">96.1</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Chrome</td>
+<td>76~90회</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">19.3</td>
+<td style="text-align: right;">47.8</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>단위는 ms다. 교감 시작과 한 번 더 톡은 각 입력부터 두 번째 화면 갱신 콜백까지 걸린 시간의 중앙값이다. 프레임 간격 p95는 회차별 95백분위 값의 중앙값이다. 최장 간격과 초과 횟수는 각 15회 구간 기준이다. 표에 없는 회차도 전체 판정에 포함했다. 기기별로 같은 환경에서 초반과 후반을 비교한다.</p>
+<p><strong>열 상태와 메모리</strong></p>
+<ul>
+<li>iPhone의 초반·중반·후반에 Instruments로 표본을 수집했다. 열 상태는 Nominal → Nominal → Nominal으로 기록됐다. 관측하지 않은 구간의 온도나 배터리 소모는 알 수 없다.</li>
+<li>Safari 앱 프로세스의 물리 메모리 사용량 중앙값은 109.21 → 109.06 → 109.83 MiB였다. 웹 콘텐츠 프로세스와 게임 탭의 자바스크립트 힙은 이 값으로 판단할 수 없다.</li>
+<li>Chrome에서는 가비지 컬렉션 후 자바스크립트 힙을 비교했다. 1·15·30·45·60·75·90회 순으로 6.46 → 7.08 → 7.12 → 7.03 → 7.44 → 7.08 → 7.05 MiB였다. 메모리 누수 여부를 장기적으로 확정하려면 더 긴 관찰이 필요하다.</li>
+</ul>
+<p><strong>저장 복귀</strong> · 실제 아이폰의 임시 저장에서 마지막 교감 후 골드와 하루 반짝이를 받았다. 새로고침 뒤 237골드·반짝이 13개와 선택한 별이 유지됐다.</p>
 <p><a id="room352"></a></p>
 <h3 id="50마리-방에서-교감-시작-지연-줄이기--3-52">50마리 방에서 교감 시작 지연 줄이기 · 3-52</h3>
 <p>2026-12-23 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="../sources.html#room352">비교 조건과 원자료</a> · <a href="#room351">3-51 연출 정리</a></p>
