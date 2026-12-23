@@ -104,8 +104,8 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const duration=3200;
 // One closed contour per arm. Local +Y points from the palm to the shoulder.
 // When folded, follow the hand angle so crossing the shoulder cannot flip the arm.
-function armPose([x,y,angle],side,hips){
- const dx=(side<0?16:28)-x,dy=39-y;
+function armPose([x,y,angle],side,hips,center=22){
+ const dx=center+6*side-x,dy=39-y;
  const length=Math.hypot(dx,dy),reach=ramp(length,2,7);
  const extended=Math.atan2(-dx,dy)*180/PI;
  const rotation=mix(angle,extended,reach);
@@ -287,6 +287,7 @@ function draw(time){
   }
   transform(n['fairy-eyes'],around(20,25,0,1,blink));
  }
+ if(typeof drawCompanions==='function')drawCompanions(t,k,blink);
  $('input').value=time;
  $('output').value=(time/1000).toFixed(2)+' / 3.20초';
 }
@@ -307,7 +308,8 @@ function run(play){
 function choose(i){
  selected=i;
  const [label,title,desc,,pose]=actions[i];
- $('h2').textContent=label+' · '+title;$('p').textContent=desc;
+ if(typeof describeCompanions==='function')describeCompanions(i,title);
+ else{$('h2').textContent=label+' · '+title;$('p').textContent=desc;}
  document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
  ms=reduced.matches?pose:0;draw(ms);run(!reduced.matches);
 }

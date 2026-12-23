@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세 요정의 손짓과 몸짓 · 동작 검토</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0d1122;color:#f5f2fe;font:16px/1.55 system-ui,sans-serif;margin:0;word-break:keep-all}
+main{max-width:960px;margin:auto;padding:32px 20px}a{color:#c1cefb;text-underline-offset:4px}
+header,.bar,nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header,.bar{justify-content:space-between}
+header,small,footer{color:#b6c1df;font-size:14px}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.05em;margin:22px 0 14px}
+button{font:inherit;color:inherit;background:#222b47;border:1px solid #3b4665;border-radius:16px;min-height:44px;padding:7px 16px;cursor:pointer}button[aria-pressed=true]{background:#ffe0ae;color:#281b32;border-color:#ffcc8a}
+button:hover{filter:brightness(1.2)}:focus-visible{outline:3px solid #ffdcb0;outline-offset:3px}
+section{background:linear-gradient(140deg,#212744,#161c32);border-radius:24px;padding:20px;margin:18px 0}
+.timeline{display:flex;align-items:center;gap:14px;margin:12px 0}input{width:100%;min-width:0;accent-color:#ffd392;height:36px;cursor:pointer}output{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px;color:#dce3ff}.bar button{font-size:15px}footer{margin-top:18px}
+h2{font-size:20px;margin:0 0 14px}article:first-child h2{color:#8de8ff}article:nth-child(2) h2{color:#e5bcff}article:last-child h2{color:#ffd696}
+.tabs{display:flex;gap:5px;margin-top:16px}.tabs button{background:none;border:0;color:#afbbdb;padding:4px 13px}.tabs button[aria-pressed=true]{background:#333b5e;color:white}
+section{margin-top:8px}.cast{display:flex;justify-content:center;gap:12px}.cast article{width:33.33%;min-width:0;text-align:center}.cast svg{display:block;width:90%;margin:auto;overflow:visible}.cast article>div:nth-child(3) svg{width:52px;height:52px;margin:10px auto}.cast p{margin:6px 0;color:#e9eafa}.cast article a{font-size:13px}.cast.focus article{width:min(100%,360px)}.cast.focus p{font-size:17px}
+@media(max-width:680px){main{padding:16px 10px}button{padding:6px 10px;font-size:14px}h1{margin:14px 0}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}nav button{padding:4px}.tabs button{padding:4px 10px}.cast{gap:4px}.cast h2{font-size:16px}.cast p{font-size:13px;min-height:41px;display:grid;place-items:center}.cast article a{font-size:12px}section{padding:14px 6px 10px}.timeline{margin:8px 0}.bar .row{gap:4px}.bar button{font-size:13px;padding:6px 8px}.cast.focus svg{max-width:245px}.cast.focus p{min-height:0}.tabs{margin-top:8px}header{font-size:13px}}
+</style>
+<body><main>
+<header><a href="../../wiki/design/art-icons.html#guide-gestures">← 원화와 아이콘</a><span>모션 검토안 · 게임 적용 전</span></header>
+<h1>세 요정의 손짓과 몸짓</h1>
+<nav aria-label="동작 선택"></nav>
+<div class="tabs" aria-label="요정 확대"><button data-view="all" aria-pressed="true">함께 보기</button><button data-view="lumi" aria-pressed="false">루미</button><button data-view="nari" aria-pressed="false">나리</button><button data-view="moa" aria-pressed="false">모아</button></div>
+<section>
+<div class="cast">
+ <article data-guide="lumi"><h2>루미</h2><div id="moon"></div><div id="moonMini"></div><p></p><a href="lumi.svg">기본 원화</a></article>
+ <article data-guide="nari"><h2>나리</h2><div id="planet"></div><div id="planetMini"></div><p></p><a href="nari.svg">기본 원화</a></article>
+ <article data-guide="moa"><h2>모아</h2><div id="large"></div><div id="tiny"></div><p></p><a href="../moa-gestures/moa-soft.svg?v=drift-1">기본 원화</a></article>
+</div>
+<div class="timeline"><input type="range" aria-label="재생 위치" min="0" max="3200" step="1" value="0"><output></output></div>
+<div class="bar"><div class="row"><button id="pause">일시정지</button><button id="again">처음부터</button></div><div class="row"><button id="slow" aria-pressed="false">0.35배속</button><button id="loop" aria-pressed="true">반복</button></div></div>
+</section>
+<footer>작은 그림은 게임 크기인 52px입니다. 재생 막대를 움직이면 원하는 순간에 멈춥니다. 동작 줄이기를 사용하면 대표 자세부터 보여줍니다.</footer>
+</main>
+<script src="companions.js"></script>
+<script src="../moa-gestures/moa.js?v=guides-1"></script>
+</body></html>

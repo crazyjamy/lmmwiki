@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-23 · 루미와 나리의 손짓과 몸짓
+
+[기본 원화와 대표 자세](design/art-icons.md#guide-gestures)를 등록하고 [세 요정 비교 화면](../docs/design-examples/guide-gestures/index.html)에 루미와 나리의 동작을 각각 8종씩 추가했다. [검토 기록](sources.md#guide-gestures) · 게임 미반영.
+
 <a id="nari-next"></a>
 
 ## 2026-12-23 · 3-49 하루 반짝이 낙하와 안착

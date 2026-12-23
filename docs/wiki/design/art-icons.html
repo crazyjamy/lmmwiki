@@ -46,7 +46,7 @@
 <tr>
 <td><a href="#art-fairies">요정과 수령용 골드</a></td>
 <td><a href="#moa-solar-flame">모아 태양 불꽃형</a>(12-09 공개) · <a href="#collectible-gold-size">수령용 골드 크기 조정 · 2026-12-10 (공개판)</a></td>
-<td><a href="#moa-gestures">모아 손짓과 몸짓 검토</a> · <a href="#fairy-moods">기본 원화와 표정 도감</a> · <a href="#fairy-soft">세 요정 원화와 움직임</a> · <a href="#moa-comet">혜성 정령 모아</a></td>
+<td><a href="#guide-gestures">세 요정 손짓 비교</a> · <a href="#moa-gestures">모아 손짓과 몸짓 검토</a> · <a href="#fairy-moods">기본 원화와 표정 도감</a> · <a href="#fairy-soft">세 요정 원화와 움직임</a> · <a href="#moa-comet">혜성 정령 모아</a></td>
 </tr>
 <tr>
 <td><a href="#art-furniture">가구·설치물·재료</a></td>
@@ -589,6 +589,64 @@
 <p>도감 상세의 다섯 칸, 은하계 초상, 직접 탐사 캐릭터는 같은 단계별 윤곽을 쓴다. 초승달은 몸이 파이는 만큼 얼굴을 안쪽으로 옮긴다. 미발견 별의 도감 카드·단서·상세 초상은 동일한 단색 SVG 윤곽(<code>--color-outline</code>)을 사용한다. 원래 캐릭터 색을 CSS brightness/invert 등으로 변환하지 않으며, 발광·그라디언트·몸체 애니메이션을 사용하지 않는다. 스크롤 전후에도 동일 명도를 유지하고 성장 단계의 잠금 표현은 별도 상태로 둔다. <a href="../dust-growth.html">별 수집과 성장</a> · <a href="../sources.html#local-growth-spacing">로컬 테스트 자료</a></p>
 <p><a id="art-fairies"></a></p>
 <h2 id="요정과-수령용-골드">요정과 수령용 골드</h2>
+<p><a id="guide-gestures"></a></p>
+<h3 id="2026-12-23--루미와-나리의-손짓과-몸짓-8종-검토안"><span class="heading-date">2026-12-23</span>루미와 나리의 손짓과 몸짓 8종 (검토안)</h3>
+<p><a href="../../design-examples/guide-gestures/index.html">세 요정의 동작 비교</a> · <a href="../../design-examples/guide-gestures/lumi.svg">루미 기본 원화</a> · <a href="../../design-examples/guide-gestures/nari.svg">나리 기본 원화</a> · <a href="../sources.html#guide-gestures">검토 기록</a></p>
+<p>루미는 감정이 날개 끝까지 번지고 나리는 몸을 움직인 뒤 고리가 한 박자 늦게 따라온다. 모아처럼 팔은 짧고 둥글게 이어지며 몸과 손목의 테두리를 없앴다. 달빛과 별빛은 잠깐 떠올랐다가 흐르듯 사라진다.</p>
+<p><strong>기쁨</strong>을 0.35배속으로 재생하면 루미가 손을 모으고 기다리는 동안 나리는 두 번 박수를 친다. <strong>수줍음</strong>에서는 루미의 날개가 앞으로 감기는 순간을 멈춰 52px 크기에서도 손과 날개가 구분되는지 살펴본다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>감정과 상황</th>
+<th>루미</th>
+<th>나리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>인사</td>
+<td>한 손 흔들기</td>
+<td>고개 숙이기</td>
+</tr>
+<tr>
+<td>기쁨</td>
+<td>두 손 모아 반기기</td>
+<td>두 번 박수 치기</td>
+</tr>
+<tr>
+<td>설렘</td>
+<td>한 손을 가슴에 대기</td>
+<td>손을 모으고 들썩이기</td>
+</tr>
+<tr>
+<td>놀람</td>
+<td>양팔과 날개 펼치기</td>
+<td>기울어진 고리 붙잡기</td>
+</tr>
+<tr>
+<td>수줍음</td>
+<td>날개로 몸 감싸기</td>
+<td>손끝 꼼지락거리기</td>
+</tr>
+<tr>
+<td>졸림</td>
+<td>두 손을 베고 눕기</td>
+<td>입을 가리고 하품하기</td>
+</tr>
+<tr>
+<td>심심함</td>
+<td>날개를 펴며 기지개 켜기</td>
+<td>고리 위로 별빛 굴리기</td>
+</tr>
+<tr>
+<td>뿌듯함</td>
+<td>손 모아 끄덕이기</td>
+<td>팔짱 끼고 가슴 펴기</td>
+</tr>
+</tbody>
+</table></div>
+<p><img src="../../design-examples/guide-gestures/poses.png" alt="루미, 나리, 모아의 동작별 대표 자세" /></p>
+<p>위키 검토용이며 게임에는 아직 반영하지 않았다.</p>
 <p><a id="moa-gestures"></a></p>
 <h3 id="2026-12-23--모아의-손짓과-몸짓-8종-검토안"><span class="heading-date">2026-12-23</span>모아의 손짓과 몸짓 8종 (검토안)</h3>
 <p>머리 뒤의 두 점은 두 갈래 머리카락에서 번갈아 피어나는 빛방울이다. 처음에는 머리카락을 따라 움직이다가 뒤로 흘러가며 작아지고 사라진다. 두 빛방울이 모두 사라진 뒤 잠깐 쉬었다가 다시 나타난다. <strong>기쁨</strong>을 0.35배속으로 재생하면 점프하는 동안 빛방울이 떨어져 나가는 모습을 볼 수 있다.</p>

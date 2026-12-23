@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fairy-art " data-fairy="nari" viewBox="0 0 56 52" fill="none" stroke="none" aria-label="나리">
+ <defs>
+  <radialGradient id="planet-art" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#693d9f"></stop><stop offset=".43" stop-color="#693d9f"></stop><stop offset=".79" stop-color="#e4a6fc"></stop><stop offset="1" stop-color="#fff2ff"></stop>
+  </radialGradient>
+  <radialGradient id="planet-art-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#fff2ff"></stop><stop offset=".45" stop-color="#e4a6fc"></stop><stop offset="1" stop-color="#e4a6fc" stop-opacity="0"></stop>
+  </radialGradient>
+  <linearGradient id="planet-art-ring" x2="1" y2="0"><stop stop-color="#ad97ff"></stop><stop offset=".45" stop-color="#fff3ce"></stop><stop offset="1" stop-color="#ffc4eb"></stop></linearGradient>
+  <radialGradient id="planet-art-arm" cx="33%" cy="18%" r="90%"><stop stop-color="#fff6ff"></stop><stop offset=".4" stop-color="#f4b9fc"></stop><stop offset="1" stop-color="#a273dc"></stop></radialGradient>
+ </defs>
+ <g class="torso" transform="translate(0 0) translate(28 43) rotate(0) scale(1 1) translate(-28 -43)"><g class="fairy-attitude">
+  <g class="back" transform="translate(0 0) translate(28 22) rotate(-0.34201496682999355) scale(1 1) translate(-28 -22)"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#planet-art-ring)" stroke-width="3.1"></path>
+
+ </g></g>
+  <g fill="url(#planet-art)">
+   <ellipse class="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(9) scale(1 1) translate(-25 -44)"></ellipse><ellipse class="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-8) scale(1 1) translate(-32 -44)"></ellipse>
+   <ellipse cx="28" cy="40" rx="8" ry="6.6"></ellipse>
+  </g>
+  <g class="head" transform="translate(28 32) rotate(0) scale(1 1) translate(-28 -32)"><path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#planet-art)"></path>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#planet-art-light)"></path>
+  <ellipse cx="20" cy="10" rx="4.3" ry="1.3" transform="rotate(-30 20 10)" fill="#fff" opacity=".9"></ellipse>
+  <g fill="#fffbd5"><circle cx="16" cy="15" r=".75"></circle><circle cx="29" cy="9" r=".5"></circle>
+  <path d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z"></path></g>
+  <g class="face" transform="translate(28 19)">
+   <g fill="#ff7494" opacity=".64"><ellipse cx="-10" cy="4" rx="3" ry="1.7"></ellipse><ellipse cx="10" cy="4" rx="3" ry="1.7"></ellipse></g>
+   <g class="fairy-base" style="display: inline;"><g class="fairy-eyes" fill="#301d4d" transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)" style="display: inline;">
+    <ellipse cx="-6" rx="2.1" ry="3.45"></ellipse><ellipse cx="6" rx="2.1" ry="3.45"></ellipse>
+    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"></circle><circle cx="5.5" cy="-1.3" r=".92"></circle></g>
+   </g>
+   <g class="fairy-joy" display="none" style="display: none;"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"></path></g>
+   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"></path>
+   <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"></path></g><g class="fairy-expression"></g>
+  </g>
+  </g><g class="front" transform="translate(0 0) translate(28 22) rotate(-0.34201496682999355) scale(1 1) translate(-28 -22)"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#planet-art-ring)" stroke-width="3.1"></path>
+  <path class="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(0.32267634132441714 0.1113951113812135)"></path>
+ </g></g>
+
+  <g fill="url(#planet-art-arm)"><path class="armL" d="M-2.92 0
+  C-2.92 -5.06 2.92 -5.06 2.92 0
+  C2.92 0.6200000000000001 2.66 1.054 2.66 1.55
+  C2.66 5.114400000000001 -2.66 5.114400000000001 -2.66 1.55
+  C-2.66 1.054 -2.92 0.6200000000000001 -2.92 0Z" transform="translate(21.2 38) rotate(32)"></path><path class="armR" d="M-2.92 0
+  C-2.92 -5.06 2.92 -5.06 2.92 0
+  C2.92 0.6200000000000001 2.66 1.054 2.66 1.55
+  C2.66 5.114400000000001 -2.66 5.114400000000001 -2.66 1.55
+  C-2.66 1.054 -2.92 0.6200000000000001 -2.92 0Z" transform="translate(34.8 38) rotate(-32)"></path></g>
+  <g class="glints" fill="#fff4c1"><circle r="1.3" opacity="0" transform="translate(52.90547885104078 14.065693430656939) scale(0.7507202649149287)"></circle><circle r=".92" opacity="0"></circle></g>
+ </g></g></svg>
