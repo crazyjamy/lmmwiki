@@ -174,6 +174,12 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [세 요정의 눈매와 볼터치](design/art-icons.md#guide-gestures) · [표정과 손짓 비교](../docs/design-examples/guide-gestures/index.html?v=faces-1)
+
+2026-12-23 · [나리 본문 스크롤과 진행도](design/screens.md#qa030) · [테스트 기록](log.md#qa030)
+
+2026-12-23 · [루미와 나리의 손짓과 몸짓 8종](design/art-icons.md#guide-gestures) · [모아와 함께 재생](../docs/design-examples/guide-gestures/index.html)
+
 2026-12-23 · [나리의 다음 행동 안내](nari-missions.md#nari-next) · [테스트 결과](log.md#nari-next)
 
 2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
@@ -195,6 +201,8 @@
 2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+
+2026-12-23 · [3-50 반짝이를 흘린 별의 답례](design/motion.md#room350) · [수령 대상과 저장 검증](sources.md#room350)
 
 2026-12-23 · [3-49 하루 반짝이 낙하와 안착](design/motion.md#room349) · [생성·재진입 검증](sources.md#room349)
 
