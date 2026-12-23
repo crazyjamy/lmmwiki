@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="public74"></a>
 
+## 2026-12-23 · 모아의 팔 길이와 머리카락 조정
+
+[모아 검토안](design/art-icons.md#moa-gestures)에 짧은 팔과 두 갈래 머리카락의 움직임을 추가하고 [반복 재생 확인 결과](sources.md#moa-gestures)를 남겼다.
+
 ## 2026-12-23 · 모아의 몸 전체 외곽선 제거
 
 [손짓 검토 화면과 기본 원화](design/art-icons.md#moa-gestures)를 갱신하고 [두 크기의 검사 결과](sources.md#moa-gestures)를 남겼다.

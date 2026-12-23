@@ -28,6 +28,8 @@
 
 ## 2026-12-23 · 모아 손짓과 몸짓 검토
 
+[팔 길이와 두 갈래 머리카락 검토](design/art-icons.md#moa-gestures) · [직전 검토안](https://github.com/crazyjamy/lmmwiki/commit/034ff32)과 비교해 인사·만세의 팔 뻗기를 줄이고 별빛을 던지고 받는 위치를 손에 맞췄다. Chrome에서 8개 동작의 머리카락 곡선을 20ms 간격으로 검사했다. 확대와 52px의 좌표가 일치하며, 처음과 끝의 곡선이 같고 재생 막대로 같은 시점에 돌아왔을 때 모양이 유지됐다. 320·375·960px에서 동작 선택과 52px 표시도 확인했다. 게임 변경은 없다.
+
 [몸 전체 외곽선 수정](design/art-icons.md#moa-gestures) · [이전 검토안](https://github.com/crazyjamy/lmmwiki/commit/1b0986f)에서 머리·몸통·다리·꼬리의 선을 제거했다. Chrome에서 8개 동작을 100ms 간격으로 각각 33회, 확대와 52px 화면에서 총 528회 검사해 몸의 외곽선이 남지 않았음을 확인했다. 검토용 기본 SVG도 같은 원화에서 추출했다. 게임은 변경하지 않았다.
 
 팔 윤곽 수정 · [초기 버전](https://github.com/crazyjamy/lmmwiki/blob/ac9b1f8/docs/design-examples/moa-gestures/moa.js)의 팔 선과 손 타원을 [연속된 곡선](../docs/design-examples/moa-gestures/moa.js)으로 교체했다. 8가지 동작을 각 7개 시점에서 비교하고 20ms 간격으로 회전 변화를 확인했다. 눈 비비기와 별빛 주고받기의 손 위치도 다듬었다. 검토 화면에서만 변경했다.
