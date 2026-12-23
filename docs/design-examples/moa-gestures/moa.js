@@ -29,8 +29,6 @@ const artwork=`<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fair
    <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"/>
    <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
    <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"/>
-   <ellipse cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#fairy-fairy-1-jelly)"/>
-   <circle cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"/>
   </g>
   <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1)"/>
   <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1-glow)"/>
@@ -49,7 +47,11 @@ const artwork=`<svg xmlns="http://www.w3.org/2000/svg" class="material-icon fair
   <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
  <g fill="url(#fairy-fairy-1-arm)" stroke="none">
   <path class="armL"/><path class="armR"/>
- </g></g></svg>`;
+ </g></g>
+ <g class="drifting-lights">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-1-jelly)"/>
+  <circle r="1" fill="#fff6ad"/>
+ </g></svg>`;
 function expression(id,mood){
  const moa=id==='fairy',lumi=id==='keeper',ink=moa?'#431937':'#301d4d';
  const path=(d,w=1.55)=>`<path d="${d}" stroke="${ink}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
@@ -214,12 +216,44 @@ function hairAt(t,k,state){
   if(typeof v==='string')return v;
   return point(v[0],v[1],i===1).map(c=>c.toFixed(3)).join(' ');
  }).join(''));
- return {paths,drops:[point(43,2.2),point(54,12,true)]};
+ return {paths,roots:[point(43,7),point(51,17,true)]};
+}
+// Keep a released light in the SVG coordinate system so it can drift
+// independently of the next head movement. All times are local to the loop.
+function lightOrigin(s,[x,y]){
+ const position=new DOMMatrix()
+  .translate(22,43+s.y).rotate(s.lean).scale(1+.5*s.press,1-s.press)
+  .translate(0,-11).rotate(s.tilt).translate(-22,-32);
+ return position.transformPoint({x,y});
+}
+const lights=actions.map((_,k)=>[
+ [[2.94,1.39],[1.38,1.25]],[[.58,1.36]]
+ ].map((bursts,strand)=>bursts.map(([start,life])=>{
+ const state=movement(start,k);
+ return {start,life,origin:lightOrigin(state,hairAt(start,k,state).roots[strand])};
+})));
+function drift(t,k,state=movement(t,k),roots=hairAt(t,k,state).roots){
+ const period=duration/1000;
+ return lights[k].map((bursts,i)=>{
+  for(const {start,life,origin} of bursts){
+   const u=((t-start+period)%period)/life;
+   if(u>=1)continue;
+   const fade=envelope(u,0,.24,.55,1);
+   const lift=sin(u*PI);
+   const tip=lightOrigin(state,roots[i]);
+   const release=ramp(u,.08,.75);
+   const x=mix(tip.x,origin.x,release)+(i?5.6:9.6)*u+(i?1.45:-1.3)*lift;
+   const y=mix(tip.y,origin.y,release)-(i?8:9.2)*u-(i ? .45 : 2.8)*lift;
+   const size=(.38+.72*fade)*(1-.24*u);
+   return {x,y,size,opacity:fade};
+  }
+  return null;
+ });
 }
 function draw(time){
  const t=time/1000,k=selected,state=movement(t,k);
  const {a,sway,left,right,y,lean,tilt,press,feet,gazeX,gazeY,starX,starY,starAngle,starSize}=state;
- const hair=hairAt(t,k,state);
+ const hair=hairAt(t,k,state),drops=drift(t,k,state,hair.roots);
  const blink=1-.95*pulse(t,2.98,.085);
  const expressive=t>.16&&t<2.79;
  const hips=k===7?a:0;
@@ -229,8 +263,11 @@ function draw(time){
   transform(n.head,around(22,32,tilt));
   const tail=n['moa-tail'].children;
   hair.paths.forEach((d,i)=>tail[i].setAttribute('d',d));
-  hair.drops.forEach(([x,y],i)=>{
-   tail[3+i].setAttribute('cx',x);tail[3+i].setAttribute('cy',y);
+  drops.forEach((drop,i)=>{
+   const light=n['drifting-lights'].children[i];
+   light.setAttribute('opacity',drop?.opacity??0);
+   if(drop)transform(light,`translate(${drop.x} ${drop.y}) rotate(-28) scale(${drop.size})`);
+   else light.removeAttribute('transform');
   });
   transform(n.face,`translate(${gazeX} ${gazeY})`);
   transform(n.footL,around(20,44,-15+feet+4*sway));transform(n.footR,around(28,44,-22-feet-4*sway));

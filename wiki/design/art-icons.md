@@ -307,17 +307,19 @@
 
 ### 2026-12-23 · 모아의 손짓과 몸짓 8종 (검토안)
 
-[모아의 짧아진 팔과 머리카락 움직임 보기](../../docs/design-examples/moa-gestures/index.html?v=flow-2) · [수정 전](../../docs/design-examples/moa-gestures/poses-before-flow.png) · [수정 후](../../docs/design-examples/moa-gestures/poses.png?v=flow-2)
+머리 뒤의 두 점은 두 갈래 머리카락에서 번갈아 피어나는 빛방울이다. 처음에는 머리카락을 따라 움직이다가 뒤로 흘러가며 작아지고 사라진다. 두 빛방울이 모두 사라진 뒤 잠깐 쉬었다가 다시 나타난다. **기쁨**을 0.35배속으로 재생하면 점프하는 동안 빛방울이 떨어져 나가는 모습을 볼 수 있다.
+
+[모아의 머리카락과 빛방울 움직임 보기](../../docs/design-examples/moa-gestures/index.html?v=drift-1) · [수정 전](../../docs/design-examples/moa-gestures/poses-before-flow.png) · [수정 후](../../docs/design-examples/moa-gestures/poses.png?v=drift-1)
 
 인사와 만세에서는 손이 몸에서 너무 멀어지지 않도록 팔을 줄였다. 얼굴을 가리거나 눈을 비빌 때는 손이 닿는 위치를 유지했다. 두 갈래 머리카락은 머리 쪽에서 끝으로 갈수록 크게 휘며, 긴 쪽이 조금 더 늦게 따라온다. 기쁨에서는 착지한 뒤의 흔들림을, 졸림에서는 잔잔하게 흐르는 머리카락을 비교할 수 있다.
 
 머리·몸통·다리·꼬리의 외곽선을 빼고 팔과 같은 방식으로 색과 명암으로만 형태를 구분했다. 표정과 손에 든 별빛의 선은 유지했다. 검토 화면의 기본 원화와 움직이는 모아에 모두 적용했다.
 
-[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=flow-2) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=flow-2) · [제작 및 검증 기록](../sources.md#moa-gestures)
+[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=drift-1) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=drift-1) · [제작 및 검증 기록](../sources.md#moa-gestures)
 
 [손목 수정 전](../../docs/design-examples/moa-gestures/poses-before.png) → [손과 팔을 이은 모습](../../docs/design-examples/moa-gestures/poses-arm-only.png) → [몸 전체의 윤곽선을 뺀 모습](../../docs/design-examples/moa-gestures/poses-before-flow.png)
 
-![인사, 만세, 두 손을 볼에 대기, 입 가리기, 손 사이로 보기, 눈 비비기, 별빛 던지고 받기, 허리에 손 얹기](../../docs/design-examples/moa-gestures/poses.png?v=flow-2)
+![인사, 만세, 두 손을 볼에 대기, 입 가리기, 손 사이로 보기, 눈 비비기, 별빛 던지고 받기, 허리에 손 얹기](../../docs/design-examples/moa-gestures/poses.png?v=drift-1)
 
 모아의 머리와 몸통, 양팔과 손, 두 발, 꼬리, 별빛을 나눠 움직인다. 확대 화면과 52px 화면은 같은 순간을 보여 준다. 재생 막대를 움직이면 그 시점에 멈춘다.
 

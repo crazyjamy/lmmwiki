@@ -174,6 +174,8 @@
 
 ## 최근 업데이트
 
+2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
+
 2026-12-23 · [모아의 팔 길이와 머리카락 조정](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=flow-2)
 
 2026-12-23 · [모아 외곽선 변경 전후](design/art-icons.md#moa-gestures) · [새 기본 원화와 동작](../docs/design-examples/moa-gestures/index.html?v=soft-body-1)
