@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="star-soak337-source"></a>
+
+## 2026-12-23 · 별 교감 장시간 검사 3-37C
+
+[요청](../raw/2026-12-23-star-soak/request.md) · [회차별 수치](../raw/2026-12-23-star-soak/rounds.csv) · [저장·중단·측정 기록](../raw/2026-12-23-star-soak/checks.txt) · [결과](design/motion.md#star-soak337)
+
+- [3-37B 빌드](https://github.com/crazyjamy/dustgame/commit/f808fcfc7927573e2026140a91398d5ebe0feca1)의 game-a37b4871596e4895.mjs를 테스트판 응답과 바이트 단위로 대조했다. 임시 로컬 주소에서 각각 새 검사 데이터를 썼다. 실제 서비스 주소의 저장 기록은 사용하지 않았다.
+- [기존 검사](https://github.com/crazyjamy/dustgame/blob/f808fcfc7927573e2026140a91398d5ebe0feca1/scripts/room-device-probe.js)의 반복 수를 270회로 늘리고 잔여 발광·별 수·화면 요소 수를 확인했다. 직접 수령 장면에서 2.1초 간격으로 선택과 재선택을 모사하고 4.6초 대기했다. 실사용자의 손가락 입력 지연과 다를 수 있다. 저장 검사는 별도 세션에서 재화 수령 후 페이지를 새로고침했다.
+- iPhone 18 Pro iOS 27.2.1 Safari와 시뮬레이터는 402×714, Chrome 159는 390×844로 실행했다. 실기기는 자동 잠금 전 8회를 집계에서 제외하고 새 세션으로 시작했다. Chrome 메모리는 첫 교감 완료와 도감 이동 사이 121개 표본을 집계했다.
+- 실제 기기에서 Safari에 연결한 Xcode Power Profiler로 열 상태를 확인했다. 원본 기기 식별자와 추적 파일은 위키에 포함하지 않았다.
+
 <a id="qa027"></a>
 
 ## 2026-12-23 · QA 번호 관리와 개별 골드 동기화

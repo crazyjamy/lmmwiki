@@ -1,0 +1,163 @@
+phone.log
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [402, 714, 3], "stamp": 1797986848602}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "failed", "reason": "storage unavailable", "stamp": 1797986856290}
+phonelong.log
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1797986860401}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 1, "phase": "prepare", "clicks": [78, 19], "p95": 17, "max": 58, "over50": 1, "stamp": 1797986868142}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 2, "phase": "reply", "clicks": [26, 17], "p95": 17, "max": 22, "over50": 0, "stamp": 1797986874893}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 3, "phase": "rest", "clicks": [26, 17], "p95": 17, "max": 23, "over50": 0, "stamp": 1797986881644}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 4, "phase": "invite", "clicks": [26, 17], "p95": 17, "max": 20, "over50": 0, "stamp": 1797986888394}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 5, "phase": "greet", "clicks": [27, 17], "p95": 17, "max": 33, "over50": 0, "stamp": 1797986895146}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 6, "phase": "greet", "clicks": [25, 17], "p95": 17, "max": 22, "over50": 0, "stamp": 1797986901897}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 7, "phase": "reply", "clicks": [27, 17], "p95": 17, "max": 29, "over50": 0, "stamp": 1797986908649}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "round", "nodes": 2977, "animations": 34, "frames": 404, "round": 8, "phase": "reply", "clicks": [25, 17], "p95": 17, "max": 22, "over50": 0, "stamp": 1797986915399}
+retry.log
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [402, 714, 3], "stamp": 1797987078999}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "collected", "balance": [91, 7, 1], "stamp": 1797987086797}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [402, 714, 3], "stamp": 1797987087984}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "reload-ok", "balance": [91, 7, 1], "stamp": 1797987088932}
+sim.log
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [402, 714, 3], "stamp": 1797986419654}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "collected", "balance": [91, 7, 1], "stamp": 1797986427577}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [402, 714, 3], "stamp": 1797986428028}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "reload-ok", "balance": [91, 7, 1], "stamp": 1797986428990}
+save.jsonl
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [390, 844, 2], "stamp": 1797986398535}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "collected", "balance": [91, 7, 1], "stamp": 1797986406290}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "start", "size": [390, 844, 2], "stamp": 1797986406522}
+{"version": "new", "n": 50, "i": 0, "variant": "save", "event": "reload-ok", "balance": [91, 7, 1], "stamp": 1797986407451}
+phone270.log
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1797987101595}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "complete", "round": 270, "phase": "rest", "phases": [{"p": "prepare", "at": 1819284}, {"p": "greet", "at": 1819532}, {"p": "invite", "at": 1820984}, {"p": "reply", "at": 1821410}, {"p": "return", "at": 1823240}, {"p": "none", "at": 1823588}], "load": 407, "clicks": [19, 30], "frames": 405, "p95": 17, "max": 21, "over50": 0, "left": 0, "stamp": 1797988927963}
+simlong.log
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [402, 714, 3], "stamp": 1797986437303}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "complete", "round": 270, "phase": "rest", "phases": [{"p": "prepare", "at": 1822517}, {"p": "greet", "at": 1822760}, {"p": "invite", "at": 1824212}, {"p": "reply", "at": 1824645}, {"p": "return", "at": 1826476}, {"p": "none", "at": 1826819}], "load": 447, "clicks": [26, 32], "frames": 406, "p95": 17, "max": 20, "over50": 0, "left": 0, "stamp": 1797988267132}
+long.jsonl
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "start", "size": [390, 844, 2], "stamp": 1797986393901}
+{"version": "new", "n": 50, "i": 0, "variant": "standard", "event": "complete", "round": 270, "phase": "greet", "phases": [{"p": "prepare", "at": 1822098}, {"p": "greet", "at": 1822361}, {"p": "invite", "at": 1823826}, {"p": "reply", "at": 1824242}, {"p": "return", "at": 1826075}, {"p": "none", "at": 1826434}], "load": 674, "clicks": [29, 31], "frames": 405, "p95": 19, "max": 34, "over50": 0, "left": 0, "stamp": 1797988222704}
+startpower 00:00.000.000 26.46 s Nominal
+mainpower 00:00.000.000 28.19 min Nominal
+Chrome CDP Runtime.getHeapUsage, Memory.getDOMCounters
+{"t": 1797986393908, "usedSize": 8799352, "totalSize": 18710528, "embedderHeapUsedSize": 34563336, "backingStorageSize": 5444061, "documents": 8, "nodes": 4380, "jsEventListeners": 132}
+{"t": 1797986408911, "usedSize": 8972688, "totalSize": 10584064, "embedderHeapUsedSize": 19550792, "backingStorageSize": 2011849, "documents": 3, "nodes": 4380, "jsEventListeners": 133}
+{"t": 1797986423935, "usedSize": 9460764, "totalSize": 11894784, "embedderHeapUsedSize": 66376144, "backingStorageSize": 2090129, "documents": 3, "nodes": 4431, "jsEventListeners": 136}
+{"t": 1797986438952, "usedSize": 9177460, "totalSize": 10584064, "embedderHeapUsedSize": 55460088, "backingStorageSize": 2083182, "documents": 3, "nodes": 4411, "jsEventListeners": 135}
+{"t": 1797986453928, "usedSize": 9310580, "totalSize": 11108352, "embedderHeapUsedSize": 48808872, "backingStorageSize": 2056376, "documents": 3, "nodes": 4410, "jsEventListeners": 133}
+{"t": 1797986468926, "usedSize": 8859044, "totalSize": 11108352, "embedderHeapUsedSize": 41345384, "backingStorageSize": 2035035, "documents": 3, "nodes": 4396, "jsEventListeners": 133}
+{"t": 1797986483930, "usedSize": 9283032, "totalSize": 11108352, "embedderHeapUsedSize": 26903064, "backingStorageSize": 2028930, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797986498931, "usedSize": 8938848, "totalSize": 11894784, "embedderHeapUsedSize": 20230608, "backingStorageSize": 2012958, "documents": 3, "nodes": 4380, "jsEventListeners": 133}
+{"t": 1797986513931, "usedSize": 9167108, "totalSize": 10584064, "embedderHeapUsedSize": 63393600, "backingStorageSize": 2112834, "documents": 3, "nodes": 4425, "jsEventListeners": 135}
+{"t": 1797986528932, "usedSize": 9620500, "totalSize": 11108352, "embedderHeapUsedSize": 64964656, "backingStorageSize": 2111928, "documents": 3, "nodes": 4424, "jsEventListeners": 133}
+{"t": 1797986543932, "usedSize": 9579760, "totalSize": 10846208, "embedderHeapUsedSize": 53402104, "backingStorageSize": 2076841, "documents": 3, "nodes": 4400, "jsEventListeners": 136}
+{"t": 1797986558935, "usedSize": 9397624, "totalSize": 11894784, "embedderHeapUsedSize": 46894504, "backingStorageSize": 2075283, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797986573938, "usedSize": 9437236, "totalSize": 10846208, "embedderHeapUsedSize": 47692376, "backingStorageSize": 2080204, "documents": 3, "nodes": 4410, "jsEventListeners": 133}
+{"t": 1797986588943, "usedSize": 8920432, "totalSize": 11108352, "embedderHeapUsedSize": 43559056, "backingStorageSize": 2053911, "documents": 3, "nodes": 4383, "jsEventListeners": 133}
+{"t": 1797986603946, "usedSize": 8423004, "totalSize": 11108352, "embedderHeapUsedSize": 21077424, "backingStorageSize": 2019068, "documents": 3, "nodes": 4364, "jsEventListeners": 132}
+{"t": 1797986618951, "usedSize": 8666172, "totalSize": 11108352, "embedderHeapUsedSize": 19474104, "backingStorageSize": 2015875, "documents": 3, "nodes": 4379, "jsEventListeners": 133}
+{"t": 1797986633950, "usedSize": 8084176, "totalSize": 11108352, "embedderHeapUsedSize": 24721504, "backingStorageSize": 2017096, "documents": 3, "nodes": 4407, "jsEventListeners": 133}
+{"t": 1797986648953, "usedSize": 8007856, "totalSize": 11108352, "embedderHeapUsedSize": 17056904, "backingStorageSize": 1986754, "documents": 3, "nodes": 4378, "jsEventListeners": 133}
+{"t": 1797986663951, "usedSize": 8022824, "totalSize": 10321920, "embedderHeapUsedSize": 17914016, "backingStorageSize": 1988506, "documents": 3, "nodes": 4363, "jsEventListeners": 132}
+{"t": 1797986678951, "usedSize": 7936016, "totalSize": 11370496, "embedderHeapUsedSize": 16611192, "backingStorageSize": 1983669, "documents": 3, "nodes": 4350, "jsEventListeners": 132}
+{"t": 1797986693952, "usedSize": 7993716, "totalSize": 10321920, "embedderHeapUsedSize": 16576640, "backingStorageSize": 1984214, "documents": 3, "nodes": 4378, "jsEventListeners": 133}
+{"t": 1797986708955, "usedSize": 8019368, "totalSize": 11108352, "embedderHeapUsedSize": 17145264, "backingStorageSize": 1988457, "documents": 3, "nodes": 4378, "jsEventListeners": 133}
+{"t": 1797986723955, "usedSize": 7925080, "totalSize": 11108352, "embedderHeapUsedSize": 17231496, "backingStorageSize": 1985275, "documents": 3, "nodes": 4353, "jsEventListeners": 133}
+{"t": 1797986738956, "usedSize": 8546720, "totalSize": 10584064, "embedderHeapUsedSize": 60196952, "backingStorageSize": 2084879, "documents": 3, "nodes": 4425, "jsEventListeners": 133}
+{"t": 1797986753957, "usedSize": 8309196, "totalSize": 10321920, "embedderHeapUsedSize": 55705392, "backingStorageSize": 2053008, "documents": 3, "nodes": 4427, "jsEventListeners": 136}
+{"t": 1797986768961, "usedSize": 8265396, "totalSize": 10321920, "embedderHeapUsedSize": 47566808, "backingStorageSize": 2068980, "documents": 3, "nodes": 4398, "jsEventListeners": 135}
+{"t": 1797986783964, "usedSize": 8951248, "totalSize": 11108352, "embedderHeapUsedSize": 42785328, "backingStorageSize": 2070389, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797986798963, "usedSize": 8840720, "totalSize": 12156928, "embedderHeapUsedSize": 42129288, "backingStorageSize": 2050687, "documents": 3, "nodes": 4382, "jsEventListeners": 133}
+{"t": 1797986813966, "usedSize": 8888896, "totalSize": 12156928, "embedderHeapUsedSize": 42647128, "backingStorageSize": 2044190, "documents": 3, "nodes": 4397, "jsEventListeners": 133}
+{"t": 1797986828964, "usedSize": 8472024, "totalSize": 12156928, "embedderHeapUsedSize": 39034240, "backingStorageSize": 2045360, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797986843964, "usedSize": 8808184, "totalSize": 10846208, "embedderHeapUsedSize": 40830480, "backingStorageSize": 2055513, "documents": 3, "nodes": 4409, "jsEventListeners": 133}
+{"t": 1797986858966, "usedSize": 8529912, "totalSize": 10846208, "embedderHeapUsedSize": 39876296, "backingStorageSize": 2052783, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797986873967, "usedSize": 8187364, "totalSize": 10321920, "embedderHeapUsedSize": 40129368, "backingStorageSize": 2036674, "documents": 3, "nodes": 4395, "jsEventListeners": 133}
+{"t": 1797986888968, "usedSize": 8733880, "totalSize": 11894784, "embedderHeapUsedSize": 39005800, "backingStorageSize": 2058978, "documents": 3, "nodes": 4370, "jsEventListeners": 135}
+{"t": 1797986903970, "usedSize": 8230932, "totalSize": 10321920, "embedderHeapUsedSize": 42776328, "backingStorageSize": 2061631, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797986918970, "usedSize": 8387028, "totalSize": 11894784, "embedderHeapUsedSize": 44708856, "backingStorageSize": 2077398, "documents": 3, "nodes": 4409, "jsEventListeners": 133}
+{"t": 1797986933972, "usedSize": 8762580, "totalSize": 11108352, "embedderHeapUsedSize": 37479272, "backingStorageSize": 2048171, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797986948973, "usedSize": 8212056, "totalSize": 11632640, "embedderHeapUsedSize": 39056264, "backingStorageSize": 2038471, "documents": 3, "nodes": 4395, "jsEventListeners": 133}
+{"t": 1797986963973, "usedSize": 8349400, "totalSize": 10846208, "embedderHeapUsedSize": 35531232, "backingStorageSize": 2032454, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797986978975, "usedSize": 8390500, "totalSize": 11632640, "embedderHeapUsedSize": 32379072, "backingStorageSize": 2042734, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797986993975, "usedSize": 8608364, "totalSize": 10846208, "embedderHeapUsedSize": 25297992, "backingStorageSize": 2030255, "documents": 3, "nodes": 4379, "jsEventListeners": 133}
+{"t": 1797987008977, "usedSize": 8688236, "totalSize": 10846208, "embedderHeapUsedSize": 28224304, "backingStorageSize": 2007108, "documents": 3, "nodes": 4369, "jsEventListeners": 133}
+{"t": 1797987023977, "usedSize": 8273200, "totalSize": 11108352, "embedderHeapUsedSize": 24117720, "backingStorageSize": 2017418, "documents": 3, "nodes": 4365, "jsEventListeners": 132}
+{"t": 1797987038978, "usedSize": 8185884, "totalSize": 11370496, "embedderHeapUsedSize": 22563128, "backingStorageSize": 2028837, "documents": 3, "nodes": 4379, "jsEventListeners": 133}
+{"t": 1797987053979, "usedSize": 8801432, "totalSize": 10846208, "embedderHeapUsedSize": 27061712, "backingStorageSize": 2020130, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797987068980, "usedSize": 8386316, "totalSize": 10321920, "embedderHeapUsedSize": 67355088, "backingStorageSize": 2115169, "documents": 3, "nodes": 4426, "jsEventListeners": 135}
+{"t": 1797987083983, "usedSize": 8472236, "totalSize": 10584064, "embedderHeapUsedSize": 59038184, "backingStorageSize": 2074406, "documents": 3, "nodes": 4427, "jsEventListeners": 133}
+{"t": 1797987098982, "usedSize": 8802492, "totalSize": 10846208, "embedderHeapUsedSize": 58200656, "backingStorageSize": 2054289, "documents": 3, "nodes": 4428, "jsEventListeners": 136}
+{"t": 1797987113993, "usedSize": 8486944, "totalSize": 11108352, "embedderHeapUsedSize": 57654816, "backingStorageSize": 2085092, "documents": 3, "nodes": 4399, "jsEventListeners": 135}
+{"t": 1797987128984, "usedSize": 8780484, "totalSize": 10846208, "embedderHeapUsedSize": 56830880, "backingStorageSize": 2088570, "documents": 3, "nodes": 4425, "jsEventListeners": 135}
+{"t": 1797987143985, "usedSize": 8837604, "totalSize": 10846208, "embedderHeapUsedSize": 52644064, "backingStorageSize": 2070974, "documents": 3, "nodes": 4411, "jsEventListeners": 133}
+{"t": 1797987158987, "usedSize": 8354872, "totalSize": 11370496, "embedderHeapUsedSize": 50550744, "backingStorageSize": 2063428, "documents": 3, "nodes": 4398, "jsEventListeners": 133}
+{"t": 1797987173987, "usedSize": 8691496, "totalSize": 11108352, "embedderHeapUsedSize": 50315744, "backingStorageSize": 2053701, "documents": 3, "nodes": 4397, "jsEventListeners": 135}
+{"t": 1797987188988, "usedSize": 8787284, "totalSize": 10846208, "embedderHeapUsedSize": 54481792, "backingStorageSize": 2091458, "documents": 3, "nodes": 4425, "jsEventListeners": 135}
+{"t": 1797987203988, "usedSize": 8583668, "totalSize": 11632640, "embedderHeapUsedSize": 47014008, "backingStorageSize": 2081902, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797987218989, "usedSize": 8389844, "totalSize": 10584064, "embedderHeapUsedSize": 46851600, "backingStorageSize": 2056860, "documents": 3, "nodes": 4396, "jsEventListeners": 133}
+{"t": 1797987233991, "usedSize": 8232536, "totalSize": 11108352, "embedderHeapUsedSize": 45434400, "backingStorageSize": 2040671, "documents": 3, "nodes": 4398, "jsEventListeners": 133}
+{"t": 1797987248991, "usedSize": 8467568, "totalSize": 11894784, "embedderHeapUsedSize": 44936768, "backingStorageSize": 2060663, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797987263992, "usedSize": 8408508, "totalSize": 10584064, "embedderHeapUsedSize": 42946272, "backingStorageSize": 2066922, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797987278993, "usedSize": 8537836, "totalSize": 10584064, "embedderHeapUsedSize": 37966672, "backingStorageSize": 2050893, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797987293994, "usedSize": 8696192, "totalSize": 12419072, "embedderHeapUsedSize": 36295800, "backingStorageSize": 2024328, "documents": 3, "nodes": 4395, "jsEventListeners": 133}
+{"t": 1797987308995, "usedSize": 8362196, "totalSize": 10584064, "embedderHeapUsedSize": 35253200, "backingStorageSize": 2026443, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797987323995, "usedSize": 8823392, "totalSize": 10846208, "embedderHeapUsedSize": 30798360, "backingStorageSize": 2035242, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797987338996, "usedSize": 8640876, "totalSize": 11108352, "embedderHeapUsedSize": 24464080, "backingStorageSize": 2028020, "documents": 3, "nodes": 4379, "jsEventListeners": 133}
+{"t": 1797987353998, "usedSize": 8491100, "totalSize": 11370496, "embedderHeapUsedSize": 18721136, "backingStorageSize": 2005080, "documents": 3, "nodes": 4351, "jsEventListeners": 132}
+{"t": 1797987368999, "usedSize": 8019364, "totalSize": 10584064, "embedderHeapUsedSize": 17924488, "backingStorageSize": 1984349, "documents": 3, "nodes": 4350, "jsEventListeners": 132}
+{"t": 1797987384002, "usedSize": 8834984, "totalSize": 11370496, "embedderHeapUsedSize": 65373944, "backingStorageSize": 2085758, "documents": 3, "nodes": 4429, "jsEventListeners": 136}
+{"t": 1797987399005, "usedSize": 8929624, "totalSize": 11370496, "embedderHeapUsedSize": 54328888, "backingStorageSize": 2078893, "documents": 3, "nodes": 4425, "jsEventListeners": 135}
+{"t": 1797987414020, "usedSize": 8631636, "totalSize": 12156928, "embedderHeapUsedSize": 47503992, "backingStorageSize": 2077177, "documents": 3, "nodes": 4410, "jsEventListeners": 133}
+{"t": 1797987429005, "usedSize": 8374132, "totalSize": 10584064, "embedderHeapUsedSize": 43171056, "backingStorageSize": 2046370, "documents": 3, "nodes": 4395, "jsEventListeners": 133}
+{"t": 1797987444004, "usedSize": 8904216, "totalSize": 12419072, "embedderHeapUsedSize": 40690816, "backingStorageSize": 2059169, "documents": 3, "nodes": 4370, "jsEventListeners": 135}
+{"t": 1797987459005, "usedSize": 8805180, "totalSize": 11370496, "embedderHeapUsedSize": 37479112, "backingStorageSize": 2048043, "documents": 3, "nodes": 4384, "jsEventListeners": 135}
+{"t": 1797987474006, "usedSize": 8587196, "totalSize": 10846208, "embedderHeapUsedSize": 34383016, "backingStorageSize": 2038174, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797987489009, "usedSize": 8254072, "totalSize": 11894784, "embedderHeapUsedSize": 30561760, "backingStorageSize": 2021328, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797987504009, "usedSize": 8519284, "totalSize": 12156928, "embedderHeapUsedSize": 22141656, "backingStorageSize": 2020262, "documents": 3, "nodes": 4364, "jsEventListeners": 132}
+{"t": 1797987519010, "usedSize": 8201988, "totalSize": 11632640, "embedderHeapUsedSize": 18193464, "backingStorageSize": 1989546, "documents": 3, "nodes": 4378, "jsEventListeners": 133}
+{"t": 1797987534017, "usedSize": 8837960, "totalSize": 12156928, "embedderHeapUsedSize": 65309232, "backingStorageSize": 2106069, "documents": 3, "nodes": 4428, "jsEventListeners": 135}
+{"t": 1797987549014, "usedSize": 8523932, "totalSize": 11108352, "embedderHeapUsedSize": 60339952, "backingStorageSize": 2089514, "documents": 3, "nodes": 4425, "jsEventListeners": 135}
+{"t": 1797987564014, "usedSize": 9039468, "totalSize": 11632640, "embedderHeapUsedSize": 55166456, "backingStorageSize": 2063606, "documents": 3, "nodes": 4425, "jsEventListeners": 133}
+{"t": 1797987579015, "usedSize": 8915096, "totalSize": 11632640, "embedderHeapUsedSize": 49323632, "backingStorageSize": 2054831, "documents": 3, "nodes": 4397, "jsEventListeners": 133}
+{"t": 1797987594017, "usedSize": 8846136, "totalSize": 11370496, "embedderHeapUsedSize": 47318208, "backingStorageSize": 2068513, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797987609017, "usedSize": 8911292, "totalSize": 11370496, "embedderHeapUsedSize": 43314288, "backingStorageSize": 2069162, "documents": 3, "nodes": 4410, "jsEventListeners": 133}
+{"t": 1797987624018, "usedSize": 8676200, "totalSize": 11894784, "embedderHeapUsedSize": 36403192, "backingStorageSize": 2049508, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797987639018, "usedSize": 8922600, "totalSize": 11632640, "embedderHeapUsedSize": 28773832, "backingStorageSize": 2022620, "documents": 3, "nodes": 4365, "jsEventListeners": 132}
+{"t": 1797987654019, "usedSize": 8345188, "totalSize": 10846208, "embedderHeapUsedSize": 25194944, "backingStorageSize": 2004697, "documents": 3, "nodes": 4382, "jsEventListeners": 135}
+{"t": 1797987669020, "usedSize": 8098852, "totalSize": 12156928, "embedderHeapUsedSize": 17803984, "backingStorageSize": 1983309, "documents": 3, "nodes": 4353, "jsEventListeners": 133}
+{"t": 1797987684021, "usedSize": 9132932, "totalSize": 11894784, "embedderHeapUsedSize": 49698040, "backingStorageSize": 2082251, "documents": 3, "nodes": 4412, "jsEventListeners": 133}
+{"t": 1797987699028, "usedSize": 8588628, "totalSize": 11108352, "embedderHeapUsedSize": 37969384, "backingStorageSize": 2031152, "documents": 3, "nodes": 4382, "jsEventListeners": 133}
+{"t": 1797987714025, "usedSize": 8862424, "totalSize": 12419072, "embedderHeapUsedSize": 35005520, "backingStorageSize": 2039234, "documents": 3, "nodes": 4366, "jsEventListeners": 132}
+{"t": 1797987729028, "usedSize": 8766076, "totalSize": 11632640, "embedderHeapUsedSize": 33959800, "backingStorageSize": 2026556, "documents": 3, "nodes": 4382, "jsEventListeners": 135}
+{"t": 1797987744025, "usedSize": 8466428, "totalSize": 10846208, "embedderHeapUsedSize": 28863688, "backingStorageSize": 2010697, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797987759025, "usedSize": 8415952, "totalSize": 10846208, "embedderHeapUsedSize": 20500072, "backingStorageSize": 2017258, "documents": 3, "nodes": 4379, "jsEventListeners": 133}
+{"t": 1797987774026, "usedSize": 8632284, "totalSize": 12156928, "embedderHeapUsedSize": 67081808, "backingStorageSize": 2107819, "documents": 3, "nodes": 4425, "jsEventListeners": 133}
+{"t": 1797987789027, "usedSize": 8653092, "totalSize": 11632640, "embedderHeapUsedSize": 59821968, "backingStorageSize": 2101296, "documents": 3, "nodes": 4400, "jsEventListeners": 136}
+{"t": 1797987804028, "usedSize": 8623752, "totalSize": 12156928, "embedderHeapUsedSize": 51629384, "backingStorageSize": 2078446, "documents": 3, "nodes": 4397, "jsEventListeners": 135}
+{"t": 1797987819034, "usedSize": 8522200, "totalSize": 10846208, "embedderHeapUsedSize": 44383816, "backingStorageSize": 2076021, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797987834030, "usedSize": 8625880, "totalSize": 11108352, "embedderHeapUsedSize": 35285488, "backingStorageSize": 2030017, "documents": 3, "nodes": 4383, "jsEventListeners": 133}
+{"t": 1797987849033, "usedSize": 8424636, "totalSize": 11108352, "embedderHeapUsedSize": 30875224, "backingStorageSize": 2028507, "documents": 3, "nodes": 4365, "jsEventListeners": 132}
+{"t": 1797987864034, "usedSize": 8565776, "totalSize": 11108352, "embedderHeapUsedSize": 28512072, "backingStorageSize": 2014999, "documents": 3, "nodes": 4382, "jsEventListeners": 135}
+{"t": 1797987879035, "usedSize": 8145532, "totalSize": 11894784, "embedderHeapUsedSize": 17995552, "backingStorageSize": 1982723, "documents": 3, "nodes": 4353, "jsEventListeners": 133}
+{"t": 1797987894036, "usedSize": 8522116, "totalSize": 12156928, "embedderHeapUsedSize": 57492288, "backingStorageSize": 2085599, "documents": 3, "nodes": 4413, "jsEventListeners": 135}
+{"t": 1797987909037, "usedSize": 8976068, "totalSize": 11632640, "embedderHeapUsedSize": 52862640, "backingStorageSize": 2052427, "documents": 3, "nodes": 4424, "jsEventListeners": 133}
+{"t": 1797987924039, "usedSize": 8462664, "totalSize": 10846208, "embedderHeapUsedSize": 44172784, "backingStorageSize": 2042002, "documents": 3, "nodes": 4396, "jsEventListeners": 133}
+{"t": 1797987939040, "usedSize": 8802752, "totalSize": 11370496, "embedderHeapUsedSize": 39646576, "backingStorageSize": 2044294, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797987954041, "usedSize": 9039696, "totalSize": 11632640, "embedderHeapUsedSize": 35635216, "backingStorageSize": 2041743, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797987969042, "usedSize": 8722588, "totalSize": 11108352, "embedderHeapUsedSize": 30708048, "backingStorageSize": 2026319, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797987984050, "usedSize": 9014220, "totalSize": 11632640, "embedderHeapUsedSize": 23167208, "backingStorageSize": 2022723, "documents": 3, "nodes": 4364, "jsEventListeners": 132}
+{"t": 1797987999045, "usedSize": 8616268, "totalSize": 10846208, "embedderHeapUsedSize": 68975864, "backingStorageSize": 2086221, "documents": 3, "nodes": 4429, "jsEventListeners": 136}
+{"t": 1797988014046, "usedSize": 8651028, "totalSize": 11108352, "embedderHeapUsedSize": 60513384, "backingStorageSize": 2086134, "documents": 3, "nodes": 4399, "jsEventListeners": 135}
+{"t": 1797988029048, "usedSize": 8823180, "totalSize": 11108352, "embedderHeapUsedSize": 50357320, "backingStorageSize": 2082706, "documents": 3, "nodes": 4410, "jsEventListeners": 133}
+{"t": 1797988044051, "usedSize": 8955224, "totalSize": 11370496, "embedderHeapUsedSize": 45264376, "backingStorageSize": 2050827, "documents": 3, "nodes": 4384, "jsEventListeners": 133}
+{"t": 1797988059050, "usedSize": 9060348, "totalSize": 12681216, "embedderHeapUsedSize": 37723808, "backingStorageSize": 2037449, "documents": 3, "nodes": 4369, "jsEventListeners": 133}
+{"t": 1797988074051, "usedSize": 8781056, "totalSize": 11632640, "embedderHeapUsedSize": 33424408, "backingStorageSize": 2025234, "documents": 3, "nodes": 4382, "jsEventListeners": 135}
+{"t": 1797988089052, "usedSize": 8812176, "totalSize": 11370496, "embedderHeapUsedSize": 27855360, "backingStorageSize": 2027817, "documents": 3, "nodes": 4407, "jsEventListeners": 133}
+{"t": 1797988104052, "usedSize": 8581368, "totalSize": 10846208, "embedderHeapUsedSize": 68077288, "backingStorageSize": 2114824, "documents": 3, "nodes": 4425, "jsEventListeners": 135}
+{"t": 1797988119054, "usedSize": 8703708, "totalSize": 11108352, "embedderHeapUsedSize": 60736032, "backingStorageSize": 2082928, "documents": 3, "nodes": 4425, "jsEventListeners": 133}
+{"t": 1797988134058, "usedSize": 8578736, "totalSize": 11894784, "embedderHeapUsedSize": 55035448, "backingStorageSize": 2061461, "documents": 3, "nodes": 4397, "jsEventListeners": 133}
+{"t": 1797988149056, "usedSize": 8581848, "totalSize": 10846208, "embedderHeapUsedSize": 47435560, "backingStorageSize": 2068056, "documents": 3, "nodes": 4396, "jsEventListeners": 135}
+{"t": 1797988164057, "usedSize": 9199168, "totalSize": 12681216, "embedderHeapUsedSize": 41754744, "backingStorageSize": 2067586, "documents": 3, "nodes": 4408, "jsEventListeners": 133}
+{"t": 1797988179071, "usedSize": 8428384, "totalSize": 10846208, "embedderHeapUsedSize": 32655936, "backingStorageSize": 2030459, "documents": 3, "nodes": 4381, "jsEventListeners": 133}
+{"t": 1797988194060, "usedSize": 8596596, "totalSize": 12156928, "embedderHeapUsedSize": 28340584, "backingStorageSize": 2024325, "documents": 3, "nodes": 4365, "jsEventListeners": 132}
+{"t": 1797988209060, "usedSize": 8822320, "totalSize": 11108352, "embedderHeapUsedSize": 72406016, "backingStorageSize": 2090342, "documents": 3, "nodes": 4429, "jsEventListeners": 136}
+{"t": 1797988222810, "usedSize": 9966880, "totalSize": 12943360, "embedderHeapUsedSize": 49150584, "backingStorageSize": 2024851, "documents": 5, "nodes": 7364, "jsEventListeners": 133}
