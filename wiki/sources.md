@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-2"></a>
+
+## 2026-12-24 · 5-2 공개판의 소장 단위와 개체 이력
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-24 · [기획](stellar-life-backlog.md#thread-5-2) · [이력](log.md#stellar-5-2)
+
+[공개 79 원본](https://github.com/crazyjamy/dustgame/tree/6f932f6151384fc46babd85b777aa675820b82ae/web)에서 추출한 web 폴더 경로를 WEB 환경 변수로 지정해 Node로 [검사 스크립트](../raw/2026-12-24-stellar-5-2/check.mjs)를 실행했다. [결과](../raw/2026-12-24-stellar-5-2/results.txt)는 종마다 새로 만든 같은 종 두 개체의 선물·합치기와 항로 세 곳의 엽서 직접 생성 검사다. 개인 추억 없는 본문을 postcardPassages로 분리해 같은 글 그룹별 쌍을 합산했다. 제목·프로필·실제 모험 추첨·사용자 저장과 행동은 검사 대상에서 뺐다.
+
 <a id="stellar-5-1"></a>
 
 ## 2026-12-24 · 5-1 별 찾기와 수령 안내 중간 자료

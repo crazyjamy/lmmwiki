@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[5-2 · 수집과 애착의 개발 우선순위](stellar-life-backlog.md#thread-5-2)** · [공개판 기록 검사](sources.md#stellar-5-2)
+
 **[엽서 디자인 유지 결정](stellar-life-backlog.md#postcard-design)** · [공개판 엽서를 적용한 통합 홈 HTML](../raw/2026-12-24-stellar-postcards/home-postcards.html)
 
 **[4-11 · 많이 모은 뒤에도 내가 놀던 별을 찾을 수 있을까](stellar-life-backlog.md#thread-4-11)** · [화면 비교와 체험 기록지 HTML](../raw/2026-12-24-stellar-4-11/review-4-11.html)
