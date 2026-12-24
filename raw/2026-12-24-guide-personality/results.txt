@@ -1,0 +1,142 @@
+ℹ tests 1224
+ℹ suites 0
+ℹ pass 1224
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2333.967084
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-657766ff7594fe52.mjs 1815706 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+{"width":320,"locale":"ko","mode":"reduce","results":[{"id":"#fairyCollect","jointNames":[],"attached":true,"ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#adventureDoor","jointNames":[],"attached":true,"ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#roomQuestGuide","jointNames":[],"attached":true,"ground":false,"cycles":[],"range":[0,0,0,0]}]}
+{"width":390,"locale":"en","mode":"simple","results":[{"id":"#fairyCollect","jointNames":[],"attached":true,"ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#adventureDoor","jointNames":[],"attached":true,"ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#roomQuestGuide","jointNames":[],"attached":true,"ground":false,"cycles":[],"range":[0,0,0,0]}]}
+{"width":375,"locale":"ko","mode":"normal","results":[{"id":"#fairyCollect","jointNames":[],"attached":true,"ground":false,"cycles":[5000,8600],"range":[6.987467472044987,4.751847327836984,0,0]},{"id":"#adventureDoor","jointNames":["lumi-flutter","lumi-kick","lumi-kick","lumi-peek"],"attached":true,"ground":false,"cycles":[5800,6800],"range":[6.991943972834939,5.240640760999046,0,0]},{"id":"#roomQuestGuide","jointNames":["nari-glance","nari-ponder","nari-reach"],"attached":true,"ground":false,"cycles":[4300,10000],"range":[4.997087852172051,4.006551432781251,0,0]}]}
+{"width":1280,"locale":"en","mode":"normal","results":[{"id":"#fairyCollect","jointNames":[],"attached":true,"ground":false,"cycles":[5000,8600],"range":[6.987467472044987,4.751847327836984,0,0]},{"id":"#adventureDoor","jointNames":["lumi-flutter","lumi-kick","lumi-kick","lumi-peek"],"attached":true,"ground":false,"cycles":[5800,6800],"range":[6.991943972834932,5.2406407609990495,0,0]},{"id":"#roomQuestGuide","jointNames":["nari-glance","nari-ponder","nari-reach"],"attached":true,"ground":false,"cycles":[4300,10000],"range":[4.997087852172047,4.006551432781251,0,0]}]}
+360 dismiss PASS
+350 failed save PASS
+live 320 reduce {"head":[],"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.3px -2.5px","anim":0,"gold":"65"}
+live 390 simple {"head":[],"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.3px -2.5px","anim":0,"gold":"65"}
+live 375 batch {"head":["lumi-cheer"],"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.3px -2.5px","anim":1,"gold":"65"}
+live 1280 batch {"head":["lumi-cheer"],"mood":"joy","shade":"rgb(172, 240, 255)","left":"4.3px -2.5px","right":"-4.29686px -2.49817px","anim":1,"gold":"65"}
+320 PASS
+390 PASS
+1280 PASS
+reload 별이 머무는 곳 65
+6
+손님
+5
+공간
+1/4
+별빛 창가
+✦
+·
+✧
+·
+폭신해… 여기 좋아.
+♡
+♡
+● 이 브라우저에 저장했어요 []
+375 PASS
+375 [ 'nari-bow' ]
+375 first {
+  hands: '3.27676px -1.95601px',
+  gap: -2.568572998046875,
+  wink: '0',
+  smile: '1',
+  count: 2
+}
+375 second {
+  hands: '3.21399px -1.94364px',
+  gap: -2.4483642578125,
+  wink: '1',
+  smile: '0',
+  count: 2
+}
+OK 375 ko
+320 []
+320 first {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+320 second {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+OK 320 en
+390 []
+390 first {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+390 second {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+OK 390 ko
+1280 [ 'nari-bow' ]
+1280 first {
+  hands: '-0.787358px -1.1552px',
+  gap: 7.0506591796875,
+  wink: '0',
+  smile: '1',
+  count: 2
+}
+1280 second {
+  hands: '3.21391px -1.94363px',
+  gap: -3.3428955078125,
+  wink: '1',
+  smile: '0',
+  count: 2
+}
+OK 1280 en
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 273.703125, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.23px', '-1.18005deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20431deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20383deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20355deg' ] ]
+320 PASS
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"sway":["matrix(1, 0, 0, 1, 1.5398, 0)","matrix(1, 0, 0, 1, 0.945628, 0)"],"ring":[["0.311452deg","0.311452deg"],["2.83772deg","2.83772deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"sway":["matrix(1, 0, 0, 1, 1.54679, 0)","matrix(1, 0, 0, 1, 0.969673, 0)"],"ring":[["0.274943deg","0.274943deg"],["2.76683deg","2.76683deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.9577, 0)"],"ring":[["0.29291deg","0.29291deg"],["2.80246deg","2.80246deg"]],"stable":true}
+{"width":375,"height":812,"locale":"ko","mode":"earned","portrait":[271.484375,114,71.515625,66.40625],"sway":["matrix(1, 0, 0, 1, 1.54336, 0)","matrix(1, 0, 0, 1, 0.957702, 0)"],"ring":[["0.29288deg","0.29288deg"],["2.80246deg","2.80246deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"sway":["matrix(1, 0, 0, 1, 1.54679, 0)","matrix(1, 0, 0, 1, 0.957702, 0)"],"ring":[["0.274945deg","0.274945deg"],["2.80246deg","2.80246deg"]],"stable":true}
+[{'width': 402, 'id': '#adventureDoor', 'head': 'none', 'hand': 'none', 'joined': True, 'button': 65}, {'width': 402, 'id': '#roomQuestGuide', 'head': 'none', 'hand': 'none', 'joined': True, 'button': 581}]
+[{'width': 402, 'id': '#adventureDoor', 'head': '-0.537939deg', 'hand': '0px -0.002003px', 'joined': True, 'button': 65}, {'width': 402, 'id': '#roomQuestGuide', 'head': '0deg', 'hand': '0px', 'joined': True, 'button': 581}]
+[{'width': 402, 'id': '#adventureDoor', 'head': '2.27666deg', 'hand': '0px -1.022493px', 'joined': True, 'button': 65}, {'width': 402, 'id': '#roomQuestGuide', 'head': '0.30244deg', 'hand': '0px', 'joined': True, 'button': 581}]

@@ -303,6 +303,19 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-review-8"></a>
+
+### 루미와 나리 · 8단계 보상 반응
+
+[확대와 52px로 함께 재생](../../docs/design-examples/guide-personality/index.html) · [확인 순서](motion.md#guide-review-8) · [검사 결과](../sources.md#guide-review-8)
+
+375px 테스트판을 촬영했다. 루미는 귀환 보고서를 닫은 뒤, 나리는 첫 임무 보상을 받고 방으로 돌아온 뒤의 모습이다.
+
+| 요정 | 첫 장면 | 반응 | 대기 복귀 |
+| --- | --- | --- | --- |
+| 루미 | ![보상 수령 전](../../raw/2026-12-24-guide-personality/live-lumi-375-before.png) | ![날개를 펴고 두 손을 모은 루미](../../raw/2026-12-24-guide-personality/live-lumi-375-welcome.png) | ![루미 대기](../../raw/2026-12-24-guide-personality/live-lumi-375-after.png) |
+| 나리 | ![첫 박수](../../raw/2026-12-24-guide-personality/nari-clap.png) | ![고개를 기울이고 윙크하는 나리](../../raw/2026-12-24-guide-personality/nari-wink.png) | ![나리 대기](../../raw/2026-12-24-guide-personality/nari-end.png) |
+
 <a id="moa-crest"></a>
 
 ### 모아 · 테스트판의 일괄 수령
