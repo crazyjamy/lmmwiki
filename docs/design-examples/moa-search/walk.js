@@ -50,6 +50,7 @@ function state(next,mood,text){
  moa.classList.toggle('open',next==='notice'||next==='fly');
  moa.classList.toggle('hug',next==='grab'||next==='celebrate'||next==='return');
  get('status').textContent=text;
+ if(get('slow').checked)setSpeed();
 }
 function canStart(){return phase==='idle'||phase==='wander'}
 function begin(i){
@@ -84,7 +85,53 @@ function pause(on){
  paused=on;get('pause').textContent=on?'계속하기':'일시정지';
  for(const a of sky.getAnimations({subtree:true}))on?a.pause():a.play();
 }
+// Flight is measured in fractions of the play area, independent of zoom.
+const part=name=>svg.querySelector('.'+name);
+const head=part('flight-head'),hair=part('moa-tail'),lock=part('lower-lock');
+const leftFoot=part('foot-left'),rightFoot=part('foot-right');
+const joints=[head,hair,lock,leftFoot,rightFoot];
+let previous,lean,nod,flow,rise,speed,stride,facing,footAngle;
+function restJoints(){
+ previous=null;lean=nod=flow=rise=speed=stride=footAngle=0;facing=-1;
+ for(const joint of joints)joint.removeAttribute('transform');
+}
+function animateFlight(dt,t,tilt){
+ if(motion.matches){if(previous)restJoints();return}
+ const dx=previous&&dt?(pos[0]-previous[0])*1000/dt:0;
+ const dy=previous&&dt?(pos[1]-previous[1])*1000/dt:0;
+ previous=pos;
+ const flying=['fly','return','wander','pet'].includes(phase);
+ const vx=flying?Math.tanh(dx*4.5):0,vy=flying?Math.tanh(dy*4.5):0;
+ const follow=(v,target,ms)=>v+(target-v)*(-Math.expm1(-dt/ms));
+ const aim=phase==='notice'?1:phase==='fly' ? .4 : 0;
+ const look=aim?aim*Math.tanh((goal[0]-origin[0])*7)+(1-aim)*vx:vx;
+ const pitch=aim?aim*Math.tanh((goal[1]-origin[1])*5)+(1-aim)*vy:vy;
+ lean=follow(lean,look,105);
+ nod=follow(nod,pitch,115);
+ speed=follow(speed,Math.min(1,Math.hypot(vx,vy)),150);
+ // Keep the last side at rest, so the plume never flips at a stop.
+ if(Math.abs(vx)>.32)facing=Math.sign(vx);
+ flow=follow(flow,59*(facing+1),185);
+ rise=follow(rise,vy,175);
+ stride+=dt*(.0022+speed*.0052);
+ const bob=Math.sin(t*2.6);
+ head.setAttribute('transform',`translate(${lean*1.05} ${nod*.8+bob*.24}) rotate(${lean*4.5+1.35*bob} 22 35)`);
+ const flutter=Math.sin(stride*1.6)*(2.8+speed*3.5);
+ const sweep=-flow+facing*rise*24-tilt*.62+flutter;
+ hair.setAttribute('transform',`translate(22 20) rotate(${sweep}) scale(${1+speed*.09} 1) translate(-22 -20)`);
+ lock.setAttribute('transform',`rotate(${Math.sin(stride*1.6-1)*(3+speed*6)} 27 20)`);
+ const kick=Math.sin(stride)*(4+speed*15);
+ footAngle=follow(footAngle,vx*25,145);
+ leftFoot.setAttribute('transform',`rotate(${footAngle+kick} 20 43) translate(0 ${kick*.042})`);
+ rightFoot.setAttribute('transform',`rotate(${footAngle-kick} 28 42) translate(0 ${-kick*.042})`);
+}
+function setSpeed(){
+ const rate=get('slow').checked ? .5 : 1;
+ for(const a of moa.getAnimations({subtree:true}))a.playbackRate=rate;
+}
+get('slow').onchange=setSpeed;
 function reset(){
+ restJoints();
  level=+get('level').value;stopAuto();pause(false);
  clock=0;sequence=0;pos=home;target=-1;burst.hidden=true;cargo.replaceChildren();
  buttons.forEach((b,i)=>{
@@ -114,7 +161,7 @@ get('zoom').onclick=()=>{
  large=!large;get('zoom').setAttribute('aria-pressed',String(large));
  get('zoom').textContent=large?'52px로':'확대';
 };
-function render(){
+function render(dt=0){
  const t=clock/1000,still=motion.matches;
  const durations={notice:950,fly:trip,grab:720,celebrate:1300,return:trip,delivered:1200,pet:1450};
  if(phase==='idle'&&auto&&elapsed>=1000){
@@ -139,7 +186,7 @@ function render(){
   const dir=Math.sign(goal[0]-origin[0]);
   gaze=dir*1.45;gy=Math.sign(goal[1]-origin[1])*.85;
   if(phase==='notice'){tilt=-dir*7*wave;zoom=1+.14*wave}
-  else{pos=flight(origin,goal,u);tilt=dir*15*wave}
+  else{pos=flight(origin,goal,u);tilt=dir*9*wave}
  }
  if(phase==='grab'){pos=goal;zoom=1-.09*wave}
  if(phase==='celebrate'){
@@ -152,12 +199,12 @@ function render(){
    e.style.opacity=String(Math.max(0,1-u*1.4));
   });
  }
- if(phase==='return'){pos=flight(origin,home,u);tilt=Math.sign(home[0]-origin[0])*10*wave}
+ if(phase==='return'){pos=flight(origin,home,u);tilt=Math.sign(home[0]-origin[0])*7*wave}
  if(phase==='delivered')pos=home;
  const scale=(large?1.6:1)*zoom;
  place(moa,pos);
  moa.style.transform='rotate('+tilt+'deg) scale('+scale+')';
- moa.style.setProperty('--wind',-tilt*.74+'deg');
+ animateFlight(dt,t,tilt);
  moa.style.setProperty('--gx',gaze+'px');moa.style.setProperty('--gy',gy+'px');
  if(cargo.firstChild){
   if(target===2){
@@ -169,8 +216,8 @@ function render(){
  }
 }
 function tick(now){
- const delta=Math.min(64,now-last);last=now;
- if(!paused&&!document.hidden){elapsed+=delta;clock+=delta;render()}
+ const delta=Math.max(0,Math.min(64,now-last))*(get('slow').checked ? .5 : 1);last=now;
+ if(!paused&&!document.hidden){elapsed+=delta;clock+=delta;render(delta)}
  requestAnimationFrame(tick);
 }
 last=performance.now();reset();requestAnimationFrame(tick);

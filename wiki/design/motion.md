@@ -352,6 +352,8 @@
 
 #### 모아의 별빛 산책 · 감정 플레이 독립 시안
 
+**이동 방향과 몸짓** · [산책 화면](../../docs/design-examples/moa-search/index.html?v=flight2)에서 **확대**와 **0.5배속**을 켜고 오른쪽 위 반짝이를 누른다. 고개가 먼저 목표를 향하고 발이 번갈아 움직인다. 머리카락은 이동 방향 뒤로 넘어가고 끝부분이 한 박자 늦게 따라온다. 돌아올 때 방향이 자연스럽게 바뀌는지 [두 장면을 비교](art-icons.md#moa-search)한다. 동작 줄이기에서는 이 움직임을 생략한다.
+
 [직접 플레이](../../docs/design-examples/moa-search/index.html) · [표정 비교](art-icons.md#moa-search) · [검사 기록](../sources.md#moa-search)
 
 **확인할 질문** · 모아가 무엇을 발견했는지, 왜 기뻐하는지 작은 크기에서도 몸짓만으로 알 수 있을까?

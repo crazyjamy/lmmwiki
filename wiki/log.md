@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 모아의 비행 방향과 발짓
+
+[별빛 산책](design/motion.md#moa-search)에서 모아가 방향을 바꾸면 시선과 고개, 머리카락과 두 발이 서로 다른 속도로 따라온다. [비행과 복귀 화면](design/art-icons.md#moa-search)과 [검사 기록](sources.md#moa-search)을 추가했다. 독립 시안에만 적용했다.
+
 ## 2026-12-24 · 모아의 별빛 산책
 
 기존 모아의 표정을 발견, 접근, 수집, 복귀에 연결한 [독립 플레이 화면](../docs/design-examples/moa-search/index.html)을 추가했다. [검토 기준](design/motion.md#moa-search)과 [검사 기록](sources.md#moa-search)을 남겼다. 실제 게임의 보상과 저장은 유지했다.
