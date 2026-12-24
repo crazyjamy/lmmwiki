@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[4-9 · 좋아하는 한 별과 수집한 모든 별의 경제](stellar-life-backlog.md#thread-4-9)** · [다시 만난 별빛 HTML](../raw/2026-12-24-stellar-4-9/return-4-9.html)
+
 **[4-8 · 나리와 잠깐 들여다본 두 별](stellar-life-backlog.md#thread-4-8)** · [작은 관측실 HTML](../raw/2026-12-24-stellar-4-8/nari-4-8.html)
 
 **[4-7 · 같은 곳에서 별들은 무엇을 봤을까](stellar-life-backlog.md#thread-4-7)** · [별이 부친 안부 HTML](../raw/2026-12-24-stellar-4-7/letters-4-7.html)

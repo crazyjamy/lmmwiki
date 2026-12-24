@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-9"></a>
+
+## 2026-12-24 · 4-9 다시 만난 별빛
+
+기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-9) · [변경 기록](log.md#stellar-4-9)
+
+- 공개 79 [골드 시계](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/gold-clock.mjs) · [모아·비용](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/economy.mjs) · [탄생·합치기·교감](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust-engine.mjs) · [하루 선물](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/daily-sparkles.mjs) · [부재 소식과 부탁](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust-life.mjs) · [수신기](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/receiver.mjs) · [귀환](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/star-trips.mjs). 불러온 계산 모듈은 로컬 공개 78과 동일하다.
+- [독립 HTML](../raw/2026-12-24-stellar-4-9/return-4-9.html) · [계산 연결](../raw/2026-12-24-stellar-4-9/model.js). 별 원화·눈 모션·은하계 배경을 활용했다. 한국 시간 12월 24일 정오 기준 합성 상태로 시작한다. 실제 저장은 읽거나 쓰지 않는다. 좌표는 부탁 판정용이다. 충돌·이동 시간·정산 화면·다른 지출·랜덤 탐험은 생략했다.
+- [960개 조건](../raw/2026-12-24-stellar-4-9/sessions.csv) · [구성 20건](../raw/2026-12-24-stellar-4-9/composition.csv) · [확장 29건](../raw/2026-12-24-stellar-4-9/growth.csv) · [가상 보정 10건](../raw/2026-12-24-stellar-4-9/probes.csv). 세션 표는 5개 규모 × 모아 2 × 설치물 2 × 행동 8 × 방문 일정 6이다. totalGold·totalSpark·stock·essence는 기간 누계, 나머지 보상 열은 마지막 방문이다. 가상 보정은 공개 계산과 분리했다.
+- [계산 검사](../raw/2026-12-24-stellar-4-9/audit.cjs) · [화면 검사](../raw/2026-12-24-stellar-4-9/verify.cjs) · [검사 결과](../raw/2026-12-24-stellar-4-9/results.txt). 자료 복사본에서 GAME 환경 변수를 의존성이 설치된 게임 저장소 절대 경로로 지정하고 node audit.cjs와 node verify.cjs를 실행한다. Chrome 모의 화면 320×568, 390×844, 820×1024에서 조건 변경, 결과, 가로 넘침, 외부 요청을 확인했다. 실기기 속도 및 이용자 행동 자료는 없다.
+
 <a id="stellar-4-8"></a>
 
 ## 2026-12-24 · 4-8 나리의 작은 관측실

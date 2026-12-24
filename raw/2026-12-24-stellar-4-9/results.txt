@@ -1,0 +1,6 @@
+merge: 2 Sola / merged / merged + random Sola 360 180 360
+PASS sessions 960 composition 20 growth 29 storage 47, cap, day rollover, merge, birth, cooldown, Moa
+PASS probes 10 and fixed-input comparisons
+390 844 PASS
+320 568 PASS
+820 1024 PASS
