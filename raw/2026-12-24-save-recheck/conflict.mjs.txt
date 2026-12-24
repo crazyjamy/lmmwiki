@@ -1,0 +1,67 @@
+import {chromium} from 'playwright-core';
+import assert from 'node:assert/strict';
+import {createState} from './web/dust-engine.mjs';
+import {defaultPreferences,PREFS_KEY} from './web/player-settings.mjs';
+const browser=await chromium.launch({channel:'chrome'});
+const url=process.argv[2],key='tiny-dust-club-v1';
+try{
+for(const mode of ['missing-once','two-tabs']){
+ const ctx=await browser.newContext({viewport:{width:375,height:812},locale:'ko'});
+ const errors=[];
+ ctx.on('page',p=>p.on('pageerror',e=>errors.push(e.message)));
+ ctx.setDefaultTimeout(8500);
+ const p=await ctx.newPage();
+ const s=createState(Date.now());s.fairyOwned=true;s.roomLevel=30;s.dusts[0].xp=4;s.dusts[0].goldAt=Date.now()-1000;
+ await p.addInitScript(([key,s,k,v])=>{
+  if(!sessionStorage.getItem('tested')){
+   sessionStorage.setItem('tested','1');
+   localStorage.setItem(key,JSON.stringify(s));localStorage.setItem(k,JSON.stringify(v));
+  }
+ },[key,s,PREFS_KEY,{...defaultPreferences(),introSeen:true,language:'ko'}]);
+ const enter=async page=>{
+  await page.goto(url,{waitUntil:'domcontentloaded'});
+  await page.waitForSelector('#fairyCollect [data-mood=joy]');
+ };
+ const data=()=>p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key);
+ await enter(p);
+ const before=await data();
+ let expected=before;
+ if(mode==='missing-once'){
+  await p.evaluate(key=>{
+   const read=Storage.prototype.getItem;
+   Storage.prototype.getItem=function(k){
+    if(k===key){Storage.prototype.getItem=read;return null}
+    return read.call(this,k);
+   };
+   document.querySelector('#fairyCollect').click();
+  },key);
+ }else{
+  const other=await ctx.newPage();
+  await enter(other);
+  await other.click('#fairyCollect');
+  await other.waitForSelector('#fairyCollect [data-mood=proud]');
+  expected=await data();
+  assert(expected.gold>before.gold);
+  await p.evaluate(()=>document.querySelector('#fairyCollect').click());
+ }
+ await p.waitForSelector('dialog.save-conflict');
+ assert.equal((await data()).gold,expected.gold);
+ await p.click('[data-load-latest]');
+ await p.waitForSelector('#fairyCollect');
+ if(mode==='missing-once'){
+  await p.click('#fairyCollect');
+  await p.waitForSelector('#fairyCollect [data-mood=proud]');
+  expected=await data();
+  assert(expected.gold>before.gold);
+ }
+ await p.reload();await p.waitForSelector('#fairyCollect');
+ const end=await data();
+ assert.equal(end.gold,expected.gold);
+ assert.equal(end.fairyVisits.fairy.count,1);
+ assert.equal(end.sparkles,before.sparkles);
+ assert.equal(await p.locator('dialog.save-conflict').count(),0);
+ assert.deepEqual(errors,[]);
+ console.log(mode,before.gold,end.gold,end.fairyVisits.fairy.count,'PASS');
+ await ctx.close();
+}
+}finally{await browser.close()}
