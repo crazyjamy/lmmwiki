@@ -184,6 +184,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [나리 임무 카드의 첫인사](design/motion.md#nari-intro) · [모션 재생](../docs/design-examples/nari-intro/index.html) · [별 1~50개 조작 점검](sources.md#nari-intro)
+
 - 2026-12-24 · [요정 모션 1~6단계 테스트판 점검](design/motion.md#guide-review) · [세 번째 보상일 체험](../docs/design-examples/guide-familiar/index.html) · [실제 화면](design/art-icons.md#guide-familiar)
 
 - 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog.md#thread-3-8) · [측정값과 화면](sources.md#stellar-playtest) · 게임 변경 없음

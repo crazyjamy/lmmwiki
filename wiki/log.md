@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 임무 카드 나리와 별 조작
+
+[나리의 인사와 대기](design/motion.md#nari-intro)를 테스트판에 반영했다. [원화와 게임 화면](design/art-icons.md#nari-intro), [모션 재생](../docs/design-examples/nari-intro/index.html), [창을 닫은 뒤 조작과 보상 검사](sources.md#nari-intro)를 추가했다. 정식판은 유지했다.
+
 ## 2026-12-24 · 세 요정의 보상일과 환영 동작
 
 [6단계](design/motion.md#guide-review-6)를 테스트판에 적용했다. [날짜 이동 체험](../docs/design-examples/guide-familiar/index.html), [게임 화면](design/art-icons.md#guide-familiar), [저장 기준](save-release.md#guide-familiar), [1~6단계 종합 검사](sources.md#guide-familiar)를 추가했다. 공개 게임에는 반영하지 않았다.

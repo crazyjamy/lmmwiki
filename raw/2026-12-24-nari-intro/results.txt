@@ -1,0 +1,160 @@
+ℹ tests 1221
+ℹ suites 0
+ℹ pass 1221
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2250.253209
+
+nari24design.log
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+
+guide24live.log
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"ring":[["0.274933deg","0.274933deg"],["2.90707deg","2.90707deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"ring":[["0.274953deg","0.274953deg"],["2.90708deg","2.90708deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"ring":[["0.292902deg","0.292902deg"],["2.87261deg","2.87261deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"ring":[["0.274943deg","0.274943deg"],["2.94111deg","2.94111deg"]],"stable":true}
+
+guide24scroll.log
+game-1aae662743346541.mjs
+375 nari [ 'auto', 620, 620, 0 ]
+375 clues [ 'auto', 9, 9, 0 ]
+375 furniture [ 'auto', 1126, 1126, 0 ]
+375 map [ 'auto', 1845, 1845, 0 ]
+game-1aae662743346541.mjs
+320 nari [ 'auto', 702, 702, 0 ]
+320 clues [ 'auto', 81, 81, 0 ]
+320 furniture [ 'auto', 1394, 1394, 0 ]
+320 map [ 'auto', 2147, 2147, 0 ]
+game-1aae662743346541.mjs
+1280 nari [ 'auto', 644, 644, 0 ]
+1280 clues [ 'auto', 7, 7, 0 ]
+1280 furniture [ 'auto', 1075, 1075, 0 ]
+1280 map [ 'auto', 1712, 1712, 0 ]
+
+sim24result
+{'width': 402, 'height': 714, 'smile': '1', 'ring': ['0.274528deg', '0.274528deg'], 'animations': ['nari-card-float', 'guide-breath', 'nari-orbit', 'fairy-blink', 'nari-card-eyes', 'nari-card-smile', 'nari-orbit', 'nari-roll', 'nari-card-wave']}
+{'width': 402, 'height': 714, 'smile': '0', 'ring': ['2.974051deg', '2.974051deg'], 'animations': ['nari-card-float', 'guide-breath', 'nari-orbit', 'fairy-blink', 'nari-orbit', 'nari-roll']}
+
+postnari24-live24.log
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 273.703125, 694 ] ] [ [ 'nari', 'joy', '-1.48px -0.2px', '-1.18699deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px 0.04px', '-1.00095deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px 0.04px', '-1.20384deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px 0.04px', '-1.20364deg' ] ]
+320 PASS
+
+clap24-live24.log
+375 first {
+  hands: '3.49761px -1.99953px',
+  gap: -2.988311767578125,
+  wink: '0',
+  smile: '1',
+  count: 2
+}
+375 second {
+  hands: '3.2149px -1.94382px',
+  gap: -2.45111083984375,
+  wink: '1',
+  smile: '0',
+  count: 2
+}
+OK 375 ko
+320 first {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+320 second {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+OK 320 en
+390 first {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+390 second {
+  hands: '3.5px -2px',
+  gap: -2.99420166015625,
+  wink: '1',
+  smile: '1',
+  count: 0
+}
+OK 390 ko
+1280 first {
+  hands: '3.39173px -1.97867px',
+  gap: -3.8050537109375,
+  wink: '0',
+  smile: '1',
+  count: 2
+}
+1280 second {
+  hands: '3.21358px -1.94356px',
+  gap: -3.34326171875,
+  wink: '1',
+  smile: '0',
+  count: 2
+}
+OK 1280 en
+
+familiar24-live24.log
+375 gold PASS {"fairy":{"day":20811,"count":3},"keeper":{"day":20810,"count":2},"nari":{"day":20810,"count":2}}
+390 return PASS {"fairy":{"day":20810,"count":2},"keeper":{"day":20811,"count":3},"nari":{"day":20810,"count":2}}
+375 mission PASS {"fairy":{"day":20810,"count":2},"keeper":{"day":20810,"count":2},"nari":{"day":20811,"count":3}}
+390 welcome PASS {"fairy":{"day":20810,"count":3},"keeper":{"day":20810,"count":3},"nari":{"day":20810,"count":3}}
+320 reduce PASS {"fairy":{"day":20810,"count":3},"keeper":{"day":20810,"count":3},"nari":{"day":20810,"count":3}}
+1280 simple PASS {"fairy":{"day":20810,"count":3},"keeper":{"day":20810,"count":3},"nari":{"day":20810,"count":3}}
+360 normal PASS undefined
+
+soak24n.log
+{"mode":"soak","browser":"159.0.8154.113"}
+{"i":1,"seconds":7,"clicks":[39,36],"active":{"count":407,"p50":16.7,"p95":17,"max":27.2,"over50":0},"after":[false,false,false,0]}
+{"i":2,"seconds":14,"clicks":[26,31],"active":{"count":408,"p50":16.7,"p95":17.4,"max":28,"over50":0},"after":[false,false,false,0]}
+{"i":3,"seconds":20,"clicks":[27,32],"active":{"count":408,"p50":16.7,"p95":17.7,"max":31.2,"over50":0},"after":[false,false,false,0]}
+{"i":4,"seconds":27,"clicks":[29,32],"active":{"count":407,"p50":16.7,"p95":16.9,"max":33.1,"over50":0},"after":[false,false,false,0]}
+{"i":5,"seconds":34,"clicks":[27,31],"active":{"count":408,"p50":16.7,"p95":17.3,"max":29,"over50":0},"after":[false,false,false,0]}
+{"i":6,"seconds":41,"clicks":[27,34],"active":{"count":406,"p50":16.7,"p95":17.2,"max":34.7,"over50":0},"after":[false,false,false,0]}
+{"i":7,"seconds":48,"clicks":[32,49],"active":{"count":401,"p50":16.7,"p95":18,"max":368.8,"over50":2},"after":[false,false,false,0]}
+{"i":8,"seconds":55,"clicks":[38,36],"active":{"count":401,"p50":16.7,"p95":18.4,"max":48.9,"over50":0},"after":[false,false,false,0]}
+{"i":9,"seconds":62,"clicks":[26,35],"active":{"count":408,"p50":16.7,"p95":18.6,"max":26.3,"over50":0},"after":[false,false,false,0]}
+{"i":10,"seconds":68,"clicks":[33,31],"active":{"count":407,"p50":16.7,"p95":19.4,"max":30.7,"over50":0},"after":[false,false,false,0]}
+{"i":11,"seconds":75,"clicks":[28,33],"active":{"count":408,"p50":16.6,"p95":19.3,"max":33.7,"over50":0},"after":[false,false,false,0]}
+{"i":12,"seconds":82,"clicks":[30,32],"active":{"count":408,"p50":16.7,"p95":19.1,"max":32.4,"over50":0},"after":[false,false,false,0]}
+{"i":13,"seconds":89,"clicks":[30,33],"active":{"count":407,"p50":16.7,"p95":18.2,"max":32.4,"over50":0},"after":[false,false,false,0]}
+{"i":14,"seconds":96,"clicks":[24,38],"active":{"count":407,"p50":16.7,"p95":18.3,"max":39.6,"over50":0},"after":[false,false,false,0]}
+{"i":15,"seconds":103,"clicks":[26,32],"active":{"count":408,"p50":16.7,"p95":17.7,"max":23.8,"over50":0},"after":[false,false,false,0]}
+{"i":16,"seconds":109,"clicks":[30,28],"active":{"count":408,"p50":16.7,"p95":17.5,"max":28,"over50":0},"after":[false,false,false,0]}
+{"i":17,"seconds":116,"clicks":[31,30],"active":{"count":407,"p50":16.7,"p95":17.5,"max":32,"over50":0},"after":[false,false,false,0]}
+{"i":18,"seconds":123,"clicks":[31,34],"active":{"count":407,"p50":16.7,"p95":17,"max":33.5,"over50":0},"after":[false,false,false,0]}
+{"left":[false,false,false,0]}
