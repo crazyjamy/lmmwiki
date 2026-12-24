@@ -87,15 +87,43 @@ function pause(on){
 }
 // Flight is measured in fractions of the play area, independent of zoom.
 const part=name=>svg.querySelector('.'+name);
-const head=part('flight-head'),hair=part('moa-tail'),lock=part('lower-lock');
+const head=part('flight-head'),flame=part('flame');
+const [glow,...embers]=flame.children;
+const wisps=[...glow.children];
 const leftFoot=part('foot-left'),rightFoot=part('foot-right');
-const joints=[head,hair,lock,leftFoot,rightFoot];
-let previous,lean,nod,flow,rise,speed,stride,facing,footAngle;
+const joints=[head,leftFoot,rightFoot];
+let previous,lean,nod,flow,rise,speed,stride,footAngle;
 function restJoints(){
- previous=null;lean=nod=flow=rise=speed=stride=footAngle=0;facing=-1;
+ previous=null;lean=nod=flow=rise=speed=stride=footAngle=0;
+ flame.setAttribute('opacity',0);
  for(const joint of joints)joint.removeAttribute('transform');
 }
-function animateFlight(dt,t,tilt){
+// A single soft flame grows from behind the crown. Its tip fades before the base.
+function drawFlame(t){
+ const heat=Math.max(0,Math.min(1,(speed-.025)*1.3));
+ if(!heat){flame.setAttribute('opacity',0);return}
+ const flicker=Math.sin(t*8)+.45*Math.sin(t*13);
+ const bend=-flow*17+flicker;
+ const root=22-flow*6;
+ const top=9-heat*(9+rise*2+flicker);
+ flame.setAttribute('opacity',ease(heat));
+ wisps.forEach((wisp,i)=>{
+  const u=i/(wisps.length-1);
+  const ripple=Math.sin(t*10-u*5);
+  wisp.setAttribute('cx',root+bend*u*u+u*ripple*1.8);
+  wisp.setAttribute('cy',12+(top-12)*u);
+  wisp.setAttribute('r',9-6*u+ripple*.7);
+  wisp.setAttribute('opacity',.95-u*.72);
+ });
+ embers.forEach((spark,i)=>{
+  const age=(t*1.65+i*.5)%1;
+  spark.setAttribute('cx',root+bend*(.8+age*.55)+Math.sin(age*4+i*3)*2);
+  spark.setAttribute('cy',top+2-age*9);
+  spark.setAttribute('r',1.1*(1-age));
+  spark.setAttribute('opacity',Math.sin(Math.PI*age)*.85);
+ });
+}
+function animateFlight(dt,t){
  if(motion.matches){if(previous)restJoints();return}
  const dx=previous&&dt?(pos[0]-previous[0])*1000/dt:0;
  const dy=previous&&dt?(pos[1]-previous[1])*1000/dt:0;
@@ -109,17 +137,12 @@ function animateFlight(dt,t,tilt){
  lean=follow(lean,look,105);
  nod=follow(nod,pitch,115);
  speed=follow(speed,Math.min(1,Math.hypot(vx,vy)),150);
- // Keep the last side at rest, so the plume never flips at a stop.
- if(Math.abs(vx)>.32)facing=Math.sign(vx);
- flow=follow(flow,59*(facing+1),185);
+ flow=follow(flow,vx,155);
  rise=follow(rise,vy,175);
  stride+=dt*(.0022+speed*.0052);
  const bob=Math.sin(t*2.6);
  head.setAttribute('transform',`translate(${lean*1.05} ${nod*.8+bob*.24}) rotate(${lean*4.5+1.35*bob} 22 35)`);
- const flutter=Math.sin(stride*1.6)*(2.8+speed*3.5);
- const sweep=-flow+facing*rise*24-tilt*.62+flutter;
- hair.setAttribute('transform',`translate(22 20) rotate(${sweep}) scale(${1+speed*.09} 1) translate(-22 -20)`);
- lock.setAttribute('transform',`rotate(${Math.sin(stride*1.6-1)*(3+speed*6)} 27 20)`);
+ drawFlame(t);
  const kick=Math.sin(stride)*(4+speed*15);
  footAngle=follow(footAngle,vx*25,145);
  leftFoot.setAttribute('transform',`rotate(${footAngle+kick} 20 43) translate(0 ${kick*.042})`);
@@ -204,7 +227,7 @@ function render(dt=0){
  const scale=(large?1.6:1)*zoom;
  place(moa,pos);
  moa.style.transform='rotate('+tilt+'deg) scale('+scale+')';
- animateFlight(dt,t,tilt);
+ animateFlight(dt,t);
  moa.style.setProperty('--gx',gaze+'px');moa.style.setProperty('--gy',gy+'px');
  if(cargo.firstChild){
   if(target===2){

@@ -6,6 +6,16 @@
 
 # 배포 이력
 
+<a id="public79"></a>
+
+## 2026-12-24 · 공개 79 · 별 말풍선의 창가 가림 수정
+
+프로젝트 담당자 승인으로 [QA-015 재발](qa-2026-12.md#closed-qa-015-2026-12-24) 수정을 [공개 게임](https://crazyjamy.github.io/dustgame/)에 적용했다. 동작 줄이기를 끈 화면에서 떠다니는 별의 말풍선이 ‘별빛 창가’와 화면 가장자리를 넘지 않는다. 요정 모션 등 테스트판 작업은 포함하지 않았다.
+
+- 테스트판 0a32b43, 2aeb345, b37d55b를 git cherry-pick -x로 옮겼다. [기능 최종](https://github.com/crazyjamy/dustgame/commit/3272f7d6f4e8b998586f86e742ca4059d1513028) · [배포 값](https://github.com/crazyjamy/dustgame/commit/6f932f6) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51556301949)
+- 1.13.81-3272f7d6-public.79 · 화면 진입점 캐시 문자열에 `qa015m79` 추가. npm test 1,184건 통과, 실패·건너뜀 0건. npm run test:design:browser 통과. 공개 주소의 game-4020433aaa2ae699.mjs가 로컬 빌드와 일치했다.
+- [실제 공개판 검사](sources.md#qa015-public79) · [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/b330b1e) 전후 파일 동일. npm test 1,222건 통과. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/3UPySdSDjFSHBrgHxQV8au1xAUBZ).
+
 <a id="public78"></a>
 
 ## 2026-12-23 · 공개 78 · 나리의 다음 행동과 임무 보상
