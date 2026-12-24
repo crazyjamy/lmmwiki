@@ -303,6 +303,16 @@
 
 ## 요정과 수령용 골드
 
+<a id="fairies-public80"></a>
+
+### 공개 80 · 첫날 안내와 나리의 첫 임무
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)에서 새 기록으로 진입해 375px 화면을 촬영했다. [배포 기록](../release-history.md#public80) · [동작 비교](../../docs/design-examples/guide-panels/index.html)
+
+| 첫날 안내 4쪽 | 방에서 나리를 누른 뒤 |
+| --- | --- |
+| ![처음 만나는 세 요정](../../raw/2026-12-24-fairies-public80/public-intro.png) | ![첫 임무를 설명하는 나리](../../raw/2026-12-24-fairies-public80/public-nari.png) |
+
 <a id="guide-review-12"></a>
 
 ### 12단계 · 나리의 보상 표정
