@@ -6,6 +6,14 @@
 
 # 배포 이력
 
+<a id="public81"></a>
+
+## 2026-12-24 · 공개 81 · 세 요정의 빛과 상점 모아의 인사
+
+프로젝트 담당자 승인으로 [테스트판에서 확인한 두 변경](sources.md#soft-moa)을 공개 80에 순서대로 반영했다. [세 요정의 색과 반사광](https://github.com/crazyjamy/dustgame/commit/9ad76b5)을 부드럽게 다듬고 [상점 모아의 인사와 표정](https://github.com/crazyjamy/dustgame/commit/2c179726fd060d3f94035c3c3fb60af76c2148a9)을 연결했다.
+
+[공개 배포 a3b44a6](https://github.com/crazyjamy/dustgame/commit/a3b44a6b034ef46d1df93c27b0558990028a19d8) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51584438896) · [공개 화면 확인](sources.md#public81) · [테스트판 이력 병합 fd9e425](https://github.com/crazyjamy/dustgame/commit/fd9e4254ef93a9b6e7e5d4cee6b59bc81d853065). 테스트판 파일은 그대로 유지했고 Vercel 성공을 확인했다.
+
 <a id="public80"></a>
 
 ## 2026-12-24 · 공개 80 · 모아와 루미, 나리의 표정과 움직임
