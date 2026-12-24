@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-9"></a>
+
+## 2026-12-24 · 5-9 합치기 선택과 기록
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-24 · [검토](stellar-life-backlog.md#thread-5-9) · [이력](log.md#stellar-5-9)
+
+[공개 81 원본](https://github.com/crazyjamy/dustgame/tree/a3b44a6b034ef46d1df93c27b0558990028a19d8/web)의 previewMerge, mergeDust, restore, goldProduction을 확인했다. [4-5 모델](../raw/2026-12-24-stellar-4-5/model.js)을 공개 81 모듈과 결합했다. [4-5 원화](../raw/2026-12-24-stellar-4-5/merge-4-5.html), [5-7의 배경과 놀이](../raw/2026-12-24-stellar-5-7/twins.html), 네 예시 계산값을 [단일 HTML](../raw/2026-12-24-stellar-5-9/merge.html)에 담았다. 공개판에서 개체별 놀이를 읽거나 저장하지 않는다.
+
+GAME에 dustgame 루트, WEB에 공개 81 web 폴더를 지정하고 자료 폴더에서 [node audit.cjs](../raw/2026-12-24-stellar-5-9/audit.cjs)와 [node verify.cjs](../raw/2026-12-24-stellar-5-9/verify.cjs)를 실행한다. 50종 × 두 별의 Lv.1~5 조합 25개 × 양방향 2회에서 복원 뒤 식별자·이름·공간·레벨을 확인했다. 별명은 가상 입력이며 Lv.5 미만의 이름은 5-8 제안을 가정한다. 네 시나리오의 양방향 결과와 HTML에 담은 수치도 대조했다.
+
+[결과](../raw/2026-12-24-stellar-5-9/results.txt). Chrome의 390×844, 320×568, 430×932 화면 모사에서 양방향 24개 경로와 두 별 유지·선택 전환·기록 복귀를 확인했다. 실제 이용자의 선택과 실기기 검증은 별도다.
+
 <a id="stellar-5-8"></a>
 
 ## 2026-12-24 · 5-8 무작위 이름 추천 및 보관

@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[5-9 · 별명을 붙인 두 친구](stellar-life-backlog.md#thread-5-9)** · [합치기 단일 HTML](../raw/2026-12-24-stellar-5-9/merge.html)
+
 **[5-8 · 주사위로 고르는 별명](stellar-life-backlog.md#thread-5-8)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-8/names.html)
 
 **[5-7 · 별명이 없는 두 움브라](stellar-life-backlog.md#thread-5-7)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-7/twins.html)
