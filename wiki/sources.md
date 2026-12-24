@@ -16,6 +16,14 @@
 - 보존 원본 · [2-1 직접 돌봄](../raw/2026-12-24-stellar-life/stellar-2-1.html) · [2-1B 자율 생활](../raw/2026-12-24-stellar-life/stellar-2-1B.html)
 - 최초 등록본의 실행 파일과 보존 원본은 각각 동일하다. 브라우저 저장 키는 2-1이 `stellar-proposal-21b`, 2-1B가 `stellar-21b-life-v2`다. 시안 간 기록을 합치지 않는다.
 
+<a id="stellar-integration"></a>
+
+## 2026-12-24 · 차기 게임성 2-1C~3-1
+
+기준일·최종 수정일 2026-12-24. 프로젝트 담당자와의 대화에서 작성한 [전체 논의 요약](stellar-life-backlog.md#thread-3-1)과 단계별 기획 자료다. 대화 전문과 구분한다. [기존 자료](#stellar-life-20261224) · [이번 자료 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/raw/2026-12-24-stellar-integration) · [공개 78](https://github.com/crazyjamy/dustgame/tree/2871908/web)
+
+[단일 HTML 보관본](../raw/2026-12-24-stellar-integration/stellar-2-4B-3/stellar-2-4B-3.html)은 2-5B까지 누적한 독립 시안이다. 2-4A 비교 HTML은 빌드 주석의 로컬 경로만 제거한 사본이다. [3-1 검사](../raw/2026-12-24-stellar-integration/stellar-3-1/check.mjs) · [측정 표](../raw/2026-12-24-stellar-integration/stellar-3-1/results.csv)는 합성 상태의 생산·성장 검사다. 이용자 통계와 구분한다.
+
 <a id="stellar-life-20261224"></a>
 
 ## 2026-12-24 · 차기 기획 1-1~2-1B 자료

@@ -1,0 +1,311 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>별이 머무는 곳 · 2-2 네가 알려 준 놀이</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 24% 45%,#292950,#0c0e20 73%);color:#fbf8ff;font:15px/1.55 system-ui,"Apple SD Gothic Neo",sans-serif;letter-spacing:-.026em;word-break:keep-all;--furniture-outline:#ffe0c4;--furniture-detail:#ffeab4;--furniture-surface:#afade85c;--furniture-highlight:#ffffff70;--furniture-shade:#545475}button{font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer;min-width:44px;min-height:44px;padding:6px;border:1px solid #ffffff1f;border-radius:16px;background:#ffffff08;touch-action:manipulation}button:hover{border-color:#eee3ff87}button:focus-visible{outline:3px solid #9de9ff}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true],.gold{background:#ffe3ac;color:#392740;border-color:transparent;font-weight:650}main{display:flex;gap:clamp(32px,6vw,94px);align-items:center;justify-content:center;min-height:100svh;padding:18px}article{width:420px;height:clamp(630px,94svh,876px);border-radius:36px;overflow:hidden;position:relative;box-shadow:0 18px 90px #03041e88;display:flex;flex-direction:column;background:#171b37;isolation:isolate;outline:1px solid #ffffff21}#scene{position:relative;flex:1;container-type:size;background:linear-gradient(#10193a,#30377e 34%,#935f9a 57%,#f6ae95 75%,#252449)}#land,#field,#fx{position:absolute;inset:0;width:100%;height:100%}#fx{pointer-events:none;overflow:visible}header,.row{display:flex;align-items:center;gap:7px}header{position:relative;padding:max(11px,env(safe-area-inset-top)) 16px 0;justify-content:space-between}header b{font-size:16px;letter-spacing:.02em}header button{background:#0b0f2d55;border-radius:50%}button svg{display:block;margin:auto}.ico{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#caption{position:absolute;left:5%;width:90%;top:max(19%,63px);text-align:center;pointer-events:none;text-shadow:0 2px 6px #1c1941;font:17px/1.5 Georgia,"AppleMyungjo",serif}#caption small{display:block;font:12px/1.75 system-ui;color:#ffe4b3;letter-spacing:.06em;margin-bottom:5px}
+.pet,.away,.obj{position:absolute;transform:translate(-50%,-50%);text-align:center}.pet{width:min(24cqw,19cqh);aspect-ratio:1;background:none!important;border:none;padding:0;border-radius:50%}.dust-art,.pet svg,.obj svg{display:block;width:100%}.pet:before{content:"";position:absolute;inset:80% 13% 5%;background:#17123470;border-radius:50%;filter:blur(4px);z-index:-1}.pet[aria-pressed=true]:before{outline:1px solid #ffdf9f;filter:none;background:#f6c88024;box-shadow:0 0 10px #ffcd9361}.pet[aria-pressed=true] svg{filter:drop-shadow(0 0 9px #ffe5ac94)}.pet i{display:none}.labels .pet i,.pet[aria-pressed=true] i{display:block;font:11px/1.6 system-ui;position:absolute;bottom:-13px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:0 7px;background:#151634ca;border-radius:16px;color:#fff2d0}.away{font-size:12px;color:#fff1d9}.obj{width:min(13cqw,10cqh)}.obj svg{filter:drop-shadow(0 1px 3px #12152b)}#dock{height:144px;padding:9px 15px max(10px,env(safe-area-inset-bottom));background:linear-gradient(#191b38,#12152e);display:flex;flex-direction:column;justify-content:center;gap:8px}.row>*{flex:1;min-width:44px}.row button{font-size:13px}.row .tight{flex:0 0 44px}.home button{background:none;border:none;font-size:12px;padding:2px}.home svg{margin-bottom:4px;color:#ffe5b6}.home .ico{height:25px;width:25px}.home .fair{width:38px;height:32px}.home{align-items:flex-end}#dock .msg{text-align:center;color:#c1c3de;font-size:13px}.care button{min-height:57px;background:#ffffff0a}.care button span{display:block;color:#ffde99;font-size:19px;line-height:1.1}.care button:nth-child(2) span{color:#a8f0ff}.care button:nth-child(3) span{color:#dac0ff}.divider{height:1px;background:#ffffff12}.who{font-weight:bold;font-size:16px}.who em{display:block;font-size:11px;font-style:normal;color:#c1bedb;font-weight:400}
+aside{width:335px}small{color:#bab3da;font-size:12px;letter-spacing:.07em}h1{font-size:34px;margin:5px 0;letter-spacing:-.06em}p{font-size:14px;color:#cfcee3;margin:6px 0 15px}h2{font-size:16px;margin:0 0 10px}section{border-top:1px solid #ffffff19;margin-top:18px;padding-top:15px}.row+.row{margin-top:8px}#tips{font-size:13px;color:#bcb9d6;min-height:42px;margin:10px 0}.panel{position:absolute;inset:auto 0 0;z-index:5;background:linear-gradient(155deg,#282946,#161933);padding:12px 18px max(18px,env(safe-area-inset-bottom));border-radius:24px 24px 0 0;box-shadow:0 -8px 38px #12142942;border-top:1px solid #ffffff27;max-height:70%;overflow:auto}.panel[hidden]{display:none}.head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;position:sticky;top:-12px;background:#282946;padding:2px 0;z-index:2}.head b{font-size:17px}.panel .row{margin-top:10px}.panel p{margin:9px 0}.panel .full{display:block;width:100%;margin-top:8px;font-size:14px}.sheettext{background:#ffffff08;padding:12px;border-radius:14px;margin:9px 0;font-size:14px}.paper{background:linear-gradient(135deg,#fff2d8,#edcebe);padding:15px;border-radius:15px;color:#483141;font:16px/1.65 Georgia,"AppleMyungjo",serif;margin:10px 0}.paper b{display:block;text-align:right;font:13px/2 system-ui}.note{font-size:12px;color:#c3beda}#backHome{display:none}#reset{border:0;background:none;font-size:12px;text-decoration:underline;color:#bbb9d1}.muted{opacity:.8}.tw{animation:tw 5s ease-in-out infinite alternate}@keyframes tw{to{opacity:.33}}#scene[data-night=true]{background:linear-gradient(#0c1535,#1c3164 38%,#62538c 69%,#282441)}
+@media(max-width:810px){main{display:block;padding:0;max-width:500px;margin:auto}article{width:100%;height:100svh;min-height:480px;border-radius:0}aside{width:auto;padding:25px 21px}#backHome{display:block;float:right}h1{font-size:28px}}
+@media(max-height:660px){#dock{height:126px;padding:6px 12px;gap:5px}#caption{font-size:15px;top:59px}header{padding-top:6px}#caption small{margin:0}.pet{width:min(22cqw,17cqh)}.pet i{bottom:-10px!important}.care button{min-height:52px}#scene{min-height:340px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#summary{padding:13px 15px;background:#ffffff08;border:1px solid #ffffff14;border-radius:16px;font-size:14px;color:#ffebc6;margin-bottom:9px}#summary small{display:block;margin-bottom:4px}.saved{font-size:13px;color:#ffe0a6}.stageMark{fill:#ffe6a4;filter:drop-shadow(0 0 5px #ffde9f)}#caption{font-size:16px}#caption small{color:#ffedbb}#dock .msg{font-size:13px}#tips{min-height:52px}#panel .sheettext{font-size:14px}.paper small{color:#744953;font-size:12px;display:block;margin-bottom:5px}aside section{margin-top:13px;padding-top:12px}aside h1{font-size:31px}
+@media(max-height:660px){#caption{font-size:14px;top:53px;line-height:1.35}#caption small{line-height:1.55}.who em{font-size:10px}}
+</style>
+<main><article id="game"><div id="scene">
+<svg id="land" viewBox="0 0 420 620" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="hills" x2="0" y2="1"><stop stop-color="#736496"/><stop offset="1" stop-color="#292b59"/></linearGradient>
+<linearGradient id="lake" x2=".08" y2="1"><stop stop-color="#ffccb2"/><stop offset=".31" stop-color="#a59fd8"/><stop offset="1" stop-color="#343770"/></linearGradient>
+<linearGradient id="front" x2="0" y2="1"><stop stop-color="#3e396b"/><stop offset="1" stop-color="#191b38"/></linearGradient>
+<radialGradient id="moon" cx=".3" cy=".18" r=".84"><stop stop-color="#fff4ca"/><stop offset=".62" stop-color="#e7a3a0"/><stop offset="1" stop-color="#836597"/></radialGradient>
+<radialGradient id="haze"><stop stop-color="#f4b0ce" stop-opacity=".43"/><stop offset="1" stop-color="#c397e9" stop-opacity="0"/></radialGradient>
+<g id="sprig" stroke="#9c82bd" stroke-width="1.5" fill="#8576ad"><path d="M0 0Q5 -18 -2 -33M2 -10L13 -22M2 -6L-10 -15" fill="none"/><ellipse rx="3" ry="7" cy="-35"/><ellipse rx="3" ry="7" transform="translate(13 -22) rotate(40)"/><ellipse rx="3" ry="7" transform="translate(-10 -16) rotate(-42)"/></g>
+</defs><ellipse cx="90" cy="267" rx="300" ry="76" fill="url(#haze)" transform="rotate(-35 90 267)"/><g id="dots"></g>
+<g transform="translate(342 207) rotate(-24)"><ellipse rx="60" ry="11" fill="none" stroke="#ffdfbb" opacity=".7"/><circle r="30" fill="url(#moon)"/><path d="M-60 0A60 11 0 0 0 60 0" fill="none" stroke="#ffe6c9" stroke-width="3"/></g>
+<path d="M0 338Q75 299 149 377T318 358T435 333V620H0" fill="#635489" opacity=".7"/>
+<path d="M0 369Q92 340 156 398Q287 428 352 350L420 318V620H0" fill="url(#hills)"/>
+<path d="M128 414Q176 408 259 413L237 422Q300 447 351 477L376 605H62L100 487Q220 437 173 422Z" fill="url(#lake)" opacity=".9"/>
+<g stroke="#fff2ce" opacity=".6" fill="none"><path d="M166 416h61m-35 6h32m-29 15h37m-46 9h63m-76 19h25m31 3h37m-82 15h70m-35 14h55"/></g>
+<path d="M0 437Q55 422 138 479Q213 541 297 470Q370 407 420 430V620H0" fill="url(#front)"/>
+<path d="M0 506Q83 452 191 536T420 485V620H0" fill="#201f43" opacity=".45"/>
+<g opacity=".8"><use href="#sprig" transform="translate(17 524) rotate(-9)"/><use href="#sprig" transform="translate(40 518) scale(.6)"/><use href="#sprig" transform="translate(396 526) scale(-1 1.15)"/><use href="#sprig" transform="translate(374 513) scale(.7)"/></g>
+<g id="fireflies"></g></svg>
+<div id="field"></div><svg id="fx" viewBox="0 0 420 620" preserveAspectRatio="none" aria-hidden="true"></svg>
+<header><b>별이 머무는 곳</b><div class="row"><button id="pause" aria-label="생활 멈춤"></button><button id="settings" aria-label="시안 설정"></button></div></header>
+<div id="caption" aria-live="off"></div></div>
+<div id="dock"></div><div class="panel" id="panel" hidden role="dialog" aria-label="자세히 보기"></div></article>
+<aside id="controls"><button id="backHome">은하계 ↑</button><small>차기 기획　 /　 02–02</small><h1>네가 알려 준 놀이</h1><p>솔라에게 빛을 굴려 주세요. 손을 떼고 잠시 기다리면, 그 빛을 받은 친구가 다음에는 먼저 놀이를 시작해요.</p>
+<section><h2>친구는 무엇을 기억할까요?</h2><div class="row" id="modes"></div><p id="tips"></p>
+<div class="row"><button id="pair">다음 풍경 보기</button><button id="plain">선택 해제</button></div></section>
+<section><h2>은하계 풍경</h2><div class="row" id="sizes"></div><div class="row" id="times"></div>
+<div class="row"><button id="focus">솔라 선택</button><button id="return">귀환 시점 보기</button></div></section>
+<section><h2>생활 수첩</h2><div id="summary"></div><p class="note" id="notes">여행은 20초로 줄였어요. 자리를 비우면 놀이도 멈춰요. 여행과 기억은 이 시안에만 남아요. 비교 방식을 바꾸면 아직 이어지지 않은 놀이는 멈춰요.</p><button id="reset">시안 기록 초기화</button></section></aside></main>
+<script>
+const stars=[{"name": "솔라", "art": "<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"솔라 별\" style=\"--dust-color:#f3d447;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-1\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(252, 237, 196)\"/><stop offset=\"0.47\" stop-color=\"rgb(247, 225, 126)\"/><stop offset=\"0.76\" stop-color=\"rgb(217, 192, 183)\"/><stop offset=\"1\" stop-color=\"rgb(234, 204, 202)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-1\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-1\"><path d=\"M50 12C56 12 56 28 68 33C75 37 88 35 89 43C90 50 77 57 75 67C73 77 80 88 73 90C66 92 58 84 50 84C40 84 33 91 27 89C20 86 26 75 24 67C22 57 10 50 11 43C12 35 26 37 33 33C44 28 44 12 50 12Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M50 12C56 12 56 28 68 33C75 37 88 35 89 43C90 50 77 57 75 67C73 77 80 88 73 90C66 92 58 84 50 84C40 84 33 91 27 89C20 86 26 75 24 67C22 57 10 50 11 43C12 35 26 37 33 33C44 28 44 12 50 12Z\" fill=\"url(#dust-glow-1)\"/>\n <path d=\"M50 12C56 12 56 28 68 33C75 37 88 35 89 43C90 50 77 57 75 67C73 77 80 88 73 90C66 92 58 84 50 84C40 84 33 91 27 89C20 86 26 75 24 67C22 57 10 50 11 43C12 35 26 37 33 33C44 28 44 12 50 12Z\" fill=\"url(#dust-reflection-1)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n \n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-1)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M38 26l2 4 4 2-4 2-2 4-2-4-4-2 4-2ZM64 65l2 3 3 2-3 1-2 4-1-4-4-1 4-2Z\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"}, {"name": "움브라", "art": "<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"움브라 별\" style=\"--dust-color:#43494b;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-2\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(214, 206, 197)\"/><stop offset=\"0.47\" stop-color=\"rgb(123, 128, 129)\"/><stop offset=\"0.76\" stop-color=\"rgb(149, 138, 185)\"/><stop offset=\"1\" stop-color=\"rgb(188, 168, 203)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-2\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-2\"><path d=\"M25 28C24 13 42 10 50 22C62 8 80 16 77 30C93 27 98 45 85 51C98 62 87 79 74 74C77 89 59 93 50 81C41 93 23 89 26 74C11 80 3 64 15 52C3 41 12 25 25 28Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M25 28C24 13 42 10 50 22C62 8 80 16 77 30C93 27 98 45 85 51C98 62 87 79 74 74C77 89 59 93 50 81C41 93 23 89 26 74C11 80 3 64 15 52C3 41 12 25 25 28Z\" fill=\"url(#dust-glow-2)\"/>\n <path d=\"M25 28C24 13 42 10 50 22C62 8 80 16 77 30C93 27 98 45 85 51C98 62 87 79 74 74C77 89 59 93 50 81C41 93 23 89 26 74C11 80 3 64 15 52C3 41 12 25 25 28Z\" fill=\"url(#dust-reflection-2)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n \n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-2)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M38 26l2 4 4 2-4 2-2 4-2-4-4-2 4-2ZM64 65l2 3 3 2-3 1-2 4-1-4-4-1 4-2Z\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"}, {"name": "로제타", "art": "<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"로제타 별\" style=\"--dust-color:#ef83bd;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-3\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(251, 219, 222)\"/><stop offset=\"0.47\" stop-color=\"rgb(244, 168, 209)\"/><stop offset=\"0.76\" stop-color=\"rgb(216, 160, 229)\"/><stop offset=\"1\" stop-color=\"rgb(233, 183, 233)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-3\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-3\"><path d=\"M32 17H68Q84 17 84 34V68Q84 84 68 84H32Q16 84 16 68V34Q16 17 32 17Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M32 17H68Q84 17 84 34V68Q84 84 68 84H32Q16 84 16 68V34Q16 17 32 17Z\" fill=\"url(#dust-glow-3)\"/>\n <path d=\"M32 17H68Q84 17 84 34V68Q84 84 68 84H32Q16 84 16 68V34Q16 17 32 17Z\" fill=\"url(#dust-reflection-3)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n \n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-3)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><circle cx=\"35\" cy=\"30\" r=\"3\"/><circle cx=\"46\" cy=\"26\" r=\"2\"/><circle cx=\"30\" cy=\"39\" r=\"1.6\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M46 59Q50 54 54 59\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"}, {"name": "네뷸라", "art": "<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"네뷸라 별\" style=\"--dust-color:#7cbeeb;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-4\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(226, 232, 232)\"/><stop offset=\"0.47\" stop-color=\"rgb(163, 210, 241)\"/><stop offset=\"0.76\" stop-color=\"rgb(171, 183, 247)\"/><stop offset=\"1\" stop-color=\"rgb(203, 198, 245)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-4\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-4\"><path d=\"M50 12C62 12 65 24 66 29C78 24 89 30 89 41C89 50 82 55 76 57C86 65 82 79 72 83C61 88 54 78 50 73C45 81 38 87 28 83C18 79 14 65 24 57C11 53 9 42 14 34C18 27 27 25 34 29C35 23 40 12 50 12Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M50 12C62 12 65 24 66 29C78 24 89 30 89 41C89 50 82 55 76 57C86 65 82 79 72 83C61 88 54 78 50 73C45 81 38 87 28 83C18 79 14 65 24 57C11 53 9 42 14 34C18 27 27 25 34 29C35 23 40 12 50 12Z\" fill=\"url(#dust-glow-4)\"/>\n <path d=\"M50 12C62 12 65 24 66 29C78 24 89 30 89 41C89 50 82 55 76 57C86 65 82 79 72 83C61 88 54 78 50 73C45 81 38 87 28 83C18 79 14 65 24 57C11 53 9 42 14 34C18 27 27 25 34 29C35 23 40 12 50 12Z\" fill=\"url(#dust-reflection-4)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n \n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-4)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><circle cx=\"35\" cy=\"30\" r=\"3\"/><circle cx=\"46\" cy=\"26\" r=\"2\"/><circle cx=\"30\" cy=\"39\" r=\"1.6\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"}, {"name": "리라", "art": "<span class=\"dust-art  pastel-star \" role=\"img\" aria-label=\"리라 별\" style=\"--dust-color:#b6a3d5;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-5\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(239, 226, 227)\"/><stop offset=\"0.47\" stop-color=\"rgb(204, 191, 226)\"/><stop offset=\"0.76\" stop-color=\"rgb(194, 173, 239)\"/><stop offset=\"1\" stop-color=\"rgb(218, 191, 239)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-5\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-5\"><path d=\"M19 74V48C19 25 32 14 50 14C68 14 81 25 81 48V74Q81 86 73 81L65 74L55 84Q50 89 45 84L35 74L27 81Q19 86 19 74Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M19 74V48C19 25 32 14 50 14C68 14 81 25 81 48V74Q81 86 73 81L65 74L55 84Q50 89 45 84L35 74L27 81Q19 86 19 74Z\" fill=\"url(#dust-glow-5)\"/>\n <path d=\"M19 74V48C19 25 32 14 50 14C68 14 81 25 81 48V74Q81 86 73 81L65 74L55 84Q50 89 45 84L35 74L27 81Q19 86 19 74Z\" fill=\"url(#dust-reflection-5)\" stroke=\"#fff4\" stroke-width=\".75\" stroke-linejoin=\"round\"/>\n \n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-5)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M38 26l2 4 4 2-4 2-2 4-2-4-4-2 4-2ZM64 65l2 3 3 2-3 1-2 4-1-4-4-1 4-2Z\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"}, {"name": "시리온", "art": "<span class=\"dust-art  pastel-star rare-glow\" role=\"img\" aria-label=\"시리온 별\" style=\"--dust-color:#efb66e;--dust-face:#352743\"><svg viewBox=\"0 0 100 100\" aria-hidden=\"true\">\n <defs>\n <linearGradient id=\"dust-glow-6\" x1=\"14%\" y1=\"5%\" x2=\"82%\" y2=\"100%\"><stop offset=\"0\" stop-color=\"rgb(251, 228, 195)\"/><stop offset=\"0.47\" stop-color=\"rgb(246, 213, 171)\"/><stop offset=\"0.76\" stop-color=\"rgb(194, 212, 196)\"/><stop offset=\"1\" stop-color=\"rgb(235, 181, 208)\"/></linearGradient>\n <radialGradient id=\"dust-reflection-6\" cx=\"24%\" cy=\"17%\" r=\"58%\">\n <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".72\"/><stop offset=\".38\" stop-color=\"#f6fcff\" stop-opacity=\".27\"/><stop offset=\"1\" stop-color=\"#f6fcff\" stop-opacity=\"0\"/>\n </radialGradient>\n </defs>\n <defs><clipPath id=\"dust-pattern-6\"><path d=\"M50 9Q55 9 57 25L63 37L87 44Q96 47 86 54L69 62L65 85Q63 94 56 86L50 76L40 88Q33 94 32 84L29 62L13 54Q4 49 13 44L36 37L43 19Q46 9 50 9Z\"/></clipPath></defs>\n <g transform=\"translate(50 50) scale(1) translate(-50 -50)\"><g class=\"dust-body\"><path d=\"M50 9Q55 9 57 25L63 37L87 44Q96 47 86 54L69 62L65 85Q63 94 56 86L50 76L40 88Q33 94 32 84L29 62L13 54Q4 49 13 44L36 37L43 19Q46 9 50 9Z\" fill=\"url(#dust-glow-6)\"/>\n <path d=\"M50 9Q55 9 57 25L63 37L87 44Q96 47 86 54L69 62L65 85Q63 94 56 86L50 76L40 88Q33 94 32 84L29 62L13 54Q4 49 13 44L36 37L43 19Q46 9 50 9Z\" fill=\"url(#dust-reflection-6)\" stroke=\"#fff8\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>\n \n <g class=\"star-pattern\" clip-path=\"url(#dust-pattern-6)\" fill=\"currentColor\" color=\"#352743\" opacity=\".24\"><path d=\"M38 26l2 4 4 2-4 2-2 4-2-4-4-2 4-2ZM64 65l2 3 3 2-3 1-2 4-1-4-4-1 4-2Z\"/></g>\n \n <g transform=\"translate(0 0)\"><g class=\"pet-gaze\"><g class=\"dust-eyes\" fill=\"#352743\"><g class=\"star-eye is-open eye-left\"><ellipse class=\"eye-open\" cx=\"41\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M38 47.8 Q41 50.8 44 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M38 49 Q41 44.5 44 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g><g class=\"star-eye is-open eye-right\"><ellipse class=\"eye-open\" cx=\"59\" cy=\"48\" rx=\"2.5\" ry=\"3.6\" opacity=\"1\"/><path class=\"eye-rest\" d=\"M56 47.8 Q59 50.8 62 47.8\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/><path class=\"eye-smile\" d=\"M56 49 Q59 44.5 62 49\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\"0\"/></g></g><g class=\"base-mouth\"><path class=\"dust-mouth\" d=\"M45 57Q50 63 55 57\" stroke=\"#352743\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></g><path class=\"reaction-mouth\" d=\"M45 57Q50 63 55 57\" fill=\"none\" stroke=\"#352743\" stroke-width=\"2.6\" stroke-linecap=\"round\" opacity=\"0\"/></g></g></g></g></svg></span>"}],fairies=["<svg class=\"material-icon fairy-art \" data-fairy=\"keeper\" viewBox=\"0 0 56 52\" fill=\"none\" stroke=\"none\" aria-hidden=\"true\">\n <defs><radialGradient id=\"fairy-keeper-1\" cx=\"32%\" cy=\"23%\" r=\"84%\"><stop stop-color=\"#f4fbff\"/><stop offset=\".55\" stop-color=\"#b9dcf5\"/><stop offset=\"1\" stop-color=\"#887ad1\"/></radialGradient><linearGradient id=\"fairy-keeper-1-wing\" x2=\"0\" y2=\"1\"><stop stop-color=\"#f4fbff\" stop-opacity=\".85\"/><stop offset=\"1\" stop-color=\"#887ad1\" stop-opacity=\".38\"/></linearGradient></defs>\n <g class=\"fairy-wings\" fill=\"url(#fairy-keeper-1-wing)\"><path class=\"mission-wing mission-wing-left\" d=\"M15 25C3 9 0 19 5 30Q9 35 15 31Z\"/><path class=\"mission-wing mission-wing-right\" d=\"M39 25C51 9 54 19 49 30Q45 35 39 31Z\"/></g>\n <path d=\"M32 6C19 3 8 14 8 27C8 40 20 47 32 42C39 39 43 32 41 27C40 24 37 29 32 25C23 19 25 10 32 6Z\" fill=\"url(#fairy-keeper-1)\"/>\n <g fill=\"#554467\"><ellipse cx=\"19\" cy=\"30\" rx=\"1.6\" ry=\"2.2\"/><ellipse cx=\"27\" cy=\"30\" rx=\"1.6\" ry=\"2.2\"/></g>\n <path d=\"M21 34q2 2 4 0\" stroke=\"#554467\" stroke-width=\".9\" stroke-linecap=\"round\"/>\n </svg>","<svg class=\"material-icon fairy-art \" data-fairy=\"nari\" viewBox=\"0 0 56 52\" fill=\"none\" stroke=\"none\" aria-hidden=\"true\">\n <defs><radialGradient id=\"fairy-nari-2\" cx=\"32%\" cy=\"23%\" r=\"84%\"><stop stop-color=\"#fff4ff\"/><stop offset=\".55\" stop-color=\"#d0bdf0\"/><stop offset=\"1\" stop-color=\"#9578ce\"/></radialGradient><linearGradient id=\"fairy-nari-2-wing\" x2=\"0\" y2=\"1\"><stop stop-color=\"#fff4ff\" stop-opacity=\".85\"/><stop offset=\"1\" stop-color=\"#9578ce\" stop-opacity=\".38\"/></linearGradient></defs>\n <g class=\"fairy-wings\" fill=\"url(#fairy-nari-2-wing)\"><path class=\"mission-wing mission-wing-left\" d=\"M15 25C3 9 0 19 5 30Q9 35 15 31Z\"/><path class=\"mission-wing mission-wing-right\" d=\"M39 25C51 9 54 19 49 30Q45 35 39 31Z\"/></g>\n <path d=\"M30 5C35 3 38 9 34 12C27 17 40 20 43 29C47 41 37 46 30 43C26 48 17 46 14 41C6 41 5 32 10 25C15 17 25 15 25 9Q26 5 30 5Z\" fill=\"url(#fairy-nari-2)\"/>\n <g fill=\"#554467\"><ellipse cx=\"20\" cy=\"29\" rx=\"1.6\" ry=\"2.2\"/><ellipse cx=\"30\" cy=\"29\" rx=\"1.6\" ry=\"2.2\"/></g>\n <path d=\"M23 33q2 2 4 0\" stroke=\"#554467\" stroke-width=\".9\" stroke-linecap=\"round\"/>\n </svg>","<svg class=\"material-icon fairy-art \" data-fairy=\"fairy\" viewBox=\"0 0 56 52\" fill=\"none\" stroke=\"none\" aria-hidden=\"true\">\n <defs><radialGradient id=\"fairy-fairy-3\" cx=\"32%\" cy=\"23%\" r=\"84%\"><stop stop-color=\"#fff7db\"/><stop offset=\".55\" stop-color=\"#f6ca79\"/><stop offset=\"1\" stop-color=\"#d89253\"/></radialGradient><linearGradient id=\"fairy-fairy-3-wing\" x2=\"0\" y2=\"1\"><stop stop-color=\"#fff7db\" stop-opacity=\".85\"/><stop offset=\"1\" stop-color=\"#d89253\" stop-opacity=\".38\"/></linearGradient></defs>\n <g class=\"fairy-wings\" fill=\"url(#fairy-fairy-3-wing)\"><path class=\"mission-wing mission-wing-left\" d=\"M15 25C3 9 0 19 5 30Q9 35 15 31Z\"/><path class=\"mission-wing mission-wing-right\" d=\"M39 25C51 9 54 19 49 30Q45 35 39 31Z\"/></g>\n <path d=\"M26 4C34 10 30 18 37 15C45 24 47 32 42 39C36 48 16 49 10 39C4 29 12 20 18 15C17 22 23 23 25 16C27 11 28 7 26 4Z\" fill=\"url(#fairy-fairy-3)\"/>\n <g fill=\"#554467\"><ellipse cx=\"21\" cy=\"31\" rx=\"1.6\" ry=\"2.2\"/><ellipse cx=\"31\" cy=\"31\" rx=\"1.6\" ry=\"2.2\"/></g>\n <path d=\"M24 35q2 2 4 0\" stroke=\"#554467\" stroke-width=\".9\" stroke-linecap=\"round\"/>\n </svg>"],$=id=>document.getElementById(id),props=["<svg class=\"material-icon furniture-art\" viewBox=\"0 0 52 52\" fill=\"none\" stroke=\"var(--furniture-outline, #a4abb4)\" stroke-width=\"0.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"26\" cy=\"26\" r=\"14\" fill=\"var(--furniture-surface, #aab5c01b)\"/>\n  <path d=\"M16 21q6-6 14-6\" stroke=\"var(--furniture-detail, #939da5)\"/>\n  <path d=\"M13 22.15a22 6 0 1 0 26 0\" transform=\"rotate(-22 26 27)\"/></svg>","<svg class=\"material-icon furniture-art\" viewBox=\"0 0 52 52\" fill=\"none\" stroke=\"var(--furniture-outline, #a4abb4)\" stroke-width=\"0.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 33 20 16h12l6 17Z\" fill=\"var(--furniture-surface, #aab5c01b)\"/><path d=\"m16 30-7 10h-4m31-10 7 10h4M20 34h12v6H20Z\" fill=\"var(--furniture-highlight, #aab5c029)\"/><circle cx=\"26\" cy=\"22\" r=\"4\" fill=\"var(--furniture-highlight, #aab5c029)\"/></svg>","<svg class=\"material-icon furniture-art\" viewBox=\"0 0 52 52\" fill=\"none\" stroke=\"var(--furniture-outline, #a4abb4)\" stroke-width=\"0.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"11\" y=\"9\" width=\"30\" height=\"34\" rx=\"5\" fill=\"var(--furniture-surface, #aab5c01b)\"/><path d=\"M17 17h18v13H17Z\" fill=\"var(--furniture-shade, #aab5c00c)\"/><path d=\"M20 23h11m-9 4h7\" stroke=\"var(--furniture-detail, #939da5)\"/><circle cx=\"18\" cy=\"36\" r=\"1.8\" fill=\"var(--furniture-highlight, #aab5c029)\"/><path d=\"M24 36h11\"/></svg>","<svg class=\"material-icon furniture-art\" viewBox=\"0 0 52 52\" fill=\"none\" stroke=\"var(--furniture-outline, #a4abb4)\" stroke-width=\"0.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 42h24l-2-4H16Z\" fill=\"var(--furniture-shade, #aab5c00c)\"/><path d=\"M21 38V22h10v16m-7-15v15\"/><path d=\"m17 21 9-13 9 13Z\" fill=\"var(--furniture-surface, #aab5c01b)\"/><path d=\"m22 19 4-6 4 6\" stroke=\"var(--furniture-detail, #939da5)\"/><path d=\"M8 14l5 2m26 0 5-2M12 6l4 4m20 0 4-4\" stroke=\"var(--furniture-detail, #939da5)\"/></svg>","<svg class=\"material-icon furniture-art\" viewBox=\"0 0 52 52\" fill=\"none\" stroke=\"var(--furniture-outline, #a4abb4)\" stroke-width=\"0.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M26 28V43m-9 1h18\"/><path d=\"M9 15q26 0 34 18-21 10-34-18Z\" fill=\"var(--furniture-highlight, #aab5c029)\"/><path d=\"M19 26 32 12m0-6v12m-6-6h12\" stroke=\"var(--furniture-detail, #939da5)\"/></svg>"]
+const guides=['루미','나리','모아'],roles=['여행','별의 단서','골드 모으기'],routes=['작은 소행성','달의 바다']
+const lines=[
+ ['돌을 살짝 눌러 봤어. 폴짝 뛰어오르니까 그 아래 네 자리만 한 그늘이 생겼어.','달빛을 한 번 튕겼더니 물결이 멀리까지 갔어. 다음엔 네 쪽으로 보내 볼게.'],
+ ['바위를 한 바퀴 굴러서 돌아왔는데 내 그림자가 먼저 와 있었어.','물결도 나처럼 구르는 줄 알았어. 한참 보니 제자리에서 웃고 있더라.'],
+ ['바위 뒤에서 살짝 내다봤어. 여기서 보니 우리 언덕은 책갈피만 해.','물 위에 비친 별을 한 줄씩 읽다가 네 이름 같은 무늬를 찾았어.'],
+ ['작은 돌 두 개를 번갈아 짚었어. 마지막 박자는 네 몫으로 비워 뒀어.','파도가 왔다 가는 사이에 춤을 췄어. 잠깐 멈추는 순간이 제일 좋았어.'],
+ ['바위 아래 누워 보니 멀리 있는 우리 집 불빛이 꼭 이불 같았어.','달빛 아래 눈을 감았어. 물결이 잦아들 때까지 잠깐 쉬었지.'],
+ ['작은 점을 이었더니 집으로 돌아오는 길이 보이더라.','물결 끝의 작은 점을 들여다봤어. 우리 집에서 보던 그 별이었어.']]
+const idle=['옆자리를 폭신하게 눌러 놓았어요.','그늘을 따라 둥글게 굴러요.','책장 뒤에서 조용히 내다봐요.','훌쩍 뛰고 한 박자 쉬어요.','불빛 곁에서 몸을 둥글게 말아요.','먼 하늘의 작은 점을 살펴요.']
+const echoes=[
+ ['소행성에서처럼 그늘 한 칸을 남겨요.','호수에 달빛을 톡 튕겨 봐요.'],
+ ['제 그림자와 누가 빠른지 겨뤄요.','물결과 나란히 한 바퀴 굴러요.'],
+ ['책갈피 너머로 언덕을 살펴요.','물빛에 비친 글자를 읽어요.'],
+ ['두 돌 사이에서 한 박자를 비워요.','물결이 잦아들 때 춤을 멈춰요.'],
+ ['언덕의 그늘을 이불처럼 덮어요.','호수의 물결을 보며 쉬어요.'],
+ ['반짝이는 점을 이어 길을 찾아요.','물가에 비친 작은 점을 찾아요.']]
+
+const key='stellar-22-life-v1',name=j=>stars[j].name
+const icons={pause:'M8 5v14M16 5v14',play:'M6 4l13 8-13 8Z',settings:'M3 7h6m4 0h8M3 17h10m4 0h4M9 4h4v6H9zM13 14h4v6h-4z',book:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',ring:'M6 10a7 7 0 1 1 1 7M5 13C-8 26 32 8 20 8',fair:'M12 2Q13 11 21 12Q13 13 12 22Q11 13 3 12Q11 11 12 2ZM4 2v4M2 4h4',x:'M6 6l12 12M6 18L18 6'}
+const icon=k=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[k]+'"/></svg>'
+const fresh=()=>({n:3,mode:0,linked:1,stories:[],waiting:null,learned:[],night:0,ring:0,first:{},last:{},mail:[],trip:null,gold:30,muted:[],seenRing:false})
+let s=fresh(),ok=true
+try{s=JSON.parse(localStorage.getItem(key))||s}catch{ok=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch{ok=false}}
+let story=null,flash='',sel=-1,mode='',paused=false,t=0,actor=0,shared=null,reply='',route=0,person=0,card=0,visible=true
+const home=()=>scrollTo(0,0),away=j=>s.trip?.id===j,here=()=>Array.from({length:s.n},(_,k)=>k).filter(j=>!away(j))
+const symbols=['✦','◌','☾'],shades=['#ffe398','#9cefff','#eed4ff']
+
+const reactions=[
+ ['몸을 낮췄다가 폴짝 뛰어요.','한 바퀴 돌며 빛을 받아요.','책 뒤에서 하늘을 올려다봐요.','두 박자에 맞춰 빛을 받아요.','기지개를 길게 켜요.','제일 높은 점을 찾아요.'],
+ ['발끝으로 톡 밀어 줘요.','빛을 따라 한 바퀴 굴러요.','책장 밑을 빼꼼 살펴요.','발을 번갈아 구르며 춤춰요.','베개 곁에 빛을 놓아요.','꼬리를 따라 고개를 기울여요.'],
+ ['폭신한 자리를 비워 둬요.','그늘을 반으로 나눠요.','보던 책을 살며시 덮어요.','춤을 멈추고 몸을 기울여요.','먼저 눈을 감아요.','가장 작은 점 옆에 앉아요.']]
+const subject=j=>name(j)+(j===5?'이':'가')
+const theme=j=>name(j)+(j===5?'은':'는')
+const describe=e=>subject(e.a)+' '+(e.back?'먼저 ':'')+['빛을 높이 띄웠어요.','빛을 살짝 굴렸어요.','옆자리를 내줬어요.'][e.k]+' '+theme(e.b)+' '+reactions[e.k][e.b]
+
+function summary(){
+ const e=s.stories[0]
+ $('summary').innerHTML=e?'<small>'+name(e.a)+' · '+name(e.b)+'　/　'+places[e.z]+'</small>'+describe(e):'함께 보낸 장면이 끝나면 이곳에 남아요.'
+}
+const acts=['빛 띄우기','빛 굴리기','곁에서 쉬기'],places=['노을 언덕','물빛 호수','그늘 언덕']
+const btn=(id,txt,attr='')=>'<button id="'+id+'" '+attr+'>'+txt+'</button>'
+const on=(id,fn)=>$(id).onclick=fn
+function options(id,labels,v,fn){
+ $(id).innerHTML=labels.map((x,j)=>btn(id+j,x,'aria-pressed="'+(j===v)+'"')).join('')
+ labels.forEach((x,j)=>on(id+j,()=>fn(j)))
+}
+function position(j){
+ const col=(j%3===0&&s.ring===1)?2:(j%3===2&&s.ring===1)?0:j%3
+ return [18+col*32,s.n===3?[57,68,56][col]:j<3?49:73]
+}
+function sky(){
+ $('scene').dataset.night=!!s.night
+ $('field').className=s.mode?'labels':''
+ let html=''
+ const items=[[0,s.ring?79:21],[1,50],[2,s.ring===1?21:79]]
+ for(let [id,x] of items)if(id||s.ring!==2)html+='<div class="obj" style="left:'+x+'%;top:91%">'+props[id]+'</div>'
+ for(let j=0;j<s.n;j++){
+ const [x,y]=position(j),pos='style="left:'+x+'%;top:'+y+'%"'
+ html+=away(j)?'<div class="away" '+pos+'>✧<br>'+name(j)+' 여행 중</div>':btn('pet'+j,stars[j].art+'<i>'+name(j)+'</i>','class="pet" '+pos+' aria-label="'+name(j)+'" aria-pressed="'+(sel===j)+'"')
+ }
+ $('field').innerHTML=html
+ here().forEach(j=>on('pet'+j,()=>select(sel===j?-1:j)))
+}
+function mood(j){
+ const m=s.mail.find(a=>a.id===j)
+ if(m&&s.last[j]===undefined)return echoes[j][m.route]
+ if(s.last[j]===undefined)return idle[j]
+ return [name(j)+' 앞에 작은 빛이 떠올라요.',name(j)+' 곁으로 빛이 또르르 굴러요.',name(j)+' 곁에 자리가 있어요.'][s.last[j]]
+}
+function show(){
+ $('pair').disabled=!!shared;$('pair').textContent=shared?'함께 노는 중':'다음 풍경 보기'
+ let j=here().includes(actor)?actor:here()[0],title='',msg='',art=''
+ if(shared){
+ const [a,b]=shared,[x,y]=position(a),[u,v]=position(b),ax=x*4.2,ay=y*6.2,bx=u*4.2,by=v*6.2
+ const k=story.k
+ title=name(a)+' → '+name(b)+(story.back?'　·　먼저 건넨 놀이':'')
+ msg=t<2.5?subject(a)+' '+(story.back?'먼저 ':'')+['빛을 높이 띄워요.','빛을 살짝 굴려요.','옆자리를 내줘요.'][k]:theme(b)+' '+reactions[k][b]
+ const dx=bx-ax,dy=by-ay,dist=Math.hypot(dx,dy),side=(ax+bx)/2>210?-1:1
+ const cx=(ax+bx)/2+(Math.abs(dx)<30?side*106:0),cy=(ay+by)/2+(k===0?-124:k===1?79:-26)
+ const path='M'+ax+' '+ay+' Q'+cx+' '+cy+' '+bx+' '+by
+ art='<path d="'+path+'" fill="none" stroke="'+shades[k]+'" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>'
+ const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches
+ const dot=(x,y)=>'<text x="'+x+'" y="'+y+'" dy=".34em" text-anchor="middle" style="fill:'+shades[k]+'" class="stageMark" font-size="26">'+symbols[k]+'</text>'
+ if(k===2){art+=dot(ax-32,ay-46)+dot(bx-32,by-46)}
+ else if(reduced){art+=dot((ax+2*cx+bx)/4,(ay+2*cy+by)/4)}
+ else {
+ const pos=Math.min(1,t/3.3),v=.14+.72*(.5-.5*Math.cos(Math.PI*pos))
+ const x=(1-v)**2*ax+2*(1-v)*v*cx+v*v*bx,y=(1-v)**2*ay+2*(1-v)*v*cy+v*v*by
+ art+=dot(x,y)
+ }
+ }else{
+ const [x,y]=position(j),k=s.last[j]??0
+ title=name(j);msg=mood(j)
+ if(j===0&&s.last[j]===undefined&&!s.mail.some(a=>a.id===j))msg=s.ring===2?(s.seenRing?'고리가 있던 자리에 기대어 쉬어요.':'언덕에서 쉬어요.'):'고리 곁에 앉아 작은 빛을 띄워요.'
+ art='<text x="'+(x*4.2+(x>50?-53:34))+'" y="'+(y*6.2+(k===1?24:-37))+'" font-size="25" fill="'+['#ffe398','#b7faff','#efe2ff'][k]+'">'+['✦','◌','☾'][k]+'</text>'
+ }
+ const caption='<small>'+title+'</small>'+msg
+ if($('caption').innerHTML!==caption)$('caption').innerHTML=caption
+ $('fx').innerHTML=art
+}
+function select(j){
+ sel=j;reply='';closePanel(false)
+ here().forEach(k=>$('pet'+k).setAttribute('aria-pressed',k===j))
+ dock()
+}
+function care(k){
+ const j=sel
+ if(j<0||away(j))return
+ if(s.first[j]===undefined)s.first[j]=k
+ s.last[j]=k;s.waiting=s.linked?{id:j,k}:null;flash='';save()
+ reply=[['저 위까지 폴짝!','나도 빛이랑 한 바퀴!','책 위로 빛이 쏙 떴어.','두 번째 박자에 잡아 볼게.','기지개를 켜면 닿겠어.','제일 높은 점을 봤어.'],['네 쪽으로 톡 밀어 줄게.','나랑 같이 굴러가자.','책갈피 아래로 숨었어.','발밑에서 춤추는 빛이야.','베개 옆에 살짝 놓아 줘.','저 작은 꼬리도 봤어?'],['네 자리도 비워 뒀어.','그늘을 반씩 나눠 쓰자.','책은 잠깐 덮어 둘게.','이번 박자는 쉬어 가자.','여기서 같이 쉬자.','작은 빛 옆에 앉자.']][k][j]
+ if(!shared){actor=j;t=0;show()}
+ dock()
+}
+function dock(){
+ let el=$('dock')
+ if(sel>=0){
+ const j=sel,sub=reply||places[(position(j)[0]-18)/32]
+ el.innerHTML='<div class="row"><div class="who">'+name(j)+'<em aria-live="polite">'+sub+'</em></div>'+btn('rec','기억','class="tight"')+btn('trip','여행','class="tight"')+btn('out',icon('x'),'class="tight" aria-label="선택 해제"')+'</div><div class="row care">'+acts.map((a,k)=>btn('care'+k,'<span>'+['✦','◌','☾'][k]+'</span>'+a)).join('')+'</div>'
+ on('rec',()=>openPanel('memory'));on('trip',()=>{person=j;openPanel('lumi')});on('out',()=>select(-1));acts.forEach((a,k)=>on('care'+k,()=>care(k)))
+ }else{
+ const line=s.trip?name(s.trip.id)+' · '+routes[s.trip.route]+' 여행 중':flash||(s.waiting?'손을 떼고 잠시 지켜보세요.':s.stories.length?'별들이 저마다의 시간을 보내고 있어요.':'마음이 가는 별을 살짝 눌러 보세요.')
+ el.innerHTML='<div class="msg">'+line+'</div><div class="divider"></div><div class="row home">'+btn('place',icon('ring')+'자리')+(s.mode?guides.map((g,k)=>btn('f'+k,fairies[k].replace('class="material-icon','class="fair material-icon')+g)).join(''):btn('fair',icon('fair')+'요정들'))+btn('book',icon('book')+'수첩')+'</div>'
+ on('place',()=>openPanel('place'));on('book',()=>openPanel('book'))
+ if(s.mode)guides.forEach((g,k)=>on('f'+k,()=>guide(k)));else on('fair',()=>openPanel('fair'))
+ }
+}
+function guide(k){person=sel>=0?sel:here()[0];openPanel(['lumi','nari','moa'][k])}
+function closePanel(restore=true){
+ mode='';$('panel').hidden=true;$('panel').innerHTML='';$('scene').inert=$('dock').inert=false
+ if(restore)(sel>=0?$('pet'+sel):$('book'))?.focus({preventScroll:true})
+}
+function openPanel(m){
+ mode=m
+ const el=$('panel')
+ el.hidden=false;$('scene').inert=$('dock').inert=true
+ const head=(title,html)=>{el.innerHTML='<div class="head"><b>'+title+'</b>'+btn('close',icon('x'),'aria-label="닫기"')+'</div>'+html;on('close',()=>closePanel());el.scrollTop=0;$('close').focus({preventScroll:true})}
+ const full=(id,txt,g=false)=>btn(id,txt,'class="full '+(g?'gold':'')+'"')
+ const box=txt=>'<div class="sheettext">'+txt+'</div>'
+ if(m==='fair'){
+ head('세 요정','<div class="row home">'+guides.map((g,k)=>btn('g'+k,fairies[k].replace('class="material-icon','class="fair material-icon')+g+'<br>'+roles[k])).join('')+'</div>')
+ guides.forEach((g,k)=>on('g'+k,()=>guide(k)))
+ }else if(m==='place'){
+ head('행성 고리 놓기','<p>솔라가 고리 가까이 자리를 잡아요.</p><div id="rings" class="row"></div>')
+ options('rings',['노을 언덕','그늘 언덕','치우기'],s.ring,k=>{s.ring=k;if(shared)story.z=(position(story.a)[0]-18)/32;else t=0;save();closePanel();sky();show()})
+ }else if(m==='memory'){
+ const j=sel,first=s.first[j],travel=s.mail.find(a=>a.id===j)
+ const memory=s.stories.find(e=>e.a===j||e.b===j)
+ head(name(j)+'의 기억',box(first===undefined?mood(j):'처음　'+acts[first]+'<br>최근　'+acts[s.last[j]])+(memory?'<div class="paper"><small>'+places[memory.z]+' · '+(memory.back?'친구에게 배운 놀이':'함께한 순간')+'</small>'+describe(memory)+'</div>':'')+(first===undefined?'':full('again','처음처럼 '+acts[first]))+(travel?full('read',routes[travel.route]+' 엽서'):''))
+ if(first!==undefined)on('again',()=>{closePanel();care(first)})
+ if(travel)on('read',()=>{card=s.mail.indexOf(travel);openPanel('mail')})
+ }else if(m==='lumi'){
+ if(s.trip){head('루미의 탐험 수첩',box(name(s.trip.id)+' · '+routes[s.trip.route]+'<br>다녀오면 제자리로 돌아와요.'));return}
+ head('루미와 떠나는 여행','<p>누구의 눈으로 보고 싶나요?</p><div class="row" id="who"></div><div class="row" id="more"></div><div class="row" id="routes"></div><p id="preview"></p>'+full('go','',true))
+ const pick=j=>{person=j;openPanel('lumi')}
+ options('who',stars.slice(0,3).map(a=>a.name),person,pick)
+ if(s.n===6)options('more',stars.slice(3).map(a=>a.name),person-3,k=>pick(k+3))
+ options('routes',routes,route,k=>{route=k;openPanel('lumi')})
+ $('preview').textContent=route?'잔물결에 달빛이 부서지는 곳이에요.':'작은 돌도 긴 그림자를 드리우는 곳이에요.'
+ $('go').textContent=name(person)+' 보내기 · 20초'
+ on('go',()=>{if(s.trip||person>=s.n)return;s.trip={id:person,route,end:Date.now()+20000};if(shared?.includes(person)){shared=story=null}if(!shared){t=0;actor=here()[0]}save();select(-1);render()})
+ }else if(m==='nari'){
+ const j=person,id=j+'-'+(s.last[j]??'home')+'-'+(s.mail.find(a=>a.id===j)?.route??'none'),quiet=s.muted.includes(id)
+ head('나리의 작은 단서',box(quiet?'이번 이야기는 접어 뒀어요.':name(j)+' · '+mood(j))+full('watch','곁에서 보기',true)+full('mute',quiet?'다시 펼치기':'이 단서 접어 두기'))
+ on('watch',()=>{select(j);if(!shared){actor=j;t=0;show()}});on('mute',()=>{s.muted=quiet?s.muted.filter(x=>x!==id):[...s.muted,id];save();openPanel('nari')})
+ }else if(m==='moa'){
+ head('모아의 골드 주머니',box('예시 지갑　'+(30-s.gold)+' 골드')+(s.gold?full('collect','30 골드 한 번에 받기',true):'<p>모두 모았어요.</p>'))
+ if(s.gold)on('collect',()=>{s.gold=0;save();openPanel('moa')})
+ }else if(m==='book'){
+ head('생활 수첩','<div class="row" id="list"></div><div class="row" id="others"></div>'+(s.stories.length?'<div class="paper"><small>함께한 순간 · '+places[s.stories[0].z]+'</small>'+describe(s.stories[0])+'</div>'+s.stories.slice(1,6).map(e=>box(describe(e))).join(''):'')+(s.mail.length?s.mail.map((a,k)=>full('letter'+k,name(a.id)+'　·　'+routes[a.route]+' 엽서')).join(''):''))
+ const pick=k=>{if(!away(k)){select(k);openPanel('memory')}}
+ options('list',stars.slice(0,3).map(a=>a.name),-1,pick)
+ if(s.n===6)options('others',stars.slice(3).map(a=>a.name),-1,k=>pick(k+3))
+ if(s.trip)$(s.trip.id<3?'list'+s.trip.id:'others'+(s.trip.id-3)).disabled=true
+ s.mail.forEach((a,k)=>on('letter'+k,()=>{card=k;openPanel('mail')}))
+ }else if(m==='mail'){
+ const a=s.mail[card]
+ head(routes[a.route],'<div class="paper">'+lines[a.id][a.route]+'<b>— '+name(a.id)+' 보냄</b></div>'+full('listBack','엽서 목록'))
+ on('listBack',()=>openPanel('book'))
+ }
+}
+function settle(force=false){
+ const a=s.trip
+ if(!a||(!force&&a.end>Date.now()))return
+ const old=s.mail[card]
+ s.trip=null;s.mail=[a,...s.mail.filter(x=>x.id!==a.id||x.route!==a.route)];save()
+ if(old)card=Math.max(0,s.mail.findIndex(x=>x.id===old.id&&x.route===old.route))
+ flash=name(a.id)+' · '+routes[a.route]+'에서 돌아왔어요.';if(!shared){actor=a.id;t=0;reply=''}
+ if(mode==='lumi')closePanel(false)
+ render()
+ if(mode==='book')openPanel('book')
+}
+function controls(){
+ const set=(p,v)=>{s[p]=v;save();closePanel(false);render();home()}
+ options('modes',['평소 놀이','배운 놀이'],s.linked,k=>{if(s.linked===k){home();return}shared=story=s.waiting=null;s.learned=[];t=0;reply=flash='';set('linked',k)})
+ $('tips').textContent=s.linked?'친구가 방금 배운 놀이로 먼저 다가와요. ‘다음 풍경 보기’로 기다리는 시간을 줄일 수 있어요.':'두 별이 평소 방식으로 놀아요. 건넨 손길은 개인 기억에만 남고 친구는 흉내 내지 않아요.'
+ summary()
+ options('sizes',['3마리','6마리'],s.n===3?0:1,k=>{if(!k&&s.trip?.id>=3)return;if(!k&&sel>=3)sel=-1;shared=story=null;t=0;actor=here()[0];set('n',k?6:3)})
+ $('sizes0').disabled=s.trip?.id>=3
+ options('times',['노을','밤'],s.night,k=>set('night',k))
+ $('return').disabled=!s.trip;$('focus').disabled=away(0)
+ $('pause').innerHTML=icon(paused?'play':'pause');$('pause').setAttribute('aria-label',paused?'생활 재생':'생활 멈춤')
+ if(!ok)$('notes').textContent='브라우저 저장을 사용할 수 없어 이 창에서만 유지돼요.'
+}
+function render(){sky();show();dock();controls()}
+function begin(a,b,k,back=false,taught=false){
+ shared=[a,b];story={a,b,k,back,taught,z:(position(a)[0]-18)/32};actor=a;t=0;reply='';flash=''
+ dock();show();controls()
+}
+function nextScene(force=false){
+ const ids=here(),teach=s.waiting
+ if(s.linked&&teach&&ids.includes(teach.id)){
+  const j=teach.id,others=ids.filter(k=>k!==j)
+  const prev=s.stories.find(e=>e.taught&&e.a===j);const friend=others.find(v=>v!==prev?.b)??others[0]
+  begin(j,friend,teach.k,false,true);return
+ }
+ const learned=s.linked&&s.learned.find(e=>ids.includes(e.a)&&ids.includes(e.b))
+ if(learned){begin(learned.b,learned.a,learned.k,true);return}
+ const a=ids.includes(actor)?actor:ids[0]
+ if(force||Math.random()<.36){
+  const b=ids[(ids.indexOf(a)+1)%ids.length];begin(a,b,[0,1,2,0,2,0][a])
+ }else{
+  actor=ids[(ids.indexOf(a)+1)%ids.length];t=0;flash=reply='';dock();show()
+ }
+}
+function finish(){
+ const e=story
+ if(!e||!here().includes(e.a)||!here().includes(e.b))return
+ const same=x=>x.a===e.a&&x.b===e.b&&x.k===e.k&&x.back===e.back&&x.z===e.z
+ s.stories=[e,...s.stories.filter(x=>!same(x))].slice(0,6)
+ if(e.taught){
+  if(s.waiting?.id===e.a&&s.waiting.k===e.k)s.waiting=null
+  s.learned=[e,...s.learned.filter(x=>x.a!==e.a||x.b!==e.b)].slice(0,6)
+ }
+ if(e.back)s.learned=s.learned.filter(x=>x.a!==e.b||x.b!==e.a||x.k!==e.k)
+ flash=name(e.a)+' · '+name(e.b)+'　'+(e.back?'친구가 먼저 건넨 놀이':'함께한 순간')
+ actor=e.b;shared=story=null;t=0;save();summary();dock();show()
+}
+function tick(){
+ if(s.trip)settle()
+ if(paused||mode||!visible||document.hidden)return
+ t=Math.round((t+.05)*100)/100
+ if(shared){
+  if(t>=5){finish();return}
+  show();return
+ }
+ if(t===4&&actor===0&&s.ring===0&&!s.seenRing&&s.last[0]===undefined){s.seenRing=true;save()}
+ if(t===5&&!matchMedia('(prefers-reduced-motion:reduce)').matches)$('caption').textContent=''
+ const waiting=s.waiting&&here().includes(s.waiting.id),learned=s.learned.some(e=>here().includes(e.a)&&here().includes(e.b))
+ if(t>=(waiting||learned?5:11))nextScene()
+}
+on('pause',()=>{paused=!paused;controls()})
+$('settings').innerHTML=icon('settings')
+on('settings',()=>{$('controls').scrollIntoView({block:'center'});$('modes0').focus({preventScroll:true})})
+on('pair',()=>{closePanel(false);paused=false;controls();if(!shared)nextScene(true);home()})
+on('return',()=>{settle(true);home()})
+on('focus',()=>{select(0);home()});on('plain',()=>{select(-1);home()})
+on('backHome',home)
+on('scene',e=>{if(!e.target.closest('button'))select(-1)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(mode)closePanel();else select(-1)}})
+on('reset',()=>{if(confirm('2-2 시안의 기록만 처음으로 되돌릴까요?')){s=fresh();shared=story=null;flash=reply='';actor=t=route=0;paused=false;save();select(-1);render();home()}})
+let seed=82,r=()=>((seed=seed*16807%2147483647)/2147483647)
+$('dots').innerHTML=Array.from({length:205},(_,k)=>'<circle cx="'+420*r()+'" cy="'+380*r()+'" r="'+(.3+1.2*r())+'" fill="white" opacity="'+(.15+.7*r())+'"/>').join('')
+$('fireflies').innerHTML=Array.from({length:46},(_,k)=>'<circle class="tw" style="animation-delay:-'+5*r()+'s" cx="'+420*r()+'" cy="'+(470+115*r())+'" r="'+(.5+1.3*r())+'" fill="#ffdd94" opacity="'+(.24+.6*r())+'"/>').join('')
+new IntersectionObserver(e=>visible=e[0].intersectionRatio>.55,{threshold:[0,.55]}).observe($('scene'))
+document.addEventListener('visibilitychange',()=>settle())
+actor=here()[0];if(s.stories.length)flash=name(s.stories[0].a)+' · '+name(s.stories[0].b)+'의 순간이 수첩에 있어요.';settle();render();setInterval(tick,50)
+</script></html>

@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[차기 게임성 논의 전체 인수인계 · 3-1 결과와 다음 작업 3-2](stellar-life-backlog.md#thread-3-1)**
+
 [Orca 인수인계와 체험 순서](stellar-life-backlog.md#prototype-handoff) · [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)
 
 ## 게임 기획

@@ -1,0 +1,39 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>별이 머무는 곳 · 2-3 체험 기록</title><style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 10% 0%,#292959,#101226 65%);margin:0;min-height:100vh;color:#faf8ff;font:15px/1.6 system-ui;word-break:keep-all;letter-spacing:-.02em}main{max-width:890px;margin:auto;padding:38px 18px}h1{font-size:30px;margin:2px 0}h2{font-size:18px;margin:0 0 8px}small,p{color:#c5c5e2}section,details{border:1px solid #ffffff17;border-radius:18px;padding:18px;margin:15px 0;background:#1e203e}input{max-width:100%;color:#e3dfff}input::file-selector-button,button{font:inherit;color:#383049;background:#ffe8b9;border:0;border-radius:13px;padding:12px;cursor:pointer;min-height:44px}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}td,th{padding:10px 3px;border-bottom:1px solid #ffffff1a}th,b{color:#ffdea4}summary{cursor:pointer}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}.wrap{overflow:auto}@media(max-width:480px){td,th{font-size:12px}section{padding:13px}}</style>
+<main><small>별이 머무는 곳　 /　 02–03</small><h1>두 번의 저녁 · 체험 기록</h1>
+<p>체험이 끝난 뒤 열어 보세요. 각 브라우저에서 내려받은 JSON을 한 번에 선택하세요. 파일은 이 창에서만 읽고 저장하거나 전송하지 않습니다.</p>
+<section><input type=file id=files accept=".json" multiple aria-label="응답 파일 선택"><p id=msg>아직 불러온 기록이 없습니다.</p><button id=clear>비우기</button></section>
+<div id=out></div>
+<script>
+const $=id=>document.getElementById(id)
+$('clear').onclick=()=>location.reload()
+const valid=x=>typeof x?.trialId==='string'&&Array.isArray(x.order)&&x.order.length===2&&[0,1].includes(x.order[0])&&x.order[1]===1-x.order[0]&&[0,1].includes(x.gesture)&&x.phase==='done'&&Array.isArray(x.answers)&&x.answers.length===2&&x.answers.every(a=>a&&typeof a==='object'&&[a.want,a.pressure].every(v=>v==null||[0,1,2].includes(v)))&&x.ending&&typeof x.ending==='object'&&(x.ending.prefer==null||[0,1,2,3].includes(x.ending.prefer))
+const table=(cols,rows)=>'<div class="wrap"><table><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr>'+rows.map(a=>'<tr>'+a.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</table></div>'
+const group=(h,content)=>'<section><h2>'+h+'</h2>'+content+'</section>'
+const label=k=>k?'같은 놀이':'다른 놀이',preference=x=>[0,1].includes(x.ending.prefer)?x.order[x.ending.prefer]:x.ending.prefer??4
+$('files').onchange=async()=>{
+ let records=new Map(),bad=0,dup=0
+ $('out').replaceChildren()
+ for(const f of $('files').files){
+ try{const a=JSON.parse(await f.text());if(!Array.isArray(a))throw Error()
+ for(const x of a){if(!valid(x)){bad++;continue}if(records.has(x.trialId)){dup++;continue}records.set(x.trialId,x)}
+ }catch{bad++}}
+ const all=[...records.values()]
+ $('msg').textContent='완료 '+all.length+'회 · 중복 '+dup+'건 제외 · 읽을 수 없는 파일 또는 항목 '+bad+'건'
+ if(!all.length)return
+ let rows=[]
+ for(let [name,subset] of [['전체',all],['같은 놀이 먼저',all.filter(x=>x.order[0])],['다른 놀이 먼저',all.filter(x=>!x.order[0])],['처음 띄움',all.filter(x=>!x.gesture)],['처음 굴림',all.filter(x=>x.gesture)],['동작 줄이기',all.filter(x=>x.motion)]]){
+ rows.push([name,...[1,0,2,3,4].map(k=>subset.filter(x=>preference(x)===k).length)])
+ }
+ $('out').innerHTML=group('한 번 더 머물고 싶은 장면',table(['조건','같은 놀이','다른 놀이','비슷함','둘 다 아님','미응답'],rows)+'<p>첫 번째를 고른 응답 '+all.filter(x=>x.ending.prefer===0).length+'회 · 두 번째 '+all.filter(x=>x.ending.prefer===1).length+'회. 같은 참가자가 여러 번 했을 수 있습니다. 행은 서로 겹칩니다.</p>')+group('다시 보기와 부담',table(['장면','다시 보기 희망 / 응답','부담 조금 이상 / 응답'],[1,0].map(k=>{
+ let a=all.map(x=>x.answers[x.order.indexOf(k)])
+ return [label(k),a.filter(x=>x.want===0).length+' / '+a.filter(x=>x.want!=null).length,a.filter(x=>x.pressure>0).length+' / '+a.filter(x=>x.pressure!=null).length]
+ }))+'<p>미응답은 각 분모에서 제외했습니다. 첫 장면의 자유 응답에서 별 이름과 행동, 방향을 스스로 언급했는지 먼저 확인하세요. 색과 경로가 취향에 영향을 줄 수 있습니다.</p>')
+ all.forEach((x,i)=>{
+ const e=document.createElement('details'),a=document.createElement('summary'),b=document.createElement('pre')
+ a.textContent='기록 '+(i+1)+' · '+label(x.order[0])+' 먼저 · '+(x.gesture?'굴리기':'띄우기')+(x.restarted?' · 중간 재시작':'')
+ b.textContent=x.answers.map((o,j)=>label(x.order[j])+' · '+(o.text||'미응답')).join('\n\n')+'\n\n비교 · '+(x.ending.text||'미응답')
+ e.append(a,b);$('out').append(e)
+ })
+}
+</script></html>
