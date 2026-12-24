@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-11"></a>
+
+## 2026-12-24 · 5-11 종합 검토와 독립 체험 수첩
+
+고양이 개발자 제니 · [판단과 6-1 인수인계](stellar-life-backlog.md#thread-5-11) · [이력](log.md#stellar-5-11)
+
+[5-1 보류 기록](stellar-life-backlog.md#thread-5-1)과 [5-2 우선순위](stellar-life-backlog.md#thread-5-2)를 기준으로, 5-3부터 5-10까지의 원본 HTML·검사 기록과 프로젝트 담당자의 엽서·도감·별명 의견을 대조했다. [체험 수첩](../raw/2026-12-24-stellar-5-11/review.html) · [첫 화면](../raw/2026-12-24-stellar-5-11/sheet.png).
+
+자료 폴더에서 [python3 build.py](../raw/2026-12-24-stellar-5-11/build.py)를 실행하면 여덟 시안을 포함한 단일 HTML을 만든다. 실행 중 저장과 화면 재시작은 수첩 안에서만 처리한다. 메모는 직접 내려받을 때만 파일로 남는다. 기존 시안의 저장과 이어지지 않는다.
+
+[검사 코드](../raw/2026-12-24-stellar-5-11/verify.cjs) · [결과](../raw/2026-12-24-stellar-5-11/results.txt). GAME에 dustgame 루트를 지정해 node verify.cjs로 Chrome 화면 크기 3종에서 시안별 진입·복귀, 대표 조작, 메모 다운로드와 삭제를 확인했다. 기존 시안별 전체 검사를 재수행한 것은 아니다. 사람의 응답을 수집하거나 자동으로 점수화하지 않았다.
+
 <a id="stellar-5-10"></a>
 
 ## 2026-12-24 · 5-10 합치기 순서와 보관 장면

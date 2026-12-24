@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>별이 머무는 곳 · 5단계 체험 수첩</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f4f6ff;background:#090f1c;font:15px/1.6 system-ui,sans-serif;word-break:keep-all}
+main{margin:auto;max-width:720px;padding:24px 17px 36px}
+header{background:linear-gradient(100deg,#0d182be6,#0f193349),SKY center 51% /cover;border-radius:24px;border:1px solid #a9bcde36;padding:24px 19px;margin-bottom:18px}
+h1,h2,p{margin:0}h1{font-size:25px;margin:6px 0 8px;letter-spacing:-1px}h2{font-size:17px;margin:18px 0 10px}p{color:#c0cfe6;font-size:14px}small{font-size:12px;letter-spacing:1px;color:#ffdfaa}
+button,select,textarea{background:#223451;color:inherit;border:1px solid #b1c5ff35;font:inherit;border-radius:13px;min-height:44px;padding:8px 12px;cursor:pointer}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #ffdfa7}button:active{filter:brightness(1.3)}
+article{background:#141f33;border:1px solid #b7c3e52b;border-radius:19px;padding:15px;margin-bottom:11px}
+.line,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.line b{font-size:16px;letter-spacing:-.4px}article p{margin:6px 0 10px;font-size:13px}
+.launch{background:#ffdda4;color:#272131;font-weight:700;flex:none;padding:7px 16px}
+details{border-top:1px solid #a9bcde24;padding-top:8px}summary{cursor:pointer;font-size:14px;color:#cae0ff;padding:4px 0}
+textarea{width:100%;cursor:text;background:#0a1426;resize:vertical}select{width:100%;margin:4px 0 9px;font-size:14px}
+#desk{position:fixed;inset:0;background:#090f1c}nav{height:49px;max-width:640px;padding:0 10px;margin:auto;font-size:13px}nav button{border:none;background:transparent;color:#ffdfa7}
+iframe{display:block;width:100%;height:calc(100% - 49px);border:0}
+#out{padding:12px 0}#out button{flex:1;font-size:14px}
+#out + p{font-size:12px}#progress{font-size:13px;color:#a7e1ce}
+</style>
+<main>
+<header><small>✦　별이 머무는 곳　/　5-11</small><h1>수집과 애착 체험 수첩</h1><p>궁금한 장면 하나부터 열어 보세요. 각 장면은 별도의 실험이에요. 수첩으로 돌아오면 장면이 초기화돼요. 남기고 싶은 소감은 수첩에 따로 적어 주세요.</p></header>
+<div class="line"><h2>먼저 살펴볼 장면</h2><span id="progress"></span></div>
+<section id="first"></section><h2>선택을 더 자세히 비교하기</h2><section id="more"></section>
+<div class="line" id="out"><button id="download">기록 내려받기</button><button id="clear">기록 지우기</button></div>
+<p>기록은 이 창에만 있어요. 새로고침하거나 창을 닫기 전에 내려받아 주세요. 실제 게임과 원본 시안의 저장에는 영향이 없어요.</p>
+</main>
+<div id="desk" hidden><nav><button id="back">‹ 수첩으로</button><span id="title"></span></nav><iframe title="독립 체험"></iframe></div>
+<script>
+const pages=PAGES
+const items=[
+ [6,'모아 둔 별들','47종을 모은 도감에서 시작해요.','어떤 별을 찾아봤나요? 원래 위치로 돌아오는 데 어려움이 있었나요?'],
+ [3,'두 번의 밤','두 움브라와 두 번의 밤을 보내요.','어떤 장면이 기억에 남았나요? 처음 선택한 친구와 그 이유를 적어 주세요.'],
+ [4,'같은 하늘, 다른 엽서','모험 엽서 한 장을 펼쳐요.','어디까지 살펴봤나요? 더 해 보고 싶었던 일이 있었나요?'],
+ [10,'네 별의 발자취','같은 레벨의 움브라 네 마리와 시작해요.','언제 멈췄나요? 다음 성장과 지난 놀이의 주인을 어떻게 이해했나요?'],
+ [5,'도감과 두 번째 밤','새 친구를 만난 뒤의 모습을 미리 봐요.','처음 만난 친구를 다시 보고 싶었나요? 어떤 계기가 있었나요?'],
+ [7,'두 움브라','이름과 레벨이 같은 두 친구를 만나요.','무엇으로 두 친구를 구분했나요? 구별하기 힘들었던 때도 적어 주세요.'],
+ [8,'너만의 작은 이름','별명을 정하거나 그대로 지낼 수 있어요.','어떤 이름을 택했나요? 보관한 친구를 다시 알아볼 수 있었나요?'],
+ [9,'두 별의 다음 모습','두 별을 그대로 두거나 합친 뒤를 살펴봐요.','결정 전에 어떤 친구가 남고 무엇이 사라지는지 설명할 수 있었나요?']
+]
+const $=x=>document.querySelector(x),frame=$('iframe'),notes=new Map()
+let active,session,route,version=0
+const bank=new Map()
+window.trialStore={getItem:k=>bank.get(k)??null,setItem:(k,v)=>bank.set(k,String(v)),removeItem:k=>bank.delete(k)}
+function openPage(){
+ const epoch=++version
+ window.trialRoute={hash:route,reload(){if(epoch===version){route=this.hash;openPage()}}}
+ frame.srcdoc=pages[active].replaceAll('localStorage.','parent.trialStore.').replaceAll('location.hash','parent.trialRoute.hash').replaceAll('location.reload()','parent.trialRoute.reload()')
+}
+const report=()=>items.map(([n,title])=>({n,title,...notes.get(n)})).filter(a=>a.text||a.status)
+function count(){ $('#progress').textContent='기록한 장면 '+report().length+'개' }
+for(const [n,title,lead,prompt] of items){
+ const el=document.createElement('article')
+ el.id='s'+n
+ el.innerHTML='<div class="line"><div><small>5-'+n+'</small><br><b>'+title+'</b></div><button class="launch">열기</button></div><p>'+lead+'</p><details><summary>체험 후 기록</summary><p>'+prompt+'</p><select aria-label="체험 범위"><option value="">기록 안 함</option><option>30초 이내</option><option>30초 초과 ~ 5분</option><option>5분 초과</option><option>중간에 멈춤</option></select><textarea rows="3" aria-label="관찰 메모" placeholder="기억에 남은 장면과 판단 이유"></textarea></details>'
+ $([6,3,4,10].includes(n)?'#first':'#more').append(el)
+ const input=el.querySelector('textarea'),state=el.querySelector('select')
+ function update(){notes.set(n,{status:state.value,text:input.value.trim()});count()}
+ input.oninput=state.onchange=update
+ el.querySelector('button').onclick=()=>{
+  active=n;route='';bank.clear();session=el
+  $('#desk').hidden=false;document.body.style.overflow='hidden';$('main').inert=true
+  $('#title').textContent='5-'+n+' · '+title
+  openPage()
+ }
+}
+$('#back').onclick=()=>{
+ ++version;frame.srcdoc='';bank.clear();$('#desk').hidden=true;document.body.style.overflow='';$('main').inert=false
+ session.querySelector('details').open=true;session.scrollIntoView({block:'start'})
+}
+$('#download').onclick=()=>{
+ const lines=report().map(x=>'5-'+x.n+' '+x.title+' · '+(x.status||'시간 미기록')+'\n'+(x.text||'메모 없음'))
+ const link=document.createElement('a');link.download='stellar-5-11.txt'
+ link.href=URL.createObjectURL(new Blob(['별이 머무는 곳 · 직접 남긴 기록\n\n'+lines.join('\n\n')],{type:'text/plain;charset=utf-8'}))
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+}
+$('#clear').onclick=()=>{
+ if(!confirm('이 수첩에 직접 적은 기록을 모두 지울까요?'))return
+ document.querySelectorAll('textarea,select').forEach(el=>el.value='');notes.clear();count()
+}
+count()
+</script></html>
