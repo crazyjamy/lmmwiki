@@ -307,6 +307,12 @@
 
 ### 모아의 별빛 산책 · 감정 비교 시안
 
+[확대와 0.5배속으로 재생](../../docs/design-examples/moa-search/index.html?v=flight2) · 반짝이 쪽으로 고개를 돌릴 때와 돌아올 때 머리카락의 방향과 두 발의 각도를 비교한다.
+
+| 반짝이를 향해 오른쪽으로 | 왼쪽으로 복귀 |
+| --- | --- |
+| ![머리카락이 왼쪽으로 흐른다](../../raw/2026-12-24-moa-search/moa-fly.png) | ![머리카락이 오른쪽으로 흐른다](../../raw/2026-12-24-moa-search/moa-return.png) |
+
 [직접 플레이](../../docs/design-examples/moa-search/index.html) · [관찰 순서](motion.md#moa-search)
 
 | 반짝이 발견 | 수집 직후 | 새 별과 인사 · 확대 |

@@ -74,6 +74,8 @@
 
 ## 2026-12-24 · 모아 감정과 수집 독립 시안
 
+**방향 전환 검사** · [Chrome 검사 코드](../raw/2026-12-24-moa-search/flight.mjs)로 375px 확대·0.5배속에서 오른쪽으로 갈 때 머리카락 중심이 얼굴 왼쪽에, 왼쪽으로 돌아올 때 오른쪽에 있는지 확인했다. 일시정지와 재개, 동작 줄이기, 고개·두 발·머리카락의 변화를 확인했다. 기존 네 화면 조건의 수집 검사도 통과했다. 실제 기기 체감은 미확인이다.
+
 [게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb)의 모아 SVG와 표정 함수, [자유 부유 시안](../docs/design-examples/guide-drift/index.html)의 모션 CSS를 사용했다. 이동 경로와 대사, 수집 대상은 검토용이다. [화면 비교](design/art-icons.md#moa-search)
 
 - [Chrome 검사](../raw/2026-12-24-moa-search/check.mjs)에서 320·375·390·960px 네 조건 통과. 움직이는 버튼이 정지할 때까지 기다리는 첫 검사에서 시간 초과가 발생해 현재 위치를 직접 눌러 재검사했다. 390px은 동작 줄이기를 적용했다.

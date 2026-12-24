@@ -35,7 +35,8 @@ button[aria-pressed=true],#start{background:var(--peach);color:#2e1b1d}
 #moa.hug .moa-right{translate:-2px -1px;rotate:25deg}
 #moa.open .moa-left{translate:-3px -3px;rotate:40deg}
 #moa.open .moa-right{translate:3px -3px;rotate:-40deg}
-#moa .moa-tail{transform:rotate(var(--wind,0deg))}
+#moa .moa-tail{animation:none;transform-origin:0 0}
+#moa .moa-tail .guide-follow{transform-origin:22px 20px}
 .find{width:48px;height:48px;z-index:1}
 .find svg,#cargo svg{width:32px;height:32px;filter:drop-shadow(0 0 7px var(--shine))}
 .find[data-i="2"] svg{width:40px;height:40px}
@@ -81,13 +82,14 @@ footer{border-top:1px solid #ffffff20;padding-top:14px}
  </defs>
  <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
   <g stroke="#ffe7a3" stroke-width=".25" fill="url(#fairy-fairy-1-jelly)">
-   <ellipse cx="20" cy="46" rx="2.8" ry="4.1" transform="rotate(-20 20 46)"/>
-   <ellipse cx="28" cy="45" rx="2.7" ry="3.9" transform="rotate(-26 28 45)"/>
+   <g class="foot-left"><ellipse cx="20" cy="46" rx="2.8" ry="4.1" transform="rotate(-20 20 46)"/></g>
+   <g class="foot-right"><ellipse cx="28" cy="45" rx="2.7" ry="3.9" transform="rotate(-26 28 45)"/></g>
    <path d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-1)"/>
   </g>
+  <g class="flight-head">
   <g class="moa-tail" stroke="#ffdc8c" stroke-width=".25" fill="url(#fairy-fairy-1-plume)"><g class="guide-follow">
    <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"/>
-   <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
+   <path class="lower-lock" d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
    <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"/>
    <ellipse class="moa-spark" cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#fairy-fairy-1-jelly)"/>
    <circle class="moa-spark" cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"/>
@@ -109,6 +111,7 @@ footer{border-top:1px solid #ffffff20;padding-top:14px}
   <g class="fairy-joy" display="none"><path d="M11 25Q14 19 17 25M23.5 25Q26.5 19 29.5 25" stroke="#501738" stroke-linecap="round" stroke-width="2"/></g>
   <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
   <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/></g><g class="fairy-expression" transform="translate(20.25 25)"></g>
+  </g>
   <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
   <g fill="url(#fairy-fairy-1-jelly)" stroke="#fff1a1" stroke-width=".25">
    <path class="moa-left" d="M17 40C11 43 10 37 15 35Q20 33 17 40Z"/>
@@ -120,9 +123,9 @@ footer{border-top:1px solid #ffffff20;padding-top:14px}
 <div id="status" role="status">어디로 가 볼까?</div>
 </section>
 <nav><button id="start">자동 산책</button><button id="pause">일시정지</button><button id="zoom" aria-pressed="false">확대</button><button id="reset">처음부터</button></nav>
-<label><input id="captions" type="checkbox" checked> 모아의 대사 보기</label>
+<div class="row"><label><input id="captions" type="checkbox" checked> 모아의 대사 보기</label><label><input type="checkbox" id="slow"> 0.5배속</label></div>
 <p id="tip"></p>
 <footer>체험용 레벨과 수집 기록은 실제 게임에 저장되지 않아요.<a href="../guide-drift/index.html">세 요정 대기 모션 보기</a></footer>
 </main>
-<script src="face.js"></script><script src="walk.js"></script>
+<script src="face.js"></script><script src="walk.js?v=flight2"></script>
 </html>
