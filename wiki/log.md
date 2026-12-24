@@ -96,6 +96,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 [기능별 판정](stellar-life-backlog.md#thread-4-1) · [근거](sources.md#stellar-4-1) · [검토 대기](open-questions.md#proposals). 소수 육성 실험에서 표시와 보관의 소득 차이, 활동만으로 만렙에 도달한 경로를 확인해 보유 제한과 경험 성장 일괄 적용을 권하지 않았다. 같은 항로의 종별 엽서와 같은 종 안의 개체별 놀이를 함께 비교하도록 제안했다. 기존 기록·원본·현행 정책을 유지했다. 게임 코드 수정과 배포는 없었다.
 
+## 2026-12-24 · 요정 공개 전 검수
+
+[12단계](design/motion.md#guide-review-12)에 iPhone 반복 측정, 저장 실패와 재검사, 테마·이야기 보상과 복원 결과를 기록했다. [검사 출력](sources.md#guide-review-12)을 추가했다. 이번 변경은 문서와 검사 기록에 한정한다.
+
 ## 2026-12-24 · 안내와 보상 창의 요정
 
 [11단계](design/motion.md#guide-review-11)에 첫날 안내와 결과별 표정, 첫 탐험 보상 뒤의 날갯짓을 기록했다. [재생](../docs/design-examples/guide-panels/index.html) · [게임 화면](design/art-icons.md#guide-review-11) · [검사 기록](sources.md#guide-review-11)
