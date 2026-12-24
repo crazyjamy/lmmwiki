@@ -184,6 +184,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [모아의 짧은 불꽃 재생](../docs/design-examples/moa-search/index.html?v=ember1) · [비행과 정지 비교](design/art-icons.md#moa-search)
+
 - 2026-12-24 · [모아가 방향을 바꾸는 순간](../docs/design-examples/moa-search/index.html?v=flight2) · [고개와 머리카락, 발 동작 비교](design/art-icons.md#moa-search)
 
 - 2026-12-24 · [모아의 별빛 산책 플레이](../docs/design-examples/moa-search/index.html) · [감정 연출과 수집 레벨 시안](design/motion.md#moa-search) · 게임 변경 없음
