@@ -209,6 +209,14 @@
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="public81"></a>
+
+## 2026-12-24 · 공개 81 확인
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)에서 빌드 `1.13.81-2c179726-public.81`과 진입 파일 `game-c87e68daccc839bf.mjs`를 확인했다. [배포 이력](release-history.md#public81). `npm test` 결과 공개 1,218개, 병합 후 테스트판 1,232개 통과. 두 실행 모두 실패와 건너뜀 0개.
+
+Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다. 나리 8.6초, 루미 7초, 모아 6초 주기를 확인했다. 375px에서 손짓과 [눈웃음](../raw/2026-12-24-public81/pub81shop375joy.png), 평온, [터치 후 별 안기](../raw/2026-12-24-public81/pub81shop375shy.png)를 확인했다. 1280px에서 마우스를 올려도 별을 안았다. 두 화면 모두 [동작 줄이기](../raw/2026-12-24-public81/pub81shop1280reduce.png)를 켜면 손짓과 반사광 이동이 멈췄다. 영어 화면과 구매는 별도로 확인하지 않았다.
+
 <a id="soft-moa"></a>
 
 ## 2026-12-24 · 세 요정의 반사광과 상점 모아
