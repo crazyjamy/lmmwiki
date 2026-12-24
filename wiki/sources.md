@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-8"></a>
+
+## 2026-12-24 · 5-8 무작위 이름 추천 및 보관
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-24 · [기획과 체험](stellar-life-backlog.md#thread-5-8) · [이력](log.md#stellar-5-8)
+
+[공개 80](https://github.com/crazyjamy/dustgame/tree/fe2e15cf19981d2645de4464added6613e2cec05/web)의 nicknameDialog, renameDust, personality, storeDust, takeOutDust를 기준으로 삼았다. [5-7](../raw/2026-12-24-stellar-5-7/twins.html)의 배경과 놀이, [통합 홈](../raw/2026-12-24-stellar-postcards/home-postcards.html)의 성장 단계별 원화, 직접 작성한 별명 후보를 [한 파일](../raw/2026-12-24-stellar-5-8/names.html)에 넣었다.
+
+- [공개판 검사](../raw/2026-12-24-stellar-5-8/check.mjs)는 WEB에 공개 80 web 경로를 지정해 node check.mjs로 실행한다. 50종 각각 Lv.5 두 개체의 중복 별명, 길이 한도, 보관·복귀에 따른 이름과 선택을 메모리에서 확인했다.
+- [시안 검사](../raw/2026-12-24-stellar-5-8/verify.cjs)는 GAME에 dustgame 경로를 지정해 node verify.cjs로 실행한다. Chrome에서 390×844, 320×568, 430×932를 모사했다. 화면에는 다섯 종 여섯 마리가 있다. 전체 50종은 후보 함수를 검사했다. 시작 시 보관한 몽실이를 제외하고 움브라 후보 11개가 겹치지 않는지, 추천 확정·직접 입력·취소·원복, 새로고침과 놀이 기록 복귀를 확인했다.
+- [검사 결과](../raw/2026-12-24-stellar-5-8/results.txt). 실기기 키보드, 사용자의 이름 선호와 실제 애착은 검증하지 않았다.
+
 <a id="stellar-5-7"></a>
 
 ## 2026-12-24 · 5-7 같은 종 개체의 기록과 현재 선택
