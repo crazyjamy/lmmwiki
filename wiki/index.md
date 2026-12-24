@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[5-4 · 같은 하늘, 다른 엽서](stellar-life-backlog.md#thread-5-4)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-4/album.html)
+
 **[5-3 · 두 번의 밤](stellar-life-backlog.md#thread-5-3)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-3/night.html)
 
 **[5-2 · 수집과 애착의 개발 우선순위](stellar-life-backlog.md#thread-5-2)** · [공개판 기록 검사](sources.md#stellar-5-2)

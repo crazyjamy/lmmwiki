@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-4"></a>
+
+## 2026-12-24 · 5-4 엽서 이어 읽기와 수집 관심
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-24 · [설계](stellar-life-backlog.md#thread-5-4) · [이력](log.md#stellar-5-4)
+
+[공개 80](https://github.com/crazyjamy/dustgame/tree/fe2e15cf19981d2645de4464added6613e2cec05/web)의 keepPostcard로 가상 네 장을 만들고 recipeHint로 50종 단서를 추출했다. [기존 엽서 시안](../raw/2026-12-24-stellar-postcards/home-postcards.html)의 카드 모듈·스타일·원화와 [5-3](../raw/2026-12-24-stellar-5-3/night.html)의 배경을 유지했다. [단일 HTML](../raw/2026-12-24-stellar-5-4/album.html) 안에 포함한 자료는 WEB에 공개 80 web 폴더를 지정하고 해당 자료 폴더에서 [build.mjs](../raw/2026-12-24-stellar-5-4/build.mjs)를 Node로 실행해 갱신할 수 있다. 게임 원본은 수정하지 않는다.
+
+[검사 코드](../raw/2026-12-24-stellar-5-4/verify.cjs) · [검사 결과](../raw/2026-12-24-stellar-5-4/results.txt). GAME에 dustgame 루트를 지정해 Node와 Chrome으로 조건별 한 크기씩 검사했다. 390×844, 320×568, 360×640, 820×1024에서 두 장 열기, 후보 필터, 50종 목록, 단서와 복귀, 기록 초기화, 외부 요청과 오류를 확인했다. 마지막 조건의 5분 종료는 시간을 가속했다. 후보가 없거나 본문이 같은 경우는 함수에 별도 입력을 넣었다. 실기기 검사와 사람의 수집 의향 측정은 하지 않았다.
+
 <a id="stellar-5-3"></a>
 
 ## 2026-12-24 · 5-3 두 번의 밤 실험 자료
