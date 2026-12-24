@@ -307,11 +307,13 @@
 
 ### 모아의 별빛 산책 · 감정 비교 시안
 
-[확대와 0.5배속으로 재생](../../docs/design-examples/moa-search/index.html?v=ember1) · [관찰 순서](motion.md#moa-search)
+[확대와 0.5배속으로 재생](../../docs/design-examples/moa-search/index.html?v=crown1) · [관찰 순서](motion.md#moa-search)
+
+프로젝트 담당자가 제공한 콘셉트 원화에서 이마와 이어진 금빛 굴곡, 자주색 안쪽과 두 개의 작은 빛방울을 참고했다. 멈춘 뒤에도 기본 불꽃이 남고 이동 중의 잔광만 사라진다.
 
 | 반짝이 쪽으로 | 돌아오는 길 | 멈춘 뒤 |
 | --- | --- | --- |
-| ![왼쪽으로 흩어지는 불씨](../../raw/2026-12-24-moa-search/ember-fly.png) | ![오른쪽으로 흐르는 불꽃](../../raw/2026-12-24-moa-search/ember-return.png) | ![불빛이 사라진 모아](../../raw/2026-12-24-moa-search/ember-stop.png) |
+| ![왼쪽으로 휘는 불꽃](../../raw/2026-12-24-moa-search/crown-fly.png) | ![오른쪽으로 흐르는 불꽃](../../raw/2026-12-24-moa-search/crown-return.png) | ![기본 불꽃이 남은 모아](../../raw/2026-12-24-moa-search/crown-stop.png) |
 
 **이전 표정 검토 기록** · 아래는 머리카락을 불꽃으로 바꾸기 전의 모습이다.
 

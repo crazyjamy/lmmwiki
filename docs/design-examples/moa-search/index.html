@@ -74,6 +74,19 @@ footer{border-top:1px solid #ffffff20;padding-top:14px}
   <linearGradient id="fairy-fairy-1-jelly" x2=".8" y2="1">
    <stop stop-color="#fff7c0"/><stop offset=".32" stop-color="#ffb755"/><stop offset=".67" stop-color="#f17375" class="moa-warm" style="--moa-base:#f17375;--moa-gold:#ffac51"/><stop offset="1" stop-color="#ffe59a"/>
   </linearGradient>
+  <linearGradient id="crown-light" gradientUnits="userSpaceOnUse" x1="0" y1="-3" x2="0" y2="38">
+   <stop stop-color="#ffec97"/><stop offset=".11" stop-color="#ffac5d"/>
+   <stop offset=".22" stop-color="#ac4869"/><stop offset=".38" stop-color="#6f3363"/>
+   <stop offset=".59" stop-color="#ae4d71" class="moa-warm" style="--moa-base:#ae4d71;--moa-gold:#ca704d"/>
+   <stop offset=".86" stop-color="#ff9460"/><stop offset="1" stop-color="#ffdb83"/>
+  </linearGradient>
+  <linearGradient id="crown-edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="19">
+   <stop stop-color="#fff8c0"/><stop offset=".6" stop-color="#ffbe72"/><stop offset="1" stop-color="#ff9954" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="face-light" gradientUnits="userSpaceOnUse" cx="20" cy="34" r="23">
+   <stop stop-color="#fff7a6"/><stop offset=".48" stop-color="#ffb06c" stop-opacity=".91"/>
+   <stop offset=".82" stop-color="#ff8777" stop-opacity=".54"/><stop offset="1" stop-color="#ff7e70" stop-opacity="0"/>
+  </radialGradient>
   <radialGradient id="flame-light">
    <stop stop-color="#fff5a9"/><stop offset=".27" stop-color="#ffcd66" stop-opacity=".93"/>
    <stop offset=".62" stop-color="#ff8746" stop-opacity=".53"/>
@@ -92,10 +105,15 @@ footer{border-top:1px solid #ffffff20;padding-top:14px}
    <circle fill="#ffe789" r="0"/>
    <circle fill="#ffb767" r="0"/>
   </g>
-  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1)" stroke="#ffe7a2" stroke-width=".25"/>
-  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1-glow)"/>
-  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
-  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <g class="crown" pointer-events="none" fill="url(#crown-light)">
+   <path id="moa-silhouette" class="crown-body"/>
+   <use href="#moa-silhouette" fill="url(#face-light)" class="face-wash" stroke="#ffdc8d" stroke-width=".57" stroke-linejoin="round"/>
+   <path class="crown-sheen" fill="none" stroke="url(#crown-edge)" stroke-width="1.25" stroke-linecap="round" opacity=".8"/>
+   <ellipse class="crown-drop" fill="#ffbe68" stroke="#fff3bd" stroke-width=".42" rx="1.1" ry=".8"/>
+   <circle class="crown-dust" fill="#ffe89a" r=".54"/>
+  </g>
+  <path d="M5 23Q7 9 23 9Q15 11 12 16Z" fill="#ffba69" opacity=".55"/>
+  <ellipse cx="14" cy="13.4" rx="4.5" ry="1.45" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
   <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
   <g fill="#ff5367" opacity=".56"><ellipse cx="10" cy="29" rx="3" ry="1.7"/><ellipse cx="31" cy="29" rx="3" ry="1.7"/></g>
   <g class="moa-freckles" fill="#fff2b2" display="none">
@@ -125,5 +143,5 @@ footer{border-top:1px solid #ffffff20;padding-top:14px}
 <p id="tip"></p>
 <footer>체험용 레벨과 수집 기록은 실제 게임에 저장되지 않아요.<a href="../guide-drift/index.html">세 요정 대기 모션 보기</a></footer>
 </main>
-<script src="face.js"></script><script src="walk.js?v=ember1"></script>
+<script src="face.js"></script><script src="walk.js?v=crown1"></script>
 </html>

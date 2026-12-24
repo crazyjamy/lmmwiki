@@ -352,7 +352,7 @@
 
 #### 모아의 별빛 산책 · 감정 플레이 독립 시안
 
-**불꽃과 몸짓** · [산책 화면](../../docs/design-examples/moa-search/index.html?v=ember1)에서 **확대**와 **0.5배속**을 켜고 오른쪽 위 반짝이를 누른다. 고개가 먼저 목표를 향하고 두 발이 번갈아 움직인다. 이동 속도가 오르면 머리 뒤에 짧은 불꽃이 피어난다. 작은 불씨가 뒤로 흩어지고 멈추면 불빛도 잦아든다. [비행과 정지 비교](art-icons.md#moa-search)에서 얼굴 윤곽이 또렷한지 살핀다. 동작 줄이기에서는 불꽃을 표시하지 않는다.
+**기본 불꽃과 잔광** · [산책 화면](../../docs/design-examples/moa-search/index.html?v=crown1)에서 **확대**와 **0.5배속**을 켜고 오른쪽 위 반짝이를 누른다. 이마에서 이어지는 S자 불꽃은 쉬는 동안에도 남는다. 비행할 때는 뒤로 휘고 끝에 잔광이 생긴다. 멈추면 잔광과 흩어지는 불씨만 사라진다. 동작 줄이기에서도 기본 불꽃과 작은 빛방울은 남는다. [비행과 정지 비교](art-icons.md#moa-search)
 
 [직접 플레이](../../docs/design-examples/moa-search/index.html) · [표정 비교](art-icons.md#moa-search) · [검사 기록](../sources.md#moa-search)
 
