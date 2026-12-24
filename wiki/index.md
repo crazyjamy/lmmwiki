@@ -208,6 +208,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [팝업 속 세 요정 재생](../docs/design-examples/guide-panels/index.html) · [11단계 안내와 보상 창](design/motion.md#guide-review-11)
+
 - 2026-12-24 · [일곱 장면 표정 비교](../docs/design-examples/guide-results/index.html) · [10단계 상황별 감정](design/motion.md#guide-review-10)
 
 - 2026-12-24 · [별을 만난 세 요정 비교 재생](../docs/design-examples/guide-bond/index.html) · [9단계 테스트판 적용](design/motion.md#guide-review-9)

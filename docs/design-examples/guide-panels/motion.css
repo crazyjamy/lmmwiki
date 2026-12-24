@@ -1,0 +1,141 @@
+:root {
+  --motion-duration-long1: 450ms;
+  --motion-duration-extra-long2: 800ms;
+  --motion-easing-gesture: ease-in-out;
+  --motion-blink: 5800ms;
+  --motion-moa-breath: 3700ms;
+  --motion-lumi-breath: 4800ms;
+  --motion-nari-intro: 1600ms;
+  --motion-nari-float: 4300ms;
+  --motion-fairy-float: 3000ms;
+}
+/* Temporary expressions never change the button, reward badge or hit area. */
+.dust-room [data-mood]:not([data-mood="calm"],[data-mood="joy"]) .fairy-base { display: none; }
+.dust-room [data-mood="joy"] .fairy-joy { display: inline; }
+.dust-room [data-mood="joy"] .fairy-eyes { display: none; }
+.fairy-attitude { transform-origin: 26px 35px; }
+[data-fairy="fairy"] { --lean: -6deg; --lift: -2px; }
+[data-fairy="keeper"] { --lean: 5deg; --lift: -1px; }
+[data-fairy="nari"] { --lean: -9deg; --lift: -1.5px; }
+[data-mood="proud"] .fairy-attitude { translate: 0 var(--lift); scale: 1.025; }
+[data-mood="shy"] .fairy-attitude { rotate: var(--lean); translate: 0 1px; }
+[data-mood="shy"] .moa-star { translate: 0 -6px; }
+[data-mood="shy"] .moa-left,[data-mood="shy"] .moa-right { translate: 0 -5px; }
+[data-mood="shy"] .nari-ring { translate: 0 -5px; }
+[data-mood="shy"] .lumi-wings { transform: scaleX(.78); }
+[data-mood="sleep"] .fairy-attitude { scale: 1.02 .92; rotate: var(--lean); translate: 0 2px; }
+[data-mood="sleep"][data-fairy="keeper"] .fairy-attitude { rotate: -15deg; }
+[data-mood="sleep"] .nari-ring { translate: 0 2px; }
+[data-mood="bored"] .fairy-attitude { rotate: var(--lean); }
+[data-mood="surprise"] .fairy-attitude { scale: .97 1.04; }
+[data-mood="eager"] .fairy-attitude { translate: 0 var(--lift); rotate: calc(var(--lean) * -.45); }
+[data-mood="surprise"] .lumi-wings { transform: scaleX(1.06); }
+[data-mood="surprise"] .nari-ring { transform: rotate(-9deg); }
+.lumi-wings,.nari-ring { transform-origin: 28px 24px; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .dust-room :is(.fairy-attitude,.nari-ring,.lumi-wings) {
+    transition: transform var(--motion-duration-long1) var(--motion-easing-gesture),
+                translate var(--motion-duration-long1) var(--motion-easing-gesture),
+                rotate var(--motion-duration-long1) var(--motion-easing-gesture),
+                scale var(--motion-duration-long1) var(--motion-easing-gesture);
+  }
+  html:not(.reduce-motion, .simple-effects) [data-mood="bored"] .moa-star { animation: fairy-play var(--motion-fairy-float) var(--motion-easing-gesture); }
+  html:not(.reduce-motion, .simple-effects) [data-mood="bored"] .nari-ring { animation: fairy-rock var(--motion-fairy-float) var(--motion-easing-gesture); }
+  html:not(.reduce-motion, .simple-effects) [data-mood="bored"] .lumi-star { animation: fairy-scan var(--motion-fairy-float) var(--motion-easing-gesture); }
+  html:not(.reduce-motion, .simple-effects) [data-mood="surprise"] .fairy-attitude { animation: fairy-startle var(--motion-duration-extra-long2) var(--motion-easing-gesture); }
+}
+@keyframes fairy-play { 35% { translate: -2px -2px; rotate: -20deg; } 70% { translate: 2px -1px; rotate: 20deg; } }
+@keyframes fairy-rock { 36% { transform: rotate(9deg); } 70% { transform: rotate(-5deg); } }
+@keyframes fairy-scan { 50% { translate: 2px -2px; opacity: .65; } }
+@keyframes fairy-startle { 35% { translate: 0 -2.5px; rotate: var(--lean); } 75% { translate: 0 .5px; } }
+[data-mood="proud"] .lumi-wings { transform: scaleX(.9); }
+[data-mood="proud"] .nari-ring { transform: rotate(6deg); }
+[data-mood="proud"] .moa-star { translate: 0 -1px; scale: 1.18; }
+[data-mood="eager"] .lumi-wings { transform: scaleX(1.055); }
+[data-mood="eager"] .moa-star { translate: 0 -1px; rotate: 15deg; }
+
+/* Popup portraits use their own pose. Only the SVG interior moves. */
+[data-panel-fairy] { pointer-events: none; overflow: visible; }
+[data-panel-fairy]:not([data-mood="joy"],[data-mood="calm"]) .fairy-base,
+[data-panel-fairy][data-mood="joy"] .fairy-eyes { display: none; }
+[data-panel-fairy][data-mood="joy"] .fairy-joy { display: inline; }
+#modal .star-greeting { position: relative; }
+#modal .discovery-guide:not([data-panel-fairy]) { display: none; }
+#modal .star-greeting .discovery-guide {
+  position: absolute;
+  inset-inline-end: 0;
+  top: min(72px,12svh);
+  translate: 0 -50%;
+  width: clamp(0px,calc(50% - min(72px,12svh) - 4px),56px);
+  height: auto;
+}
+#modal .trip-return .trip-heading > div { min-width: 0; overflow-wrap: anywhere; }
+#modal .trip-return .return-guide {
+  margin-inline-start: auto;
+  flex: none;
+  width: min(18%,52px);
+  height: auto;
+}
+.quest-medal .receipt-guide {
+  position: absolute;
+  inset-inline-start: 100%;
+  bottom: 0;
+  width: min(42%,16vw);
+  pointer-events: none;
+}
+.receipt-guide svg { display: block; width: 100%; height: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion,.simple-effects) [data-panel-fairy] {
+    --panel-loop: var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion,.simple-effects) [data-panel-fairy="intro"] {
+    --panel-hello: var(--motion-nari-intro) var(--motion-easing-gesture);
+  }
+  [data-panel-fairy][data-fairy="fairy"] { --panel-cycle: var(--motion-moa-breath); }
+  [data-panel-fairy][data-fairy="keeper"] { --panel-cycle: var(--motion-lumi-breath); }
+  [data-panel-fairy] .fairy-pose {
+    transform-origin: 26px 36px;
+    animation: nari-card-float var(--panel-cycle,var(--motion-nari-float)) var(--panel-loop);
+  }
+  [data-panel-fairy] .moa-crown { animation: moa-flicker var(--motion-moa-breath) var(--panel-loop); }
+  [data-panel-fairy] .moa-right { transform-origin: 26px 38px; animation: moa-wave var(--panel-hello); }
+  [data-panel-fairy] .lumi-wings { animation: lumi-flutter var(--panel-hello); }
+  [data-panel-fairy] .nari-ring { animation: nari-orbit var(--motion-blink) var(--panel-loop); }
+  [data-panel-fairy] .nari-right { animation: nari-card-wave var(--panel-hello); }
+}
+/* The first-trip medal can cover the whole return card until dismissal. */
+body:has(> .quest-receipt) #modal .return-guide :is(.fairy-pose,.lumi-wings) {
+  animation-play-state: paused;
+}
+[data-panel-fairy][data-mood="shy"] .nari-ring { translate: 0 -1px; }
+
+@keyframes moa-flicker {
+  50% { d: path("M4.6 23.5C4.6 15 12 9 18 8.8C27 8 19 4 25 1C32 -4 43 8 48 -1C49 10 34 5 34 10C34 12 36 13 37.5 16C38.6 18 39.4 20 39.4 23.5C39.4 43.2 4.6 43.2 4.6 23.5Z"); }
+}
+
+@keyframes moa-wave {
+  0%, 16%, 84%, 100% { translate: var(--wave-start, 0 0); rotate: var(--wave-angle, 0deg); }
+  33%, 67% { translate: 7px -3px; rotate: -106deg; }
+  50% { translate: 6px -1px; rotate: -46deg; }
+}
+
+@keyframes lumi-flutter {
+  0%, 46%, 86%, 100% { scale: 1; }
+  9%, 23%, 61% { scale: .96 .86; }
+  16%, 31% { scale: 1.09 1.18; }
+  72% { scale: 1.04 1.09; }
+}
+
+@keyframes nari-card-wave {
+  0%, 12%, 86%, 100% { translate: 0 0; }
+  36%, 64% { translate: 3.5px -5px; }
+  50% { translate: 4.5px -2px; }
+}
+
+@keyframes nari-card-float {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  41% { translate: 0 -2.4px; rotate: -2.2deg; }
+  76% { translate: 0 -.3px; rotate: 1deg; }
+}
+
+@keyframes nari-orbit { 50% { rotate: 4deg; } }

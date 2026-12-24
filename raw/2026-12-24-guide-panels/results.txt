@@ -1,0 +1,56 @@
+ℹ tests 1230
+ℹ suites 0
+ℹ pass 1230
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2223.827458
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-b36663841af21ae6.mjs 1817614 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+g11live-nari
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.945621, 0)"],"ring":[["0.292898deg","0.292898deg"],["2.83774deg","2.83774deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.957696, 0)"],"ring":[["0.29292deg","0.29292deg"],["2.80248deg","2.80248deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.945626, 0)"],"ring":[["0.292903deg","0.292903deg"],["2.83772deg","2.83772deg"]],"stable":true}
+{"width":375,"height":812,"locale":"ko","mode":"earned","portrait":[271.484375,114,71.515625,66.40625],"sway":["matrix(1, 0, 0, 1, 1.54679, 0)","matrix(1, 0, 0, 1, 0.957699, 0)"],"ring":[["0.274961deg","0.274961deg"],["2.80247deg","2.80247deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"sway":["matrix(1, 0, 0, 1, 1.53614, 0)","matrix(1, 0, 0, 1, 0.933439, 0)"],"ring":[["0.330561deg","0.330561deg"],["2.87263deg","2.87263deg"]],"stable":true}
+g11live-results
+trip 390 PASS
+trip 320 PASS
+trip 375 PASS
+trip 1280 PASS
+wish 390 PASS
+wish 320 PASS
+wish 375 PASS
+wish 1280 PASS
+intro 320 PASS
+intro 390 PASS
+intro 375 PASS
+intro 1280 PASS
+discovery 320 PASS
+discovery 390 PASS
+discovery 375 PASS
+discovery 1280 PASS
+repeat 320 PASS
+repeat 375 PASS
+failed 320 PASS
+failed 375 PASS
