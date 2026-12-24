@@ -1,0 +1,6 @@
+820 1024 PASS 6 settings, search, scope, receipt, unchanged memory on replay, same-play control
+390 844 PASS 6 settings, search, scope, receipt, unchanged memory on replay, same-play control
+320 568 PASS 6 settings, search, scope, receipt, unchanged memory on replay, same-play control
+320 PASS 2 cards, stamp, text, portrait, date, foil, selection, reload
+390 PASS 2 cards, stamp, text, portrait, date, foil, selection, reload
+820 PASS 2 cards, stamp, text, portrait, date, foil, selection, reload

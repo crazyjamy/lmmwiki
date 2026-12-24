@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-1"></a>
+
+## 2026-12-24 · 5-1 별 찾기와 수령 안내 중간 자료
+
+기준일·최종 수정일 2026-12-24 · [보류 기록](stellar-life-backlog.md#thread-5-1) · [이력](log.md#stellar-5-1)
+
+프로젝트 담당자의 추후 조정 의견을 반영했다. [중간 기록](../raw/2026-12-24-stellar-5-1/README.md) · [위치 판정](../raw/2026-12-24-stellar-5-1/summary.csv) · [독립 시안](../raw/2026-12-24-stellar-5-1/find-5-1.html) · [자동 검사](../raw/2026-12-24-stellar-5-1/results.txt). 위치 계산과 시안 동작 검사는 별개이며 사용자 체험 결과는 없다.
+
 <a id="stellar-postcards"></a>
 
 ## 2026-12-24 · 공개판 엽서 디자인 유지
