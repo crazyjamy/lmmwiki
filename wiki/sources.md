@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-7"></a>
+
+## 2026-12-24 · 5-7 같은 종 개체의 기록과 현재 선택
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-24 · [판단](stellar-life-backlog.md#thread-5-7) · [이력](log.md#stellar-5-7)
+
+[공개 80 원본](https://github.com/crazyjamy/dustgame/tree/fe2e15cf19981d2645de4464added6613e2cec05/web)의 dust-engine을 [검사 스크립트](../raw/2026-12-24-stellar-5-7/check.mjs)로 실행했다. 종마다 같은 레벨의 두 마리를 만들어 한쪽만 쓰다듬은 후 합치기를 검사했다. 보관 시의 자동 선택은 별도 복사본으로 확인했다. WEB에 공개 80 web 폴더를 지정해 node check.mjs로 재현한다.
+
+[5-3](../raw/2026-12-24-stellar-5-3/night.html)의 원화·배경·표정과 놀이를 사용한 [단일 HTML](../raw/2026-12-24-stellar-5-7/twins.html)이다. GAME에 dustgame 경로를 지정해 자료 폴더에서 [node verify.cjs](../raw/2026-12-24-stellar-5-7/verify.cjs)로 실행한다. [검사 결과](../raw/2026-12-24-stellar-5-7/results.txt)는 Chrome에서 390×844, 320×568, 430×932로 모사한 자동 검사다. 마지막 조건은 동작 줄이기를 켰다. 시간을 가속했고 실제 사용자 인식률과 애착은 측정하지 않았다.
+
 <a id="stellar-5-6"></a>
 
 ## 2026-12-24 · 5-6 도감 탐색과 개별 친구 선택

@@ -1,0 +1,52 @@
+const {chromium}=require(process.env.GAME+'/node_modules/playwright-core'),assert=require('node:assert/strict')
+const url=require('node:url').pathToFileURL(process.cwd()+'/twins.html').href
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{
+ for(const [width,height] of [[390,844],[320,568],[430,932]]){
+ const p=await b.newPage({viewport:{width,height},isMobile:true,hasTouch:true,reducedMotion:width===430?'reduce':'no-preference'})
+ const errors=[]
+ p.on('pageerror',e=>{console.log(e.message);errors.push(e.message)})
+ p.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url())})
+ p.setDefaultTimeout(3800)
+ await p.clock.install()
+ await p.goto(url)
+ const tap=(s,i=0)=>p.locator(s).nth(i).tap()
+ const shot=async n=>{
+ assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ if(width===390)await p.screenshot({path:n+'.png'})
+ }
+ const labels=()=>p.locator('.star em').allTextContents()
+ await shot('start')
+ await tap('.star');await tap('.move');await tap('.cancel')
+ await tap('.close');await tap('.find');assert.deepEqual(await labels(),['',''])
+ await tap('.unsure');await tap('.more')
+ await tap('.move');await p.clock.runFor(2450)
+ await tap('.close');await tap('.find');assert.equal(await p.innerText('[data-uid="0"] em'),'빛 굴리기');assert.equal(await p.innerText('[data-uid="1"] em'),'');await tap('.unsure');await tap('.more')
+ await tap('.switch');await tap('.move',1);await p.clock.runFor(2450)
+ await tap('.close');await tap('.find')
+ const order=await p.evaluate(()=>s.order)
+ await p.reload()
+ assert.deepEqual(await p.evaluate(()=>s.order),order)
+ assert.deepEqual(await labels(),order.map(i=>['빛 굴리기','구름 그리기'][i]))
+ await shot('different')
+ await tap('.star',order.indexOf(0));await shot('result')
+ assert.equal(await p.evaluate(()=>s.pick),0)
+ await tap('.again');assert.equal(await p.locator('.fx').count(),2)
+ await tap('.mode',1);assert.equal(await p.innerText('[data-uid="1"] .tag'),'지금 선택됨')
+ await tap('.mode',2);assert.deepEqual(await labels(),['',''])
+ await tap('.more');await tap('.move');await p.clock.runFor(2450)
+ await tap('.close');await tap('.find')
+ assert.deepEqual(await labels(),['빛 굴리기','빛 굴리기'])
+ await shot('same');await tap('.unsure');await tap('.more')
+ await tap('.close');await tap('.mode',1);await tap('.find');await shot('current')
+ await tap('[data-uid="1"]')
+ assert.equal(await p.evaluate(()=>s.pick),1)
+ p.once('dialog',d=>d.accept());await tap('#reset')
+ assert.equal(await p.evaluate(()=>s.stage),'start')
+ assert.deepEqual(errors,[])
+ console.log(width,height,'통과 · 중단, 기록 없음, 서로 다른 놀이, 같은 놀이, 순서 복원, 표시 변경, 초기화')
+ await p.close()
+ }
+ }finally{await b.close()}
+})()

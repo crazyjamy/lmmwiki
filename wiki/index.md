@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[5-7 · 별명이 없는 두 움브라](stellar-life-backlog.md#thread-5-7)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-7/twins.html)
+
 **[5-6 · 모아 둔 별들](stellar-life-backlog.md#thread-5-6)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-6/catalog.html)
 
 **[5-5 · 도감과 두 번째 밤](stellar-life-backlog.md#thread-5-5)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-5/together.html)
