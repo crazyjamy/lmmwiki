@@ -182,6 +182,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [QA 진행 목록](qa.md#issues) · 별빛 창가 가림 재개와 도감 버튼 글자 크기 [측정 근거](sources.md#play1224)
+
 - 2026-12-24 · [차기 기획 1-1~2-1B](stellar-life-backlog.md) · [기획 원자료](sources.md#stellar-life-20261224) · 현행 게임 변경 없음
 
 - 2026-12-23 · [세 요정 모션 6단계](design/motion.md#guide-review-6) 위키 시안 · [기본과 더 반가운 환영 비교하기](../docs/design-examples/guide-welcome/index.html) · [저장 기록 검토](sources.md#guide-welcome)
