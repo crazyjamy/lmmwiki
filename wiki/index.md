@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[5-5 · 도감과 두 번째 밤](stellar-life-backlog.md#thread-5-5)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-5/together.html)
+
 **[5-4 · 같은 하늘, 다른 엽서](stellar-life-backlog.md#thread-5-4)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-4/album.html)
 
 **[5-3 · 두 번의 밤](stellar-life-backlog.md#thread-5-3)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-3/night.html)

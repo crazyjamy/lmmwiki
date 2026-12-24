@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-5"></a>
+
+## 2026-12-24 · 5-5 도감과 두 번째 밤
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-24 · [검토](stellar-life-backlog.md#thread-5-5) · [이력](log.md#stellar-5-5)
+
+[5-4 도감과 엽서](../raw/2026-12-24-stellar-5-4/album.html), [5-3 놀이와 표정](../raw/2026-12-24-stellar-5-3/night.html), [공개 80](https://github.com/crazyjamy/dustgame/tree/fe2e15cf19981d2645de4464added6613e2cec05/web)의 dust-data, collection-book, adventures에서 가져온 소개·조합 분류·재료 항로를 [단일 HTML](../raw/2026-12-24-stellar-5-5/together.html)에 담았다. 재료 항로 안내는 해당 별의 모험 목적지를 지정하는 기능과 별개다.
+
+[자동 검사](../raw/2026-12-24-stellar-5-5/verify.cjs) · [결과](../raw/2026-12-24-stellar-5-5/results.txt). GAME 환경 변수에 dustgame 경로를 지정해 자료 폴더에서 Node와 Chrome으로 실행한다. 320×568, 390×844, 430×932에서 50종 식별자, 필터별 수, 엽서 연결, 목표 저장·변경, 미리보기 취소와 진입, 놀이 중단, 초기화를 점검했다. 390×844에서 놀이 완료와 다시 열기, 1회 재현, 밤이·달이의 별도 기억도 확인했다. 모바일 화면 모사이며 실제 기기와 사용자 체험 결과는 없다.
+
 <a id="stellar-5-4"></a>
 
 ## 2026-12-24 · 5-4 엽서 이어 읽기와 수집 관심
