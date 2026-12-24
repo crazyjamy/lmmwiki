@@ -1,0 +1,52 @@
+ℹ tests 1222
+ℹ suites 0
+ℹ pass 1222
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2057.921416
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-4e9dfbbfe0502130.mjs 1814802 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+{"width":320,"locale":"ko","mode":"reduce","results":[{"id":"#fairyCollect","visible":"inline","pointer":"none","cycles":[0,0],"low":{"anchor":[272.5,637.65625],"button":[283,611.65625],"y":611.6378479003906,"opacity":1},"high":{"anchor":[272.5,637.65625],"button":[283,611.65625],"y":611.6378479003906,"opacity":1}},{"id":"#adventureDoor","visible":"inline","pointer":"none","cycles":[0,0],"low":{"anchor":[280.3571472167969,121.99999618530273],"button":[282,96],"y":96.65861511230469,"opacity":1},"high":{"anchor":[280.3571472167969,121.99999618530273],"button":[282,96],"y":96.65861511230469,"opacity":1}},{"id":"#roomQuestGuide","visible":"inline","pointer":"none","cycles":[0,0],"low":{"anchor":[282,733],"button":[282,707],"y":707.9285583496094,"opacity":1},"high":{"anchor":[282,733],"button":[282,707],"y":707.9285583496094,"opacity":1}}]}
+{"width":390,"locale":"en","mode":"simple","results":[{"id":"#fairyCollect","visible":"inline","pointer":"none","cycles":[0,0],"low":{"anchor":[342.5,637.65625],"button":[353,611.65625],"y":611.6378479003906,"opacity":1},"high":{"anchor":[342.5,637.65625],"button":[353,611.65625],"y":611.6378479003906,"opacity":1}},{"id":"#adventureDoor","visible":"inline","pointer":"none","cycles":[0,0],"low":{"anchor":[350.3571472167969,121.99999618530273],"button":[352,96],"y":96.65861511230469,"opacity":1},"high":{"anchor":[350.3571472167969,121.99999618530273],"button":[352,96],"y":96.65861511230469,"opacity":1}},{"id":"#roomQuestGuide","visible":"inline","pointer":"none","cycles":[0,0],"low":{"anchor":[352,733],"button":[352,707],"y":707.9285583496094,"opacity":1},"high":{"anchor":[352,733],"button":[352,707],"y":707.9285583496094,"opacity":1}}]}
+{"width":375,"locale":"ko","mode":"normal","results":[{"id":"#fairyCollect","visible":"inline","pointer":"none","cycles":[5000,5000],"low":{"anchor":[327.5,637.65625],"button":[338,611.65625],"y":611.8217163085938,"opacity":1},"high":{"anchor":[327.5,637.65625],"button":[338,611.65625],"y":609.9035339355469,"opacity":0.66}},{"id":"#adventureDoor","visible":"inline","pointer":"none","cycles":[5800,5800],"low":{"anchor":[335.3571472167969,121.99999618530273],"button":[337,96],"y":96.65847396850586,"opacity":1},"high":{"anchor":[335.3571472167969,121.99999618530273],"button":[337,96],"y":94.26257705688477,"opacity":0.66}},{"id":"#roomQuestGuide","visible":"inline","pointer":"none","cycles":[4300,4300],"low":{"anchor":[337,733],"button":[337,707],"y":707.3614196777344,"opacity":1},"high":{"anchor":[337,733],"button":[337,707],"y":705.4014892578125,"opacity":0.68}}]}
+{"width":1280,"locale":"en","mode":"normal","results":[{"id":"#fairyCollect","visible":"inline","pointer":"none","cycles":[5000,5000],"low":{"anchor":[1140,564.75],"button":[1153,551],"y":528.9795074462891,"opacity":1},"high":{"anchor":[1140,564.7499694824219],"button":[1153,551],"y":526.3236541748047,"opacity":0.66}},{"id":"#adventureDoor","visible":"inline","pointer":"none","cycles":[5800,5800],"low":{"anchor":[1152.7700805664062,181.43749237060547],"button":[1159.109375,175.703125],"y":146.8365707397461,"opacity":1},"high":{"anchor":[1152.7700805664062,181.4375],"button":[1159.109375,175.703125],"y":143.56525802612305,"opacity":0.66}},{"id":"#roomQuestGuide","visible":"inline","pointer":"none","cycles":[4300,4300],"low":{"anchor":[1224.5,679.5],"button":[1224.5,666.5],"y":644.3330383300781,"opacity":1},"high":{"anchor":[1224.5,679.5],"button":[1224.5,666.5],"y":641.6570739746094,"opacity":0.68}}]}
+[['nari', '0.838739', 364, 635, 587.4791870117188], ['keeper', '0.723418', 362.3571472167969, 122, 71.30728912353516], ['fairy', '0.684233', 354.5, 554.359375, 503.56201171875]]
+[['nari', '0.791638', 364, 635, 586.082763671875], ['keeper', '0.664257', 362.3571472167969, 122, 71.30227661132812], ['fairy', '0.704929', 354.5, 554.359375, 501.5410461425781]]
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 273.703125, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.23px', '-1.18007deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20394deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20372deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20416deg' ] ]
+320 PASS
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"shade":[[0.938998,"0.969499"],[0.68009,"0.840045"]],"ring":[["0.274933deg","0.274933deg"],["2.76684deg","2.76684deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"shade":[[0.942809,"0.971405"],[0.68009,"0.840045"]],"ring":[["0.257542deg","0.257542deg"],["2.76681deg","2.76681deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"shade":[[0.938993,"0.969497"],[0.680301,"0.84015"]],"ring":[["0.274955deg","0.274955deg"],["2.80247deg","2.80247deg"]],"stable":true}
+{"width":375,"height":812,"locale":"ko","mode":"earned","portrait":[271.484375,114,71.515625,66.40625],"shade":[[0.942804,"0.971402"],[0.68009,"0.840045"]],"ring":[["0.257566deg","0.257566deg"],["2.76681deg","2.76681deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"shade":[[1,"none"],[1,"none"]],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"shade":[[1,"none"],[1,"none"]],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"shade":[[0.942805,"0.971403"],[0.68009,"0.840045"]],"ring":[["0.25756deg","0.25756deg"],["2.76682deg","2.76682deg"]],"stable":true}

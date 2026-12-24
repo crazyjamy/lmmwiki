@@ -303,6 +303,18 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-depth"></a>
+
+### 세 요정의 발밑 · 7단계
+
+2026-12-24 · [그림자 켜기와 끄기](../../docs/design-examples/guide-depth/index.html) · [부유 높이와 주기](motion.md#guide-review-7) · [검사 결과](../sources.md#guide-depth)
+
+| 한국어 375px | 영어 1280px |
+| --- | --- |
+| ![모바일 방](../../raw/2026-12-24-guide-depth/375.png) | ![PC 방](../../raw/2026-12-24-guide-depth/1280.png) |
+
+테스트판에서 각 요정이 뜨는 시점에 맞춰 멈춘 화면이다. 루미의 날개 아래, 모아의 발끝, 나리의 고리 아래에 남는 빛을 비교한다.
+
 <a id="nari-intro"></a>
 
 ### 나리 · 임무 카드의 인사와 대기
