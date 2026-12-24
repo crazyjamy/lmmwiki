@@ -112,6 +112,17 @@
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="guide-review-10"></a>
+
+## 2026-12-24 · 상황별 감정
+
+[게임 변경](https://github.com/crazyjamy/dustgame/commit/d303ae831192d029049ba6873b99edfb83703b09) · [검사 출력](../raw/2026-12-24-guide-results/results.txt) · [화면 기록](design/art-icons.md#guide-review-10)
+
+- 테스트판 배포 성공. game-e658c3e8dfb9d6d6.mjs 파일명과 dust-growth.css 내용을 대조했다. 정식판은 유지했다.
+- npm test 1,229건과 웹 빌드, 한·영 디자인 브라우저 검사 10개 조합을 통과했다.
+- 배포된 게임에서 check-fairy-results로 새 별, 새 도안, 소원 보상, 중복 별, 저장 실패를 375px 일반 및 320px 동작 줄이기로 확인했다. 합치기와 기존 귀환·설치물 보상도 재검사했다.
+- 비교 화면은 게임의 SVG와 표정 처리 코드를 사용한다. 320·375·900px에서 일곱 장면의 표정과 일시정지, 재생, 가로 넘침을 확인했다. 테마 보상과 탐사 완료는 표정 분기와 비교 화면을 검사했다. 실제 휴대폰 장시간 검사는 남아 있다.
+
 <a id="guide-review-9"></a>
 
 ## 2026-12-24 · 별과 요정의 교감
