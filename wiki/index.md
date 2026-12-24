@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-2 생활 패턴
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-3 경험에 따른 변화
+
+**[6-2 · 밤이를 보러 온 30초](stellar-life-backlog.md#thread-6-2)** · [5분 생활 패턴 비교 HTML](../raw/2026-12-24-stellar-6-2/night.html)
 
 **[6-1 · 개별 성격과 행동 성향](stellar-life-backlog.md#thread-6-1)** · [움브라의 밤 단일 HTML](../raw/2026-12-24-stellar-6-1/night.html)
 
@@ -232,6 +234,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-24 · [6-2 생활 패턴](stellar-life-backlog.md#thread-6-2) · 30초에 보이는 행동과 개별 친구의 공백 비교
 
 - 2026-12-24 · 현재 기준과 변경 이력 분리 · [별 수집과 성장](dust-growth.md) · [방과 가구](room-furniture.md) · [재화와 모험](currency-adventure.md) · [저장과 배포](save-release.md)
 
