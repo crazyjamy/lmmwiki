@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 합치기의 가치와 누적 추억 관리
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 5-11 수집·성장·애착 종합 검토
+
+**[5-10 · 네 마리의 움브라](stellar-life-backlog.md#thread-5-10)** · [반복 합치기 단일 HTML](../raw/2026-12-24-stellar-5-10/memories.html)
 
 **[5-9 · 별명을 붙인 두 친구](stellar-life-backlog.md#thread-5-9)** · [합치기 단일 HTML](../raw/2026-12-24-stellar-5-9/merge.html)
 

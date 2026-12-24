@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-5-10"></a>
+
+## 2026-12-24 · 5-10 합치기 순서와 보관 장면
+
+고양이 개발자 제니 · [검토](stellar-life-backlog.md#thread-5-10) · [이력](log.md#stellar-5-10)
+
+[공개 81](https://github.com/crazyjamy/dustgame/tree/a3b44a6b034ef46d1df93c27b0558990028a19d8/web)의 mergeDust, restore, goldProduction, unlockedStories와 [4-5 모델](../raw/2026-12-24-stellar-4-5/model.js)을 대조했다. [5-9](../raw/2026-12-24-stellar-5-9/merge.html)의 원화와 놀이를 [단일 HTML](../raw/2026-12-24-stellar-5-10/memories.html)에 활용했다. Lv.3 별명과 개체별 놀이는 가상 조건이다.
+
+- [계산 코드](../raw/2026-12-24-stellar-5-10/audit.cjs) · [300행 표](../raw/2026-12-24-stellar-5-10/gold.csv). 자료 폴더에서 GAME은 dustgame 루트, WEB은 공개 81 web 폴더로 지정해 node audit.cjs를 실행한다. 은하계 레벨 25, 종마다 같은 Lv.3 네 마리, 5분 정산 직후 6개 구성으로 비교했다. levels는 개체별 레벨을 내림차순으로 이은 값이다. refilled300은 남은 별 생산에 새로 생산을 시작한 같은 종 Lv.1의 5분 생산을 빈자리 수만큼 더한 가정이다.
+- [브라우저 검사](../raw/2026-12-24-stellar-5-10/verify.cjs) · [결과](../raw/2026-12-24-stellar-5-10/results.txt). node verify.cjs로 독립 시안의 144개 선택 경로에서 원래 식별자·별명·놀이가 겹치거나 사라지지 않는지 확인했다. Lv.5로 끝나는 48경로와 Lv.6으로 끝나는 96경로는 가능한 선택 수이며 이용자 비율을 뜻하지 않는다. Chrome에서 320×568, 390×844, 430×932로 두 경로를 조작했다. 실제 기기와 사람의 체험은 미확인이다.
+
 <a id="stellar-plan-10"></a>
 
 ## 2026-12-24 · 게임성 개선 로드맵의 범위
