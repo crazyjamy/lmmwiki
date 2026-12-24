@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="soft-moa"></a>
+
+## 2026-12-24 · 세 요정의 반사광과 상점 모아
+
+[원화](https://github.com/crazyjamy/dustgame/commit/0d9c9d3f56944ffbca916109f168c6af263e3a1f)와 [상점](https://github.com/crazyjamy/dustgame/commit/74419128f4a36647d5cd4f47ae594d37727e95dd)에서 각각 `npm test` 1,231개와 1,232개 통과, 실패·건너뜀 0개. 상점 첫 실행은 로컬 의존성 누락으로 3개 실패해 연결 후 다시 확인했다. 두 커밋 모두 Vercel success.
+
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 첫날 안내 → 은하계로 가기 → 상점으로 진입했다. Chrome 375px에서 인사와 눈웃음, [평온](../raw/2026-12-24-soft-moa/shop375rest.png), 터치 반응을 확인했다. 1280px에서 마우스 반응을 확인했다. 두 화면에서 [동작 줄이기](../raw/2026-12-24-soft-moa/shop375reduce.png)를 켜면 손짓과 반사광 이동이 멈췄다. [화면 비교](design/art-icons.md#soft-moa). 구매·저장·보상은 변경하지 않았고 실구매와 영어 화면은 확인하지 않았다. 공개판에는 적용하지 않았다.
+
 <a id="fairies-public80"></a>
 
 ## 2026-12-24 · 공개 80 · 모아·루미·나리
