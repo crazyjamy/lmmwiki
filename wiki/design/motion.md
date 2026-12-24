@@ -288,4 +288,4 @@ PC와 터치 입력은 같은 Hover/Pressed 상태 색 토큰, 기존 `--motion-
 - 양면은 같은 공간을 사용한다. 문장 길이가 다른 엽서도 뒤집는 동안 조작 버튼이 밀리지 않는다. 기기나 게임 설정에서 동작 줄이기를 선택하면 양면을 즉시 전환한다.
 - 배웅 뒤에는 이전 별의 마지막 모습과 눈을 뜬 우주먼지를 두 컷으로 보여 준다. 엽서를 뒤집거나 이야기를 다시 읽을 때는 보상이나 별을 추가하지 않는다.
 
-[별의 생애 정책](../dust-growth.md#final-observation) · [양면 엽서 구현](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/final-postcards.mjs) · [5% 반응과 모션 설정](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/galaxy-theme.css)
+[별의 생애 정책](../dust-growth-history.md#final-observation) · [양면 엽서 구현](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/final-postcards.mjs) · [5% 반응과 모션 설정](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/galaxy-theme.css)

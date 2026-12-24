@@ -55,4 +55,4 @@
 - 모바일 실기기, 공방·공간의 모든 해금 구간, 장시간 실플레이 및 실사용자 보상 수령 재검증은 이번 문서 점검에서 미확인이다.
 - 위키 최신화 작업이며 게임 소스·공개 게임 배포 자체는 변경하지 않았다.
 
-관련 기존 문서: [화면 기준](screens.md#map56) · [기존 공통 컴포넌트](components.md#shared56) · [기초 토큰](tokens.md#current-preview) · [방과 가구](../room-furniture.md#studio41) · [디자인 변경 기록](changelog.md) · [배포 이력](../release-history.md).
+관련 기존 문서: [화면 기준](screens.md#map56) · [기존 공통 컴포넌트](components.md#shared56) · [기초 토큰](tokens.md#current-preview) · [방과 가구](../room-furniture-history.md#studio41) · [디자인 변경 기록](changelog.md) · [배포 이력](../release-history.md).

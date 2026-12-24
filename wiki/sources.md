@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="plan-history"></a>
+
+## 2026-12-24 · 기획 문서의 공개 81 대조
+
+- 규칙 120개를 대조한 [QA-007](#qa007)의 공개 63 코드와 [공개 81 a3b44a6](https://github.com/crazyjamy/dustgame/commit/a3b44a6)을 비교했다. 재화, 방, 가구, 탐험, 선물, 성장 완료, 저장 파일 모듈에는 차이가 없다. [두 버전 비교](https://github.com/crazyjamy/dustgame/compare/6630268...a3b44a6)
+- `dust-engine.mjs`에는 요정별 보상일 복원이 추가됐다. `dust-life.mjs`의 친구 거리 기준은 14로 같고 별도 함수로 옮겨졌다.
+- 화면과 교감에서 바뀐 내용은 [배포 이력](release-history.md)의 공개 55~81에서 골라 현재 기준에 더했다. 새 플레이 검증은 하지 않았다.
+
 <a id="stellar-5-11"></a>
 
 ## 2026-12-24 · 5-11 종합 검토와 독립 체험 수첩
@@ -441,7 +449,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 세 요정 1~6단계 테스트판 종합 점검
 
-[게임 803e842](https://github.com/crazyjamy/dustgame/commit/803e842d589ffa05b22b8bd307a092235425ca75) · [6단계 기준](design/fairies-motion-history.md#guide-review-6) · [실제 화면](design/fairies-art-history.md#guide-familiar) · [저장과 복원](save-release.md#guide-familiar)
+[게임 803e842](https://github.com/crazyjamy/dustgame/commit/803e842d589ffa05b22b8bd307a092235425ca75) · [6단계 기준](design/fairies-motion-history.md#guide-review-6) · [실제 화면](design/fairies-art-history.md#guide-familiar) · [저장과 복원](save-release-history.md#guide-familiar)
 
 - `npm test` 1,220건 통과, 실패·건너뜀 0건. 첫 실행에서 새 모듈 주소의 버전 누락을 발견해 기존 버전 규칙을 적용하고 재실행했다. `npm run build:web`와 `npm run test:design:browser` 한영 10개 조합 통과. [검사 출력](../raw/2026-12-24-guide-familiar/tests.txt)과 Vercel 성공, 일반 테스트판 번들 `game-e3d191164ebd97ec.mjs` 및 두 스타일 파일 일치를 확인했다. 검사 중 [별 말풍선 후속 수정](https://github.com/crazyjamy/dustgame/commit/0a32b434ec843c70d854f4d528446fa3cf953e0e)이 배포되어 나리 보상과 6단계 전체 경로는 해당 수정이 포함된 테스트판에서도 다시 확인했다.
 - 격리한 Chrome 저장본에서 일반 진입 버튼으로 시작했다. [보상일 검사](../raw/2026-12-24-guide-familiar/familiar24.mjs)는 이틀치 기록을 준비하고 세 번째 날 게임 조작으로 수령했다. 이전 날짜부터 순서대로 준비했다. 최초 검사에서 날짜를 거꾸로 넣어 이전 날짜가 제외됐으며, 배포판에서 진입과 순간 표정을 고정 시점에 읽다 놓친 경우가 있어 실제 표정 전환을 기다리도록 바꿨다.
@@ -2285,7 +2293,7 @@ npm test 1,096개, npm run test:design 23개, npm run test:design:browser 10개 
 - 동일 커밋의 로컬 배포용 빌드에서 Chromium 모바일 터치 360·390px, 독립 저장을 사용했다. 모아 18+4골드, Lv.30 솔라와 감지기 3단계로 고물자리 90–124.2초 안내를 확인했다. 달의 바다가 나오도록 난수를 고정했다. 124.2초 출발 후 탭을 닫고 재접속해 종료 시각을 대조했다. 시험 시계를 190초 앞당겨 두 번 터치한 결과 82 → 92골드, 달 현무암 1개, 고물자리 1점이었다. 다시 탭을 열어 재수령 불가와 저장을 확인했다.
 - 같은 두 화면에서 그룹·희귀도·정수 부족분 5개를 연속 터치해 정가 27에서 모아 할인 20을 빼고 7반짝이만 차감했다. 탭 종료 후 재고·잔액·할인일·수령 기록이 유지됐다. 실기기와 원격 모바일 크기 검증, 선물·장식 양쪽 선택의 터치 검증은 미완료다.
 
-[분석](currency-adventure.md#economy108) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-108.mjs) · [540행](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-108.csv) · [공개 비교 자료](#economy107)
+[분석](currency-adventure-history.md#economy108) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-108.mjs) · [540행](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-108.csv) · [공개 비교 자료](#economy107)
 
 위키 루트에서 해당 테스트 커밋을 둔 경로로 `node scripts/economy-108.mjs ../dustgame 5`를 실행한다. 영입 2조건 × 관측 2방식 × 하루 1·3·6회 × 성장 시도 1·2·4회 × 시드 5개 × 30·90·180일이다. 실제 모아 수령·부족분 결제를 사용하며 저장 복원과 재화 수지를 대조한다. 결과 표는 recipe만 사용한다. 알려진 취향 안내를 수용하고 당일 대상의 마지막 재료를 남기는 모델이다. 장소 지정 후 즉시 귀환 수령하므로 귀환 지연과 먼 하늘 단축 효과를 합산하지 않았다. 실제 사용자 행동 통계가 아니다.
 
@@ -2293,7 +2301,7 @@ npm test 1,096개, npm run test:design 23개, npm run test:design:browser 10개 
 
 ## 2026-12-18 · 10-7 경제 개선 최종 제안 근거
 
-[공개 47 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · 1.13.81-523ee6b3-public.47 · [분석과 한계](currency-adventure.md#economy107)
+[공개 47 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · 1.13.81-523ee6b3-public.47 · [분석과 한계](currency-adventure-history.md#economy107)
 
 Node 24에서 위키 루트를 기준으로 각 스크립트를 node scripts/파일명.mjs ../dustgame 형태로 실행한다. 두 번째 경로는 공개판 저장소 루트다. 헤더 제외 총 4,636행이다.
 
@@ -2312,7 +2320,7 @@ Node 24에서 위키 루트를 기준으로 각 스크립트를 node scripts/파
 
 ## 2026-12-18 · 10-6 별자리 지정 원정과 반복 탐험 검증
 
-기준일·최종 수정일 2026-12-18 · [보상 분석](currency-adventure.md#economy106) · [88종 수집](monthly-constellations.md#economy106) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.mjs) · [1,185행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.csv)
+기준일·최종 수정일 2026-12-18 · [보상 분석](currency-adventure-history.md#economy106) · [88종 수집](monthly-constellations.md#economy106) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.mjs) · [1,185행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.csv)
 
 [공개 47 웹 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web)과 [출발 처리](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4729-L4748), [수령 처리](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4830-L4851)를 대조했다. Node.js 24.24.0에서 공개판을 옆 폴더 dustgame에 두고 위키 루트에서 `node scripts/sky-106.mjs ../dustgame > scripts/sky-106.csv`로 재실행한다.
 
@@ -2326,7 +2334,7 @@ Node 24에서 위키 루트를 기준으로 각 스크립트를 node scripts/파
 
 ## 2026-12-18 · 10-5 비용과 재료 경쟁 검증 근거
 
-기준일·최종 수정일 2026-12-18 · [결과](currency-adventure.md#economy105) · [공개 47 웹 모듈](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [기존 잔량 안내](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4008-L4022)
+기준일·최종 수정일 2026-12-18 · [결과](currency-adventure-history.md#economy105) · [공개 47 웹 모듈](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [기존 잔량 안내](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4008-L4022)
 
 - [가격 검산 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/price-105.mjs) · [강화 9단계 표](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/price-105.csv)
 - [장기 비교 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/costs-105.mjs) · [1,080행 원자료](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/costs-105.csv)
@@ -2348,7 +2356,7 @@ node scripts/costs-105.mjs ../dustgame > scripts/costs-105.csv
 
 ## 2026-12-18 · 10-4 탐험과 선호 선물 분석 근거
 
-기준일·최종 수정일 2026-12-18 · [결과](currency-adventure.md#economy104) · [공개 47 웹 모듈](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [앞 단계](#economy103)
+기준일·최종 수정일 2026-12-18 · [결과](currency-adventure-history.md#economy104) · [공개 47 웹 모듈](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [앞 단계](#economy103)
 
 - [파견 비교 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/trips-104.mjs) · [1,296행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/trips-104.csv)
 - [선물 비교 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/gifts-104.mjs) · [1,620행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/gifts-104.csv)
@@ -2369,7 +2377,7 @@ node scripts/gifts-104.mjs ../dustgame > scripts/gifts-104.csv
 
 ## 2026-12-18 · 10-3 경제 조정안 비교 근거
 
-[결과와 제약](currency-adventure.md#economy103) · [공개 47](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-103.mjs) · [시드별 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-103.csv)
+[결과와 제약](currency-adventure-history.md#economy103) · [공개 47](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-103.mjs) · [시드별 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-103.csv)
 
 기준일·최종 수정일 2026-12-18. 위키에서 Node.js 24.24.0으로 `node scripts/economy-103.mjs ../dustgame > scripts/economy-103.csv`를 실행한다. [10-2](#economy102)의 초기 상태·행동 순서·시드 1~5를 유지했다. 접속 1·3·6회와 하루 관측 상한 1·2·4회의 9개 조합을 비교했다. 난수 시작점은 같아도 가능한 행동에 따라 이후 별과 탐험 결과가 달라진다.
 
@@ -2383,7 +2391,7 @@ node scripts/gifts-104.mjs ../dustgame > scripts/gifts-104.csv
 
 ## 2026-12-18 · 10-2 장기 수급 시뮬레이션
 
-[분석표](currency-adventure.md#economy102) · [공개 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-102.mjs) · [675행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-102.csv)
+[분석표](currency-adventure-history.md#economy102) · [공개 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-102.mjs) · [675행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-102.csv)
 
 기준일·최종 수정일 2026-12-18. Node.js 24.24.0에서 공개 47을 옆 폴더 dustgame에 준비하고 위키 루트에서 `node scripts/economy-102.mjs ../dustgame > scripts/economy-102.csv`로 실행한다. 공개 웹 모듈을 그대로 불러온다. 시드 1~5의 관측·임무·목표 난수열을 분리했다.
 
@@ -2401,7 +2409,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 
 ## 2026-12-18 · 공개 47 재화 경로 검증
 
-[재화와 모험 10-1](currency-adventure.md#economy101) · [버전](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/VERSION.json) · [공개 배포 기록](release-history.md#growth98)
+[재화와 모험 10-1](currency-adventure-history.md#economy101) · [버전](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/VERSION.json) · [공개 배포 기록](release-history.md#growth98)
 
 기준일·최종 수정일 2026-12-18. 공개 main `da06a9676ac9e71f08af586e8e09e4ca65481c60`, 빌드 `1.13.81-523ee6b3-public.47`. 테스트 브랜치 `64c76e8`는 비교 기준에서 제외했다.
 
@@ -2427,7 +2435,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 ## 2026-12-18 · 9단계 장기 성장 분석 근거
 
 - [공개 46 코드](https://github.com/crazyjamy/dustgame/tree/31789a7c623a44fee90b96863ab39286d0dbc5a3/web)에서 dust-engine.mjs의 관측·합치기·보관과 해금, economy.mjs의 생산·확장, rooms.mjs의 정원·보관 용량, galaxy-stories.mjs의 이야기 진행도, personal-sky.mjs의 해금 조건을 실행했다.
-- [실행 스크립트](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.mjs) · [시드별 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.csv) · [이전 5-4 조건](#growth54) · [비교표](dust-growth.md#growth9). 게임 저장소를 공개 46 커밋으로 맞추고 위키 루트에서 Node 24로 `node scripts/growth-9.mjs ../dustgame`을 실행한다. CSV는 표준 출력으로 나온다.
+- [실행 스크립트](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.mjs) · [시드별 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/growth-9.csv) · [이전 5-4 조건](#growth54) · [비교표](dust-growth-history.md#growth9). 게임 저장소를 공개 46 커밋으로 맞추고 위키 루트에서 Node 24로 `node scripts/growth-9.mjs ../dustgame`을 실행한다. CSV는 표준 출력으로 나온다.
 - 이전 점검과 같은 2026-12-12 09시 한국 시각부터 시드 1~10으로 시작했다. 8시간 간격 540회 방문, 매번 골드·일일 반짝이 수령, 합치기 최대 1회, 모아 80 반짝이 우선 영입, lamp·cushion·hourglass 순 강화, 골드로 방문당 최대 1단계 확장 후 목표 인원까지 충원한다. 고정 상한 실험의 추가 관측은 여유가 생긴 날의 세 번째 방문에서 일반 합치기 대신 진행한다. 초과 관측을 하는 만석은 충원 후 자동 보관한다.
 - 기록별로 매 방문 배치 수와 관측·합치기 수지, 보관 수와 한도, 음수 잔액을 검사했다. 확장 및 10회 방문마다 저장을 다시 불러왔다. 80개 기록 × 3시점 = 240행. 별도 보관 짝 검사를 추가해 재실행한 뒤 원래 26개 열이 모두 일치했다. CSV의 lastStarDay가 0이면 미해금, 도달일 공란은 해당 시점까지 미도달이다.
 - 5-4와 고정 상한 30·90일 및 만석 30일의 개별 해금 수가 시드별로 일치했다. 과거 만석 90일 값 174.5편은 Lv.100에서 멈춘 기록을 사용했다. 이번에는 100 이후에도 합치기와 충원을 계속해 90일 234.5편이었다. 수치 차이를 패치 효과로 해석하지 않는다.
@@ -2481,7 +2489,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 
 - 프로젝트 담당자 4-1 전수 검토 요청 및 4-2 개선 승인. 이전 저장의 일괄 이관은 요구하지 않으나 기록 삭제는 수행하지 않았다.
 - 공개 코드 기준 [18e15ca](https://github.com/crazyjamy/dustgame/commit/18e15ca090b29a7676512296d0b06862ee5feb41): [개성](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/dust-character.mjs), [생활·친구](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/dust-life.mjs), [선물](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/star-gifts.mjs), [반응](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/portrait-reactions.mjs), [이야기 감정](https://github.com/crazyjamy/dustgame/blob/18e15ca090b29a7676512296d0b06862ee5feb41/web/story-emotions.mjs).
-- 테스트 코드 [2dd8868](https://github.com/crazyjamy/dustgame/commit/2dd88685db769df8155c5247b3acbedf78f3271e): [선호 선물 기억](https://github.com/crazyjamy/dustgame/blob/2dd88685db769df8155c5247b3acbedf78f3271e/web/gift-memory.mjs), [50종 회귀 검사](https://github.com/crazyjamy/dustgame/blob/2dd88685db769df8155c5247b3acbedf78f3271e/tests/gift-memory.test.mjs). Vercel success 및 [확인 범위](dust-growth.md#bond-ux-42), 테스트 주소 비공개.
+- 테스트 코드 [2dd8868](https://github.com/crazyjamy/dustgame/commit/2dd88685db769df8155c5247b3acbedf78f3271e): [선호 선물 기억](https://github.com/crazyjamy/dustgame/blob/2dd88685db769df8155c5247b3acbedf78f3271e/web/gift-memory.mjs), [50종 회귀 검사](https://github.com/crazyjamy/dustgame/blob/2dd88685db769df8155c5247b3acbedf78f3271e/tests/gift-memory.test.mjs). Vercel success 및 [확인 범위](dust-growth-history.md#bond-ux-42), 테스트 주소 비공개.
 
 
 2026-12-15 · [게임 변경 4e90536](https://github.com/crazyjamy/dustgame/commit/4e9053638b09023dcaf04d3bed57532777b82fc0) · [한영 서체 검증](log-2026-12-11.md#story-fonts-15)
@@ -2622,7 +2630,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-12 · 5-3 경제 분석 근거
 
-프로젝트 담당자의 다음 단계 진행 요청 · [게임 d5269b4d](https://github.com/crazyjamy/dustgame/tree/d5269b4dbb977e5240d25a03c9e4901404b7a433/web) · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/97146416989e8cb85335c9bb48e974fdd265ce86/wiki) · [기존 모형](log-2026-12-11.md#balance35) · [재현 스크립트](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-53.mjs) · [시드별 110건 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-53.csv) · [분석](currency-adventure.md#audit53)
+프로젝트 담당자의 다음 단계 진행 요청 · [게임 d5269b4d](https://github.com/crazyjamy/dustgame/tree/d5269b4dbb977e5240d25a03c9e4901404b7a433/web) · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/97146416989e8cb85335c9bb48e974fdd265ce86/wiki) · [기존 모형](log-2026-12-11.md#balance35) · [재현 스크립트](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-53.mjs) · [시드별 110건 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/economy-53.csv) · [분석](currency-adventure-history.md#audit53)
 
 게임과 위키 저장소가 같은 상위 폴더에 있을 때 위키 루트에서 Node 24로 `node scripts/economy-53.mjs ../dustgame`을 실행한다. 한 줄에 한 저장의 JSON이 출력된다. CSV의 레벨 도달 회차 공란은 기간 내 미도달, 영입 회차 공란은 미영입이다. Lv.100에 도달하면 이후 레벨은 100으로 집계한다.
 
@@ -2638,7 +2646,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-12 · 5-2 점검 근거
 
-프로젝트 담당자의 5-2 진행 요청 · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/9d82af1644a2fcc18d910c8b9b6d079bfff99cf8/wiki) · [저장 정책](save-release.md#sync52) · [테스트 대상](https://github.com/crazyjamy/dustgame/tree/2df306bb46552d8b0d48a6998ad2dd26a3e7096f/web) · [이전 저장 생성 코드](https://github.com/crazyjamy/dustgame/blob/0896061273b16f7d0932e0e740e7e4565054dd7f/web/dev-scenes.mjs) · 공개 main b74f0dc는 버전만 확인 · [판정](open-questions.md#audit52) · [검증](log-2026-12-11.md#audit52)
+프로젝트 담당자의 5-2 진행 요청 · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/9d82af1644a2fcc18d910c8b9b6d079bfff99cf8/wiki) · [저장 정책](save-release-history.md#sync52) · [테스트 대상](https://github.com/crazyjamy/dustgame/tree/2df306bb46552d8b0d48a6998ad2dd26a3e7096f/web) · [이전 저장 생성 코드](https://github.com/crazyjamy/dustgame/blob/0896061273b16f7d0932e0e740e7e4565054dd7f/web/dev-scenes.mjs) · 공개 main b74f0dc는 버전만 확인 · [판정](open-questions.md#audit52) · [검증](log-2026-12-11.md#audit52)
 
 
 <a id="sync52"></a>
@@ -2658,7 +2666,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-12 · 공간별 꾸미기 구현 근거 (4-7 테스트판)
 
-프로젝트 담당자의 4-7 진행 및 이어서 작업 요청 · [테스트 b867cace](https://github.com/crazyjamy/dustgame/commit/b867cace8d705052483c609896dbd62e77f1bf52) · [정책](room-furniture.md#style47) · [검증 기록](log-2026-12-11.md#style47)
+프로젝트 담당자의 4-7 진행 및 이어서 작업 요청 · [테스트 b867cace](https://github.com/crazyjamy/dustgame/commit/b867cace8d705052483c609896dbd62e77f1bf52) · [정책](room-furniture-history.md#style47) · [검증 기록](log-2026-12-11.md#style47)
 
 ## 2026-12-11 · 생활 감정/선물/장식 구현 근거
 
@@ -2718,13 +2726,13 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-07 · 은하계 자리와 남은 별의 테스트 기준
 
-프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture.md#early-expansions) · 테스트 장면 (비공개 링크 제거) · [검증 기록](log-2026-12-01.md#galaxy-companion-test)
+프로젝트 담당자는 이 스레드에서 논의한 은하계 기준을 위키에 보완하고 확정한 별 정책을 테스트판에 반영하도록 요청했다. 자리 수와 재화는 테스트 소스의 은하계 레벨표, 종별 탄생 마감과 개별 배웅은 [앞선 기획 결정](#individual-farewell-source)을 근거로 했다. 성장 6점과 추억을 다시 여는 경로는 테스트판 416에서 시험한 구현값이다. [단계별 확장 비용](room-furniture-history.md#early-expansions) · 테스트 장면 (비공개 링크 제거) · [검증 기록](log-2026-12-01.md#galaxy-companion-test)
 
 <a id="individual-farewell-source"></a>
 
 ## 2026-12-07 · 남은 별의 성장과 배웅 결정 근거
 
-프로젝트 담당자가 같은 종류의 별이 서로 다른 수로 남는 상황을 제기하고, 첫 배웅과 이후의 개별 배웅을 구분하는 제안을 승인했다. 승인 요청 원문은 “제안한 정책으로 정리해서 위키에 정리해줘”이다. [확정한 정책](dust-growth.md#individual-farewell) · [기존 마지막 관측 공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
+프로젝트 담당자가 같은 종류의 별이 서로 다른 수로 남는 상황을 제기하고, 첫 배웅과 이후의 개별 배웅을 구분하는 제안을 승인했다. 승인 요청 원문은 “제안한 정책으로 정리해서 위키에 정리해줘”이다. [확정한 정책](dust-growth-history.md#individual-farewell) · [기존 마지막 관측 공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
 
 ## 2026-12-06 · 작은 상점의 확장 카드
 
@@ -2732,7 +2740,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-06 · 초반 은하계 확장 비용
 
-프로젝트 담당자가 제보한 재화 적립 속도 차이와 첫 두 확장에 대한 테스트 승인, 테스트판 414 소스 `86b79049`, 기존 저장과 DEV 장면의 재접속 확인을 근거로 기록했다. [정책과 가격표](room-furniture.md#early-expansions) · [검증 결과](log-2026-12-01.md#early-expansion-test)
+프로젝트 담당자가 제보한 재화 적립 속도 차이와 첫 두 확장에 대한 테스트 승인, 테스트판 414 소스 `86b79049`, 기존 저장과 DEV 장면의 재접속 확인을 근거로 기록했다. [정책과 가격표](room-furniture-history.md#early-expansions) · [검증 결과](log-2026-12-01.md#early-expansion-test)
 
 ## 2026-12-06 · DEV 모드 전용 팝업
 
@@ -2749,7 +2757,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 - 2026-12-06 프로젝트 담당자가 오늘 논의한 성장 정책 전체와 엽서의 5% 빛 반응, 글자 고정을 공개 게임에 반영하도록 확정했다. [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087) · [성장 완료와 저장 처리](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/web/star-lifecycle.mjs) · [50종 회귀 검증](https://github.com/crazyjamy/dustgame/blob/ef386478adce413d2361d02a2074cdfb4908d668/tests/final-observation.test.mjs)
 - 기획 근거는 [전체 50종 공통 정책과 종류별 관측 소재](../raw/2026-12-06-final-observation/policy-ko.md)에 보관했다.
 - [한국어 원고](../raw/2026-12-06-final-observation/postcards-ko.md)와 [영어 원고](../raw/2026-12-06-final-observation/postcards-en.md)에 마지막 이야기, 이전 별의 앞면, 새 별의 뒷면, 루미의 천문 노트와 각 출처를 수록했다.
-- 게임의 50종 식별자와 양 언어 원고를 대조했다. 테스트판 400 소스에서 솔라의 한국어 엽서 앞뒷면과 관측 노트, 유로파의 영어 엽서 앞뒷면과 출처 링크를 브라우저에서 확인했다. 기존 자동 테스트 202개가 통과했다. [위키 정책](dust-growth.md#final-observation) · 테스트판 엽서 (비공개 링크 제거)
+- 게임의 50종 식별자와 양 언어 원고를 대조했다. 테스트판 400 소스에서 솔라의 한국어 엽서 앞뒷면과 관측 노트, 유로파의 영어 엽서 앞뒷면과 출처 링크를 브라우저에서 확인했다. 기존 자동 테스트 202개가 통과했다. [위키 정책](dust-growth-history.md#final-observation) · 테스트판 엽서 (비공개 링크 제거)
 
 <a id="settings-navigation-public"></a>
 
@@ -2813,7 +2821,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 두 버전 통일 후 테스트판 자동 검사 198개가 통과했다. 가구 23종의 Lv.1 제작 제한, Lv.2의 재료 부족·충족, 최초 제작 비용, 저장 복원과 무료 재장착을 확인했다.
 
-이전 비교 기록 · 테스트판 347의 소스 `458dde38`에서 장식 제작 레벨, 재료 조건, 제작·관리 버튼의 표시 분기를 대조했다. 테스트판에서 검토한 배치를 공개판의 23종 가구에 적용했다. 공개판 소스의 브라우저 검증에서 보관함 → 보유 설치물 → 나무 스툴 Lv.2 → 잎새 발판 제작·장착을 확인했다. 새로고침 뒤 장식 관리에서 장착 상태를 다시 확인했다. 자동 테스트 38개가 통과했다. 장식 테스트는 각 가구의 레벨과 재료 조건, 최초 제작 비용, 저장 복원과 무료 재장착을 확인한다. [공개 소스 변경](https://github.com/crazyjamy/dustgame/commit/f2b7660f7870221474f94ea7593c6c3d2fdd29dd) · [가구 장식 정책](room-furniture.md#furniture-customization)
+이전 비교 기록 · 테스트판 347의 소스 `458dde38`에서 장식 제작 레벨, 재료 조건, 제작·관리 버튼의 표시 분기를 대조했다. 테스트판에서 검토한 배치를 공개판의 23종 가구에 적용했다. 공개판 소스의 브라우저 검증에서 보관함 → 보유 설치물 → 나무 스툴 Lv.2 → 잎새 발판 제작·장착을 확인했다. 새로고침 뒤 장식 관리에서 장착 상태를 다시 확인했다. 자동 테스트 38개가 통과했다. 장식 테스트는 각 가구의 레벨과 재료 조건, 최초 제작 비용, 저장 복원과 무료 재장착을 확인한다. [공개 소스 변경](https://github.com/crazyjamy/dustgame/commit/f2b7660f7870221474f94ea7593c6c3d2fdd29dd) · [가구 장식 정책](room-furniture-history.md#furniture-customization)
 
 <a id="main-section-motion-source"></a>
 
@@ -2845,7 +2853,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-02 · 가구 꾸미기 요청과 확인 범위
 
-프로젝트 담당자가 적용 대상과 강화 후 이용 방향을 제시했다. 테스트판 312의 도안과 비용 및 검증 범위를 주제 문서에 기록했다. [요청 원문](../raw/2026-12-02-furniture-customization/request.md) · [방과 가구](room-furniture.md#furniture-customization)
+프로젝트 담당자가 적용 대상과 강화 후 이용 방향을 제시했다. 테스트판 312의 도안과 비용 및 검증 범위를 주제 문서에 기록했다. [요청 원문](../raw/2026-12-02-furniture-customization/request.md) · [방과 가구](room-furniture-history.md#furniture-customization)
 
 작업 중 게임 저장소의 로컬 `design-preview/`에 만든 가구 23종의 장식 전후 비교 그림을 옮겨 보관했다. 원문 자료가 아니라 작업 산출물이다. [장식 도안 그림 PNG](../raw/2026-12-02-furniture-customization/furniture-designs.png) · [SVG](../raw/2026-12-02-furniture-customization/furniture-designs.svg)
 
@@ -2891,13 +2899,13 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-01 · 링크 공유 미리보기 공개 빌드
 
-S41 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-share-preview/live-VERSION.json)이 빌드 **1.13.81-5bcf25d8**의 저장소 파일과 바이트 단위로 일치한다. [게임 변경](https://github.com/crazyjamy/dustgame/commit/5bcf25d887df1f32a28cc8a1f75033f91db7a12f) · [배포 기록](save-release.md#share-preview)
+S41 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-share-preview/live-VERSION.json)이 빌드 **1.13.81-5bcf25d8**의 저장소 파일과 바이트 단위로 일치한다. [게임 변경](https://github.com/crazyjamy/dustgame/commit/5bcf25d887df1f32a28cc8a1f75033f91db7a12f) · [배포 기록](save-release-history.md#share-preview)
 
 <a id="public-549dfa07"></a>
 
 ## 2026-12-01 · 공개 빌드 1.13.81-549dfa07 버전 파일
 
-S40 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-public-549dfa07/live-VERSION.json)을 보관했다. 게임 저장소 `main`의 `web/VERSION.json`(커밋 `9678085`)과 바이트 단위로 일치한다. 복사 방지 기록의 근거는 [게임 커밋 f72b469](https://github.com/crazyjamy/dustgame/commit/f72b46961782044ea803013257304e38845eab29)의 `web/dust.mjs`·`web/galaxy-theme.css` 변경이다. [배포 확인](save-release.md#public-549dfa07) · [복사 방지](design/principles.md#copy-guard)
+S40 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-public-549dfa07/live-VERSION.json)을 보관했다. 게임 저장소 `main`의 `web/VERSION.json`(커밋 `9678085`)과 바이트 단위로 일치한다. 복사 방지 기록의 근거는 [게임 커밋 f72b469](https://github.com/crazyjamy/dustgame/commit/f72b46961782044ea803013257304e38845eab29)의 `web/dust.mjs`·`web/galaxy-theme.css` 변경이다. [배포 확인](save-release-history.md#public-549dfa07) · [복사 방지](design/principles.md#copy-guard)
 
 ## 2026-12-01 · 탐험 수첩과 별빛 임무
 
@@ -2907,11 +2915,11 @@ S40 · 공개 주소에서 받은 [버전 파일](../raw/2026-12-01-public-549df
 
 ## 2026-11-30 · 모험 엽서 제목과 공통 UI
 
-S39 · 게임에서 가져온 [한·영 제목 원본](../raw/2026-11-30-postcard-titles/postcard-titles.mjs), [컴포넌트 가이드 원본](../raw/2026-11-30-postcard-titles/COMPONENT-GUIDE.md), 공개 주소에서 받은 [버전 파일](../raw/2026-11-30-postcard-titles/live-VERSION.json)을 보관했다. 위키의 제목 표는 별 ID와 항로 ID를 기준으로 원본과 대조했다. [게임 소스 커밋](https://github.com/crazyjamy/dustgame/commit/434e6564328c004b331f3bf77ba6dfb16444ef1c) · [배포 검증](save-release.md#postcard-release)
+S39 · 게임에서 가져온 [한·영 제목 원본](../raw/2026-11-30-postcard-titles/postcard-titles.mjs), [컴포넌트 가이드 원본](../raw/2026-11-30-postcard-titles/COMPONENT-GUIDE.md), 공개 주소에서 받은 [버전 파일](../raw/2026-11-30-postcard-titles/live-VERSION.json)을 보관했다. 위키의 제목 표는 별 ID와 항로 ID를 기준으로 원본과 대조했다. [게임 소스 커밋](https://github.com/crazyjamy/dustgame/commit/434e6564328c004b331f3bf77ba6dfb16444ef1c) · [배포 검증](save-release-history.md#postcard-release)
 
 ## 2026-11-30 · 디자인·라이선스 공개 빌드
 
-S38 · 공개 게임에서 받은 [버전 파일](../raw/2026-11-30-public-game-design/live-VERSION.json)이 빌드 **1.13.81-db864d7d**의 저장소 파일과 바이트 단위로 일치한다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46360603478) · [확인 범위](save-release.md#public-game-design)
+S38 · 공개 게임에서 받은 [버전 파일](../raw/2026-11-30-public-game-design/live-VERSION.json)이 빌드 **1.13.81-db864d7d**의 저장소 파일과 바이트 단위로 일치한다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46360603478) · [확인 범위](save-release-history.md#public-game-design)
 
 <a id="local-game-licenses"></a>
 
@@ -2931,7 +2939,7 @@ S35 · 프로젝트 담당자의 요청에 따라 게임 작업본의 [간격과
 
 ## 2026-11-30 · 화면 코멘트 반영 공개 배포
 
-S34 · `crazyjamy/dustgame` `main` `f31c42a`(소스 `40e8e83`) 공개 배포 후 공개 주소에서 받은 `VERSION.json` 원본. 저장소 파일과 바이트 단위로 같다. [라이브 버전 파일](../raw/2026-11-30-comment-release/live-VERSION.json) · [배포 결과](save-release.md#public-comment-release)
+S34 · `crazyjamy/dustgame` `main` `f31c42a`(소스 `40e8e83`) 공개 배포 후 공개 주소에서 받은 `VERSION.json` 원본. 저장소 파일과 바이트 단위로 같다. [라이브 버전 파일](../raw/2026-11-30-comment-release/live-VERSION.json) · [배포 결과](save-release-history.md#public-comment-release)
 
 ## 2026-11-30 · 로컬 화면 코멘트
 
@@ -2939,7 +2947,7 @@ S33 · 프로젝트 담당자가 로컬 테스트 화면에 단 코멘트 원본
 
 ## 2026-11-30 · 별자리 달력 공개 배포
 
-S32 · 달력의 가독성과 다음 행동 안내를 개선하고 공개 게임에 배포해 달라는 프로젝트 담당자의 요청을 근거로 기록했다. 320px 로컬 플레이와 공개 게임에서 확인한 범위는 배포 문서에 구분해 남겼다. 버전 JSON은 공개 주소에서 받은 원본이다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/048cca41bae3a05b69bb12f029effacb570ea262) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json) · [검증 범위](save-release.md#public-sky-calendar)
+S32 · 달력의 가독성과 다음 행동 안내를 개선하고 공개 게임에 배포해 달라는 프로젝트 담당자의 요청을 근거로 기록했다. 320px 로컬 플레이와 공개 게임에서 확인한 범위는 배포 문서에 구분해 남겼다. 버전 JSON은 공개 주소에서 받은 원본이다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/048cca41bae3a05b69bb12f029effacb570ea262) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json) · [검증 범위](save-release-history.md#public-sky-calendar)
 
 ## 2026-11-29 · 공개 빌드 표기
 
@@ -2947,13 +2955,13 @@ S31 · 공개 주소에서 받은 `VERSION.json` 원본. 빌드 `1.13.81-88f9a59
 
 ## 2026-11-29 · 게임 공개 배포
 
-S30 · `crazyjamy/dustgame` `main` `88f9a59` 공개 배포. `live-VERSION.json`은 공개 주소에서 받은 원본이다. `deploy-record.json`은 push·Actions·라이브 확인 결과를 전사한 기록이다. [공개 결과](save-release.md#platform-structure)
+S30 · `crazyjamy/dustgame` `main` `88f9a59` 공개 배포. `live-VERSION.json`은 공개 주소에서 받은 원본이다. `deploy-record.json`은 push·Actions·라이브 확인 결과를 전사한 기록이다. [공개 결과](save-release-history.md#platform-structure)
 
 근거 · [라이브 버전 파일](../raw/2026-11-29-public-release/live-VERSION.json) · [배포 기록 전사](../raw/2026-11-29-public-release/deploy-record.json)
 
 ## 2026-11-29 · 게임 저장소 구조 정리
 
-S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업로드, 이후 S30에서 공개)의 설정 파일과 안내 문서 사본. 빌드 1.13.81-notes-dec01. `verification.json`은 원본 파일이 아니라 이 작업의 도구 실행 결과를 전사한 기록이다. [구조와 확인 범위](save-release.md#platform-structure)
+S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업로드, 이후 S30에서 공개)의 설정 파일과 안내 문서 사본. 빌드 1.13.81-notes-dec01. `verification.json`은 원본 파일이 아니라 이 작업의 도구 실행 결과를 전사한 기록이다. [구조와 확인 범위](save-release-history.md#platform-structure)
 
 근거 · [패키지 설정](../raw/2026-11-29-platform-structure/package.json) · [Pages 워크플로](../raw/2026-11-29-platform-structure/pages.yml) · [모바일 개발 안내](../raw/2026-11-29-platform-structure/mobile-README.md) · [배포 안내](../raw/2026-11-29-platform-structure/DEPLOY.md) · [빌드 기록](../raw/2026-11-29-platform-structure/VERSION.json) · [검증 기록 전사](../raw/2026-11-29-platform-structure/verification.json)
 
@@ -2989,7 +2997,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 
 프로젝트 담당자의 최종 승인과 공개 저장소·GitHub Pages 조회를 근거로 빌드 **1.13.81-bd316faf**의 반영 범위를 확인했다. 반복 배경의 소스는 장식 연결선 4개를 제거한 근거이며, 브라우저에서 확인한 경로는 저장과 배포에 정리했다.
 
-[보관한 버전 파일](../raw/build-bd316faf/VERSION.json) · [반복 배경 SVG 소스](https://github.com/crazyjamy/dustgame/blob/bd316fafd4ae84c795132ca4522c1d631fefa9ea/assets/galaxy-stars.svg) · [라이브 버전](https://crazyjamy.github.io/dustgame/VERSION.json) · [검증 기록](save-release.md#public-background-lines)
+[보관한 버전 파일](../raw/build-bd316faf/VERSION.json) · [반복 배경 SVG 소스](https://github.com/crazyjamy/dustgame/blob/bd316fafd4ae84c795132ca4522c1d631fefa9ea/assets/galaxy-stars.svg) · [라이브 버전](https://crazyjamy.github.io/dustgame/VERSION.json) · [검증 기록](save-release-history.md#public-background-lines)
 
 ## 제니의 캐릭터 설정
 

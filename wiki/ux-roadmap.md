@@ -31,34 +31,34 @@
 | 2-2 · 출발 시간·보상·별빛 안내 | 공개 완료 | [2-2 공개 검증](log-2026-12-11.md#expedition-departure-public-22) |
 | 2-3 · 발견 임무·도안 단서 | 공개 완료 | [공개 커밋과 배포](log-2026-12-11.md#expedition-discoveries-public-25) |
 | 2-4 · 발견 완료와 재접속 | 세 장소 확인 완료 | [작은 소행성](log-2026-12-11.md#expedition-discoveries-24) · [감람석 능선·달의 바다](log-2026-12-11.md#expedition-discoveries-public-25) |
-| 2-5 · 반복 탐험과 경제 | 공개 코드 기준 검토 완료 | [150회 실행 결과 및 제안](currency-adventure.md#repeat-economy-25). 보상 조정은 미확정 |
-| 2-6 · 발견 완료 후 다음 행동 | 공개 완료 | [작은 소행성 세 상태와 귀환 경로](currency-adventure.md#repeat-ux-26). 재료 소진은 2-7에서 확인 |
-| 2-7 · 재료를 모두 쓴 뒤의 반복 탐험 | 공개 완료 | [2-7 재료 소진 검증](currency-adventure.md#repeat-ux-27). 다음 검증 후보는 실기기 터치·스크롤·안전 영역 | 
+| 2-5 · 반복 탐험과 경제 | 공개 코드 기준 검토 완료 | [150회 실행 결과 및 제안](currency-adventure-history.md#repeat-economy-25). 보상 조정은 미확정 |
+| 2-6 · 발견 완료 후 다음 행동 | 공개 완료 | [작은 소행성 세 상태와 귀환 경로](currency-adventure-history.md#repeat-ux-26). 재료 소진은 2-7에서 확인 |
+| 2-7 · 재료를 모두 쓴 뒤의 반복 탐험 | 공개 완료 | [2-7 재료 소진 검증](currency-adventure-history.md#repeat-ux-27). 다음 검증 후보는 실기기 터치·스크롤·안전 영역 | 
 | 2-8 · 공개판 탐험 실기기 점검 | 실기기 검증 대기 | [항목별 확인 상태](log-2026-12-11.md#expedition-physical-28). 공개 코드 점검 완료, iOS·Android 실기기 0건 |
 | 3 · 별 수집·성장 동기 | 3-1~3-5 진행 · 3-2·3-5 공개 반영 · 실기기 대기 | 다음 별과 성장 목표를 발견하는 경로. 3-3·3-4는 게임 변경 없는 테스트판·새 탭 검증이다. 2026-12-20 하위 행 기준으로 갱신(이전 표기: 제안) |
-| 3-1 · 다음 별과 성장 목표 | 공개 코드 점검 완료 | [상태별 점검](dust-growth.md#collection-growth-31). 3-2 후보는 전 종 발견 후 미완료 성장 안내 |
-| 3-2 · 전 종 발견 후 성장 목표 | 공개 완료 | [합치기·마지막 관측 상세 진입 검증](dust-growth.md#collection-growth-32) |
-| 3-3 · 성장 확정 후 목표 갱신 | 테스트판 실화면 확인 | [합치기·마지막 관측 확정 및 재접속](dust-growth.md#collection-growth-33) |
-| 3-4 · 게임 탭 종료 후 복원 | 일반 저장 모드 실화면 확인 | [두 차례 새 탭에서 성장 기록과 나리 추천 확인](dust-growth.md#collection-growth-34) |
-| 3-5 · 보관한 별을 꺼내 합치기 | 공개 배포 완료 · 테스트판 360px 경로 확인 | [솔라 복귀 후 나리 추천과 합치기 버튼 확인](dust-growth.md#collection-growth-35) |
+| 3-1 · 다음 별과 성장 목표 | 공개 코드 점검 완료 | [상태별 점검](dust-growth-history.md#collection-growth-31). 3-2 후보는 전 종 발견 후 미완료 성장 안내 |
+| 3-2 · 전 종 발견 후 성장 목표 | 공개 완료 | [합치기·마지막 관측 상세 진입 검증](dust-growth-history.md#collection-growth-32) |
+| 3-3 · 성장 확정 후 목표 갱신 | 테스트판 실화면 확인 | [합치기·마지막 관측 확정 및 재접속](dust-growth-history.md#collection-growth-33) |
+| 3-4 · 게임 탭 종료 후 복원 | 일반 저장 모드 실화면 확인 | [두 차례 새 탭에서 성장 기록과 나리 추천 확인](dust-growth-history.md#collection-growth-34) |
+| 3-5 · 보관한 별을 꺼내 합치기 | 공개 배포 완료 · 테스트판 360px 경로 확인 | [솔라 복귀 후 나리 추천과 합치기 버튼 확인](dust-growth-history.md#collection-growth-35) |
 | 4 · 별의 개성·애착·이야기 | 4-1~4-5 진행 · 4-2·4-3·4-5 공개 배포 · 실기기 대기 | 취향과 개별 기록이 다음 교감에 이어지는 경로. 4-4는 게임 변경 없는 영어 테스트판 검증이다. 2026-12-20 하위 행 기준으로 갱신(이전 표기: 점검 진행) |
-| 4-1 · 별 50종 개성·선호·교감 점검 | 공개 코드 50종 대조 완료 · 두 별 테스트판 360px 확인 | [전수 대조](dust-growth.md#bond-ux-41-audit) · [두 별 실화면](dust-growth.md#bond-ux-41) |
-| 4-2 · 선물 기억 본문 | 공개 완료 · 솔라·움브라 개별 대사 확인 | [공개 검증](dust-growth.md#bond-ux-45-public) |
-| 4-3 · 별 상세의 선호 선물 재료 | 공개 완료 · 기존 기록과 첫 발견 확인 | [공개 검증](dust-growth.md#bond-ux-45-public) |
-| 4-4 · 영어 선호 재료 재선물 | 테스트판 360px 확인 | [전날 기록·재료 차감·제작 안내·당일 완료](dust-growth.md#bond-ux-44) |
-| 4-5 · 공개 후보 통합 검증 | 공개 배포 및 360px 브라우저 확인 · 실기기 대기 | [공개 검증](dust-growth.md#bond-ux-45-public) |
+| 4-1 · 별 50종 개성·선호·교감 점검 | 공개 코드 50종 대조 완료 · 두 별 테스트판 360px 확인 | [전수 대조](dust-growth-history.md#bond-ux-41-audit) · [두 별 실화면](dust-growth-history.md#bond-ux-41) |
+| 4-2 · 선물 기억 본문 | 공개 완료 · 솔라·움브라 개별 대사 확인 | [공개 검증](dust-growth-history.md#bond-ux-45-public) |
+| 4-3 · 별 상세의 선호 선물 재료 | 공개 완료 · 기존 기록과 첫 발견 확인 | [공개 검증](dust-growth-history.md#bond-ux-45-public) |
+| 4-4 · 영어 선호 재료 재선물 | 테스트판 360px 확인 | [전날 기록·재료 차감·제작 안내·당일 완료](dust-growth-history.md#bond-ux-44) |
+| 4-5 · 공개 후보 통합 검증 | 공개 배포 및 360px 브라우저 확인 · 실기기 대기 | [공개 검증](dust-growth-history.md#bond-ux-45-public) |
 | 5 · 설치물·꾸미기·은하계 성장 | 공개 완료 · [5단계 공개 검증](log-2026-12-11.md#public-stage5) | 제작·배치·보관·강화가 공간과 별에 미치는 변화 |
-| 5-1 · 제작·배치·보관·재설치 | 공개 반영 | [보관 순서와 효과 표시](room-furniture.md#shelf-51) · [검증](log-2026-12-11.md#shelf-51) |
-| 5-2 · 설치물 강화 비용·효과·이야기 | 공개 반영 | [표시 기준](room-furniture.md#upgrade-52) · [강화·재접속](log-2026-12-11.md#upgrade-52) |
-| 5-3 · 장식 비교·제작·재장착 | 공개 반영 | [장식 관리](room-furniture.md#ornaments-53) · [온실·행성 고리 검증](log-2026-12-11.md#ornaments-53) |
-| 5-4 · 공간 이동·분산과 선호 가구 | 공개 반영 | [배치 기준](room-furniture.md#zones-54) · [분산·재접속](log-2026-12-11.md#zones-54) |
+| 5-1 · 제작·배치·보관·재설치 | 공개 반영 | [보관 순서와 효과 표시](room-furniture-history.md#shelf-51) · [검증](log-2026-12-11.md#shelf-51) |
+| 5-2 · 설치물 강화 비용·효과·이야기 | 공개 반영 | [표시 기준](room-furniture-history.md#upgrade-52) · [강화·재접속](log-2026-12-11.md#upgrade-52) |
+| 5-3 · 장식 비교·제작·재장착 | 공개 반영 | [장식 관리](room-furniture-history.md#ornaments-53) · [온실·행성 고리 검증](log-2026-12-11.md#ornaments-53) |
+| 5-4 · 공간 이동·분산과 선호 가구 | 공개 반영 | [배치 기준](room-furniture-history.md#zones-54) · [분산·재접속](log-2026-12-11.md#zones-54) |
 | 5-5 · 은하계 확장과 성장 이야기 | 공개 반영 | [확장 결과](design/screens.md#growth-55) · [이야기와 보상](log-2026-12-11.md#growth-55) |
 | 5-6 · 설치물과 성장 통합 검증 | 로컬 360px 단일 저장 확인 | [제작부터 귀환 보상까지](log-2026-12-11.md#integration-56) · 다음은 6단계 성장 구간별 수입과 지출 비교 |
 | 6 · 장기 성장 및 경제 | 공개 완료 | 성장 단계별 생산·소비·잉여와 선택지 |
-| 6-1 · 성장 구간별 수입과 지출 | 공개 코드 24개 조건 점검 | [골드 수입과 확장·강화 비교](currency-adventure.md#economy-61) · 다음은 후반 소수 배치와 최고 레벨 소비 경로 |
-| 6-2 · 마지막 확장과 최고 레벨 소비 경로 | 공개 코드 360px 화면 확인 | [반짝이 확장·공방 구매·보관 가구 강화](currency-adventure.md#economy-62) · 6-3 후보는 최고 레벨 지도에서 보유 설치물로 연결 |
+| 6-1 · 성장 구간별 수입과 지출 | 공개 코드 24개 조건 점검 | [골드 수입과 확장·강화 비교](currency-adventure-history.md#economy-61) · 다음은 후반 소수 배치와 최고 레벨 소비 경로 |
+| 6-2 · 마지막 확장과 최고 레벨 소비 경로 | 공개 코드 360px 화면 확인 | [반짝이 확장·공방 구매·보관 가구 강화](currency-adventure-history.md#economy-62) · 6-3 후보는 최고 레벨 지도에서 보유 설치물로 연결 |
 | 6-3 · 최고 레벨에서 보유 설치물로 이동 | 공개 반영 | [버튼 표시 기준](design/screens.md#economy-63) · [온실 강화 및 한영 재접속 검증](log-2026-12-11.md#economy-63) |
-| 6-4 · 마지막 확장과 소비 통합 검증 | 로컬 360px 한영 확인 | [두 결제 경로·가구 강화·공방·새 탭 복원](currency-adventure.md#economy-64) |
+| 6-4 · 마지막 확장과 소비 통합 검증 | 로컬 360px 한영 확인 | [두 결제 경로·가구 강화·공방·새 탭 복원](currency-adventure-history.md#economy-64) |
 | 6-5 · 공개 후보 통합 검증 및 배포 | 공개 완료 | [최종 확장과 설치물 관리 공개 검증](log-2026-12-11.md#economy-65) |
 | 7 · 전체 UX·디자인 시스템·모바일 | 진행 중 | 공통 컴포넌트·토큰 및 iOS·Android 터치·스크롤·안전 영역 |
 | 7-1 · 루미의 탐험 수첩 모바일 조작 | 공개 소스 로컬 빌드 360·390px 확인 | [탭·닫기·스크롤 및 기록 더 보기](log-2026-12-11.md#mobile-71). iOS·Android 실기기 대기 |
@@ -295,19 +295,19 @@
 
 ### 2026-12-18 · 11단계 별 50종 교감 반복 줄이기
 
-[일상 몸짓·대사 및 친구 후일담](dust-growth.md#bond11) · [600개 조합과 60장면 검증](sources.md#bond11). [공개 50 반영 완료](release-history.md#bond50) · [공개판 재검증](sources.md#bond50).
+[일상 몸짓·대사 및 친구 후일담](dust-growth-history.md#bond11) · [600개 조합과 60장면 검증](sources.md#bond11). [공개 50 반영 완료](release-history.md#bond50) · [공개판 재검증](sources.md#bond50).
 
 <a id="economy1010"></a>
 
 ### 2026-12-18 · 10-10 마지막 재료 선택 공개 완료
 
-[10-9 선택 경로](room-furniture.md#economy109)를 공개 48에서 재검사했다. 작은 화면에서도 선물과 제작이 함께 보이도록 선택 영역을 스크롤한다. 가격과 보상은 유지했다. [공개 49](release-history.md#economy1010) · [검증](sources.md#economy1010)
+[10-9 선택 경로](room-furniture-history.md#economy109)를 공개 48에서 재검사했다. 작은 화면에서도 선물과 제작이 함께 보이도록 선택 영역을 스크롤한다. 가격과 보상은 유지했다. [공개 49](release-history.md#economy1010) · [검증](sources.md#economy1010)
 
 <a id="economy109"></a>
 
 ### 2026-12-18 · 10-9 선물·장식 검증 완료 · 공개 승인 대기
 
-[두 선택과 재접속](room-furniture.md#economy109) · [장기 수급 비교](currency-adventure.md#economy108). 테스트판 771b401에서 npm test 1,096개 통과. 현재 수치로 10-8 두 커밋만 공개 후보로 권장한다. 180일 지정 관측 모델에서 영입 후 선호 선물은 355회 늘고 장식은 37회 줄었다. 하루 3회 이상 접속 시 후반 잔액도 늘어 추가 보상 확대는 보류한다.
+[두 선택과 재접속](room-furniture-history.md#economy109) · [장기 수급 비교](currency-adventure-history.md#economy108). 테스트판 771b401에서 npm test 1,096개 통과. 현재 수치로 10-8 두 커밋만 공개 후보로 권장한다. 180일 지정 관측 모델에서 영입 후 선호 선물은 355회 늘고 장식은 37회 줄었다. 하루 3회 이상 접속 시 후반 잔액도 늘어 추가 보상 확대는 보류한다.
 
 공개 47 da06a96 기준 로컬 사본에서 def525d와 771b401의 누적 변경을 3방향으로 비교했다. web/dust.mjs 첫 import 블록 충돌 한 곳은 공개 전용 가져오기와 버전 값을 유지하고 economy-support 모듈을 추가했다. 기존 귀환 테스트 5개는 수령 전까지 생산 정지를 기대해 실패했다. def525d에 포함된 tests/trip-gold-clock.test.mjs를 함께 적용해 예정 귀환부터 생산하는 기준으로 1,075개 통과, 실패·생략 0개를 확인했다. 빌드와 360px 두 선택·재접속도 통과했다. 실제 공개 시 승인 범위만 순서대로 적용하고 공개 빌드에서 다시 확인한다. 이번에는 게임 저장소와 배포를 변경하지 않았다.
 
@@ -315,13 +315,13 @@
 
 ### 2026-12-18 · 10-8 테스트판 검증 · 공개 48 (12-21 사후 승인)
 
-[원정·재접속·회귀 검증](sources.md#economy108) · [경제 비교](currency-adventure.md#economy108). 2026-12-21 확인: 이 변경은 승인 없이 [공개 48](release-history.md#public48)로 배포됐고, 같은 날 프로젝트 담당자가 사후 승인했다([QA-018](qa-2026-12.md)). 아래 ‘공개 전’ 검토는 당시 계획이다. 지정 관측 부족과 저빈도 성장은 개선됐다. 공개 전에는 선물 우선과 제작 강행의 모바일 경로, 장식 감소와 후반 골드 누적을 검토한다. 공개 결정은 별도다.
+[원정·재접속·회귀 검증](sources.md#economy108) · [경제 비교](currency-adventure-history.md#economy108). 2026-12-21 확인: 이 변경은 승인 없이 [공개 48](release-history.md#public48)로 배포됐고, 같은 날 프로젝트 담당자가 사후 승인했다([QA-018](qa-2026-12.md)). 아래 ‘공개 전’ 검토는 당시 계획이다. 지정 관측 부족과 저빈도 성장은 개선됐다. 공개 전에는 선물 우선과 제작 강행의 모바일 경로, 장식 감소와 후반 골드 누적을 검토한다. 공개 결정은 별도다.
 
 <a id="economy107"></a>
 
 ### 2026-12-18 · 10-7 경제 개선안 정리 완료 · 정책 승인 전
 
-[여섯 영역 최종 제안](currency-adventure.md#economy107) · [공개 47 비교 근거](sources.md#economy107)
+[여섯 영역 최종 제안](currency-adventure-history.md#economy107) · [공개 47 비교 근거](sources.md#economy107)
 
 승인한 항목만 다음 단계에서 검증한다. 먼저 취향 발견 후 탐험 연결과 마지막 재료 선택을 확인한다. 이어 예정 귀환 후 생산 재개와 먼 하늘 시간 변경을 분리해 검증한다. 마지막으로 모아 영입 후 골드·할인과 전체 조합을 비교한다. 기존 저장·중복 수령·미영입 진행·장식 감소·후반 잔액을 확인한 뒤 공개 여부를 별도로 결정한다.
 
@@ -329,7 +329,7 @@
 
 ### 2026-12-18 · 10-6 별자리 지정 원정·반복 보상 비교 완료
 
-[4개 방식의 시간과 보상](currency-adventure.md#economy106) · [완성 후 수령 상한](monthly-constellations.md#economy106) · [검증 근거](sources.md#economy106)
+[4개 방식의 시간과 보상](currency-adventure-history.md#economy106) · [완성 후 수령 상한](monthly-constellations.md#economy106) · [검증 근거](sources.md#economy106)
 
 10-7에서는 10-2~10-6 결과를 종합해 첫 수령·지정 관측 비용·귀환 생산 재개·선물 재고 안내·먼 하늘 소요 시간의 유지 또는 변경 후보를 비교한다. 정책 변경은 미확정이다.
 
@@ -337,7 +337,7 @@
 
 ### 2026-12-18 · 10-5 확장·강화와 장식 재료 경쟁 비교 완료
 
-[비용과 선물 경쟁](currency-adventure.md#economy105) · [가격 검사와 시뮬레이션](sources.md#economy105)
+[비용과 선물 경쟁](currency-adventure-history.md#economy105) · [가격 검사와 시뮬레이션](sources.md#economy105)
 
 다음 10-6은 별자리 지정 원정과 반복 탐험의 보상 균형을 검토한다. 10-5에서 비교한 가격과 잔량 안내는 변경하지 않았다.
 
@@ -345,7 +345,7 @@
 
 ### 2026-12-18 · 10-4 탐험과 선호 선물 비교 완료
 
-[시간 대비 보상·생산 중단·재료별 부족](currency-adventure.md#economy104) · [실행 근거](sources.md#economy104)
+[시간 대비 보상·생산 중단·재료별 부족](currency-adventure-history.md#economy104) · [실행 근거](sources.md#economy104)
 
 10-5에서 설치물 제작·강화와 은하계 확장 비용을 비교하고 장식까지 만들 때 선물 재고에 미치는 영향을 확인한다. 선물 재료별 안내와 귀환 시 생산 재개 안내는 검토 중이다.
 
@@ -353,7 +353,7 @@
 
 ### 2026-12-18 · 10-3 골드와 반짝이 조정안 비교 완료
 
-[현행과 후보안 비교](currency-adventure.md#economy103) · [실행 근거](sources.md#economy103)
+[현행과 후보안 비교](currency-adventure-history.md#economy103) · [실행 근거](sources.md#economy103)
 
 다음 10-4는 탐험 장소별 시간 대비 보상과 파견 중 생산 손실, 선물 재료 부족을 비교하는 단계다. 10-3 후보안은 검토 중이며 공개판 기준은 유지한다.
 
@@ -361,7 +361,7 @@
 
 ### 2026-12-18 · 10-2 장기 재화 수급 비교 완료
 
-[30·90·180일 수급과 부족 조건](currency-adventure.md#economy102) · [검증 범위와 시드별 기록](sources.md#economy102)
+[30·90·180일 수급과 부족 조건](currency-adventure-history.md#economy102) · [검증 범위와 시드별 기록](sources.md#economy102)
 
 10-3 검토 후보는 하루 1회 접속의 확장 지연, Lv.100 이후 골드 잔액과 지정 관측 빈도별 반짝이 부족이다. 가격·생산량 변경은 미확정이다.
 
@@ -369,7 +369,7 @@
 
 ### 2026-12-18 · 10-1 공개 47 재화 획득처·소비처 점검 완료
 
-[골드·반짝이·재료 15종](currency-adventure.md#economy101) · [검증 범위](sources.md#economy101)
+[골드·반짝이·재료 15종](currency-adventure-history.md#economy101) · [검증 범위](sources.md#economy101)
 
 10-2 제안은 30·90·180일 수급 비교다. 수령 빈도와 파견 중 생산 손실, 결제 선택, 선물·제작 간 재고 경쟁을 나누어 본다. 수치 조정은 미확정이다.
 
@@ -399,7 +399,7 @@
 
 ### 2026-12-18 · 9-5 보관함 첫 이야기 추천 설계 완료 · 9-6 테스트 적용 승인
 
-[주 1회와 매일 이용 비교](dust-growth.md#growth95) · [나리 별 단서와 보관함 화면 설계](nari-missions.md#growth95) · [재현 자료](sources.md#growth95)
+[주 1회와 매일 이용 비교](dust-growth-history.md#growth95) · [나리 별 단서와 보관함 화면 설계](nari-missions.md#growth95) · [재현 자료](sources.md#growth95)
 
 12·24마리에서 첫 화를 더 열 수 있었지만 꺼내기와 재보관 동작이 늘었다. 다음 검증은 사용자가 두 별을 직접 확인하고 꺼낸 뒤, 기존 합치기를 별도로 확정하는 흐름에 집중한다. 게임 코드와 공개판은 유지했다.
 
@@ -407,7 +407,7 @@
 
 ### 2026-12-18 · 9단계 장기 성장 균형 점검 완료
 
-[배치 상한별 결과](dust-growth.md#growth9) · [모의 저장 80개와 재현 조건](sources.md#growth9)
+[배치 상한별 결과](dust-growth-history.md#growth9) · [모의 저장 80개와 재현 조건](sources.md#growth9)
 
 | 점검 | 결과 |
 |---|---|

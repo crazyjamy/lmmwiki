@@ -143,11 +143,11 @@ def link_rows(content):
     return re.sub(r'<p>(.*?)</p>', row, head) + sep + rest
 
 
-# 첫 화면에서 맨 위에 보여 줄 최근 소식 수
-HOME_RECENT = 6
-# 첫 화면에서 길잡이로 먼저 보여 줄 구역(이 순서). 나머지 날짜별 구역은 '지난 소식'에 접어 둔다.
-HOME_LEAD = ['주제별-문서']
-HOME_TAIL = ['디자인-시스템', '관리-문서', '한눈에-보기']
+# 첫 화면에 보여 줄 최근 소식 수와 차기 기획 시안 수. 나머지는 접어 둔다.
+HOME_RECENT = 8
+HOME_DRAFTS = 3
+# 첫 화면에 카드 목록으로 펼쳐 두는 구역. wiki/index.md의 제목을 바꾸면 함께 고친다.
+HOME_DOCS = ['게임-기획', '디자인-가이드', '운영과-기록']
 
 
 def top_level_blocks(fragment):
@@ -167,39 +167,37 @@ def top_level_blocks(fragment):
 
 
 def home_layout(content):
-    """첫 화면: 주제별 문서 → 최근 소식 → 안내 구역 → 접힌 지난 소식 순으로 다시 놓는다.
+    """첫 화면: 문서 목록은 펼쳐 두고, 차기 기획 시안과 최근 업데이트는 앞부분만 보인 뒤 접는다.
 
-    wiki/index.md는 새 소식을 맨 위에 추가하는 방식 그대로 두고, 화면 배치만 바꾼다.
-    지난 소식의 제목은 h3로 낮춰 오른쪽 목차에서 빼고, id는 그대로 둔다.
+    wiki/index.md는 새 소식을 '최근 업데이트' 맨 위에 추가하는 방식 그대로 두고, 화면 배치만 바꾼다.
     """
-    title, sep, rest = content.partition('</h1>')
-    title += sep
-    head, _, rest = rest.partition('<h2')
-    sections = {}
-    order = []
-    for chunk in re.split(r'(?=<h2 )', '<h2' + rest if rest else ''):
-        anchor = re.match(r'<h2 id="([^"]+)"', chunk)
-        if anchor:
-            sections[anchor.group(1)] = chunk
-            order.append(anchor.group(1))
-    blocks = top_level_blocks(head)
-    recent, older = blocks[:HOME_RECENT], blocks[HOME_RECENT:]
-    log_href = 'wiki/log.html'
-    parts = [title, *(sections.pop(k) for k in HOME_LEAD if k in sections)]
-    parts.append(
-        '<h2 id="최근-소식">최근 소식</h2>\n' + ''.join(recent)
-        + f'<p class="more-link"><a href="{log_href}">전체 변경 기록 보기</a></p>\n'
+    head, *chunks = re.split(r'(?=<h2 )', content)
+    sections = {re.match(r'<h2 id="([^"]+)"', c).group(1): c for c in chunks}
+    missing = {'차기-기획-시안', '최근-업데이트', *HOME_DOCS} - sections.keys()
+    if missing:
+        raise ValueError(f'첫 화면 구역을 찾지 못했습니다: {sorted(missing)}')
+    for name in HOME_DOCS:
+        sections[name] = sections[name].replace(f'<h2 id="{name}"', f'<h2 id="{name}" class="home-docs"', 1)
+
+    def folded(label, body):
+        return f'<details class="home-archive"><summary>{label}</summary>\n{body}</details>\n'
+
+    title, end, body = sections['차기-기획-시안'].partition('</h2>\n')
+    drafts = top_level_blocks(body)
+    drafts = title + end + ''.join(drafts[:HOME_DRAFTS]) + folded('이전 시안 펼치기', ''.join(drafts[HOME_DRAFTS:]))
+
+    title, end, body = sections['최근-업데이트'].partition('</h2>\n')
+    first, close, older = body.partition('</ul>')
+    lead, *items = re.split(r'(?=<li>)', first)
+    recent = title + end + lead + ''.join(items[:HOME_RECENT]) + close
+    recent += '<p class="more-link"><a href="wiki/log.html">전체 변경 기록 보기</a></p>\n'
+    old = '<ul>\n' + ''.join(items[HOME_RECENT:]) + '</ul>' + older
+    rest = [n for n in sections if n not in {'처음-읽는-순서', '차기-기획-시안', '최근-업데이트', *HOME_DOCS}]
+    old += ''.join(re.sub(r'<(/?)h2\b', r'<\1h3', sections[n]) for n in rest)
+    return (
+        head + sections.get('처음-읽는-순서', '') + ''.join(sections[n] for n in HOME_DOCS)
+        + recent + drafts + folded('지난 소식 펼치기', old)
     )
-    parts += [sections.pop(k) for k in HOME_TAIL if k in sections]
-    archived = [sections[k] for k in order if k in sections]
-    if older or archived:
-        demoted = [re.sub(r'<(/?)h2\b', r'<\1h3', s) for s in archived]
-        parts.append(
-            '<h2 id="지난-소식">지난 소식</h2>\n'
-            '<details class="home-archive"><summary>지난 소식 펼치기</summary>\n'
-            + ''.join(older) + ''.join(demoted) + '</details>\n'
-        )
-    return ''.join(parts)
 
 
 def page_sidebar(destination, sections=()):
@@ -212,8 +210,11 @@ def page_sidebar(destination, sections=()):
             current = destination == target
             # 월별 QA 해결 이력은 메뉴에 따로 두지 않고 QA 문서 아래에 속한 것으로 표시한다
             inside = key == 'wiki/qa.md' and re.fullmatch(r'qa-\d{4}-\d\d\.html', destination.name)
-            inside = inside or (key == 'wiki/design/fairies.md' and destination.name.startswith('fairies-'))
-            inside = inside or (key == 'wiki/design/bond.md' and destination.name.startswith('bond-'))
+            # 접어 두는 이력 문서(bond-history, fairies-art-history 등)도 본 문서에 속한 것으로 표시한다
+            inside = inside or (
+                target.parent == destination.parent and destination.stem.startswith(target.stem + '-')
+                and destination.stem.endswith('-history')
+            )
             attr = ' aria-current="page"' if current or inside else ''
             parts.append(f'<li><a href="{href}"{attr}>{label}</a>')
             if current and sections and len(sections) <= SIDEBAR_SECTIONS_MAX:
