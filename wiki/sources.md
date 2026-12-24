@@ -101,6 +101,17 @@
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="guide-review-8"></a>
+
+## 2026-12-24 · 루미와 나리의 성격별 대기와 보상 반응
+
+[게임 3c98078](https://github.com/crazyjamy/dustgame/commit/3c9807811019b5e83bb82cd8cf38a657c56d9951) · [게임 화면](design/art-icons.md#guide-review-8) · [검사 출력](../raw/2026-12-24-guide-personality/results.txt)
+
+- `npm test` 1,224건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10건 통과. Vercel 성공 후 게임 번들 이름과 변경한 CSS 내용을 대조했다.
+- 일반 테스트판에서 격리된 저장으로 게임을 시작했다. `scripts/check-guide-depth.mjs` 4조건에서 10초간 41시점을 비교했다. 머리와 두 발이 몸통에서 떨어지지 않았고 버튼 중심은 고정됐다. 동작 줄이기와 효과 간소화에서는 새 동작이 없었다.
+- [루미 검사](../raw/2026-12-24-guide-personality/lumi8.mjs) 6건 통과. 탐험 귀환 보상 수령 후 보고서를 닫으면 고개와 날개가 함께 움직였다. 수령하지 않고 닫거나 저장에 실패하면 귀환 동작이 없었다. [나리 검사](../raw/2026-12-24-guide-personality/nari8.mjs) 4건 통과. 첫 이야기 보상 후 방에서 박수 두 번과 윙크를 확인했다. 새로고침 뒤 수령 기록과 동작 종료 상태를 확인했다.
+- [별 조작](../raw/2026-12-24-nari-intro/postnari24.mjs) 1·9·24·50개 방 및 `scripts/check-nari-motion.mjs` 팝업 7조건 통과. 로컬 빌드의 iOS 시뮬레이터 Safari에서 두 요정의 고개 변화와 버튼 위치를 확인했다. 실제 기기 체감과 장시간 성능은 미확인이다. 정식판과 보상 규칙은 유지했다.
+
 <a id="moa-crest"></a>
 
 ## 2026-12-24 · 모아의 기본 불꽃과 골드 수령 동작
