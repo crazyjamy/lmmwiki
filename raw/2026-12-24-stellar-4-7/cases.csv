@@ -1,0 +1,151 @@
+species,route,title,afterword
+crumb,bookshelf,"잎에 남긴 동그라미",false
+crumb,window,"러그에 가져갈 온기",true
+crumb,moonpath,"두 번 꾹, 별 하나",false
+soot,bookshelf,"잎맥에 걸려 멈춘 날",false
+soot,window,"한 바퀴는 집에서",false
+soot,moonpath,"이번 판은 달이 이겼어",true
+pink,bookshelf,"잎 뒤에서 둘이 빼꼼",true
+pink,window,"볼까지는 못 가렸어",false
+pink,moonpath,"달 뒤에 비워 둔 자리",false
+puff,bookshelf,"바람 종에 가르쳐 줄 박자",false
+puff,window,"창틀을 두드리는 바람",true
+puff,moonpath,"눈으로 듣는 합주",false
+violet,bookshelf,"잎 그늘에서 깜박",false
+violet,window,"세 번만 숨을 쉬려다가",false
+violet,moonpath,"별 하나로 눈을 가리고",true
+star,bookshelf,"사각, 한 걸음 더",false
+star,window,"빛이 지나간 뒤의 바닥",false
+star,moonpath,"한참을 마주 본 별",true
+milk,bookshelf,"조금만 더, 이 잎에서",true
+milk,window,"눈꺼풀에 덮은 햇살",false
+milk,moonpath,"구름 담요 한 귀퉁이",false
+toast,bookshelf,"아침 인사의 답은 풀잎",true
+toast,window,"새도 내 인사를 봤어",false
+toast,moonpath,"달에게 맡긴 아침 인사",false
+sprout,bookshelf,"내 옆에서 자란 그림자",true
+sprout,window,"햇살이 한 칸 앞서",false
+sprout,moonpath,"눈을 깜박여도 선물",false
+moss,bookshelf,"아직 비워 둔 모퉁이",true
+moss,window,"주머니를 열면 창가 냄새",false
+moss,moonpath,"천천히 이은 귀갓길",false
+cloud,bookshelf,"잠깐 쉬어 간 잎맥",true
+cloud,window,"기대앉아 보던 빛",false
+cloud,moonpath,"묻고 싶은 말도 잠깐 쉬어",false
+peach,bookshelf,"나뭇잎이 흔들어 준 낮잠",true
+peach,window,"복숭앗빛 눈꺼풀",false
+peach,moonpath,"구름 한 장을 나눠 덮자",false
+mint,bookshelf,"잎 아래 먼저 건넨 손",false
+mint,window,"창 안에서 먼저 손을 흔들면",false
+mint,moonpath,"달빛으로 돌아올 안부",true
+coral,bookshelf,"숲에서 새어 나온 웃음",false
+coral,window,"햇살을 놓칠 때마다",true
+coral,moonpath,"별이랑 눈싸움한 얘기",false
+clover,bookshelf,"잎을 뒤집어 찾은 행운",true
+clover,window,"바람 대신 챙긴 향기",false
+clover,moonpath,"별을 이으니 우리 집",false
+snow,bookshelf,"발밑에서 난 사각 소리",false
+snow,window,"겨울 창가에 번진 빛",false
+snow,moonpath,"찬 밤에 가벼워진 마음",true
+dew,bookshelf,"이슬이 쉬어 간 잎",false
+dew,window,"눈 뜨면 다른 풍경",false
+dew,moonpath,"달구름에 또르르",true
+tangerine,bookshelf,"말 대신 내민 초록 한 장",false
+tangerine,window,"고개를 갸웃한 내 관객",true
+tangerine,moonpath,"달이 웃은 걸까?",false
+night,bookshelf,"숨은 곳을 아는 그림자",false
+night,window,"집 앞까지 마중 나온 햇살",true
+night,moonpath,"불 꺼진 뒤의 눈싸움",false
+opal,bookshelf,"무늬가 바뀌는 모퉁이",false
+opal,window,"모양 없는 기념품",false
+opal,moonpath,"아직 이름을 붙이지 마",true
+linen,bookshelf,"담요의 올을 닮은 길",true
+linen,window,"햇살 한 폭을 펼치면",false
+linen,moonpath,"마음의 주름이 펴지는 밤",false
+cookie,bookshelf,"짧은 낮잠 한 조각",false
+cookie,window,"눈 감고 다녀온 먼 길",true
+cookie,moonpath,"쿠션을 닮은 달구름",false
+puddle,bookshelf,"풀잎 한 장이 건너왔어",true
+puddle,window,"유리에 뜬 내 얼굴",false
+puddle,moonpath,"달에 띄운 한 줄",false
+breeze,bookshelf,"그림자보다 늦게 숨었어",false
+breeze,window,"한 칸쯤 앞서 가도 돼",true
+breeze,moonpath,"눈싸움은 딱 한 번만 더",false
+honey,bookshelf,"다음 산책을 위한 빈칸",true
+honey,window,"담아 오고 싶던 바람",false
+honey,moonpath,"별 사이로 난 우리 집 길",false
+ash,bookshelf,"길은 끝나도 사각사각",false
+ash,window,"빛이 지운 바닥색",true
+ash,moonpath,"대답 없이도 가벼워",false
+bubble,bookshelf,"잎사귀에 둥실 누워",false
+bubble,window,"창가에서 떠난 꿈 여행",true
+bubble,moonpath,"손에 안 잡히는 이불",false
+petal,bookshelf,"인사를 접어 둔 풀잎",true
+petal,window,"창에 비친 분홍빛 인사",false
+petal,moonpath,"꽃갈피 사이에 끼울 답장",false
+sesame,bookshelf,"깨알만 한 숨바꼭질",false
+sesame,window,"작은 발로 쫓은 햇살",false
+sesame,moonpath,"지고 나서 받은 반짝이",true
+cocoa,bookshelf,"돌아가는 길은 잎 뒷면에",false
+cocoa,window,"창가 향 한 모금",false
+cocoa,moonpath,"컵받침 곁으로 가는 지도",true
+lemon,bookshelf,"잎 위에 귀를 기울이면",false
+lemon,window,"레몬빛이 옮겨 간 자리",true
+lemon,moonpath,"별 하나에 건넨 물음",false
+lavender,bookshelf,"바람이 재워 준 오후",false
+lavender,window,"눈꺼풀에 내려앉은 오후",true
+lavender,moonpath,"달구름 위의 쉼표",false
+seafoam,bookshelf,"잎 한 장의 답례",false
+seafoam,window,"창 너머에서 고개를 갸웃",false
+seafoam,moonpath,"달을 거쳐 네 창까지",true
+chestnut,bookshelf,"내 가시까지 숨었을까?",false
+chestnut,window,"잡으려면 또 한 칸",false
+chestnut,moonpath,"눈을 깜박인 건 나였어",true
+lily,bookshelf,"잎 뒷면에 그린 갈림길",false
+lily,window,"주머니에 남은 창가 내음",false
+lily,moonpath,"별을 작게 불러 본 밤",true
+butterfly,bookshelf,"날개를 접고 걸은 길",false
+butterfly,window,"리본처럼 길어진 햇살",true
+butterfly,moonpath,"날개가 가벼워진 밤",false
+sugar,bookshelf,"모서리까지 받쳐 준 잎",false
+sugar,window,"설탕별의 달콤한 낮잠",false
+sugar,moonpath,"달구름은 모서리도 포근해",true
+mushroom,bookshelf,"흙 위에서 받은 첫인사",false
+mushroom,window,"유리 한 장 사이의 우리",true
+mushroom,moonpath,"답장은 창가에서 기다릴게",false
+aurora,bookshelf,"잎에 가려도 보이는 것",false
+aurora,window,"잡을 때마다 달라지는 빛",true
+aurora,moonpath,"이번엔 별이 더 오래 봤어",false
+comet,bookshelf,"꼬리처럼 이어 그린 길",false
+comet,window,"빈 주머니를 따라온 향기",false
+comet,moonpath,"별 끝에서 우리 집까지",true
+lullaby,bookshelf,"잎맥을 따라 들린 자장가",false
+lullaby,window,"빛이 움직이는 동안",false
+lullaby,moonpath,"조용히 곁을 내준 별",true
+ripple,bookshelf,"흔들리는 잎에 몸을 맡겨",false
+ripple,window,"눈 감으면 퍼지는 꿈",true
+ripple,moonpath,"구름 담요 끝이 닿는 곳",false
+flame,bookshelf,"내 손에 건네준 이파리",false
+flame,window,"집에 가면 네게 먼저",true
+flame,moonpath,"안부를 듣고 밝아진 달",false
+pearl,bookshelf,"숲이 먼저 웃은 날",false
+pearl,window,"쫓다 보니 집 앞이야",false
+pearl,moonpath,"별이 나눠 준 한 톨",true
+dandelion,bookshelf,"다음에 내려앉을 빈칸",true
+dandelion,window,"씨앗은 바람을 담고 싶어",false
+dandelion,moonpath,"떠돌다 찾아낸 집 모양",false
+mist,bookshelf,"안개 속에서도 들리는 길",false
+mist,window,"흐린 유리 너머 바닥빛",false
+mist,moonpath,"안개처럼 풀린 물음",true
+ribbon,bookshelf,"잎사귀에 풀어 놓은 낮잠",false
+ribbon,window,"매듭도 느슨해지는 햇살",true
+ribbon,moonpath,"함께 덮을 만큼 긴 구름",false
+acorn,bookshelf,"도토리 모자 아래서 인사",false
+acorn,window,"유리에 비친 모자에게",false
+acorn,moonpath,"오늘 달에게 네 얘길 했어",true
+echo,bookshelf,"사각사각, 숲의 웃음소리",false
+echo,window,"끝까지 따라온 햇살",true
+echo,moonpath,"다음 판에 대답할게",false
+rainbow,bookshelf,"잎 뒷면의 무늬 수첩",true
+rainbow,window,"비 갠 창가의 냄새",false
+rainbow,moonpath,"우리 은하계를 닮은 점들",false

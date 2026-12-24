@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-7"></a>
+
+## 2026-12-24 · 4-7 별이 부친 안부
+
+기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-7) · [변경 기록](log.md#stellar-4-7)
+
+- 공개 79 [화면과 정산](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/star-trips.mjs) · [엽서와 후일담](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust-life.mjs) · [귀환 이력](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/expedition-history.mjs). 로컬 공개 78과 공개 79 사이에 시안에서 가져온 계산 모듈 변경은 없었다.
+- [단일 HTML](../raw/2026-12-24-stellar-4-7/letters-4-7.html) · [상태 연결](../raw/2026-12-24-stellar-4-7/model.js). 기존 은하계 배경·별 3종 원화·눈 모션에 시안용 몸짓을 더했다. 은하계 70, 별 네 개체, 첫 이야기 열람, 솔라 옛 엽서와 밤이 귀환을 설정했다. 보유 제한은 없다. 별자리 탭은 오리온자리 원문 예시다. 시안 전용 브라우저 저장을 쓴다. 실제 저장 이전, 합치기, 별자리 적립, 퀘스트·빛 정산과 가구 배치는 범위 밖이다.
+- [계산 검사](../raw/2026-12-24-stellar-4-7/audit.cjs) · [150건 목록](../raw/2026-12-24-stellar-4-7/cases.csv) · [화면 검사](../raw/2026-12-24-stellar-4-7/verify.cjs) · [결과](../raw/2026-12-24-stellar-4-7/results.txt). 자료 폴더 복사본에서 GAME 환경 변수를 의존성이 설치된 게임 저장소 절대 경로로 두고 node audit.cjs와 node verify.cjs를 실행한다. Chrome 모의 화면 320×568, 390×844, 820×1024에서 초기 비교, 전시와 해제, 저장 복원, 외출 중 반응 억제, 귀환, 가로 넘침과 외부 요청을 검사했다. 실기기·사용자 검사는 진행하지 않았다.
+
 <a id="stellar-4-6"></a>
 
 ## 2026-12-24 · 4-6 함께 읽은 밤 실험
