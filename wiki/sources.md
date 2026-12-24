@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-8"></a>
+
+## 2026-12-24 · 4-8 나리의 작은 관측실
+
+기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-8) · [변경 기록](log.md#stellar-4-8)
+
+- 공개 79 [나리 화면과 받을 보상](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust.mjs#L3865) · [첫 안내](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/nari-journey.mjs) · [부탁과 한국 날짜](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust-life.mjs#L170) · [설치물 조건](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/furniture-quests.mjs) · [귀환](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/star-trips.mjs). 시안에서 가져온 계산 모듈은 로컬 공개 78과 공개 79가 같다.
+- [단일 HTML](../raw/2026-12-24-stellar-4-8/nari-4-8.html) · [상태 연결](../raw/2026-12-24-stellar-4-8/model.js). 은하계 25, 3종 4개체, 귀환 5회, 모험 엽서 4장, 한국 시간 12월 24일 21시로 시작한다. 보유 상한은 설정하지 않았다. 기존 나리·별 원화, 눈 모션, 은하계 배경을 활용했다. 별 배치는 단순 좌표 예시다. 기존 은하계 장 보상, 설치물 공간 검사, 전체 성장 화면, 실제 오프라인 정산은 재현하지 않았다. 날짜 이동은 부탁을 다시 계산하기 위한 시안 기능이다.
+- [계산 검사](../raw/2026-12-24-stellar-4-8/audit.cjs) · [조건표](../raw/2026-12-24-stellar-4-8/missions.csv) · [화면 검사](../raw/2026-12-24-stellar-4-8/verify.cjs) · [결과](../raw/2026-12-24-stellar-4-8/results.txt). 복사본에서 GAME 환경 변수를 의존성이 설치된 게임 저장소 경로로 두고 node audit.cjs와 node verify.cjs를 실행한다. 추가 조건을 충족시킨 합성 자료로 20개 레벨 경계와 중복 수령을 확인했다. 첫 탐험 종료 직전·직후, 자정, 7일, 두 귀환 결과도 검사했다. Chrome 모의 화면 320×568, 390×844, 820×1024에서 관찰 전후 상태, 부탁 수령, 저장 복원, 가로 넘침과 외부 요청을 확인했다. 실기기와 실제 선호는 미검증이다.
+
 <a id="stellar-4-7"></a>
 
 ## 2026-12-24 · 4-7 별이 부친 안부

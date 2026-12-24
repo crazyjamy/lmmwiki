@@ -1,0 +1,4 @@
+PASS 20 gates, claims, duplicate prevention; both return cases, midnight, week, first trip
+390 844 PASS
+320 568 PASS
+820 1024 PASS
