@@ -1,0 +1,95 @@
+320 568 0 {
+  miss: 0,
+  centers: 50,
+  direct: 0,
+  wrongDirect: 0,
+  max: 4,
+  total: 2850,
+  other: 0
+}
+320 568 1 {
+  miss: 0,
+  centers: 50,
+  direct: 0,
+  wrongDirect: 0,
+  max: 6,
+  total: 7500,
+  other: 0
+}
+320 568 touch, search, undo and roster OK
+390 844 0 {
+  miss: 0,
+  centers: 50,
+  direct: 37,
+  wrongDirect: 0,
+  max: 3,
+  total: 2000,
+  other: 0
+}
+390 844 1 {
+  miss: 0,
+  centers: 50,
+  direct: 0,
+  wrongDirect: 0,
+  max: 6,
+  total: 7500,
+  other: 0
+}
+390 844 touch, search, undo and roster OK
+390 568 0 {
+  miss: 0,
+  centers: 50,
+  direct: 0,
+  wrongDirect: 0,
+  max: 4,
+  total: 2850,
+  other: 0
+}
+390 568 1 {
+  miss: 0,
+  centers: 50,
+  direct: 0,
+  wrongDirect: 0,
+  max: 6,
+  total: 7500,
+  other: 0
+}
+390 568 touch, search, undo and roster OK
+320 844 0 {
+  miss: 0,
+  centers: 50,
+  direct: 37,
+  wrongDirect: 0,
+  max: 3,
+  total: 2000,
+  other: 0
+}
+320 844 1 {
+  miss: 0,
+  centers: 50,
+  direct: 0,
+  wrongDirect: 0,
+  max: 6,
+  total: 7500,
+  other: 0
+}
+320 844 touch, search, undo and roster OK
+820 900 0 {
+  miss: 0,
+  centers: 50,
+  direct: 37,
+  wrongDirect: 0,
+  max: 3,
+  total: 1950,
+  other: 0
+}
+820 900 1 {
+  miss: 0,
+  centers: 50,
+  direct: 0,
+  wrongDirect: 0,
+  max: 6,
+  total: 7500,
+  other: 0
+}
+820 900 touch, search, undo and roster OK

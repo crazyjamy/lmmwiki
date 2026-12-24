@@ -6,13 +6,24 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-3"></a>
+
+## 2026-12-24 · 4-3 별 찾기와 친구 이사 실험
+
+기준일·최종 수정일 2026-12-24 · [검토 결과](stellar-life-backlog.md#thread-4-3) · [변경 기록](log.md#stellar-4-3)
+
+- [독립 단일 HTML](../raw/2026-12-24-stellar-4-3/space-4-3.html). 공개 78의 [원화와 홈](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust.mjs)에서 은하계 배경과 Lv.5 별 SVG를 가져오고 기존 눈 표정·교감 동작을 활용했다. [근접 판정](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs)과 [공간 이동](https://github.com/crazyjamy/dustgame/blob/2871908/web/galaxy-zones.mjs) 계산을 시안 안에 묶었다. 모션의 반복과 크기, 가상 기억, 좌표 유지 선택은 시안 전용이다. 미리보기 2b6dc69는 사용하지 않았다.
+- [선택 검사](../raw/2026-12-24-stellar-4-3/verify.cjs) · [출력](../raw/2026-12-24-stellar-4-3/results.txt). Chrome 모바일 모사 320×568, 390×844, 390×568 동작 줄이기, 320×844, 820×900에서 검사했다. 화면 번호 0은 A, 1은 B다. 각 축 −12, −6, 0, 6, 12px 조합에서 miss는 후보 누락, centers는 중심 포함, direct는 한 번에 고른 중심, wrongDirect는 잘못된 단독 지정, max와 total은 최대·합계 후보 수다. 목표 탐색 시간은 사람에게 측정하지 않았다.
+- [이사 검사](../raw/2026-12-24-stellar-4-3/neighbors.cjs) · [결과표](../raw/2026-12-24-stellar-4-3/neighbors.csv) · [집계](../raw/2026-12-24-stellar-4-3/changes.txt). otherChanges는 자동 정렬, heldChanges는 남은 별의 기존 좌표를 복사한 조건이다. 각 300건이다. 집계는 앞 세 행과 뒤 세 행 순으로 건수·최소·중앙 두 값·최대·변경 발생 건수를 적었다. 기본 이동 전후 5분 생산 계산이 같았다. 실제 수령·저장 검사는 아니다.
+- 재현할 때는 빈 폴더에 HTML과 두 검사 파일을 복사하고 GAME 환경 변수에 playwright-core가 설치된 dustgame 경로를 지정한다. Chrome이 있는 환경에서 `node verify.cjs`, `node neighbors.cjs`를 실행한다. 체험은 HTML 하나로 가능하다.
+
 <a id="stellar-4-2"></a>
 
 ## 2026-12-24 · 4-2 공간 비교 측정
 
 기준일·최종 수정일 2026-12-24 · [검토 결과](stellar-life-backlog.md#thread-4-2) · [변경 기록](log.md#stellar-4-2)
 
-- [공개 78 홈](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust.mjs) · [생활과 근접 판정](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [공간 분산](https://github.com/crazyjamy/dustgame/blob/2871908/web/galaxy-zones.mjs). 미리보기 0a32b43은 비교에 섞지 않았다.
+- [공개 78 홈](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [공간 분산](https://github.com/crazyjamy/dustgame/blob/2871908/web/galaxy-zones.mjs). 미리보기 0a32b43은 비교에 섞지 않았다.
 - [단일 HTML](../raw/2026-12-24-stellar-4-2/space-4-2.html) · [측정표](../raw/2026-12-24-stellar-4-2/summary.csv) · [방법과 재현](../raw/2026-12-24-stellar-4-2/README.md) · [36회 측정](../raw/2026-12-24-stellar-4-2/measure.jsonl) · [16회 교차 검사](../raw/2026-12-24-stellar-4-2/detail.jsonl). 데스크톱 Chrome 159 모바일 화면 모사다. 화면 비교 도구는 너비 320·390·1100에서 각각 18가지 전환을 검사했다.
 
 <a id="stellar-4-1"></a>
@@ -22,8 +33,9 @@
 기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-1) · [변경 기록](log.md#stellar-4-1)
 
 - 프로젝트 담당자의 이번 요청 요약. 많은 별을 모으고 각 개체를 특별하게 느끼는 경험을 함께 평가한다. 3~6마리는 실험 조건이다. 30초와 5분의 모바일 방문을 기준으로 하며 승인 전에 게임을 수정하거나 배포하지 않는다.
-- [공개 78](release-history.md#public78) 코드 2871908 · [조합과](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
+- [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
+
 <a id="nari-shadow"></a>
 
 ## 2026-12-24 · 나리 발밑 그림자
