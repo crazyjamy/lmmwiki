@@ -1,0 +1,56 @@
+ℹ tests 1223
+ℹ suites 0
+ℹ pass 1223
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2473.249083
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-292d3f7c3c096c73.mjs 1815595 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+live 360 single {"mood":"calm","shade":"rgb(173, 71, 107)","anim":0,"gap":173.7421875,"gold":"63","disabled":true}
+live 320 reduce {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 375 batch {"mood":"proud","shade":"rgb(192, 98, 87)","anim":1,"gap":7,"gold":"63","disabled":true}
+live 390 simple {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 1280 batch {"mood":"proud","shade":"rgb(191, 96, 88)","anim":1,"gap":31,"gold":"63","disabled":true}
+360 PASS
+320 PASS
+390 PASS
+375 PASS
+1280 PASS
+{'width': 402, 'mood': 'proud', 'crest': 37.564544677734375, 'attached': True, 'hands': '1.759624px -1.007464px', 'amount': '63'}
+{'width': 402, 'mood': 'proud', 'crest': 41.37841796875, 'attached': True, 'hands': '-1.949692px -1.759556px', 'amount': '63'}
+{'width': 402, 'mood': 'calm', 'crest': 36.017120361328125, 'attached': True, 'hands': '-0.008228px 0.002743px', 'amount': '63'}
+{"width":320,"locale":"ko","mode":"reduce","results":[{"id":"#fairyCollect","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[],"range":[0,0,0,0]}]}
+{"width":390,"locale":"en","mode":"simple","results":[{"id":"#fairyCollect","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[],"range":[0,0,0,0]}]}
+{"width":375,"locale":"ko","mode":"normal","results":[{"id":"#fairyCollect","ground":false,"cycles":[5000,8600],"range":[6.987467472044987,4.751847327836984,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[5800,6800],"range":[6.991943972834939,5.240640760999046,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[4300,10000],"range":[4.997087852172051,4.006551432781251,0,0]}]}
+{"width":1280,"locale":"en","mode":"normal","results":[{"id":"#fairyCollect","ground":false,"cycles":[5000,8600],"range":[6.987467472044987,4.751847327836984,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[5800,6800],"range":[6.991943972834932,5.2406407609990495,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[4300,10000],"range":[4.997087852172047,4.006551432781251,0,0]}]}
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 273.703125, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.23px', '-1.18deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20426deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20355deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20358deg' ] ]
+320 PASS

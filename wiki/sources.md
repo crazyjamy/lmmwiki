@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="moa-crest"></a>
+
+## 2026-12-24 · 모아의 기본 불꽃과 골드 수령 동작
+
+[게임 5ffd685](https://github.com/crazyjamy/dustgame/commit/5ffd685296ec5e1d92fd15bfdc546ef2d9f9e24b) · [화면 비교](design/art-icons.md#moa-crest) · [검사 출력](../raw/2026-12-24-moa-crest/results.txt)
+
+- 첫 화면 확인에서 발의 기본 회전과 발짓 중심이 겹쳐 발이 떨어져 보였다. 두 회전을 별도 요소로 분리하고 몸과 발이 겹치는지 검사했다. 320px 동작 줄이기에서 수령 숫자를 늦게 읽어 한 차례 실패했다. 숫자는 수령 직후, 자세는 이후에 나눠 확인했다.
+- 최종 `npm test` 1,223건 통과, 실패·건너뜀 0건. `npm run build:web` 성공과 `npm run test:design:browser` 한영 10건 통과. Vercel 성공 뒤 테스트판 번들 이름과 CSS 내용을 대조했다.
+- 일반 테스트판의 격리 저장에서 시작 → 모아 → 골드 수령 → 재입력 순으로 `scripts/check-moa-crest.mjs` 5건 통과. 일반 수령과 별 한 개 수령, 효과 간소화와 동작 줄이기를 포함했다. 375px에서 새로고침 뒤 잔액이 유지되고 수령 동작이 반복되지 않았다.
+- `scripts/check-guide-depth.mjs` 4조건과 별 1·9·24·50개 방의 [드래그 취소](../raw/2026-12-24-nari-intro/postnari24.mjs) 4건 통과. 로컬 빌드에 검사 코드를 덧붙여 iOS 시뮬레이터 Safari에서도 양발 위치와 손짓, 대기 복귀를 확인했다. 실제 휴대폰은 미확인이다.
+
 <a id="moa-search"></a>
 
 ## 2026-12-24 · 모아 감정과 수집 독립 시안

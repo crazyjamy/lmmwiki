@@ -303,6 +303,16 @@
 
 ## 요정과 수령용 골드
 
+<a id="moa-crest"></a>
+
+### 모아 · 테스트판의 일괄 수령
+
+[확대와 실제 크기로 재생](../../docs/design-examples/moa-crest/index.html) · [움직임 기준](motion.md#moa-crest)
+
+| 수령 가능 | 별을 감싸는 순간 | 팔을 펼친 순간 | 대기 복귀 |
+| --- | --- | --- | --- |
+| ![수령 전](../../raw/2026-12-24-moa-crest/375-ready.png) | ![별 안기](../../raw/2026-12-24-moa-crest/375-hug.png) | ![팔 펴기](../../raw/2026-12-24-moa-crest/375-open.png) | ![기본 불꽃](../../raw/2026-12-24-moa-crest/375-rest.png) |
+
 <a id="moa-search"></a>
 
 ### 모아의 별빛 산책 · 감정 비교 시안

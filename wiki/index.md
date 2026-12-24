@@ -184,6 +184,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [모아가 별을 안는 순간](../docs/design-examples/moa-crest/index.html) · [8단계 모아 테스트판 적용](design/motion.md#moa-crest)
+
 - 2026-12-24 · [모아의 기본 불꽃과 잔광](../docs/design-examples/moa-search/index.html?v=crown1) · [이동과 정지 비교](design/art-icons.md#moa-search)
 
 - 2026-12-24 · [모아의 짧은 불꽃 재생](../docs/design-examples/moa-search/index.html?v=ember1) · [비행과 정지 비교](design/art-icons.md#moa-search)
