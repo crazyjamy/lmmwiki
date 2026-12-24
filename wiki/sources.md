@@ -36,6 +36,17 @@
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="guide-depth"></a>
+
+## 2026-12-24 · 요정 모션 7단계
+
+[게임 15aa377](https://github.com/crazyjamy/dustgame/commit/15aa377f856f1f6b894ff9115f40af1fc76b9979) · [실제 화면](design/art-icons.md#guide-depth) · [재생 기준](design/motion.md#guide-review-7) · [검사 출력](../raw/2026-12-24-guide-depth/results.txt)
+
+- 첫 검사에서 아이콘 모듈에만 다른 버전을 붙여 공통 주소 검사 1건이 실패했다. 기존 공통 주소를 복구하고 CSS 버전과 빌드에서 생성하는 번들 이름으로 구분했다. 최종 `npm test` 1,222건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10건 통과.
+- Vercel 성공 후 일반 테스트판의 번들 이름과 CSS 내용을 대조했다. 격리된 저장에서 게임 시작 → 방 오른쪽 요정 세 명을 확인했다. `scripts/check-guide-depth.mjs`로 375·1280px에서 동작 시작과 최고점을 비교하고 320·390px에서 동작 줄이기와 효과 간소화를 확인했다. 발밑 중심과 버튼 위치가 유지됐다.
+- 로컬 빌드에 검사 코드를 붙인 iOS 시뮬레이터 Safari에서도 두 시점에 그림자의 중심 좌표가 같았다. 실제 휴대폰의 장시간 발열과 배터리는 미확인이다.
+- 배포판에서 [창을 닫은 뒤 별 이동과 터치 취소](../raw/2026-12-24-nari-intro/postnari24.mjs) 1·9·24·50개 방과 `scripts/check-nari-motion.mjs` 7건 통과. 나리 팝업의 기존 그림자와 인사를 유지했다. 정식판은 변경하지 않았다.
+
 <a id="nari-shadow"></a>
 
 ## 2026-12-24 · 나리 발밑 그림자

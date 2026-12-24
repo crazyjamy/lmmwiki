@@ -16,7 +16,7 @@
 <nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../../index.html">전체 목차</a></li><li><a href="../overview.html">게임 개요</a></li><li><a href="../../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="../dust-growth.html">별 수집과 성장</a></li><li><a href="../../stories.html">캐릭터 이야기</a></li><li><a href="../galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="../shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="../galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="../monthly-constellations.html">별자리 월간 이야기</a></li><li><a href="../room-furniture.html">방과 가구</a></li><li><a href="../nari-missions.html">나리의 미션 정책</a></li><li><a href="../currency-adventure.html">재화와 모험</a></li><li><a href="../widget-ideas.html">앱 위젯</a></li><li><a href="../stellar-life-backlog.html">차기 기획 백로그</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="index.html">디자인 가이드 개요</a></li><li><a href="tokens.html">기초 토큰</a></li><li><a href="color.html">색상과 명도</a></li><li><a href="type-spacing.html">글자와 여백</a></li><li><a href="motion.html" aria-current="page">모션과 접근성</a><ul class="side-sections"><li><a href="#현재-기준--2026-12-23">현재 기준 · 2026-12-23</a></li><li><a href="#모션-토큰--팝업과-화면-등장--동작-줄이기">모션 토큰 · 팝업과 화면 등장 · 동작 줄이기</a></li><li><a href="#별-교감과-감정-모션">별 교감과 감정 모션</a></li><li><a href="#누름과-카드-상태">누름과 카드 상태</a></li><li><a href="#스크롤--탭--화면-전환">스크롤 · 탭 · 화면 전환</a></li><li><a href="#개별-연출">개별 연출</a></li></ul></li><li><a href="art-icons.html">원화와 아이콘</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="galaxy-growth-ux.html">은하계 성장 UX 점검</a></li><li><a href="principles.html">화면 원칙과 문구</a></li><li><a href="components.html">컴포넌트와 패턴</a></li><li><a href="screens.html">화면별 기준</a></li><li><a href="changelog.html">디자인 변경 기록</a></li><li><a href="examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="../save-release.html">저장과 배포</a></li><li><a href="../release-history.html">배포 이력</a></li><li><a href="../ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="../qa.html">QA 및 정합성 관리</a></li><li><a href="../open-questions.html">확인이 필요한 사항</a></li><li><a href="../log.html">변경 기록</a></li><li><a href="../log-2026-12-11.html">변경 기록 · 12월 11~20일</a></li><li><a href="../log-2026-12-01.html">변경 기록 · 12월 1~10일</a></li><li><a href="../log-2026-11.html">변경 기록 · 11월</a></li><li><a href="../sources.html">자료 목록과 출처</a></li><li><a href="../../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
 <main><h1 id="모션과-접근성">모션과 접근성</h1>
 <p>모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기.</p>
-<p><a href="#guide-review">세 요정 모션 6단계와 공개 전 점검표</a></p>
+<p><a href="#guide-review">세 요정 모션 1~12단계와 공개 전 점검표</a></p>
 <ul>
 <li>기준 날짜: 항목별 표기</li>
 <li>최종 수정일: 2026-12-24</li>
@@ -542,9 +542,9 @@
 <li><a href="#guide-review">6단계 이후 점검</a>에서 창을 닫은 뒤 별 조작과 보상 반응을 다시 확인했다. 실제 기기의 장시간 발열, 앱 복귀와 사흘간의 플레이는 남아 있다.</li>
 </ul>
 <p><a id="guide-review"></a></p>
-<h3 id="세-요정-모션-6단계--공개-전-점검표">세 요정 모션 6단계 · 공개 전 점검표</h3>
+<h3 id="세-요정-모션-112단계--공개-전-점검표">세 요정 모션 1~12단계 · 공개 전 점검표</h3>
 <p>기준·수정 2026-12-24 · <a href="art-icons.html#nari-clap">1단계 실제 화면</a> · <a href="../sources.html#guide-review">테스트판 검증 기록</a> · <a href="../../design-examples/guide-idle/index.html">대기 모션 비교</a> · <a href="../../design-examples/guide-gestures/index.html">감정 8종 시안</a></p>
-<p><strong>현재 위치</strong> · 1~6단계를 테스트판에 적용했다. <a href="../../design-examples/guide-familiar/index.html">세 번의 만남 체험</a>에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. <a href="../sources.html#guide-familiar">종합 검사 결과</a>와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. <a href="../nari-missions.html#nari-phase4">나리 임무 진행 단계</a>와는 별개다.</p>
+<p><strong>현재 위치</strong> · 1~7단계를 테스트판에 적용했다. <a href="#guide-review-7">7단계 그림자 비교와 다음 계획</a>에서 이어진다. <a href="../../design-examples/guide-familiar/index.html">세 번의 만남 체험</a>에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. <a href="../sources.html#guide-familiar">종합 검사 결과</a>와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. <a href="../nari-missions.html#nari-phase4">나리 임무 진행 단계</a>와는 별개다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -737,6 +737,74 @@
 </table></div>
 <p><a href="../../design-examples/guide-familiar/index.html">세 번의 만남</a>에서 한 요정을 고른 뒤 같은 날 두 번 받아 본다. 불빛이 하나만 켜진 상태에서 <strong>다음 날 받기</strong>를 두 번 누르고 <strong>다시 만나기</strong>를 선택한다. 다른 두 요정의 기본 반응과 비교한다. 불빛과 날짜 이동은 위키에서만 제공한다.</p>
 <p><a href="art-icons.html#guide-familiar">게임 화면</a> · <a href="../save-release.html#guide-familiar">기록과 복원</a> · <a href="../sources.html#guide-familiar">1~6단계 검사 내역</a></p>
+<p><a id="guide-review-7"></a></p>
+<h4 id="7-세-요정의-그림자와-부유-높이">7. 세 요정의 그림자와 부유 높이</h4>
+<p>2026-12-24 · 테스트판 · <a href="../../design-examples/guide-depth/index.html">세 요정 함께 재생</a> · <a href="art-icons.html#guide-depth">실제 게임 화면</a> · <a href="../sources.html#guide-depth">검증 기록</a></p>
+<p><strong>비교 방법</strong> · 먼저 52px 크기로 발끝이 바닥에서 얼마나 떨어지는지 본다. 0.5배속을 누르고 한 요정이 가장 높이 떴을 때 일시정지한다. 그림자를 껐다 켜며 발밑과 몸의 간격, 눈과 손의 가독성을 비교한다. 게임에서는 방 오른쪽의 루미, 모아, 나리를 살핀다. 모아는 보유한 방에서만 보인다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>요정</th>
+<th>한 주기</th>
+<th>발밑과 몸의 움직임</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모아</td>
+<td>5초</td>
+<td>주황빛 위에서 2만큼 천천히 떠오르고 머리 끝이 뒤따른다.</td>
+</tr>
+<tr>
+<td>루미</td>
+<td>5.8초</td>
+<td>푸른빛 위에서 2.5만큼 떠오른다. 날개가 움직여도 발밑은 제자리에 남는다.</td>
+</tr>
+<tr>
+<td>나리</td>
+<td>4.3초</td>
+<td>보랏빛 위에서 2.1만큼 올라갔다가 잠깐 내려와 한 번 더 살짝 뜬다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>높이는 원화 좌표 56×52 기준이다. 가장 높을 때 그림자 폭은 원래의 82~84%, 불투명도는 66~68%다. 보상 배지와 버튼 위치는 유지한다. 동작 줄이기와 효과 간소화에서는 그림자가 고정된다. <a href="#nari-intro">임무 카드</a>는 기존 카드용 그림자를 유지한다.</p>
+<h4 id="812단계-검토-계획">8~12단계 검토 계획</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>작업 후보</th>
+<th>확인 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 · 성격별 대기</td>
+<td>모아의 고개 기울이기, 루미의 짧은 도약, 나리의 고리 살피기</td>
+<td>색을 가려도 구별되는지, 기존 인사와 겹치지 않는지 본다.</td>
+</tr>
+<tr>
+<td>9 · 별과의 교감</td>
+<td>가까운 별을 따라보는 시선에 성장 반응을 더한다.</td>
+<td>드래그·취소와 보상 수령을 먼저 처리한다.</td>
+</tr>
+<tr>
+<td>10 · 상황별 감정</td>
+<td>임무 완료, 탐험 결과, 새 별 발견에 따른 표정을 비교한다.</td>
+<td>실제 결과와 감정이 맞고 한 번만 재생되는지 확인한다.</td>
+</tr>
+<tr>
+<td>11 · 팝업 일관성</td>
+<td>요정이 등장하는 안내와 보상 화면을 모아 비교한다.</td>
+<td>제목과 버튼을 가리지 않고 다시 그릴 때 인사를 반복하지 않는다.</td>
+</tr>
+<tr>
+<td>12 · 공개 전 검수</td>
+<td>휴대폰에서 장시간 플레이, 화면 잠금과 복귀, 발열·배터리를 확인한다.</td>
+<td>사흘간의 플레이와 저장 복원까지 기록한 뒤 공개 여부를 결정한다.</td>
+</tr>
+</tbody>
+</table></div>
 <h4 id="단계별-공통-공개-점검">단계별 공통 공개 점검</h4>
 <ol type="1">
 <li>게임에서 수정 전후 같은 저장과 같은 조작으로 비교한다. 위키 재생 화면과 실제 게임 결과를 구분한다.</li>

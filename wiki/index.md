@@ -190,6 +190,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [세 요정의 그림자 비교](../docs/design-examples/guide-depth/index.html) · [7단계 적용과 8~12단계 계획](design/motion.md#guide-review-7)
+
 - 2026-12-24 · [나리 발밑 그림자 전후 비교](design/art-icons.md#nari-intro) · [확대 재생](../docs/design-examples/nari-intro/index.html?v=shadow1)
 
 - 2026-12-24 · [나리 임무 카드의 첫인사](design/motion.md#nari-intro) · [모션 재생](../docs/design-examples/nari-intro/index.html) · [별 1~50개 조작 점검](sources.md#nari-intro)
