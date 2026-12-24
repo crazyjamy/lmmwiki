@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[4-4 · 이름표 없이 밤이 알아보기](stellar-life-backlog.md#thread-4-4)** · [두 움브라와 50종 비교 HTML](../raw/2026-12-24-stellar-4-4/stars-4-4.html)
+
 **[4-3 · 함께 놀던 별 찾기와 친구 이사](stellar-life-backlog.md#thread-4-3)** · [단일 HTML 체험](../raw/2026-12-24-stellar-4-3/space-4-3.html)
 
 **[4-2 · 한 공간에서 내 별을 고르기](stellar-life-backlog.md#thread-4-2)** · [18개 화면 비교 HTML](../raw/2026-12-24-stellar-4-2/space-4-2.html)

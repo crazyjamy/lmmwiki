@@ -1,0 +1,5 @@
+Chrome 159.0.8154.113
+390 844 no-preference real OK 50x2, interruption, reload, recall, handoff, 3 trials, 2 alternate greetings, reset
+320 568 reduce clock OK 50x2, interruption, reload, recall, handoff, 3 trials, 2 alternate greetings, reset
+360 740 no-preference clock OK 50x2, interruption, reload, recall, handoff, 3 trials, 2 alternate greetings, reset
+820 900 no-preference clock OK 50x2, interruption, reload, recall, handoff, 3 trials, 2 alternate greetings, reset

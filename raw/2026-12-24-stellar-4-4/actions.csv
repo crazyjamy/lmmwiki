@@ -1,0 +1,101 @@
+name,group,phrase,sequence,play
+솔라,knead,꾹 눌렀다가 톡,press jump press,0
+움브라,roll,한 번에 데굴,right turn,0
+솔라,knead,꾹 눌렀다가 톡,press jump press,1
+움브라,roll,한 번에 데굴,right turn,1
+로제타,peek,숨었다가 빼꼼,tuck tuck peek,0
+네뷸라,dance,두 박자에 활짝,hop wide jump wide,0
+로제타,peek,숨었다가 빼꼼,tuck tuck peek,1
+네뷸라,dance,두 박자에 활짝,hop wide jump wide,1
+리라,sleep,길게 늘어나다 꾸벅,tall tall low sleep,0
+시리온,peek,양쪽을 번갈아 살피기,left right left,0
+리라,sleep,길게 늘어나다 꾸벅,tall tall low sleep,1
+시리온,peek,양쪽을 번갈아 살피기,left right left,1
+아이오,sleep,온기를 안듯 동그랗게,small sleep sleep,0
+베가,dance,살랑 흔들고 인사,left right bow,0
+아이오,sleep,온기를 안듯 동그랗게,small sleep sleep,1
+베가,dance,살랑 흔들고 인사,left right bow,1
+청휘성,dance,새싹처럼 쑥쑥,low tall low rise,0
+미라,sleep,잎을 기다리다 몸 말기,right right tuck sleep,0
+청휘성,dance,새싹처럼 쑥쑥,low tall low rise,1
+미라,sleep,잎을 기다리다 몸 말기,right right tuck sleep,1
+구상성단,knead,옆으로 넓게 자리 내기,slide wide wide,0
+장밋빛성,dance,양옆에 조각 나누기,back press slide press,0
+구상성단,knead,옆으로 넓게 자리 내기,slide wide wide,1
+장밋빛성,dance,양옆에 조각 나누기,back press slide press,1
+루나,roll,표본처럼 돌고 멈추기,small half half turn,0
+적색거성,dance,귀 기울이다 통통,right hop hop2 hop,0
+루나,roll,표본처럼 돌고 멈추기,small half half turn,1
+적색거성,dance,귀 기울이다 통통,right hop hop2 hop,1
+카펠라,peek,잎 사이로 두 번 빼꼼,tuck peek tuck peek,0
+설원성,peek,빛 가장자리에서 머뭇,back back lean,0
+카펠라,peek,잎 사이로 두 번 빼꼼,tuck peek tuck peek,1
+설원성,peek,빛 가장자리에서 머뭇,back back lean,1
+셀레네,roll,낮게 내려가 또르르,low half turn low,0
+태양핵,dance,흔들다가 한 박자 기다리기,left right still still bow,0
+셀레네,roll,낮게 내려가 또르르,low half turn low,1
+태양핵,dance,흔들다가 한 박자 기다리기,left right still still bow,1
+해왕성,sleep,천천히 눈 감듯 낮아지기,low sleep sleep sleep,0
+백색왜성,peek,빛을 따라 비스듬히,lean rise lean,0
+해왕성,sleep,천천히 눈 감듯 낮아지기,low sleep sleep sleep,1
+백색왜성,peek,빛을 따라 비스듬히,lean rise lean,1
+타이탄,sleep,접힌 지도처럼 포개기,left tuck sleep,0
+목성,peek,빈 곳을 찾아 고개 쏙,right tuck lean,0
+타이탄,sleep,접힌 지도처럼 포개기,left tuck sleep,1
+목성,peek,빈 곳을 찾아 고개 쏙,right tuck lean,1
+은하수,roll,물결처럼 오르내리며 구르기,hop quarter half turn,0
+태양풍,dance,바람에 실려 인사,back rise slide bow,0
+은하수,roll,물결처럼 오르내리며 구르기,hop quarter half turn,1
+태양풍,dance,바람에 실려 인사,back rise slide bow,1
+황금성,sleep,생각하다 천천히 끄덕,still still bow low,0
+중성자별,knead,받치듯 낮게 버티기,press press press,0
+황금성,sleep,생각하다 천천히 끄덕,still still bow low,1
+중성자별,knead,받치듯 낮게 버티기,press press press,1
+코마,dance,방울처럼 부풀어 오르기,small puff rise,0
+장미성운,peek,기울여 꽃잎 들여다보기,left bow right bow,0
+코마,dance,방울처럼 부풀어 오르기,small puff rise,1
+장미성운,peek,기울여 꽃잎 들여다보기,left bow right bow,1
+왜행성,peek,작은 표찰처럼 쏙,small rise small,0
+유로파,sleep,한 줄 듣고 쉬기,lean still sleep,0
+왜행성,peek,작은 표찰처럼 쏙,small rise small,1
+유로파,sleep,한 줄 듣고 쉬기,lean still sleep,1
+헬리아,peek,왼쪽과 오른쪽 번갈아 보기,back rise slide rise,0
+스텔라,dance,세 빛 따라 세 번 흔들기,left right left right left right,0
+헬리아,peek,왼쪽과 오른쪽 번갈아 보기,back rise slide rise,1
+스텔라,dance,세 빛 따라 세 번 흔들기,left right left right left right,1
+트리톤,roll,반대 방향으로 구르기,reverse unroll,0
+소행성,knead,모서리를 감싸듯 누르기,lean press left press,0
+트리톤,roll,반대 방향으로 구르기,reverse unroll,1
+소행성,knead,모서리를 감싸듯 누르기,lean press left press,1
+아리아,peek,무늬를 거꾸로 보기,lean flip flip lean,0
+나비성운,dance,리본처럼 접었다 활짝,thin wide thin wide,0
+아리아,peek,무늬를 거꾸로 보기,lean flip flip lean,1
+나비성운,dance,리본처럼 접었다 활짝,thin wide thin wide,1
+얼음위성,sleep,한쪽에 기대어 쉬기,back left sleep,0
+전파별,peek,잎이 움직인 쪽을 따라가기,left back right slide,0
+얼음위성,sleep,한쪽에 기대어 쉬기,back left sleep,1
+전파별,peek,잎이 움직인 쪽을 따라가기,left back right slide,1
+오로라,dance,커튼처럼 물결치기,thin left wide right thin,0
+아이손,peek,멀리 나갔다 돌아보기,slide slide back right,0
+오로라,dance,커튼처럼 물결치기,thin left wide right thin,1
+아이손,peek,멀리 나갔다 돌아보기,slide slide back right,1
+펄서,sleep,두 번 까딱한 뒤 쉬기,bow still bow sleep,0
+중력파,roll,느린 원을 그리며 구르기,quarter half three turn,0
+펄서,sleep,두 번 까딱한 뒤 쉬기,bow still bow sleep,1
+중력파,roll,느린 원을 그리며 구르기,quarter half three turn,1
+초신성,dance,작은 불씨처럼 튀기,tuck jump puff small,0
+스피카,peek,길을 둘러보고 쉬기,right left low,0
+초신성,dance,작은 불씨처럼 튀기,tuck jump puff small,1
+스피카,peek,길을 둘러보고 쉬기,right left low,1
+산개성단,dance,씨앗처럼 양옆으로 날기,hop rise back hop2,0
+암흑성운,peek,천천히 나타나기,tuck tuck small lean,0
+산개성단,dance,씨앗처럼 양옆으로 날기,hop rise back hop2,1
+암흑성운,peek,천천히 나타나기,tuck tuck small lean,1
+성간운,dance,느슨하게 흔들리기,back lean back lean,0
+칼리스토,roll,작게 말아서 구르기,small ball turn small,0
+성간운,dance,느슨하게 흔들리기,back lean back lean,1
+칼리스토,roll,작게 말아서 구르기,small ball turn small,1
+우주전파,peek,기다렸다가 고개 내밀기,still still still peek,0
+프리즘성,dance,반사광을 따라 크게 기울기,lean left lean left,0
+우주전파,peek,기다렸다가 고개 내밀기,still still still peek,1
+프리즘성,dance,반사광을 따라 크게 기울기,lean left lean left,1

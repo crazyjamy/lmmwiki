@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-4"></a>
+
+## 2026-12-24 · 4-4 개성과 놀이 기억
+
+기준일·최종 수정일 2026-12-24 · [4-4 기획 검토](stellar-life-backlog.md#thread-4-4) · [변경 기록](log.md#stellar-4-4)
+
+- [단일 HTML](../raw/2026-12-24-stellar-4-4/stars-4-4.html). [4-3 자료](#stellar-4-3)의 공개 78 기반 Lv.5 SVG와 배경, [기존 눈 표정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-eyes.css), [캐릭터 설정](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-character.mjs), [2-1D](../raw/2026-12-24-stellar-integration/stellar-2-1D/stellar-2-1D.html)의 동작 순서와 자세를 사용했다. 인사·놀이 연결과 타이밍, 두 종의 첫 동작 변형은 시안 전용이다. 미리보기 15aa377은 비교에서 제외했다.
+- [브라우저 검사](../raw/2026-12-24-stellar-4-4/verify.cjs) · [실행 결과](../raw/2026-12-24-stellar-4-4/results.txt) · [종별 100조건](../raw/2026-12-24-stellar-4-4/actions.csv). 데스크톱 Chrome 모바일 모사로 390×844는 실제 경과 시간, 320×568 동작 줄이기와 360×740·820×900은 검사 시계로 실행했다. 50종 검사는 두 놀이별 원화·동작 생성 검사다. 브라우저가 내부 순서를 읽어 채점 분기를 검사했으므로 사람의 정답률을 측정하지 않았다. 첫 변형 버튼을 추가한 뒤 320×568에서 세로로 14px 넘쳐 작은 화면의 중복 설명을 줄이고 재검사했다.
+- [동작 순서 검사](../raw/2026-12-24-stellar-4-4/audit.py) · [1,225쌍 비교표](../raw/2026-12-24-stellar-4-4/pairs.csv). commonStart와 alternateStart는 첫 동작부터 연속으로 일치하는 자세 수다. 비슷한 몸짓의 시각적 거리나 시간은 반영하지 않는다. actions의 play 0은 굴리기, 1은 구름이다.
+- 재현은 원본을 보존하도록 빈 폴더에 HTML과 두 검사 파일을 복사한 뒤 진행한다. GAME에 playwright-core가 설치된 게임 저장소 경로를 지정하고 Chrome 환경에서 `node verify.cjs`, `python3 audit.py`를 실행한다. 체험은 HTML 하나만 사용하며 게임 저장과 분리된 키를 쓴다.
+
 <a id="stellar-4-3"></a>
 
 ## 2026-12-24 · 4-3 별 찾기와 친구 이사 실험
