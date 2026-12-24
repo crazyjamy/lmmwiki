@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 별 교감 가이드와 이력 분리
+
+별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 우선순위를 [별 교감 가이드](design/bond.md)에 모았다. 게임 적용과 검사는 [적용 이력](design/bond-history.md), 게임에 넣기 전의 비교는 [시안 이력](design/bond-study-history.md)으로 본문을 바꾸지 않고 옮겼다. [대조한 자료](sources.md#bond-guide)
+
 ## 2026-12-24 · 요정 가이드와 이력 분리
 
 현재 기준과 새 장면에 넣는 순서를 [요정 가이드](design/fairies.md)에 모았다. 이전 원화와 시안은 [원화 이력](design/fairies-art-history.md), 단계별 검토는 [모션 이력](design/fairies-motion-history.md)으로 본문을 바꾸지 않고 옮겼다. 두 이력은 웹 위키에서 제목만 보이고 누르면 열린다. [대조한 자료](sources.md#fairy-guide)
@@ -176,7 +180,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 3-57 별 모션 공개 77 배포
 
-[별 50종의 교감과 보상 배치](design/motion.md#room357)를 [공개 77](release-history.md#public77)에 반영하고 [실서버와 테스트판](sources.md#room357)을 확인했다. QA-028은 해결 이력으로 옮겼다. QA-026은 Safari 주소창을 접고 펴는 확인이 남았다.
+[별 50종의 교감과 보상 배치](design/bond-history.md#room357)를 [공개 77](release-history.md#public77)에 반영하고 [실서버와 테스트판](sources.md#room357)을 확인했다. QA-028은 해결 이력으로 옮겼다. QA-026은 Safari 주소창을 접고 펴는 확인이 남았다.
 
 <a id="nari-phase5"></a>
 
@@ -190,7 +194,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 3-56 아이폰 검증과 별 모션 공개 범위
 
-[별 모션 공개 범위](design/motion.md#room356)와 [실기기 검사 기록](sources.md#room356)을 정리했다. 다섯 조건에서 총 25회 재로딩 후 수령 상태가 유지됐다. 첫 입력 지연은 후속 확인 대상으로 남겼다. 공개 76 유지.
+[별 모션 공개 범위](design/bond-history.md#room356)와 [실기기 검사 기록](sources.md#room356)을 정리했다. 다섯 조건에서 총 25회 재로딩 후 수령 상태가 유지됐다. 첫 입력 지연은 후속 확인 대상으로 남겼다. 공개 76 유지.
 
 <a id="nari-phase4"></a>
 
@@ -200,7 +204,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 3-55 밀집 방 골드 배치 개선
 
-[선택 창과 골드 배치](design/motion.md#room355)를 테스트판에 적용했다. 50마리 방에서 움브라와 골드의 거리가 118→52px로 줄었고 바닥 반짝이의 위치는 유지됐다. [비교 화면과 재검사](sources.md#room355) · 공개 76 유지.
+[선택 창과 골드 배치](design/bond-history.md#room355)를 테스트판에 적용했다. 50마리 방에서 움브라와 골드의 거리가 118→52px로 줄었고 바닥 반짝이의 위치는 유지됐다. [비교 화면과 재검사](sources.md#room355) · 공개 76 유지.
 
 ## 2026-12-23 · 세 요정 대기 모션 (테스트판)
 
@@ -214,7 +218,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 3-54 공개 전 별 모션 통합 검증
 
-[공개 76과 후보의 저장 왕복 및 54조건](design/motion.md#room354)을 검사했다. 50마리 방의 골드 거리 118px를 재현해 [검증 기록](sources.md#room354)에 남겼다. 게임 배포는 진행하지 않았다.
+[공개 76과 후보의 저장 왕복 및 54조건](design/bond-history.md#room354)을 검사했다. 50마리 방의 골드 거리 118px를 재현해 [검증 기록](sources.md#room354)에 남겼다. 게임 배포는 진행하지 않았다.
 
 ## 2026-12-23 · 루미의 탐험 복귀 환영 (테스트판)
 
@@ -228,7 +232,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 3-53 장시간 교감 검사
 
-[50마리 방의 교감 90회](design/motion.md#room353)를 실제 아이폰과 Chrome에서 각각 검사하고 [프레임·메모리·저장 복귀 기록](sources.md#room353)을 추가했다. 게임은 변경하지 않았다.
+[50마리 방의 교감 90회](design/bond-history.md#room353)를 실제 아이폰과 Chrome에서 각각 검사하고 [프레임·메모리·저장 복귀 기록](sources.md#room353)을 추가했다. 게임은 변경하지 않았다.
 
 ## 2026-12-23 · 모아 골드 수령 반응 (테스트판)
 
@@ -246,7 +250,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 3-52 밀집 방 교감 시작 지연 개선
 
-[50마리 방의 교감 시작](design/motion.md#room352)을 개선하고 [교차 측정과 패널 위치 검사](sources.md#room352)를 기록했다. 테스트판에 적용하고 공개 게임은 유지했다.
+[50마리 방의 교감 시작](design/bond-history.md#room352)을 개선하고 [교차 측정과 패널 위치 검사](sources.md#room352)를 기록했다. 테스트판에 적용하고 공개 게임은 유지했다.
 
 ## 2026-12-23 · 세 요정의 감정색과 별 반짝임
 
@@ -254,7 +258,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 3-51 수령과 교감 중 겹치는 움직임 정리
 
-[방 인원별 반짝이 연출](design/motion.md#room351)을 테스트판에 적용하고 [연속 입력과 프레임 측정](sources.md#room351)을 기록했다. 공개 게임은 유지했다.
+[방 인원별 반짝이 연출](design/bond-history.md#room351)을 테스트판에 적용하고 [연속 입력과 프레임 측정](sources.md#room351)을 기록했다. 공개 게임은 유지했다.
 
 ## 2026-12-23 · 루미 표정 수정
 
@@ -276,7 +280,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-50 반짝이를 흘린 별의 답례
 
-[직접 수령 답례](design/motion.md#room350)를 테스트판에 적용했다. [수령 대상과 저장 검증](sources.md#room350)을 기록했다. 공개 게임은 유지했다.
+[직접 수령 답례](design/bond-history.md#room350)를 테스트판에 적용했다. [수령 대상과 저장 검증](sources.md#room350)을 기록했다. 공개 게임은 유지했다.
 
 ## 2026-12-23 · 세 요정의 눈매와 볼터치
 
@@ -296,7 +300,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-49 하루 반짝이 낙하와 안착
 
-[볼 옆에서 바닥까지](design/motion.md#room349) 새 반짝이에만 짧은 연출을 적용했다. [테스트판 검증](sources.md#room349)과 4개 시점의 화면을 기록했다. 공개 게임 미반영.
+[볼 옆에서 바닥까지](design/bond-history.md#room349) 새 반짝이에만 짧은 연출을 적용했다. [테스트판 검증](sources.md#room349)과 4개 시점의 화면을 기록했다. 공개 게임 미반영.
 
 <a id="nari-next"></a>
 
@@ -328,7 +332,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-48 하루 반짝이 위치 복원
 
-[별이 흘린 자리](design/motion.md#room348)를 기준으로 반짝이를 표시하고 골드는 별을 따라가게 했다. [테스트판과 iPhone 검증](sources.md#room348)을 기록했다. 공개 게임 미반영.
+[별이 흘린 자리](design/bond-history.md#room348)를 기준으로 반짝이를 표시하고 골드는 별을 따라가게 했다. [테스트판과 iPhone 검증](sources.md#room348)을 기록했다. 공개 게임 미반영.
 
 ## 2026-12-23 · 공개 74 검증
 
@@ -352,7 +356,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-47 별 가까이에 보상 배치 및 연속 수령 보호
 
-[솔라의 보상과 말풍선 위치](design/motion.md#room347)를 조정하고 저장 중이거나 처리 대기 중인 연속 입력을 검사했다. [테스트판 7738bfd 검증](sources.md#room347)을 기록했다. 공개 73은 유지했다.
+[솔라의 보상과 말풍선 위치](design/bond-history.md#room347)를 조정하고 저장 중이거나 처리 대기 중인 연속 입력을 검사했다. [테스트판 7738bfd 검증](sources.md#room347)을 기록했다. 공개 73은 유지했다.
 
 <a id="play1223"></a>
 
@@ -374,7 +378,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-46 별 교감 공개 후보 통합 검증
 
-공개 73에 교감 변경을 합친 로컬 후보에서 [표정·발광·저장·실기기 동작](sources.md#room346)을 확인했다. [9마리 방의 솔라 보상](design/motion.md#room346)이 처음에 최대 210px 떨어지는 사례를 기록했다. 게임 배포는 진행하지 않았다.
+공개 73에 교감 변경을 합친 로컬 후보에서 [표정·발광·저장·실기기 동작](sources.md#room346)을 확인했다. [9마리 방의 솔라 보상](design/bond-history.md#room346)이 처음에 최대 210px 떨어지는 사례를 기록했다. 게임 배포는 진행하지 않았다.
 
 <a id="public73"></a>
 
@@ -392,13 +396,13 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-45 iPhone Safari에서 별 교감 재검사
 
-[3-44 테스트판의 실기기 검증](design/motion.md#room345)을 진행했다. [초기 실패와 재검사 기록](sources.md#room345)에 별 수에 따른 안내 시간, 화면 변경, 앱 복귀와 재화 수령을 정리했다. 게임 코드는 그대로 유지했다.
+[3-44 테스트판의 실기기 검증](design/bond-history.md#room345)을 진행했다. [초기 실패와 재검사 기록](sources.md#room345)에 별 수에 따른 안내 시간, 화면 변경, 앱 복귀와 재화 수령을 정리했다. 게임 코드는 그대로 유지했다.
 
 <a id="room344"></a>
 
 ## 2026-12-23 · 3-44 화면 변경 중 별 교감 유지
 
-[교감 중 안내 재배치](design/motion.md#room344)를 테스트판 81c0602에 적용했다. [Safari 시뮬레이터 전후 비교와 테스트판 보상 검사](sources.md#room344)를 기록했다. 실기기 재검사는 남아 있으며 공개 게임은 72를 유지한다.
+[교감 중 안내 재배치](design/bond-history.md#room344)를 테스트판 81c0602에 적용했다. [Safari 시뮬레이터 전후 비교와 테스트판 보상 검사](sources.md#room344)를 기록했다. 실기기 재검사는 남아 있으며 공개 게임은 72를 유지한다.
 
 ## 2026-12-23 · 은하계 iPhone Safari 8차 점검
 
@@ -446,7 +450,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-43 별 교감 공개 후보 점검
 
-공개 72를 기준으로 별 교감과 수령 관련 변경만 분리해 로컬에서 검사했다. 저장 전환과 팝업 복귀는 통과했다. iPhone Safari에서 안내 대기가 끝나지 않은 회차가 있어 공개 보류를 권한다. [후보 범위](design/motion.md#room343) · [측정 기록](sources.md#room343). 게임 저장소 원격 브랜치와 서비스는 변경하지 않았다.
+공개 72를 기준으로 별 교감과 수령 관련 변경만 분리해 로컬에서 검사했다. 저장 전환과 팝업 복귀는 통과했다. iPhone Safari에서 안내 대기가 끝나지 않은 회차가 있어 공개 보류를 권한다. [후보 범위](design/bond-history.md#room343) · [측정 기록](sources.md#room343). 게임 저장소 원격 브랜치와 서비스는 변경하지 않았다.
 
 <a id="dialog-navigation"></a>
 
@@ -469,29 +473,29 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 3-42 수령 대상이 바뀔 때 연속 입력 방지
 
-같은 자리에서 새로 나타난 다른 별의 보상을 실수로 받는 현상을 테스트판에서 수정했다. [동작 기준](design/motion.md#room342) · [QA-028 재검사](sources.md#room342). 공개 게임은 변경하지 않았다.
+같은 자리에서 새로 나타난 다른 별의 보상을 실수로 받는 현상을 테스트판에서 수정했다. [동작 기준](design/bond-history.md#room342) · [QA-028 재검사](sources.md#room342). 공개 게임은 변경하지 않았다.
 
 <a id="room341"></a>
 
 ## 2026-12-23 · 3-41 교감과 수령 통합 검증
 
-일반 수령과 저장 복귀를 확인했다. 골드를 먼저 받고 반짝이를 빠르게 두 번 누르면 다음 별의 몫까지 받을 수 있었다. [검증 결과](design/motion.md#room341) · [측정 자료](sources.md#room341) · [후속 제안](open-questions.md#proposals). 테스트판 9edb5e2를 검사했고 게임 코드를 수정하거나 새로 배포하지 않았다.
+일반 수령과 저장 복귀를 확인했다. 골드를 먼저 받고 반짝이를 빠르게 두 번 누르면 다음 별의 몫까지 받을 수 있었다. [검증 결과](design/bond-history.md#room341) · [측정 자료](sources.md#room341) · [후속 제안](open-questions.md#proposals). 테스트판 9edb5e2를 검사했고 게임 코드를 수정하거나 새로 배포하지 않았다.
 
 <a id="dock340"></a>
 
 ## 2026-12-23 · 3-40 선택 창 위에서 별과 보상 함께 보기
 
-선택 창 뒤로 가려지는 별을 창 위 빈자리로 옮겼다. 창을 닫으면 원래 배치로 돌아온다. [배치 기준](design/motion.md#dock340) · [QA-028 테스트판과 실기기 결과](sources.md#dock340). 공개 게임 반영은 승인 대기 중이다.
+선택 창 뒤로 가려지는 별을 창 위 빈자리로 옮겼다. 창을 닫으면 원래 배치로 돌아온다. [배치 기준](design/bond-history.md#dock340) · [QA-028 테스트판과 실기기 결과](sources.md#dock340). 공개 게임 반영은 승인 대기 중이다.
 
 <a id="pickup339"></a>
 
 ## 2026-12-23 · 3-39 골드와 반짝이 수령 위치
 
-[QA-028](qa.md#issues) 제보에 따라 두 보상을 같은 별 위에 배치했다. 교감 중에는 숨기고, 답례 후 선택 창을 피해 다시 배치한다. [배치 기준](design/motion.md#pickup339) · [비교 화면과 검증](sources.md#qa028). 게임은 테스트판에만 반영했다.
+[QA-028](qa.md#issues) 제보에 따라 두 보상을 같은 별 위에 배치했다. 교감 중에는 숨기고, 답례 후 선택 창을 피해 다시 배치한다. [배치 기준](design/bond-history.md#pickup339) · [비교 화면과 검증](sources.md#qa028). 게임은 테스트판에만 반영했다.
 
 ## 2026-12-23 · 별 교감 공개 전 점검 3-38
 
-[공개 전 점검](design/motion.md#star-review338)에서 저장과 보상 복귀, 화면 가림을 비교했다. [QA-028](sources.md#qa028) 해결 전 공개 보류를 권한다. 게임 배포 없음.
+[공개 전 점검](design/bond-history.md#star-review338)에서 저장과 보상 복귀, 화면 가림을 비교했다. [QA-028](sources.md#qa028) 해결 전 공개 보류를 권한다. 게임 배포 없음.
 
 <a id="qa028"></a>
 
@@ -501,7 +505,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 별 교감 장시간 검사 3-37C
 
-[실기기·시뮬레이터·Chrome 결과](design/motion.md#star-soak337)와 [저장 재시도 및 중단 기록](sources.md#star-soak337-source)을 추가했다. 게임 코드와 배포 상태는 변경하지 않았다.
+[실기기·시뮬레이터·Chrome 결과](design/bond-history.md#star-soak337)와 [저장 재시도 및 중단 기록](sources.md#star-soak337-source)을 추가했다. 게임 코드와 배포 상태는 변경하지 않았다.
 
 <a id="qa027"></a>
 
@@ -511,11 +515,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 별의 표정과 빛 갱신 최적화 3-37B
 
-[교감 중 SVG 변경](design/motion.md#star-render337)이 평균 73.7% 감소했다. [검증 기록](sources.md#star-render337-source)에 남긴 전체 작업 시간과 프레임 간격에서는 일관된 개선을 확인하지 못했다. 게임 공개판은 변경하지 않았다.
+[교감 중 SVG 변경](design/bond-history.md#star-render337)이 평균 73.7% 감소했다. [검증 기록](sources.md#star-render337-source)에 남긴 전체 작업 시간과 프레임 간격에서는 일관된 개선을 확인하지 못했다. 게임 공개판은 변경하지 않았다.
 
 ## 2026-12-23 · 별 교감 성능 비교 3-37A
 
-[교감 테스트판](design/motion.md#star-preview-live) 이후의 변경을 포함해 9·24·50마리와 효과별 대조 조건을 두 번씩 검사했다. [비교 결과](design/motion.md#star-perf337)와 [측정 자료](sources.md#star-perf337-source)를 추가했다. 게임 기능과 공개판은 변경하지 않았다.
+[교감 테스트판](design/bond-history.md#star-preview-live) 이후의 변경을 포함해 9·24·50마리와 효과별 대조 조건을 두 번씩 검사했다. [비교 결과](design/bond-history.md#star-perf337)와 [측정 자료](sources.md#star-perf337-source)를 추가했다. 게임 기능과 공개판은 변경하지 않았다.
 
 <a id="qa026"></a>
 
@@ -562,31 +566,31 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 별 교감 테스트판 적용 3-36단계
 
-[별의 성장별 표정·빛과 친구 반응](design/motion.md#star-preview-live)을 Vercel 테스트판에 적용했다. DEV 장면 선택이 하단 메뉴에 가리는 문제를 수정하고 [일반 플레이와 DEV 종료 후 저장 복귀](sources.md#star-preview-live-source)를 확인했다. 공개판에는 이번 모션을 반영하지 않았다.
+[별의 성장별 표정·빛과 친구 반응](design/bond-history.md#star-preview-live)을 Vercel 테스트판에 적용했다. DEV 장면 선택이 하단 메뉴에 가리는 문제를 수정하고 [일반 플레이와 DEV 종료 후 저장 복귀](sources.md#star-preview-live-source)를 확인했다. 공개판에는 이번 모션을 반영하지 않았다.
 
 ## 2026-12-22 · iPhone 실측과 적용 검토 3-35단계
 
-[실제 iPhone에서의 9·24·50마리 비교](design/motion.md#star-device-live)와 [검사 기록](sources.md#star-device-live-source)을 추가했다. 게임 동작은 그대로 두고 격리된 검사용 도구만 추가했다. 원격 업로드 및 배포는 하지 않았다.
+[실제 iPhone에서의 9·24·50마리 비교](design/bond-history.md#star-device-live)와 [검사 기록](sources.md#star-device-live-source)을 추가했다. 게임 동작은 그대로 두고 격리된 검사용 도구만 추가했다. 원격 업로드 및 배포는 하지 않았다.
 
 ## 2026-12-22 · 밀집도와 반복 교감 검사 3-34단계
 
-[로컬 비교 결과](design/motion.md#star-density-live)에 9·24·50마리와 54개 선택·수령 조합, 50마리 연속 교감 18회의 [측정 기록](sources.md#star-density-live-source)을 남겼다. 휴대폰 실측은 남아 있다. 게임 동작 변경, 업로드와 배포는 하지 않았다.
+[로컬 비교 결과](design/bond-history.md#star-density-live)에 9·24·50마리와 54개 선택·수령 조합, 50마리 연속 교감 18회의 [측정 기록](sources.md#star-density-live-source)을 남겼다. 휴대폰 실측은 남아 있다. 게임 동작 변경, 업로드와 배포는 하지 않았다.
 
 ## 2026-12-22 · 생활과 가까운 친구의 반응 3-33단계
 
-[두 번째 손길 뒤 친구 한 마리의 반응](design/motion.md#star-neighbor-live)을 로컬 게임 <code>799b2b6</code>에 연결했다. [검사 기록](sources.md#star-neighbor-live-source)에 친구 선택, 생활 기록과 수령 상태, 새 손길에 의한 중단을 정리했다. 원격 업로드 및 배포는 하지 않았다.
+[두 번째 손길 뒤 친구 한 마리의 반응](design/bond-history.md#star-neighbor-live)을 로컬 게임 <code>799b2b6</code>에 연결했다. [검사 기록](sources.md#star-neighbor-live-source)에 친구 선택, 생활 기록과 수령 상태, 새 손길에 의한 중단을 정리했다. 원격 업로드 및 배포는 하지 않았다.
 
 ## 2026-12-22 · 선택과 직접 교감 3-32단계
 
-[별에게 두 번 손길을 건네는 흐름](design/motion.md#star-touch-live)을 로컬 게임 <code>75a5e95</code>에 적용했다. 전체 테스트 1,143개 통과. [세 화면에서 교감과 보상 수령 확인](sources.md#star-touch-live-source)을 기록했다. 업로드와 배포는 하지 않았다.
+[별에게 두 번 손길을 건네는 흐름](design/bond-history.md#star-touch-live)을 로컬 게임 <code>75a5e95</code>에 적용했다. 전체 테스트 1,143개 통과. [세 화면에서 교감과 보상 수령 확인](sources.md#star-touch-live-source)을 기록했다. 업로드와 배포는 하지 않았다.
 
 ## 2026-12-22 · 50종 성장 비교 3-31단계
 
-[성장별 눈과 감정의 빛](design/motion.md#star-growth-live)을 로컬 게임 <code>eb568e5</code>와 위키 비교 화면에 연결했다. 전체 테스트 1,143개 통과. [검사 범위](sources.md#star-growth-live-source)에 50종 시작·중단과 대표 6종 재생을 나누어 기록했다. 원격 업로드 및 배포는 하지 않았다.
+[성장별 눈과 감정의 빛](design/bond-history.md#star-growth-live)을 로컬 게임 <code>eb568e5</code>와 위키 비교 화면에 연결했다. 전체 테스트 1,143개 통과. [검사 범위](sources.md#star-growth-live-source)에 50종 시작·중단과 대표 6종 재생을 나누어 기록했다. 원격 업로드 및 배포는 하지 않았다.
 
 ## 2026-12-22 · 여섯 별의 표정과 빛 3-30단계
 
-[대표 여섯 별의 30가지 조합](design/motion.md#star-room-live)을 로컬 게임에 적용했다. 게임 커밋 <code>e97af1b</code> 전체 테스트 1,142개 통과, 웹 빌드와 [작은 얼굴 및 게임 장면 확인](sources.md#star-room-live-source) 완료. 원격 업로드와 배포는 하지 않았다.
+[대표 여섯 별의 30가지 조합](design/bond-history.md#star-room-live)을 로컬 게임에 적용했다. 게임 커밋 <code>e97af1b</code> 전체 테스트 1,142개 통과, 웹 빌드와 [작은 얼굴 및 게임 장면 확인](sources.md#star-room-live-source) 완료. 원격 업로드와 배포는 하지 않았다.
 
 ## 2026-12-22 · 상점 탭과 버튼을 컴포넌트 가이드에 반영
 
@@ -602,7 +606,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 선택한 솔라 다섯 감정 3-29단계
 
-[기존 모습과 개선안](design/motion.md#star-solar-live)을 비교할 수 있다. 게임 로컬 커밋 <code>2015546</code>에서 전체 테스트 1,140개 통과, 웹 빌드 및 [로컬 Chrome 검사](sources.md#star-solar-live-source)를 마쳤다. 원격 업로드와 배포는 하지 않았다.
+[기존 모습과 개선안](design/bond-history.md#star-solar-live)을 비교할 수 있다. 게임 로컬 커밋 <code>2015546</code>에서 전체 테스트 1,140개 통과, 웹 빌드 및 [로컬 Chrome 검사](sources.md#star-solar-live-source)를 마쳤다. 원격 업로드와 배포는 하지 않았다.
 
 ## 2026-12-22 · QA-025 상점 분류 탭 테스트판 수정
 
@@ -622,7 +626,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 별의 표정과 생활 모션 통합 설계 3-28단계
 
-[적용 순서와 통과 기준](design/motion.md#star-integration)을 정리했다. [공개 69와 테스트 브랜치 대조](sources.md#star-integration-source) 결과를 바탕으로 기존 입력, 친구 판정과 자동 감정 대기를 유지하고 선택한 Lv.5 솔라부터 비교하는 안을 제안한다. 구현·배포 전 검토안이다.
+[적용 순서와 통과 기준](design/bond-study-history.md#star-integration)을 정리했다. [공개 69와 테스트 브랜치 대조](sources.md#star-integration-source) 결과를 바탕으로 기존 입력, 친구 판정과 자동 감정 대기를 유지하고 선택한 Lv.5 솔라부터 비교하는 안을 제안한다. 구현·배포 전 검토안이다.
 
 ## 2026-12-22 · 공개 69 · 첫 화면·정보량 정리
 
@@ -630,7 +634,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 밀집도별 생활 모션 검증 3-27단계
 
-[별이 많아진 은하계](design/motion.md#star-habitat)에서 9·24·50마리의 호흡 범위와 교감 반응을 비교하고 [검사 결과와 측정값](sources.md#star-habitat-source)을 기록했다. 로컬 위키 검토용.
+[별이 많아진 은하계](design/bond-study-history.md#star-habitat)에서 9·24·50마리의 호흡 범위와 교감 반응을 비교하고 [검사 결과와 측정값](sources.md#star-habitat-source)을 기록했다. 로컬 위키 검토용.
 
 ## 2026-12-22 · 우주 배경 4단계
 
@@ -646,7 +650,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 여섯 별의 생활 모션 통합 3-26단계
 
-[여섯 별의 작은 하루](design/motion.md#star-life)에 호흡과 기지개, 직접 교감과 친구 반응을 연결했다. 한 마리와 두 마리가 움직이는 안을 비교한다. [검사 근거](sources.md#star-life-source) · 로컬 위키 검토용.
+[여섯 별의 작은 하루](design/bond-study-history.md#star-life)에 호흡과 기지개, 직접 교감과 친구 반응을 연결했다. 한 마리와 두 마리가 움직이는 안을 비교한다. [검사 근거](sources.md#star-life-source) · 로컬 위키 검토용.
 
 ## 2026-12-22 · 우주 배경 2단계
 
@@ -654,7 +658,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 주변 별의 공감 3-25단계
 
-[옆에서 지켜보던 별](design/motion.md#star-neighbor)에 답례 뒤 가까운 친구 한 마리의 반응과 두 친구 모두 멀 때를 비교하는 장면을 추가했다. [검사 근거](sources.md#star-neighbor-source) · 로컬 위키 검토용.
+[옆에서 지켜보던 별](design/bond-study-history.md#star-neighbor)에 답례 뒤 가까운 친구 한 마리의 반응과 두 친구 모두 멀 때를 비교하는 장면을 추가했다. [검사 근거](sources.md#star-neighbor-source) · 로컬 위키 검토용.
 
 ## 2026-12-22 · 14-6 화면 정보량 정리 통합 검증
 
@@ -666,7 +670,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 자연 행동과 감정의 여운 3-24단계
 
-[손길이 지나간 자리](design/motion.md#star-rest)에 Lv.5 여섯 별의 고유 행동과 기지개, 두 번째 손길 뒤의 미소를 연결했다. [검사 근거](sources.md#star-rest-source) · 로컬 위키 검토용.
+[손길이 지나간 자리](design/bond-study-history.md#star-rest)에 Lv.5 여섯 별의 고유 행동과 기지개, 두 번째 손길 뒤의 미소를 연결했다. [검사 근거](sources.md#star-rest-source) · 로컬 위키 검토용.
 
 ## 2026-12-22 · 공개 68
 
@@ -690,11 +694,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 성장별 답례 3-23단계
 
-[여섯 별의 성장별 답례](design/motion.md#star-age)를 Lv.1부터 Lv.6까지 함께 재생하고 원하는 단계에서 직접 교감할 수 있게 했다. [검사 근거](sources.md#star-age-source) · 위키 검토용.
+[여섯 별의 성장별 답례](design/bond-study-history.md#star-age)를 Lv.1부터 Lv.6까지 함께 재생하고 원하는 단계에서 직접 교감할 수 있게 했다. [검사 근거](sources.md#star-age-source) · 위키 검토용.
 
 ## 2026-12-22 · 여섯 별의 답례 3-22단계
 
-[두 번째 손길에 대한 여섯 별의 반응](design/motion.md#star-reply)을 기존안과 같은 시점에 비교할 수 있게 했다. [검사 결과](sources.md#star-reply-source) · 위키 시안에만 적용했다.
+[두 번째 손길에 대한 여섯 별의 반응](design/bond-study-history.md#star-reply)을 기존안과 같은 시점에 비교할 수 있게 했다. [검사 결과](sources.md#star-reply-source) · 위키 시안에만 적용했다.
 
 ## 2026-12-22 · 14-4 별 도감 정리 테스트판 적용
 
@@ -702,7 +706,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 두 번의 손길 3-21단계
 
-[직접 교감](design/motion.md#star-touch)과 [자동 재생](design/motion.md#star-focus)에서 동전과 반짝이를 교감 중 숨기고 복귀 뒤 다시 표시했다. [검사 결과](sources.md#star-touch-source) · 게임 미변경.
+[직접 교감](design/bond-study-history.md#star-touch)과 [자동 재생](design/bond-study-history.md#star-focus)에서 동전과 반짝이를 교감 중 숨기고 복귀 뒤 다시 표시했다. [검사 결과](sources.md#star-touch-source) · 게임 미변경.
 
 ## 2026-12-22 · 14-3 작은 상점 정리 테스트판 적용
 
@@ -710,11 +714,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 한 별에 집중하기 3-20단계
 
-[교감 전후 비교](design/motion.md#star-focus)에서 패널 초상을 기본으로 숨기고 배경 흐림 3단계와 6초 교감 과정을 연결했다. [검사 결과](sources.md#star-focus-source) · 위키 전용 시안이다.
+[교감 전후 비교](design/bond-study-history.md#star-focus)에서 패널 초상을 기본으로 숨기고 배경 흐림 3단계와 6초 교감 과정을 연결했다. [검사 결과](sources.md#star-focus-source) · 위키 전용 시안이다.
 
 ## 2026-12-22 · 여섯 별의 떠오르기 3-19단계
 
-[성격별 떠오르기](design/motion.md#star-tempo)에 여섯 별의 이동 속도와 자세, 공통 B안 비교, 0.5배속을 추가했다. [열기·닫기와 감정 동시 검사](sources.md#star-tempo-source) · 위키 시안에만 적용했다.
+[성격별 떠오르기](design/bond-study-history.md#star-tempo)에 여섯 별의 이동 속도와 자세, 공통 B안 비교, 0.5배속을 추가했다. [열기·닫기와 감정 동시 검사](sources.md#star-tempo-source) · 위키 시안에만 적용했다.
 
 ## 2026-12-22 · 14-1 표시 정리와 QA-023·QA-024 테스트판 수정
 
@@ -722,7 +726,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 패널 위로 떠오르는 별 3-18단계
 
-[선택한 별이 떠오르는 B안](design/motion.md#star-lift)을 9·24·50마리 장면에 연결했다. 움브라의 놀람과 골드가 겹치는 경로를 조정하고 [검사 결과](sources.md#star-lift-source)를 남겼다. 위키 시안에만 적용했다.
+[선택한 별이 떠오르는 B안](design/bond-study-history.md#star-lift)을 9·24·50마리 장면에 연결했다. 움브라의 놀람과 골드가 겹치는 경로를 조정하고 [검사 결과](sources.md#star-lift-source)를 남겼다. 위키 시안에만 적용했다.
 
 ## 2026-12-22 · 14-0 남은 화면 확인과 기준값
 
@@ -730,15 +734,15 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 은하계와 교감 패널 3-17단계
 
-[게임 화면 속 표정 비교](design/motion.md#star-room)에 공개 67의 9·24·50마리 장면과 교감 패널을 연결했다. 9마리에서 얼굴이 가려지는 위치와 [검사 결과](sources.md#star-room-source)를 기록했다. 위키 검토용이며 게임은 변경하지 않았다.
+[게임 화면 속 표정 비교](design/bond-study-history.md#star-room)에 공개 67의 9·24·50마리 장면과 교감 패널을 연결했다. 9마리에서 얼굴이 가려지는 위치와 [검사 결과](sources.md#star-room-source)를 기록했다. 위키 검토용이며 게임은 변경하지 않았다.
 
 ## 2026-12-22 · 작은 별의 표정 비교 3-16단계
 
-[34px 보정 전후](design/motion.md#star-compact)에 여섯 별의 얼굴 대비와 선 굵기, 로제타의 슬픈 표정을 나란히 배치했다. [검사 근거](sources.md#star-compact-source) · 위키 검토용. 게임 미변경.
+[34px 보정 전후](design/bond-study-history.md#star-compact)에 여섯 별의 얼굴 대비와 선 굵기, 로제타의 슬픈 표정을 나란히 배치했다. [검사 근거](sources.md#star-compact-source) · 위키 검토용. 게임 미변경.
 
 ## 2026-12-22 · 캐릭터 모션 종합 검증 3-15단계
 
-[종합 검증](design/motion.md#star-audit)에 20개 시안과 50종 프로필, 34px·65.52px 가독성, 9·24·50마리 재측정, 인사와 직접 교감 전환 결과를 기록했다. [재현 방법과 근거](sources.md#star-audit-source) · 위키 검토용. 게임 미변경.
+[종합 검증](design/bond-study-history.md#star-audit)에 20개 시안과 50종 프로필, 34px·65.52px 가독성, 9·24·50마리 재측정, 인사와 직접 교감 전환 결과를 기록했다. [재현 방법과 근거](sources.md#star-audit-source) · 위키 검토용. 게임 미변경.
 
 ## 2026-12-22 · 공개 67 배포
 
@@ -749,15 +753,15 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 자율 인사와 직접 교감 3-14단계
 
-[먼저 건네는 인사](design/motion.md#star-encounter)에서 여섯 별의 첫인사와 답인사, 손길에 따른 자율 행동 중단을 비교한다. [제작과 검사 근거](sources.md#star-encounter-source) · 위키 검토용.
+[먼저 건네는 인사](design/bond-study-history.md#star-encounter)에서 여섯 별의 첫인사와 답인사, 손길에 따른 자율 행동 중단을 비교한다. [제작과 검사 근거](sources.md#star-encounter-source) · 위키 검토용.
 
 ## 2026-12-22 · 성운 환경광과 이웃 별의 반응 3-13단계
 
-[성운 속 두 별](design/motion.md#star-nebula)에서 여섯 별의 빛 취향, 방향에 따른 그림자, 거리에 따라 달라지는 이웃빛을 비교한다. [제작과 검사 근거](sources.md#star-nebula-source) · 위키 검토용.
+[성운 속 두 별](design/bond-study-history.md#star-nebula)에서 여섯 별의 빛 취향, 방향에 따른 그림자, 거리에 따라 달라지는 이웃빛을 비교한다. [제작과 검사 근거](sources.md#star-nebula-source) · 위키 검토용.
 
 ## 2026-12-22 · 50종 고유색·표정·재질과 성격 연결 3-12단계
 
-[별 50종의 색과 표정](design/motion.md#star-profiles)에 기존 성격과 고유 행동, Lv.5 원화, Lv.2 기쁨 시안과 성장 후 발광 후보를 연결했다. [제작과 검사 근거](sources.md#star-profiles-source) · 게임 미변경.
+[별 50종의 색과 표정](design/bond-study-history.md#star-profiles)에 기존 성격과 고유 행동, Lv.5 원화, Lv.2 기쁨 시안과 성장 후 발광 후보를 연결했다. [제작과 검사 근거](sources.md#star-profiles-source) · 게임 미변경.
 
 ## 2026-12-22 · QA-022 테스트판 수정
 
@@ -765,51 +769,51 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 여섯 별의 성장 연결 3-11단계
 
-[여섯 별의 성장 기록](design/motion.md#star-continuity)에 Lv.1~6의 기쁨 반응 36개를 나란히 정리했다. 전체 정지 비교와 한 별 확대, 발광 전환, 시간 탐색을 지원한다. [제작 근거](sources.md#star-continuity-source) · 위키 검토용.
+[여섯 별의 성장 기록](design/bond-study-history.md#star-continuity)에 Lv.1~6의 기쁨 반응 36개를 나란히 정리했다. 전체 정지 비교와 한 별 확대, 발광 전환, 시간 탐색을 지원한다. [제작 근거](sources.md#star-continuity-source) · 위키 검토용.
 
 ## 2026-12-22 · 어린 별 여섯 종의 색과 기쁨
 
-[통합안](design/motion.md#star-palette)에서 파스텔과 부분 반사광을 함께 사용하고 웃는 순간에 보색을 더한다. 이전 색상 후보는 비교용으로 유지했다. [제작 근거](sources.md#star-palette-source)
+[통합안](design/bond-study-history.md#star-palette)에서 파스텔과 부분 반사광을 함께 사용하고 웃는 순간에 보색을 더한다. 이전 색상 후보는 비교용으로 유지했다. [제작 근거](sources.md#star-palette-source)
 
 ## 2026-12-22 · 어린 별의 색과 빛 선택 비교
 
-[여섯 종의 Lv.1·2](design/motion.md#star-palette)를 같은 얼굴로 두고 색 번짐, 한쪽 반사광, 보색의 범위를 비교한다. [참고 근거](sources.md#star-palette-source) · 기존 50종 기본색 유지.
+[여섯 종의 Lv.1·2](design/bond-study-history.md#star-palette)를 같은 얼굴로 두고 색 번짐, 한쪽 반사광, 보색의 범위를 비교한다. [참고 근거](sources.md#star-palette-source) · 기존 50종 기본색 유지.
 
 ## 2026-12-22 · 은하계 밀집도와 어린 별 50종 비교 3-10단계
 
-[은하계 크기](design/motion.md#star-density)에서 9·24·50마리의 동시 반응 부담을 측정했다. [어린 별](design/motion.md#star-nursery)은 Lv.1·2의 기본 얼굴과 50종별 눈·몸의 조합을 나란히 비교한다. [출처와 측정](sources.md#star-density-source) · 위키 검토용.
+[은하계 크기](design/bond-study-history.md#star-density)에서 9·24·50마리의 동시 반응 부담을 측정했다. [어린 별](design/bond-study-history.md#star-nursery)은 Lv.1·2의 기본 얼굴과 50종별 눈·몸의 조합을 나란히 비교한다. [출처와 측정](sources.md#star-density-source) · 위키 검토용.
 
 ## 2026-12-22 · 솔라 성장별 발광 비교 3-9단계
 
-[솔라의 성장과 빛](design/motion.md#solar-radiance)에서 여섯 성장 단계의 표정과 발광을 같은 시점에 비교한다. Lv.5·6은 최대 강도를 유지하고 반응 속도와 잔광을 달리했다. [제작과 검사 근거](sources.md#solar-radiance-source) · 위키 검토용.
+[솔라의 성장과 빛](design/bond-study-history.md#solar-radiance)에서 여섯 성장 단계의 표정과 발광을 같은 시점에 비교한다. Lv.5·6은 최대 강도를 유지하고 반응 속도와 잔광을 달리했다. [제작과 검사 근거](sources.md#solar-radiance-source) · 위키 검토용.
 
 ## 2026-12-22 · 셀레네 윤곽 수정과 여섯 별의 감정·발광 통합 3-8단계
 
-[대표 감정 5종](design/motion.md#star-reactions)의 눈과 몸짓에 고유 발광을 연결했다. 셀레네의 굵은 물방울 테두리를 없애고 반사광을 조정했다. [제작과 검사 근거](sources.md#star-reactions-source) · 게임 미변경.
+[대표 감정 5종](design/bond-study-history.md#star-reactions)의 눈과 몸짓에 고유 발광을 연결했다. 셀레네의 굵은 물방울 테두리를 없애고 반사광을 조정했다. [제작과 검사 근거](sources.md#star-reactions-source) · 게임 미변경.
 
 ## 2026-12-22 · 여섯 별의 눈 표정 12종 비교 3-7-5단계
 
-[눈 표정 비교](design/motion.md#star-eyes)에서 마우스나 탭으로 표정을 선택하고 입 표시, 얼굴 확대, 축소와 느린 재생을 비교할 수 있다. [제작과 검사 근거](sources.md#star-eyes-source) · 게임 미변경.
+[눈 표정 비교](design/bond-study-history.md#star-eyes)에서 마우스나 탭으로 표정을 선택하고 입 표시, 얼굴 확대, 축소와 느린 재생을 비교할 수 있다. [제작과 검사 근거](sources.md#star-eyes-source) · 게임 미변경.
 
 ## 2026-12-22 · 여섯 별의 고유 재질 비교 3-7-4단계
 
-[여섯 별의 재질](design/motion.md#star-materials)을 같은 자세에서 기존 발광, 공통 음영, 고유 재질로 바꿔 볼 수 있게 했다. [재질별 표현](design/art-icons.md#star-material-guide) · [제작과 측정 근거](sources.md#star-material-source) · 게임 미변경.
+[여섯 별의 재질](design/bond-study-history.md#star-materials)을 같은 자세에서 기존 발광, 공통 음영, 고유 재질로 바꿔 볼 수 있게 했다. [재질별 표현](design/art-icons.md#star-material-guide) · [제작과 측정 근거](sources.md#star-material-source) · 게임 미변경.
 
 ## 2026-12-22 · 솔라 원근감과 그림자 비교 3-7-3단계
 
-[솔라 입체감 비교](design/motion.md#solar-depth)에 곡면 무늬와 음영, 반사광, 얼굴 원근감과 바닥 그림자를 추가했다. [로컬 성능 측정과 한계](sources.md#solar-depth-source) · 게임 미변경.
+[솔라 입체감 비교](design/bond-study-history.md#solar-depth)에 곡면 무늬와 음영, 반사광, 얼굴 원근감과 바닥 그림자를 추가했다. [로컬 성능 측정과 한계](sources.md#solar-depth-source) · 게임 미변경.
 
 ## 2026-12-22 · 여섯 별의 고유 발광과 얼굴 비교 3-7-2단계
 
-[여섯 별의 빛과 표정](design/motion.md#star-light)에서 같은 대기 동작에 원화, 고유 발광, 새 눈, 입 최소화를 차례로 적용해 비교할 수 있다. [제작 근거](sources.md#star-light-source) · 게임 미변경.
+[여섯 별의 빛과 표정](design/bond-study-history.md#star-light)에서 같은 대기 동작에 원화, 고유 발광, 새 눈, 입 최소화를 차례로 적용해 비교할 수 있다. [제작 근거](sources.md#star-light-source) · 게임 미변경.
 
 ## 2026-12-22 · 솔라 색감과 눈 모양 비교 3-7-1단계
 
-[솔라 발광 비교](design/motion.md#solar-glow)에 살구빛·진주빛·오로라빛과 둥근 눈을 추가했다. 낮과 밤 전환을 없애고 같은 우주 배경에서 기존 금빛과 새 색감을 비교한다. [제작 근거](sources.md#solar-opal-source) · 게임 미변경.
+[솔라 발광 비교](design/bond-study-history.md#solar-glow)에 살구빛·진주빛·오로라빛과 둥근 눈을 추가했다. 낮과 밤 전환을 없애고 같은 우주 배경에서 기존 금빛과 새 색감을 비교한다. [제작 근거](sources.md#solar-opal-source) · 게임 미변경.
 
 ## 2026-12-22 · 솔라 자체 발광 비교 3-7단계
 
-[Lv.5 솔라 발광 4종](design/motion.md#solar-glow)을 같은 호흡 시점에서 비교한다. 발광 강도와 배경, 표시 크기, 얼굴 확대를 바꿀 수 있다. [제작 근거](sources.md#solar-glow-source) · 게임 미변경.
+[Lv.5 솔라 발광 4종](design/bond-study-history.md#solar-glow)을 같은 호흡 시점에서 비교한다. 발광 강도와 배경, 표시 크기, 얼굴 확대를 바꿀 수 있다. [제작 근거](sources.md#solar-glow-source) · 게임 미변경.
 
 ## 2026-12-21 · 하단 목록과 즐겨찾기 제거, 밀집 공간 직접 수령
 
@@ -832,15 +836,15 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-21 · 여섯 별의 대기 모션 비교 3-3단계
 
-[30초 대기 모션](design/motion.md#star-idle)에서 정지 상태와 고유 대기 모션을 비교할 수 있게 했다. 별을 누르면 대표 행동으로 이동한다. [제작 근거](sources.md#star-idle-source) · 게임 미변경.
+[30초 대기 모션](design/bond-study-history.md#star-idle)에서 정지 상태와 고유 대기 모션을 비교할 수 있게 했다. 별을 누르면 대표 행동으로 이동한다. [제작 근거](sources.md#star-idle-source) · 게임 미변경.
 
 ## 2026-12-21 · 별마다 다른 반응 속도와 몸짓 비교 3-2단계
 
-[여섯 별의 모션](design/motion.md#star-shapes)에 공통 모션과 고유 모션 전환, 몸짓만 보기, 별마다 다른 대기 시간과 속도 표시를 추가했다. [제작 근거](sources.md#star-rhythm-source) · 게임 미변경.
+[여섯 별의 모션](design/bond-study-history.md#star-shapes)에 공통 모션과 고유 모션 전환, 몸짓만 보기, 별마다 다른 대기 시간과 속도 표시를 추가했다. [제작 근거](sources.md#star-rhythm-source) · 게임 미변경.
 
 ## 2026-12-21 · 별마다 다른 눈과 입 비교 3-1단계
 
-[여섯 별의 표정](design/motion.md#star-shapes)을 같은 시점에서 기존 얼굴과 고유 얼굴로 전환할 수 있게 했다. 얼굴만 보기에서는 몸과 볼 장식을 숨기고 동일한 배율로 확대한다. [제작 근거](sources.md#individual-faces-source) · 게임 미변경.
+[여섯 별의 표정](design/bond-study-history.md#star-shapes)을 같은 시점에서 기존 얼굴과 고유 얼굴로 전환할 수 있게 했다. 얼굴만 보기에서는 몸과 볼 장식을 숨기고 동일한 배율로 확대한다. [제작 근거](sources.md#individual-faces-source) · 게임 미변경.
 
 ## 2026-12-21 · 공개 66 배포
 
@@ -848,11 +852,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-21 · 여섯 별의 외형별 모션 비교 3단계
 
-[솔라와 다섯 별](design/motion.md#star-shapes)의 몸과 표정에 같은 감정 5종을 적용했다. 해왕성의 볼 위치를 보정했다. [원화 기준](design/art-icons.md#shape-fit) · [검사 범위](sources.md#shape-motion-source) · 위키 시안만 변경했다.
+[솔라와 다섯 별](design/bond-study-history.md#star-shapes)의 몸과 표정에 같은 감정 5종을 적용했다. 해왕성의 볼 위치를 보정했다. [원화 기준](design/art-icons.md#shape-fit) · [검사 범위](sources.md#shape-motion-source) · 위키 시안만 변경했다.
 
 ## 2026-12-21 · 솔라 표시 크기 비교 2단계
 
-[네 화면의 크기 비교](design/motion.md#solar-sizes)에 공개 64에서 잰 96개 조건을 연결했다. 여러 솔라를 그릴 때 감정색이 각 원화의 그라데이션을 참조하도록 위키 예시도 수정했다. [측정 방법과 원본 수치](sources.md#solar-sizes-source) · 게임 미변경.
+[네 화면의 크기 비교](design/bond-study-history.md#solar-sizes)에 공개 64에서 잰 96개 조건을 연결했다. 여러 솔라를 그릴 때 감정색이 각 원화의 그라데이션을 참조하도록 위키 예시도 수정했다. [측정 방법과 원본 수치](sources.md#solar-sizes-source) · 게임 미변경.
 
 ## 2026-12-21 · QA-002 종료
 
@@ -872,43 +876,43 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-21 · 솔라 성장 비교 1단계
 
-[성장 비교](design/motion.md#solar-growth)에 Lv.3·4·6을 추가했다. 여섯 단계에서 다섯 감정을 비교하고 필요하면 이전 세 단계로 좁힐 수 있다. [제작 근거](sources.md#solar-growth-source) · 위키 시안만 변경했다.
+[성장 비교](design/bond-study-history.md#solar-growth)에 Lv.3·4·6을 추가했다. 여섯 단계에서 다섯 감정을 비교하고 필요하면 이전 세 단계로 좁힐 수 있다. [제작 근거](sources.md#solar-growth-source) · 위키 시안만 변경했다.
 
 ## 2026-12-21 · 어린 솔라의 감정 비교
 
-[Lv.1·2·5 비교](design/motion.md#solar-growth)에서 다섯 감정을 한 번에 한 가지씩 재생한다. 어린 별의 표정을 확대하거나 원화의 비율로 볼 수 있다. [제작 근거](sources.md#solar-growth-source) · 위키 시안만 수정했다.
+[Lv.1·2·5 비교](design/bond-study-history.md#solar-growth)에서 다섯 감정을 한 번에 한 가지씩 재생한다. 어린 별의 표정을 확대하거나 원화의 비율로 볼 수 있다. [제작 근거](sources.md#solar-growth-source) · 위키 시안만 수정했다.
 
 ## 2026-12-21 · 솔라 얼굴 비율과 마무리 호흡
 
-[대표 감정 비교](design/motion.md#solar-five)의 오른쪽에서 눈 크기, 눈썹 간격, 미소 위치를 다듬었다. 1.8초 반응 뒤 한 번 숨을 고르는 1.2초를 덧붙였다. [요청과 제작 근거](sources.md#solar-five-source)
+[대표 감정 비교](design/bond-study-history.md#solar-five)의 오른쪽에서 눈 크기, 눈썹 간격, 미소 위치를 다듬었다. 1.8초 반응 뒤 한 번 숨을 고르는 1.2초를 덧붙였다. [요청과 제작 근거](sources.md#solar-five-source)
 
 ## 2026-12-21 · 솔라 개선안의 단색 점눈 비교
 
-[대표 감정 5종](design/motion.md#solar-five)의 오른쪽만 눈동자 하이라이트를 숨기고 시선 이동 폭을 30% 줄였다. 왼쪽과 기존 32종은 유지했다. [요청](sources.md#solar-five-source)
+[대표 감정 5종](design/bond-study-history.md#solar-five)의 오른쪽만 눈동자 하이라이트를 숨기고 시선 이동 폭을 30% 줄였다. 왼쪽과 기존 32종은 유지했다. [요청](sources.md#solar-five-source)
 
 ## 2026-12-21 · 솔라 대표 감정 5종 비교
 
-[기쁨·화남·슬픔·놀람·애정](design/motion.md#solar-five)을 같은 시점에서 비교하는 위키 예시를 추가했다. 개선안에는 중간 표정, 꼭짓점 변형과 반응 뒤의 움직임이 있다. [요청과 제작 근거](sources.md#solar-five-source) · 게임 미적용.
+[기쁨·화남·슬픔·놀람·애정](design/bond-study-history.md#solar-five)을 같은 시점에서 비교하는 위키 예시를 추가했다. 개선안에는 중간 표정, 꼭짓점 변형과 반응 뒤의 움직임이 있다. [요청과 제작 근거](sources.md#solar-five-source) · 게임 미적용.
 
 ## 2026-12-21 · 솔라 눈웃음과 감은 눈 수정
 
-[위키 예시](design/motion.md#solar-demo)에서 눈을 감는 12종의 선 굵기와 끝 모양을 맞췄다. [표정별 차이](design/art-icons.md#face-variants-21) · [요청](sources.md#solar-demo-source)
+[위키 예시](design/bond-study-history.md#solar-demo)에서 눈을 감는 12종의 선 굵기와 끝 모양을 맞췄다. [표정별 차이](design/art-icons.md#face-variants-21) · [요청](sources.md#solar-demo-source)
 
 ## 2026-12-21 · 솔라 시선과 감정색 비교
 
-[솔라 32종](design/motion.md#solar-demo)에 얼굴 방향과 별빛 변화를 연결했다. ‘감정색 표시’로 원래 색과 비교한다. [참고 자료](sources.md#solar-light-source) · 위키 예시만 변경했다.
+[솔라 32종](design/bond-study-history.md#solar-demo)에 얼굴 방향과 별빛 변화를 연결했다. ‘감정색 표시’로 원래 색과 비교한다. [참고 자료](sources.md#solar-light-source) · 위키 예시만 변경했다.
 
 ## 2026-12-21 · 솔라 예시의 입 모양 수정
 
-[솔라 32종 예시](design/motion.md#solar-demo)에서 기본 미소와 다문 입을 끝이 둥근 선으로 바꿨다. 웃음의 크기와 입꼬리 각도는 [표정별 기준](design/art-icons.md#face-variants-21)에 정리했다. [참고 자료](sources.md#solar-demo-source)
+[솔라 32종 예시](design/bond-study-history.md#solar-demo)에서 기본 미소와 다문 입을 끝이 둥근 선으로 바꿨다. 웃음의 크기와 입꼬리 각도는 [표정별 기준](design/art-icons.md#face-variants-21)에 정리했다. [참고 자료](sources.md#solar-demo-source)
 
 ## 2026-12-21 · 솔라의 32가지 표정에 몸짓 연결
 
-[모션과 접근성](design/motion.md#solar-demo)에 기본 얼굴에서 시작해 마우스를 올리면 바뀌는 예시를 넣었다. 터치와 키보드 조작, 전체 비교와 동작 줄이기도 지원한다. [요청과 제작 근거](sources.md#solar-demo-source)
+[모션과 접근성](design/bond-study-history.md#solar-demo)에 기본 얼굴에서 시작해 마우스를 올리면 바뀌는 예시를 넣었다. 터치와 키보드 조작, 전체 비교와 동작 줄이기도 지원한다. [요청과 제작 근거](sources.md#solar-demo-source)
 
 ## 2026-12-21 · 별의 표정과 몸짓 개선안 정리
 
-[참고 그림과 코드](sources.md#star-expression-21)를 바탕으로 [표정 6쌍](design/art-icons.md#face-variants-21)과 [선호 선물 1,450ms 반응 시안](design/motion.md#star-timing-21)을 연결했다. 디자인 검토용으로 게임과 공개 기준은 변경하지 않았다.
+[참고 그림과 코드](sources.md#star-expression-21)를 바탕으로 [표정 6쌍](design/art-icons.md#face-variants-21)과 [선호 선물 1,450ms 반응 시안](design/bond-study-history.md#star-timing-21)을 연결했다. 디자인 검토용으로 게임과 공개 기준은 변경하지 않았다.
 
 ## 2026-12-21 · 루미 탭 키보드 조작과 재화 검사
 

@@ -51,7 +51,7 @@ ${growth?'<label>별 선택　<select>'+data.map(({name,id})=>'<option value="'+
 <footer><button id="play">재생</button><button id="peak">대표 순간</button><button id="light">발광 켜짐</button><output></output></footer>
 <input aria-label="감정 재생 시점" type="range" min="0" max="1450" step="1">
 <p>${growth?'Lv.3은 몸 안에서, Lv.4부터는 몸 바깥까지 빛나요. Lv.6은 밝기를 유지하며 조금 느긋하게 반응해요.':'게임에서는 선택한 별 한 마리에만 적용돼요. 이 화면은 같은 시점의 차이를 보려고 여섯 별을 함께 재생합니다.'}</p>
-<a href="../../wiki/design/motion.html#star-${growth?'growth':'room'}-live">적용 범위와 검사 결과 →</a>
+<a href="../../wiki/design/bond-history.html#star-${growth?'growth':'room'}-live">적용 범위와 검사 결과 →</a>
 <script type="module">
 ${helpers}
 const data=${JSON.stringify(data)};

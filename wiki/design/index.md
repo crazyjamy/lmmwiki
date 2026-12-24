@@ -16,9 +16,9 @@
 
 ## 별의 표정과 빛 · 2026-12-23
 
-[여섯 별의 표정](motion.md#star-room-live)에서 [50종 성장 비교](motion.md#star-growth-live)로 이어진다. [교감 화면](motion.md#star-preview-live)에서 선택과 답례를 보고 [성능 비교](motion.md#star-perf337)에서 배경 흐림과 감정 발광의 영향을 확인할 수 있다.
+[여섯 별의 표정](bond-history.md#star-room-live)에서 [50종 성장 비교](bond-history.md#star-growth-live)로 이어진다. [교감 화면](bond-history.md#star-preview-live)에서 선택과 답례를 보고 [성능 비교](bond-history.md#star-perf337)에서 배경 흐림과 감정 발광의 영향을 확인할 수 있다.
 
-[공개 77](motion.md#room357)부터 별 50종의 교감과 보상 배치를 적용했다. 골드는 별 가까이에, 하루 반짝이는 별이 흘린 자리에 남는다. [공개 78 아이폰 검사](../sources.md#qa78-review)에서는 Safari 주소창을 펼치거나 접어도 ‘한 번 더 톡’을 누르면 별이 답례했다.
+[공개 77](bond-history.md#room357)부터 별 50종의 교감과 보상 배치를 적용했다. 골드는 별 가까이에, 하루 반짝이는 별이 흘린 자리에 남는다. [공개 78 아이폰 검사](../sources.md#qa78-review)에서는 Safari 주소창을 펼치거나 접어도 ‘한 번 더 톡’을 누르면 별이 답례했다.
 
 ## 테스트판 · 우주 배경 6단계 (2026-12-22)
 
@@ -46,7 +46,7 @@
 
 ## 검토안 · 별의 표정과 움직임, 발광 (2026-12-22)
 
-[30분 실기기 검사](motion.md#star-soak337) · [표정 갱신 최적화](motion.md#star-render337) · [교감 성능 비교](motion.md#star-perf337) · [교감 테스트판 검증](motion.md#star-preview-live) · [iPhone 실측과 적용 검토](motion.md#star-device-live) · [밀집도와 반복 교감](motion.md#star-density-live) · [가까운 친구의 반응](motion.md#star-neighbor-live) · [선택과 직접 교감](motion.md#star-touch-live) · [50종 성장 비교](motion.md#star-growth-live) · [여섯 별의 표정과 빛](motion.md#star-room-live) · [솔라 다섯 감정 적용](motion.md#star-solar-live) · [게임 적용 전 통합 설계](motion.md#star-integration) · [밀집도별 생활](motion.md#star-habitat) · [여섯 별의 생활](motion.md#star-life) · [주변 별의 공감](motion.md#star-neighbor) · [자연 행동과 여운](motion.md#star-rest) · [성장별 답례](motion.md#star-age) · [여섯 별의 답례](motion.md#star-reply) · [두 번의 손길](motion.md#star-touch) · [한 별에 집중하기](motion.md#star-focus) · [성격별 떠오르기](motion.md#star-tempo) · [패널 위로 떠오르기](motion.md#star-lift) · [은하계와 교감 패널](motion.md#star-room) · [34px 표정 비교](motion.md#star-compact) · [모션 종합 검증](motion.md#star-audit) · [먼저 건네는 인사](motion.md#star-encounter) · [성운 속 두 별](motion.md#star-nebula) · [별 50종의 색과 표정](motion.md#star-profiles) · [여섯 별의 성장 기록](motion.md#star-continuity) · [어린 별 색과 기쁨](motion.md#star-palette) · [어린 별 50종](motion.md#star-nursery) · [밀집 비교](motion.md#star-density) · [솔라의 성장과 빛](motion.md#solar-radiance) · [여섯 별의 감정과 빛](motion.md#star-reactions) · [눈 표정 12종](motion.md#star-eyes) · [여섯 별의 고유 재질](motion.md#star-materials) · [솔라 원근감과 그림자](motion.md#solar-depth) · [여섯 별의 빛과 표정](motion.md#star-light) · [솔라 발광·색감과 눈 모양 비교](motion.md#solar-glow) · [여섯 별의 30초 대기 모션](motion.md#star-idle) · [별 6종의 얼굴과 모션 비교](motion.md#star-shapes) · [솔라 화면별 표시 크기](motion.md#solar-sizes) · [솔라 Lv.1~6 성장 비교](motion.md#solar-growth) · [솔라 대표 감정 5종 비교](motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 시선과 감정색 비교](motion.md#solar-demo) · [작은 별에서도 읽히는 표정 6쌍](art-icons.md#face-variants-21)과 [선물을 알아보고 뛰어오른 뒤 미소가 남는 과정](motion.md#star-timing-21)을 함께 본다. [제안 근거](../sources.md#star-expression-21) · 게임 미적용
+[별 교감 시안 이력](bond-study-history.md) · [적용과 검사 이력](bond-history.md) · [표정 6쌍](art-icons.md#face-variants-21)
 
 ## 테스트 반영 · 튜토리얼 분리 (2026-12-13)
 [나리 오늘과 보관함 다시 읽기](screens.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).
@@ -69,7 +69,7 @@
 
 기준은 [현재 Vercel 테스트](../save-release.md#current-preview)이며 공개판과 구분한다. 이번 문서 정리는 게임 스타일을 변경하지 않는다.
 
-2026-12-10 추가 기준 · [별 감정 32종 원화 시트](art-icons.md#emotion-library-32) · [별 모션·접근성](motion.md#star-emotion-motion) · [루미 기록 탭 4상태](screens.md#record-tab-states) · [선물 및 장식 모바일 검토안](screens.md#gift-ornament-ui-review) · [설치물 장식 69개 외형](art-icons.md#ornament-design-sheet). 상태별로 공개/테스트/검토를 구분한다.
+2026-12-10 추가 기준 · [별 감정 32종 원화 시트](art-icons.md#emotion-library-32) · [별 모션·접근성](bond-history.md#star-emotion-motion) · [루미 기록 탭 4상태](screens.md#record-tab-states) · [선물 및 장식 모바일 검토안](screens.md#gift-ornament-ui-review) · [설치물 장식 69개 외형](art-icons.md#ornament-design-sheet). 상태별로 공개/테스트/검토를 구분한다.
 
 「별이 머무는 곳」 게임 화면의 색상·글자·여백·모션 기준과 컴포넌트, 화면별 적용 기록을 주제별로 나눠 정리합니다.
 
@@ -102,6 +102,7 @@
 - [글자와 여백](type-spacing.md) · 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 - [모션과 접근성](motion.md) · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
 - [원화와 아이콘](art-icons.md) · 별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스
+- [별 교감](bond.md) · 별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 동작의 우선순위, 새 별을 넣는 순서 · [적용 이력](bond-history.md) · [시안 이력](bond-study-history.md)
 - [요정](fairies.md) · 모아·루미·나리의 모습과 색, 표정, 반응 조건, 새 장면에 넣는 순서 · [원화 이력](fairies-art-history.md) · [모션 이력](fairies-motion-history.md)
 
 ## 적용

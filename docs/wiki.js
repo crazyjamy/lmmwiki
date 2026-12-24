@@ -1,13 +1,18 @@
-// 이력으로 옮긴 요정 절의 예전 주소를 새 문서로 보내고, 링크로 들어온 이력은 펼친다
+// 이력으로 옮긴 요정과 별 교감 절의 예전 주소를 새 문서로 보내고, 링크로 들어온 이력은 펼친다
 (() => {
-  const moved = { 'art-icons.html': 'fairies-art-history.html', 'motion.html': 'fairies-motion-history.html' };
+  const fairy = /^(guide|moa|nari|lumi|fairy|fairies|soft-moa|shop-moa)-/;
+  const bond = /^(room3\d\d|dock340|pickup339|star-(review338|(soak|render|perf)337|\w+-live|emotion-motion)|(daily-|growth-)?bond-.+|relationship-care-followup-test|dense-reward-targets|story-emotion-motion|live-motion-policy|life-priority|motion-sec-(138|145|148|152|162))$/;
+  const moved = {
+    'art-icons.html': [[fairy, 'fairies-art-history.html']],
+    'motion.html': [[fairy, 'fairies-motion-history.html'], [bond, 'bond-history.html'], [/^(star|solar)-/, 'bond-study-history.html']],
+  };
   const reveal = () => {
     const id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
     const target = document.getElementById(id);
-    const next = moved[location.pathname.split('/').pop()];
+    const next = (moved[location.pathname.split('/').pop()] || []).find(([old]) => old.test(id + '-') || old.test(id));
     if (!target) {
-      if (next && /^(guide|moa|nari|lumi|fairy|fairies|soft-moa|shop-moa)-/.test(id + '-')) location.replace(next + location.hash);
+      if (next) location.replace(next[1] + location.hash);
       return;
     }
     const near = target.closest('details') || target.parentElement.nextElementSibling;

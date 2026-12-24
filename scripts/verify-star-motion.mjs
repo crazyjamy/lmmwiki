@@ -29,7 +29,8 @@ try{
       check(result.count>0&&result.overflow<=1&&!result.invalid&&!result.missing,[file,width,result]);
     }
     console.log(width,'독립 시안 로드·폭·SVG 검사 완료');
-    await page.goto(new URL('../../wiki/design/motion.html',base).href);
+    await page.goto(new URL('../../wiki/design/bond-study-history.html',base).href);
+    await page.evaluate(()=>document.querySelectorAll('details.history').forEach(el=>{el.open=true}));
     const stats=await page.evaluate(()=>{
       const one=tag=>document.querySelector(tag).shadowRoot;
       const bad=new Set(),stats={};

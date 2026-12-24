@@ -114,7 +114,9 @@
 
 - [우주 배경 1단계 · 레벨 테마와 날씨](design/color.md#sky-horizon) · [여섯 별과 다섯 하늘 비교 · 지평선 빛 조정](../docs/design-examples/solar/horizon.html)
 
-- [30분 실기기 검사](design/motion.md#star-soak337) · [표정 갱신 최적화](design/motion.md#star-render337) · [교감 성능 비교](design/motion.md#star-perf337) · [교감 테스트판 검증](design/motion.md#star-preview-live) · [iPhone 실측과 적용 검토](design/motion.md#star-device-live) · [밀집도와 반복 교감](design/motion.md#star-density-live) · [가까운 친구의 반응](design/motion.md#star-neighbor-live) · [선택과 직접 교감](design/motion.md#star-touch-live) · [50종 성장 비교](design/motion.md#star-growth-live) · [여섯 별의 표정과 빛](design/motion.md#star-room-live) · [솔라 다섯 감정 적용](design/motion.md#star-solar-live) · [게임 적용 전 통합 설계](design/motion.md#star-integration) · [밀집도별 생활](design/motion.md#star-habitat) · [여섯 별의 생활](design/motion.md#star-life) · [주변 별의 공감](design/motion.md#star-neighbor) · [자연 행동과 여운](design/motion.md#star-rest) · [성장별 답례](design/motion.md#star-age) · [여섯 별의 답례](design/motion.md#star-reply) · [두 번의 손길](design/motion.md#star-touch) · [한 별에 집중하기](design/motion.md#star-focus) · [성격별 떠오르기](design/motion.md#star-tempo) · [패널 위로 떠오르기](design/motion.md#star-lift) · [은하계와 교감 패널](design/motion.md#star-room) · [34px 표정 비교](design/motion.md#star-compact) · [모션 종합 검증](design/motion.md#star-audit) · [먼저 건네는 인사](design/motion.md#star-encounter) · [성운 속 두 별](design/motion.md#star-nebula) · [별 50종의 색과 표정](design/motion.md#star-profiles) · [여섯 별의 성장 기록](design/motion.md#star-continuity) · [어린 별 색과 기쁨](design/motion.md#star-palette) · [어린 별 50종](design/motion.md#star-nursery) · [밀집 비교](design/motion.md#star-density) · [솔라의 성장과 빛](design/motion.md#solar-radiance) · [여섯 별의 감정과 빛](design/motion.md#star-reactions) · [눈 표정 12종](design/motion.md#star-eyes) · [여섯 별의 고유 재질](design/motion.md#star-materials) · [솔라 원근감과 그림자](design/motion.md#solar-depth) · [여섯 별의 빛과 표정](design/motion.md#star-light) · [솔라 발광·색감과 눈 모양 비교](design/motion.md#solar-glow) · [여섯 별의 30초 대기 모션](design/motion.md#star-idle) · [별 6종의 얼굴과 모션 비교](design/motion.md#star-shapes) · [솔라 화면별 표시 크기](design/motion.md#solar-sizes) · [솔라 Lv.1~6 성장 비교](design/motion.md#solar-growth) · [솔라 대표 감정 5종 비교 · 얼굴 비율과 호흡](design/motion.md#solar-five) · [솔라의 32가지 표정과 몸짓 재생 · 눈웃음과 감정색 비교](design/motion.md#solar-demo) (2026-12-21 검토 중) · [표정 6쌍](design/art-icons.md#face-variants-21) · [선물 반응 시간표](design/motion.md#star-timing-21)
+- [별 교감](design/bond.md)
+
+  별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 동작의 우선순위, 새 별을 넣는 순서
 
 - [모션과 접근성](design/motion.md)
 
@@ -187,6 +189,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-24 · [별 교감 가이드](design/bond.md) · [적용 이력](design/bond-history.md)과 [시안 이력](design/bond-study-history.md) 분리
 
 - 2026-12-24 · [요정 가이드](design/fairies.md) · [원화 이력](design/fairies-art-history.md)과 [모션 이력](design/fairies-motion-history.md) 분리
 
@@ -312,33 +316,33 @@
 
 2026-12-23 · [공개 77 · 별 모션과 보상 배치](release-history.md#public77) · [3-57 검증](sources.md#room357)
 
-2026-12-23 · [3-56 아이폰 검증과 공개 범위](design/motion.md#room356) · [후보 파일과 실기기 기록](sources.md#room356)
+2026-12-23 · [3-56 아이폰 검증과 공개 범위](design/bond-history.md#room356) · [후보 파일과 실기기 기록](sources.md#room356)
 
-2026-12-23 · [3-55 밀집 방 골드 배치](design/motion.md#room355) · [비교 화면과 검사](sources.md#room355)
+2026-12-23 · [3-55 밀집 방 골드 배치](design/bond-history.md#room355) · [비교 화면과 검사](sources.md#room355)
 
-2026-12-23 · [3-54 공개 전 통합 검증](design/motion.md#room354) · [저장 왕복과 골드 위치](sources.md#room354)
+2026-12-23 · [3-54 공개 전 통합 검증](design/bond-history.md#room354) · [저장 왕복과 골드 위치](sources.md#room354)
 
-2026-12-23 · [3-53 장시간 교감 검사](design/motion.md#room353) · [아이폰과 Chrome 원자료](sources.md#room353)
+2026-12-23 · [3-53 장시간 교감 검사](design/bond-history.md#room353) · [아이폰과 Chrome 원자료](sources.md#room353)
 
-2026-12-23 · [3-52 밀집 방 교감 시작 시간 개선](design/motion.md#room352) · [교차 측정](sources.md#room352)
+2026-12-23 · [3-52 밀집 방 교감 시작 시간 개선](design/bond-history.md#room352) · [교차 측정](sources.md#room352)
 
-2026-12-23 · [3-51 반짝이 수령에서 교감까지](design/motion.md#room351) · [밀집도별 검사](sources.md#room351)
+2026-12-23 · [3-51 반짝이 수령에서 교감까지](design/bond-history.md#room351) · [밀집도별 검사](sources.md#room351)
 
-2026-12-23 · [3-50 반짝이를 흘린 별의 답례](design/motion.md#room350) · [수령 대상과 저장 검증](sources.md#room350)
+2026-12-23 · [3-50 반짝이를 흘린 별의 답례](design/bond-history.md#room350) · [수령 대상과 저장 검증](sources.md#room350)
 
-2026-12-23 · [3-49 하루 반짝이 낙하와 안착](design/motion.md#room349) · [생성·재진입 검증](sources.md#room349)
+2026-12-23 · [3-49 하루 반짝이 낙하와 안착](design/bond-history.md#room349) · [생성·재진입 검증](sources.md#room349)
 
-2026-12-23 · [3-48 별이 흘린 반짝이와 골드 분리](design/motion.md#room348) · [아이폰 및 저장 검증](sources.md#room348)
+2026-12-23 · [3-48 별이 흘린 반짝이와 골드 분리](design/bond-history.md#room348) · [아이폰 및 저장 검증](sources.md#room348)
 
-2026-12-23 · [3-47 솔라 보상 거리와 연속 수령 개선](design/motion.md#room347) · [지연 입력 재현](sources.md#room347)
+2026-12-23 · [3-47 솔라 보상 거리와 연속 수령 개선](design/bond-history.md#room347) · [지연 입력 재현](sources.md#room347)
 
-2026-12-23 · [3-46 공개 후보 통합 검증](design/motion.md#room346) · [보상 거리와 저장 호환성](sources.md#room346)
+2026-12-23 · [3-46 공개 후보 통합 검증](design/bond-history.md#room346) · [보상 거리와 저장 호환성](sources.md#room346)
 
-2026-12-23 · [3-45 iPhone 별 교감 검증](design/motion.md#room345) · [연속 교감과 앱 복귀 기록](sources.md#room345)
+2026-12-23 · [3-45 iPhone 별 교감 검증](design/bond-history.md#room345) · [연속 교감과 앱 복귀 기록](sources.md#room345)
 
-2026-12-23 · [3-44 화면 크기 변경 중 별 교감 유지](design/motion.md#room344) · [Safari 전후 비교와 보상 검사](sources.md#room344)
+2026-12-23 · [3-44 화면 크기 변경 중 별 교감 유지](design/bond-history.md#room344) · [Safari 전후 비교와 보상 검사](sources.md#room344)
 
-2026-12-23 · [3-43 별 교감 공개 후보 점검](design/motion.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
+2026-12-23 · [3-43 별 교감 공개 후보 점검](design/bond-history.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
 
 2026-12-23 · [세 요정의 원화와 모션 검토안](design/fairies-art-history.md#fairy-review) · [감정 7가지 비교](../docs/design-examples/fairies/index.html)
 
@@ -346,25 +350,25 @@
 
 2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/fairies-art-history.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
 
-2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/motion.md#room342) · [iPhone과 테스트판 결과](sources.md#room342)
+2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/bond-history.md#room342) · [iPhone과 테스트판 결과](sources.md#room342)
 
-2026-12-23 · [3-41 교감과 수령 통합 검증](design/motion.md#room341) · [연속 입력 재현과 성능 기록](sources.md#room341)
+2026-12-23 · [3-41 교감과 수령 통합 검증](design/bond-history.md#room341) · [연속 입력 재현과 성능 기록](sources.md#room341)
 
-2026-12-23 · [3-40 선택 창과 별의 위치](design/motion.md#dock340) · [iPhone Safari 검증](sources.md#dock340)
+2026-12-23 · [3-40 선택 창과 별의 위치](design/bond-history.md#dock340) · [iPhone Safari 검증](sources.md#dock340)
 
-2026-12-23 · [3-39 별 위 수령 버튼과 교감 후 복귀](design/motion.md#pickup339) · [QA-028 비교 화면](sources.md#qa028)
+2026-12-23 · [3-39 별 위 수령 버튼과 교감 후 복귀](design/bond-history.md#pickup339) · [QA-028 비교 화면](sources.md#qa028)
 
 2026-12-23 · [별과 골드·반짝이 수령 위치](log.md#qa028)
 
-2026-12-23 · [교감 공개 전 점검과 보류 사유](design/motion.md#star-review338)
+2026-12-23 · [교감 공개 전 점검과 보류 사유](design/bond-history.md#star-review338)
 
 2026-12-23 · [QA 번호 발급과 QA-027 검증 대기](log.md#qa027) · [진행 목록](qa.md#issues)
 
-2026-12-23 · [iPhone에서 별 50마리와 30분 연속 교감](design/motion.md#star-soak337)
+2026-12-23 · [iPhone에서 별 50마리와 30분 연속 교감](design/bond-history.md#star-soak337)
 
-2026-12-23 · [별의 표정과 빛 갱신 최적화](design/motion.md#star-render337)
+2026-12-23 · [별의 표정과 빛 갱신 최적화](design/bond-history.md#star-render337)
 
-2026-12-23 · [별 50종의 성장](design/motion.md#star-growth-live) · [교감 테스트판 화면](design/motion.md#star-preview-live) · [별 수와 효과에 따른 성능 비교](design/motion.md#star-perf337)
+2026-12-23 · [별 50종의 성장](design/bond-history.md#star-growth-live) · [교감 테스트판 화면](design/bond-history.md#star-preview-live) · [별 수와 효과에 따른 성능 비교](design/bond-history.md#star-perf337)
 
 2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens.md#qa026) · [검증과 다음 작업](log.md#qa026)
 
@@ -492,21 +496,21 @@
 
 2026-12-17 · [추억 앨범 통합과 조합 수첩 · 테스트판](dust-growth.md#album-1217) · [화면 기준](design/screens.md#album-1217) · [검증 기록](log-2026-12-11.md#album-1217)
 
-[별 50종 장시간 안정성 개선 · 7단계 공개 반영](dust-growth.md#bond-public38) · [모션 가이드](design/motion.md#bond-public38) · [배포 및 검증](log-2026-12-11.md#bond-public38) · 2026-12-16
+[별 50종 장시간 안정성 개선 · 7단계 공개 반영](dust-growth.md#bond-public38) · [모션 가이드](design/bond-history.md#bond-public38) · [배포 및 검증](log-2026-12-11.md#bond-public38) · 2026-12-16
 
-[별 50종 장시간 안정성 개선 · 7단계 테스트판](dust-growth.md#bond-long-stage7) · [모션 가이드](design/motion.md#bond-long-stage7) · [검증 기록](log-2026-12-11.md#bond-long-stage7) · 2026-12-16
+[별 50종 장시간 안정성 개선 · 7단계 테스트판](dust-growth.md#bond-long-stage7) · [모션 가이드](design/bond-history.md#bond-long-stage7) · [검증 기록](log-2026-12-11.md#bond-long-stage7) · 2026-12-16
 
-[별 50종 교감 최종 통합 · 6단계 공개 반영](dust-growth.md#bond-public37) · [모션 가이드](design/motion.md#bond-public37) · [배포 및 검증](log-2026-12-11.md#bond-public37) · 2026-12-16
+[별 50종 교감 최종 통합 · 6단계 공개 반영](dust-growth.md#bond-public37) · [모션 가이드](design/bond-history.md#bond-public37) · [배포 및 검증](log-2026-12-11.md#bond-public37) · 2026-12-16
 
-[별 50종 교감 확장 1~5단계 공개 반영](dust-growth.md#bond-public36) · [모션 가이드](design/motion.md#bond-public36) · [배포 및 검증](log-2026-12-11.md#bond-public36) · 2026-12-16
+[별 50종 교감 확장 1~5단계 공개 반영](dust-growth.md#bond-public36) · [모션 가이드](design/bond-history.md#bond-public36) · [배포 및 검증](log-2026-12-11.md#bond-public36) · 2026-12-16
 
-[별 50종 교감 최종 통합 검증 · 6단계 테스트판](dust-growth.md#bond-final-stage6) · [모션 가이드](design/motion.md#bond-final-stage6) · [검증 기록](log-2026-12-11.md#bond-final-stage6) · 2026-12-16
+[별 50종 교감 최종 통합 검증 · 6단계 테스트판](dust-growth.md#bond-final-stage6) · [모션 가이드](design/bond-history.md#bond-final-stage6) · [검증 기록](log-2026-12-11.md#bond-final-stage6) · 2026-12-16
 
-[별 50종 일상 교감과 기억 · 5단계 테스트판](dust-growth.md#daily-bond-stage5) · [모션 가이드](design/motion.md#daily-bond-stage5) · [검증 기록](log-2026-12-11.md#daily-bond-stage5) · 2026-12-16
+[별 50종 일상 교감과 기억 · 5단계 테스트판](dust-growth.md#daily-bond-stage5) · [모션 가이드](design/bond-history.md#daily-bond-stage5) · [검증 기록](log-2026-12-11.md#daily-bond-stage5) · 2026-12-16
 
-[별 50종 성장 단계별 교감 표현 · 4단계 테스트판](dust-growth.md#growth-bond-stage4) · [모션 가이드](design/motion.md#growth-bond-stage4) · [배포 및 검증](log-2026-12-11.md#growth-bond-stage4) · 2026-12-16
+[별 50종 성장 단계별 교감 표현 · 4단계 테스트판](dust-growth.md#growth-bond-stage4) · [모션 가이드](design/bond-history.md#growth-bond-stage4) · [배포 및 검증](log-2026-12-11.md#growth-bond-stage4) · 2026-12-16
 
-[별 50종 배치 후 교감 개선 · 테스트판](dust-growth.md#relationship-care-followup-review) · [모션 가이드](design/motion.md#relationship-care-followup-test) · [배포 및 검증](log-2026-12-11.md#relationship-care-followup-test) · 2026-12-16
+[별 50종 배치 후 교감 개선 · 테스트판](dust-growth.md#relationship-care-followup-review) · [모션 가이드](design/bond-history.md#relationship-care-followup-test) · [배포 및 검증](log-2026-12-11.md#relationship-care-followup-test) · 2026-12-16
 
 [별 50종 개별 교감 프로필 · 테스트판](dust-growth.md#bond-profile-50-test) · [검증 기록](log-2026-12-11.md#bond-profile-50-test) · 2026-12-16
 
@@ -806,9 +810,9 @@
 
 **2026-12-11 P0 코드 QA** · [생활 모션/저장 보완](log-2026-12-11.md#dec11-p0-qa). 134개 자동 테스트 통과, 실기기 접근 인증 확인 필요. 공개 미반영.
 
-**2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth.md#live-emotion-policy) · [모션 충돌 정책](design/motion.md#live-motion-policy) · [선물 및 재료](currency-adventure.md#gift-live-test) · [장식 23종](room-furniture.md#variant-live-test) · [검증 및 배포](log-2026-12-11.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
+**2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth.md#live-emotion-policy) · [모션 충돌 정책](design/bond-history.md#live-motion-policy) · [선물 및 재료](currency-adventure.md#gift-live-test) · [장식 23종](room-furniture.md#variant-live-test) · [검증 및 배포](log-2026-12-11.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
 
-**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/motion.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
+**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/bond-history.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
 
 2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons.md#eye-expression-benchmark).
 
