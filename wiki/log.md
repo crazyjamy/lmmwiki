@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 요정 공개 전 검수
+
+[12단계](design/motion.md#guide-review-12)에 iPhone 반복 측정, 저장 실패와 재검사, 테마·이야기 보상과 복원 결과를 기록했다. [검사 출력](sources.md#guide-review-12)을 추가했다. 이번 변경은 문서와 검사 기록에 한정한다.
+
 ## 2026-12-24 · 안내와 보상 창의 요정
 
 [11단계](design/motion.md#guide-review-11)에 첫날 안내와 결과별 표정, 첫 탐험 보상 뒤의 날갯짓을 기록했다. [재생](../docs/design-examples/guide-panels/index.html) · [게임 화면](design/art-icons.md#guide-review-11) · [검사 기록](sources.md#guide-review-11)

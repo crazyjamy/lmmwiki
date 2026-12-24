@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="guide-review-12"></a>
+
+## 2026-12-24 · 요정 공개 전 검수
+
+[검사한 게임 커밋](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-guide-check/results.txt) · [복원 검사 코드](../raw/2026-12-24-guide-check/restore-test.mjs.txt) · [검수표](design/motion.md#guide-review-12)
+
+- Vercel 성공 상태와 일반 테스트판의 game-b36663841af21ae6.mjs를 확인했다. 게임 코드와 배포는 변경하지 않았다. `npm test` 1,230건 통과, 실패·건너뜀 0건.
+- 배포판 Chrome에서 `scripts/check-fairy-encounter.mjs` 4건, `check-fairy-results.mjs` 20건, `check-fairy-growth.mjs` 4건, `check-moa-crest.mjs` 5건을 실행했다. 브라우저별 테스트 기록을 주입하고 실제 게임 버튼을 조작했다.
+- 별도 파일 복원 검사에서 첫 테마 보상 저장 실패를 한 번 유도했다. 보상 창이 뜨지 않고 이전 값이 유지됐다. 재시도 후 정상 수령했다. 다른 격리 환경으로 파일을 옮기고 다시 열었을 때 받은 보상 버튼은 사라졌고 이전 기록 복구도 통과했다. 재실행 시 검사 코드를 게임 루트에 .mjs로 저장하고 일반 테스트판 주소를 첫 인자로 전달한다.
+- 실기기 Safari는 같은 커밋의 로컬 빌드를 임시 주소로 열었다. `node scripts/check-room-device.mjs --repeat`에서 첫 저장 읽기 실패, `--repeat --volatile`에서 18회 통과, 새 주소 `--save`에서 수령과 새로고침 통과. 임시 메모리 측정은 저장 검증에서 제외했다. 열 상태는 Power Profiler 약 7.5초 표본이다. 원본 기기 식별자와 네트워크 주소는 제외했다.
+- 로컬 Chrome `node scripts/check-room-density.mjs soak`을 다른 검사와 함께 한 번, 단독으로 한 번 실행했다. iPhone 17 시뮬레이터에서는 같은 커밋의 로컬 빌드에 상태 관측 코드를 추가했다. 화면 잠금 여부는 앱 전환 결과로 판정하지 않았다.
+
 <a id="guide-review-11"></a>
 
 ## 2026-12-24 · 안내와 보상 창의 요정

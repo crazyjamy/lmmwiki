@@ -1,0 +1,96 @@
+import {chromium} from 'playwright-core';
+import assert from 'node:assert/strict';
+import {createState} from './web/dust-engine.mjs';
+import {THEMES} from './web/collection-book.mjs';
+import {readRoomChapter} from './web/rooms.mjs';
+import {defaultPreferences,PREFS_KEY} from './web/player-settings.mjs';
+if(!process.argv[2])throw Error('Pass the test game URL');
+const b=await chromium.launch({channel:'chrome'});
+const url=process.argv[2],key='tiny-dust-club-v1',errors=[];
+const setup=async()=>{
+ const page=await b.newPage({viewport:{width:375,height:812},locale:'ko',acceptDownloads:true});
+ page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(5500);
+ return page;
+};
+const read=p=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+const summary=s=>[s.gold,s.sparkles,s.dusts.map(d=>[d.uid,d.id,d.xp]),s.fairyOwned,s.fairyVisits,s.collectionBook.claimed,s.collectionBook.placed,s.roomGrowth.claimed,s.materials];
+const enter=async p=>{
+ await p.goto(url,{waitUntil:'domcontentloaded'});
+ if(await p.locator('#beginPlaying').isVisible())await p.click('#beginPlaying');
+ await p.waitForSelector('#roomQuestGuide');
+};
+let p=await setup();
+try{
+const first=Date.now()-2*86400000;
+const s=createState(first);s.roomLevel=10;s.fairyOwned=true;s.dusts[0].xp=4;
+s.collectionBook.discovered=[...new Set(THEMES.flatMap(t=>t.members))];
+readRoomChapter(s,10);
+await p.addInitScript(([s,key,pref,value])=>{
+ if(!localStorage.getItem(key)){localStorage.setItem(key,JSON.stringify(s));localStorage.setItem(pref,JSON.stringify(value))}
+},[s,key,PREFS_KEY,{...defaultPreferences(),language:'ko'}]);
+for(let i=0;i<3;i++){
+ await p.clock.setFixedTime(new Date(first+i*86400000));
+ await enter(p);
+ await p.click('.navigation [data-page=collection]');await p.click('#collection-tab-themes');
+ const id=THEMES[i].id;
+ const claim=p.locator('[data-claim-theme="'+id+'"]');
+ if(i===0){
+  const before=summary(await read(p));
+  await p.evaluate(()=>{
+   const write=Storage.prototype.setItem;
+   Storage.prototype.setItem=function(k,v){
+    if(k==='tiny-dust-club-v1'&&JSON.parse(v).collectionBook.claimed.includes('neighbors')){
+     Storage.prototype.setItem=write;window.failedOnce=true;
+     throw new DOMException('test failure','QuotaExceededError');
+    }
+    return write.call(this,k,v);
+   };
+  });
+  await claim.click();await p.waitForFunction(()=>window.failedOnce);
+  await p.waitForTimeout(400);
+  assert.deepEqual(summary(await read(p)),before);
+  assert.equal(await p.locator('.quest-receipt').count(),0);
+  console.log('failed save rolled back PASS');
+ }
+ await claim.click();
+ await p.waitForSelector('.receipt-guide [data-mood=eager]');
+ if(i===0){await p.waitForTimeout(540);await p.screenshot({path:'/tmp/g12-theme.png'})}
+ await p.locator('.quest-receipt').click();
+ await p.click('.navigation [data-page=room]');
+ await p.locator('#roomQuestGuide [data-celebrating][data-mood=eager]').waitFor();
+ const state=await read(p);
+ assert.equal(state.fairyVisits.nari.count,i+1);
+ assert.deepEqual(state.collectionBook.claimed,THEMES.slice(0,i+1).map(t=>t.id));
+ console.log('day',i+1,id,'visits',state.fairyVisits.nari.count,'PASS');
+}
+await p.click('#roomQuestGuide');
+const reward='[data-room-reward="10"]';
+if(!await p.locator(reward).first().isVisible())await p.click('[data-story-section=guide-rewards] summary');
+await p.click(reward);
+await p.waitForSelector('.receipt-guide [data-mood=proud]');
+await p.waitForTimeout(510);await p.screenshot({path:'/tmp/g12-chapter.png'});
+await p.locator('.quest-receipt').click();await p.click('#modal .close');
+await p.waitForSelector('#roomQuestGuide [data-celebrating][data-mood=proud]');
+const saved=await read(p);assert.equal(saved.fairyVisits.nari.count,3);assert.deepEqual(saved.roomGrowth.claimed,[10]);
+console.log('chapter 10 PASS');
+await p.click('#settings');
+const download=p.waitForEvent('download');
+await p.click('#export');const file=await (await download).path();
+p=await setup();await enter(p);const original=summary(await read(p));await p.click('#settings');
+await p.locator('#import').setInputFiles({name:'test.json',mimeType:'application/json',buffer:await (await import('node:fs/promises')).readFile(file)});
+await p.click('#applyImport');await p.waitForSelector('#fairyCollect');await p.reload();
+await p.waitForSelector('#fairyCollect');
+assert.deepEqual(summary(await read(p)),summary(saved));
+await p.click('.navigation [data-page=collection]');await p.click('#collection-tab-themes');
+assert.equal(await p.locator('[data-claim-theme]').count(),0);
+assert.equal(await p.locator('.quest-receipt').count(),0);
+await p.click('.navigation [data-page=room]');await p.click('#roomQuestGuide');
+assert.equal(await p.locator(reward).count(),0);
+assert.equal(await p.locator('[data-celebrating]').count(),0);
+console.log('export import reload duplicate PASS');
+await p.click('#modal .close');await p.click('#settings');await p.click('#restoreBackup');await p.click('#applyImport');
+await p.waitForSelector('#modal.hidden',{state:'attached'});
+assert.deepEqual(summary(await read(p)),original);
+assert.deepEqual(errors,[]);console.log('restore previous record PASS');
+} catch(e){console.log(errors);await p.screenshot({path:'/tmp/g12fail.png'}).catch(()=>{});throw e}
+finally{await b.close()}
