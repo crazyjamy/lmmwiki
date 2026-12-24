@@ -1,0 +1,4 @@
+PASS 12 fixtures, single payouts and returns, separated memories, growth story
+320 PASS direct touch, +30s return, +5min reload, same uid, new gold 6038 6043 7087
+390 PASS direct touch, +30s return, +5min reload, same uid, new gold 6038 6043 7087
+820 PASS direct touch, +30s return, +5min reload, same uid, new gold 6038 6043 7087

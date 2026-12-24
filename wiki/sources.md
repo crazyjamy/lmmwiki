@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-10"></a>
+
+## 2026-12-24 · 4-10 돌아온 밤
+
+기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-10) · [변경 기록](log.md#stellar-4-10)
+
+- 공개 79 [홈 메뉴](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/index.html) · [화면 동작](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust.mjs) · [성장과 보관](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust-engine.mjs) · [생활 위치와 부탁](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust-life.mjs) · [골드](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/star-trips.mjs). 로컬 공개 78에서 가져온 계산 모듈은 공개 79와 같다. 공개판 화면을 참고해 독립적으로 구성했다.
+- [단일 HTML](../raw/2026-12-24-stellar-4-10/home-4-10.html) · [상태와 계산 연결](../raw/2026-12-24-stellar-4-10/model.js). 4-3 배경, 4-4의 50종 원화와 동작, 공개판의 어린 별·요정·눈 표정·메뉴 아이콘을 활용했다. 아이콘 사용 조건은 파일 안에 보존했다. 체험 전용 브라우저 저장만 사용한다. 초기 Lv.5·골드 60·반짝이 86·첫 귀환과 안부는 비교를 위해 설정했다.
+- 범위는 공간 하나, 오리온자리 1화, 설치물 목표 두 개, 일부 상점과 최초 복귀 예시다. 실제 부재 시간에 따른 새 소식, 매일 선물 재생성 전체 주기, 설치물 배치, 직접 끌기, 월간 관측 정산, 전체 상점·저장 이전은 검증하지 않았다. 레벨별 외형은 어린 별과 성장한 별로 단순화했다. 공개판이나 테스트판에 연결하지 않는다.
+- [계산 검사](../raw/2026-12-24-stellar-4-10/audit.cjs) · [화면 검사](../raw/2026-12-24-stellar-4-10/verify.cjs) · [가상 시간](../raw/2026-12-24-stellar-4-10/elapsed.cjs) · [경로별 결과](../raw/2026-12-24-stellar-4-10/paths.csv). 자료 복사본에서 GAME 환경 변수를 의존성이 설치된 게임 저장소 절대 경로로 지정하고 node audit.cjs, node verify.cjs, node elapsed.cjs를 실행한다. Chrome 모의 화면 320×568, 390×844, 820×1024에서 3·20·50마리와 모아·귀환 유무를 교차했다. 가상 시각 이동과 자동 터치 검사이며 실기기·사용자 평가는 남아 있다.
+
 <a id="stellar-4-9"></a>
 
 ## 2026-12-24 · 4-9 다시 만난 별빛

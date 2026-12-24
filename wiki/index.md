@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[4-10 · 돌아온 밤, 내가 고른 별은 어디에 있을까](stellar-life-backlog.md#thread-4-10)** · [통합 홈 HTML](../raw/2026-12-24-stellar-4-10/home-4-10.html)
+
 **[4-9 · 좋아하는 한 별과 수집한 모든 별의 경제](stellar-life-backlog.md#thread-4-9)** · [다시 만난 별빛 HTML](../raw/2026-12-24-stellar-4-9/return-4-9.html)
 
 **[4-8 · 나리와 잠깐 들여다본 두 별](stellar-life-backlog.md#thread-4-8)** · [작은 관측실 HTML](../raw/2026-12-24-stellar-4-8/nari-4-8.html)

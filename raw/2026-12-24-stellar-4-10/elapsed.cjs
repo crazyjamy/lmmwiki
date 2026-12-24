@@ -1,0 +1,30 @@
+const {chromium}=require(process.env.GAME+'/node_modules/playwright-core'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{
+ for(const [width,height] of [[320,568],[390,844],[820,1024]]){
+ const p=await b.newPage({viewport:{width,height},isMobile:true,hasTouch:true})
+ p.setDefaultTimeout(2500)
+ const errors=[];p.on('pageerror',e=>errors.push(e.message))
+ const time=new Date('2026-12-24T12:00:00+09:00')
+ await p.clock.setFixedTime(time)
+ await p.goto(require('url').pathToFileURL(process.cwd()+'/home-4-10.html').href)
+ const tap=id=>p.tap('#'+id),state=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('stellar-410-home-v1')))
+ const hit=await p.locator('[data-uid="3"]').boundingBox()
+ await p.touchscreen.tap(hit.x+hit.width/2,hit.y+hit.height/2)
+ if(await p.locator('dialog').isVisible())await tap('pick3')
+ assert.equal((await state()).s.selectedUid,3)
+ await tap('play');await tap('roll');await tap('back')
+ await tap('news');await tap('gift');await tap('moa');await tap('allgold')
+ await tap('pet')
+ const a=await state()
+ await p.clock.setFixedTime(new Date(+time+30000));await tap('travel');await tap('receive');await tap('back')
+ assert.equal((await state()).s.selectedUid,3)
+ await p.clock.setFixedTime(new Date(+time+300000));await p.reload()
+ const x=await state();assert.equal(x.s.selectedUid,3);assert.equal(x.memory[3].play,0);assert.equal(x.s.adventureCount,6)
+ await tap('moa');await tap('allgold');assert((await state()).s.gold>x.s.gold)
+ assert.deepEqual(errors,[]);console.log(width,'PASS direct touch, +30s return, +5min reload, same uid, new gold',a.s.gold,x.s.gold,(await state()).s.gold)
+ await p.close()
+ }
+ }finally{await b.close()}
+})()
