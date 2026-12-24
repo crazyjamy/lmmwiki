@@ -307,6 +307,14 @@
 
 ### 나리 · 임무 카드의 인사와 대기
 
+**발밑 그림자 추가** · [모션 비교용 재생 화면](../../docs/design-examples/nari-intro/index.html?v=shadow1)
+
+| 변경 전 | 변경 후 | 임무 완료 |
+| --- | --- | --- |
+| ![기존 대기](../../raw/2026-12-24-nari-intro/320-normal-rest.png) | ![그림자가 있는 대기](../../raw/2026-12-24-nari-shadow/320-normal-rest.png) | ![보상 카드](../../raw/2026-12-24-nari-shadow/375-earned-intro.png) |
+
+**이전 버전의 인사 동작 기록**
+
 2026-12-24 · [확대·반속 재생](../../docs/design-examples/nari-intro/index.html) · [동작 기준](motion.md#nari-intro) · [검증 기록](../sources.md#nari-intro)
 
 | 눈웃음과 손짓 | 인사 뒤 대기 | 첫 임무 |

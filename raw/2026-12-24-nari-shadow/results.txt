@@ -1,0 +1,36 @@
+ℹ tests 1221
+ℹ suites 0
+ℹ pass 1221
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2469.61225
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-75332d5f3458a113.mjs 1814213 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"shade":[[0.93508,"0.96754"],[0.681096,"0.840548"]],"ring":[["0.292887deg","0.292887deg"],["2.87261deg","2.87261deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"shade":[[0.938996,"0.969498"],[0.681096,"0.840548"]],"ring":[["0.274941deg","0.274941deg"],["2.87261deg","2.87261deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"shade":[[0.938997,"0.969498"],[0.681096,"0.840548"]],"ring":[["0.274939deg","0.274939deg"],["2.8726deg","2.8726deg"]],"stable":true}
+{"width":375,"height":812,"locale":"ko","mode":"earned","portrait":[271.484375,114,71.515625,66.40625],"shade":[[0.938998,"0.969499"],[0.681096,"0.840548"]],"ring":[["0.274933deg","0.274933deg"],["2.87258deg","2.87258deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"shade":[[1,"none"],[1,"none"]],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"shade":[[1,"none"],[1,"none"]],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"shade":[[0.935076,"0.967538"],[0.683252,"0.841626"]],"ring":[["0.292904deg","0.292904deg"],["2.97473deg","2.97473deg"]],"stable":true}
+{'shade': ['0.94229', '0.971145'], 'width': 402, 'height': 714, 'smile': '1', 'ring': ['0.274528deg', '0.274528deg'], 'animations': ['nari-card-shadow', 'nari-card-float', 'guide-breath', 'nari-orbit', 'fairy-blink', 'nari-card-eyes', 'nari-card-smile', 'nari-orbit', 'nari-roll', 'nari-card-wave']}
+{'shade': ['0.682562', '0.841281'], 'width': 402, 'height': 714, 'smile': '0', 'ring': ['2.974051deg', '2.974051deg'], 'animations': ['nari-card-shadow', 'nari-card-float', 'guide-breath', 'nari-orbit', 'fairy-blink', 'nari-orbit', 'nari-roll']}
