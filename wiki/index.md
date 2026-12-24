@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[4-2 · 한 공간에서 내 별을 고르기](stellar-life-backlog.md#thread-4-2)** · [18개 화면 비교 HTML](../raw/2026-12-24-stellar-4-2/space-4-2.html)
+
 **[4-1 · 공개판과 실험 통합 검토 — 새 별을 만나고 한 별을 다시 찾는 이유](stellar-life-backlog.md#thread-4-1)**
 
 **[3-2~3-8 실험 결과 · 기존 수집형 게임에 가져갈 경험](stellar-life-backlog.md#thread-3-8)**

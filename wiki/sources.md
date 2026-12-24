@@ -6,6 +6,15 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-2"></a>
+
+## 2026-12-24 · 4-2 공간 비교 측정
+
+기준일·최종 수정일 2026-12-24 · [검토 결과](stellar-life-backlog.md#thread-4-2) · [변경 기록](log.md#stellar-4-2)
+
+- [공개 78 홈](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust.mjs) · [생활과 근접 판정](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [공간 분산](https://github.com/crazyjamy/dustgame/blob/2871908/web/galaxy-zones.mjs). 미리보기 0a32b43은 비교에 섞지 않았다.
+- [단일 HTML](../raw/2026-12-24-stellar-4-2/space-4-2.html) · [측정표](../raw/2026-12-24-stellar-4-2/summary.csv) · [방법과 재현](../raw/2026-12-24-stellar-4-2/README.md) · [36회 측정](../raw/2026-12-24-stellar-4-2/measure.jsonl) · [16회 교차 검사](../raw/2026-12-24-stellar-4-2/detail.jsonl). 데스크톱 Chrome 159 모바일 화면 모사다. 화면 비교 도구는 너비 320·390·1100에서 각각 18가지 전환을 검사했다.
+
 <a id="stellar-4-1"></a>
 
 ## 2026-12-24 · 4-1 통합 검토 근거
