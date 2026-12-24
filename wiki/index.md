@@ -120,6 +120,10 @@
 
   모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
 
+- [요정](design/fairies.md)
+
+  모아·루미·나리의 모습과 표정, 반응 조건, 새 장면에 넣는 순서
+
 - [원화와 아이콘](design/art-icons.md)
 
   별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스
@@ -184,45 +188,47 @@
 
 ## 최근 업데이트
 
-- 2026-12-24 · [공개 81 디자인 가이드](design/art-icons.md#soft-moa) · [모아의 인사와 표정 체험](../docs/design-examples/fairies-81/index.html)
+- 2026-12-24 · [요정 가이드](design/fairies.md) · [원화 이력](design/fairies-art-history.md)과 [모션 이력](design/fairies-motion-history.md) 분리
+
+- 2026-12-24 · [공개 81 디자인 가이드](design/fairies-art-history.md#soft-moa) · [모아의 인사와 표정 체험](../docs/design-examples/fairies-81/index.html)
 
 - 2026-12-24 · [공개 81 · 세 요정의 빛과 상점 모아의 인사](release-history.md#public81)
 
-- 2026-12-24 · [테스트판 세 요정의 색과 상점 모아의 표정](design/art-icons.md#soft-moa)
+- 2026-12-24 · [테스트판 세 요정의 색과 상점 모아의 표정](design/fairies-art-history.md#soft-moa)
 
-- 2026-12-24 · [공개 80 · 세 요정의 표정과 움직임](release-history.md#public80) · [공개판 화면](design/art-icons.md#fairies-public80) · [저장 및 동작 검증](sources.md#fairies-public80)
+- 2026-12-24 · [공개 80 · 세 요정의 표정과 움직임](release-history.md#public80) · [공개판 화면](design/fairies-art-history.md#fairies-public80) · [저장 및 동작 검증](sources.md#fairies-public80)
 
-- 2026-12-24 · [iPhone 저장 재검사와 최종 동작 확인](design/motion.md#guide-save-recheck) · [검사 기록](sources.md#guide-save-recheck)
+- 2026-12-24 · [iPhone 저장 재검사와 최종 동작 확인](design/fairies-motion-history.md#guide-save-recheck) · [검사 기록](sources.md#guide-save-recheck)
 
-- 2026-12-24 · [12단계 실기기 반복 및 저장 복원 검사](design/motion.md#guide-review-12) · [나리의 보상 화면](design/art-icons.md#guide-review-12)
+- 2026-12-24 · [12단계 실기기 반복 및 저장 복원 검사](design/fairies-motion-history.md#guide-review-12) · [나리의 보상 화면](design/fairies-art-history.md#guide-review-12)
 
-- 2026-12-24 · [팝업 속 세 요정 재생](../docs/design-examples/guide-panels/index.html) · [11단계 안내와 보상 창](design/motion.md#guide-review-11)
+- 2026-12-24 · [팝업 속 세 요정 재생](../docs/design-examples/guide-panels/index.html) · [11단계 안내와 보상 창](design/fairies-motion-history.md#guide-review-11)
 
-- 2026-12-24 · [일곱 장면 표정 비교](../docs/design-examples/guide-results/index.html) · [10단계 상황별 감정](design/motion.md#guide-review-10)
+- 2026-12-24 · [일곱 장면 표정 비교](../docs/design-examples/guide-results/index.html) · [10단계 상황별 감정](design/fairies-motion-history.md#guide-review-10)
 
-- 2026-12-24 · [별을 만난 세 요정 비교 재생](../docs/design-examples/guide-bond/index.html) · [9단계 테스트판 적용](design/motion.md#guide-review-9)
+- 2026-12-24 · [별을 만난 세 요정 비교 재생](../docs/design-examples/guide-bond/index.html) · [9단계 테스트판 적용](design/fairies-motion-history.md#guide-review-9)
 
-- 2026-12-24 · [루미와 나리의 몸짓 비교](../docs/design-examples/guide-personality/index.html) · [세 요정 8단계 테스트판 적용](design/motion.md#guide-review-8)
+- 2026-12-24 · [루미와 나리의 몸짓 비교](../docs/design-examples/guide-personality/index.html) · [세 요정 8단계 테스트판 적용](design/fairies-motion-history.md#guide-review-8)
 
-- 2026-12-24 · [모아가 별을 안는 순간](../docs/design-examples/moa-crest/index.html) · [8단계 모아 테스트판 적용](design/motion.md#moa-crest)
+- 2026-12-24 · [모아가 별을 안는 순간](../docs/design-examples/moa-crest/index.html) · [8단계 모아 테스트판 적용](design/fairies-motion-history.md#moa-crest)
 
-- 2026-12-24 · [모아의 기본 불꽃과 잔광](../docs/design-examples/moa-search/index.html?v=crown1) · [이동과 정지 비교](design/art-icons.md#moa-search)
+- 2026-12-24 · [모아의 기본 불꽃과 잔광](../docs/design-examples/moa-search/index.html?v=crown1) · [이동과 정지 비교](design/fairies-art-history.md#moa-search)
 
-- 2026-12-24 · [모아의 짧은 불꽃 재생](../docs/design-examples/moa-search/index.html?v=ember1) · [비행과 정지 비교](design/art-icons.md#moa-search)
+- 2026-12-24 · [모아의 짧은 불꽃 재생](../docs/design-examples/moa-search/index.html?v=ember1) · [비행과 정지 비교](design/fairies-art-history.md#moa-search)
 
-- 2026-12-24 · [모아가 방향을 바꾸는 순간](../docs/design-examples/moa-search/index.html?v=flight2) · [고개와 머리카락, 발 동작 비교](design/art-icons.md#moa-search)
+- 2026-12-24 · [모아가 방향을 바꾸는 순간](../docs/design-examples/moa-search/index.html?v=flight2) · [고개와 머리카락, 발 동작 비교](design/fairies-art-history.md#moa-search)
 
-- 2026-12-24 · [모아의 별빛 산책 플레이](../docs/design-examples/moa-search/index.html) · [감정 연출과 수집 레벨 시안](design/motion.md#moa-search) · 게임 변경 없음
+- 2026-12-24 · [모아의 별빛 산책 플레이](../docs/design-examples/moa-search/index.html) · [감정 연출과 수집 레벨 시안](design/fairies-motion-history.md#moa-search) · 게임 변경 없음
 
-- 2026-12-24 · [세 요정 자유 부유 재생](../docs/design-examples/guide-drift/index.html) · [그림자를 뺀 방과 임무 카드](design/art-icons.md#guide-drift)
+- 2026-12-24 · [세 요정 자유 부유 재생](../docs/design-examples/guide-drift/index.html) · [그림자를 뺀 방과 임무 카드](design/fairies-art-history.md#guide-drift)
 
-- 2026-12-24 · [세 요정의 그림자 비교](../docs/design-examples/guide-depth/index.html) · [7단계 적용과 8~12단계 계획](design/motion.md#guide-review-7)
+- 2026-12-24 · [세 요정의 그림자 비교](../docs/design-examples/guide-depth/index.html) · [7단계 적용과 8~12단계 계획](design/fairies-motion-history.md#guide-review-7)
 
-- 2026-12-24 · [나리 발밑 그림자 전후 비교](design/art-icons.md#nari-intro) · [확대 재생](../docs/design-examples/nari-intro/index.html?v=shadow1)
+- 2026-12-24 · [나리 발밑 그림자 전후 비교](design/fairies-art-history.md#nari-intro) · [확대 재생](../docs/design-examples/nari-intro/index.html?v=shadow1)
 
-- 2026-12-24 · [나리 임무 카드의 첫인사](design/motion.md#nari-intro) · [모션 재생](../docs/design-examples/nari-intro/index.html) · [별 1~50개 조작 점검](sources.md#nari-intro)
+- 2026-12-24 · [나리 임무 카드의 첫인사](design/fairies-motion-history.md#nari-intro) · [모션 재생](../docs/design-examples/nari-intro/index.html) · [별 1~50개 조작 점검](sources.md#nari-intro)
 
-- 2026-12-24 · [요정 모션 1~6단계 테스트판 점검](design/motion.md#guide-review) · [세 번째 보상일 체험](../docs/design-examples/guide-familiar/index.html) · [실제 화면](design/art-icons.md#guide-familiar)
+- 2026-12-24 · [요정 모션 1~6단계 테스트판 점검](design/fairies-motion-history.md#guide-review) · [세 번째 보상일 체험](../docs/design-examples/guide-familiar/index.html) · [실제 화면](design/fairies-art-history.md#guide-familiar)
 
 - 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog.md#thread-3-8) · [측정값과 화면](sources.md#stellar-playtest) · 게임 변경 없음
 
@@ -230,79 +236,79 @@
 
 - 2026-12-24 · [차기 기획 1-1~2-1B](stellar-life-backlog.md) · [기획 원자료](sources.md#stellar-life-20261224) · 현행 게임 변경 없음
 
-- 2026-12-23 · [세 요정 모션 6단계](design/motion.md#guide-review-6) 위키 시안 · [기본과 더 반가운 환영 비교하기](../docs/design-examples/guide-welcome/index.html) · [저장 기록 검토](sources.md#guide-welcome)
+- 2026-12-23 · [세 요정 모션 6단계](design/fairies-motion-history.md#guide-review-6) 위키 시안 · [기본과 더 반가운 환영 비교하기](../docs/design-examples/guide-welcome/index.html) · [저장 기록 검토](sources.md#guide-welcome)
 
-- 2026-12-23 · [세 요정 모션 5단계](design/motion.md#guide-review-5) 테스트판 적용 · [아침·낮·밤 비교하기](../docs/design-examples/guide-routine/index.html) · [확대 화면](design/art-icons.md#guide-routine)
+- 2026-12-23 · [세 요정 모션 5단계](design/fairies-motion-history.md#guide-review-5) 테스트판 적용 · [아침·낮·밤 비교하기](../docs/design-examples/guide-routine/index.html) · [확대 화면](design/fairies-art-history.md#guide-routine)
 
 2026-12-23 · [별 교감 최적화와 30분 검사부터 공개 후 확인까지](sources.md#bond-checks-337)
 
-- 2026-12-23 · [세 요정 모션 4단계](design/motion.md#guide-review-4) 테스트판 적용 · [모아와 인사할 요정 고르기](../docs/design-examples/guide-greeting/index.html) · [확대 화면](design/art-icons.md#guide-greeting)
+- 2026-12-23 · [세 요정 모션 4단계](design/fairies-motion-history.md#guide-review-4) 테스트판 적용 · [모아와 인사할 요정 고르기](../docs/design-examples/guide-greeting/index.html) · [확대 화면](design/fairies-art-history.md#guide-greeting)
 
 2026-12-23 · [솔라 교감과 나리 공개 후 재검사](sources.md#qa78-review) · [QA 해결 이력](qa-2026-12.md)
 
 2026-12-23 · [공개 78 · 나리 임무 개편](release-history.md#public78) · [공개판 검증](sources.md#nari-public78)
 
-- 2026-12-23 · [세 요정 모션 3단계](design/motion.md#guide-review-3) 테스트판 적용 · [머리카락·날개·고리 비교하기](../docs/design-examples/guide-follow/index.html) · [확대 화면](design/art-icons.md#guide-follow)
+- 2026-12-23 · [세 요정 모션 3단계](design/fairies-motion-history.md#guide-review-3) 테스트판 적용 · [머리카락·날개·고리 비교하기](../docs/design-examples/guide-follow/index.html) · [확대 화면](design/fairies-art-history.md#guide-follow)
 
 - 2026-12-23 · [나리 6단계](nari-missions.md#nari-phase6) · [실기기 전후 비교](design/screens.md#nari-phase6) · 테스트판
 
-- 2026-12-23 · [세 요정 모션 2단계](design/motion.md#guide-review-2) 테스트판 적용 · [별을 직접 움직여 보기](../docs/design-examples/guide-gaze/index.html) · [세 요정 확대 화면](design/art-icons.md#guide-gaze)
+- 2026-12-23 · [세 요정 모션 2단계](design/fairies-motion-history.md#guide-review-2) 테스트판 적용 · [별을 직접 움직여 보기](../docs/design-examples/guide-gaze/index.html) · [세 요정 확대 화면](design/fairies-art-history.md#guide-gaze)
 
 - 2026-12-23 · [나리 5단계](nari-missions.md#nari-phase5) · [작은 화면 전후 비교](design/screens.md#nari-phase5) · 테스트판
 
-2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/motion.md#guide-review) · [나리 축하 화면](design/art-icons.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
+2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/fairies-motion-history.md#guide-review) · [나리 축하 화면](design/fairies-art-history.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
 
 - 2026-12-23 · [나리 4단계](nari-missions.md#nari-phase4) · [진행과 획득 화면](design/screens.md#nari-phase4) · 테스트판
 
-2026-12-23 · [세 요정의 호흡과 시선](design/motion.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)
+2026-12-23 · [세 요정의 호흡과 시선](design/fairies-motion-history.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)
 
 - 2026-12-23 · [나리 3단계 성장 추천](nari-missions.md#nari-phase3) · [강화와 지정 목표 유지 확인](log.md#nari-phase3) · 테스트판
 
-2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/art-icons.md#lumi-return) · [검증 기록](sources.md#lumi-return)
+2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/fairies-art-history.md#lumi-return) · [검증 기록](sources.md#lumi-return)
 
 - 2026-12-23 · [나리 2단계](nari-missions.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
 
 2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources.md#public76)
 
-2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/art-icons.md#moa-gold) · [플레이 검증](sources.md#moa-gold)
+2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/fairies-art-history.md#moa-gold) · [플레이 검증](sources.md#moa-gold)
 
 2026-12-23 · [나리 퀘스트 1단계 설계 검토](nari-missions.md#nari-plan-1) · [100레벨 분기 점검](sources.md#nari-plan-1)
 
-2026-12-23 · [방에서 만나는 세 요정 적용 제안](design/art-icons.md#guide-room) · [여섯 상황 재생](../docs/design-examples/guide-room/index.html)
+2026-12-23 · [방에서 만나는 세 요정 적용 제안](design/fairies-art-history.md#guide-room) · [여섯 상황 재생](../docs/design-examples/guide-room/index.html)
 
-2026-12-23 · [세 요정의 감정색과 별 반짝임](design/art-icons.md#guide-light) · [동작 비교](../docs/design-examples/guide-gestures/index.html?v=light-1)
+2026-12-23 · [세 요정의 감정색과 별 반짝임](design/fairies-art-history.md#guide-light) · [동작 비교](../docs/design-examples/guide-gestures/index.html?v=light-1)
 
 2026-12-23 · [공개 75 · 모바일 별 선택 버튼](release-history.md#public75) · [QA-026·028 확인](sources.md#public75)
 
 2026-12-23 · [루미의 눈과 볼터치 수정](../docs/design-examples/guide-gestures/lumi-poses.png) · [동작 재생](../docs/design-examples/guide-gestures/index.html?v=lumi-2)
 
-2026-12-23 · [세 요정의 눈매와 볼터치](design/art-icons.md#guide-gestures) · [표정과 손짓 비교](../docs/design-examples/guide-gestures/index.html?v=faces-1)
+2026-12-23 · [세 요정의 눈매와 볼터치](design/fairies-art-history.md#guide-gestures) · [표정과 손짓 비교](../docs/design-examples/guide-gestures/index.html?v=faces-1)
 
 2026-12-23 · [나리 본문 스크롤과 진행도](design/screens.md#qa030) · [테스트 기록](log.md#qa030)
 
-2026-12-23 · [루미와 나리의 손짓과 몸짓 8종](design/art-icons.md#guide-gestures) · [모아와 함께 재생](../docs/design-examples/guide-gestures/index.html)
+2026-12-23 · [루미와 나리의 손짓과 몸짓 8종](design/fairies-art-history.md#guide-gestures) · [모아와 함께 재생](../docs/design-examples/guide-gestures/index.html)
 
 2026-12-23 · [나리의 다음 행동 안내](nari-missions.md#nari-next) · [테스트 결과](log.md#nari-next)
 
-2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
+2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/fairies-art-history.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
 
-2026-12-23 · [모아의 팔 길이와 머리카락 조정](design/art-icons.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=flow-2)
+2026-12-23 · [모아의 팔 길이와 머리카락 조정](design/fairies-art-history.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=flow-2)
 
-2026-12-23 · [모아 외곽선 변경 전후](design/art-icons.md#moa-gestures) · [새 기본 원화와 동작](../docs/design-examples/moa-gestures/index.html?v=soft-body-1)
+2026-12-23 · [모아 외곽선 변경 전후](design/fairies-art-history.md#moa-gestures) · [새 기본 원화와 동작](../docs/design-examples/moa-gestures/index.html?v=soft-body-1)
 
-2026-12-23 · [모아의 손목 경계 수정 전후](design/art-icons.md#moa-gestures) · [동작 확인](../docs/design-examples/moa-gestures/index.html?v=continuous-arm-1)
+2026-12-23 · [모아의 손목 경계 수정 전후](design/fairies-art-history.md#moa-gestures) · [동작 확인](../docs/design-examples/moa-gestures/index.html?v=continuous-arm-1)
 
 2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources.md#public74)
 
-2026-12-23 · [모아 손짓과 몸짓 8종](design/art-icons.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)
+2026-12-23 · [모아 손짓과 몸짓 8종](design/fairies-art-history.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)
 
-2026-12-23 · [세 요정의 기본 원화와 성격](design/art-icons.md#fairy-moods) · [표정 도감 24종](../docs/design-examples/fairy-moods/index.html)
+2026-12-23 · [세 요정의 기본 원화와 성격](design/fairies-art-history.md#fairy-moods) · [표정 도감 24종](../docs/design-examples/fairy-moods/index.html)
 
 2026-12-23 · [별과 골드의 움직임, 수령과 팝업 점검](sources.md#play1223) · [QA 진행 목록](qa.md#issues)
 
-2026-12-23 · [세 요정 원화](design/art-icons.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
+2026-12-23 · [세 요정 원화](design/fairies-art-history.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
-2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/art-icons.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/fairies-art-history.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
 
 2026-12-23 · [공개 77 · 별 모션과 보상 배치](release-history.md#public77) · [3-57 검증](sources.md#room357)
 
@@ -334,11 +340,11 @@
 
 2026-12-23 · [3-43 별 교감 공개 후보 점검](design/motion.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
 
-2026-12-23 · [세 요정의 원화와 모션 검토안](design/art-icons.md#fairy-review) · [감정 7가지 비교](../docs/design-examples/fairies/index.html)
+2026-12-23 · [세 요정의 원화와 모션 검토안](design/fairies-art-history.md#fairy-review) · [감정 7가지 비교](../docs/design-examples/fairies/index.html)
 
-2026-12-23 · [세 요정의 표정별 SVG 원화와 모아 변경 전후](design/art-icons.md#fairy-originals)
+2026-12-23 · [세 요정의 표정별 SVG 원화와 모아 변경 전후](design/fairies-art-history.md#fairy-originals)
 
-2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
+2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/fairies-art-history.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
 
 2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/motion.md#room342) · [iPhone과 테스트판 결과](sources.md#room342)
 
@@ -854,11 +860,11 @@
 
 2026-12-10 공개판 · [행동 중요도별 면 버튼](design/color.md#flat-action-surfaces) · [컴포넌트](design/components.md#flat-action-buttons).
 
-2026-12-09 공개판 · [모아 태양 불꽃형](design/art-icons.md#moa-solar-flame) · [게임 사용법·첫 방문 안내 UX](design/components.md#first-visit-guide).
+2026-12-09 공개판 · [모아 태양 불꽃형](design/fairies-art-history.md#moa-solar-flame) · [게임 사용법·첫 방문 안내 UX](design/components.md#first-visit-guide).
 
 2026-12-09 공개판 · [별 위 수령용 골드 원화](design/art-icons.md#collectible-gold).
 
-2026-12-09 공개 브랜치 · [루미·모아·나리 공통 원화 및 이전·컨셉 비교](design/art-icons.md#fairy-portraits).
+2026-12-09 공개 브랜치 · [루미·모아·나리 공통 원화 및 이전·컨셉 비교](design/fairies-art-history.md#fairy-portraits).
 
 2026-12-09 공개 브랜치 · [누락 UI 동기화](log-2026-12-01.md#public-dec09-notebook-sync).
 

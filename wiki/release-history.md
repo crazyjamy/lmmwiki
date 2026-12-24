@@ -18,7 +18,7 @@
 
 ## 2026-12-24 · 공개 80 · 모아와 루미, 나리의 표정과 움직임
 
-프로젝트 담당자 승인으로 [공개 게임](https://crazyjamy.github.io/dustgame/)에 세 요정의 모습과 행동을 반영했다. 모아의 불꽃과 손짓, 루미의 날개, 나리의 고리가 몸을 따라 움직인다. 별을 가까이 끌면 한 요정이 반응한다. 새 별 발견, 합치기, 탐험 귀환과 임무 보상에 맞춰 표정이 달라진다. [모션 검토](design/motion.md#guide-review) · [공개판 화면](design/art-icons.md#fairies-public80)
+프로젝트 담당자 승인으로 [공개 게임](https://crazyjamy.github.io/dustgame/)에 세 요정의 모습과 행동을 반영했다. 모아의 불꽃과 손짓, 루미의 날개, 나리의 고리가 몸을 따라 움직인다. 별을 가까이 끌면 한 요정이 반응한다. 새 별 발견, 합치기, 탐험 귀환과 임무 보상에 맞춰 표정이 달라진다. [모션 검토](design/fairies-motion-history.md#guide-review) · [공개판 화면](design/fairies-art-history.md#fairies-public80)
 
 - 공개 79에서 출발해 [테스트판 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62)까지의 요정 관련 커밋 25개만 `git cherry-pick -x`로 옮겼다. 공개판의 모듈 경로, 나리 임무 진행 경로와 새 별 대사 표시를 유지했다. 모아의 레벨별 자동 수집은 포함하지 않았다.
 - [기능 최종 2c77a6c](https://github.com/crazyjamy/dustgame/commit/2c77a6c162cd401e56c61a01a83ffdaa3626c07c) · [배포 fe2e15c](https://github.com/crazyjamy/dustgame/commit/fe2e15cf19981d2645de4464added6613e2cec05) · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51577732290) · 빌드 `1.13.81-2c77a6c1-public.80` · 진입점과 CSS 3종 캐시 갱신.

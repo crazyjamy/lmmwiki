@@ -63,7 +63,8 @@ def build_nav():
     for source in SOURCES:
         meta, _ = split_front_matter(source.read_text(encoding='utf-8'))
         key = source.relative_to(ROOT).as_posix()
-        if meta.get('목차') == '월별':
+        # 월별 QA와 접어 두는 이력은 상위 문서에서 연결한다
+        if meta.get('목차') in ('월별', '이력'):
             continue
         if {'분류', '메뉴'} <= meta.keys():
             entries.append((key, meta['분류'], float(meta.get('순서', 99)), meta['메뉴']))
@@ -211,6 +212,7 @@ def page_sidebar(destination, sections=()):
             current = destination == target
             # 월별 QA 해결 이력은 메뉴에 따로 두지 않고 QA 문서 아래에 속한 것으로 표시한다
             inside = key == 'wiki/qa.md' and re.fullmatch(r'qa-\d{4}-\d\d\.html', destination.name)
+            inside = inside or (key == 'wiki/design/fairies.md' and destination.name.startswith('fairies-'))
             attr = ' aria-current="page"' if current or inside else ''
             parts.append(f'<li><a href="{href}"{attr}>{label}</a>')
             if current and sections and len(sections) <= SIDEBAR_SECTIONS_MAX:
@@ -256,8 +258,22 @@ def page_shell(destination, content, main_class='', sections=()):
 DESIGN_ANCHORS = {}
 
 
+def fold_history(content):
+    """정보 블록에 '목차: 이력'이 있는 문서는 h3 항목을 접는다. 원본 Markdown은 그대로 둔다."""
+    def fold(section):
+        # 항목 앞의 앵커는 접힌 본문 밖에 남긴다
+        start = r'((?:<p><a id="[^"]+"></a></p>\n)?<h3 id=.*?</h3>)'
+        lead, *items = re.split(start, section, flags=re.S)
+        result = [lead]
+        for title, body in zip(items[::2], items[1::2]):
+            at = title.index('<h3')
+            result.append(f'{title[:at]}<details class="history"><summary>{title[at:]}</summary>{body}</details>\n')
+        return ''.join(result)
+    return ''.join(fold(section) for section in re.split(r'(?=<h2 id=)', content))
+
+
 def render(source):
-    _, markdown = split_front_matter((ROOT / source).read_text(encoding='utf-8'))
+    meta, markdown = split_front_matter((ROOT / source).read_text(encoding='utf-8'))
     if source.parent == Path('wiki') and source.stem.split('-')[0] == 'qa':
         from qa_history import render_qa
         markdown = render_qa(ROOT / 'wiki', source.name, markdown)
@@ -357,6 +373,8 @@ def render(source):
         content = home_layout(link_rows(content))
     sections = headings(content)
     content = mark_dates(content)
+    if meta.get('목차') == '이력':
+        content = fold_history(content)
     # 표는 목록 그룹 면(가로 스크롤) 안에서 폭을 꽉 채워 행 구분선이 끊기지 않게 한다
     content = content.replace('<table>', '<div class="table-wrap"><table>').replace('</table>', '</table></div>')
     title = html.escape(markdown.splitlines()[0].removeprefix('# '))

@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" role="img" aria-label="공개 81의 모아, 루미, 나리 기본 원화"><rect width="660" height="250" rx="16" fill="#171b22"/><svg x="30" y="30" width="180" height="167" viewBox="0 0 56 52" fill="none" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-fairy-1" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#956784"/><stop offset=".44" stop-color="#c37b89" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#f6a084" class="moa-warm" style="--moa-base:#f6a084;--moa-gold:#ffb447"/><stop offset=".92" stop-color="#ffc262"/><stop offset="1" stop-color="#fff1ac"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-1-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff7c0"/><stop offset=".32" stop-color="#f8c685"/><stop offset=".67" stop-color="#e99491" class="moa-warm" style="--moa-base:#e99491;--moa-gold:#ffac51"/><stop offset="1" stop-color="#ffe59a"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-1-crown-light" gradientUnits="userSpaceOnUse" x1="0" y1="-3" x2="0" y2="38">
+   <stop stop-color="#ffe7ae"/><stop offset=".11" stop-color="#f6bc84"/>
+   <stop offset=".22" stop-color="#c77f8d"/><stop offset=".38" stop-color="#996685"/>
+   <stop offset=".59" stop-color="#c48192" class="moa-warm" style="--moa-base:#c48192;--moa-gold:#ca704d"/>
+   <stop offset=".86" stop-color="#f6a882"/><stop offset="1" stop-color="#f8daa1"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-1-crown-edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="19">
+   <stop stop-color="#fff8c0"/><stop offset=".6" stop-color="#ffbe72"/><stop offset="1" stop-color="#ff9954" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-1-face-light" gradientUnits="userSpaceOnUse" cx="20" cy="34" r="23">
+   <stop stop-color="#fff7a6"/><stop offset=".48" stop-color="#f6bf91" stop-opacity=".91"/>
+   <stop offset=".82" stop-color="#efa198" stop-opacity=".54"/><stop offset="1" stop-color="#efa198" stop-opacity="0"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+  <g stroke="#ffe7a3" stroke-width=".25" fill="url(#fairy-fairy-1-jelly)">
+   <g class="moa-foot-left"><ellipse cx="20" cy="46" rx="2.8" ry="4.1" transform="rotate(-20 20 46)"/></g>
+   <g class="moa-foot-right"><ellipse cx="28" cy="45" rx="2.7" ry="3.9" transform="rotate(-26 28 45)"/></g>
+   <path class="moa-body" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-1)"/>
+  </g>
+  <g class="moa-head">
+   <g fill="url(#fairy-fairy-1-crown-light)">
+    <path class="moa-crown" id="fairy-fairy-1-crest" d="M4.6 23.5C4.6 15 12 9 18 8.8C28 8 19 4 25 2C32 -2 45 10 49 1C49 12 34 6 34 10C34 12 36 13 37.5 16C38.6 18 39.4 20 39.4 23.5C39.4 43.2 4.6 43.2 4.6 23.5Z"/>
+    <use href="#fairy-fairy-1-crest" fill="url(#fairy-fairy-1-face-light)" stroke="#ffdc8d" stroke-width=".55" stroke-linejoin="round"/>
+   </g>
+   <g class="moa-tail"><g class="guide-follow">
+    <path d="M20 10Q28 8 24 5Q23 2 31 2" stroke="url(#fairy-fairy-1-crown-edge)" stroke-width="1.15" stroke-linecap="round" opacity=".8"/>
+    <ellipse class="moa-spark" cx="45" cy="1" rx="1.1" ry=".8" fill="#ffbe68"/>
+    <circle class="moa-spark" cx="50" cy="-.5" r=".56" fill="#ffe89a"/>
+   </g></g>
+   <path d="M5 23Q7 9 23 9Q15 11 12 16Z" fill="#ffba69" opacity=".55"/>
+   <g transform="translate(14 13.4) rotate(-26)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffac1" opacity=".74"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
+  <g fill="#ed7881" opacity=".38"><ellipse cx="10" cy="29" rx="3" ry="1.7"/><ellipse cx="31" cy="29" rx="3" ry="1.7"/></g>
+  <g class="moa-freckles" fill="#fff2b2" display="none">
+   <circle cx="9" cy="28.6" r=".58"/><circle cx="11" cy="29.3" r=".5"/>
+   <circle cx="30" cy="29.3" r=".5"/><circle cx="32" cy="28.6" r=".58"/>
+  </g>
+  <g class="fairy-base"><g class="fairy-eyes" fill="#431937">
+   <ellipse cx="14" cy="25" rx="2.2" ry="3.6"/><ellipse cx="26.5" cy="25" rx="2.2" ry="3.6"/>
+   <g fill="white"><circle cx="13.4" cy="23.7" r=".92"/><circle cx="25.9" cy="23.7" r=".92"/></g>
+  </g>
+  <g class="fairy-joy" display="none"><path d="M11 25Q14 19 17 25M23.5 25Q26.5 19 29.5 25" stroke="#501738" stroke-linecap="round" stroke-width="2"/></g>
+  <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/></g><g class="fairy-expression" transform="translate(20.25 25)"></g>
+  </g>
+  <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+  <g fill="url(#fairy-fairy-1-jelly)" stroke="#fff1a1" stroke-width=".25">
+   <path class="moa-left" d="M17 40C11 43 10 37 15 35Q20 33 17 40Z"/>
+   <path class="moa-right" d="M25 40C31 44 32 38 26 35Q21 33 25 40Z"/>
+  </g>
+ </g></g></g></g></svg><text x="120" y="228" text-anchor="middle" fill="#dfe6ef" font-size="17" font-family="sans-serif">모아</text><svg x="240" y="30" width="180" height="167" viewBox="0 0 56 52" fill="none" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-2" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#8286b6"/><stop offset=".43" stop-color="#8286b6"/><stop offset=".79" stop-color="#a2dcef" class="lumi-light"/><stop offset="1" stop-color="#efffff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-2-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#efffff"/><stop offset=".45" stop-color="#a2dcef" class="lumi-light"/><stop offset="1" stop-color="#a2dcef" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-2-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f7ffff"/><stop offset=".4" stop-color="#b1e3ef"/><stop offset="1" stop-color="#929fd0"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-2-ring" x2="1" y2="0"><stop stop-color="#b6a8e3"/><stop offset=".45" stop-color="#fff3ce"/><stop offset="1" stop-color="#eec5de"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-2-light)" opacity=".84"><g class="guide-follow"><path d="M16 34C3 38 -3 19 3 21Q11 23 16 34Z"/><path d="M32 26C59 3 55 34 32 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-2)">
+   <ellipse class="guide-foot-left" cx="20" cy="46" rx="2.7" ry="4"/><ellipse class="guide-foot-right" cx="27" cy="45" rx="2.65" ry="3.8"/>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-2)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-2-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <path class="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z"/><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g transform="translate(23 25)">
+   <g fill="#ef839f" opacity=".42"><ellipse cx="-10" cy="4" rx="3" ry="1.7"/><ellipse cx="10" cy="4" rx="3" ry="1.7"/></g>
+   <g class="fairy-base"><g class="fairy-eyes" fill="#301d4d">
+    <ellipse cx="-6" rx="2.1" ry="3.45"/><ellipse cx="6" rx="2.1" ry="3.45"/>
+    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"/><circle cx="5.5" cy="-1.3" r=".92"/></g>
+   </g>
+   <g class="fairy-joy" display="none"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"/></g>
+   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
+   <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g><g class="fairy-expression"></g>
+  </g>
+  
+  </g>
+  
+  <g fill="url(#fairy-keeper-2-hands)" stroke="#efffff" stroke-width=".25">
+   <ellipse class="lumi-left" cx="16" cy="38" rx="3" ry="4.4" transform="rotate(38 16 38)"/>
+   <ellipse class="lumi-right" cx="30" cy="38" rx="3" ry="4.4" transform="rotate(-38 30 38)"/>
+  </g>
+ </g></g></g></svg><text x="330" y="228" text-anchor="middle" fill="#dfe6ef" font-size="17" font-family="sans-serif">루미</text><svg x="450" y="30" width="180" height="167" viewBox="0 0 56 52" fill="none" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-3" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#997cb7"/><stop offset=".43" stop-color="#997cb7"/><stop offset=".79" stop-color="#ddbfef"/><stop offset="1" stop-color="#fff2ff"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-3-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#fff2ff"/><stop offset=".45" stop-color="#ddbfef"/><stop offset="1" stop-color="#ddbfef" stop-opacity="0"/>
+  </radialGradient>
+  
+  <linearGradient id="fairy-nari-3-ring" x2="1" y2="0"><stop stop-color="#b6a8e3"/><stop offset=".45" stop-color="#fff3ce"/><stop offset="1" stop-color="#eec5de"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude">
+  <g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-3-ring)" stroke-width="3.1"/>
+  
+ </g></g></g>
+  <g fill="url(#fairy-nari-3)">
+   <ellipse class="guide-foot-left" cx="25" cy="46" rx="2.7" ry="4"/><ellipse class="guide-foot-right" cx="32" cy="45" rx="2.65" ry="3.8"/>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-3)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-3-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z"/></g>
+  <g transform="translate(28 19)">
+   <g fill="#ef839f" opacity=".42"><ellipse cx="-10" cy="4" rx="3" ry="1.7"/><ellipse cx="10" cy="4" rx="3" ry="1.7"/></g>
+   <g class="fairy-base"><g class="fairy-eyes" fill="#301d4d">
+    <ellipse cx="-6" rx="2.1" ry="3.45"/><ellipse cx="6" rx="2.1" ry="3.45"/>
+    <g fill="white"><circle cx="-6.5" cy="-1.3" r=".92"/><circle cx="5.5" cy="-1.3" r=".92"/></g>
+   </g>
+   <g class="fairy-joy" display="none"><path d="M-9 0Q-6 -5.5 -3 0M3 0Q6 -5.5 9 0" stroke="#38214e" stroke-linecap="round" stroke-width="2"/></g>
+   <path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/>
+   <path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g><g class="fairy-expression"></g>
+  </g>
+  <g class="nari-wink" display="none" transform="translate(28 19)">
+   <ellipse cx="-6" rx="2.35" ry="3" fill="#301d4d"/>
+   <circle cx="-6.55" cy="-1" r=".95" fill="#fff"/>
+   <path d="M8 -2L3.6 0 8.6 1.3M-2.6 3Q0 6.3 2.7 2.5" stroke="#301d4d" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  </g>
+  <g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-3-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><path class="nari-gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z"/>
+ </g></g></g>
+  <g fill="url(#fairy-nari-3)" stroke="#fff2ff" stroke-width=".25">
+   <ellipse class="nari-left" cx="21" cy="38" rx="3" ry="4.4" transform="rotate(38 21 38)"/>
+   <ellipse class="nari-right" cx="35" cy="38" rx="3" ry="4.4" transform="rotate(-38 35 38)"/>
+  </g>
+ </g></g></g></svg><text x="540" y="228" text-anchor="middle" fill="#dfe6ef" font-size="17" font-family="sans-serif">나리</text></svg>
