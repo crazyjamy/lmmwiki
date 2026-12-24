@@ -48,7 +48,7 @@
 
 ## 2026-12-23 · 공개 77 · 별 50종의 교감과 보상 배치
 
-프로젝트 담당자가 [3-56에서 검증한 범위](design/motion.md#room356)를 승인했다. 별 성장에 따른 표정·빛, 직접 교감과 친구 반응, 선택 창 집중 효과, 골드 위치와 하루 반짝이의 낙하·수령 답례를 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다.
+프로젝트 담당자가 [3-56에서 검증한 범위](design/bond-history.md#room356)를 승인했다. 별 성장에 따른 표정·빛, 직접 교감과 친구 반응, 선택 창 집중 효과, 골드 위치와 하루 반짝이의 낙하·수령 답례를 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다.
 
 - 1.13.81-92fca33b-public.77 · [기능 최종 커밋](https://github.com/crazyjamy/dustgame/commit/92fca33b4a47b16907e94c6247b51a6524a53bf6) · [배포 값](https://github.com/crazyjamy/dustgame/commit/8baac2fe094bb93ebc5fb68f5610fed2b148a004) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51283690015)
 - 공개 74의 골드 동기화는 유지했다. 나머지 18건은 git cherry-pick -x로 옮겨 공개 75·76과 중복되는 부분을 정리했다. 배포 값을 갱신하기 전 28개 파일의 차이가 3-56 검증본과 일치했다. npm test 1,160건 통과. [실서버 검증](sources.md#room357)
@@ -58,7 +58,7 @@
 
 ## 2026-12-23 · 공개 76 · 선택 창이 가리는 별 옮기기
 
-프로젝트 담당자가 [QA-028](qa.md#issues) 중 창 가림만 공개판용으로 이식하도록 승인했다. 테스트판 [3-40](design/motion.md#dock340)의 자리 찾기를 공개판 구조에 맞게 옮겼다. 선택 창과 겹치거나 12px 안에 있는 선택한 별을 창이 열린 동안 창 위 빈자리에 표시한다. 별의 골드 자리도 함께 옮기고, 말풍선은 옮긴 별 기준으로 맞춘다. 창을 닫거나 다른 화면으로 가면 해제하며 저장 위치와 보상은 바꾸지 않는다. 길게 눌러 옮길 때는 보이는 자리에서 시작한다. 직접 교감, 밀집 공간 수령, 보상 재배치는 제외했다.
+프로젝트 담당자가 [QA-028](qa.md#issues) 중 창 가림만 공개판용으로 이식하도록 승인했다. 테스트판 [3-40](design/bond-history.md#dock340)의 자리 찾기를 공개판 구조에 맞게 옮겼다. 선택 창과 겹치거나 12px 안에 있는 선택한 별을 창이 열린 동안 창 위 빈자리에 표시한다. 별의 골드 자리도 함께 옮기고, 말풍선은 옮긴 별 기준으로 맞춘다. 창을 닫거나 다른 화면으로 가면 해제하며 저장 위치와 보상은 바꾸지 않는다. 길게 눌러 옮길 때는 보이는 자리에서 시작한다. 직접 교감, 밀집 공간 수령, 보상 재배치는 제외했다.
 
 - [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-e401187c-public.76 · [기능 커밋 e401187](https://github.com/crazyjamy/dustgame/commit/e401187) · [빌드 값 d4bb162](https://github.com/crazyjamy/dustgame/commit/d4bb162) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51276205039) · [실서버 확인](sources.md#public76)
 - npm test 1,136건 통과. [테스트판 병합 d9010b5](https://github.com/crazyjamy/dustgame/commit/d9010b5)는 테스트판의 3-40 원본 구현을 유지해 파일 변화가 없고 1,182건 통과.

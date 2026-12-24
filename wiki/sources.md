@@ -252,6 +252,13 @@ GAME에 dustgame 루트, WEB에 공개 81 web 폴더를 지정하고 자료 폴�
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="bond-guide"></a>
+
+## 2026-12-24 · 별 교감 가이드
+
+- [공개 81 a3b44a6](https://github.com/crazyjamy/dustgame/commit/a3b44a6)의 [손길의 순서](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-touch.mjs), [친구 반응](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-neighbor.mjs), [감정 우선순위](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/star-emotion-policy.mjs), [상황별 감정](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/story-emotions.mjs), [성장별 표현](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-star-growth.mjs), [표정과 감정색](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-expression.mjs), [밀집 공간](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/live-star-motion.css), [시간 토큰](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/motion-tokens.css)을 위키의 기존 교감 절과 대조했다.
+- 성격별 별 목록은 같은 커밋의 `personality()` 출력이다. 화면은 [공개 77 배포 확인](#room357)에서 저장한 [솔라](../raw/2026-12-23-room357/solar.png)와 [움브라](../raw/2026-12-23-room357/umbra.png)를 썼다. 새 플레이 검증은 하지 않았다.
+
 <a id="fairy-guide"></a>
 
 ## 2026-12-24 · 요정 가이드
@@ -559,10 +566,10 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 | 단계 | 확인한 내용 | 근거 |
 | --- | --- | --- |
-| [3-37B](design/motion.md#star-render337) | SVG 속성 변경 횟수가 평균 73.7% 줄었다. 프레임 간격의 95백분위는 19.28ms에서 19.27ms로 거의 같았다. | [변경 전후 측정](#star-render337-source) |
-| [3-37C](design/motion.md#star-soak337) | 별 50마리와 30분간 교감했다. 저장 복귀 재시도와 발열 측정이 비어 있는 구간도 기록했다. | [회차별 기록](#star-soak337-source) |
-| [3-38](design/motion.md#star-review338) | 작은 화면에서 겹친 반짝이를 누르면 다른 반짝이를 받을 수 있어 공개를 보류했다. | [공개 전 검사](#star-review338-source) |
-| [공개 77](design/motion.md#room357) | 골드는 별 가까이, 하루 반짝이는 흘린 자리에 표시하고 수령 대상을 확인했다. | [QA-028 해결](#room357) |
+| [3-37B](design/bond-history.md#star-render337) | SVG 속성 변경 횟수가 평균 73.7% 줄었다. 프레임 간격의 95백분위는 19.28ms에서 19.27ms로 거의 같았다. | [변경 전후 측정](#star-render337-source) |
+| [3-37C](design/bond-history.md#star-soak337) | 별 50마리와 30분간 교감했다. 저장 복귀 재시도와 발열 측정이 비어 있는 구간도 기록했다. | [회차별 기록](#star-soak337-source) |
+| [3-38](design/bond-history.md#star-review338) | 작은 화면에서 겹친 반짝이를 누르면 다른 반짝이를 받을 수 있어 공개를 보류했다. | [공개 전 검사](#star-review338-source) |
+| [공개 77](design/bond-history.md#room357) | 골드는 별 가까이, 하루 반짝이는 흘린 자리에 표시하고 수령 대상을 확인했다. | [QA-028 해결](#room357) |
 | [공개 78](release-history.md#public78) | 아이폰 Safari 주소창을 펼치거나 접은 상태에서 모두 직접 답례를 받았다. | [QA-026 해결](#qa78-review) |
 
 <a id="qa78-review"></a>
@@ -658,7 +665,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-56 아이폰과 공개 후보 검증
 
-[반영 범위와 남은 확인 사항](design/motion.md#room356) · [변경 출처 19건과 파일 28개](../raw/2026-12-23-room356/scope.txt) · [아이폰 측정값](../raw/2026-12-23-room356/iphone.jsonl)
+[반영 범위와 남은 확인 사항](design/bond-history.md#room356) · [변경 출처 19건과 파일 28개](../raw/2026-12-23-room356/scope.txt) · [아이폰 측정값](../raw/2026-12-23-room356/iphone.jsonl)
 
 - [공개 76](https://github.com/crazyjamy/dustgame/commit/d4bb162832bf3db32b22f2d721973f54c76251e1)에서 [3-55](#room355) 검증본의 차이를 분리하고 새 작업 폴더에서 git apply --check 후 재구성했다. npm run build:web 결과 game-0fa75073427e8ddf가 기존 후보와 일치했다. npm test 1,160건 통과, 실패·건너뜀 0건. node scripts/check-dev-room-toolbar.mjs로 320·390·1280px를 확인했다.
 - node scripts/check-solar-motion.mjs --growth로 [50종 × 6단계 × 5감정](../raw/2026-12-23-room356/growth.txt)의 시작·종료 조건을 확인했다. node scripts/check-room-density.mjs matrix로 [54조건](../raw/2026-12-23-room356/matrix.jsonl)을 검사했다. 두 검사 모두 통과했다.
@@ -691,7 +698,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-55 밀집 방 골드 배치
 
-[거리 비교](design/motion.md#room355) · [변경 전](../raw/2026-12-23-room355/before.png) · [변경 후](../raw/2026-12-23-room355/after.png) · [테스트판 화면](../raw/2026-12-23-room355/preview.png)
+[거리 비교](design/bond-history.md#room355) · [변경 전](../raw/2026-12-23-room355/before.png) · [변경 후](../raw/2026-12-23-room355/after.png) · [테스트판 화면](../raw/2026-12-23-room355/preview.png)
 
 - [61f411b](https://github.com/crazyjamy/dustgame/commit/61f411bef34c8f1f02b1373e1e2097fed8a6b9e6) · npm test 1,195건 통과, 실패·건너뜀 0. npm run build:web 결과 game-efa408472bd81450과 [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 일치, Vercel 성공. node scripts/check-room-touch.mjs의 --seat, --pickups, --floor 통과. node scripts/check-room-density.mjs matrix [54조건 통과](../raw/2026-12-23-room355/matrix.jsonl).
 - 390px Chrome에서 은하계로 가기 → 솔라 교감 → 골드 60→61 → 재로딩 후 61 → DEV 50마리 수령 60·6→91·7 → 종료 후 일반 61·6 유지. 검사 도중 [후속 요정 모션](https://github.com/crazyjamy/dustgame/commit/facd5a5f14a0be093c73c6b82d50b2ff36561503)이 배포돼 이전 번들 확인에서 영어·밀집 검사 두 건이 멈췄다. 후속 빌드 game-ca8141d5ec82a938과 Vercel 성공을 확인하고 재실행했다. 영어 320·1280px 설정 복원과 정적 교감, 390px 친구 답례, 움브라 수령과 재로딩 88·7 유지가 통과했다.
@@ -725,7 +732,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-54 공개 전 통합 검증
 
-[판정과 거리표](design/motion.md#room354) · [공개 76](https://github.com/crazyjamy/dustgame/commit/d4bb162832bf3db32b22f2d721973f54c76251e1) · [3-52](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4)
+[판정과 거리표](design/bond-history.md#room354) · [공개 76](https://github.com/crazyjamy/dustgame/commit/d4bb162832bf3db32b22f2d721973f54c76251e1) · [3-52](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4)
 
 - 공개 76 번들 game-a949943093cf331f와 로컬 후보 game-264455151e1a4b69를 사용했다. 3-48까지의 통합 검증본에 8cbf0ff, 8465984, 154e676, 6c4f104의 모션 관련 변경을 합치고 공개 76의 모바일 표시와 버전 값을 유지했다. 나리·루미 등 별도 테스트판 작업은 제외했다. 후보는 미배포이며 공개 승인 후 실제 이식 커밋에서 재검증한다.
 - npm run build:web, npm test 1,159건 통과, 실패·건너뜀 0건. node scripts/check-room-touch.mjs의 --seat, --floor, --pickups, --thanks, --arrival, --resize, --friends를 각각 실행했다. 세 화면 너비에서 바닥 반짝이의 지정 지점 오차는 최대 0.018px 미만이었다.
@@ -761,7 +768,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-53 장시간 교감 검사
 
-[측정표](design/motion.md#room353) · [대상 6c4f104](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4) · [이전 단계](#room352)
+[측정표](design/bond-history.md#room353) · [대상 6c4f104](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4) · [이전 단계](#room352)
 
 - 50마리 denseRewards 임시 저장에 솔라를 선택하고 1·2번 별의 친구 관계를 설정했다. 기본 효과와 모션을 켜고 기존 검사 도구의 임시 복사본에서 반복 횟수를 90회로 늘렸다. 첫 탭 → 약 2.1초 후 한 번 더 톡 → 답례와 복귀 → 다음 회차 순이다. 손가락 대신 합성 입력을 사용했다. 첫 회에는 패널을 열고 이후 같은 별의 열린 패널에서 반복했다. 매번 새 패널을 여는 3-52와 구분한다.
 - [실제 아이폰 Safari 기록](../raw/2026-12-23-room353/iphone.jsonl) · 402×714, 배율 3, 610초. 3-52의 로컬 번들 game-68b02119d023261d.mjs를 일회용 주소로 열었다. scripts/room-device-probe.js에 화면 요소 수와 회차별 경과 시간 기록을 추가했다. 화면이 숨겨지거나 답례가 빠지거나 잔액이 바뀌거나 임시 효과가 남으면 중단하도록 했다. 90회 전체에서 50ms를 초과한 프레임 간격은 1회였다. 회차 종료 시 화면 요소 수 범위는 3097~3097개였다.
@@ -799,7 +806,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-52 밀집된 방의 교감 시작 시간
 
-[QA-028](#qa028) 후속 · [비교표](design/motion.md#room352) · [6c4f104](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+[QA-028](#qa028) 후속 · [비교표](design/bond-history.md#room352) · [6c4f104](https://github.com/crazyjamy/dustgame/commit/6c4f1047f5af434b1dab66808ebe28cd138cbcf4) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
 
 - Chrome 추적에서 교감 시작 시 약 2,800개 요소의 스타일 갱신이 반복됐다. web/dust.mjs에서 낙하와 지갑 이동 애니메이션을 직접 관리하고, 패널을 열 때 별의 원래 좌표를 필요한 시점에 읽도록 변경했다. web/room-touch.mjs에서 위치 측정과 화면 변경 순서를 조정했다.
 - npm run build:web 및 npm test 1,180건 통과, 실패·건너뜀 0. Vercel success 및 game-68b02119d023261d.mjs 일치. 일반 진입 후 골드 60→61과 재접속, DEV 50마리 골드·반짝이 60·6→91·7과 일반 61 복원, 친구 한 명 응답, 영어 320·1280px 설정 복원을 확인했다.
@@ -811,7 +818,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-51 반짝이 수령과 교감 연속 검사
 
-[QA-028](#qa028) 후속 · [변경 기준과 수치](design/motion.md#room351) · [154e676](https://github.com/crazyjamy/dustgame/commit/154e6764d81805ec036be739e2e7a5575c3b580e) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+[QA-028](#qa028) 후속 · [변경 기준과 수치](design/bond-history.md#room351) · [154e676](https://github.com/crazyjamy/dustgame/commit/154e6764d81805ec036be739e2e7a5575c3b580e) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
 
 - web/dust.mjs에서 낙하 개수와 연출 종료 시점, 별 선택 시 보상 배치를 조정했다. 기존 테스트에서 직접 호출 횟수를 확인하던 한 건을 새 호출 경로에 맞추고 재계산 없이 배치하는 검사를 추가했다. npm run build:web 및 npm test 1,179건 통과, 실패·건너뜀 0. Vercel success, game-a0b78c5f8fbf034d.mjs 일치.
 - node scripts/check-room-density.mjs flow와 이전 버전 8465984의 web 폴더로 [9·24·50마리 비교](../raw/2026-12-23-room351/flow2.jsonl)를 실행했다. 첫 낙하가 시작된 뒤 약 180ms에 1번 별의 반짝이를 받고 두 번째 화면 갱신 콜백에서 약 160ms 뒤 별을 눌렀다. 첫 1.6초의 프레임 간격을 기록하고 한 번 더 톡 → 복귀 → 도감 이동으로 마쳤다. 50마리만 순서를 바꿔 [3회씩 추가](../raw/2026-12-23-room351/repeat.jsonl)했다. old가 true인 행이 이전 버전이다.
@@ -843,7 +850,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-50 하루 반짝이 수령 답례
 
-[QA-028](#qa028) 후속 · [답례 연출](design/motion.md#room350) · [8465984](https://github.com/crazyjamy/dustgame/commit/8465984ae8f2cd80675fff8de47c4e761301dd90) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+[QA-028](#qa028) 후속 · [답례 연출](design/bond-history.md#room350) · [8465984](https://github.com/crazyjamy/dustgame/commit/8465984ae8f2cd80675fff8de47c4e761301dd90) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
 
 - web/dust.mjs에서 수령 저장 성공 후 공유 버튼의 대상이 바뀌기 전에 드롭 UID와 원래 버튼 위치를 읽는다. web/live-star-motion.mjs에서 낮은 우선순위로 재생한다. 두 어린 단계는 눈웃음, 그 뒤는 기존 친구 답례의 표정과 몸짓을 재사용한다.
 - 공개 75와 나리 변경을 합친 뒤 npm run build:web, npm test 1,178건 통과, 실패·건너뜀 0. 첫 실행에서 저장 테스트의 가상 화면에 답례 함수가 빠진 3건을 고쳤다. 저장 충돌과 용량 초과 시 답례가 없고 재시도 성공 시 올바른 번호를 받는지 검사했다. Vercel success 및 game-f43c109896a3191b.mjs 일치.
@@ -875,7 +882,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-49 하루 반짝이 생성 모션
 
-[QA-028](#qa028) 후속 · [연출 비교](design/motion.md#room349) · [8cbf0ff](https://github.com/crazyjamy/dustgame/commit/8cbf0ff3391123bdfbfe9835682b05cbcbf1d6e8) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+[QA-028](#qa028) 후속 · [연출 비교](design/bond-history.md#room349) · [8cbf0ff](https://github.com/crazyjamy/dustgame/commit/8cbf0ff3391123bdfbfe9835682b05cbcbf1d6e8) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
 
 - web/dust.mjs의 방 렌더링 및 날짜 갱신 시 생성 결과만 사용한다. web/dust.css의 버튼 생성마다 실행되던 등장 효과를 제거했다. 기존 반짝이와 골드의 지급·저장 정책은 유지했다.
 - 나리 안내 변경 2c96507을 포함해 web/index.html의 CSS 버전을 병합했다. npm run build:web 및 npm test 1,177건 통과, 실패·건너뜀 0. Vercel success와 game-0f41a4313ea23b41.mjs 일치 확인.
@@ -892,7 +899,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 3-48 하루 반짝이 위치와 연속 수령
 
-[QA-028](#qa028) 후속 · [배치 원칙](design/motion.md#room348) · [8a946a6](https://github.com/crazyjamy/dustgame/commit/8a946a6f533eb103c42927e86af4bc783d9a581a) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+[QA-028](#qa028) 후속 · [배치 원칙](design/bond-history.md#room348) · [8a946a6](https://github.com/crazyjamy/dustgame/commit/8a946a6f533eb103c42927e86af4bc783d9a581a) · [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
 
 - 재화와 모험의 하루 반짝이 정책 및 v1.4.1 기록과 web/daily-sparkles.mjs를 대조했다. 3-47에서는 web/dust.mjs가 저장된 좌표보다 현재 별 위치를 우선했다. 표시 기준과 web/star-directory.mjs의 충돌 처리를 수정했다.
 - 공개 74가 합쳐진 테스트판에서 npm run build:web, npm test 1,175건 통과, 실패·건너뜀 0. Vercel success, game-c885ca847772ec8b.mjs 일치. Chrome 일반 시작 → 골드 60에서 61 → 새로고침 → DEV 50마리 골드·반짝이 60·6에서 91·7 → 새로고침 → 종료 후 일반 61 유지. 친구 한 명 응답과 기록 유지, 영어 320·1280px 설정 복원과 동작 줄이기 확인.
@@ -940,7 +947,7 @@ Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 �
 
 ## 2026-12-23 · 3-47 보상 위치와 입력 지연 검사
 
-[QA-028](#qa028) 후속 · [배치 및 지연 입력 2b68dcd](https://github.com/crazyjamy/dustgame/commit/2b68dcdbbc129c94b7f1038a6fb504c6441b73fe) · [같은 별의 보상 이동 7738bfd](https://github.com/crazyjamy/dustgame/commit/7738bfdcbb798552bc13012fb58b6df20534f678) · [전후 화면](design/motion.md#room347) · [검사 출력](../raw/2026-12-23-room347/checks.txt)
+[QA-028](#qa028) 후속 · [배치 및 지연 입력 2b68dcd](https://github.com/crazyjamy/dustgame/commit/2b68dcdbbc129c94b7f1038a6fb504c6441b73fe) · [같은 별의 보상 이동 7738bfd](https://github.com/crazyjamy/dustgame/commit/7738bfdcbb798552bc13012fb58b6df20534f678) · [전후 화면](design/bond-history.md#room347) · [검사 출력](../raw/2026-12-23-room347/checks.txt)
 
 - 자동 배치와 연속 수령 방지는 web/star-directory.mjs, 실제 별·말풍선 배치는 web/dust.mjs에서 변경했다. 저장 형태와 지급량은 유지했다. 처음 로컬 검사에서 초기화 순서와 말풍선 겹침, PC 탐색 범위를 수정했다. npm run build:web 및 npm test 1,173건 통과, 실패·건너뜀 0건.
 - node scripts/check-room-touch.mjs --pickups로 9마리 320·390·1280px에서 두 버튼 중심 터치와 말풍선 충돌을 확인했다. [밀집도 검사](../raw/2026-12-23-room347/matrix.jsonl)는 node scripts/check-room-density.mjs matrix로 너비 3종, 별 수 3종, 한영, 동작 설정 3종의 54개 조합을 2b68dcd에서 확인했다. 최종 7738bfd에서 --pickups와 전체 단위 검사를 다시 통과했다.
@@ -987,7 +994,7 @@ Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 �
 - Chrome 임시 주소에서 공개 73 → 후보 → 후보 새로고침 → 공개 73 순으로 저장을 확인했다. 1마리 390px, 9마리 320·390px, 24마리 390px, 50마리 390·1280px에서 보상 수령 후 재화, 별별 경험치, 방 단계, 재료, 설치물, 도감, 탐험 등 비교 항목이 유지됐다. 솔라 31골드, 움브라 28골드를 구분해 측정했다. 상세 → 선물 → 뒤로가기와 교감 정리도 세 너비에서 확인했다.
 - 병렬 실행 중 저장 왕복 검사 6건 중 4건에서 예상보다 재화가 더 들어왔다. 첫 검사에서 실제 입력 간격을 기록하지 않아 300ms 안에 발생했는지 확정할 수 없다. 교감 단계 확인과 친구 응답 대기, 두 화면의 다시 불러오기도 실패했다. 순차 재검사에서는 저장 왕복 6건이 통과했고, 같은 위치에 수령 버튼이 있어 두 번 클릭된 경우 간격은 165~208ms였다. 9마리 방에서 반짝이 버튼을 같은 자리에서 두 번 누르는 별도 검사도 진행했다. 실제 간격 151ms에서는 2번만 수령해 6개에서 7개로, 450ms에서는 2번과 1번을 수령해 8개로 바뀌었다. 두 경우 모두 재접속과 공개 73 복귀 결과가 일치했다. 세 화면씩 병렬로 재검사한 6건도 통과했다. 두 번 입력된 경우의 간격은 약 166~195ms였다. 첫 병렬 실행과 기기 부하가 동일했는지는 확인하지 못했다.
 - [iPhone Safari 자동 입력](../raw/2026-12-23-room346/iphone.jsonl). 402×714, 임시 주소와 모의 저장 사용. 9마리 10회, 24·50마리 각 2회 모두 답례까지 완료했다. 안내 확인은 1.704~1.764초였다. 세 방에서 방 높이 변경, 반짝이 연속 입력, 별도 새로고침 후 별 수와 재화 유지도 통과했다. 9마리 안내 중 시계 앱 전환과 Safari 복귀 뒤 새 교감도 통과했다. 실제 도구 막대 접힘, 손가락 입력과 장시간 성능은 이번 범위에 포함하지 않았다.
-- [보상 거리](../raw/2026-12-23-room346/distance.jsonl)와 [화면 비교](design/motion.md#room346). denseRewards에서 1번 솔라를 누르기 전과 답례 후 화면 높이 변경을 거쳐 원래 크기로 복귀한 상태를 비교했다. 100px를 넘긴 버튼에 별 이름이 있고 중심을 누를 수 있었다. 공개 72 예비 검사 중 50마리 1280px에서 세로만 비교하면 실패하는 사례가 있었다. 좌우 간격은 176.66px였다. 공개 73 검사에서는 두 축을 함께 확인했다. 모바일 초기 보상 거리는 다음 단계에서 개선을 권장한다.
+- [보상 거리](../raw/2026-12-23-room346/distance.jsonl)와 [화면 비교](design/bond-history.md#room346). denseRewards에서 1번 솔라를 누르기 전과 답례 후 화면 높이 변경을 거쳐 원래 크기로 복귀한 상태를 비교했다. 100px를 넘긴 버튼에 별 이름이 있고 중심을 누를 수 있었다. 공개 72 예비 검사 중 50마리 1280px에서 세로만 비교하면 실패하는 사례가 있었다. 좌우 간격은 176.66px였다. 공개 73 검사에서는 두 축을 함께 확인했다. 모바일 초기 보상 거리는 다음 단계에서 개선을 권장한다.
 
 <a id="public73"></a>
 
@@ -1020,7 +1027,7 @@ Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 �
 
 ## 2026-12-23 · 3-45 별 교감 실기기 검사
 
-[테스트판 81c0602](https://github.com/crazyjamy/dustgame/commit/81c0602fd313e85caff9e1911cfd0ea318d269bc) · [모션 결과](design/motion.md#room345) · [실기기 기록](../raw/2026-12-23-room345/iphone.jsonl)
+[테스트판 81c0602](https://github.com/crazyjamy/dustgame/commit/81c0602fd313e85caff9e1911cfd0ea318d269bc) · [모션 결과](design/bond-history.md#room345) · [실기기 기록](../raw/2026-12-23-room345/iphone.jsonl)
 
 iPhone Safari 402×714, 화면 배율 3. 배포된 game-2970792892913ca2.mjs와 로컬 번들을 cmp로 비교해 일치함을 확인했다. 기기에서 별도의 임시 주소로 빌드를 열고 denseRewards 모의 저장과 자동 입력을 사용했다. 공개판과 테스트판의 실제 사용자 저장에는 접근하지 않았다. 게임 코드 변경과 배포는 없었다.
 
@@ -1035,7 +1042,7 @@ iPhone Safari 402×714, 화면 배율 3. 배포된 game-2970792892913ca2.mjs와 
 
 ## 2026-12-23 · 3-44 화면 변경과 별 교감
 
-[변경 81c0602](https://github.com/crazyjamy/dustgame/commit/81c0602fd313e85caff9e1911cfd0ea318d269bc) · [모션 기준](design/motion.md#room344) · [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+[변경 81c0602](https://github.com/crazyjamy/dustgame/commit/81c0602fd313e85caff9e1911cfd0ea318d269bc) · [모션 기준](design/bond-history.md#room344) · [Vercel 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
 
 - [빌드 및 자동 검사](../raw/2026-12-23-room344/checks.txt). npm run build:web 및 npm test 통과. 테스트판 1,166건, 공개 72에 3-43 후보와 이번 차이를 적용한 로컬 조합 1,148건. 공개 게임 배포 없음.
 - node scripts/check-room-touch.mjs --resize 실행. 수정 전 Chrome에서 인사 중 resize를 보내자 단계가 즉시 해제됐다. 수정 후 390·320·1280px에서 인사·안내·답례 도중 화면 크기를 바꿔도 중앙 위치, 패널 간격, 답례와 수령을 확인했다. 390px에서 pagehide와 visibilitychange 모의 이벤트로 정리 확인. 기본 검사와 --friends, check-solar-motion.mjs --growth 50종 × 6단계 × 감정 5종도 통과했다.
@@ -1092,7 +1099,7 @@ iPhone Safari 402×714, 화면 배율 3. 배포된 game-2970792892913ca2.mjs와 
 
 ## 2026-12-23 · 3-43 별 교감 공개 후보와 공개 72 호환성
 
-[공개 72 기준 9c8588d](https://github.com/crazyjamy/dustgame/commit/9c8588d0664e446f91dfd14903cae52fc84a8b72) · [테스트판 비교 시점 47967d4](https://github.com/crazyjamy/dustgame/commit/47967d40f29a38b15e65ba7676bf78eb40dde9c8) · [포함 범위와 판단](design/motion.md#room343). 실서버 VERSION.json에서 1.13.81-000fbc06-public.72를 확인했다. 아래 결과는 별도 로컬 후보에 한정한다.
+[공개 72 기준 9c8588d](https://github.com/crazyjamy/dustgame/commit/9c8588d0664e446f91dfd14903cae52fc84a8b72) · [테스트판 비교 시점 47967d4](https://github.com/crazyjamy/dustgame/commit/47967d40f29a38b15e65ba7676bf78eb40dde9c8) · [포함 범위와 판단](design/bond-history.md#room343). 실서버 VERSION.json에서 1.13.81-000fbc06-public.72를 확인했다. 아래 결과는 별도 로컬 후보에 한정한다.
 
 - [변경 파일](../raw/2026-12-23-room343/scope.txt). 웹 16개, 검사 도구 6개, 테스트 6개. 선택한 10개 커밋의 차이를 순서대로 적용했다. 공개판의 모듈 캐시와 팝업 이동을 유지하고 교감 취소, 직접 선택, 수령 처리 및 공용 함수 가져오기를 맞췄다. DEV 검사에서 공개 72에 없는 devOpenScene 선택자는 해당 폼의 제출 버튼으로 바꿨다. 로컬 후보 번들은 game-7d31c278f461212e.mjs다.
 - npm test 1,148건 통과, 실패 0, 건너뜀 0. npm run build:web 통과. 후보 변경분을 원래 공개 72에 적용할 수 있는지 git apply --check로 확인했다. 최종 공개 버전과 배포용 캐시는 만들지 않았다.
@@ -1119,7 +1126,7 @@ Chrome에서 별도 테스트 저장으로 은하계에 진입했다. [한국어
 
 ## 2026-12-23 · QA-028 연속 수령 방지 · 3-42
 
-[게임 변경 b211458](https://github.com/crazyjamy/dustgame/commit/b2114583fdeb8437267d11b2754e3e1e3aef2e58) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [동작 기준](design/motion.md#room342). Vercel success 후 배포 스크립트와 로컬 빌드 일치를 확인했다. 공개 게임은 변경하지 않았다.
+[게임 변경 b211458](https://github.com/crazyjamy/dustgame/commit/b2114583fdeb8437267d11b2754e3e1e3aef2e58) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [동작 기준](design/bond-history.md#room342). Vercel success 후 배포 스크립트와 로컬 빌드 일치를 확인했다. 공개 게임은 변경하지 않았다.
 
 | 확인 조건 | 결과 |
 | --- | --- |
@@ -1135,7 +1142,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-23 · 3-41 교감과 수령 통합 검증
 
-[테스트판 9edb5e2](https://github.com/crazyjamy/dustgame/commit/9edb5e2d1d25ce672071c64b28cb03c53b6f7df3) · [일반 진입](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [결론과 성능 표](design/motion.md#room341). GitHub Vercel success와 게임 스크립트 일치를 확인했다. 공개판 e88f9ec과 테스트판 모두 새 배포는 없다.
+[테스트판 9edb5e2](https://github.com/crazyjamy/dustgame/commit/9edb5e2d1d25ce672071c64b28cb03c53b6f7df3) · [일반 진입](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [결론과 성능 표](design/bond-history.md#room341). GitHub Vercel success와 게임 스크립트 일치를 확인했다. 공개판 e88f9ec과 테스트판 모두 새 배포는 없다.
 
 - npm test 1,156건 통과, 실패 0, 건너뜀 0. npm run build:web 통과. node scripts/check-room-touch.mjs 기본과 --friends 통과. [화면 조건 54개](../raw/2026-12-23-room341/matrix.jsonl)는 320·390·1280px, 9·24·50마리, 한국어·영어, 일반·동작 줄이기·효과 끔을 조합했다. 인사 중 보상 숨김, 취소 후 잔액 유지, 수령과 화면 이탈을 검사했다.
 - 배포된 일반 테스트에서 솔라와 교감하고 골드 60 → 61, 새로고침 유지 확인. DEV 50마리에서 60·6 → 91·7, 종료 후 일반 잔액 61·6 확인. 친구 답례, 영문 320·1280px 정적 교감도 통과했다.
@@ -1149,7 +1156,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-23 · QA-028 선택 창과 별의 위치 · 3-40
 
-[테스트판 커밋 9edb5e2](https://github.com/crazyjamy/dustgame/commit/9edb5e2d1d25ce672071c64b28cb03c53b6f7df3) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [배치 기준](design/motion.md#dock340). GitHub Vercel success, 배포 스크립트와 모션 CSS 일치. 공개 게임은 변경하지 않았다.
+[테스트판 커밋 9edb5e2](https://github.com/crazyjamy/dustgame/commit/9edb5e2d1d25ce672071c64b28cb03c53b6f7df3) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [배치 기준](design/bond-history.md#dock340). GitHub Vercel success, 배포 스크립트와 모션 CSS 일치. 공개 게임은 변경하지 않았다.
 
 **같은 9마리 장면에서 움브라 답례 후 선택 창을 연 상태**로 별과 각 버튼 중심 사이의 거리를 측정했다. 단위는 CSS px이다.
 
@@ -1167,7 +1174,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-23 · 별 교감 공개 전 점검 3-38
 
-[요청](../raw/2026-12-23-star-review/request.md) · [검증 결과](../raw/2026-12-23-star-review/checks.txt) · [판정](design/motion.md#star-review338)
+[요청](../raw/2026-12-23-star-review/request.md) · [검증 결과](../raw/2026-12-23-star-review/checks.txt) · [판정](design/bond-history.md#star-review338)
 
 - 공개 71(e88f9ec)과 테스트판 50ce9e8을 대조했다. 테스트판 npm test 1,151건 통과, npm run build:web 성공, Vercel success, 게임 JS game-940356192f52b342.mjs 일치. 실제 테스트판 일반 모드 골드 60 → 61, DEV 50마리 골드 60 → 91과 반짝이 6 → 7, 종료 후 일반 모드 재접속 유지. 영어 320·1280px 및 친구 반응 확인.
 - 로컬에서 공개 71 위에 53222aa, 76508e9, 29198be, d265216, 22baf68, f808fcf 변경만 조합했다. 가져오기 경로의 캐시 문자열과 CSS 버전 충돌을 분리해 npm test 1,134건과 웹 빌드를 통과했다. 밀집 보상 재배치와 확장 안내 변경은 분리했다. 실제 공개 시 최종 조합과 버전으로 재검사해야 한다.
@@ -1203,7 +1210,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 - 9마리. [320px](../raw/2026-12-23-qa028/realprev3389-320-before.png)에서 선택 전 18개 버튼 중 3개는 중심을 눌러도 해당 버튼에 닿지 않는다. [390px](../raw/2026-12-23-qa028/realprev3389-390-after.png)에서는 답례 후 열린 패널이 움브라의 두 버튼 중심을 가렸다.
 - 390px · 1마리. 골드는 별 위 35px, 반짝이는 오른쪽 20px·아래 51px였다. 누르는 동안 둘 다 좌표가 유지됐다. 개별 반짝이는 생성 좌표를 사용한다. 밀집 화면은 근처 배치가 불가능할 때 공용 위치로 돌아간다. 두 경우를 나눠 수정하고 아이콘 중심과 실제 수령 대상이 일치하는지 확인해야 한다.
 
-**3-39 수정 검증** · [배치 기준](design/motion.md#pickup339) · [테스트판 커밋 6cae355](https://github.com/crazyjamy/dustgame/commit/6cae355245102d00e42b7bf4ea9c83bef585a144) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). GitHub의 Vercel 상태 success. 배포된 게임 스크립트와 모션 CSS가 로컬 빌드와 일치했다. 공개 게임은 변경하지 않았다.
+**3-39 수정 검증** · [배치 기준](design/bond-history.md#pickup339) · [테스트판 커밋 6cae355](https://github.com/crazyjamy/dustgame/commit/6cae355245102d00e42b7bf4ea9c83bef585a144) · [Vercel 일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/). GitHub의 Vercel 상태 success. 배포된 게임 스크립트와 모션 CSS가 로컬 빌드와 일치했다. 공개 게임은 변경하지 않았다.
 
 - 로컬 Chrome에서 공개 71 형식의 모의 저장을 불러와 게임이 생성한 반짝이를 확인했다. [50마리 교감 중](../raw/2026-12-23-qa028-fix/invite.png)에는 버튼이 숨었다. [답례 후](../raw/2026-12-23-qa028-fix/50-390.png) 움브라와 골드·반짝이의 중심 거리는 각각 180 → 83px, 217 → 65px였다. [1마리](../raw/2026-12-23-qa028-fix/1-390.png)는 위쪽 공간이 부족해 양옆 52px에 놓였다.
 - [9마리 320px](../raw/2026-12-23-qa028-fix/9-320.png)에서 선택 전 중심이 가려진 버튼은 3개에서 0개로 줄었다. 공유 배치로 노출 버튼 수도 18개에서 4개로 줄었다. [9마리 390px](../raw/2026-12-23-qa028-fix/9-390.png)에서도 선택 창이 열린 뒤 두 보상을 누를 수 있었다. 다만 별 자체가 창 뒤에 있으면 320px에서 최대 329px, 390px에서 210px까지 떨어져 이름표로 대상을 구분한다.
@@ -1215,7 +1222,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-23 · 별 교감 장시간 검사 3-37C
 
-[요청](../raw/2026-12-23-star-soak/request.md) · [회차별 수치](../raw/2026-12-23-star-soak/rounds.csv) · [저장·중단·측정 기록](../raw/2026-12-23-star-soak/checks.txt) · [결과](design/motion.md#star-soak337)
+[요청](../raw/2026-12-23-star-soak/request.md) · [회차별 수치](../raw/2026-12-23-star-soak/rounds.csv) · [저장·중단·측정 기록](../raw/2026-12-23-star-soak/checks.txt) · [결과](design/bond-history.md#star-soak337)
 
 - [3-37B 빌드](https://github.com/crazyjamy/dustgame/commit/f808fcfc7927573e2026140a91398d5ebe0feca1)의 game-a37b4871596e4895.mjs를 테스트판 응답과 바이트 단위로 대조했다. 임시 로컬 주소에서 각각 새 검사 데이터를 썼다. 실제 서비스 주소의 저장 기록은 사용하지 않았다.
 - [기존 검사](https://github.com/crazyjamy/dustgame/blob/f808fcfc7927573e2026140a91398d5ebe0feca1/scripts/room-device-probe.js)의 반복 수를 270회로 늘리고 잔여 발광·별 수·화면 요소 수를 확인했다. 직접 수령 장면에서 2.1초 간격으로 선택과 재선택을 모사하고 4.6초 대기했다. 실사용자의 손가락 입력 지연과 다를 수 있다. 저장 검사는 별도 세션에서 재화 수령 후 페이지를 새로고침했다.
@@ -1234,7 +1241,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-23 · 교감 SVG 갱신 최적화 3-37B
 
-[요청](../raw/2026-12-23-star-render/request.md) · [회차별 수치](../raw/2026-12-23-star-render/ab.txt) · [검증 기록](../raw/2026-12-23-star-render/checks.txt) · [비교표](design/motion.md#star-render337)
+[요청](../raw/2026-12-23-star-render/request.md) · [회차별 수치](../raw/2026-12-23-star-render/ab.txt) · [검증 기록](../raw/2026-12-23-star-render/checks.txt) · [비교표](design/bond-history.md#star-render337)
 
 - [변경 전 bad59f0](https://github.com/crazyjamy/dustgame/commit/bad59f0)과 [변경 후 f808fcf](https://github.com/crazyjamy/dustgame/commit/f808fcfc7927573e2026140a91398d5ebe0feca1)를 로컬에서 비교했다. [3-37A](#star-perf337-source)의 기본 설정과 같은 조건으로 실행했다. MutationObserver로 방 안 SVG의 속성 변경을 세고, 솔라의 답례와 발광, 배경 흐림 2px 적용을 확인했다. 관측 작업 자체의 비용도 포함된다.
 - Chrome에서 두 버전의 표정과 발광을 같은 SVG 바탕에 그렸다. 50종 × Lv.3~6 × 감정 5개 × 11개 시점에서 불투명도 0인 요소를 제외한 SVG 마크업 11,000쌍이 일치했다. 완성 화면의 픽셀 비교나 실제 기기 성능 검사는 별도다.
@@ -1245,7 +1252,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-23 · 교감 성능 측정 3-37A
 
-[요청 원문](../raw/2026-12-23-star-performance/request.md) · [재현 스크립트](../scripts/measure-star-337.mjs) · [회차별 측정값](../raw/2026-12-23-star-performance/measurements.txt) · [비교표](design/motion.md#star-perf337)
+[요청 원문](../raw/2026-12-23-star-performance/request.md) · [재현 스크립트](../scripts/measure-star-337.mjs) · [회차별 측정값](../raw/2026-12-23-star-performance/measurements.txt) · [비교표](design/bond-history.md#star-perf337)
 
 - [테스트판 소스](https://github.com/crazyjamy/dustgame/commit/bad59f069fb51415056515330988edcdc7acaa0a)로 만든 game-cfdbad59d65b47d2.mjs와 Vercel 응답이 바이트 단위로 일치했다. 성능 측정은 로컬 모듈을 사용했다.
 - [밀집도 검사](https://github.com/crazyjamy/dustgame/blob/bad59f069fb51415056515330988edcdc7acaa0a/scripts/check-room-density.mjs)의 denseRewards 장면에서 첫 9·24·50마리를 남기고 반짝이 1개와 친구 쌍 1개를 설정했다. 매회 새 Chrome 세션에서 1초 준비 후 2.4초 대기, 솔라 선택과 2.1초 뒤 재선택을 포함한 6.8초를 기록했다. 입력은 pointerdown·pointerup과 프로그램 클릭으로 모사했다.
@@ -1358,7 +1365,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 별 교감 테스트판 적용 3-36단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/preview336-request.md) · [디자인 위키](design/motion.md#star-preview-live) · [검사 로그](../raw/2026-12-22-star-glow/preview336-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/preview336-request.md) · [디자인 위키](design/bond-history.md#star-preview-live) · [검사 로그](../raw/2026-12-22-star-glow/preview336-checks.txt)
 
 - [게임 변경 53222aa](https://github.com/crazyjamy/dustgame/commit/53222aa)와 [검사 도구 76508e9](https://github.com/crazyjamy/dustgame/commit/76508e9)를 테스트판에 반영했다. 첫 브라우저 검사에서는 부유하는 별이 멈추기를 기다리다 시간 초과가 나서 현재 화면 좌표를 터치했다. 이어 DEV 장면 선택을 하단 메뉴가 가리는 문제를 확인했다.
 - [DEV 전용 배치 수정 29198be](https://github.com/crazyjamy/dustgame/commit/29198be) 후 전체 테스트 1,146개 통과, 실패·건너뜀 0개, 웹 빌드와 장면 선택 회귀 검사 통과. 공개 71의 상점 작업을 병합한 [최종 테스트판 d1a2f3f](https://github.com/crazyjamy/dustgame/commit/d1a2f3f)도 동일한 트리이며 전체 검사와 빌드를 다시 통과했다. 두 커밋 모두 GitHub의 Vercel 상태가 success였다.
@@ -1368,7 +1375,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · iPhone 실측과 적용 검토 3-35단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/device335-request.md) · [디자인 위키](design/motion.md#star-device-live) · [실기기와 시뮬레이터 측정 원자료](../raw/2026-12-22-star-glow/device335-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/device335-request.md) · [디자인 위키](design/bond-history.md#star-device-live) · [실기기와 시뮬레이터 측정 원자료](../raw/2026-12-22-star-glow/device335-checks.txt)
 
 - 기존 <code>0067849</code>와 개선 <code>c07fecd</code>의 웹 빌드를 비교했다. 검사 도구는 로컬 <code>5c72394</code>의 scripts/check-room-device.mjs와 scripts/room-device-probe.js에 있다. 전체 테스트 1,146건 통과, 실패·건너뜀 0건. 실측 후 상점 고정 탭 변경을 통합한 로컬 b516f2c에서도 1,146개 테스트와 빌드가 통과했다. 이 변경은 iPhone 비교에 포함하지 않았다.
 - 각 장면은 테스트 전용 저장에서 두 번 클릭하고 약 6.8초간 프레임 간격을 기록한다. 기존판의 두 번째 클릭은 패널을 유지한다. 개선판은 초대 후 답례와 복귀를 재생한다. 임시 주소와 기기 식별 정보는 저장하지 않는다.
@@ -1378,7 +1385,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 밀집도와 반복 교감 검사 3-34단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/density334-request.md) · [디자인 위키](design/motion.md#star-density-live) · [측정 원자료와 실행 기록](../raw/2026-12-22-star-glow/density334-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/density334-request.md) · [디자인 위키](design/bond-history.md#star-density-live) · [측정 원자료와 실행 기록](../raw/2026-12-22-star-glow/density334-checks.txt)
 
 - 공개 기준 <code>09ca687</code>. 테스트 브랜치 <code>0067849</code>의 web 폴더를 따로 추출해 로컬 개선판 <code>799b2b6</code>과 비교했다. 게임 검사 스크립트 <code>c07fecd</code>의 scripts/check-room-density.mjs를 사용한다. npm test 1,146건 통과, 건너뜀 0건, 웹 빌드 성공.
 - Mac의 헤드리스 Chrome에서 임시 저장으로 실행했다. 같은 밀집 보상 장면에서 별 수를 조절하고 반짝이는 한 개만 두었다. perf는 한 화면씩 순차 측정하며 matrix는 너비별로 병렬 실행해 기능만 검사한다. soak는 개선판 한 화면에서 연속 재생한다.
@@ -1390,7 +1397,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 생활과 가까운 친구의 반응 3-33단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/neighbor333-request.md) · [디자인 위키](design/motion.md#star-neighbor-live) · [검사 기록](../raw/2026-12-22-star-glow/neighbor333-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/neighbor333-request.md) · [디자인 위키](design/bond-history.md#star-neighbor-live) · [검사 기록](../raw/2026-12-22-star-glow/neighbor333-checks.txt)
 
 - 공개 70 기준 <code>09ca687</code>, 테스트 브랜치 <code>0067849</code> 통합. 로컬 <code>codex/solar-329</code> 게임 커밋 <code>799b2b6</code>.
 - 전체 테스트 1,146건 통과. 친구 없음, 같은 종류의 별, 거리 경계, 설치물, 공간 분리와 탐험 출발·보상 수령 후 복귀는 게임 상태를 이용한 자동 검사다. 50종 Lv.3~6의 양방향 시선과 몸짓 시작·종료를 확인했다.
@@ -1401,7 +1408,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 선택과 직접 교감 3-32단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/touch332-request.md) · [디자인 위키](design/motion.md#star-touch-live) · [검사 기록](../raw/2026-12-22-star-glow/touch332-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/touch332-request.md) · [디자인 위키](design/bond-history.md#star-touch-live) · [검사 기록](../raw/2026-12-22-star-glow/touch332-checks.txt)
 
 - 로컬 <code>codex/solar-329</code> 커밋 <code>75a5e95</code>, 테스트 브랜치 <code>fb2faff</code> 통합. 첫 실행에서 디자인 고정값, 모션과 모서리 검사 3건이 실패해 공통 토큰으로 교체했다. 320px의 축소된 장면에 남은 50개 반짝이가 겹쳐 테스트용 데이터를 정리했다.
 - 로컬 Chrome 임시 저장으로 <code>node scripts/check-room-touch.mjs</code> 실행. 390px에서 솔라를 터치하고 재터치, 무응답, 다른 별 선택, 길게 누르기와 드래그 취소를 확인했다. 320px에서는 동작 줄이기와 Lv.1 안내 버튼, 1280px에서는 Lv.6 Enter 입력으로 답례했다. 세 화면 모두 교감 전후 잔액과 골드 안내 수량이 같았으며 복귀 후 골드와 반짝이를 각각 눌러 잔액 증가를 확인했다.
@@ -1411,7 +1418,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 50종 성장 비교 3-31단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/growth331-request.md) · [디자인 위키](design/motion.md#star-growth-live) · [생성 스크립트](../scripts/build-room-comparison.mjs) · [검사 기록](../raw/2026-12-22-star-glow/growth331-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/growth331-request.md) · [디자인 위키](design/bond-history.md#star-growth-live) · [생성 스크립트](../scripts/build-room-comparison.mjs) · [검사 기록](../raw/2026-12-22-star-glow/growth331-checks.txt)
 
 - 로컬 게임 <code>codex/solar-329</code>의 <code>eb568e5</code>. 기존 위키 nursery.js, profiles.js, profile-data.js의 조합을 web/room-star-growth.mjs에 옮겼다. 비교 페이지는 게임 경로 뒤에 <code>--growth</code>를 붙여 생성한다.
 - 웹 빌드와 단위 검사, 로컬 Chrome 390px에서 50종 × 6단계 × 5감정의 시작 조건과 즉시 중단을 확인했다. 320·390·1280px 재생 및 정지 표정 검사는 대표 6종 Lv.5 대상이다. 위키에서 250가지 선택 조합의 여섯 단계 표시와 SVG 식별자를 검사했다.
@@ -1421,7 +1428,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 여섯 별의 표정과 빛 3-30단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/room330-request.md) · [디자인 위키](design/motion.md#star-room-live) · [비교 화면 생성](../scripts/build-room-comparison.mjs) · [검사 기록](../raw/2026-12-22-star-glow/room330-checks.txt) · [로컬 게임 화면](../raw/2026-12-22-star-glow/room330-live.png)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/room330-request.md) · [디자인 위키](design/bond-history.md#star-room-live) · [비교 화면 생성](../scripts/build-room-comparison.mjs) · [검사 기록](../raw/2026-12-22-star-glow/room330-checks.txt) · [로컬 게임 화면](../raw/2026-12-22-star-glow/room330-live.png)
 
 - 공개 기준 <code>44b5d9c</code>, 테스트 브랜치 <code>d2603fe</code>까지 통합한 로컬 <code>codex/solar-329</code> 커밋 <code>e97af1be735b4901f6365f375c172a54e14d5739</code>. 기존 솔라 모듈을 web/room-expression.mjs로 확장했다. 위키 생성 스크립트에 게임 작업 폴더 경로를 넘기면 같은 코드와 원화로 독립 문서를 만든다.
 - <code>npm test</code> 1,142개 통과, 실패·건너뜀 0개. <code>npm run build:web</code> 성공. 로컬 Chrome에서 <code>node scripts/check-solar-motion.mjs</code>로 320·390·1280px 구성마다 선택 상태와 감정을 직접 지정해 30가지 재생과 정지 자세를 검사했다. 320px에서는 SVG 폭을 34px로 지정하고 390px에서는 50마리 배치의 실제 표시 너비 28.56px를 확인했다. 임시 표정 제거, 셀레네의 원화 경로와 추가 선 제거, 기본 경로 복귀 및 저장된 골드·반짝이·개체별 경험치 일치를 검사했다.
@@ -1431,7 +1438,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 선택한 Lv.5 솔라의 다섯 감정 3-29단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/solar329-request.md) · [적용 범위](design/motion.md#star-solar-live) · [명령과 결과](../raw/2026-12-22-star-glow/solar329-checks.txt) · [자동 재생 화면](../raw/2026-12-22-star-glow/solar329-live.png)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/solar329-request.md) · [적용 범위](design/bond-history.md#star-solar-live) · [명령과 결과](../raw/2026-12-22-star-glow/solar329-checks.txt) · [자동 재생 화면](../raw/2026-12-22-star-glow/solar329-live.png)
 
 - 게임 공개 기준 <code>44b5d9c</code>, 테스트 브랜치 기준 <code>9ed0a60</code>. 해당 테스트 버전에서 분리한 로컬 <code>codex/solar-329</code> 커밋 <code>2015546193fe6c3096f7d482bd5d8d4d8872620c</code>에서 web/solar-motion.mjs와 web/live-star-motion.mjs를 연결했다. 비교 화면은 같은 로컬 코드의 감정 계획, 얼굴 보간과 발광을 담은 독립 문서다.
 - <code>npm test</code> 1,140개 통과, 실패·건너뜀 0개. <code>npm run build:web</code> 성공. tests/solar-motion.test.mjs에서 대상 범위, 시작과 끝, 빛의 순서를 검사했다.
@@ -1442,7 +1449,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 별의 표정과 생활 모션 통합 설계 3-28단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/integration-request.md) · [설계와 검증 순서](design/motion.md#star-integration) · [프로필 대조 절차](../raw/2026-12-22-star-glow/integration-check.mjs) · [실행 결과](../raw/2026-12-22-star-glow/integration-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/integration-request.md) · [설계와 검증 순서](design/bond-study-history.md#star-integration) · [프로필 대조 절차](../raw/2026-12-22-star-glow/integration-check.mjs) · [실행 결과](../raw/2026-12-22-star-glow/integration-checks.txt)
 
 [공개 69](https://github.com/crazyjamy/dustgame/commit/1f6dc73a1e0cb98afbaa9ceccbdef57005ff4bf4)와 [테스트 브랜치](https://github.com/crazyjamy/dustgame/commit/9479c26c3b292e33300e53353a21bb7f86b44a4f)의 web 폴더를 각각 임시 경로에 추출했다. 위 대조 절차를 Node로 실행할 때 두 경로를 공개판, 테스트판 순으로 전달했다. 위키의 [50종 원본](../docs/design-examples/solar/profile-data.js)과 종류 ID별 이름, 기본색, 고유 행동, 기본 표정, 모션, 성격을 대조해 두 버전 모두 차이가 없었다. 감정 32개와 레벨별 원화 단계, 보관하지 않은 별의 생활 감정 자격도 확인했다. 디자인 제안값이나 배포 상태를 검증한 결과는 아니다.
 
@@ -1561,7 +1568,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 밀집도별 생활 모션 검증 3-27단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/habitat-request.md) · [위키 시안](design/motion.md#star-habitat) · [배치 좌표](../docs/design-examples/solar/habitat.js) · [동작 검사](../scripts/verify-star-habitat.mjs) · [측정 절차](../scripts/measure-star-habitat.mjs) · [원시 결과](../raw/2026-12-22-star-glow/habitat-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/habitat-request.md) · [위키 시안](design/bond-study-history.md#star-habitat) · [배치 좌표](../docs/design-examples/solar/habitat.js) · [동작 검사](../scripts/verify-star-habitat.mjs) · [측정 절차](../scripts/measure-star-habitat.mjs) · [원시 결과](../raw/2026-12-22-star-glow/habitat-checks.txt)
 
 - 공개 68 커밋 <code>43ba8a4</code>의 <code>denseRewards</code> 장면에서 별을 9·24·50마리로 제한한 후, 동작 줄이기를 켜고 390×844에서 각 원화의 중심 좌표와 폭을 읽었다. 같은 외형이 반복되어도 화면 번호로 구분한다.
 - Chrome에서 320px와 860px로 입력과 교감 순서, 동작 줄이기를 확인했다. 독립 페이지의 성능 측정은 한 번에 한 조건만 실행했다. 9마리는 두 방식 모두 전원 호흡하므로 한 조건만 측정했다. 24·50마리는 두 번째 측정에서 순서를 바꿨다.
@@ -1571,7 +1578,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 생활 모션 통합 3-26단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/life-request.md) · [위키 시안](design/motion.md#star-life) · [통합 장면](../docs/design-examples/solar/life.js) · [검사 절차](../scripts/verify-star-life.mjs) · [검사 결과](../raw/2026-12-22-star-glow/life-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/life-request.md) · [위키 시안](design/bond-study-history.md#star-life) · [통합 장면](../docs/design-examples/solar/life.js) · [검사 절차](../scripts/verify-star-life.mjs) · [검사 결과](../raw/2026-12-22-star-glow/life-checks.txt)
 
 - 3-24의 기지개와 3-25의 친구 반응을 재사용한다. 모드 비교를 위해 행동 순서와 간격을 고정하고 교감 시작 시 화면에서 중심 사이 거리가 가장 짧은 친구를 고른다. 화면 밖에서는 재생을 멈춘다.
 - 로컬 Chrome 320px와 860px에서 모드마다 가상 시계로 약 62.8초를 확인했다. 동시 행동 상한, 여섯 별의 직접 입력과 친구 선택, 재입력, 정지와 복귀, 동작 줄이기를 확인했다. 3-24와 3-25도 다시 검사했다. 실기기 성능, 9·24·50마리 장면의 부하는 측정하지 않았다.
@@ -1580,7 +1587,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 주변 별의 공감 3-25단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/neighbor-request.md) · [위키 시안](design/motion.md#star-neighbor) · [거리와 반응](../docs/design-examples/solar/neighbor.js) · [검사 절차](../scripts/verify-star-neighbor.mjs) · [검사 결과](../raw/2026-12-22-star-glow/neighbor-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/neighbor-request.md) · [위키 시안](design/bond-study-history.md#star-neighbor) · [거리와 반응](../docs/design-examples/solar/neighbor.js) · [검사 절차](../scripts/verify-star-neighbor.mjs) · [검사 결과](../raw/2026-12-22-star-glow/neighbor-checks.txt)
 
 - 6.2초 동안 가운데 별의 3초 답례와 미소, 한 친구의 반응을 비교한다. 중심 간 가로 간격은 화면 폭의 26% 또는 39%로 두고 30% 이내만 반응한다. 실제 게임의 거리 판정은 미정이다.
 - 로컬 Chrome 320px와 860px에서 각각 6종 × 상대 5종 × 거리 배치 3개를 확인했다. 세 별의 독립 비교 장면이며 실제 친구 판정, 다수 동시 구동 성능, 실기기 검증은 범위 밖이다.
@@ -1589,7 +1596,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 자연 행동과 감정의 여운 3-24단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/rest-request.md) · [위키 시안](design/motion.md#star-rest) · [자연 행동](../docs/design-examples/solar/rest.js) · [직접 교감](../docs/design-examples/solar/focus.js) · [검사 절차](../scripts/verify-star-rest.mjs) · [검사 결과](../raw/2026-12-22-star-glow/rest-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/rest-request.md) · [위키 시안](design/bond-study-history.md#star-rest) · [자연 행동](../docs/design-examples/solar/rest.js) · [직접 교감](../docs/design-examples/solar/focus.js) · [검사 절차](../scripts/verify-star-rest.mjs) · [검사 결과](../raw/2026-12-22-star-glow/rest-checks.txt)
 
 - 3-3의 호흡과 고유 행동, 3-22의 답례를 연결했다. 시안의 휴식 시간은 2초에 호흡 주기의 65%와 무작위 0~3초를 더한다. 여운은 1.2초에 호흡 주기의 30%를 더한다.
 - 로컬 Chrome에서 320px 터치와 860px 클릭, 각 폭에서 여섯 별과 세 배경을 조합해 고유 행동, 멈춤, 복귀, 미응답, 미소의 소멸을 검사했다. 공개 67의 고정 화면을 사용했으며 여러 별의 동시 구동 성능은 측정하지 않았다.
@@ -1598,9 +1605,9 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 자라면서 달라지는 답례 3-23단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/age-request.md) · [위키 시안](design/motion.md#star-age) · [비교와 어린 별의 반응](../docs/design-examples/solar/age.js) · [교감 흐름](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-age.mjs) · [검사 결과](../raw/2026-12-22-star-glow/age-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/age-request.md) · [위키 시안](design/bond-study-history.md#star-age) · [비교와 어린 별의 반응](../docs/design-examples/solar/age.js) · [교감 흐름](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-age.mjs) · [검사 결과](../raw/2026-12-22-star-glow/age-checks.txt)
 
-- [성장 연결 시안](design/motion.md#star-continuity)에서 어린 별의 얼굴과 재질을 가져오고 [3-22의 답례](#star-reply-source)에 연결했다. Lv.1~4의 추가 몸짓은 단계별 각도 3·5·8·11도, 이동 2·3·5·7px 이내에서 제안했다. 화면에서 패널을 피하는 이동은 별도다. Lv.6의 두 번째 반응은 기존 1.25배 주기를 적용했다.
+- [성장 연결 시안](design/bond-study-history.md#star-continuity)에서 어린 별의 얼굴과 재질을 가져오고 [3-22의 답례](#star-reply-source)에 연결했다. Lv.1~4의 추가 몸짓은 단계별 각도 3·5·8·11도, 이동 2·3·5·7px 이내에서 제안했다. 화면에서 패널을 피하는 이동은 별도다. Lv.6의 두 번째 반응은 기존 1.25배 주기를 적용했다.
 - 로컬 Chrome에서 <code>node scripts/verify-star-age.mjs</code>를 실행했다. 320px와 860px에서 각각 성장 비교 2,736개(6종 × 6단계 × 76시점), 은하계 5,058개(6종 × 3장면 × 단계별 45시점 5개와 56시점 1개)를 50ms 간격으로 확인했다. 경계 상자와 얼굴 경로를 표본 검사하고 단계 선택, 두 번째 손길, 복귀, 동작 줄이기도 확인했다.
 - 공개 67의 고정 배경과 위키용 원화를 합성한 검토안이다. 임의 배치, 실기기 성능, 수령과 저장 결과는 검사 범위 밖이다.
 
@@ -1608,9 +1615,9 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 여섯 별의 답례 3-22단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/reply-request.md) · [위키 시안](design/motion.md#star-reply) · [별별 동작](../docs/design-examples/solar/reply.js) · [직접 교감](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-touch.mjs) · [검사 결과](../raw/2026-12-22-star-glow/reply-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/reply-request.md) · [위키 시안](design/bond-study-history.md#star-reply) · [별별 동작](../docs/design-examples/solar/reply.js) · [직접 교감](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-touch.mjs) · [검사 결과](../raw/2026-12-22-star-glow/reply-checks.txt)
 
-- [3-21의 입력과 배경](#star-touch-source), [첫인사와 답인사](design/motion.md#star-encounter), [고유 모션](design/motion.md#star-shapes)을 바탕으로 두 번째 손길의 눈, 기울기, 도약과 착지, 윤곽을 다듬었다. 성격별 반응과 밀집도에 따른 조정 폭은 시안 제안값이다.
+- [3-21의 입력과 배경](#star-touch-source), [첫인사와 답인사](design/bond-study-history.md#star-encounter), [고유 모션](design/bond-study-history.md#star-shapes)을 바탕으로 두 번째 손길의 눈, 기울기, 도약과 착지, 윤곽을 다듬었다. 성격별 반응과 밀집도에 따른 조정 폭은 시안 제안값이다.
 - 로컬 Chrome에서 <code>node scripts/verify-star-touch.mjs --reply</code>를 실행했다. 폭 320·860px × 3장면 × 6종 × 2안 × 89시점(0~2.2초, 25ms 간격)으로 총 6,408개 표본의 몸과 패널, 눈과 입의 윤곽 이탈, 보상과 중복 초상 표시를 검사했다. 같은 시점으로 전환되는지와 0.9초에 여섯 자세의 변환값이 구별되는지도 확인했다.
 - 두 번째 입력 유무를 포함한 72개 경로, 실제 시간에 맞춘 브라우저 입력, 키보드, 동작 줄이기와 초기화도 확인했다. 고정 배경의 검사로 임의 배치, 실기기 성능, 사용자 감정 인지율은 다루지 않는다.
 
@@ -1618,9 +1625,9 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 두 번의 손길 3-21단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/touch-request.md) · [직접 교감](design/motion.md#star-touch) · [화면 구성](../docs/design-examples/solar/focus.js) · [직접 입력 검사](../scripts/verify-star-touch.mjs) · [자동 재생 검사](../scripts/verify-star-focus.mjs) · [결과 원문](../raw/2026-12-22-star-glow/touch-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/touch-request.md) · [직접 교감](design/bond-study-history.md#star-touch) · [화면 구성](../docs/design-examples/solar/focus.js) · [직접 입력 검사](../scripts/verify-star-touch.mjs) · [자동 재생 검사](../scripts/verify-star-focus.mjs) · [결과 원문](../raw/2026-12-22-star-glow/touch-checks.txt)
 
-- [공개 67의 로컬 장면](#star-room-source)에서 골드와 반짝이를 숨긴 배경을 다시 캡처했다. 기존 배경에서 보상 영역을 분리해 선택한 별 아래에 배치했다. 초대 2.6초와 동작 줄이기 답례 850ms는 [교감 모션 가이드](design/motion.md#motion-bond)를 참고했다. 나머지 시간은 비교용 제안값이다.
+- [공개 67의 로컬 장면](#star-room-source)에서 골드와 반짝이를 숨긴 배경을 다시 캡처했다. 기존 배경에서 보상 영역을 분리해 선택한 별 아래에 배치했다. 초대 2.6초와 동작 줄이기 답례 850ms는 [교감 모션 가이드](design/bond.md)를 참고했다. 나머지 시간은 비교용 제안값이다.
 - Chrome 폭 320·860px에서 각각 6종 × 3장면 × 두 번째 입력 유무를 가상 시계로 검사했다. 총 72개 경로에서 초상 중복, 초대 시 터치 영역과 패널의 겹침, 보상 숨김과 복귀를 확인했다. 실시간 터치 에뮬레이션·마우스, 키보드 및 동작 줄이기 전환도 검사했다.
 - 자동 재생은 같은 두 폭에서 총 8,712개 표본을 다시 확인했다. 교감 중 보상 레이어의 불투명도와 시작·종료 표시를 포함했다. 실제 게임의 수령 처리, 기기별 터치 판정, 성능은 검증 범위 밖이다.
 
@@ -1628,7 +1635,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 한 별에 집중하기 3-20단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/focus-request.md) · [위키 시안](design/motion.md#star-focus) · [교감 화면](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-focus.mjs) · [검사 원문](../raw/2026-12-22-star-glow/focus-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/focus-request.md) · [위키 시안](design/bond-study-history.md#star-focus) · [교감 화면](../docs/design-examples/solar/focus.js) · [검사 코드](../scripts/verify-star-focus.mjs) · [검사 원문](../raw/2026-12-22-star-glow/focus-checks.txt)
 
 - [공개 67 배경](#star-lift-source)과 [성격별 이동](#star-tempo-source)을 재사용했다. 선택한 별과 패널의 이름을 바꿔 비교한다. 나머지 패널 정보와 주변 게임 화면은 솔라를 선택한 정지 화면 기준이다. 초상과 배경 흐림은 독립적으로 비교할 수 있다. 흐림 강도와 크기 조정은 검토용 수치다.
 - 로컬 Chrome에서 <code>node scripts/verify-star-focus.mjs</code>를 실행했다. 두 화면 폭(320·860px) × 3장면 × 6종 × 초상 2상태 × 121시점(0~6초, 50ms 간격)으로 총 8,712개 표본을 확인했다. 패널과 몸, 9마리 장면의 머리 위 골드와 얼굴 경계 상자가 겹친 표본은 없었다.
@@ -1638,9 +1645,9 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 여섯 별의 떠오르기 3-19단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/tempo-request.md) · [위키 시안](design/motion.md#star-tempo) · [공통 이동과 성격별 연출](../docs/design-examples/solar/lift.js) · [검사 코드](../scripts/verify-star-lift.mjs) · [결과 원문](../raw/2026-12-22-star-glow/tempo-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/tempo-request.md) · [위키 시안](design/bond-study-history.md#star-tempo) · [공통 이동과 성격별 연출](../docs/design-examples/solar/lift.js) · [검사 코드](../scripts/verify-star-lift.mjs) · [결과 원문](../raw/2026-12-22-star-glow/tempo-checks.txt)
 
-- [공통 B안의 장면과 경로](#star-lift-source)에 [별별 인사](design/motion.md#star-encounter)의 몸짓을 응용했다. 시간과 움직임은 검토용 제안이며 게임 정책을 변경하지 않았다.
+- [공통 B안의 장면과 경로](#star-lift-source)에 [별별 인사](design/bond-study-history.md#star-encounter)의 몸짓을 응용했다. 시간과 움직임은 검토용 제안이며 게임 정책을 변경하지 않았다.
 - 로컬 Chrome에서 <code>node scripts/verify-star-lift.mjs --tempo</code>로 확인했다. 기본 1,818개 표본은 3장면 × 6종 × 101지점이다. 감정 21,960개 표본은 3장면 × 6종 × 5감정 × 61시점 × 시작 간격 2종 × 열기·닫기다. 감정 시작과 동시에 또는 400ms 후에 이동하는 조건을 50ms 간격으로 확인했다.
 - 패널과 몸·표정, 9마리의 머리 위 골드 아이콘과 표정의 겹침을 검사했다. 기본 표정에서는 이웃 얼굴 추정 영역도 대조했다. 공통·성격별 전환, 절반 속도, 도중 반전, 320px 초상, 동작 줄이기도 확인했다. 공개 67의 고정 배경 위에서 실시한 검사로 실제 터치와 기기 성능은 포함하지 않았다.
 
@@ -1648,7 +1655,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 패널 위로 떠오르는 별 3-18단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/lift-request.md) · [위키 시안](design/motion.md#star-lift) · [이동과 패널](../docs/design-examples/solar/lift.js) · [검사 코드](../scripts/verify-star-lift.mjs) · [검사 결과](../raw/2026-12-22-star-glow/lift-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/lift-request.md) · [위키 시안](design/bond-study-history.md#star-lift) · [이동과 패널](../docs/design-examples/solar/lift.js) · [검사 코드](../scripts/verify-star-lift.mjs) · [검사 결과](../raw/2026-12-22-star-glow/lift-checks.txt)
 
 - [3-17의 공개 67 장면](#star-room-source)에서 선택한 솔라 전체를 숨겨 다시 캡처한 배경과 기존 패널을 합성했다. 여섯 별을 같은 자리에 놓았다. 이동량과 시간은 세 화면을 위한 제안값이다.
 - 로컬 Chrome에서 <code>node scripts/verify-star-lift.mjs</code>를 실행했다. 기본 1,818개 표본(3장면 × 6종 × 101지점)에서 패널과 몸·표정, 가까운 별의 얼굴 추정 영역과 눈·입을 대조했다. 9마리에서는 가까운 골드 아이콘도 확인했다.
@@ -1659,7 +1666,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 은하계와 교감 패널 3-17단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/room-request.md) · [위키 시안](design/motion.md#star-room) · [화면 구성](../docs/design-examples/solar/room.js) · [검사 코드](../scripts/verify-star-room.mjs) · [검사 결과](../raw/2026-12-22-star-glow/room-checks.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/room-request.md) · [위키 시안](design/bond-study-history.md#star-room) · [화면 구성](../docs/design-examples/solar/room.js) · [검사 코드](../scripts/verify-star-room.mjs) · [검사 결과](../raw/2026-12-22-star-glow/room-checks.txt)
 
 - [공개 67 소스](https://github.com/crazyjamy/dustgame/tree/4959058/web)를 임시 폴더에서 로컬 실행했다. Chrome 390 × 844, 동작 줄이기, 테스트 데이터 denseRewards에서 별을 9·24·50마리로 조절했다. 9마리는 반짝이 드롭을 비우고 개별 골드를 남겼다.
 - 솔라 그림, 패널 초상과 이름, 말풍선을 숨기고 패널 개폐 전후를 캡처했다. 장면의 위쪽 290px를 제외하고 선택 위치에 시안 SVG를 합성했다. 고정 배경의 등급과 문구는 솔라 기준이다. 다른 별의 실제 배치와 저장 상태를 재현한 화면은 아니다.
@@ -1669,7 +1676,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 작은 별의 표정 비교 3-16단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/compact-request.md) · [위키 시안](design/motion.md#star-compact) · [비교 화면](../docs/design-examples/solar/compact.js) · [표정과 시간](../docs/design-examples/solar/shape-motion.js) · [검사 코드](../scripts/verify-star-motion.mjs)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/compact-request.md) · [위키 시안](design/bond-study-history.md#star-compact) · [비교 화면](../docs/design-examples/solar/compact.js) · [표정과 시간](../docs/design-examples/solar/shape-motion.js) · [검사 코드](../scripts/verify-star-motion.mjs)
 
 [검사 원문](../raw/2026-12-22-star-glow/compact-checks.txt) · 로컬 Chrome에서 폭 320px와 1280px로 검사했다. 독립 시안 21개가 통과했고 새 비교 화면의 총 7,320개 표본에서 얼굴 경로 이탈은 발견되지 않았다. 각 폭에서 6종 × 2안 × 5감정 × 61시점(0~3초, 50ms 간격)으로 얼굴 경로를 표본 검사한다. 34px와 102px의 표시 폭, 공통·개별 시점, 동작 줄이기도 확인한다. 경로 표본으로 선 가장자리의 모든 픽셀이나 실기기 가독성을 보장할 수는 없다.
 
@@ -1677,7 +1684,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 모션 종합 검증 3-15단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/audit-request.md) · [결과와 적용 순서](design/motion.md#star-audit) · [자동 검사 결과](../raw/2026-12-22-star-glow/audit-checks.txt) · [밀집 측정 원문](../raw/2026-12-22-star-glow/audit-density.txt) · [크기 측정 출력](../raw/2026-12-22-star-glow/audit-sizes.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/audit-request.md) · [결과와 적용 순서](design/bond-study-history.md#star-audit) · [자동 검사 결과](../raw/2026-12-22-star-glow/audit-checks.txt) · [밀집 측정 원문](../raw/2026-12-22-star-glow/audit-density.txt) · [크기 측정 출력](../raw/2026-12-22-star-glow/audit-sizes.txt)
 
 고양이 개발자 제니가 로컬 위키의 3-14까지의 시안을 검토했다. 인접한 게임 저장소의 로컬 작업본은 86e5909였다. [공개 67의 소스 4959058](https://github.com/crazyjamy/dustgame/tree/4959058/web)을 임시 폴더에 추출하고 [측정 스크립트](../scripts/solar-sizes.mjs)의 입력과 출력만 임시 경로로 바꿔 실행했다. 4개 화면 × 6단계 × 4개 위치의 크기 측정 파일이 [기존 자료](../docs/design-examples/solar/sizes.js)와 바이트 단위로 일치했다. 실제 배포 서버에서 신규 모션을 실행한 것은 아니다.
 
@@ -1713,7 +1720,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 먼저 건네는 인사 3-14단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/encounter-request.md) · [위키 시안](design/motion.md#star-encounter) · [두 별의 인사](../docs/design-examples/solar/encounter.js) · [기존 얼굴과 몸짓](../docs/design-examples/solar/shape-motion.js) · [생활 모션 충돌 정책](design/motion.md#life-priority)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/encounter-request.md) · [위키 시안](design/bond-study-history.md#star-encounter) · [두 별의 인사](../docs/design-examples/solar/encounter.js) · [기존 얼굴과 몸짓](../docs/design-examples/solar/shape-motion.js) · [생활 모션 충돌 정책](design/bond-history.md#life-priority)
 
 고양이 개발자 제니가 [별별 고유 행동](#star-profiles-source)과 [가까운 별의 빛](#star-nebula-source)을 연결했다. 8초 인사 순서, 이동 거리, 눈맞춤과 답인사 시점은 검토용 제안이다.
 
@@ -1723,7 +1730,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 성운 속 두 별 3-13단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/nebula-request.md) · [위키 시안](design/motion.md#star-nebula) · [성운 반응](../docs/design-examples/solar/nebula.js) · [고유 재질](../docs/design-examples/solar/materials.js) · [호흡 주기](../docs/design-examples/solar/idle.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/nebula-request.md) · [위키 시안](design/bond-study-history.md#star-nebula) · [성운 반응](../docs/design-examples/solar/nebula.js) · [고유 재질](../docs/design-examples/solar/materials.js) · [호흡 주기](../docs/design-examples/solar/idle.js)
 
 고양이 개발자 제니가 기존 여섯 별의 원화와 호흡, 재질을 연결했다. 성운별 선호와 강도, 거리, 반응 시점은 시안용 제안이다. Chrome 320px 터치 에뮬레이션과 1280px에서 좌우 배치 30가지 × 성운 6종 × 양 끝 광원 2방향을 비교했다. 가장 가까운 거리의 대표 순간에서 몸의 경계 상자와 눈·입 경로를 표본 검사했다. 실기기 성능과 실제 게임의 이동 충돌은 검사 범위에 포함되지 않는다.
 
@@ -1731,7 +1738,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 별 50종의 색과 표정 3-12단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/profiles-request.md) · [위키 비교](design/motion.md#star-profiles) · [게임 정보 추출](../scripts/star-profiles.mjs) · [50종 제안](../docs/design-examples/solar/profiles.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/profiles-request.md) · [위키 비교](design/bond-study-history.md#star-profiles) · [게임 정보 추출](../scripts/star-profiles.mjs) · [50종 제안](../docs/design-examples/solar/profiles.js)
 
 고양이 개발자 제니가 [게임 원본 86e5909](https://github.com/crazyjamy/dustgame/tree/86e5909/web)의 dust-data, dust-character, dust-life, gift-motion-art에서 이름·색·고유 행동·표정·성격·Lv.5 원화를 추출했다. [어린 별](#star-density-source)의 눈과 몸, [색상 통합안](#star-palette-source), [성장 비교](#star-continuity-source)를 재사용했다. Chrome 320px 터치 에뮬레이션과 1280px 화면에서 50종을 차례로 선택하고 원본 정보 표시, SVG 색 참조, 필터별 개수, 색 검색과 빈 결과 복귀, 기쁨 재생, 동작 줄이기를 확인했다.
 
@@ -1754,7 +1761,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 여섯 별의 성장 기록 3-11단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/continuity-request.md) · [위키 비교](design/motion.md#star-continuity) · [중간 단계 윤곽 추출](../scripts/star-continuity.mjs) · [성장 비교 구현](../docs/design-examples/solar/continuity.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/continuity-request.md) · [위키 비교](design/bond-study-history.md#star-continuity) · [중간 단계 윤곽 추출](../scripts/star-continuity.mjs) · [성장 비교 구현](../docs/design-examples/solar/continuity.js)
 
 고양이 개발자 제니가 [게임 원본 86e5909](https://github.com/crazyjamy/dustgame/tree/86e5909/web)의 starAppearance, starLevelScale, crescentFaceInset에서 Lv.3·4의 윤곽과 크기, 얼굴 이동량을 가져왔다. [어린 별 색상](#star-palette-source)과 [성체의 감정 반응](#star-reactions-source) 사이에서 눈과 입의 비율, 색, 반동을 조절한 값은 비교용 제안이다.
 
@@ -1762,7 +1769,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 어린 별 색상 참고 비교
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/palette-request.md) · [위키 비교](design/motion.md#star-palette) · [여섯 종의 색 배치](../docs/design-examples/solar/palette.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/palette-request.md) · [위키 비교](design/bond-study-history.md#star-palette) · [여섯 종의 색 배치](../docs/design-examples/solar/palette.js)
 
 고양이 개발자 제니가 대화에 첨부된 세 이미지의 색 번짐과 명암, 색 대비 방식을 참고했다. 색상값과 위치는 [기존 어린 별](#star-density-source)에 맞춰 새로 정한 제안이다. 이미지 파일은 시안에 포함하지 않았다.
 
@@ -1772,7 +1779,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 은하계 밀집도와 어린 별 50종 3-10단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/density-request.md) · [어린 별 비교](design/motion.md#star-nursery) · [밀집 비교](design/motion.md#star-density) · [측정 원문](../raw/2026-12-22-star-glow/density-results.txt)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/density-request.md) · [어린 별 비교](design/bond-study-history.md#star-nursery) · [밀집 비교](design/bond-study-history.md#star-density) · [측정 원문](../raw/2026-12-22-star-glow/density-results.txt)
 
 고양이 개발자 제니가 [게임 원본 86e5909](https://github.com/crazyjamy/dustgame/tree/86e5909/web)의 dust-data, dust-character, gift-motion-art에서 [어린 별의 이름과 원화](../scripts/young-stars.mjs)를 추출했다. 대화에서 받은 두 이미지의 웃는 눈과 긴 타원 눈을 참고했다. [눈과 몸의 조합](../docs/design-examples/solar/nursery.js)은 위키 제안이며 원화의 기본 표정은 비교용으로 다시 그렸다.
 
@@ -1782,7 +1789,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 솔라 성장별 발광 비교 3-9단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/growth-request.md) · [성장 정책](dust-growth.md) · [위키 시안](design/motion.md#solar-radiance) · [어린 솔라](../docs/design-examples/solar/growth.js) · [성장별 발광](../docs/design-examples/solar/radiance.js) · [성체의 감정 반응](../docs/design-examples/solar/reactions.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/growth-request.md) · [성장 정책](dust-growth.md) · [위키 시안](design/bond-study-history.md#solar-radiance) · [어린 솔라](../docs/design-examples/solar/growth.js) · [성장별 발광](../docs/design-examples/solar/radiance.js) · [성체의 감정 반응](../docs/design-examples/solar/reactions.js)
 
 고양이 개발자 제니가 기존 성장 원화와 3-8의 솔라를 연결했다. Chrome 데스크톱과 320px 터치 에뮬레이션에서 다섯 감정의 재생, 대표 순간, 표시 전환, 초기화와 동작 줄이기를 확인했다. 50ms 간격으로 눈과 입의 경계가 몸 안에 있는지 검사했다. 실제 기기 성능과 게임 적용 수치는 확정하지 않았다.
 
@@ -1790,7 +1797,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 셀레네 윤곽과 감정별 발광 통합 3-8단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/reactions-request.md) · [위키 시안](design/motion.md#star-reactions) · [감정별 발광](../docs/design-examples/solar/reactions.js) · [재질 표현](../docs/design-examples/solar/materials.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/reactions-request.md) · [위키 시안](design/bond-study-history.md#star-reactions) · [감정별 발광](../docs/design-examples/solar/reactions.js) · [재질 표현](../docs/design-examples/solar/materials.js)
 
 [고유 동작](#star-rhythm-source)의 별별 시각과 박동을 [고유 재질](#star-material-source)과 [눈 표정](#star-eyes-source)에 연결했다. 여섯 별과 다섯 감정의 조합에서 50ms 간격으로 눈·입·눈썹·볼의 위치를 확인했다.
 
@@ -1800,7 +1807,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 눈 표정 12종 비교 3-7-5단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/eyes-request.md) · [위키 시안](design/motion.md#star-eyes) · [표정 전환 코드](../docs/design-examples/solar/eyes.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/eyes-request.md) · [위키 시안](design/bond-study-history.md#star-eyes) · [표정 전환 코드](../docs/design-examples/solar/eyes.js)
 
 [고유 재질](#star-material-source)과 [별마다 다른 반응 속도](#star-rhythm-source)를 사용했다. 제공된 참고 이미지에서 둥근 선 끝, 기호 모양 눈과 비대칭 눈썹을 참고했다. 원본 이미지는 게시하지 않았다. 로컬 Chrome에서 여섯 별과 표정 12종의 조합을 확인했다. 데스크톱 크기에서는 30ms 간격으로 눈 경계가 몸 안에 있는지 검사했고 320px 화면에서는 터치 전환과 화면 너비를 확인했다. 실제 기기에서 감정을 구별하는 사용자 평가는 진행하지 않았다.
 
@@ -1808,7 +1815,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 여섯 별의 고유 재질 비교 3-7-4단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/materials-request.md) · [위키 시안](design/motion.md#star-materials) · [재질 표현](../docs/design-examples/solar/materials.js) · [공통 조작](../docs/design-examples/solar/depth.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/materials-request.md) · [위키 시안](design/bond-study-history.md#star-materials) · [재질 표현](../docs/design-examples/solar/materials.js) · [공통 조작](../docs/design-examples/solar/depth.js)
 
 [기존 발광](#star-light-source)과 [솔라의 원근감](#solar-depth-source)을 바탕으로 재질마다 반사광과 음영을 달리했다. 재질은 연출 제안이며 실제 광학 계산은 하지 않는다.
 
@@ -1818,7 +1825,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 솔라 원근감과 그림자 비교 3-7-3단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/depth-request.md) · [위키 시안](design/motion.md#solar-depth) · [곡면 투영과 그림자](../docs/design-examples/solar/depth.js) · [공통 발광 표현](../docs/design-examples/solar/star-light.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/depth-request.md) · [위키 시안](design/bond-study-history.md#solar-depth) · [곡면 투영과 그림자](../docs/design-examples/solar/depth.js) · [공통 발광 표현](../docs/design-examples/solar/star-light.js)
 
 로컬 Chrome의 격리된 브라우저에서 390×844 CSS 픽셀, 기기 배율 2로 측정했다. 게임은 [공개 66 소스](https://github.com/crazyjamy/dustgame/commit/86e5909685d071acaf941538a554fb4c8ed6d4bf)를 사용했다. 은하계 Lv.100 한 공간에 Lv.5 별을 배치한 임시 기록으로 대기 상태를 관찰했다. 위키는 독립 비교 화면에서 3-7-2의 대기 모션과 3-7-3의 자동 회전을 각각 재생했다.
 
@@ -1836,7 +1843,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 여섯 별의 빛과 표정 3-7-2단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/character-request.md) · [위키 시안](design/motion.md#star-light) · [발광과 얼굴 비교 코드](../docs/design-examples/solar/star-light.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/character-request.md) · [위키 시안](design/bond-study-history.md#star-light) · [발광과 얼굴 비교 코드](../docs/design-examples/solar/star-light.js)
 
 [외형별 원화](#shape-motion-source)와 [고유 얼굴](#individual-faces-source), [대기 모션](#star-idle-source)을 사용했다. 대화의 참고 이미지 3장에서 눈의 두께와 명도 대비, 입 없이 표현하는 방식을 참고했다. 원본 이미지는 게시하지 않았다. 색 배합과 입을 생략할 대상은 검토용 제안이다.
 
@@ -1844,7 +1851,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 솔라 색감과 눈 모양 비교 3-7-1단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/opal-request.md) · [위키 시안](design/motion.md#solar-glow) · [색상과 호흡 표현](../docs/design-examples/solar/glow.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/opal-request.md) · [위키 시안](design/bond-study-history.md#solar-glow) · [색상과 호흡 표현](../docs/design-examples/solar/glow.js)
 
 대화에서 제공한 참고 이미지 5장의 밝은 중심, 부드러운 색 전환, 둥근 눈과 가장자리 반사광을 참고했다. 참고 이미지 원본은 게시하지 않았다. 색 배합과 0.18초의 시차는 위키 비교용 제안이다. [기존 비교](#solar-glow-source)의 금빛은 남기고 시간대 구분은 제거했다.
 
@@ -1852,7 +1859,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-22 · 솔라 자체 발광 비교 3-7단계
 
-[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/request.md) · [위키 시안](design/motion.md#solar-glow) · [발광 비교 코드](../docs/design-examples/solar/glow.js)
+[프로젝트 담당자 요청](../raw/2026-12-22-star-glow/request.md) · [위키 시안](design/bond-study-history.md#solar-glow) · [발광 비교 코드](../docs/design-examples/solar/glow.js)
 
 [고유 얼굴](#individual-faces-source)과 [대기 모션](#star-idle-source)의 솔라 호흡 곡선, [Lv.5 화면별 크기](../docs/design-examples/solar/sizes.js)를 사용한다. 눈 깜빡임과 두리번거림은 비교에서 제외했다. 40%는 제안 강도이며 실제 광량이나 게임 설정값이 아니다.
 
@@ -1860,7 +1867,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 여섯 별의 대기 모션 비교 3-3단계
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/idle-request.md) · [위키 시안](design/motion.md#star-idle) · [행동 시간표와 재생 코드](../docs/design-examples/solar/idle.js)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/idle-request.md) · [위키 시안](design/bond-study-history.md#star-idle) · [행동 시간표와 재생 코드](../docs/design-examples/solar/idle.js)
 
 [3-1단계 고유 얼굴](#individual-faces-source)과 [3-2단계 성격별 몸짓](#star-rhythm-source)을 바탕으로 만든 검토안이다. 호흡 주기와 행동 시점은 시안에서 비교하기 위해 정한 값이다. 데스크톱과 모바일 크기의 브라우저에서 40ms 간격으로 눈과 입의 위치를 확인했다. 실기기 성능과 캐릭터 구별 여부는 미확인이다.
 
@@ -1868,7 +1875,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 캐릭터별 모션 비교 3-2단계
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/rhythm-request.md) · [비교 화면](design/motion.md#star-shapes) · [별별 시간과 몸짓](../docs/design-examples/solar/shape-motion.js) · [재생과 비교](../docs/design-examples/solar/compare.js)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/rhythm-request.md) · [비교 화면](design/bond-study-history.md#star-shapes) · [별별 시간과 몸짓](../docs/design-examples/solar/shape-motion.js) · [재생과 비교](../docs/design-examples/solar/compare.js)
 
 게임의 `web/dust-character.mjs`와 `web/dust-life.mjs`에서 성격과 교감 동작을 참고했다. 대기 시간과 속도는 위키 비교용 제안이다. [3-1단계](#individual-faces-source)의 공통 모션을 유지했다.
 
@@ -1876,7 +1883,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 캐릭터별 얼굴 비교 3-1단계
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/individual-request.md) · [비교 화면](design/motion.md#star-shapes) · [표정별 차이](design/art-icons.md#individual-faces)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/individual-request.md) · [비교 화면](design/bond-study-history.md#star-shapes) · [표정별 차이](design/art-icons.md#individual-faces)
 
 [3단계 위키 시안](#shape-motion-source)의 몸짓과 시간을 공통으로 사용하고 [별마다 다른 눈과 입](../docs/design-examples/solar/shape-motion.js)을 선택할 수 있게 했다. 6종 × 기본 표정과 감정 5종을 비교한다. 새 비율은 위키 검토용이다. 얼굴만 보고 캐릭터를 구별하는 사용자 평가는 진행하지 않았다.
 
@@ -1884,7 +1891,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 대표 별 외형별 비교 3단계
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/shape-request.md) · [위키 비교](design/motion.md#star-shapes) · [독립 화면](../docs/design-examples/solar/shapes.html)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/shape-request.md) · [위키 비교](design/bond-study-history.md#star-shapes) · [독립 화면](../docs/design-examples/solar/shapes.html)
 
 - 공개 64의 [별 데이터](https://github.com/crazyjamy/dustgame/blob/52bd0bb5716efac051ffbdebf10d977d696ddfa3/web/dust-data.mjs)와 [원화 렌더러](https://github.com/crazyjamy/dustgame/blob/52bd0bb5716efac051ffbdebf10d977d696ddfa3/web/gift-motion-art.mjs)에서 [다섯 별의 Lv.5 원화를 추출](../scripts/star-shapes.mjs)했다. 형태, 바탕색, 기본 표정이 다른 다섯 별은 비교를 위해 선정했다. [외형별 변형 코드](../docs/design-examples/solar/shape-motion.js)는 검토용이다.
 - 로컬 Chrome에서 6종 × 5감정을 0~3초 동안 50ms 간격으로 확인했다. 눈·입·표시 중인 눈썹과 볼의 경계 상자 모서리가 몸통 안에 들어오는지 SVG 좌표를 대조했다. 해왕성의 오른쪽 볼이 안쪽 곡선을 벗어나 크기와 위치를 보정했다. 모바일은 터치 에뮬레이션으로 확인했다. 실제 기기와 나머지 별은 미검증이다.
@@ -1893,7 +1900,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 솔라 실제 표시 크기 비교
 
-[2단계 요청](../raw/2026-12-21-star-expression/size-request.md) · [위키 비교](design/motion.md#solar-sizes) · [독립 화면](../docs/design-examples/solar/size.html) · [측정 코드](../scripts/solar-sizes.mjs) · [96개 조건의 측정값](../docs/design-examples/solar/sizes.js)
+[2단계 요청](../raw/2026-12-21-star-expression/size-request.md) · [위키 비교](design/bond-study-history.md#solar-sizes) · [독립 화면](../docs/design-examples/solar/size.html) · [측정 코드](../scripts/solar-sizes.mjs) · [96개 조건의 측정값](../docs/design-examples/solar/sizes.js)
 
 - [공개 64 웹 원본](https://github.com/crazyjamy/dustgame/tree/52bd0bb5716efac051ffbdebf10d977d696ddfa3/web)을 로컬 Chrome에서 실행했다. 한국어, 기본 설정, 동작 줄이기, 은하계 Lv.30, 솔라 한 마리의 격리된 테스트 기록을 사용했다. 측정 화면은 320×568, 390×844, 430×932, 1280×800이다.
 - 각 Lv.1~6 기록으로 ‘은하계로 가기’ → 솔라 선택 → 교감 패널 → 별 상세 → 닫기 → 모은 기록 → 별 도감 순서로 이동했다. SVG와 몸통 첫 경로의 표시 폭과 높이를 CSS px로 측정했다. 위키 루트에서 옆 폴더에 같은 게임 버전을 두고 `node scripts/solar-sizes.mjs`로 다시 측정할 수 있다.
@@ -1919,7 +1926,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 솔라 성장 단계별 감정 비교
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/growth-request.md) · [위키 시안](design/motion.md#solar-growth) · [독립 화면](../docs/design-examples/solar/growth.html)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/growth-request.md) · [위키 시안](design/bond-study-history.md#solar-growth) · [독립 화면](../docs/design-examples/solar/growth.html)
 
 [성장 비교 확장 요청](../raw/2026-12-21-star-expression/all-levels-request.md)의 1단계는 Lv.3·4·6 추가다. [원화별 크기](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/star-art.mjs)와 [솔라의 고유 몸짓](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/dust-character.mjs)을 참고했다. [시안 재생 코드](../docs/design-examples/solar/compare.js)의 3.75초 및 감정별 강도는 검토용이다.
 
@@ -1929,7 +1936,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 대표 감정 5종 모션 비교
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/five-request.md) · [위키에서 비교](design/motion.md#solar-five) · [독립 화면](../docs/design-examples/solar/compare.html)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/five-request.md) · [위키에서 비교](design/bond-study-history.md#solar-five) · [독립 화면](../docs/design-examples/solar/compare.html)
 
 [후속 요청](../raw/2026-12-21-star-expression/refine-request.md)에 따라 오른쪽 얼굴 비율과 마무리 호흡을 다듬었다. 세부 수치와 3초 비교 길이는 위키 시안용이다.
 
@@ -1941,7 +1948,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 솔라 시선과 감정색 예시
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/light-request.md) · [표정 재생](design/motion.md#solar-demo) · [색상 비교](design/art-icons.md#solar-light)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/light-request.md) · [표정 재생](design/bond-study-history.md#solar-demo) · [색상 비교](design/art-icons.md#solar-light)
 
 프로젝트 담당자가 만든 Lottie 5종의 키프레임에서 wow의 시선 이동, sad의 눈물 시차, love의 박동, fun의 웃음 반동, angry의 색 변화를 참고했다. 원본 파일은 위키에 복사하지 않았다. [솔라 예시 코드](../docs/design-examples/solar/sheet.js)에서 시선 방향과 색, 타이밍을 별도로 정했다.
 
@@ -1949,7 +1956,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 솔라 표정별 모션 예시
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/solar-request.md) · [위키에서 재생](design/motion.md#solar-demo) · [독립 예시](../docs/design-examples/solar/index.html)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/solar-request.md) · [위키에서 재생](design/bond-study-history.md#solar-demo) · [독립 예시](../docs/design-examples/solar/index.html)
 
 [눈 모양 수정 요청](../raw/2026-12-21-star-expression/eye-request.md)에 따라 위키 솔라 예시의 눈웃음과 감은 눈을 둥근 선으로 조정했다.
 
@@ -1963,7 +1970,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 - 기준일·최종 수정일 2026-12-21. [프로젝트 담당자 요청](../raw/2026-12-21-star-expression/request.md)과 대화에 첨부한 표정 28개 참고 그림. 그림의 작가와 제작일, 재배포 조건은 미확인으로 원본은 로컬에만 보관한다.
 - 공개판 소스 6630268의 [동작과 시간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion.mjs), [표정 보간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-face-tween.mjs), [재생과 복귀](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/live-star-motion.mjs). 코드 대조 범위이며 실제 플레이는 미확인이다.
-- [표정 6쌍](design/art-icons.md#face-variants-21)과 [반응 시간표](design/motion.md#star-timing-21)는 고양이 개발자 제니의 검토안이다. 적용 여부는 미정이다.
+- [표정 6쌍](design/art-icons.md#face-variants-21)과 [반응 시간표](design/bond-study-history.md#star-timing-21)는 고양이 개발자 제니의 검토안이다. 적용 여부는 미정이다.
 
 <a id="play1221"></a>
 

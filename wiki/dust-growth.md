@@ -175,7 +175,7 @@
 
 담당자 공개 승인에 따라 [7단계 테스트 검증](#bond-long-stage7)의 같은 동기 갱신에서 생활 장면을 공유하고 값이 바뀔 때만 상태 UI를 갱신하는 변경을 공개 적용했다. 별 50종의 취향, 성장·기억·친구·모션·날짜·보상·저장 형식과 1~6단계 정책은 유지한다. 위치·공간·탐험·보관·설치물 변경 후 지난 장면을 재사용하지 않는다.
 
-공개 [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570) · [모션 가이드](design/motion.md#bond-public38) · [공개 검증](log-2026-12-11.md#bond-public38).
+공개 [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570) · [모션 가이드](design/bond-history.md#bond-public38) · [공개 검증](log-2026-12-11.md#bond-public38).
 
 <a id="bond-long-stage7"></a>
 
@@ -183,7 +183,7 @@
 
 - 생활 관찰 및 별빛 임무 보상 계산은 현재 상태의 같은 동기 갱신에서 `lifeScene`을 한 번 계산해 공유한다. 공간·위치·탐험·보관·설치물의 변경 또는 다음 틱에 이전 장면을 재사용하지 않는다. 위치·친구·선호 인접 판정, 주민 순서와 UID, 날짜별 부탁·보상·후일담의 기존 조건과 저장 형식은 변경하지 않는다.
 - 나리·루미·모아·생활 수첩·엽서 관련 동일 값은 DOM에 재기록하지 않고 실제 변경은 즉시 기존 경로에 표시한다. 상태를 숨기거나 보상·교감 횟수를 줄이지 않는다.
-- 개별 50종의 성장·대사·선물·자율 감정 및 1~6단계 모션 우선순위는 유지한다. [테스트 커밋 `cf011fb`](https://github.com/crazyjamy/dustgame/commit/cf011fb6d9f9b8b20662e4a85173239905efd34b) · [모션 가이드](design/motion.md#bond-long-stage7) · [검증 기록](log-2026-12-11.md#bond-long-stage7). 공개 적용은 별도 승인 후 진행.
+- 개별 50종의 성장·대사·선물·자율 감정 및 1~6단계 모션 우선순위는 유지한다. [테스트 커밋 `cf011fb`](https://github.com/crazyjamy/dustgame/commit/cf011fb6d9f9b8b20662e4a85173239905efd34b) · [모션 가이드](design/bond-history.md#bond-long-stage7) · [검증 기록](log-2026-12-11.md#bond-long-stage7). 공개 적용은 별도 승인 후 진행.
 
 <a id="bond-public37"></a>
 
@@ -191,7 +191,7 @@
 
 - 별 10마리 이상 공간에서 미선택·비반응 별의 그림자 호흡도 정지한다. 선택 별과 직접 반응(자율 감정·쓰다듬기·행복) 중인 별, 9마리 이하 공간의 기존 표현·그림자·개별 보상 표시를 유지한다.
 - 기존 1~5단계 개별 교감·성장·일상 기억·친구 정책을 유지한다. 동일 UID 재초대 시 실제 선물 날짜와 기억 보존, 새로운 개체에 개인 기억을 추정해 부여하지 않음. 저장 형식, 보상·획득·해금 조건 변경 없음.
-- 공개 [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). [모션 가이드](design/motion.md#bond-public37) · [공개 검증](log-2026-12-11.md#bond-public37) · [이전 6단계 검증](#bond-final-stage6). 실기기 및 장시간 성능은 미확인.
+- 공개 [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). [모션 가이드](design/bond-history.md#bond-public37) · [공개 검증](log-2026-12-11.md#bond-public37) · [이전 6단계 검증](#bond-final-stage6). 실기기 및 장시간 성능은 미확인.
 
 <a id="dense-pickups-public67"></a>
 
@@ -208,7 +208,7 @@
 - 별 50종 × Lv.1~6 기존 성격·선호·원고 기반 표현과 4일 일상/기억 순환. Lv.1~2 비언어, Lv.3+ 직접 대사, 실제 개체 기억으로만 회상. 기존 성장·선물·배웅·탐험·일일 보상·저장 방식 유지.
 - 주민 2마리 이상 별·보상 목록 및 밀집/겹침 위험 공간 정적 표식, 확인 후 친구 우선 또는 취향 우선 배치, 수동 위치와 기존 기억 보존. 실제 거리와 같은 공간은 구별; 모든 친구·취향을 한 번에 보장하지 않는다.
 - 기존 공개판의 DEV 호스트 제한을 유지하며 연습 데이터와 일반 저장은 분리한다. 공개 플레이에서는 개발 장면에 접근하지 않는다.
-- 공개 [66c0794](https://github.com/crazyjamy/dustgame/commit/66c07944d1602f7b97c8bb0404d430336fd4c3d4) · `1.13.81-3e72aff1-public.36` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49770034302). [공개 검증](log-2026-12-11.md#bond-public36) · [모션 정책](design/motion.md#bond-public36).
+- 공개 [66c0794](https://github.com/crazyjamy/dustgame/commit/66c07944d1602f7b97c8bb0404d430336fd4c3d4) · `1.13.81-3e72aff1-public.36` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49770034302). [공개 검증](log-2026-12-11.md#bond-public36) · [모션 정책](design/bond-history.md#bond-public36).
 
 <a id="bond-final-stage6"></a>
 
@@ -216,7 +216,7 @@
 
 - 10마리 이상 공간에서 정지한 미선택 별의 `shadow-breathe`도 정지한다. 이전 몸·눈·드리프트 정지 기준에 그림자만 포함. 선택된 별과 명시 반응(자율 감정·쓰다듬기·행복) 중인 별, 9마리 이하의 표현·친구/후일담·성장·개별 재화 표식은 유지. 교감 원고, 선물/해금/보상/기억의 규칙과 저장 형식 변경 없음.
 - 실제 재초대는 **동일 UID**이므로 선물 날짜와 기억을 보존한다. 다른 개체·이전 레거시 후계 개체에 종별 선호만으로 개인 기억을 추정하지 않는다. 합치기 시 기존 기록 이관, 보관/꺼내기, 마지막 관측·배웅·재초대·새로고침, 기존 저장 복원 검증.
-- [테스트 변경 7fb51b0](https://github.com/crazyjamy/dustgame/commit/7fb51b00f224b8af084d31b9fec5701ee00514b8) · [모션 가이드](design/motion.md#bond-final-stage6) · [수치 및 실제 UI 검증](log-2026-12-11.md#bond-final-stage6). 당시 공개 승인 대기 상태였으며 후속 [6단계 공개 반영](#bond-public37) 완료. 성능 실기기·장시간 검증은 남아 있다.
+- [테스트 변경 7fb51b0](https://github.com/crazyjamy/dustgame/commit/7fb51b00f224b8af084d31b9fec5701ee00514b8) · [모션 가이드](design/bond-history.md#bond-final-stage6) · [수치 및 실제 UI 검증](log-2026-12-11.md#bond-final-stage6). 당시 공개 승인 대기 상태였으며 후속 [6단계 공개 반영](#bond-public37) 완료. 성능 실기기·장시간 검증은 남아 있다.
 
 <a id="mature-base-voice"></a>
 
@@ -241,7 +241,7 @@
 - 선택 별에만 일상 변화 적용. 친구 후일담의 실제 상대 일치 조건·우선순위 유지. 읽은 선호 설치물 후일담은 기존 종류별 회상 대사, 실제 읽은 항로 후일담은 그 항로의 풍경, 성장 이야기 5편 완료는 Lv.6 성숙 표현으로 번갈아 표현한다. 원래 조건과 대사는 보존한다. 직접 쓰다듬기·선물·배치·친구 모션 우선 정책 유지. 선택한 성숙 별이 취향 설치물 근처가 아니어도 일상/기억 날에 조용한 대사만 나올 수 있으며 선호 모션은 실행하지 않는다.
 - 별 상세에서 동일한 날짜의 일상/기억 대사를 기존 슬롯에 표시. 실제 선물·설치물·친구·후일담·이야기 기록과 보상, 선호, 기존 개별 성장 및 배웅/마지막 관측 조건 변경 없음. 첫인사 직접 반응과 기존 Lv.3+ 후속 손길 보존.
 - DEV **교감 표현 · 일상과 기억**에서 별·Lv.1~6·교감 상황 9개를 선택한다. 실제 규칙으로 만든 격리 연습 기록이며 선물/후일담 샘플 조건에 필요한 경우 Lv.3+ 또는 Lv.6으로 조정. 기존 **교감 표현 · 성장 단계**는 원본 비교용으로 고정 유지.
-- 테스트 `3e72aff`. [모션 가이드](design/motion.md#daily-bond-stage5) · [검증 기록](log-2026-12-11.md#daily-bond-stage5).
+- 테스트 `3e72aff`. [모션 가이드](design/bond-history.md#daily-bond-stage5) · [검증 기록](log-2026-12-11.md#daily-bond-stage5).
 
 <a id="growth-bond-stage4"></a>
 
@@ -261,7 +261,7 @@
 - 실제 선택한 어린 별의 표현만 노출하며 친구·후일담의 실제 반응 및 직접 쓰다듬기·선물 등 명시 모션이 우선한다. 성숙 별의 기존 개인/친구 교대 정책 유지. 상세의 초기 쓰다듬기·두 번째 손길은 기존 흐름에서 미세한 성격별 반응과 설명으로 표현하며 Lv.3 이상 기존 후속 반응을 유지한다.
 - 비언어 설명은 고딕체·따옴표 없음, 직접 대사는 명조체·상세에서 따옴표 적용. 기존 실제 첫인사 편지 반응을 보존한다. 신규 기억/아이템/해금/보상/저장 필드 없음. Lv.6은 마지막 관측 완료가 아니며 기존 관측·배웅·재초대 조건 및 기록을 그대로 유지한다.
 - DEV 장면 **교감 표현 · 성장 단계**에서 50종과 Lv.1~6을 선택한다. 선호 설치물 하나와 선택 별 하나가 있는 별도 연습 데이터이며 일반 진행을 덮어쓰지 않는다.
-- 테스트 커밋 `37745de`. [모션 가이드](design/motion.md#growth-bond-stage4) · [검증 기록](log-2026-12-11.md#growth-bond-stage4).
+- 테스트 커밋 `37745de`. [모션 가이드](design/bond-history.md#growth-bond-stage4) · [검증 기록](log-2026-12-11.md#growth-bond-stage4).
 
 <a id="relationship-care-followup-review"></a>
 
@@ -293,7 +293,7 @@
 
 생활 관찰과 화면 갱신은 매번 주민·공간·좌표·취향을 한 번씩 산출해 해당 장면에서만 사용하고 친구·후일담 상대 선정 순서, 보관/탐험 제외, 선호 거리 판정을 유지한다. 저장 필드는 추가하지 않으며 바뀌지 않은 말풍선·교감 클래스는 재작성하지 않는다. DEV 모드에서 ‘교감 성능 · 별 50마리’를 열면 격리된 실험 데이터(재료 세 종류 각 5개, 선호 설치물 Lv.3)가 생성된다. 일반 저장과 분리되어 있으며 이 장면 자체는 공개 배포하지 않았다.
 
-검증: [a0699af](https://github.com/crazyjamy/dustgame/commit/a0699af6576cde34c92907437d285eec39d71f5a) · Vercel success · `npm test` 896/896, 실패·건너뜀 0 · 웹 `game-6f8411a492f27f52.mjs`. 자세한 수치와 제한 [변경 기록](log-2026-12-11.md#bond-density-qa), [모션 정책](design/motion.md#bond-density-qa). 공개 게임 미배포.
+검증: [a0699af](https://github.com/crazyjamy/dustgame/commit/a0699af6576cde34c92907437d285eec39d71f5a) · Vercel success · `npm test` 896/896, 실패·건너뜀 0 · 웹 `game-6f8411a492f27f52.mjs`. 자세한 수치와 제한 [변경 기록](log-2026-12-11.md#bond-density-qa), [모션 정책](design/bond-history.md#bond-density-qa). 공개 게임 미배포.
 
 <a id="bond-profile-50-test"></a>
 
@@ -569,7 +569,7 @@ iOS·Android 실기기 터치·스크롤·안전 영역은 대기 중이다.
 
 기존 성장 이야기 ID/편 번호별 지정 감정 250개(50종×5), 제목 및 대표 본문 검토에 기반한 테스트 초안. 후일담은 4가지 공통 맵(좋아하는 자리=편안함, 귀환=안도, 친구=애정, 완결=뿌듯함). Lv.3 이상 최초 읽기 시에만 해당 초상에서 재생; Lv.2 첫 편은 감정 매핑이 존재해도 움직이지 않음. 다시 읽을 때는 정적인 표정. 선택/접속 여부로 부정 감정 발생 금지. 슬픔/걱정/두려움/실망 등의 부정 감정은 지정 장면에서만 표시. 분노 등 서사상 맞지 않는 감정은 억지 적용하지 않는다.
 
-홈 자율 감정은 기존 성격 풀과 주변 맥락을 교대로 선택. 친구와 낮잠=졸림/편안함, 놀이=기쁨/웃음/환희, 선호 설치물=편안함/애정/안도. 친구 맥락 우선, 귀환/신규 발견은 기존 우선순위 유지. 배웅은 확정 저장 성공 후에만 이전 별의 고마움을 표현하며 확인 화면과 재열람에는 추가 감정 연출 없음. 감정은 저장/보상/능력치에 영향 없음. [모션 가이드](design/motion.md#story-emotion-motion).
+홈 자율 감정은 기존 성격 풀과 주변 맥락을 교대로 선택. 친구와 낮잠=졸림/편안함, 놀이=기쁨/웃음/환희, 선호 설치물=편안함/애정/안도. 친구 맥락 우선, 귀환/신규 발견은 기존 우선순위 유지. 배웅은 확정 저장 성공 후에만 이전 별의 고마움을 표현하며 확인 화면과 재열람에는 추가 감정 연출 없음. 감정은 저장/보상/능력치에 영향 없음. [모션 가이드](design/bond-history.md#story-emotion-motion).
 
 <a id="live-emotion-policy"></a>
 
@@ -587,7 +587,7 @@ Lv.3 이상(경험치 4 이상, 최종 단계 포함), 보관/탐험 중 제외.
 
 귀환은 안도·피곤함·뿌듯함·기쁨, 새 이야기/엽서 획득은 놀람·경이·호기심 후보. 귀환 직후 보상 모달이 닫힌 뒤 최대 120초 이내에 표현하며 화면 조건 충족 시에만 재생. 선물은 선호 여부별 고유 대사 및 감정, 쓰다듬기는 기존 반응 우선. 강한 분노·슬픔·두려움 등은 32종 디자인 라이브러리에 있으나 명시적 이야기 연출만을 위한 후속 검토로, 임의 발생하지 않는다. 감정은 성장/보상/재화/접속 의무를 변화시키지 않으며 저장하지 않는다.
 
-[모션 충돌 정책](design/motion.md#live-motion-policy).
+[모션 충돌 정책](design/bond-history.md#live-motion-policy).
 
 <a id="star-emotion-policy"></a>
 
@@ -598,7 +598,7 @@ Lv.3 이상(경험치 4 이상, 최종 단계 포함), 보관/탐험 중 제외.
 - 기본 원칙: 졸림·피곤함·늘어짐 등은 상태 표현이며 방문/돌봄 의무나 별 능력치 감소, 재화 손실, 성장 지연, 출석 요구와 연결하지 않는다. 부정 감정은 캐릭터의 상황 표현으로만 검토하고 일반 선물에도 고마움은 유지한다.
 - 적용 후보(미확정): 탐험 귀환은 피곤/안도/기쁨, 휴식은 졸림/하품/잠듦, 새로운 발견은 놀람/호기심/경이로움, 이야기 장면은 상황에 맞는 감정. 쓰다듬기·선물·일상 표현의 우선순위와 중복 재생 방지는 후속 설계.
 - 기존 성장·합치기·배웅·보상·저장 및 선호 설치물 조건은 변경하지 않는다. 신규 감정 상태의 저장 여부·발생 빈도·대사/한영 현지화·Lv.6 최종 별 적용 범위는 별도 검토.
-- [선물 재료 정책 초안](currency-adventure.md#surplus-material-audit) · [몸짓/시간 가이드](design/motion.md#star-emotion-motion).
+- [선물 재료 정책 초안](currency-adventure.md#surplus-material-audit) · [몸짓/시간 가이드](design/bond-history.md#star-emotion-motion).
 
 ### 2026-12-03 · 솔라와 유로파 성장 이야기 공개
 

@@ -213,6 +213,7 @@ def page_sidebar(destination, sections=()):
             # 월별 QA 해결 이력은 메뉴에 따로 두지 않고 QA 문서 아래에 속한 것으로 표시한다
             inside = key == 'wiki/qa.md' and re.fullmatch(r'qa-\d{4}-\d\d\.html', destination.name)
             inside = inside or (key == 'wiki/design/fairies.md' and destination.name.startswith('fairies-'))
+            inside = inside or (key == 'wiki/design/bond.md' and destination.name.startswith('bond-'))
             attr = ' aria-current="page"' if current or inside else ''
             parts.append(f'<li><a href="{href}"{attr}>{label}</a>')
             if current and sections and len(sections) <= SIDEBAR_SECTIONS_MAX:
@@ -320,7 +321,7 @@ def render(source):
         ['pandoc', '-f', 'json', '-t', 'html5', '--wrap=none'],
         input=json.dumps(document, ensure_ascii=False), text=True
     )
-    if source == Path('wiki/design/motion.md'):
+    if source == Path('wiki/design/bond-study-history.md'):
         demo = relative_url(destination, OUTPUT / 'design-examples/solar')
         content = content.replace('<!-- star-habitat -->', '<star-habitat></star-habitat>')
         content = content.replace('<!-- star-life -->', '<star-life></star-life>')
