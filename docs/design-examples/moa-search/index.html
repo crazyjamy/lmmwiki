@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모아의 별빛 산책 · 감정 플레이 테스트</title>
+<link rel="stylesheet" href="../guide-drift/motion.css">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--peach:#ffd59e;--color-quest-peach:#ff945e}
+body{margin:0;background:#0a0e1c;color:#f7f6ff;font:15px/1.55 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:auto;padding:22px 14px 40px}
+header,.row,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header,footer{color:#aaaecb;font-size:13px}
+a{color:#d8ceff;text-underline-offset:4px}
+h1{font-size:clamp(23px,5vw,30px);margin:14px 0}
+select,button{font:inherit;font-size:14px;font-weight:600;background:#1b233d;color:inherit;border:1px solid #ffffff24;border-radius:14px;padding:8px 12px;min-height:44px;cursor:pointer;touch-action:manipulation}
+button:focus-visible,select:focus-visible{outline:2px solid var(--peach);outline-offset:2px}
+button[aria-pressed=true],#start{background:var(--peach);color:#2e1b1d}
+#sky{position:relative;isolation:isolate;overflow:hidden;border-radius:23px;height:clamp(308px,47svh,418px);background:radial-gradient(ellipse at 75% 91%,#71395677,transparent 57%),radial-gradient(ellipse at 12% 10%,#27396b,transparent 64%),linear-gradient(#090f25,#1f1c43 76%,#464069);box-shadow:inset 0 0 0 1px #caccff21}
+#sky:before{content:"";position:absolute;top:85%;left:-20%;width:145%;height:60%;background:linear-gradient(#503f66,#17192e 22%,#101329);border-top:1px solid #e6c5ff8a;border-radius:50%;box-shadow:0 -6px 28px #ffb3cd21;transform:rotate(-6deg)}
+#sky canvas{position:absolute;width:100%;height:100%;pointer-events:none}
+#score{position:absolute;display:flex;gap:14px;left:15px;top:12px;font-size:14px;font-variant-numeric:tabular-nums}
+#score span{display:flex;align-items:center;gap:5px}
+#score svg{width:19px;height:19px}
+#space{position:absolute;inset:43px 0 18px}
+#moa,.find,#cargo,#burst{position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;place-items:center}
+#moa,.find{padding:0;background:none;border:0;border-radius:50%}
+#moa{width:52px;height:52px;z-index:3;transform-origin:39% 54%}
+#moa svg{width:100%;height:auto;position:absolute;left:10%;filter:drop-shadow(0 0 6px #ffad6b5e)}
+#moa .guide-lift{animation:none}
+#moa [data-beaming] .fairy-base{display:none}
+#moa [data-mood=proud] .moa-warm{stop-color:var(--moa-gold)}
+#moa .fairy-expression{translate:var(--gx,0px) var(--gy,0px)}
+#moa.hug .moa-left{translate:2px -1px;rotate:-25deg}
+#moa.hug .moa-right{translate:-2px -1px;rotate:25deg}
+#moa.open .moa-left{translate:-3px -3px;rotate:40deg}
+#moa.open .moa-right{translate:3px -3px;rotate:-40deg}
+#moa .moa-tail{transform:rotate(var(--wind,0deg))}
+.find{width:48px;height:48px;z-index:1}
+.find svg,#cargo svg{width:32px;height:32px;filter:drop-shadow(0 0 7px var(--shine))}
+.find[data-i="2"] svg{width:40px;height:40px}
+.find[disabled]{opacity:.23;cursor:default}
+.find.focus:before{content:"";position:absolute;inset:0;border:1px dashed var(--shine);border-radius:50%}
+#cargo,#burst{z-index:4;pointer-events:none}
+#cargo svg{width:25px;height:25px}
+#burst{width:1px;height:1px}
+#burst i{position:absolute;width:4px;height:8px;border-radius:50%;background:#fffadb;box-shadow:0 0 6px #ffc47d}
+#status{position:absolute;bottom:9px;left:50%;transform:translateX(-50%);padding:3px 13px;font-size:13px;border-radius:20px;color:#fff3db;background:#0a0e1cc9;white-space:nowrap;pointer-events:none}
+nav{margin:13px 0;justify-content:start;gap:6px}
+nav button{flex:auto;padding:7px 9px}
+label{display:inline-flex;align-items:center;min-height:40px;gap:5px;color:#d6d9ef;font-size:14px}input{accent-color:var(--peach);width:17px;height:17px}
+#moa.hug[data-kind="2"] .moa-star{translate:0 0}
+#moa.hug[data-kind="2"] .moa-left,#moa.hug[data-kind="2"] .moa-right{translate:0 -2px}
+#tip{margin:10px 0 15px;color:#d6d9ef;min-height:46px}
+footer{border-top:1px solid #ffffff20;padding-top:14px}
+[hidden]{display:none!important}
+@media(max-width:380px){main{padding:12px 10px}nav button,select{font-size:13px;padding:7px}h1{font-size:21px}}
+@media(prefers-reduced-motion:reduce){#sky *{animation:none!important;transition:none!important}}
+</style>
+<main>
+<header><a href="../../wiki/design/motion.html#moa-search">← 모션 검토 기록</a><span>독립 플레이 테스트</span></header>
+<div class="row"><h1>모아의 별빛 산책</h1>
+<select id="level" aria-label="체험 레벨"><option value="2">Lv.2 산책</option><option value="3">Lv.3 골드</option><option value="4">Lv.4 반짝이</option><option value="5" selected>Lv.5 새 별</option></select></div>
+<section id="sky" class="dust-room" aria-label="모아의 수집 공간">
+<canvas aria-hidden="true"></canvas><div id="score"></div>
+<div id="space">
+<button class="room-fairy" id="moa" aria-label="모아 쓰다듬기"><svg class="material-icon fairy-art comet-moa " data-fairy="fairy" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
+ <defs>
+  <radialGradient id="fairy-fairy-1" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#693667"/><stop offset=".44" stop-color="#ad476b" class="moa-warm" style="--moa-base:#ad476b;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#ff8163" class="moa-warm" style="--moa-base:#ff8163;--moa-gold:#ffb447"/><stop offset=".92" stop-color="#ffc262"/><stop offset="1" stop-color="#fff1ac"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-1-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff5ad"/><stop offset=".38" stop-color="#ffbb6b" class="moa-warm" style="--moa-base:#ffbb6b;--moa-gold:#ffdf80"/><stop offset=".72" stop-color="#ff7c73" class="moa-warm" style="--moa-base:#ff7c73;--moa-gold:#ffa451" stop-opacity=".62"/><stop offset="1" stop-color="#f2799d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-1-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff7c0"/><stop offset=".32" stop-color="#ffb755"/><stop offset=".67" stop-color="#f17375" class="moa-warm" style="--moa-base:#f17375;--moa-gold:#ffac51"/><stop offset="1" stop-color="#ffe59a"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-1-plume" x2=".2" y2="1">
+   <stop stop-color="#fff492"/><stop offset=".22" stop-color="#ff9760" class="moa-warm" style="--moa-base:#ff9760;--moa-gold:#ffc05c"/><stop offset=".51" stop-color="#9d406d"/><stop offset=".77" stop-color="#67316d"/><stop offset="1" stop-color="#ff9e69"/>
+  </linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+  <g stroke="#ffe7a3" stroke-width=".25" fill="url(#fairy-fairy-1-jelly)">
+   <ellipse cx="20" cy="46" rx="2.8" ry="4.1" transform="rotate(-20 20 46)"/>
+   <ellipse cx="28" cy="45" rx="2.7" ry="3.9" transform="rotate(-26 28 45)"/>
+   <path d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-1)"/>
+  </g>
+  <g class="moa-tail" stroke="#ffdc8c" stroke-width=".25" fill="url(#fairy-fairy-1-plume)"><g class="guide-follow">
+   <path d="M21 14C24 10 34 13 29 8C26 4 32 2 38 4S49 8 50 3C52 13 41 10 39 13S35 22 29 24Z"/>
+   <path d="M28 17C42 21 41 7 50 13Q52 15 51 17C47 12 46 20 41 22Q34 26 30 26Z"/>
+   <path d="M26 13Q37 12 31 7Q34 4 42 7Q34 6 36 10Q37 14 26 16Z" fill="#ffc976" stroke="none"/>
+   <ellipse class="moa-spark" cx="43" cy="2.2" rx="1.45" ry="1.05" fill="url(#fairy-fairy-1-jelly)"/>
+   <circle class="moa-spark" cx="54" cy="12" r=".85" fill="#fff6ad" stroke="none"/>
+  </g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1)" stroke="#ffe7a2" stroke-width=".25"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-1-glow)"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z"/></g>
+  <g fill="#ff5367" opacity=".56"><ellipse cx="10" cy="29" rx="3" ry="1.7"/><ellipse cx="31" cy="29" rx="3" ry="1.7"/></g>
+  <g class="moa-freckles" fill="#fff2b2" display="none">
+   <circle cx="9" cy="28.6" r=".58"/><circle cx="11" cy="29.3" r=".5"/>
+   <circle cx="30" cy="29.3" r=".5"/><circle cx="32" cy="28.6" r=".58"/>
+  </g>
+  <g class="fairy-base"><g class="fairy-eyes" fill="#431937">
+   <ellipse cx="14" cy="25" rx="2.2" ry="3.6"/><ellipse cx="26.5" cy="25" rx="2.2" ry="3.6"/>
+   <g fill="white"><circle cx="13.4" cy="23.7" r=".92"/><circle cx="25.9" cy="23.7" r=".92"/></g>
+  </g>
+  <g class="fairy-joy" display="none"><path d="M11 25Q14 19 17 25M23.5 25Q26.5 19 29.5 25" stroke="#501738" stroke-linecap="round" stroke-width="2"/></g>
+  <path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/></g><g class="fairy-expression" transform="translate(20.25 25)"></g>
+  <g class="moa-star"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+  <g fill="url(#fairy-fairy-1-jelly)" stroke="#fff1a1" stroke-width=".25">
+   <path class="moa-left" d="M17 40C11 43 10 37 15 35Q20 33 17 40Z"/>
+   <path class="moa-right" d="M25 40C31 44 32 38 26 35Q21 33 25 40Z"/>
+  </g>
+ </g></g></g></g></svg></button>
+<div id="cargo"></div><div id="burst" hidden></div>
+</div>
+<div id="status" role="status">어디로 가 볼까?</div>
+</section>
+<nav><button id="start">자동 산책</button><button id="pause">일시정지</button><button id="zoom" aria-pressed="false">확대</button><button id="reset">처음부터</button></nav>
+<label><input id="captions" type="checkbox" checked> 모아의 대사 보기</label>
+<p id="tip"></p>
+<footer>체험용 레벨과 수집 기록은 실제 게임에 저장되지 않아요.<a href="../guide-drift/index.html">세 요정 대기 모션 보기</a></footer>
+</main>
+<script src="face.js"></script><script src="walk.js"></script>
+</html>

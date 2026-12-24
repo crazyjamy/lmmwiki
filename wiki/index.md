@@ -184,6 +184,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [모아의 별빛 산책 플레이](../docs/design-examples/moa-search/index.html) · [감정 연출과 수집 레벨 시안](design/motion.md#moa-search) · 게임 변경 없음
+
 - 2026-12-24 · [세 요정 자유 부유 재생](../docs/design-examples/guide-drift/index.html) · [그림자를 뺀 방과 임무 카드](design/art-icons.md#guide-drift)
 
 - 2026-12-24 · [세 요정의 그림자 비교](../docs/design-examples/guide-depth/index.html) · [7단계 적용과 8~12단계 계획](design/motion.md#guide-review-7)
