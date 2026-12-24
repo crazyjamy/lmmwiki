@@ -303,6 +303,20 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-review-9"></a>
+
+### 별을 만난 세 요정 · 9단계
+
+[확대와 52px 비교 재생](../../docs/design-examples/guide-bond/index.html) · [확인 순서](motion.md#guide-review-9) · [검사 결과](../sources.md#guide-review-9)
+
+375px 테스트판에서 별을 가까이 끌었다가 조금 물린 장면과 합치기 결과 창을 닫은 뒤의 장면을 담았다. 오른쪽 열은 같은 성장 반응의 서로 다른 순간이다.
+
+| 요정 | 별 가까이 | 합치기 성공 |
+| --- | --- | --- |
+| 모아 | ![모아 근접](../../raw/2026-12-24-guide-bond/near-fairy.png) | ![모아 성장 반응](../../raw/2026-12-24-guide-bond/moa.png) |
+| 루미 | ![루미 근접](../../raw/2026-12-24-guide-bond/near-keeper.png) | ![루미 성장 반응](../../raw/2026-12-24-guide-bond/lumi.png) |
+| 나리 | ![나리 근접](../../raw/2026-12-24-guide-bond/near-nari.png) | ![나리 성장 반응](../../raw/2026-12-24-guide-bond/nari.png) |
+
 <a id="guide-review-8"></a>
 
 ### 루미와 나리 · 8단계 보상 반응
