@@ -303,6 +303,22 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-review-11"></a>
+
+### 안내와 보상 창 · 11단계
+
+[인사와 보상 비교 재생](../../docs/design-examples/guide-panels/index.html) · [확인 순서](motion.md#guide-review-11) · [검사 기록](../sources.md#guide-review-11)
+
+테스트판에서 375px 너비로 촬영했다. 표정과 손끝, 글자 사이의 간격을 함께 본다.
+
+| 첫날 안내 4쪽 | 새 별을 반기는 모아 |
+| --- | --- |
+| ![첫날 안내의 세 요정](../../raw/2026-12-24-guide-panels/intro-375.png) | ![별과 인사하는 모아](../../raw/2026-12-24-guide-panels/discovery-375.png) |
+
+| 새 도안을 발견한 루미 | 고마움을 받은 나리 |
+| --- | --- |
+| ![귀환 결과의 루미](../../raw/2026-12-24-guide-panels/trip-375.png) | ![보상 곁의 나리](../../raw/2026-12-24-guide-panels/wish-375.png) |
+
 <a id="guide-review-10"></a>
 
 ### 상황별 표정 · 10단계

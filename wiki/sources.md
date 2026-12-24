@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="guide-review-11"></a>
+
+## 2026-12-24 · 안내와 보상 창의 요정
+
+[게임 변경 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-guide-panels/results.txt) · [확인 경로](design/motion.md#guide-review-11)
+
+- Vercel 테스트판 배포 성공. game-b36663841af21ae6.mjs 이름과 dust-growth.css 내용을 대조했다. 공개 79와 저장 형식, 보상 규칙을 유지했다.
+- `npm test` 1,230건 통과, 실패·건너뜀 0건. `npm run build:web` 성공. `npm run test:design:browser` 한영 10개 조합 통과.
+- 첫 검사에서 첫 탐험 보상이 닫히기 전에 루미의 날갯짓이 끝났다. 보상이 떠 있는 동안 루미의 동작을 일시정지하고 다시 검사했다.
+- 배포된 게임의 Chrome 격리 기록에서 `node scripts/check-fairy-results.mjs` 20건 통과. 첫날 안내, 새 별, 새 도안, 소원 보상은 320px 한국어 동작 줄이기, 375px 한국어 일반, 390px 영어 간소화, 1280px 영어 일반에서 확인했다. 중복 별과 저장 실패는 320·375px에서 확인했다.
+- `node scripts/check-nari-motion.mjs` 7건 통과. 나리의 안내 제목과 버튼이 움직이지 않고 추천이 갱신되어도 인사를 반복하지 않는지 검사했다.
+- 비교 화면은 게임 SVG와 표정·동작 코드를 이용한다. 테마와 은하계 이야기 보상은 이번 게임 화면 검사에 포함하지 않았다. 실제 휴대폰 사흘 검수는 12단계에 남아 있다.
+
 <a id="guide-review-10"></a>
 
 ## 2026-12-24 · 상황별 감정
