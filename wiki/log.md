@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 나리 발밑 그림자
+
+임무 팝업에서 나리가 뜨는 높이에 따라 그림자의 크기와 농도가 변한다. 축하할 때 그림자가 같이 튀지 않도록 나리만 움직였다. [변경 전후](design/art-icons.md#nari-intro) · [테스트판 검사](sources.md#nari-shadow)
+
 ## 2026-12-24 · 임무 카드 나리와 별 조작
 
 [나리의 인사와 대기](design/motion.md#nari-intro)를 테스트판에 반영했다. [원화와 게임 화면](design/art-icons.md#nari-intro), [모션 재생](../docs/design-examples/nari-intro/index.html), [창을 닫은 뒤 조작과 보상 검사](sources.md#nari-intro)를 추가했다. 정식판은 유지했다.

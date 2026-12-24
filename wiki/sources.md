@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="nari-shadow"></a>
+
+## 2026-12-24 · 나리 발밑 그림자
+
+[게임 2b6dc69](https://github.com/crazyjamy/dustgame/commit/2b6dc6969153c13e34890983af4b9f4f4a81986d) · [화면 전후](design/art-icons.md#nari-intro) · [검사 출력](../raw/2026-12-24-nari-shadow/results.txt)
+
+- 첫 검사에서 고정 색상 사용으로 디자인 검사 1건이 실패해 공통 그림자 토큰으로 바꿨다. 완료 카드의 보상 버튼이 다음 영역에 있어 검사 범위를 목표 패널로 수정했다. 동시 변경된 말풍선 수정을 포함한 최종본에서 `npm test` 1,221건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10건 통과.
+- Vercel 성공 후 일반 테스트판의 번들 이름과 두 CSS를 빌드와 대조했다. `node scripts/check-nari-motion.mjs`에 테스트판 주소를 전달해 진입 버튼 → 나리 → 오늘 할 일 경로에서 320~1280px 7건 통과. 첫 임무와 완료, 목표 전환, 동작 줄이기와 효과 간소화를 포함한다. 제목과 버튼은 고정되고 그림자는 터치를 받지 않았다.
+- 로컬 빌드의 iOS 시뮬레이터 Safari에서도 그림자 축소와 농도 변화를 확인했다. 실제 아이폰은 미확인이다. 정식판과 저장·보상 규칙은 변경하지 않았다.
+
 <a id="nari-intro"></a>
 
 ## 2026-12-24 · 나리 임무 카드와 공개 전 조작 점검
