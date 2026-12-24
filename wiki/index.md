@@ -184,6 +184,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [공개 81 디자인 가이드](design/art-icons.md#soft-moa) · [모아의 인사와 표정 체험](../docs/design-examples/fairies-81/index.html)
+
 - 2026-12-24 · [공개 81 · 세 요정의 빛과 상점 모아의 인사](release-history.md#public81)
 
 - 2026-12-24 · [테스트판 세 요정의 색과 상점 모아의 표정](design/art-icons.md#soft-moa)

@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="fairies-81-example"></a>
+
+## 2026-12-24 · 세 요정 디자인 예시
+
+[공개 80](../wiki/release-history.md#public80)과 [공개 81](release-history.md#public81)의 요정 SVG를 같은 크기로 놓았다. [비교 예시](../docs/design-examples/fairies-81/index.html)는 공개 81의 표정 함수와 CSS를 발췌해 재생한다. 인사 다시 보기와 동작 줄이기는 비교용 조작이다. [실제 게임 확인](#public81) · [디자인 기준](design/art-icons.md#soft-moa)
+
 <a id="public81"></a>
 
 ## 2026-12-24 · 공개 81 확인
