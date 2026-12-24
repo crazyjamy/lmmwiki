@@ -1,0 +1,5 @@
+159.0.8154.113
+320 568 reduce OK 15 chapters, 3 readers, 2 merge directions, 3 unlocked cards, restore and reset
+390 844 no-preference OK 15 chapters, 3 readers, 2 merge directions, 3 unlocked cards, restore and reset
+360 740 no-preference OK 15 chapters, 3 readers, 2 merge directions, 3 unlocked cards, restore and reset
+820 900 no-preference OK 15 chapters, 3 readers, 2 merge directions, 3 unlocked cards, restore and reset

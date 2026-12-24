@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-6"></a>
+
+## 2026-12-24 · 4-6 함께 읽은 밤 실험
+
+기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-6) · [변경 기록](log.md#stellar-4-6)
+
+- [단일 HTML](../raw/2026-12-24-stellar-4-6/sky-4-6.html) · [시안 상태와 계산 연결](../raw/2026-12-24-stellar-4-6/model.js). 공개 78의 [원고](https://github.com/crazyjamy/dustgame/blob/2871908/web/monthly-story-data.mjs), [별빛과 열람](https://github.com/crazyjamy/dustgame/blob/2871908/web/monthly-sky.mjs), [관측과 그림](https://github.com/crazyjamy/dustgame/blob/2871908/web/constellation.mjs), [화면에서의 읽음 처리](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust.mjs#L4840), [귀환 분기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust.mjs#L5495)를 대조했다. 미리보기 347ceb4는 제외했다. [4-4](#stellar-4-4)의 원화와 배경을 재사용했고 장면별 동작·짧은 반응은 새 시안이다.
+- [계산 검사](../raw/2026-12-24-stellar-4-6/audit.cjs) · [결과](../raw/2026-12-24-stellar-4-6/audit.txt) · [88종 표](../raw/2026-12-24-stellar-4-6/chapters.csv). 전체 88종은 대상 ID를 지정해 별빛 누적 함수를 직접 검사했다. 88종을 실제로 모두 파견한 결과가 아니다. 시안의 세 별자리에서는 원정별 분기, 10회 서울 관측과 동일 관측 재입력 차단, 45개 동행 기록·중복 차단을 확인했다.
+- [브라우저 검사](../raw/2026-12-24-stellar-4-6/verify.cjs) · [출력](../raw/2026-12-24-stellar-4-6/results.txt). Chrome 모바일 모사 320×568 동작 줄이기와 360×740·390×844·820×900 일반 화면에서 15편 열람, 혼자 읽기, 같은 편의 세 별 반응, 양방향 합치기 비교, 엽서, 새로고침과 초기화를 확인했다. 합치기 비교는 개체 선택 가능 여부와 과거 기록의 표시만 바꾼다.
+- 원본 보존을 위해 빈 폴더에 HTML, model.js, 두 검사 파일을 복사한다. GAME 환경 변수에 공개 78과 기존 의존성이 있는 게임 저장소 경로를 지정한 뒤 Chrome 환경에서 `node audit.cjs`, `node verify.cjs`로 재현한다. 일반 체험은 HTML만 있으면 된다.
+
 <a id="stellar-4-5"></a>
 
 ## 2026-12-24 · 4-5 합치기와 기억 실험
