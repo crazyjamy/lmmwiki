@@ -1,0 +1,130 @@
+ℹ tests 1230
+ℹ suites 0
+ℹ pass 1230
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3048.603
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-b36663841af21ae6.mjs 1817614 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+phone-1
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"collected"}
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"reload-ok"}
+phone-2
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"collected"}
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"reload-ok"}
+phone-3
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"collected"}
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"reload-ok"}
+phone-4
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"collected"}
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"reload-ok"}
+phone-5
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"collected"}
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"reload-ok"}
+repeated
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"round","round":1,"phase":"prepare","clicks":[81,27],"p95":17,"max":59,"over50":1}
+{"version":"new","n":50,"i":0,"variant":"save","event":"round","round":2,"phase":"greet","clicks":[27,30],"p95":17,"max":22,"over50":0}
+{"version":"new","n":50,"i":0,"variant":"save","event":"round","round":3,"phase":"greet","clicks":[28,17],"p95":17,"max":22,"over50":0}
+{"version":"new","n":50,"i":0,"variant":"save","event":"round","round":4,"phase":"reply","clicks":[28,17],"p95":17,"max":34,"over50":0}
+{"version":"new","n":50,"i":0,"variant":"save","event":"collected"}
+{"version":"new","n":50,"i":0,"variant":"save","event":"start","size":[402,714,3]}
+{"version":"new","n":50,"i":0,"variant":"save","event":"reload-ok"}
+conflict
+missing-once 60 63 1 PASS
+two-tabs 60 63 1 PASS
+retry12
+failed save rolled back PASS
+day 1 neighbors visits 1 PASS
+day 2 forest visits 2 PASS
+day 3 moon visits 3 PASS
+chapter 10 PASS
+export import reload duplicate PASS
+restore previous record PASS
+check-fairy-encounter
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 273.703125, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.23px', '-1.18013deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20416deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20391deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20401deg' ] ]
+320 PASS
+check-fairy-growth
+375 ko motion PASS
+320 en static PASS
+390 ko static PASS
+1280 en motion PASS
+check-fairy-results
+trip 390 PASS
+trip 375 PASS
+trip 320 PASS
+trip 1280 PASS
+wish 390 PASS
+wish 320 PASS
+wish 375 PASS
+wish 1280 PASS
+intro 320 PASS
+intro 390 PASS
+intro 375 PASS
+intro 1280 PASS
+discovery 390 PASS
+discovery 320 PASS
+discovery 1280 PASS
+discovery 375 PASS
+repeat 320 PASS
+repeat 375 PASS
+failed 320 PASS
+failed 375 PASS
+check-moa-crest
+live 320 reduce {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 390 simple {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 1280 batch {"mood":"proud","shade":"rgb(190, 95, 90)","anim":1,"gap":31,"gold":"63","disabled":true}
+live 375 batch {"mood":"proud","shade":"rgb(193, 100, 86)","anim":1,"gap":7,"gold":"63","disabled":true}
+live 360 single {"mood":"calm","shade":"rgb(173, 71, 107)","anim":0,"gap":170.7421875,"gold":"63","disabled":true}
+320 PASS
+390 PASS
+1280 PASS
+360 PASS
+375 PASS
+check-nari-motion
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.945623, 0)"],"ring":[["0.292904deg","0.292904deg"],["2.83773deg","2.83773deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"sway":["matrix(1, 0, 0, 1, 1.5468, 0)","matrix(1, 0, 0, 1, 0.957704, 0)"],"ring":[["0.274937deg","0.274937deg"],["2.80245deg","2.80245deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"sway":["matrix(1, 0, 0, 1, 1.5468, 0)","matrix(1, 0, 0, 1, 0.957699, 0)"],"ring":[["0.274931deg","0.274931deg"],["2.80247deg","2.80247deg"]],"stable":true}
+{"width":375,"height":812,"locale":"ko","mode":"earned","portrait":[271.484375,114,71.515625,66.40625],"sway":["matrix(1, 0, 0, 1, 1.5468, 0)","matrix(1, 0, 0, 1, 0.957699, 0)"],"ring":[["0.274938deg","0.274938deg"],["2.80247deg","2.80247deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.957699, 0)"],"ring":[["0.292911deg","0.292911deg"],["2.80247deg","2.80247deg"]],"stable":true}

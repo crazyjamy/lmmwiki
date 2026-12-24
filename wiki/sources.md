@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="guide-save-recheck"></a>
+
+## 2026-12-24 · 저장 오류 재발 및 최종 동작 확인
+
+[검수표](design/motion.md#guide-save-recheck) · [게임 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-save-recheck/results.txt) · [읽기 실패와 두 탭 검사 코드](../raw/2026-12-24-save-recheck/conflict.mjs.txt) · [파일 복원 검사 코드](../raw/2026-12-24-guide-check/restore-test.mjs.txt)
+
+- Vercel 상태 성공. 배포판과 로컬 빌드의 게임 파일명이 game-b36663841af21ae6.mjs로 일치했다. 게임 저장소는 수정하지 않았다.
+- 실기기에서는 같은 커밋을 빌드하여 임시 주소로 열었다. `node scripts/check-room-device.mjs --save`로 주소를 바꾸며 5회 실행했다. 여섯 번째는 검사 도구의 교감 횟수만 5회로 늘렸다. 실제 Safari 저장을 사용했다. 각 검사에서 수령 전보다 잔액이 증가한 뒤 새로고침을 거쳐 저장된 골드·반짝이·선택한 별이 일치해야 reload-ok를 남긴다.
+- 일반 테스트판의 격리된 Chrome 기록에서 읽기 결과가 한 번 null이 되도록 주입했다. 별도 검사에서는 첫 탭이 열린 상태로 다른 탭에서 먼저 수령하고 첫 탭이 같은 보상을 다시 요청했다. 두 경우 모두 기록 보호 안내를 거쳐 최신 기록을 불러왔다. 이 검사는 첫 Safari 실패의 원인을 특정하지 않는다.
+- `npm test` 1,230건 통과, 실패·건너뜀 0건. `npm run build:web` 성공. `npm run test:design:browser` 10개 조합 통과. 배포판에서 check-fairy-encounter 4건, check-fairy-results 20건, check-fairy-growth 4건, check-moa-crest 5건, check-nari-motion 7건 통과.
+- 재현용 코드는 게임 루트에 .mjs 확장자로 저장하고 첫 인자로 테스트판 주소를 전달한다. 기기 주소와 임시 접속 경로는 기록에서 제외했다.
+
 <a id="guide-review-12"></a>
 
 ## 2026-12-24 · 요정 공개 전 검수
