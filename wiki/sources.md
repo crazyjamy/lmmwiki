@@ -6,6 +6,15 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-postcards"></a>
+
+## 2026-12-24 · 공개판 엽서 디자인 유지
+
+기준일·최종 수정일 2026-12-24 · 프로젝트 담당자의 기존 디자인 유지 요청 · [결정](stellar-life-backlog.md#postcard-design) · [변경 기록](log.md#stellar-postcards)
+
+- 공개 79의 [모험 엽서 구성](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/dust.mjs#L3794)과 [공용 카드](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/journal-components.mjs#L7), [기존 스타일](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/journal-components.css), [빛 반응](https://github.com/crazyjamy/dustgame/blob/6f932f6/web/postcard-foil.mjs)을 사용했다. [통합 홈 수정본](../raw/2026-12-24-stellar-postcards/home-postcards.html)은 4-10의 항로별 읽기 흐름과 분리된 시안 저장을 사용한다. 카드 서명은 공개판처럼 별의 종류를 쓴다.
+- [조립 코드](../raw/2026-12-24-stellar-postcards/build.cjs)와 [읽기 화면](../raw/2026-12-24-stellar-postcards/letters.js)은 GAME에 의존성이 설치된 게임 저장소, WEB에 공개 79의 web 폴더, HOME410에 기존 4-10 HTML 경로를 지정해 복사본에서 실행한다. [화면 검사](../raw/2026-12-24-stellar-postcards/check.cjs)로 320·390·820px의 카드 두 장, 우표·본문·초상·날짜, 빛 반응과 동작 줄이기, 원래 선택 및 재열람을 확인했다.
+
 <a id="stellar-4-11"></a>
 
 ## 2026-12-24 · 4-11 두 별을 다시 찾는 밤
