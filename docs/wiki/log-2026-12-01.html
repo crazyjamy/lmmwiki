@@ -31,7 +31,7 @@
 <tr>
 <td>루미 기록·별자리</td>
 <td>공개</td>
-<td><a href="design/screens.html#record-tab-states">받을 보상/새 이야기 4상태, 읽음 즉시 갱신 및 별자리 화면</a></td>
+<td><a href="design/screens-history.html#record-tab-states">받을 보상/새 이야기 4상태, 읽음 즉시 갱신 및 별자리 화면</a></td>
 </tr>
 <tr>
 <td>직접 탐사 신규 시작</td>
@@ -46,12 +46,12 @@
 <tr>
 <td>탐험 일지</td>
 <td>테스트 승인/일부 공개</td>
-<td><a href="currency-adventure-history.html#expedition-journal-limit">테스트 최신 30개 보관</a>, <a href="design/screens.html#public-expedition-scroll">공개는 상한 없이 5개 단위 더 보기 및 스크롤 안정화</a></td>
+<td><a href="currency-adventure-history.html#expedition-journal-limit">테스트 최신 30개 보관</a>, <a href="design/screens-history.html#public-expedition-scroll">공개는 상한 없이 5개 단위 더 보기 및 스크롤 안정화</a></td>
 </tr>
 <tr>
 <td>잉여 재료 선물/꾸미기</td>
 <td>기획 검토</td>
-<td><a href="currency-adventure-history.html#gift-economy-simulation">50종 선호·100개 대사·23종 장식·경제 시뮬레이션</a>, <a href="design/screens.html#gift-ornament-ui-review">화면</a>, <a href="design/art-icons.html#ornament-design-sheet">외형</a></td>
+<td><a href="currency-adventure-history.html#gift-economy-simulation">50종 선호·100개 대사·23종 장식·경제 시뮬레이션</a>, <a href="design/screens-history.html#gift-ornament-ui-review">화면</a>, <a href="design/art-icons.html#ornament-design-sheet">외형</a></td>
 </tr>
 <tr>
 <td>선물 및 32종 감정</td>
@@ -79,13 +79,13 @@
 <h2 id="2026-12-10--별-눈-표정-곡선-개선-테스트판"><span class="heading-date">2026-12-10</span>별 눈 표정 곡선 개선 (테스트판)</h2>
 <p>사용자 피드백에 따라 기존 세로 압축 방식 제거, 공통 눈 SVG에서 타원/감은 눈/눈웃음·윙크를 독립 곡선으로 표시. 선물 검증 및 기존 쓰다듬기·행복·휴식·깜빡임 개선, 기쁜 동안만 미소 표시. 50종×5레벨 원화 마크업 검사 및 실제 3종 정적 SVG 시각 검토. npm test 125개 통과(실패/건너뜀 0), 변경분 일치 및 Vercel success 확인. 이전 Vercel 인증 및 로컬 브라우저 제약으로 실제 모바일 모션 미검증. 공개 및 게임 경제·저장 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/22f9b31edb6c6165c9c3ecb66d0485d9a72b9905">테스트 커밋</a> · <a href="design/art-icons.html#star-eye-curves">원화 기준</a>.</p>
 <h2 id="2026-12-10--선물-반응-모션-프로토타입-테스트판-검토-중"><span class="heading-date">2026-12-10</span>선물 반응 모션 프로토타입 (테스트판 검토 중)</h2>
-<p>50종 실제 원화 기반 독립 모션 검증 화면, 일반 1,100ms/선호 1,450ms/감소 0ms, 실제 측정 표시 구현. npm test 123개 통과, 실패·건너뜀 0. <a href="https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4">테스트 커밋</a> Vercel success. 실제 재생 관측은 인증 보호 및 로컬 브라우저 부재로 미완료. 모션 검증 외 기존 게임/저장/재화/공개판 미변경. <a href="design/screens.html#gift-motion-preview">검증 가이드</a>.</p>
+<p>50종 실제 원화 기반 독립 모션 검증 화면, 일반 1,100ms/선호 1,450ms/감소 0ms, 실제 측정 표시 구현. npm test 123개 통과, 실패·건너뜀 0. <a href="https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4">테스트 커밋</a> Vercel success. 실제 재생 관측은 인증 보호 및 로컬 브라우저 부재로 미완료. 모션 검증 외 기존 게임/저장/재화/공개판 미변경. <a href="design/screens-history.html#gift-motion-preview">검증 가이드</a>.</p>
 <h2 id="2026-12-10--탐험-기록-스크롤-공개-배포"><span class="heading-date">2026-12-10</span>탐험 기록 스크롤 공개 배포</h2>
-<p>사용자 공개 승인에 따라 기록 탭 상단 고정·초상 반복 모션 제거·5개씩 더 보기·본문 스크롤 위치 보존만 공개 반영. 공개판의 통합 직접 탐사 기록, 기존 상세 전체 보관, 보상·해금·저장을 유지하며 테스트판의 30개 저장 상한 및 직접 탐사 비노출은 제외. 35개 탐험 상세 및 기존 직접 탐사 기록을 포함한 표시·복원 테스트와 정확한 공개 커밋에서 npm test 120/120 통과(실패·건너뜀 0). <a href="https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7">공개 커밋</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48530405478">Pages #105 성공</a>. 공개 PC 브라우저에서 생활 수첩 닫기 → 루미 → 기록 진입, 이전 탐험 1회·기존 직접 탐사 완주 0회, 실제 배포 스크립트 record-scroll-1, 본문 overflow auto·touch-action pan-y 및 상단 탭 노출 확인. 기존 저장을 변경하지 않아 기록 5개 초과 실화면 및 iPhone 실기기 스크롤은 미검증. <a href="design/screens.html#public-expedition-scroll">화면 기준</a>.</p>
+<p>사용자 공개 승인에 따라 기록 탭 상단 고정·초상 반복 모션 제거·5개씩 더 보기·본문 스크롤 위치 보존만 공개 반영. 공개판의 통합 직접 탐사 기록, 기존 상세 전체 보관, 보상·해금·저장을 유지하며 테스트판의 30개 저장 상한 및 직접 탐사 비노출은 제외. 35개 탐험 상세 및 기존 직접 탐사 기록을 포함한 표시·복원 테스트와 정확한 공개 커밋에서 npm test 120/120 통과(실패·건너뜀 0). <a href="https://github.com/crazyjamy/dustgame/commit/9748788857ed7e77157c295fe7303f3d289278a7">공개 커밋</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48530405478">Pages #105 성공</a>. 공개 PC 브라우저에서 생활 수첩 닫기 → 루미 → 기록 진입, 이전 탐험 1회·기존 직접 탐사 완주 0회, 실제 배포 스크립트 record-scroll-1, 본문 overflow auto·touch-action pan-y 및 상단 탭 노출 확인. 기존 저장을 변경하지 않아 기록 5개 초과 실화면 및 iPhone 실기기 스크롤은 미검증. <a href="design/screens-history.html#public-expedition-scroll">화면 기준</a>.</p>
 <h2 id="2026-12-10--탐험-기록-스크롤-안정화-테스트판"><span class="heading-date">2026-12-10</span>탐험 기록 스크롤 안정화 (테스트판)</h2>
-<p>기록 탭의 상단 탭 고정으로 스크롤 높이 변화 제거, 더 보기 시 실제 본문 스크롤 위치 보존 및 신규 첫 기록으로 스크롤 없는 포커스 이동, 초상 반복 모션 제거. 기존 30개 보관·5개씩 표시·저장·보상 유지. npm test 121개 통과, 실패·건너뜀 0. 로컬 Chromium 실행 파일 부재로 실제 모바일 스크롤 미검증. 공개판 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/957047611b036c308f907cf536b68c71c18a8f8e">테스트 커밋</a> · <a href="design/screens.html#expedition-journal-limit">화면 기준</a>.</p>
+<p>기록 탭의 상단 탭 고정으로 스크롤 높이 변화 제거, 더 보기 시 실제 본문 스크롤 위치 보존 및 신규 첫 기록으로 스크롤 없는 포커스 이동, 초상 반복 모션 제거. 기존 30개 보관·5개씩 표시·저장·보상 유지. npm test 121개 통과, 실패·건너뜀 0. 로컬 Chromium 실행 파일 부재로 실제 모바일 스크롤 미검증. 공개판 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/957047611b036c308f907cf536b68c71c18a8f8e">테스트 커밋</a> · <a href="design/screens-history.html#expedition-journal-limit">화면 기준</a>.</p>
 <h2 id="2026-12-10--선물장식-모바일-ui-검토-검토-중"><span class="heading-date">2026-12-10</span>선물·장식 모바일 UI 검토 (검토 중)</h2>
-<p>실제 테스트판의 별 상세, 설치물 상세, 기존 장식 제어 및 공통 디자인 가이드를 대조. 실제 별/재료/설치물 SVG를 활용한 360px 정적 시안 2장(각 3상태), 진입/선택/제작/완료/재접속 QA 기준 및 영문 상태 문구를 <a href="design/screens.html#gift-ornament-ui-review">화면 기준</a>에 기록. SVG XML 및 렌더링 확인. 실제 모바일 플레이 미검증, 게임 코드·공개판 미변경.</p>
+<p>실제 테스트판의 별 상세, 설치물 상세, 기존 장식 제어 및 공통 디자인 가이드를 대조. 실제 별/재료/설치물 SVG를 활용한 360px 정적 시안 2장(각 3상태), 진입/선택/제작/완료/재접속 QA 기준 및 영문 상태 문구를 <a href="design/screens-history.html#gift-ornament-ui-review">화면 기준</a>에 기록. SVG XML 및 렌더링 확인. 실제 모바일 플레이 미검증, 게임 코드·공개판 미변경.</p>
 <h2 id="2026-12-10--재료-경제-및-별-선물-콘텐츠-전수-검토-검토-중"><span class="heading-date">2026-12-10</span>재료 경제 및 별 선물 콘텐츠 전수 검토 (검토 중)</h2>
 <p>실제 탐험 엔진 3개 목적지 각 5회 수령을 확인, 기존·신규 제작 합계 109개 및 7일 재료 수급/소비 시나리오 계산. 별 50종 ID, 실제 성격·대표 대사·전용 모션을 대조해 일반/선호 대사 총 100개와 반응을 작성. <a href="currency-adventure-history.html#gift-economy-simulation">경제 시뮬레이션</a> · <a href="currency-adventure-history.html#gift-voices-50">대사/반응</a>. 신규 기능 미구현, 기존 게임 및 공개판 미변경.</p>
 <h2 id="2026-12-10--설치물-장식-디자인-시트-및-가이드-검토용"><span class="heading-date">2026-12-10</span>설치물 장식 디자인 시트 및 가이드 (검토용)</h2>
@@ -100,17 +100,17 @@
 <p>직접 탐사 신규 진입 보류에 이어 루미 기록 탭과 별의 함께 쓴 이야기에서 직접 탐사 기록·완주 횟수·전용 귀환 기록 링크를 숨긴다. 진행 중인 기존 탐사만 재개 또는 즉시 귀환할 수 있으며 귀환 결과와 실제 보상은 유지한다. 저장된 deskArchive와 adventureCount, 기존 완주에 의한 혜성 얼음 시료 해금 및 기존 누적 임무 조건은 유지한다. 탐험 일지의 표시 횟수는 직접 탐사 완주를 제외한 일반 탐험 횟수이며 기존 상세 없는 탐험 수와 신규 귀환 수령 기록만 표시한다. 공개판 별도 승인 전 미변경. npm test 119개 통과, 실패·건너뜀 0. 저장 복원, 기존 완주 해금, 기록 비노출과 4가지 보상·이야기 표시 상태 회귀 테스트 포함. <a href="https://github.com/crazyjamy/dustgame/commit/654293176974375648296df0aac6e05840c786a8">테스트 커밋</a>. 실제 모바일 미검증.</p>
 <p><a id="public-lumi-survey-sync"></a></p>
 <h2 id="2026-12-10--직접-탐사-정책-및-루미-기록-공개-동기화"><span class="heading-date">2026-12-10</span>직접 탐사 정책 및 루미 기록 공개 동기화</h2>
-<p>고양이 개발자 제니 · 프로젝트 담당자의 공개 승인에 따라 Vercel 테스트판의 관련 웹 및 테스트 29개 파일만 main에 반영했다. 공개판의 기존 직접 탐사 신규 시작 → 신규 진입 없음, 진행 중인 탐사는 재개 또는 수집 재료와 즉시 귀환 가능. 혜성 얼음 시료는 기존 완주 또는 모험 귀환 10회, 설치 시 하루 최초 시간제 귀환에 강화 레벨만큼 반짝이 지급. 기록 탭은 읽음 즉시 갱신, 다음 미열람 표시, 탐험·탐사 수령 기록 통합. 기존 과거 상세가 없는 기록은 횟수만 표시. 기존 보상과 저장 유지. iOS 및 공개판 전용 데스크톱 스타일 보존. npm test 118/118, 실패·건너뜀 0. <a href="https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c">공개 커밋</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48519336134">Pages 배포 성공</a>. 실제 공개 데스크톱 브라우저에서 루미 탐험 탭의 직접 탐사 신규 버튼 비노출, 기록 탭의 이전 탐험 1회 보존 및 통합 일지 표시, 나리 설치물 획득 조건의 혜성 얼음 시료 모험 귀환 10회 문구 확인. 실제 모바일, 진행 중 직접 탐사 및 수령·읽음 전환 실플레이는 미검증이며 자동 검사로만 확인했다. <a href="currency-adventure-history.html#survey-backlog">정책</a> · <a href="design/screens.html#lumi-records-refresh">화면</a>.</p>
+<p>고양이 개발자 제니 · 프로젝트 담당자의 공개 승인에 따라 Vercel 테스트판의 관련 웹 및 테스트 29개 파일만 main에 반영했다. 공개판의 기존 직접 탐사 신규 시작 → 신규 진입 없음, 진행 중인 탐사는 재개 또는 수집 재료와 즉시 귀환 가능. 혜성 얼음 시료는 기존 완주 또는 모험 귀환 10회, 설치 시 하루 최초 시간제 귀환에 강화 레벨만큼 반짝이 지급. 기록 탭은 읽음 즉시 갱신, 다음 미열람 표시, 탐험·탐사 수령 기록 통합. 기존 과거 상세가 없는 기록은 횟수만 표시. 기존 보상과 저장 유지. iOS 및 공개판 전용 데스크톱 스타일 보존. npm test 118/118, 실패·건너뜀 0. <a href="https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c">공개 커밋</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48519336134">Pages 배포 성공</a>. 실제 공개 데스크톱 브라우저에서 루미 탐험 탭의 직접 탐사 신규 버튼 비노출, 기록 탭의 이전 탐험 1회 보존 및 통합 일지 표시, 나리 설치물 획득 조건의 혜성 얼음 시료 모험 귀환 10회 문구 확인. 실제 모바일, 진행 중 직접 탐사 및 수령·읽음 전환 실플레이는 미검증이며 자동 검사로만 확인했다. <a href="currency-adventure-history.html#survey-backlog">정책</a> · <a href="design/screens-history.html#lumi-records-refresh">화면</a>.</p>
 <p><a id="lumi-records-refresh-test"></a></p>
 <h2 id="2026-12-10--루미의-읽음-갱신과-통합-탐험-일지-테스트판"><span class="heading-date">2026-12-10</span>루미의 읽음 갱신과 통합 탐험 일지 (테스트판)</h2>
-<p>고양이 개발자 제니 · 프로젝트 담당자의 개선 승인. 기존 보상 → 새 이야기 → 일지 순서와 조건을 유지하고, 읽고 뒤로 갔을 때 다음 미열람 회차 또는 영역 제거를 즉시 반영한다. 기록 탭의 일지를 일반 탐험·지정 탐험·먼 하늘 원정·이전 모험·직접 탐사의 날짜별 기록으로 통합했다. 신규 귀환 수령부터 실제 지급 수량과 시각을 저장하며 과거 상세는 생성하지 않고 기존 횟수만 표시한다. 보상 지급·해금 규칙, 직접 탐사 백로그, 기존 저장 유지. npm test 118개 통과, 실패·건너뜀 0. 네 상태, 다음 회차, 마지막 읽음, 저장 복원과 중복 수령 방지 테스트 포함. <a href="https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427">테스트 커밋</a> · Vercel 성공 (주소 비공개) · <a href="design/screens.html#lumi-records-refresh">화면</a> · <a href="currency-adventure-history.html#expedition-return-history">정책</a>. 실제 모바일 플레이는 Vercel 로그인 보호 및 로컬 브라우저 실행 파일 부재로 미검증. 공개판 미변경.</p>
+<p>고양이 개발자 제니 · 프로젝트 담당자의 개선 승인. 기존 보상 → 새 이야기 → 일지 순서와 조건을 유지하고, 읽고 뒤로 갔을 때 다음 미열람 회차 또는 영역 제거를 즉시 반영한다. 기록 탭의 일지를 일반 탐험·지정 탐험·먼 하늘 원정·이전 모험·직접 탐사의 날짜별 기록으로 통합했다. 신규 귀환 수령부터 실제 지급 수량과 시각을 저장하며 과거 상세는 생성하지 않고 기존 횟수만 표시한다. 보상 지급·해금 규칙, 직접 탐사 백로그, 기존 저장 유지. npm test 118개 통과, 실패·건너뜀 0. 네 상태, 다음 회차, 마지막 읽음, 저장 복원과 중복 수령 방지 테스트 포함. <a href="https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427">테스트 커밋</a> · Vercel 성공 (주소 비공개) · <a href="design/screens-history.html#lumi-records-refresh">화면</a> · <a href="currency-adventure-history.html#expedition-return-history">정책</a>. 실제 모바일 플레이는 Vercel 로그인 보호 및 로컬 브라우저 실행 파일 부재로 미검증. 공개판 미변경.</p>
 <h2 id="2026-12-10--수집과-탐험-기록-공개"><span class="heading-date">2026-12-10</span>수집과 탐험 기록 공개</h2>
-<p><a href="design/screens.html#lumi-records-order">기록 탭 공개 기준</a>에 표시 순서와 각 항목의 노출 조건을 명시하고, 이전 테스트판 정책에서 연결했다.</p>
+<p><a href="design/screens-history.html#lumi-records-order">기록 탭 공개 기준</a>에 표시 순서와 각 항목의 노출 조건을 명시하고, 이전 테스트판 정책에서 연결했다.</p>
 <p>공개판 변경분으로 자동 테스트 110개를 통과했다. 공개 게임에서 도안 세 장의 재료 스탬프, 작은 소행성 탐험 준비 버튼(높이 46px), 책 버튼에서 ‘함께 쓴 이야기’ 목록으로 이동하는 흐름과 루미의 기록 탭을 확인했다. 기존 직접 탐사 시작과 보상 규칙은 공개판 기준을 유지했다. <a href="https://github.com/crazyjamy/dustgame/commit/cf3dff3a64d7cef1e2cbb952e37237a2d89f8743">공개 커밋</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/48514753374">배포 결과</a></p>
-<p>도안 목록과 탐험 상세의 역할, 기록 탭의 귀환 일지, 별자리 목록의 조작 방식을 정리했다. 재료 스탬프와 책 버튼, 탐험 준비·제작 버튼의 크기와 색상 기준을 기록했다. <a href="design/screens.html#collection-expedition">화면별 기준</a> · <a href="design/components.html#blueprint-materials">컴포넌트 규격</a></p>
+<p>도안 목록과 탐험 상세의 역할, 기록 탭의 귀환 일지, 별자리 목록의 조작 방식을 정리했다. 재료 스탬프와 책 버튼, 탐험 준비·제작 버튼의 크기와 색상 기준을 기록했다. <a href="design/screens-history.html#collection-expedition">화면별 기준</a> · <a href="design/components.html#blueprint-materials">컴포넌트 규격</a></p>
 <h2 id="2026-12-10--루미-관측-날짜-및-발견-기록-버튼"><span class="heading-date">2026-12-10</span>루미 관측 날짜 및 발견 기록 버튼</h2>
 <ul>
-<li>오늘 버튼을 날짜 옆에 상시 배치, 별자리 하단 중복 기록 링크 제거, 발견 기록 1열 면 버튼 정렬. 데이터 및 보상 유지. npm test 115개 통과/실패 0/건너뜀 0. <a href="https://github.com/crazyjamy/dustgame/commit/0623b22e3a1e9fed763a4ff874d4410442b43b89">테스트 커밋</a> · <a href="design/screens.html#lumi-calendar-controls">가이드</a>. 공개판 미반영, 실화면 별도 검증.</li>
+<li>오늘 버튼을 날짜 옆에 상시 배치, 별자리 하단 중복 기록 링크 제거, 발견 기록 1열 면 버튼 정렬. 데이터 및 보상 유지. npm test 115개 통과/실패 0/건너뜀 0. <a href="https://github.com/crazyjamy/dustgame/commit/0623b22e3a1e9fed763a4ff874d4410442b43b89">테스트 커밋</a> · <a href="design/screens-history.html#lumi-calendar-controls">가이드</a>. 공개판 미반영, 실화면 별도 검증.</li>
 </ul>
 <h2 id="2026-12-10--루미-3탭-ux-재정비"><span class="heading-date">2026-12-10</span>루미 3탭 UX 재정비</h2>
 <ul>
@@ -623,7 +623,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="design/screens.html#story-chapter-list">화면별 기준</a> · <a href="#story-list-mobile-check">테스트판 검증</a></p>
+<p><a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="design/screens-history.html#story-chapter-list">화면별 기준</a> · <a href="#story-list-mobile-check">테스트판 검증</a></p>
 <p><a id="story-list-mobile-check"></a></p>
 <h2 id="2026-12-08--이야기-목록-모바일-검증"><span class="heading-date">2026-12-08</span>이야기 목록 모바일 검증</h2>
 <p>테스트 게임의 477 × 790px 브라우저 화면에서 연습 기록으로 확인했다.</p>
@@ -635,7 +635,7 @@
 <li>은하계 성장 Lv.10 구간을 접었다가 펼친 뒤 ‘이야기와 보상 보기’로 ‘태양 둘레의 왕관’을 열고 보상 수령을 확인했다.</li>
 <li>여백 수정 배포 후 별의 성장 이야기에서 열린 편과 잠긴 편 모두 상하 12px, 좌우 16px, 모서리 10px로 측정했다. 진행점은 채움과 빈 원으로 구분됐다.</li>
 </ul>
-<p><a href="design/screens.html#story-chapter-list">화면별 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/b0f402294ab2da0f2c5c530a77293bb34c371881">공개 게임 변경</a></p>
+<p><a href="design/screens-history.html#story-chapter-list">화면별 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/b0f402294ab2da0f2c5c530a77293bb34c371881">공개 게임 변경</a></p>
 <p><a id="owned-furniture-mobile-check"></a></p>
 <h2 id="2026-12-08--공개-게임-모바일-보유-설치물-23종-검증"><span class="heading-date">2026-12-08</span>공개 게임 모바일 보유 설치물 23종 검증</h2>
 <p>공개 게임을 브라우저의 431 × 790px 모바일 화면으로 열고 DEV 모드의 ‘가구 장식 제작’ 연습 데이터를 사용했다. ‘보관함 → 보유 설치물’에서 카드마다 ‘가구 상세’ 버튼의 위치와 크기를 측정한 뒤 직접 눌러 카드 이름과 열린 화면의 제목을 대조했다. <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/de769ba">하단 버튼 너비 수정</a></p>
@@ -840,9 +840,9 @@
 </tbody>
 </table></div>
 <h2 id="2026-12-08--보유-설치물-카드-개편"><span class="heading-date">2026-12-08</span>보유 설치물 카드 개편</h2>
-<p>일반 설치물과 탐험 제작 가구에 별모빌의 머리글과 배치 버튼을 적용했다. 강화 효과와 장식 재료를 각각 접어 두고 ‘가구 상세’를 공통 하단 보조 행으로 정리했다. 테스트 게임의 행성 고리에서 두 안내의 독립 동작과 회수·재설치를 확인했다. <a href="design/screens.html#owned-furniture-cards">화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/cfe851f">공개 게임 변경</a></p>
+<p>일반 설치물과 탐험 제작 가구에 별모빌의 머리글과 배치 버튼을 적용했다. 강화 효과와 장식 재료를 각각 접어 두고 ‘가구 상세’를 공통 하단 보조 행으로 정리했다. 테스트 게임의 행성 고리에서 두 안내의 독립 동작과 회수·재설치를 확인했다. <a href="design/screens-history.html#owned-furniture-cards">화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/cfe851f">공개 게임 변경</a></p>
 <h2 id="2026-12-08--별모빌-보유-카드의-글자와-조작-기준"><span class="heading-date">2026-12-08</span>별모빌 보유 카드의 글자와 조작 기준</h2>
-<p>테스트 게임에서 ‘귀환 엽서 힌트’를 펼쳤다 접고, 별모빌을 회수한 뒤 다시 설치해 같은 위치로 돌아오는 것을 확인했다. 이 카드의 상태 라벨, 제목, 글자 버튼과 접힌 힌트를 공개 빌드 <strong>1.13.81-1ace3839</strong>에 적용했다. <a href="design/screens.html#homecoming-shelf-card">화면 기준</a></p>
+<p>테스트 게임에서 ‘귀환 엽서 힌트’를 펼쳤다 접고, 별모빌을 회수한 뒤 다시 설치해 같은 위치로 돌아오는 것을 확인했다. 이 카드의 상태 라벨, 제목, 글자 버튼과 접힌 힌트를 공개 빌드 <strong>1.13.81-1ace3839</strong>에 적용했다. <a href="design/screens-history.html#homecoming-shelf-card">화면 기준</a></p>
 <h2 id="2026-12-07--최고-성장-안내와-세-별의-관측-한-줄"><span class="heading-date">2026-12-07</span>최고 성장 안내와 세 별의 관측 한 줄</h2>
 <p>담당자의 공개 반영 요청으로 은하계 홈에 확인형 공통 안내를 추가하고 솔라·유로파·리라의 5화에 루미의 관측을 담았다. 50종 × 5회 × 2개 언어에서 문장 적용 범위를 검사했다. <a href="dust-growth-history.html#mature-home-notes">정책</a> · <a href="https://github.com/crazyjamy/dustgame/commit/6159ea235fb4fdfe89f14172f7be1a381ca9ca5a">공개 변경</a></p>
 <h2 id="2026-12-07--최고-성장-별의-홈-크기-공개-반영"><span class="heading-date">2026-12-07</span>최고 성장 별의 홈 크기 공개 반영</h2>
@@ -930,11 +930,11 @@
 </tr>
 </tbody>
 </table></div>
-<p><a href="design/screens.html#homecoming-mobile">카드 설명과 조작 기준</a> · <a href="sources.html#homecoming-inventory-source">공개 구현과 버전 근거</a></p>
-<p>2026-12-07 · 귀가의 별모빌을 누르면 복원 보상 안내가 뜨도록 하고 다른 설치물의 명도를 적용했다. <a href="design/screens.html#homecoming-mobile">화면 기준</a> · <a href="nari-missions.html">작은 쉼터의 기억</a></p>
-<p>2026-12-07 · 공개 게임의 모험·나리·별자리·마지막 관측에 같은 빈 상태 문단을 적용했다. 공개판의 모험 행동 버튼은 유지했다. <a href="design/screens.html#collection-postcard-tabs">엽서 화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/684f1263">공개 변경</a></p>
-<p>2026-12-07 · 테스트 사이트 일반 모드에서 마지막 관측 0장일 때 미리보기 버튼이 없고 DEV 모드에서는 원고가 열리는 것을 확인했다. <a href="design/screens.html#collection-postcard-tabs">엽서 표시 기준</a> · DEV 미리보기 (주소 비공개)</p>
-<p>2026-12-07 · 모은 별의 엽서를 모험과 이야기 두 탭으로 정리했다. 나리의 두 편에 공통 엽서 카드를 적용했다. <a href="design/screens.html#collection-postcard-tabs">화면과 집계</a> · <a href="https://github.com/crazyjamy/dustgame/commit/b2a4a356">공개 변경</a></p>
+<p><a href="design/screens-history.html#homecoming-mobile">카드 설명과 조작 기준</a> · <a href="sources.html#homecoming-inventory-source">공개 구현과 버전 근거</a></p>
+<p>2026-12-07 · 귀가의 별모빌을 누르면 복원 보상 안내가 뜨도록 하고 다른 설치물의 명도를 적용했다. <a href="design/screens-history.html#homecoming-mobile">화면 기준</a> · <a href="nari-missions.html">작은 쉼터의 기억</a></p>
+<p>2026-12-07 · 공개 게임의 모험·나리·별자리·마지막 관측에 같은 빈 상태 문단을 적용했다. 공개판의 모험 행동 버튼은 유지했다. <a href="design/screens-history.html#collection-postcard-tabs">엽서 화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/684f1263">공개 변경</a></p>
+<p>2026-12-07 · 테스트 사이트 일반 모드에서 마지막 관측 0장일 때 미리보기 버튼이 없고 DEV 모드에서는 원고가 열리는 것을 확인했다. <a href="design/screens-history.html#collection-postcard-tabs">엽서 표시 기준</a> · DEV 미리보기 (주소 비공개)</p>
+<p>2026-12-07 · 모은 별의 엽서를 모험과 이야기 두 탭으로 정리했다. 나리의 두 편에 공통 엽서 카드를 적용했다. <a href="design/screens-history.html#collection-postcard-tabs">화면과 집계</a> · <a href="https://github.com/crazyjamy/dustgame/commit/b2a4a356">공개 변경</a></p>
 <p><a id="shelter-final-return"></a></p>
 <h2 id="2026-12-07--공개-게임에서-마지막-기억을-읽고-돌아오기"><span class="heading-date">2026-12-07</span>공개 게임에서 마지막 기억을 읽고 돌아오기</h2>
 <p>공개 웹판 빌드 <code>1.13.81-cb523dae</code>의 별도 탭에서 DEV 연습 기록으로 확인했다. 두 경로 모두 마지막 편을 읽기 직전의 기록으로 시작했다. 은하계 성장 탭을 맨 아래로 내린 뒤 ‘다음 할 일’에서 〈다시 돌아오는 길〉을 열었다. <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a></p>
@@ -993,19 +993,19 @@
 <h2 id="2026-12-06--마지막-관측-정책과-테스트판-400의-양면-엽서"><span class="heading-date">2026-12-06</span>마지막 관측 정책과 테스트판 400의 양면 엽서</h2>
 <p>고양이 개발자 제니. 수집 별 50종의 배웅 조건, 같은 종류의 마지막 탄생, 성장 완료 후의 돌봄과 기존 개체 처리 기준을 기록했다. 테스트판 400(소스 <code>afe3871d</code>)에 양면 엽서 50장과 한국어·영어 마지막 이야기, 출처가 있는 루미의 노트를 배포했다. 미리보기에서 엽서를 넘겨도 배웅이나 획득 처리는 일어나지 않는다. <a href="dust-growth-history.html#final-observation">성장 정책</a> · <a href="sources.html#final-postcard-sources">원고와 검증 기록</a> · 테스트판 엽서 (주소 비공개)</p>
 <h2 id="2026-12-05--테스트판-399까지의-나리루미-카드-디자인-공개"><span class="heading-date">2026-12-05</span>테스트판 399까지의 나리·루미 카드 디자인 공개</h2>
-<p>담당자의 공개 배포 요청에 따라 테스트판 396~399의 화면 변경을 공개 게임에 반영했다. 나리의 별 단서는 제목부터 추천 변경까지 한 카드로 묶고, 관련 테마는 별도 카드와 ‘모든 테마 보기’를 유지한다. 은하계 성장은 확장 전후 자리 수와 반짝이 필요량·보유량을 표시하고 첫 이야기를 카드 하단에서 연다. 루미의 날짜별 관측 기록은 선택한 날의 별자리와 그날 모은 이야기를 나누어 보여 준다. 앞서 공개한 별 상세의 설치물 버튼과 같은 구분선·터치 영역을 쓴다. <a href="design/screens.html#nari-lumi-cards">화면별 기준</a> · <a href="design/components.html#card-footer-action">공통 버튼</a> · <a href="https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043">공개 변경</a></p>
+<p>담당자의 공개 배포 요청에 따라 테스트판 396~399의 화면 변경을 공개 게임에 반영했다. 나리의 별 단서는 제목부터 추천 변경까지 한 카드로 묶고, 관련 테마는 별도 카드와 ‘모든 테마 보기’를 유지한다. 은하계 성장은 확장 전후 자리 수와 반짝이 필요량·보유량을 표시하고 첫 이야기를 카드 하단에서 연다. 루미의 날짜별 관측 기록은 선택한 날의 별자리와 그날 모은 이야기를 나누어 보여 준다. 앞서 공개한 별 상세의 설치물 버튼과 같은 구분선·터치 영역을 쓴다. <a href="design/screens-history.html#nari-lumi-cards">화면별 기준</a> · <a href="design/components.html#card-footer-action">공통 버튼</a> · <a href="https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043">공개 변경</a></p>
 <h2 id="2026-12-05--설치물-카드-하단-보조-버튼-공개"><span class="heading-date">2026-12-05</span>설치물 카드 하단 보조 버튼 공개</h2>
 <p>테스트판 395에서 확정한 배치를 별 상세에 배포했다. 상태별 하단 행동, 전체 폭 구분선과 터치 영역을 <a href="design/components.html#card-footer-action">컴포넌트 가이드</a>에 기록했다. 다른 화면은 검토 대상으로만 살폈다. <a href="https://github.com/crazyjamy/dustgame/commit/01efead6a05f6d1293763db9e6694c7b0cd6abe1">공개 변경</a></p>
 <h2 id="2026-12-05--별-상세-카드-배경-수정"><span class="heading-date">2026-12-05</span>별 상세 카드 배경 수정</h2>
-<p>공개판 트리톤 화면에서 팝업과 세 항목이 같은 배경 토큰을 쓰던 문제를 수정했다. 팝업 바탕을 한 단계 낮춰 이야기·설치물·성장 카드가 구분된다. <a href="design/screens.html#star-profile-priority">화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/196484778377eb12dbf1a5a178f2fdf3d5119965">공개 게임 수정</a></p>
+<p>공개판 트리톤 화면에서 팝업과 세 항목이 같은 배경 토큰을 쓰던 문제를 수정했다. 팝업 바탕을 한 단계 낮춰 이야기·설치물·성장 카드가 구분된다. <a href="design/screens-history.html#star-profile-priority">화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/196484778377eb12dbf1a5a178f2fdf3d5119965">공개 게임 수정</a></p>
 <h2 id="2026-12-05--별-상세-공개-반영"><span class="heading-date">2026-12-05</span>별 상세 공개 반영</h2>
-<p>담당자의 공개 승인에 따라 테스트판에서 확정한 별 상세 배치를 공개 게임에 통합했다. 대사와 손길 안내를 먼저 표시하고 첫 만남 소개는 이야기 안으로, 계열·희귀도는 도감으로 옮겼다. 획득 퀘스트와 설치물 이름은 한 면에 두 줄로 구성했다. 성장·조합과 설치물 상세는 별도 팝업으로 열리며 손길 반응 때 아래 목록 위치를 유지한다. 테스트판 자동 검사 202개 통과. <a href="design/screens.html#star-profile-priority">화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/5943333206fe5b64e9f6d6e9a7a1c8ebdf50a1af">공개 게임 커밋</a></p>
+<p>담당자의 공개 승인에 따라 테스트판에서 확정한 별 상세 배치를 공개 게임에 통합했다. 대사와 손길 안내를 먼저 표시하고 첫 만남 소개는 이야기 안으로, 계열·희귀도는 도감으로 옮겼다. 획득 퀘스트와 설치물 이름은 한 면에 두 줄로 구성했다. 성장·조합과 설치물 상세는 별도 팝업으로 열리며 손길 반응 때 아래 목록 위치를 유지한다. 테스트판 자동 검사 202개 통과. <a href="design/screens-history.html#star-profile-priority">화면 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/5943333206fe5b64e9f6d6e9a7a1c8ebdf50a1af">공개 게임 커밋</a></p>
 <h2 id="2026-12-05--테스트판-별-소개-위치-조정"><span class="heading-date">2026-12-05</span>테스트판 별 소개 위치 조정</h2>
-<p>담당자가 승인한 배치에 따라 보유 별의 소개를 함께 쓴 이야기의 ‘첫 만남’으로 옮겼다. 솔라 Lv.3 상세에서 이야기로 진입해 확인했다. <a href="design/screens.html#star-profile-priority">화면 기준</a></p>
+<p>담당자가 승인한 배치에 따라 보유 별의 소개를 함께 쓴 이야기의 ‘첫 만남’으로 옮겼다. 솔라 Lv.3 상세에서 이야기로 진입해 확인했다. <a href="design/screens-history.html#star-profile-priority">화면 기준</a></p>
 <h2 id="2026-12-05--테스트판-별-상세-가독성-재점검"><span class="heading-date">2026-12-05</span>테스트판 별 상세 가독성 재점검</h2>
-<p>첨부 화면과 비교해 별과 대사를 먼저 배치하고 이야기·설치물·성장 행에 배경을 복원했다. 360px·390px에서 왜행성의 표시 순서를 확인했다. <a href="design/screens.html#star-profile-priority">화면 기준</a></p>
+<p>첨부 화면과 비교해 별과 대사를 먼저 배치하고 이야기·설치물·성장 행에 배경을 복원했다. 360px·390px에서 왜행성의 표시 순서를 확인했다. <a href="design/screens-history.html#star-profile-priority">화면 기준</a></p>
 <h2 id="2026-12-05--테스트판-별-상세-읽기-순서"><span class="heading-date">2026-12-05</span>테스트판 별 상세 읽기 순서</h2>
-<p>담당자의 읽기 우선순위 개선 요청에 따라 소개와 손길 안내를 모으고, 새 이야기와 성장 행동 뒤에 설치물·기록을 배치했다. 360px·390px에서 왜행성 상세와 성장·설치물 진입을 확인했다. <a href="design/screens.html#star-profile-priority">화면 기준</a></p>
+<p>담당자의 읽기 우선순위 개선 요청에 따라 소개와 손길 안내를 모으고, 새 이야기와 성장 행동 뒤에 설치물·기록을 배치했다. 360px·390px에서 왜행성 상세와 성장·설치물 진입을 확인했다. <a href="design/screens-history.html#star-profile-priority">화면 기준</a></p>
 <h2 id="2026-12-05--테스트판-388-별-상세-간격-검증"><span class="heading-date">2026-12-05</span>테스트판 388 별 상세 간격 검증</h2>
 <p>담당자의 가이드·토큰 대조 요청으로 별 상세, 성장·조합, 설치물 상세의 간격을 조정했다. 왜행성의 우주 전파 수신기에서 조건과 버튼 사이에 겹쳤던 여백을 정리했다. 360px·390px 브라우저에서 조건 라벨 간격 4px, 버튼 앞 12px, 버튼 높이 44px, 본문 좌우 16px와 가로 넘침 없음을 확인했다. 자동 테스트 202개 통과. <a href="design/screens.html">화면 기준</a></p>
 <h2 id="2026-12-05--테스트판-384-별-상세와-성장조합"><span class="heading-date">2026-12-05</span>테스트판 384 별 상세와 성장·조합</h2>
@@ -1193,17 +1193,17 @@
 <h2 id="2026-12-01--엽서와-아이콘-터치-반응-공개"><span class="heading-date">2026-12-01</span>엽서와 아이콘 터치 반응 공개</h2>
 <p>공개 빌드 <strong>1.13.81-4a17d0e8</strong>. 엽서 터치의 시작·해제·취소, 동작 줄이기, 아이콘 재생과 첫 탭 이동을 브라우저 에뮬레이션에서 확인했다. 자동 검사 26개 통과. 같은 소스를 iOS 앱에 동기화하고 iPhone 18 Pro 시뮬레이터 실행과 Release 아카이브 생성을 확인했다. App Store Connect 업로드는 Xcode 계정 접근 권한 부족으로 중단됐다. <a href="https://github.com/crazyjamy/dustgame/actions/runs/46604782026">공개 배포 기록</a></p>
 <h2 id="2026-12-01--도감-엽서와-별-고유색-카드-공개"><span class="heading-date">2026-12-01</span>도감 엽서와 별 고유색 카드 공개</h2>
-<p>모험·별자리 선택기, 장소 선택, 미수집 스위치, 완성 엽서 모아보기, 별 고유색 줄과 약한 반사광을 적용했다. 공개판의 엽서 제목, 별 소개, 항로 단서와 월간 진행 기록을 이어 쓴다. 공개 코드 자동 검사 26개 통과. 모바일 에뮬레이션에서 320px·615px 화면, 종류 전환, 모험과 월간 엽서 상세 열람 및 복귀, 필터 값 유지를 확인했다. <a href="design/screens.html#collection-postcard-tabs">디자인 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/5e9dced4b663a685ee858e0fe2f19c16820b9e78">공개 게임 변경</a></p>
+<p>모험·별자리 선택기, 장소 선택, 미수집 스위치, 완성 엽서 모아보기, 별 고유색 줄과 약한 반사광을 적용했다. 공개판의 엽서 제목, 별 소개, 항로 단서와 월간 진행 기록을 이어 쓴다. 공개 코드 자동 검사 26개 통과. 모바일 에뮬레이션에서 320px·615px 화면, 종류 전환, 모험과 월간 엽서 상세 열람 및 복귀, 필터 값 유지를 확인했다. <a href="design/screens-history.html#collection-postcard-tabs">디자인 기준</a> · <a href="https://github.com/crazyjamy/dustgame/commit/5e9dced4b663a685ee858e0fe2f19c16820b9e78">공개 게임 변경</a></p>
 <h2 id="2026-12-01--엽서-선택기와-필터-배치-비공개-테스트판"><span class="heading-date">2026-12-01</span>엽서 선택기와 필터 배치 (비공개 테스트판)</h2>
-<p>테스트 소스 <code>3a2ff650</code>에서 종류 선택기와 필터를 목록 폭에 맞췄다. 615px·320px 에뮬레이션에서 배치를 확인했다. 자동 검사 190개 통과. <a href="design/screens.html#collection-postcard-tabs">디자인 가이드</a></p>
+<p>테스트 소스 <code>3a2ff650</code>에서 종류 선택기와 필터를 목록 폭에 맞췄다. 615px·320px 에뮬레이션에서 배치를 확인했다. 자동 검사 190개 통과. <a href="design/screens-history.html#collection-postcard-tabs">디자인 가이드</a></p>
 <h2 id="2026-12-01--엽서-장소-선택과-미수집-스위치"><span class="heading-date">2026-12-01</span>엽서 장소 선택과 미수집 스위치</h2>
-<p>비공개 테스트 소스 <code>54cc0659</code>에 공통 선택 입력과 설정 스위치를 적용했다. 320px 화면에서 미수집 표시 전환, 장소 변경 후 결과, 종류 전환 뒤 선택 유지를 확인했다. 자동 검사 190개 통과. <a href="design/screens.html#collection-postcard-tabs">디자인 기준</a></p>
+<p>비공개 테스트 소스 <code>54cc0659</code>에 공통 선택 입력과 설정 스위치를 적용했다. 320px 화면에서 미수집 표시 전환, 장소 변경 후 결과, 종류 전환 뒤 선택 유지를 확인했다. 자동 검사 190개 통과. <a href="design/screens-history.html#collection-postcard-tabs">디자인 기준</a></p>
 <h2 id="2026-12-01--도감-엽서-탐색-단순화-비공개-테스트판"><span class="heading-date">2026-12-01</span>도감 엽서 탐색 단순화 (비공개 테스트판)</h2>
-<p>테스트 소스 <code>365998dc</code>를 배포했다. 도감의 엽서 메뉴 안에서 모험과 별자리를 한 줄로 선택한다. 모험의 필터를 접어 목록 공간을 확보했다. 320px 터치 화면에서 종류 전환, 닫은 뒤 복귀, 필터 적용 수를 확인했다. 키보드 방향키로 돌아와도 장소 선택을 유지한다. 자동 검사 190개 통과. <a href="design/screens.html#collection-postcard-tabs">디자인 기준</a></p>
+<p>테스트 소스 <code>365998dc</code>를 배포했다. 도감의 엽서 메뉴 안에서 모험과 별자리를 한 줄로 선택한다. 모험의 필터를 접어 목록 공간을 확보했다. 320px 터치 화면에서 종류 전환, 닫은 뒤 복귀, 필터 적용 수를 확인했다. 키보드 방향키로 돌아와도 장소 선택을 유지한다. 자동 검사 190개 통과. <a href="design/screens-history.html#collection-postcard-tabs">디자인 기준</a></p>
 <h2 id="2026-12-01--별자리-엽서를-도감으로-이동-비공개-테스트판"><span class="heading-date">2026-12-01</span>별자리 엽서를 도감으로 이동 (비공개 테스트판)</h2>
-<p>테스트판 <code>57c27c48</code>에서 보관함 앨범을 제거하고 모험 엽서 안에 별자리 엽서 탭을 추가했다. 320px에서 터치로 두 종류 열람과 복귀, 미완성 제외, 빈 목록을 확인했다. 키보드 화살표로 탭을 바꿔도 장소 필터가 유지됐다. 자동 검사 190개 통과. <a href="design/screens.html#collection-postcard-tabs">디자인 기준</a></p>
+<p>테스트판 <code>57c27c48</code>에서 보관함 앨범을 제거하고 모험 엽서 안에 별자리 엽서 탭을 추가했다. 320px에서 터치로 두 종류 열람과 복귀, 미완성 제외, 빈 목록을 확인했다. 키보드 화살표로 탭을 바꿔도 장소 필터가 유지됐다. 자동 검사 190개 통과. <a href="design/screens-history.html#collection-postcard-tabs">디자인 기준</a></p>
 <h2 id="2026-12-01--보관함-엽서-앨범-비공개-테스트판"><span class="heading-date">2026-12-01</span>보관함 엽서 앨범 (비공개 테스트판)</h2>
-<p>프로젝트 담당자의 요청으로 테스트 소스 <code>afb1a239</code>를 비공개 테스트 게임에 배포했다. 320px 모바일 터치 에뮬레이션에서 일반 보관함의 두 종류 엽서 열기와 복귀, 미완성 제외, 이전 기록 발신자 표시, 새로고침 후 보관, 빈 앨범 안내를 확인했다. DEV에서는 월간 엽서 미리보기를 열었다. 자동 검사 190개 통과. 실기기 확인은 미진행. <a href="design/screens.html#storage-postcard-album">디자인 가이드</a> · <a href="sources.html#storage-postcards">자료 목록</a></p>
+<p>프로젝트 담당자의 요청으로 테스트 소스 <code>afb1a239</code>를 비공개 테스트 게임에 배포했다. 320px 모바일 터치 에뮬레이션에서 일반 보관함의 두 종류 엽서 열기와 복귀, 미완성 제외, 이전 기록 발신자 표시, 새로고침 후 보관, 빈 앨범 안내를 확인했다. DEV에서는 월간 엽서 미리보기를 열었다. 자동 검사 190개 통과. 실기기 확인은 미진행. <a href="design/screens-history.html#storage-postcard-album">디자인 가이드</a> · <a href="sources.html#storage-postcards">자료 목록</a></p>
 <h2 id="2026-12-01--진행-목록과-루미-발견-카드-공개-11381-b32703e2"><span class="heading-date">2026-12-01</span>진행 목록과 루미 발견 카드 공개 (1.13.81-b32703e2)</h2>
 <p>테스트판 276의 루미 발견 카드 구성·단서 반짝임과 완료 카드 분리를 공개 게임에 반영했다. 나리의 별 부탁·설치물·관련 테마, 테마 도감, 은하계 성장 지도에도 적용한다. 공개 소스 테스트 26개와 루미의 제작·발견 상태 조합 64개를 검증했고 GitHub Pages 배포에 성공했다. <a href="https://github.com/crazyjamy/dustgame/actions/runs/46590537187">배포 기록</a></p>
 <h2 id="2026-12-01--진행-목록의-완료-카드-분리-테스트판-276"><span class="heading-date">2026-12-01</span>진행 목록의 완료 카드 분리 (테스트판 276)</h2>
@@ -1213,7 +1213,7 @@
 <h2 id="2026-12-01--발견-완료-장소-정렬-테스트판"><span class="heading-date">2026-12-01</span>발견 완료 장소 정렬 (테스트판)</h2>
 <p>프로젝트 담당자의 발견 카드 화면 코멘트를 반영했다. 가구 제작과 해당 장소의 발견을 모두 마친 카드는 진행 중 카드 뒤에 원래 장소 순으로 모은다. 완료 카드는 읽을 수 있는 비활성 색상과 무채색 가구 그림을 쓰고 행동 버튼을 표시하지 않는다. 제작 후에도 발견이 남은 장소는 진행 중에 둔다.</p>
 <h2 id="2026-12-01--루미-발견-카드-시각-위계-테스트판"><span class="heading-date">2026-12-01</span>루미 발견 카드 시각 위계 (테스트판)</h2>
-<p>발견 탭에서 장소와 가구 도안의 위계를 구분했다. 풀잎별·물방울별·달빛별 카드의 제목, 도안 단서와 재료, 남은 발견 및 조건을 수첩에서 확인했다. 테스트판 273 · 소스 8f054def · 자동 테스트 188개 통과. <a href="design/screens.html#nari-lumi-tabs">디자인 가이드</a></p>
+<p>발견 탭에서 장소와 가구 도안의 위계를 구분했다. 풀잎별·물방울별·달빛별 카드의 제목, 도안 단서와 재료, 남은 발견 및 조건을 수첩에서 확인했다. 테스트판 273 · 소스 8f054def · 자동 테스트 188개 통과. <a href="design/screens-history.html#nari-lumi-tabs">디자인 가이드</a></p>
 <h2 id="2026-12-01--ios-앱에-11381-5bcf25d8-반영"><span class="heading-date">2026-12-01</span>iOS 앱에 1.13.81-5bcf25d8 반영</h2>
 <p>프로젝트 담당자의 iOS 테스트 요청으로 공개 웹 빌드를 iOS 앱에 동기화하고 iPhone 18 Pro 시뮬레이터에서 빌드·실행했다. 첫 화면 표시를 확인했고 세부 조작은 미확인. 게임 저장소 커밋 없음. <a href="save-release-history.html#ios-5bcf25d8">상세</a></p>
 <h2 id="2026-12-01--링크-공유-미리보기-공개"><span class="heading-date">2026-12-01</span>링크 공유 미리보기 공개</h2>
@@ -1221,7 +1221,7 @@
 <h2 id="2026-12-01--복사-방지-기록과-최신-공개-빌드-확인"><span class="heading-date">2026-12-01</span>복사 방지 기록과 최신 공개 빌드 확인</h2>
 <p>프로젝트 담당자의 반영 요청에 따라 위키에 빠져 있던 게임 커밋 <code>f72b469</code>(글자·이미지 복사 방지, 별명 입력칸 예외)를 코드 기준으로 기록했다. 공개 주소의 버전 파일이 <strong>1.13.81-549dfa07</strong>인 것도 확인했다. 실제 플레이로 복사 방지를 검증하지는 않았다. <a href="design/principles.html#copy-guard">복사 방지</a> · <a href="save-release-history.html#public-549dfa07">공개 빌드 확인</a></p>
 <h2 id="2026-12-01--루미-수첩과-나리-임무-공개-반영"><span class="heading-date">2026-12-01</span>루미 수첩과 나리 임무 공개 반영</h2>
-<p>프로젝트 담당자의 최종 반영 요청에 따라 테스트 소스 <code>5b38a5f9</code>의 수첩 3탭, 직접 탐사 준비·귀환 기록, 나리 4탭과 통합 보상 배지, 탭 전환 시 반짝임 재시작 수정을 공개 게임에 통합했다. 공개 소스로 나리의 네 탭을 왕복하고 루미의 발견 카드, 별자리 달력, 직접 탐사 준비와 귀환 기록을 열었다. 공개 게임 자동 테스트 26개 통과. iPhone 실기기 확인은 미진행. <a href="https://github.com/crazyjamy/dustgame/commit/549dfa07486d912c70d301c12c1ae09fb104f082">공개 게임 변경</a> · <a href="currency-adventure-history.html#lumi-notebook">탐험 정책</a> · <a href="design/screens.html#nari-lumi-tabs">디자인 가이드</a></p>
+<p>프로젝트 담당자의 최종 반영 요청에 따라 테스트 소스 <code>5b38a5f9</code>의 수첩 3탭, 직접 탐사 준비·귀환 기록, 나리 4탭과 통합 보상 배지, 탭 전환 시 반짝임 재시작 수정을 공개 게임에 통합했다. 공개 소스로 나리의 네 탭을 왕복하고 루미의 발견 카드, 별자리 달력, 직접 탐사 준비와 귀환 기록을 열었다. 공개 게임 자동 테스트 26개 통과. iPhone 실기기 확인은 미진행. <a href="https://github.com/crazyjamy/dustgame/commit/549dfa07486d912c70d301c12c1ae09fb104f082">공개 게임 변경</a> · <a href="currency-adventure-history.html#lumi-notebook">탐험 정책</a> · <a href="design/screens-history.html#nari-lumi-tabs">디자인 가이드</a></p>
 <h2 id="2026-12-01--나리의-오늘과-홈-보상-배지-테스트판"><span class="heading-date">2026-12-01</span>나리의 오늘과 홈 보상 배지 (테스트판)</h2>
 <p>프로젝트 담당자가 승인한 4탭 개편을 테스트판 <code>8dcf7a5f</code>에 반영했다. 홈과 오늘에서 설치물·은하계 챕터·별 부탁 보상을 함께 집계한다. 준비된 저장으로 설치물과 챕터 수령, 별 부탁 완료와 반짝이 수령, 재접속 후 수령 상태 보존, 마지막 수령 후 배지 해제, 특정 설치물 바로가기를 확인했다. 320px에서 한·영 네 탭의 동일 너비와 가로 넘침 없음, 영문 부탁을 확인했다. 자동 테스트 188개 통과. <a href="design/index.html">디자인 가이드</a> · 테스트 게임 (주소 비공개)</p>
 <h2 id="2026-12-01--직접-탐사-레이아웃-테스트판-수정"><span class="heading-date">2026-12-01</span>직접 탐사 레이아웃 테스트판 수정</h2>

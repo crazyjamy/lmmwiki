@@ -251,7 +251,7 @@
 <li>미획득 설치물의 본문과 화살표는 획득 퀘스트를 연다. 작은 이야기는 목록에서 <a href="../sources.html#shop-story-keep">별도 책 버튼으로 바로 연다</a>. 책 버튼은 44×44px로 두고 본문에서 8px 띄운다.</li>
 <li>별빛 공방 입구는 현재 공간의 지평선을 보여 준다. 지평선 위에 <a href="../sources.html#shop-cover-edge">공통 카드 테두리</a>를 표시한다. 안쪽 1px, 불투명도 5%, 모서리 반경 16px을 유지한다. 공방 배경을 장착하면 레벨 빛을 30%로 낮춘다. Lv.10 전에는 성장 지도를, 해금 후에는 공방을 연다.</li>
 </ul>
-<p><a href="screens.html#shop-tabs-clear">탭 상태별 화면</a> · <a href="screens.html#shop-horizon">설치물과 공방 비교</a> · <a href="../sources.html#shop-guide-check">통합 점검</a></p>
+<p><a href="screens-history.html#shop-tabs-clear">탭 상태별 화면</a> · <a href="screens-history.html#shop-horizon">설치물과 공방 비교</a> · <a href="../sources.html#shop-guide-check">통합 점검</a></p>
 <p><a id="keyboard-controls"></a></p>
 <h3 id="키보드-조작--공개-60-확인">키보드 조작 · 공개 60 확인</h3>
 <div class="table-wrap"><table>
@@ -324,8 +324,8 @@
 </tbody>
 </table></div>
 <p><strong>표현</strong> 카드 양 끝을 잇는 구분선에 <code>--color-border-subtle</code>을 사용한다. 1px 선을 세로 0.5배로 표시한다. 하단 행 전체를 터치할 수 있게 하고 최소 높이는 <code>--size-reading-target</code>(44px)로 설정한다. 행동 문구는 <code>--color-action-primary</code>로 가운데 정렬한다. 화살표는 윗행에만 둔다. 하단 행동이 없으면 구분선과 하단 여백도 함께 생략한다.</p>
-<p><strong>사용 예시</strong> 다음 별의 단서를 확인하는 주 버튼 아래에는 ‘다른 친구 추천받기’를 둔다. 은하계 확장 카드에는 ‘첫 은하계의 이야기 읽기’, 관련 테마 목록에는 ‘모든 테마 보기’, 날짜별 이야기 카드에는 ‘모은 별자리 이야기 보기’를 둔다. 본문 여백은 콘텐츠에만 적용하고 보조 버튼은 카드의 직접 자식으로 배치해 구분선이 양 끝에 닿도록 한다. <a href="screens.html#nari-lumi-cards">화면별 배치</a></p>
-<p><strong>보관함 적용</strong> 일반 설치물과 탐험 제작 가구의 ‘가구 상세’는 ‘모든 테마 보기’와 같은 하단 행을 쓴다. 상태에 따라 바뀌는 회수·설치 버튼은 머리글에 둔다. <a href="screens.html#owned-furniture-cards">보유 설치물 카드</a></p>
+<p><strong>사용 예시</strong> 다음 별의 단서를 확인하는 주 버튼 아래에는 ‘다른 친구 추천받기’를 둔다. 은하계 확장 카드에는 ‘첫 은하계의 이야기 읽기’, 관련 테마 목록에는 ‘모든 테마 보기’, 날짜별 이야기 카드에는 ‘모은 별자리 이야기 보기’를 둔다. 본문 여백은 콘텐츠에만 적용하고 보조 버튼은 카드의 직접 자식으로 배치해 구분선이 양 끝에 닿도록 한다. <a href="screens-history.html#nari-lumi-cards">화면별 배치</a></p>
+<p><strong>보관함 적용</strong> 일반 설치물과 탐험 제작 가구의 ‘가구 상세’는 ‘모든 테마 보기’와 같은 하단 행을 쓴다. 상태에 따라 바뀌는 회수·설치 버튼은 머리글에 둔다. <a href="screens-history.html#owned-furniture-cards">보유 설치물 카드</a></p>
 <p><strong>다른 버튼과의 구분</strong> 카드 전체가 한 목적지로 연결되면 화살표가 있는 단일 행을 쓴다. 반복 목록에서 개별 항목에 속한 링크는 해당 항목 옆에 둔다. 보상 수령·제작처럼 화면의 주된 행동에는 해당 기능의 실행 버튼을 쓴다.</p>
 <p><a id="comp-sec-529"></a></p>
 <h3 id="아이콘이-있는-목록-버튼">아이콘이 있는 목록 버튼</h3>
@@ -338,7 +338,7 @@
 <ul>
 <li>후속: 신규 시각 컴포넌트 없이 기존 mission/room/chapter 카드 재사용. 성장 지도와 오늘 행에서 실제 자동 해금과 이야기 보상 분리, 읽기 화면에는 이야기 보상 설명 역할과 기존 보상 버튼 사용. 초기 무료 관측 목표와 튜토리얼 CTA 중복 생략. <a href="https://github.com/crazyjamy/dustgame/commit/efc9ff290ccd463f3a29c38c411e1696bc8e6d44">테스트 efc9ff2</a> · <a href="../log-2026-12-11.html#galaxy-story-copy-20261213">검증</a>.</li>
 </ul>
-<p>기존 mission-section, card 표면·title/meta/action, storyStep, 공통 팝업과 별모빌 보유 설치물 카드의 footer action을 재사용. 카드 안에 카드 추가 금지. 오늘 탭 외부 여백만 공통 패널 토큰으로 조정하며 새 색상·글꼴·보상 버튼 스타일을 만들지 않는다. 동일 목표 CTA를 반복하지 않되, 미완료 조건과 읽기 진입은 유지한다. 완료 카드가 제거된 후에는 오늘 목표 그룹으로 포커스를 복원한다. 보관함의 기존 별모빌 설치/보관과 엽서 힌트 기능은 유지한다. 실제 PC 진행/완료 뒤 포커스와 배치/보관 중 다시 읽기 확인. 모바일·영문 실화면 잔여. <a href="../log-2026-12-11.html#shelter-qa-20261213">후속 QA</a>. 공개 게임 미반영. <a href="screens.html#shelter-story-20261213">화면 기준</a> · <a href="../log-2026-12-11.html#shelter-story-20261213">검증</a>.</p>
+<p>기존 mission-section, card 표면·title/meta/action, storyStep, 공통 팝업과 별모빌 보유 설치물 카드의 footer action을 재사용. 카드 안에 카드 추가 금지. 오늘 탭 외부 여백만 공통 패널 토큰으로 조정하며 새 색상·글꼴·보상 버튼 스타일을 만들지 않는다. 동일 목표 CTA를 반복하지 않되, 미완료 조건과 읽기 진입은 유지한다. 완료 카드가 제거된 후에는 오늘 목표 그룹으로 포커스를 복원한다. 보관함의 기존 별모빌 설치/보관과 엽서 힌트 기능은 유지한다. 실제 PC 진행/완료 뒤 포커스와 배치/보관 중 다시 읽기 확인. 모바일·영문 실화면 잔여. <a href="../log-2026-12-11.html#shelter-qa-20261213">후속 QA</a>. 공개 게임 미반영. <a href="screens-history.html#shelter-story-20261213">화면 기준</a> · <a href="../log-2026-12-11.html#shelter-story-20261213">검증</a>.</p>
 <p><a id="farewell-memories-20261213"></a></p>
 <h3 id="2026-12-13--배웅한-별의-추억과-재초대-카드-공개-반영"><span class="heading-date">2026-12-13</span>배웅한 별의 추억과 재초대 카드 (공개 반영)</h3>
 <ul>
@@ -348,7 +348,7 @@
 <li>마지막 관측 진입은 별 상세의 <code>profileRow</code> 카드(날짜 meta, 이름·마지막 관측 제목, 우측 이동 아이콘)로 연결한다. 배웅하기와 재초대는 공통 secondary 버튼, 최소 44px 터치 영역, 관련 요소 8px / 액션 12px / 구역 24px 토큰을 적용한다. 빈 자리 부족·비활성 상태와 기존 안내를 유지한다.</li>
 <li>배웅·재초대 조건, 기록 원문, 보상, 보유 UID, 저장 형식은 변경하지 않는다. 독립 스타일이나 PC/모바일 전용 색상·모션을 만들지 않는다.</li>
 </ul>
-<p><a href="screens.html#farewell-memories-20261213">화면별 기준</a> · <a href="../log-2026-12-11.html#farewell-memories-public-20261213">공개 검증</a> · <a href="../log-2026-12-11.html#farewell-memories-20261213">테스트 기록</a>.</p>
+<p><a href="screens-history.html#farewell-memories-20261213">화면별 기준</a> · <a href="../log-2026-12-11.html#farewell-memories-public-20261213">공개 검증</a> · <a href="../log-2026-12-11.html#farewell-memories-20261213">테스트 기록</a>.</p>
 <p><a id="shared-card-scale-20261213"></a></p>
 <h3 id="2026-12-13--공통-카드이야기-행-눌림-스케일-공개-반영"><span class="heading-date">2026-12-13</span>공통 카드·이야기 행 눌림 스케일 (공개 반영)</h3>
 <p>혜린님의 공개 iPhone 친구 기록 캡처와 스케일 누락 제보에 따라 기존 그룹 행의 scale 1 예외를 폐지한다. PC/모바일 모두 동일한 카드/행 상태이며 테스트판과 공개판에 반영한다.</p>
@@ -396,7 +396,7 @@
 <li>장착 테마의 배경·별빛·빛 효과·테두리 합성은 기존 skyArt/현재 공간 wardrobe를 재사용한다. 미장착 배경은 기존 라일락 표지를 유지한다. 테마 위에 큰 고리 행성 일러스트를 겹치지 않는다.</li>
 <li>입구의 고리 행성 표징은 제목 옆 기존 planet 선형 아이콘(공통 기본 아이콘 크기)으로 표현한다. 왼쪽 제목·메타 정보, 오른쪽 이동 아이콘과 별도 테마 표시 여백을 그리드로 분리한다. 별도의 꾸밈용 카드나 고정 높이를 추가하지 않는다.</li>
 <li>공통 반경·표면·간격·제목/메타·최소 높이(<code>--size-cover-min</code>)·텍스트 색·유리 표면 토큰을 유지한다. 글자 왼쪽에만 점진적인 어두운 면을 적용하여 테마의 오른쪽 영역을 드러낸다. 긴 문구는 줄바꿈한다.</li>
-<li>공방 입장·해금·구매·장착·저장 규칙과 실제 공방 미리보기/은하계 배경은 변경하지 않는다. <a href="screens.html#studio-cover-20261213">화면</a> · <a href="../log-2026-12-11.html#studio-cover-20261213">검증</a>.</li>
+<li>공방 입장·해금·구매·장착·저장 규칙과 실제 공방 미리보기/은하계 배경은 변경하지 않는다. <a href="screens-history.html#studio-cover-20261213">화면</a> · <a href="../log-2026-12-11.html#studio-cover-20261213">검증</a>.</li>
 </ul>
 <h3 id="2026-12-13--친구와의-기록-카드-테스트판"><span class="heading-date">2026-12-13</span>친구와의 기록 카드 (테스트판)</h3>
 <p>친구와의 기록은 성장 이야기와 같은 <code>storyRow</code> 개별 카드로 표시한다. 친구 후일담과 첫 만남은 각각 자신의 읽음 상태와 진입 동작을 유지한다. 카드 내부로 포커스가 이동해도 누름 효과를 유지하고, 손을 떼거나 스크롤하거나 창이 포커스를 잃으면 해제한다. 나리 별 단서의 남은 별 안내는 공통 패널 여백을 사용하고, 배웅한 별 카드는 별 번호를 표시한다.</p>
@@ -404,7 +404,7 @@
 <p><a id="memory-reading-15"></a></p>
 <h4 id="추억-카드와-이야기-읽기-영역--2026-12-15-공개판">추억 카드와 이야기 읽기 영역 · 2026-12-15 공개판</h4>
 <p>좋아하는 자리의 추억과 친구와의 기록은 같은 독립 카드 행을 사용한다. 각 행 전체로 기록 한 편을 열고, 기록이 없는 구역에는 빈 상태 안내를 표시한다. 읽기 화면은 제목, 본문 스크롤 영역, 회차 이동 바를 서로 다른 행에 배치한다. 친구 상세보기는 본문 아래에 두고, 하단 가운데 버튼으로 목록과 포커스를 복원한다. 명조 본문은 최대 폭 38rem, 줄간격 1.75로 표시하고 공통 이야기 본문이 세 문장 이상이면 두 문장 단위로 여백을 둔다.</p>
-<p><a href="../log-2026-12-11.html#reading-public31">공개 31 변경 기록</a> · <a href="screens.html#star-gift-public31">선물 선택과 설치물 카드</a></p>
+<p><a href="../log-2026-12-11.html#reading-public31">공개 31 변경 기록</a> · <a href="screens-history.html#star-gift-public31">선물 선택과 설치물 카드</a></p>
 <p><a id="reader-actions-73"></a></p>
 <h4 id="후일담의-목록-버튼--7-3-공개판">후일담의 목록 버튼 · 7-3 공개판</h4>
 <p>후일담에서 ‘함께 쓴 이야기’ 목록은 하단 탐색의 가운데 버튼으로 연다. 본문에는 해당 별을 은하계에서 만나는 행동을 둔다. 친구 기록의 ‘상세보기’는 그 친구의 개별 프로필을 여는 행동이므로 유지한다. <a href="../log-2026-12-11.html#mobile-73">테스트 검증</a> · <a href="../log-2026-12-11.html#mobile-73-public">공개판 확인</a>.</p>
@@ -417,7 +417,7 @@
 <p>선택된 앨범 탭을 다시 눌러도 현재 목록 페이지와 스크롤 위치를 유지한다. 앨범 목록에서 연 상세 화면에는 공통 이전·이야기 목록·다음 탐색을 둔다. 상단에서 같은 앨범 목록으로 돌아가는 뒤로가기 버튼은 생략하고 닫기는 유지한다. 목록 버튼과 브라우저 뒤로가기로 진입한 목록 페이지에 복귀한다. <a href="../log-2026-12-11.html#mobile-75">모바일 점검</a>.</p>
 <p><a id="shared56"></a></p>
 <h3 id="2026-12-12--5-6-공통-역할과-우선순위-테스트판"><span class="heading-date">2026-12-12</span>5-6 공통 역할과 우선순위 (테스트판)</h3>
-<p><a href="screens.html#shared56">화면별 적용</a> · <a href="../log-2026-12-11.html#shared56">검증</a></p>
+<p><a href="screens-history.html#shared56">화면별 적용</a> · <a href="../log-2026-12-11.html#shared56">검증</a></p>
 <ul>
 <li>여러 항목을 묶는 구역 제목은 data-section-title과 --type-section-title(18px)을 사용한다. 항목 제목은 title(16px), 설명은 description(14px), 시간·분류·보유량은 meta(12px)로 구분한다.</li>
 <li>공통 action과 footer는 최소 44px이다. action-large가 함께 지정된 버튼은 --size-action-large(48px)를 유지한다. record-list-divided의 안쪽 행은 row로 배경을 제거해도 사이 구분선을 유지한다.</li>
@@ -482,8 +482,8 @@
 <p>새 카드 소유 요소에는 <code>data-card-surface</code> 역할을 명시한다. <code>card</code> 독립 raised, <code>group</code> 그룹 바깥 한 장, <code>muted</code> panel 미발견, <code>surface</code> 맥락 배경 유지(작성자 관측 노트), <code>row</code> 그룹 내부 무테두리. 공통 외곽 5% 1px inset 색상 토큰은 color-tokens.css <code>--color-card-edge</code>, 역할 스타일은 card-surfaces.css. 라운드 16px, 기존 패딩/레이아웃/행동 훅 유지. 기존 .needs-review/.progress-complete/.is-new/aria 선택 상태와 원화·엽서 아트는 예외 보존. recordGroup 네 번째 인자 group은 카드 소유 그룹에만 사용. 신규 화면에 화면별 선택자를 추가하지 않고 역할을 지정. 1단계에서는 이전 선택자를 호환 어댑터로 남겼으나, 위 2단계에서 제거했다. 별 상세 star-link/favorite/news 및 나리 별 단서/은하계 진행도 누락 해결, 기존 역할·레이아웃 상태 유지.</p>
 <p><a href="https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291">테스트 커밋 c6b7e03</a> · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경.</p>
 <p>테스트 웹 실제 PC에서 도감 50종(2종 발견/48종 미발견), 별 상세의 이야기·성장 독립 카드, 좋아하는 설치물 그룹과 내부 행, 보관함 그룹/행·보유 설치물 3개, 상점 설치물 17개 및 재화·확장·모아, 생활 수첩, 나리 오늘/별 단서/은하계 성장, 루미 탐험/별자리 및 노트의 계산 스타일 확인. 외곽 1px inset rgba(163,175,188,.05), 독립/그룹 radius 16px, 내부 row edge none·투명. 390×844 CSS viewport에서 별 상세/나리 진행도 및 별 단서 확인(대표 카드 폭 358px, 확인한 별 상세·진행도 가로 넘침 없음), 원래 viewport 복원. 실제 iOS/Android 실기기, 영문/360·430px, 모든 하위 상태 및 나머지 레거시 화면은 미검증. 일반 저장 골드155·반짝이8 유지; 게임 규칙/저장 파일 변경 없음.</p>
-<p>2026-12-10 · <a href="screens.html#record-tab-states">기록 탭 4개 상태</a>: 없는 보상/이야기 그룹은 제목과 여백까지 제거, 일지와 더 보기 버튼은 공통 기록 행/버튼 사용. <a href="screens.html#gift-motion-preview">감정 검증 화면</a>은 기존 별 초상·44px 조작 기준을 재사용한다. 표정 재생은 별 상세의 리스트/카드 레이아웃을 이동시키지 않도록 고정 무대에 한정; 실제 선물/장식 선택 컴포넌트는 <a href="screens.html#gift-ornament-ui-review">검토안</a>이며 별도 승인 전 신규 공개 컴포넌트 아님.</p>
-<p>검토 중 · <a href="screens.html#gift-ornament-ui-review">선물 및 장식 선택 팝업의 상태/모바일 화면 가이드</a>. 기존 공통 팝업과 버튼 재사용, 인라인 부족 안내, 선택/보유/장착 상태 구분. 신규 컴포넌트 확정 아님.</p>
+<p>2026-12-10 · <a href="screens-history.html#record-tab-states">기록 탭 4개 상태</a>: 없는 보상/이야기 그룹은 제목과 여백까지 제거, 일지와 더 보기 버튼은 공통 기록 행/버튼 사용. <a href="screens-history.html#gift-motion-preview">감정 검증 화면</a>은 기존 별 초상·44px 조작 기준을 재사용한다. 표정 재생은 별 상세의 리스트/카드 레이아웃을 이동시키지 않도록 고정 무대에 한정; 실제 선물/장식 선택 컴포넌트는 <a href="screens-history.html#gift-ornament-ui-review">검토안</a>이며 별도 승인 전 신규 공개 컴포넌트 아님.</p>
+<p>검토 중 · <a href="screens-history.html#gift-ornament-ui-review">선물 및 장식 선택 팝업의 상태/모바일 화면 가이드</a>. 기존 공통 팝업과 버튼 재사용, 인라인 부족 안내, 선택/보유/장착 상태 구분. 신규 컴포넌트 확정 아님.</p>
 <p>2026-12-09 공개 동기화: 부재 중 기록의 기본 아이콘은 zZ(내부 55% 스케일), 일반 이야기는 책, 별의 초상화가 있으면 초상화를 우선한다. 모바일 수첩 탭 숨김/복귀에는 공통 모션 토큰을 사용하며 감소된 모션 설정을 존중한다. <a href="../log-2026-12-01.html#public-dec09-notebook-sync">변경 기록</a>.</p>
 <p>2026-12-09 공개 웹 반영: 날짜별 수집/별자리 상세, 공통 기록 그룹·알림 행·아코디언, 행동 버튼 및 나리 미션 행의 아래 테스트판 기록을 공개 기준으로 적용한다. <a href="https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de">공개 커밋</a>.</p>
 <p><a id="blueprint-materials"></a></p>
@@ -521,7 +521,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><a href="screens.html#collection-expedition">수집과 탐험 기록</a> · <a href="https://github.com/crazyjamy/dustgame/commit/876c1a9">스탬프 상태</a> · <a href="https://github.com/crazyjamy/dustgame/commit/f2d0901">버튼 간격</a> · <a href="https://github.com/crazyjamy/dustgame/commit/4fc75bd">버튼 규격</a></p>
+<p><a href="screens-history.html#collection-expedition">수집과 탐험 기록</a> · <a href="https://github.com/crazyjamy/dustgame/commit/876c1a9">스탬프 상태</a> · <a href="https://github.com/crazyjamy/dustgame/commit/f2d0901">버튼 간격</a> · <a href="https://github.com/crazyjamy/dustgame/commit/4fc75bd">버튼 규격</a></p>
 <p><a id="comp-sec-636"></a></p>
 <h3 id="반복-행-카드-그룹-2026-12-09-테스트판">반복 행 카드 그룹 (2026-12-09 테스트판)</h3>
 <p>동일 목적의 반복 목록은 공유 카드 배경 한 개 안에 행으로 표시한다. 나리의 부탁과 받을 보상은 기존 섹션 배경을 재사용하고, 설치물 퀘스트는 진행/완료별 공유 표면, 보관 별은 단일 공유 표면을 사용한다. 완료 항목은 별도 제목으로 구분하고 보상 가능 항목의 기존 보상 강조를 유지한다. 보관함은 좁은 폭에서 개별 버튼을 아래로 배치하고 넓은 폭에서 우측 정렬한다. 서로 다른 설치물 상세·탐험지처럼 독립 정보와 행동이 많은 카드는 별도로 유지한다. 서울/다른 하늘 비교의 한 카드와 구분선, 공통 관측 노트 유지. 기존 44/48px 버튼 및 저장/보상 규칙 유지.</p>
@@ -680,7 +680,7 @@
 <p>2026-12-14. 하단에 44px 원형 이전·다음 버튼과 ‘이야기 목록 / 현재 편수’ 캡슐을 고정한다. 가운데를 누르면 해당 이야기 목록으로 이동한다. 첫 편의 이전, 마지막 편의 다음은 자리를 유지하며 native disabled 상태로 표시한다. 한 편이면 양쪽 모두 비활성이고 목록은 사용할 수 있다. 세 버튼 각각에만 유리 표면과 16px 배경 블러를 적용한다. <a href="../log-2026-12-11.html#reader-capsule">검증</a></p>
 <p><a id="story-chapter-row"></a></p>
 <h3 id="이야기-진행선과-행">이야기 진행선과 행</h3>
-<p>열린 편은 채운 점과 책 아이콘, 잠긴 편은 빈 점과 자물쇠로 구분한다. 행에는 제목과 읽기 상태 또는 해금 조건을 표시한다. 모바일에서 열린 편과 잠긴 편은 같은 좌우 여백을 사용한다. 본문을 여는 행, 구간을 펼치는 행, 조건을 달성하는 행동 버튼은 각각 독립적으로 조작할 수 있다. <a href="screens.html#story-chapter-list">화면별 적용 기준</a></p>
+<p>열린 편은 채운 점과 책 아이콘, 잠긴 편은 빈 점과 자물쇠로 구분한다. 행에는 제목과 읽기 상태 또는 해금 조건을 표시한다. 모바일에서 열린 편과 잠긴 편은 같은 좌우 여백을 사용한다. 본문을 여는 행, 구간을 펼치는 행, 조건을 달성하는 행동 버튼은 각각 독립적으로 조작할 수 있다. <a href="screens-history.html#story-chapter-list">화면별 적용 기준</a></p>
 <p><a id="dialog-navigation"></a></p>
 <h3 id="팝업-헤더의-와---공개-기준">팝업 헤더의 ←와 × · 공개 기준</h3>
 <p>2026-12-23 프로젝트 담당자 요청. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/b8e22e7a477a56b3f1580e6f8d5044efe06fc138">b8e22e7</a>에 적용한 뒤 담당자 승인을 받아 <a href="../release-history.html#public72">공개 72</a>로 배포했다. 아래 문서의 날짜별 기록과 다르면 이 기준을 따른다.</p>
@@ -922,7 +922,7 @@
 <li>미래 상세비용 3열 표는 기존 본문 14px/메타 12px 및 숫자 고정 폭, 레벨 왼쪽·별/가구 가운데·확장 비용 오른쪽, PC 23/25/52%, 모바일 25/26/49%를 유지한다. 현재·지난·바로 다음 레벨 행은 생성하지 않는다.</li>
 <li>정보만 변경하며 실제 해금·비용·보상·저장 처리나 나리 축약형은 변경하지 않는다. 새로운 색상/크기/카드를 별도 정의하지 않는다.</li>
 </ul>
-<p>기준/최종 수정일 2026-12-13 · <a href="screens.html#growth-map-focus-20261213">화면별 기준</a> · <a href="https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/COMPONENT-GUIDE.md">게임 컴포넌트 가이드</a> · <a href="../log-2026-12-11.html#growth-map-focus-public-20261213">공개 검증</a>.</p>
+<p>기준/최종 수정일 2026-12-13 · <a href="screens-history.html#growth-map-focus-20261213">화면별 기준</a> · <a href="https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/COMPONENT-GUIDE.md">게임 컴포넌트 가이드</a> · <a href="../log-2026-12-11.html#growth-map-focus-public-20261213">공개 검증</a>.</p>
 <h3 id="2026-12-09--pc-반응형-레이아웃과-성장-지도"><span class="heading-date">2026-12-09</span>PC 반응형 레이아웃과 성장 지도</h3>
 <ul>
 <li>공통 일반 콘텐츠 팝업은 데스크톱 640px 너비와 최대 700px 높이(가용 높이 이내), 모바일 767px 이하 전체 화면 기준을 유지한다. PC 본문은 최소 인라인 너비 0으로 콘텐츠 넘침을 방지한다.</li>
@@ -975,7 +975,7 @@
 <p>성장 지도는 구간 제목과 상태를 한 줄에 놓고 구간 사이를 8px 띄운다. 단계별 자리 수와 반짝이 비용은 세 열의 표에서 비교한다. 레벨은 왼쪽, 수치는 오른쪽에 정렬한다. 현재 레벨에는 ‘현재’를 붙이고 아직 열리지 않은 구간에는 잠금 아이콘을 표시한다. 잠긴 구간도 펼쳐서 비용을 미리 볼 수 있다.</p>
 <p><a id="map-reading-navigation"></a></p>
 <h4 id="전체-성장-지도에서-별빛-임무로-이동--2026-12-12-공개-반영">전체 성장 지도에서 별빛 임무로 이동 · 2026-12-12 공개 반영</h4>
-<p>기존 가운데 정렬의 작은 문자 화살표를 공통 <code>uiIcon('previous')</code>(20px)와 목적지를 드러내는 '별빛 임무로 돌아가기' / 'Back to Starlight Missions' 텍스트 버튼으로 교체한다. 본문 시작선에 왼쪽 정렬, <code>--text-body</code>(14px), <code>--size-reading-target</code>(44px), <code>--space-related</code>(8px), 링크·호버·키보드 포커스 색 토큰을 사용한다. 해당 동작은 이전 화면 스택이 아니라 나리 은하계 성장 탭으로 연결되는 기존 문맥 이동이다. 설정에서 진입한 경우는 기존 공통 헤더의 실제 뒤로가기만 표시한다. 닫기와 중복 목적지 버튼 금지. <a href="screens.html#map56">성장 지도 화면 기준</a> · <a href="../log-2026-12-11.html#map-reading-20261212">테스트 검증</a> · <a href="../log-2026-12-11.html#map-reading-public-20261212">공개 검증</a>.</p>
+<p>기존 가운데 정렬의 작은 문자 화살표를 공통 <code>uiIcon('previous')</code>(20px)와 목적지를 드러내는 '별빛 임무로 돌아가기' / 'Back to Starlight Missions' 텍스트 버튼으로 교체한다. 본문 시작선에 왼쪽 정렬, <code>--text-body</code>(14px), <code>--size-reading-target</code>(44px), <code>--space-related</code>(8px), 링크·호버·키보드 포커스 색 토큰을 사용한다. 해당 동작은 이전 화면 스택이 아니라 나리 은하계 성장 탭으로 연결되는 기존 문맥 이동이다. 설정에서 진입한 경우는 기존 공통 헤더의 실제 뒤로가기만 표시한다. 닫기와 중복 목적지 버튼 금지. <a href="screens-history.html#map56">성장 지도 화면 기준</a> · <a href="../log-2026-12-11.html#map-reading-20261212">테스트 검증</a> · <a href="../log-2026-12-11.html#map-reading-public-20261212">공개 검증</a>.</p>
 </main>
 <aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#현재-기준--2026-12-18">현재 기준 · 2026-12-18</a></li><li><a href="#디자인-자동-검사">디자인 자동 검사</a></li><li><a href="#컴포넌트-상태와-재사용-패턴">컴포넌트 상태와 재사용 패턴</a></li><li><a href="#버튼">버튼</a></li><li><a href="#카드--그룹-행--보상-칩">카드 · 그룹 행 · 보상 칩</a></li><li><a href="#이야기-목록과-읽기">이야기 목록과 읽기</a></li><li><a href="#탐험-출발과-귀환">탐험 출발과 귀환</a></li><li><a href="#팝업--설정--첫-안내">팝업 · 설정 · 첫 안내</a></li><li><a href="#기록-목록--아코디언--날짜별-별자리">기록 목록 · 아코디언 · 날짜별 별자리</a></li><li><a href="#성장-지도--이동--pc-배치">성장 지도 · 이동 · PC 배치</a></li></ul></aside>
 </div>

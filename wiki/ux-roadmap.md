@@ -52,12 +52,12 @@
 | 5-2 · 설치물 강화 비용·효과·이야기 | 공개 반영 | [표시 기준](room-furniture-history.md#upgrade-52) · [강화·재접속](log-2026-12-11.md#upgrade-52) |
 | 5-3 · 장식 비교·제작·재장착 | 공개 반영 | [장식 관리](room-furniture-history.md#ornaments-53) · [온실·행성 고리 검증](log-2026-12-11.md#ornaments-53) |
 | 5-4 · 공간 이동·분산과 선호 가구 | 공개 반영 | [배치 기준](room-furniture-history.md#zones-54) · [분산·재접속](log-2026-12-11.md#zones-54) |
-| 5-5 · 은하계 확장과 성장 이야기 | 공개 반영 | [확장 결과](design/screens.md#growth-55) · [이야기와 보상](log-2026-12-11.md#growth-55) |
+| 5-5 · 은하계 확장과 성장 이야기 | 공개 반영 | [확장 결과](design/screens-history.md#growth-55) · [이야기와 보상](log-2026-12-11.md#growth-55) |
 | 5-6 · 설치물과 성장 통합 검증 | 로컬 360px 단일 저장 확인 | [제작부터 귀환 보상까지](log-2026-12-11.md#integration-56) · 다음은 6단계 성장 구간별 수입과 지출 비교 |
 | 6 · 장기 성장 및 경제 | 공개 완료 | 성장 단계별 생산·소비·잉여와 선택지 |
 | 6-1 · 성장 구간별 수입과 지출 | 공개 코드 24개 조건 점검 | [골드 수입과 확장·강화 비교](currency-adventure-history.md#economy-61) · 다음은 후반 소수 배치와 최고 레벨 소비 경로 |
 | 6-2 · 마지막 확장과 최고 레벨 소비 경로 | 공개 코드 360px 화면 확인 | [반짝이 확장·공방 구매·보관 가구 강화](currency-adventure-history.md#economy-62) · 6-3 후보는 최고 레벨 지도에서 보유 설치물로 연결 |
-| 6-3 · 최고 레벨에서 보유 설치물로 이동 | 공개 반영 | [버튼 표시 기준](design/screens.md#economy-63) · [온실 강화 및 한영 재접속 검증](log-2026-12-11.md#economy-63) |
+| 6-3 · 최고 레벨에서 보유 설치물로 이동 | 공개 반영 | [버튼 표시 기준](design/screens-history.md#economy-63) · [온실 강화 및 한영 재접속 검증](log-2026-12-11.md#economy-63) |
 | 6-4 · 마지막 확장과 소비 통합 검증 | 로컬 360px 한영 확인 | [두 결제 경로·가구 강화·공방·새 탭 복원](currency-adventure-history.md#economy-64) |
 | 6-5 · 공개 후보 통합 검증 및 배포 | 공개 완료 | [최종 확장과 설치물 관리 공개 검증](log-2026-12-11.md#economy-65) |
 | 7 · 전체 UX·디자인 시스템·모바일 | 진행 중 | 공통 컴포넌트·토큰 및 iOS·Android 터치·스크롤·안전 영역 |
@@ -219,7 +219,7 @@
 
 ##### 14-5 결과 · 2026-12-22 · 테스트판
 
-> 후속 변경 · 아래는 공개 69 당시 결과다. 이후 모바일 별 선택 창도 아이콘만 쓰기로 했다. [현재 표시 기준](design/screens.md#qa026)과 [QA-026 진행 상태](qa.md#issues)를 먼저 확인한다.
+> 후속 변경 · 아래는 공개 69 당시 결과다. 이후 모바일 별 선택 창도 아이콘만 쓰기로 했다. [현재 표시 기준](design/screens-history.md#qa026)과 [QA-026 진행 상태](qa.md#issues)를 먼저 확인한다.
 
 테스트판 [741a7b0](https://github.com/crazyjamy/dustgame/commit/741a7b0). 공개판은 변경하지 않았다. `npm test` 1135건 통과·실패 0·건너뜀 0(14-5 회귀 1건 추가, 좋아하는 설치물 묶음 클래스 검사 1건 갱신), `npm run test:design:browser` 통과, Vercel 성공.
 
@@ -383,7 +383,7 @@
 
 ### 2026-12-18 · 9-7 긴 목록과 반복 합치기 테스트 완료
 
-[모바일 23쌍 처리와 배포판 3쌍 확인](nari-missions.md#growth97) · [목록 복귀 기준](design/screens.md#growth97)
+[모바일 23쌍 처리와 배포판 3쌍 확인](nari-missions.md#growth97) · [목록 복귀 기준](design/screens-history.md#growth97)
 
 보관함으로 바로 돌아올 때의 위치를 복원했다. iOS·Android 실기기 점검은 남아 있다. 9-6과 9-7은 테스트판에만 적용했으며 공개 배포는 별도 승인 후 진행한다.
 
@@ -391,7 +391,7 @@
 
 ### 2026-12-18 · 9-6 나리 별 단서와 보관함 추천 테스트 완료
 
-[첫 이야기와 재보관 결과](nari-missions.md#growth96) · [화면 기준](design/screens.md#growth96)
+[첫 이야기와 재보관 결과](nari-missions.md#growth96) · [화면 기준](design/screens-history.md#growth96)
 
 다음 점검 후보는 긴 보관 목록의 위치 복원과 실기기 검증이다. 공개판 반영은 별도 승인 후 진행한다.
 
@@ -422,7 +422,7 @@
 
 프로젝트 담당자 승인 후 [공개 46](https://github.com/crazyjamy/dustgame/commit/31789a7c623a44fee90b96863ab39286d0dbc5a3)에 반영했다. Pages 배포 성공과 공개 파일 일치를 확인했다. 360·390px 모바일 브라우저에서 용자리 목표 저장, 귀환 보상 한 번 수령, 5화에서 귀환 결과 복귀, 새로고침 후 목표 해제와 읽음 기록 유지를 검증했다. 실기기는 미확인이다.
 
-[검증 조건과 수치](log-2026-12-11.md#sky-goal-public46) · [적용 정책](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens.md#sky-goal-public46)
+[검증 조건과 수치](log-2026-12-11.md#sky-goal-public46) · [적용 정책](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46)
 
 <a id="ux-8-8"></a>
 
@@ -481,7 +481,7 @@
 - 첫 완성 실험에서 2027년 1월 2일 주말 필터로 백조자리를 선택해 1월 16일 첫 완성을 재현한다. 7월 시작 조건도 비교한다. 목표 선택·해제·재접속 전후에 기존 별점, 이야기, 엽서 및 인벤토리가 임의로 변하지 않아야 한다.
 - 1월 3일 현미경자리의 비교 기록을 담아도 이야기 적립은 0회다. Lv.9 해금 안내와 Lv.10의 3월 9일 일정을 구분한다. 1월 15일 조각가자리는 5월 5일, 주말 상세에서는 5월 8일을 확인한다.
 - 87종 완료, 이야기만 88종 해금하고 서울 별점 미완성, 전체 완료, 조건에 맞는 후보 없음, 추천 1개뿐인 경우를 구분한다. 각 다음 행동과 목록 복귀를 점검한다.
-- [기존 화면 기준](design/screens.md#seoul-expedition-public43)과 [공통 컴포넌트](design/components.md)를 따른다. 360·390px 한영 화면에서 잘림·중복 버튼 없이 원래 탭·위치로 복귀해야 한다. 자정 전후 대상 유지, 중복 수령 방지, 5화에서 귀환 결과 복귀도 재검증한다.
+- [기존 화면 기준](design/screens-history.md#seoul-expedition-public43)과 [공통 컴포넌트](design/components.md)를 따른다. 360·390px 한영 화면에서 잘림·중복 버튼 없이 원래 탭·위치로 복귀해야 한다. 자정 전후 대상 유지, 중복 수령 방지, 5화에서 귀환 결과 복귀도 재검증한다.
 
 이번 단계에서는 모의 계산과 정책 설계만 수행했다. 프로젝트 담당자가 8-8 테스트판 구현을 승인했으며 8-9 공개 배포는 별도 승인을 받는다.
 

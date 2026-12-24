@@ -134,9 +134,9 @@
 
 ## 디자인 가이드
 
-- [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#theme-clues) · [상점 혜택 색상](design/color.md#shop-benefits)
+- [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#screen-collection) · [상점 혜택 색상](design/color.md#shop-benefits)
 
-  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) · [선택 카드와 별 상세의 이름 표시](design/screens.md#선택-카드와-별-상세의-이름-표시)
+  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) · [별 상세의 표시 순서](design/screens.md#screen-detail)
 
 - [기초 토큰](design/tokens.md)
 
@@ -183,9 +183,9 @@
   버튼·탭·카드·팝업·토스트의 상태와 재사용 흐름
 
 - [작은 상점 · 탭 배경과 설치물·공방 버튼 기준](design/components.md#shop-tab-states)
-- [작은 상점 · 투명한 분류 탭과 스크롤 고정 상태](design/screens.md#shop-tabs-clear)
+- [작은 상점 · 투명한 분류 탭과 스크롤 고정 상태](design/screens-history.md#shop-tabs-clear)
 
-- [작은 상점 · 탭과 설치물 버튼, 공방 배너 공개 70](design/screens.md#shop-horizon)
+- [작은 상점 · 탭과 설치물 버튼, 공방 배너 공개 70](design/screens-history.md#shop-horizon)
 
 - [화면별 기준](design/screens.md)
 
@@ -230,6 +230,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-24 · [화면별 기준](design/screens.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/screens-history.md)
 
 - 2026-12-24 · 현재 기준과 변경 이력 분리 · [별 수집과 성장](dust-growth.md) · [방과 가구](room-furniture.md) · [재화와 모험](currency-adventure.md) · [저장과 배포](save-release.md)
 
@@ -297,15 +299,15 @@
 
 - 2026-12-23 · [세 요정 모션 3단계](design/fairies-motion-history.md#guide-review-3) 테스트판 적용 · [머리카락·날개·고리 비교하기](../docs/design-examples/guide-follow/index.html) · [확대 화면](design/fairies-art-history.md#guide-follow)
 
-- 2026-12-23 · [나리 6단계](nari-missions.md#nari-phase6) · [실기기 전후 비교](design/screens.md#nari-phase6) · 테스트판
+- 2026-12-23 · [나리 6단계](nari-missions.md#nari-phase6) · [실기기 전후 비교](design/screens-history.md#nari-phase6) · 테스트판
 
 - 2026-12-23 · [세 요정 모션 2단계](design/fairies-motion-history.md#guide-review-2) 테스트판 적용 · [별을 직접 움직여 보기](../docs/design-examples/guide-gaze/index.html) · [세 요정 확대 화면](design/fairies-art-history.md#guide-gaze)
 
-- 2026-12-23 · [나리 5단계](nari-missions.md#nari-phase5) · [작은 화면 전후 비교](design/screens.md#nari-phase5) · 테스트판
+- 2026-12-23 · [나리 5단계](nari-missions.md#nari-phase5) · [작은 화면 전후 비교](design/screens-history.md#nari-phase5) · 테스트판
 
 2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/fairies-motion-history.md#guide-review) · [나리 축하 화면](design/fairies-art-history.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
 
-- 2026-12-23 · [나리 4단계](nari-missions.md#nari-phase4) · [진행과 획득 화면](design/screens.md#nari-phase4) · 테스트판
+- 2026-12-23 · [나리 4단계](nari-missions.md#nari-phase4) · [진행과 획득 화면](design/screens-history.md#nari-phase4) · 테스트판
 
 2026-12-23 · [세 요정의 호흡과 시선](design/fairies-motion-history.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)
 
@@ -331,7 +333,7 @@
 
 2026-12-23 · [세 요정의 눈매와 볼터치](design/fairies-art-history.md#guide-gestures) · [표정과 손짓 비교](../docs/design-examples/guide-gestures/index.html?v=faces-1)
 
-2026-12-23 · [나리 본문 스크롤과 진행도](design/screens.md#qa030) · [테스트 기록](log.md#qa030)
+2026-12-23 · [나리 본문 스크롤과 진행도](design/screens-history.md#qa030) · [테스트 기록](log.md#qa030)
 
 2026-12-23 · [루미와 나리의 손짓과 몸짓 8종](design/fairies-art-history.md#guide-gestures) · [모아와 함께 재생](../docs/design-examples/guide-gestures/index.html)
 
@@ -413,7 +415,7 @@
 
 2026-12-23 · [별 50종의 성장](design/bond-history.md#star-growth-live) · [교감 테스트판 화면](design/bond-history.md#star-preview-live) · [별 수와 효과에 따른 성능 비교](design/bond-history.md#star-perf337)
 
-2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens.md#qa026) · [검증과 다음 작업](log.md#qa026)
+2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens-history.md#qa026) · [검증과 다음 작업](log.md#qa026)
 
 2026-12-23 · [공개 73](release-history.md#public73) · [은하계 성장과 이야기](design/galaxy-growth-ux.md)
 
@@ -469,7 +471,7 @@
 
 <a id="mature-note"></a>
 
-2026-12-18 · [Lv.6 첫 안내와 말풍선 가림 개선](design/screens.md#mature-note) · [테스트판 검증](sources.md#mature-note)
+2026-12-18 · [Lv.6 첫 안내와 말풍선 가림 개선](design/screens-history.md#mature-note) · [테스트판 검증](sources.md#mature-note)
 
 <a id="bond50"></a>
 
@@ -507,37 +509,37 @@
 
 2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions.md#growth98) · [9-8 공개판 검증](log-2026-12-11.md#growth98) · [배포 근거](release-history.md#growth98)
 
-2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions.md#growth97) · [목록 복귀 기준](design/screens.md#growth97)
+2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions.md#growth97) · [목록 복귀 기준](design/screens-history.md#growth97)
 
-2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions.md#growth96) · [테스트판 화면 기준](design/screens.md#growth96)
+2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions.md#growth96) · [테스트판 화면 기준](design/screens-history.md#growth96)
 
 2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth-history.md#growth95) · [나리 추천 설계안](nari-missions.md#growth95) · [분석 근거](sources.md#growth95)
 
 2026-12-18 · [9단계 장기 성장 비교](dust-growth-history.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap.md#growth9)
 
-2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap.md#ux-8-9)
+2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap.md#ux-8-9)
 
 2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
 
-2026-12-17 · [공방 입구와 추억 앨범](design/screens.md#album-studio-public42) · [조합 수첩](dust-growth-history.md#album-studio-public42) · [공개 배포·검증](log-2026-12-11.md#album-studio-public42)
+2026-12-17 · [공방 입구와 추억 앨범](design/screens-history.md#album-studio-public42) · [조합 수첩](dust-growth-history.md#album-studio-public42) · [공개 배포·검증](log-2026-12-11.md#album-studio-public42)
 
-2026-12-17 · [별자리 네 목록의 공통 여백](design/screens.md#sky-public40) · [별자리 목록 공개 검증](log-2026-12-11.md#sky-public40)
+2026-12-17 · [별자리 네 목록의 공통 여백](design/screens-history.md#sky-public40) · [별자리 목록 공개 검증](log-2026-12-11.md#sky-public40)
 
 <a id="sky-row-fit"></a>
 
-2026-12-17 · [별자리 기록 목록의 강조 여백](design/screens.md#sky-row-fit) · [테스트 결과](log-2026-12-11.md#sky-row-fit)
+2026-12-17 · [별자리 기록 목록의 강조 여백](design/screens-history.md#sky-row-fit) · [테스트 결과](log-2026-12-11.md#sky-row-fit)
 
 <a id="collection-spacing"></a>
 
-2026-12-17 · [모은 별 네 탭의 글자와 간격](design/screens.md#collection-spacing) · [테스트 결과](log-2026-12-11.md#collection-spacing)
+2026-12-17 · [모은 별 네 탭의 글자와 간격](design/screens-history.md#collection-spacing) · [테스트 결과](log-2026-12-11.md#collection-spacing)
 
 <a id="album-fit"></a>
 
-2026-12-17 · [도감과 앨범의 탭·문구 정리](design/screens.md#album-fit) · [테스트 검증](log-2026-12-11.md#album-fit)
+2026-12-17 · [도감과 앨범의 탭·문구 정리](design/screens-history.md#album-fit) · [테스트 검증](log-2026-12-11.md#album-fit)
 
 <a id="album-1217"></a>
 
-2026-12-17 · [추억 앨범 통합과 조합 수첩 · 테스트판](dust-growth-history.md#album-1217) · [화면 기준](design/screens.md#album-1217) · [검증 기록](log-2026-12-11.md#album-1217)
+2026-12-17 · [추억 앨범 통합과 조합 수첩 · 테스트판](dust-growth-history.md#album-1217) · [화면 기준](design/screens-history.md#album-1217) · [검증 기록](log-2026-12-11.md#album-1217)
 
 [별 50종 장시간 안정성 개선 · 7단계 공개 반영](dust-growth-history.md#bond-public38) · [모션 가이드](design/bond-history.md#bond-public38) · [배포 및 검증](log-2026-12-11.md#bond-public38) · 2026-12-16
 
@@ -557,13 +559,13 @@
 
 [별 50종 개별 교감 프로필 · 테스트판](dust-growth-history.md#bond-profile-50-test) · [검증 기록](log-2026-12-11.md#bond-profile-50-test) · 2026-12-16
 
-[6단계 공개 검증](log-2026-12-11.md#economy-65) · [최고 레벨의 설치물 관리](design/screens.md#economy-63) · 2026-12-15
+[6단계 공개 검증](log-2026-12-11.md#economy-65) · [최고 레벨의 설치물 관리](design/screens-history.md#economy-63) · 2026-12-15
 
 [5단계 공개 검증](log-2026-12-11.md#public-stage5) · [설치물과 성장 이야기](ux-roadmap.md) · 2026-12-15
 
 [5단계 설치물·은하계 성장 통합 검증](log-2026-12-11.md#integration-56) · [주간 UX 로드맵](ux-roadmap.md)
 
-[추억·이야기와 선물·보관 상세 공개 배포](log-2026-12-11.md#reading-public31) · [이야기 컴포넌트](design/components.md#memory-reading-15) · [별 선택과 선물 화면](design/screens.md#star-gift-public31)
+[추억·이야기와 선물·보관 상세 공개 배포](log-2026-12-11.md#reading-public31) · [이야기 컴포넌트](design/components.md#memory-reading-15) · [별 선택과 선물 화면](design/screens-history.md#star-gift-public31)
 
 [별 도감 카드 영어 마릿수 공개 배포](log-2026-12-11.md#units-public27)
 
@@ -637,20 +639,20 @@
 
 - [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log-2026-12-11.md#shelter-story-20261213)
 
-- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
+- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens-history.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
 
 - [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
 
-- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
+- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens-history.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
 
 - [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-scale-20261213)
 
 - [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [공개 검증](log-2026-12-11.md#shared-card-feedback-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-feedback-20261213)
-- [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens.md#studio-cover-20261213) · [공통 컴포넌트](design/components.md#studio-cover-20261213) · [검증](log-2026-12-11.md#studio-cover-20261213)
+- [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens-history.md#studio-cover-20261213) · [공통 컴포넌트](design/components.md#studio-cover-20261213) · [검증](log-2026-12-11.md#studio-cover-20261213)
 - [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213) · [공개 검증](log-2026-12-11.md#story-touch-public-20261213) · [테스트 기록](log-2026-12-11.md#story-touch-20261213)
 - [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components.md#story-hover-20261212) · [공개 검증](log-2026-12-11.md#story-hover-public-20261213) · [테스트 기록](log-2026-12-11.md#story-hover-20261212)
-- [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
-- [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens.md#map56) · [공개 검증](log-2026-12-11.md#map-layout-public-20261212) · [테스트 기록](log-2026-12-11.md#map-layout-20261212)
+- [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens-history.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
+- [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens-history.md#map56) · [공개 검증](log-2026-12-11.md#map-layout-public-20261212) · [테스트 기록](log-2026-12-11.md#map-layout-20261212)
 
 - [5-12 최종 통합 검증 및 공개 배포](log-2026-12-11.md#public-integrated-20261212) · [배포 이력](release-history.md#public-integrated-20261212) · [근거](sources.md#public-integrated-20261212)
 
@@ -664,9 +666,9 @@
 
 - [5-7 성능 및 공개 준비](save-release-history.md#perf57) · [검증 결과](log-2026-12-11.md#perf57) · [비교 기준](sources.md#perf57)
 
-- [5-6 공통 컴포넌트·토큰 보완](design/components.md#shared56) · [화면별 적용](design/screens.md#shared56) · [검증](log-2026-12-11.md#shared56)
+- [5-6 공통 컴포넌트·토큰 보완](design/components.md#shared56) · [화면별 적용](design/screens-history.md#shared56) · [검증](log-2026-12-11.md#shared56)
 
-- [5-6 은하계 성장 지도 공통 컴포넌트](design/screens.md#map56) · [검증](log-2026-12-11.md#map56)
+- [5-6 은하계 성장 지도 공통 컴포넌트](design/screens-history.md#map56) · [검증](log-2026-12-11.md#map56)
 
 - [5-5 화면·문구 3건 수정 완료](open-questions.md#audit55) · [검증](log-2026-12-11.md#audit55) · [근거](sources.md#audit55)
 
@@ -682,19 +684,19 @@
 
 - [5-1 정책 대조와 오류 재현](open-questions.md#audit51) · [검증 기록](log-2026-12-11.md#audit51) · [기준 버전](sources.md#audit51)
 
-- [4-8 나만의 별자리](room-furniture-history.md#sky48) · [화면](design/screens.md#sky48) · [검증](log-2026-12-11.md#sky48)
+- [4-8 나만의 별자리](room-furniture-history.md#sky48) · [화면](design/screens-history.md#sky48) · [검증](log-2026-12-11.md#sky48)
 
-- [4-7 공간별 꾸미기](room-furniture-history.md#style47) · [공방 구매](currency-adventure-history.md#style47) · [화면](design/screens.md#style47) · [검증](log-2026-12-11.md#style47)
+- [4-7 공간별 꾸미기](room-furniture-history.md#style47) · [공방 구매](currency-adventure-history.md#style47) · [화면](design/screens-history.md#style47) · [검증](log-2026-12-11.md#style47)
 
-- [4-6 은하계 공간](room-furniture-history.md#zone46) · [친구와 가구](dust-growth-history.md#zone46) · [화면](design/screens.md#zone46) · [검증](log-2026-12-11.md#zone46)
+- [4-6 은하계 공간](room-furniture-history.md#zone46) · [친구와 가구](dust-growth-history.md#zone46) · [화면](design/screens-history.md#zone46) · [검증](log-2026-12-11.md#zone46)
 
 - [4-5 은하계 방문객](room-furniture-history.md#guest45) · [앨범](dust-growth-history.md#guest45) · [검증 기록](log-2026-12-11.md#guest45)
 
-- [4-4 별들의 추억 앨범](dust-growth-history.md#album44) · [화면](design/screens.md#album44) · [테스트 기록](log-2026-12-11.md#album44)
+- [4-4 별들의 추억 앨범](dust-growth-history.md#album44) · [화면](design/screens-history.md#album44) · [테스트 기록](log-2026-12-11.md#album44)
 
-- [은하계 성장 지도 공통 UI](design/screens.md#map43) · [4-3 친구 관계](dust-growth-history.md#map43) · [검증](log-2026-12-11.md#map43)
+- [은하계 성장 지도 공통 UI](design/screens-history.md#map43) · [4-3 친구 관계](dust-growth-history.md#map43) · [검증](log-2026-12-11.md#map43)
 
-- [별빛 공방·성장 지도 디자인](design/screens.md#studio42ui) · [테스트 결과](log-2026-12-11.md#studio42ui)
+- [별빛 공방·성장 지도 디자인](design/screens-history.md#studio42ui) · [테스트 결과](log-2026-12-11.md#studio42ui)
 
 - [성장 지도와 별빛 공방](room-furniture-history.md#studio41) · [공방 구매 규칙](currency-adventure-history.md#studio41) · [검증](log-2026-12-11.md#studio41) · 4-1·4-2 테스트판
 
@@ -728,11 +730,11 @@
 
 ### 2026-12-11 · 하단 탭 2·3 정보 구조 공개 반영
 
-- [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [c8d54e3](https://github.com/crazyjamy/dustgame/commit/c8d54e35c94c351ddee2ce9f0baa53b72f5b0463), Pages success, 650/650. 공개 PC 도감·별자리·수집·보관함 확인; 모바일 실기기 미검증.
+- [화면 기준](design/screens-history.md#bottom-tabs-ia-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [c8d54e3](https://github.com/crazyjamy/dustgame/commit/c8d54e35c94c351ddee2ce9f0baa53b72f5b0463), Pages success, 650/650. 공개 PC 도감·별자리·수집·보관함 확인; 모바일 실기기 미검증.
 
 ### 2026-12-11 · 하단 탭 2·3 정보 구조 정리 (확정)
 
-- [화면 기준](design/screens.md#bottom-tabs-ia-20261211) · [변경 기록](log.md). 별 도감/별자리/엽서/수집, 쉬고 있는 별/보유 설치물. 테스트 브랜치 [5b3eb7f](https://github.com/crazyjamy/dustgame/commit/5b3eb7f71dc8c5335722b00913247ef9d5d296aa) 반영, 공개판 유지.
+- [화면 기준](design/screens-history.md#bottom-tabs-ia-20261211) · [변경 기록](log.md). 별 도감/별자리/엽서/수집, 쉬고 있는 별/보유 설치물. 테스트 브랜치 [5b3eb7f](https://github.com/crazyjamy/dustgame/commit/5b3eb7f71dc8c5335722b00913247ef9d5d296aa) 반영, 공개판 유지.
 
 ### 2026-12-11 · 모바일 이야기 카드 및 별빛 창가 공개 반영
 
@@ -756,7 +758,7 @@
 
 ### 2026-12-11 · 마지막 관측 공통 디자인 적용 (테스트판)
 
-- [화면 기준](design/screens.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. PC·390px 실제 화면 검증, 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success 및 44px 확인. 공개판 유지.
+- [화면 기준](design/screens-history.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. PC·390px 실제 화면 검증, 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success 및 44px 확인. 공개판 유지.
 
 ### 2026-12-11 · 가구 보상 개선 공개 반영
 
@@ -764,11 +766,11 @@
 
 ### 2026-12-11 · 가구 함께 쓴 이야기 스크롤 공개 반영
 
-- [화면 기준](design/screens.md#shared-story-scroll-20261211) · [6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c) Pages success, 173/173. 공통 기록 스크롤 실화면 검증, 가구 전용·실기기 QA 잔여.
+- [화면 기준](design/screens-history.md#shared-story-scroll-20261211) · [6925dee](https://github.com/crazyjamy/dustgame/commit/6925dee0161f27ed8a5127daa937c76b1ac3073c) Pages success, 173/173. 공통 기록 스크롤 실화면 검증, 가구 전용·실기기 QA 잔여.
 
 ### 2026-12-11 · 가구 함께 쓴 이야기 스크롤 보완 (테스트판)
 
-- [화면 기준](design/screens.md#shared-story-scroll-20261211) · [변경 기록](log.md). [88ce24a](https://github.com/crazyjamy/dustgame/commit/88ce24a4af00d2a34ad88b960e1ad39743888c61) Vercel success, npm test 173/173. 수정 실화면 검증 잔여, 공개판 유지.
+- [화면 기준](design/screens-history.md#shared-story-scroll-20261211) · [변경 기록](log.md). [88ce24a](https://github.com/crazyjamy/dustgame/commit/88ce24a4af00d2a34ad88b960e1ad39743888c61) Vercel success, npm test 173/173. 수정 실화면 검증 잔여, 공개판 유지.
 
 ### 2026-12-11 · 후속 개선 공개판 반영 완료
 
@@ -803,7 +805,7 @@
 - [공통 카드 5역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 c6b7e03](https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291) · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경. 실제 PC 및 390px 대표 화면 확인; 전수 하위/실기기 미검증.
 
 ### 2026-12-11 성장 완료와 배웅 선택 분리 (확정 · 테스트 적용)
-- [핵심 정책](dust-growth-history.md#player-choice-farewell) · [화면·엽서](design/screens.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [저장 QA](save-release-history.md#farewell-migration-qa) · [추가 결정](open-questions.md#farewell-open-review). 도감에서 동일 개체 다시 초대 확정·테스트 적용. [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
+- [핵심 정책](dust-growth-history.md#player-choice-farewell) · [화면·엽서](design/screens-history.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [저장 QA](save-release-history.md#farewell-migration-qa) · [추가 결정](open-questions.md#farewell-open-review). 도감에서 동일 개체 다시 초대 확정·테스트 적용. [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
 
 ### 2026-12-11 배웅 뒤 이어받은 별의 구분 (테스트판)
 - [성장·배웅](dust-growth.md) · [변경 기록](log.md). 기존 정책 유지, 자동 155/155, 실제 화면 미검증. 공개 미변경.
@@ -855,7 +857,7 @@
 
 **2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth-history.md#live-emotion-policy) · [모션 충돌 정책](design/bond-history.md#live-motion-policy) · [선물 및 재료](currency-adventure-history.md#gift-live-test) · [장식 23종](room-furniture-history.md#variant-live-test) · [검증 및 배포](log-2026-12-11.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
 
-**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/bond-history.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth-history.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure-history.md#surplus-material-audit) · [기록 탭 4상태](design/screens.md#record-tab-states).
+**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/bond-history.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth-history.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure-history.md#surplus-material-audit) · [기록 탭 4상태](design/screens-history.md#record-tab-states).
 
 2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons.md#eye-expression-benchmark).
 
@@ -867,11 +869,11 @@
 
 2026-12-10 테스트판 · [별 눈 표정 및 깜빡임 공통 원화 개선](design/art-icons.md#star-eye-curves).
 
-검토 중 · [별 선물 반응 모션 검증용 화면](design/screens.md#gift-motion-preview).
+검토 중 · [별 선물 반응 모션 검증용 화면](design/screens-history.md#gift-motion-preview).
 
-2026-12-10 공개판 · [탐험 기록 스크롤 및 더 보기](design/screens.md#public-expedition-scroll).
+2026-12-10 공개판 · [탐험 기록 스크롤 및 더 보기](design/screens-history.md#public-expedition-scroll).
 
-검토 중 · [선물하기·설치물 꾸미기 모바일 시안 및 화면 상태](design/screens.md#gift-ornament-ui-review).
+검토 중 · [선물하기·설치물 꾸미기 모바일 시안 및 화면 상태](design/screens-history.md#gift-ornament-ui-review).
 
 검토 중 · [재료 경제 시뮬레이션](currency-adventure-history.md#gift-economy-simulation) · [전체 50종 선물 대사와 반응](currency-adventure-history.md#gift-voices-50).
 
@@ -879,21 +881,21 @@
 
 검토 중 · [50종 별·23종 설치물 전수 검토 및 상세 정책안](currency-adventure-history.md#surplus-material-audit).
 
-2026-12-10 테스트판 · [탐험 일지 보관 및 더 보기](currency-adventure-history.md#expedition-journal-limit) · [화면 기준](design/screens.md#expedition-journal-limit).
+2026-12-10 테스트판 · [탐험 일지 보관 및 더 보기](currency-adventure-history.md#expedition-journal-limit) · [화면 기준](design/screens-history.md#expedition-journal-limit).
 
 검토 중 · [잉여 탐험 재료 활용: 선물과 설치물 꾸미기](currency-adventure-history.md#surplus-material-draft).
 
-2026-12-10 테스트판 · [직접 탐사 기록 비노출](currency-adventure-history.md#hide-survey-records) · [화면 기준](design/screens.md#hide-survey-records).
+2026-12-10 테스트판 · [직접 탐사 기록 비노출](currency-adventure-history.md#hide-survey-records) · [화면 기준](design/screens-history.md#hide-survey-records).
 
-2026-12-10 공개판 · [읽음 갱신과 통합 탐험 일지](design/screens.md#lumi-records-refresh) · [귀환 기록 저장 정책](currency-adventure-history.md#expedition-return-history).
+2026-12-10 공개판 · [읽음 갱신과 통합 탐험 일지](design/screens-history.md#lumi-records-refresh) · [귀환 기록 저장 정책](currency-adventure-history.md#expedition-return-history).
 
-2026-12-10 공개판 · [기록 탭 표시 순서](design/screens.md#lumi-records-order) · [수집과 탐험 기록](design/screens.md#collection-expedition) · [도안 카드의 재료와 행동](design/components.md#blueprint-materials)
+2026-12-10 공개판 · [기록 탭 표시 순서](design/screens-history.md#lumi-records-order) · [수집과 탐험 기록](design/screens-history.md#collection-expedition) · [도안 카드의 재료와 행동](design/components.md#blueprint-materials)
 
-2026-12-10 테스트판 · [루미 달력 및 발견 기록 정렬](design/screens.md#lumi-calendar-controls).
+2026-12-10 테스트판 · [루미 달력 및 발견 기록 정렬](design/screens-history.md#lumi-calendar-controls).
 
-2026-12-10 테스트판 · [루미 3탭 재정비](currency-adventure-history.md#lumi-three-tabs) · [화면 가이드](design/screens.md#lumi-three-tabs).
+2026-12-10 테스트판 · [루미 3탭 재정비](currency-adventure-history.md#lumi-three-tabs) · [화면 가이드](design/screens-history.md#lumi-three-tabs).
 
-2026-12-10 테스트판 · [루미 2탭 정책](currency-adventure-history.md#lumi-two-tabs) · [별빛 산책 기획 초안](currency-adventure-history.md#walk-draft) · [화면 가이드](design/screens.md#lumi-two-tabs).
+2026-12-10 테스트판 · [루미 2탭 정책](currency-adventure-history.md#lumi-two-tabs) · [별빛 산책 기획 초안](currency-adventure-history.md#walk-draft) · [화면 가이드](design/screens-history.md#lumi-two-tabs).
 
 2026-12-10 공개판 · [직접 탐사 백로그 및 보상 이전](currency-adventure-history.md#survey-backlog).
 
@@ -931,15 +933,15 @@
 
 공개 빌드 **1.13.81-9b4d652f** · [후일담·작은 쉼터의 기억·은하계 성장 복귀 재검증](log-2026-12-01.md#public-story-return-fixed) · [세 편 연속 읽기 후 복귀](log-2026-12-01.md#public-story-sequence-return)
 
-공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens.md#story-chapter-list) · [테스트판 검증](log-2026-12-01.md#story-list-mobile-check) · [공개판 모바일 검증](log-2026-12-01.md#public-story-list-mobile-check) · [읽기 후 복귀 검증](log-2026-12-01.md#public-story-list-mobile-return)
+공개 빌드 **1.13.81-b0f40229** · [이야기 목록과 진행선](design/screens-history.md#story-chapter-list) · [테스트판 검증](log-2026-12-01.md#story-list-mobile-check) · [공개판 모바일 검증](log-2026-12-01.md#public-story-list-mobile-check) · [읽기 후 복귀 검증](log-2026-12-01.md#public-story-list-mobile-return)
 
 공개 빌드 **1.13.81-cfe851f3** · [보유 설치물 카드와 강화·장식 안내](room-furniture-history.md#owned-furniture-cards)
 
-공개 빌드 **1.13.81-1ace3839** · [귀가의 별모빌 보유 카드와 귀환 보상](design/screens.md#homecoming-shelf-card)
+공개 빌드 **1.13.81-1ace3839** · [귀가의 별모빌 보유 카드와 귀환 보상](design/screens-history.md#homecoming-shelf-card)
 
-공개 빌드 **1.13.81-684f1263** · [네 엽서 구역의 빈 상태 안내](design/screens.md#collection-postcard-tabs)
+공개 빌드 **1.13.81-684f1263** · [네 엽서 구역의 빈 상태 안내](design/screens-history.md#collection-postcard-tabs)
 
-공개 빌드 **1.13.81-b2a4a356** · [두 엽서 탭과 수집 기준](design/screens.md#collection-postcard-tabs)
+공개 빌드 **1.13.81-b2a4a356** · [두 엽서 탭과 수집 기준](design/screens-history.md#collection-postcard-tabs)
 
 공개 빌드 **1.13.81-cb523dae** · [나리의 미션과 관측 엽서](nari-missions.md) · [기억 카드와 뒤로가기 디자인](design/screens.md)
 
@@ -957,11 +959,11 @@
 
 이전 공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth-history.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
 
-이전 공개 빌드 **1.13.81-4b77a076** · [나리 추천 카드와 루미 별자리 달력](design/screens.md#nari-lumi-cards) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
+이전 공개 빌드 **1.13.81-4b77a076** · [나리 추천 카드와 루미 별자리 달력](design/screens-history.md#nari-lumi-cards) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
 
 이전 공개 빌드 **1.13.81-4fccfc45** · [설치물 카드 하단 보조 버튼](design/components.md#card-footer-action)
 
-이전 공개 빌드 **1.13.81-62763bb2** · [별 상세·첫 만남·좋아하는 설치물](design/screens.md#star-profile-priority)
+이전 공개 빌드 **1.13.81-62763bb2** · [별 상세·첫 만남·좋아하는 설치물](design/screens-history.md#star-profile-priority)
 
 이전 테스트판 **379** · [itch.io의 영어 첫 실행과 게임 실행 집계](save-release.md#itch-launch)
 
@@ -981,11 +983,11 @@
 
 [팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion.md#popup-section-motion)
 
-[목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens.md#collection-postcard-tabs)
+[목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
 
 [모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing.md#hierarchy) · [명도와 간격](design/type-spacing.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
-[루미의 탐험·발견 정책](currency-adventure-history.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design/screens.md#nari-lumi-tabs)
+[루미의 탐험·발견 정책](currency-adventure-history.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design/screens-history.md#nari-lumi-tabs)
 
 ### 2026-11-26 · 88개 별자리 월간 이야기
 

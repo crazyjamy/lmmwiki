@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 화면별 기준을 공개 81로 재정리
+
+[화면별 기준](design/screens.md)을 공개 81 코드와 대조해 화면마다 순서와 표시 조건만 남겼다. 이전 본문은 [변경 이력](design/screens-history.md)으로 옮겼다. 나리와 루미의 옛 탭, 도감의 엽서 탭처럼 지금과 다른 기록은 [달라진 점](design/screens.md#screen-changes)에 모았다. [대조한 자료](sources.md#screens-guide)
+
 ## 2026-12-24 · 기획 문서의 현재 기준과 이력 분리
 
 [별 수집과 성장](dust-growth.md), [방과 가구](room-furniture.md), [재화와 모험](currency-adventure.md), [저장과 배포](save-release.md)에는 현재 기준만 남겼다. 날짜별 이력과 초기 기록은 본문을 바꾸지 않고 각각의 변경 이력 문서로 옮겼다. 현재 기준은 공개 81로 갱신했다. [대조한 자료](sources.md#plan-history)
@@ -439,7 +443,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · QA-030 나리 본문 스크롤과 진행도 (테스트판)
 
-[화면 기준](design/screens.md#qa030) · [출처](sources.md#qa030). 탭을 없앤 뒤 남아 있던 본문 스크롤 차단을 제거했다. codex/vercel-preview `af159addf7a28b3811efbe8c3de61b83832f52d8` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4EUGjASRmjjXcqHkab2dT7yaegSQ). 공개 미반영.
+[화면 기준](design/screens-history.md#qa030) · [출처](sources.md#qa030). 탭을 없앤 뒤 남아 있던 본문 스크롤 차단을 제거했다. codex/vercel-preview `af159addf7a28b3811efbe8c3de61b83832f52d8` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4EUGjASRmjjXcqHkab2dT7yaegSQ). 공개 미반영.
 
 - `npm test` 1,177 통과, 실패 0, 건너뜀 0. `npm run build:web` 성공. `npm run test:design:browser` 한영 5개 너비씩 통과.
 - `node scripts/check-nari-scroll.mjs`에 [일반 테스트 URL](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=af159ad)을 전달해 game-b639405f1218ab6e.mjs에서 확인. 진입 → 나리의 부탁과 쉼터 펼치기, 도감 → 별 단서, 보관함 → 보유 설치물 → 획득 조건, 상점 → 은하계 성장 → 단계 펼치기. Chrome 한국어 375×568과 영어 320×568은 터치 모의 입력, 한국어 1280×600은 휠로 12건 모두 끝 도달, 가로 넘침 0. 375px에서 나리는 수정 전 33/322px에서 수정 후 351/351px, 성장 지도는 163/1845px에서 1845/1845px. 실제 iPhone Safari 미확인.
@@ -676,7 +680,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · QA-026 모바일 별 선택 버튼과 교감 말풍선
 
-프로젝트 담당자의 iOS 캡처 2장과 수정 요청을 근거로 [진행 목록](qa.md#issues)에 등록했다. 공개 69에서 유지했던 별 선택 창의 버튼 이름을 모바일에서 숨긴다. ‘다음 단서’와 수령·저장 규칙은 그대로다. [다음 작업 점검표](design/screens.md#qa026)
+프로젝트 담당자의 iOS 캡처 2장과 수정 요청을 근거로 [진행 목록](qa.md#issues)에 등록했다. 공개 69에서 유지했던 별 선택 창의 버튼 이름을 모바일에서 숨긴다. ‘다음 단서’와 수령·저장 규칙은 그대로다. [다음 작업 점검표](design/screens-history.md#qa026)
 
 - **재현** · 테스트판 기준 d1a2f3f를 로컬에서 실행했다. 솔라 Lv.1을 누르면 카드 진입 중 계산한 위치에 말풍선이 남았다. 402×690에서 말풍선 하단 454px, 카드 상단 428px로 26px 겹쳤다. 360×640에서도 29px 겹쳤다.
 - **수정** · [d265216](https://github.com/crazyjamy/dustgame/commit/d265216315a4a24098c3800fc9e472189277687d) · 버튼 글자와 말풍선 위치를 각각 수정했다. [수정 전](../raw/2026-12-22-qa026/before.png) · [수정 후](../raw/2026-12-22-qa026/after.png)는 주소와 계정 정보가 없는 로컬 재현 화면이다.
@@ -749,11 +753,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 작은 상점 탭 배경 테스트판 조정
 
-[분류 탭](design/screens.md#shop-tabs-clear)의 기본 배경을 없애고 상단 고정 중에만 뒤의 목록을 가렸다. 테스트판 8e5ebf7 · 공개판 미반영. [검증 결과](sources.md#shop-tabs-clear-source)
+[분류 탭](design/screens-history.md#shop-tabs-clear)의 기본 배경을 없애고 상단 고정 중에만 뒤의 목록을 가렸다. 테스트판 8e5ebf7 · 공개판 미반영. [검증 결과](sources.md#shop-tabs-clear-source)
 
 ## 2026-12-22 · 상점 버튼과 별빛 공방 배너 테스트판
 
-[상점 탭과 행성 고리의 두 동작](design/screens.md#shop-horizon)을 점검하고 이야기 버튼을 구분했다. 공방 배너에 현재 레벨과 공간의 배경을 적용했다. [검증](sources.md#shop-horizon-source) · 테스트판 f91a89a, 공개판 미반영.
+[상점 탭과 행성 고리의 두 동작](design/screens-history.md#shop-horizon)을 점검하고 이야기 버튼을 구분했다. 공방 배너에 현재 레벨과 공간의 배경을 적용했다. [검증](sources.md#shop-horizon-source) · 테스트판 f91a89a, 공개판 미반영.
 
 ## 2026-12-22 · 선택한 솔라 다섯 감정 3-29단계
 

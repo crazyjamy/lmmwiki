@@ -8,6 +8,7 @@
     'dust-growth.html': [[/^(?!현재-기준)/, 'dust-growth-history.html']],
     'room-furniture.html': [[/^(?!현재-기준)/, 'room-furniture-history.html']],
     'save-release.html': [[/^(?!현재-기준)/, 'save-release-history.html']],
+    'screens.html': [[/^(?!현재-기준)/, 'screens-history.html']],
     'art-icons.html': [[fairy, 'fairies-art-history.html']],
     'motion.html': [[fairy, 'fairies-motion-history.html'], [bond, 'bond-history.html'], [/^(star|solar)-/, 'bond-study-history.html']],
   };

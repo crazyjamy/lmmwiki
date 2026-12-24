@@ -34,12 +34,12 @@
 
 - 전체 성장 지도에서 현재·지난 단계 및 바로 다음 단계의 반복 정보를 제거하고 현재 요약, 다음 확장, 미수령 보상, 향후 목표 순서로 배치했다.
 - 레벨별 비용과 지난 성장 기록은 공통 disclosure로 접고 단일 화살표·공통 구분선·간격 역할을 적용했다. 기존 성장 정책과 나리 축약형은 유지한다.
-- [화면 기준](screens.md#growth-map-focus-20261213) · [컴포넌트](components.md#growth-map-focus-components-20261213) · [배포와 실화면 검증](../log-2026-12-11.md#growth-map-focus-public-20261213).
+- [화면 기준](screens-history.md#growth-map-focus-20261213) · [컴포넌트](components.md#growth-map-focus-components-20261213) · [배포와 실화면 검증](../log-2026-12-11.md#growth-map-focus-public-20261213).
 
 ## 2026-12-12 · 공통 역할 및 새 화면 적용
 
 - [공통 카드 표면·콘텐츠 역할](components.md#shared56)과 [토큰](tokens.md#current-preview), [타이포·간격](type-spacing.md#current-preview)을 현행 기준에서 연결했다.
-- [성장 지도](screens.md#map56), [지도 외 화면](screens.md#shared56), [공방·추억 앨범·공간·개인 별자리](index.md#current-preview)의 적용 기준을 연결한다.
+- [성장 지도](screens-history.md#map56), [지도 외 화면](screens-history.md#shared56), [공방·추억 앨범·공간·개인 별자리](index.md#current-preview)의 적용 기준을 연결한다.
 - [도감·나리·스크롤 모션](motion.md#perf510)은 최신 테스트 적용 기준이다. 기존 공개·검토 상태와 구분하며, [현행 기준](../save-release.md#current-preview)을 연결하는 문서 정리이며 실제 게임 변경이 아니다.
 
 ## 2026-12-10 · 스레드 디자인 통합
@@ -47,7 +47,7 @@
 - 공개: 루미 기록 탭 조건부 보상/새 이야기, 읽음 갱신, 통합 일지 및 5개씩 더 보기, 상단 고정·스크롤 안정화.
 - 테스트: 직접 탐사 기록 비노출, 최신 30개 일반 귀환 상세, 반달 눈 라운딩, SVG 곡선 연속 보간, 32종 감정/컨디션 독립 화면.
 - 검토: 23종 장식 69개 외형 및 모바일 선택 상태, 50종 선물 대사·재료 경제, 일상 감정 트리거.
-- [통합 정책과 기록](../log-2026-12-01.md#dec10-thread-policy) · [기록 UI](screens.md#record-tab-states) · [감정 원화](art-icons.md#emotion-library-32) · [모션](bond-history.md#star-emotion-motion).
+- [통합 정책과 기록](../log-2026-12-01.md#dec10-thread-policy) · [기록 UI](screens-history.md#record-tab-states) · [감정 원화](art-icons.md#emotion-library-32) · [모션](bond-history.md#star-emotion-motion).
 
 2026-11-25 이후 화면별 디자인 변경과 테스트 적용 기록.
 

@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="screens-guide"></a>
+
+## 2026-12-24 · 화면별 기준의 공개 81 대조
+
+- [공개 81의 화면 코드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust.mjs)에서 탭 이름, 표시 순서, 노출 조건을 읽었다. 폭 기준은 [별빛 공방](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/galaxy-looks.css)과 [별 선택 창](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/wayfinding.css) 스타일에서 확인했다.
+- 44px, 12px, 8px 같은 간격은 이전 공개 검증 기록을 옮겼다. 이번에 화면을 다시 재거나 플레이하지 않았다.
+- 화면 이미지는 [공개 69](release-history.md#public69)와 [공개 78 재검사](#qa78-review) 자료다.
+
 <a id="plan-history"></a>
 
 ## 2026-12-24 · 기획 문서의 공개 81 대조
@@ -700,7 +708,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 - npm test 1,202건 통과, 실패·건너뜀 0. npm run test:design:browser 10건 통과. 재료별 체크와 읽은 편, 장 보상·쉼터·테마, 확장 비용에 대한 회귀 검사 6건 추가.
 - 배포 주소에서 node scripts/check-nari-rewards.mjs 4건 통과. 격리된 Chrome 기록으로 한국어 375·390, 영어 320·1280 입장 → 나리 → Lv.10 이야기 읽기 → 나리 재진입 → 수령 연속 두 번 → 쉼터 마지막 편 → 테마 액자 → 재접속. 햇살 정수 3개만 증가하고 장식·모빌·액자 기록 유지. 390에서 별모빌 저장 실패 시 지급·연출이 없고 재시도 성공. 320 동작 줄이기에서 입자 없음.
-- 배포 주소에서 node scripts/check-nari-growth.mjs 4건, node scripts/check-nari-journey.mjs 4건, node scripts/check-nari-scroll.mjs 12건 통과. 375에서 행성 고리 강화 후 조각 획득 안내와 다음 편 연결 확인. [화면 기록](design/screens.md#nari-phase4). 실제 iPhone Safari와 DEV 전환은 이번 점검에 포함하지 않았다.
+- 배포 주소에서 node scripts/check-nari-growth.mjs 4건, node scripts/check-nari-journey.mjs 4건, node scripts/check-nari-scroll.mjs 12건 통과. 375에서 행성 고리 강화 후 조각 획득 안내와 다음 편 연결 확인. [화면 기록](design/screens-history.md#nari-phase4). 실제 iPhone Safari와 DEV 전환은 이번 점검에 포함하지 않았다.
 
 <a id="room355"></a>
 
@@ -734,7 +742,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 - npm test 1,194건 통과, 실패·건너뜀 0. 새 회귀 검사 7건에는 보상 장 정산 뒤 Lv.1~100의 지정 목표 우선순위와 저장 불변 검사가 포함된다. npm run test:design:browser 10건 통과.
 - 배포 주소에서 node scripts/check-nari-growth.mjs 4건 통과. Chrome 격리 모의 기록으로 입장 후 375·390 한국어와 320·1280 영어에서 도감 지정 목표 움브라 → 별 단서 → 나리 → 다른 일 보기 → 행성 고리 강화 관리로 이동했다. 390은 Lv.50, 나머지는 Lv.3으로 시작했다. 초기 점검에서 강화 정보가 접혀 있던 문제를 수정하고 다시 실행했다.
 - 미리보기 직후 골드 100 유지. 375에서 직접 강화 후 재접속하니 골드 0, 고리 Lv.2, 지정 목표 유지. 다른 일 보기가 쉼터 3편으로 바뀌고 읽음이 저장됐다. 다른 세 환경은 재접속 후에도 골드 100과 Lv.1 유지.
-- 배포판에서 node scripts/check-nari-journey.mjs 첫 귀환 4건, node scripts/check-nari-scroll.mjs 스크롤 12건 통과. 실제 기기 Safari, DEV 전환, 사용자 인지 시간은 별도 확인 대상이다. [화면 기록](design/screens.md#nari-phase3)
+- 배포판에서 node scripts/check-nari-journey.mjs 첫 귀환 4건, node scripts/check-nari-scroll.mjs 스크롤 12건 통과. 실제 기기 Safari, DEV 전환, 사용자 인지 시간은 별도 확인 대상이다. [화면 기록](design/screens-history.md#nari-phase3)
 
 <a id="room354"></a>
 
@@ -770,7 +778,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 - npm test 1,187 통과, 실패·건너뜀 0. npm run test:design:browser 10건 통과. 초기 작업 폴더 의존성·버전 경로 및 테스트 보완 후 최신 루미 변경을 포함해 다시 실행했다.
 - 배포 주소에서 node scripts/check-nari-journey.mjs 4건 통과. Chrome 375·390 한국어, 320·1280 영어. 별 한 쌍이 있는 격리 기록으로 입장 → 나리 → 합치기 → 첫 이야기 → 고리 연속 클릭 → 탐험 출발 → 브라우저 시간 23초 진행 → 귀환 보상 → 재접속. 읽음 1편, 고리 1개, 귀환 1회, 골드 65 유지. 390에서 저장 실패를 한 번 모의했을 때 연출과 지급이 없었고 재시도에 성공했다. 320은 동작 줄이기. 화면 캡처 폴더 충돌을 해결하고 재실행했다.
 - node scripts/check-nari-scroll.mjs 배포 주소 12건 통과. 새 기록의 첫 진입과 별도 모의 기록에서 수령 전후를 비교했다. 고마움 수령으로 반짝이 6 → 9, 재접속 후 9 유지와 수령 버튼 없음 확인. QA-031 항법 비콘은 363·320·1280에서 위 12px, 아래 16px, 높이 44px, 가로 초과 0px.
-- 실제 기기 Safari, 사용자 인지 시간, DEV 전환은 이번 브라우저 점검에서 제외했다. [화면](design/screens.md#nari-phase2)
+- 실제 기기 Safari, 사용자 인지 시간, DEV 전환은 이번 브라우저 점검에서 제외했다. [화면](design/screens-history.md#nari-phase2)
 
 <a id="room353"></a>
 
@@ -870,7 +878,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · QA-030 나리 본문 스크롤과 진행도 (테스트판)
 
-프로젝트 담당자의 스크롤 차단 제보와 미션 사례 4장에 따른 진행도 표시 개선. [게임 변경](https://github.com/crazyjamy/dustgame/commit/af159addf7a28b3811efbe8c3de61b83832f52d8) · [기존 화면](../raw/2026-12-23-qa030/beforenari375.png) · [수정 화면](design/screens.md#qa030)
+프로젝트 담당자의 스크롤 차단 제보와 미션 사례 4장에 따른 진행도 표시 개선. [게임 변경](https://github.com/crazyjamy/dustgame/commit/af159addf7a28b3811efbe8c3de61b83832f52d8) · [기존 화면](../raw/2026-12-23-qa030/beforenari375.png) · [수정 화면](design/screens-history.md#qa030)
 
 <a id="guide-gestures"></a>
 
@@ -1503,7 +1511,7 @@ npm test 1,163건 통과, 실패 0, 건너뜀 0. npm run build:web, node scripts
 
 ## 2026-12-22 · 작은 상점 분류 탭 배경
 
-[요청](../raw/2026-12-22-shop-horizon/tabs.md) · [화면 비교](design/screens.md#shop-tabs-clear) · [테스트판 변경](https://github.com/crazyjamy/dustgame/commit/8e5ebf7b69e4d20ee48b0ed39369905a91b10933) · [검사 기록](../raw/2026-12-22-shop-horizon/tabs-checks.txt)
+[요청](../raw/2026-12-22-shop-horizon/tabs.md) · [화면 비교](design/screens-history.md#shop-tabs-clear) · [테스트판 변경](https://github.com/crazyjamy/dustgame/commit/8e5ebf7b69e4d20ee48b0ed39369905a91b10933) · [검사 기록](../raw/2026-12-22-shop-horizon/tabs-checks.txt)
 
 npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실패했다. 변경된 호출 순서와 상단 고정 동작을 검사해 최종 1,138건 통과, 실패·건너뜀 각 0건. npm run test:design:browser 한영 10개 환경 통과. Vercel success와 배포 파일 일치를 확인했다. 일반 진입 → 상점 → 아래로 스크롤 → 방향키·End·Home → 맨 위 복귀를 Chrome 320·390·480·481·581·768·1280px 한영에서 확인했다. 네이티브 앱과 기기 투명도 설정은 미검증이다.
 
@@ -1511,7 +1519,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 상점 디자인 점검과 공방 입구
 
-[요청](../raw/2026-12-22-shop-horizon/request.md) · [화면 기준](design/screens.md#shop-horizon) · [테스트판 f91a89ae55c95d00d8a0627f040b8b585b3b37dc](https://github.com/crazyjamy/dustgame/commit/f91a89ae55c95d00d8a0627f040b8b585b3b37dc) · [측정값](../raw/2026-12-22-shop-horizon/checks.txt)
+[요청](../raw/2026-12-22-shop-horizon/request.md) · [화면 기준](design/screens-history.md#shop-horizon) · [테스트판 f91a89ae55c95d00d8a0627f040b8b585b3b37dc](https://github.com/crazyjamy/dustgame/commit/f91a89ae55c95d00d8a0627f040b8b585b3b37dc) · [측정값](../raw/2026-12-22-shop-horizon/checks.txt)
 
 - npm test 초회 미정의 색상 토큰 1건 실패 후 공통 중립 버튼 토큰을 적용했다. 최종 1,138건 통과, 실패·건너뜀 각 0건. npm run test:design:browser 5개 폭 한영 통과. GitHub의 Vercel success 확인 후 배포 JS와 CSS 2개를 로컬 빌드와 대조했다.
 - 일반 테스트판 진입 → 상점 → 세 탭 이동을 Chrome 320·390·480·481·581·768·1280px 한영으로 확인했다. 방향키·End·Home 전환과 가로 넘침, 8px 버튼 간격을 확인했다. 320·390·581·1280px 한영에서 퀘스트·이야기·잠긴 공방 버튼을 눌러 서로 다른 창이 열리는지 확인했다.
@@ -2451,7 +2459,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 
 <a id="sky-row-fit"></a>
 
-2026-12-17 · 프로젝트 담당자의 별자리 목록 두 곳 비교 및 강조 여백 요청 · [게임 변경](https://github.com/crazyjamy/dustgame/commit/65ae1e3b5f88e804df0246836c4cbb7c58c80e09) · [화면 기준](design/screens.md#sky-row-fit)
+2026-12-17 · 프로젝트 담당자의 별자리 목록 두 곳 비교 및 강조 여백 요청 · [게임 변경](https://github.com/crazyjamy/dustgame/commit/65ae1e3b5f88e804df0246836c4cbb7c58c80e09) · [화면 기준](design/screens-history.md#sky-row-fit)
 
 <a id="collection-spacing"></a>
 
@@ -2535,7 +2543,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 - 프로젝트 담당자 2026-12-13 스크린샷 제보(지난 단계·해금 문구·레벨별 비용 반복), 사용자에게 필요한 정보 우선 및 시험/공개 반영 승인.
 - 검증된 최종 테스트 [262babc](https://github.com/crazyjamy/dustgame/commit/262babcff5acae1f20073e5d86dda61e404e1093), 공개 [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad), [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997).
 - [공개 렌더러](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/dust.mjs) · [지도 CSS](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/galaxy-looks.css) · [회귀 테스트](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/tests/galaxy-looks.test.mjs) · [공통 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/COMPONENT-GUIDE.md) · [빌드 표기](https://github.com/crazyjamy/dustgame/blob/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad/web/VERSION.json).
-- [확정 화면 기준](design/screens.md#growth-map-focus-20261213)과 [검증 기록](log-2026-12-11.md#growth-map-focus-public-20261213). 자동 검증, 테스트 브라우저 및 공개 브라우저 실화면, 미확인을 구분한다.
+- [확정 화면 기준](design/screens-history.md#growth-map-focus-20261213)과 [검증 기록](log-2026-12-11.md#growth-map-focus-public-20261213). 자동 검증, 테스트 브라우저 및 공개 브라우저 실화면, 미확인을 구분한다.
 
 <a id="empty-galaxy-nari-20261213"></a>
 
@@ -2675,9 +2683,9 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 2026-12-10 · [직접 탐사 정책과 루미 기록 공개 동기화](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/48519336134) · [실제 공개 검증 기록](log-2026-12-01.md#public-lumi-survey-sync).
 
-2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · Vercel 배포 (비공개 링크 제거) · [기록 탭 변경](design/screens.md#lumi-records-refresh).
+2026-12-10 · 프로젝트 담당자의 루미 개선 승인 및 [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/b71f8031fc753f3e0678b57aa82b16840515d427) · Vercel 배포 (비공개 링크 제거) · [기록 탭 변경](design/screens-history.md#lumi-records-refresh).
 
-2026-12-10 · [기록 탭 표시 순서와 조건](design/screens.md#lumi-records-order)은 [공개 게임 구현](https://github.com/crazyjamy/dustgame/blob/cf3dff3/web/dust.mjs#L3275-L3278)을 따른다.
+2026-12-10 · [기록 탭 표시 순서와 조건](design/screens-history.md#lumi-records-order)은 [공개 게임 구현](https://github.com/crazyjamy/dustgame/blob/cf3dff3/web/dust.mjs#L3275-L3278)을 따른다.
 
 2026-12-10 · [공개 게임 배포](https://github.com/crazyjamy/dustgame/actions/runs/48514753374) · [프로젝트 담당자 요청 발췌](../raw/2026-12-10-collection-expedition/user-request-excerpts.md)와 [미리보기 소스](https://github.com/crazyjamy/dustgame/tree/4fc75bd/web)를 기준으로 수집 카드와 탐험 기록을 정리했다.
 
@@ -2887,13 +2895,13 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-01 · 엽서 필터 배치 검토 (비공개 테스트판)
 
-프로젝트 담당자의 615px 엽서 화면 코멘트와 테스트 소스 `3a2ff650`의 엽서 선택기·필터 스타일을 기준으로 기록했다. [디자인 가이드](design/screens.md#collection-postcard-tabs)
+프로젝트 담당자의 615px 엽서 화면 코멘트와 테스트 소스 `3a2ff650`의 엽서 선택기·필터 스타일을 기준으로 기록했다. [디자인 가이드](design/screens-history.md#collection-postcard-tabs)
 
 <a id="storage-postcards"></a>
 
 ## 2026-12-01 · 도감의 엽서 탭과 공통 카드
 
-프로젝트 담당자가 보관함 통합 열람을 요청한 뒤 도감의 모험 엽서 아래에 별자리 엽서 탭을 두는 방식으로 위치를 변경했다. 위치를 변경한 테스트 소스는 `57c27c48`이다. 이어 프로젝트 담당자의 명칭·탭 재검토 요청으로 테스트 소스 `365998dc`에서 도감 메뉴는 ‘엽서’, 종류는 ‘모험 / 별자리’로 줄이고 모험 필터를 접었다. 이후 입력 방식 재검토 요청에 따라 테스트 소스 `54cc0659`에서 장소 Select와 미수집 Switch를 직접 표시한다. 테스트판에서 가져온 [공통 카드 소스](../raw/2026-12-01-storage-postcards/star-record-card.mjs)와 [월간 완성 판정 및 앨범 조회 소스](../raw/2026-12-01-storage-postcards/monthly-sky.mjs)를 보관했다. [디자인 기준](design/screens.md#storage-postcard-album)
+프로젝트 담당자가 보관함 통합 열람을 요청한 뒤 도감의 모험 엽서 아래에 별자리 엽서 탭을 두는 방식으로 위치를 변경했다. 위치를 변경한 테스트 소스는 `57c27c48`이다. 이어 프로젝트 담당자의 명칭·탭 재검토 요청으로 테스트 소스 `365998dc`에서 도감 메뉴는 ‘엽서’, 종류는 ‘모험 / 별자리’로 줄이고 모험 필터를 접었다. 이후 입력 방식 재검토 요청에 따라 테스트 소스 `54cc0659`에서 장소 Select와 미수집 Switch를 직접 표시한다. 테스트판에서 가져온 [공통 카드 소스](../raw/2026-12-01-storage-postcards/star-record-card.mjs)와 [월간 완성 판정 및 앨범 조회 소스](../raw/2026-12-01-storage-postcards/monthly-sky.mjs)를 보관했다. [디자인 기준](design/screens-history.md#storage-postcard-album)
 
 <a id="share-preview"></a>
 
@@ -2983,7 +2991,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 
 ## 2026-11-28 · 정보 카드와 추천 별
 
-프로젝트 담당자의 테스트판 화면 코멘트 7건. 생활 수첩, 조합 기록, 별자리 달력의 외곽선과 도감 한 줄 표기, 나리의 테마별 추천 안내를 요청했다. [반영 기준](design/screens.md#theme-clues)
+프로젝트 담당자의 테스트판 화면 코멘트 7건. 생활 수첩, 조합 기록, 별자리 달력의 외곽선과 도감 한 줄 표기, 나리의 테마별 추천 안내를 요청했다. [반영 기준](design/screens-history.md#theme-clues)
 
 ## 2026-11-28 · 귀환 알림과 수집 날짜
 

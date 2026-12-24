@@ -752,4 +752,4 @@ Chrome에서는 50ms를 넘긴 간격이 총 7회 있었다. 7회차의 259.2ms�
 
 성격 5종: 관찰자 작고 차분한 반응, 꿈꾸미 낮은 진폭, 수줍은 다정함 시선 이동/작은 몸짓, 장난꾸러기 큰 진폭, 수집가 관찰/눈빛. 기존 선물의 5종 고유 몸짓(knead/roll/peek/sway/rest) 유지. 독립 감정은 감정별 동작과 성격별 진폭으로 구분한다. 졸림·피곤함·외로움은 droop, 하품은 stretch, 화남·짜증은 grumble, 두려움·싫음은 recoil, 집중은 lean, 혼란·의심은 look 등. 장시간 반복·일상 트리거는 아직 미구현.
 
-검증: 50×3×32 조합에서 16ms 간격 숫자 연속성, 유한 좌표와 보조 표현, 1450ms 복귀, 기존 1100/1450ms 회귀, 전체 테스트 129/129. Vercel 배포 success. 실제 iPhone Safari 및 Android 프레임 시간·육안 재생, 작은 초상 판독성, Lv.6와 여러 별 동시 모션은 별도 확인. [원화 시트](art-icons.md#emotion-library-32) · [독립 화면](screens.md#gift-motion-preview) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec).
+검증: 50×3×32 조합에서 16ms 간격 숫자 연속성, 유한 좌표와 보조 표현, 1450ms 복귀, 기존 1100/1450ms 회귀, 전체 테스트 129/129. Vercel 배포 success. 실제 iPhone Safari 및 Android 프레임 시간·육안 재생, 작은 초상 판독성, Lv.6와 여러 별 동시 모션은 별도 확인. [원화 시트](art-icons.md#emotion-library-32) · [독립 화면](screens-history.md#gift-motion-preview) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec).

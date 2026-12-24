@@ -324,7 +324,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 | 1.13.81-f72b4696 | `f72b469` | 게임 안 글자·이미지 복사 방지 | [디자인 가이드](design/principles.md#copy-guard) |
 | 1.13.81-dc7cafe3 | `dc7cafe` | 별자리 달력 날짜 조작과 미발견 별 단서 간격 | [디자인 가이드](design/changelog.md#mobile-popup-spacing) |
 | 1.13.81-1b9647fa | `1b9647f` | 전체 기록 Menu V4와 별 생성 Infinity | [디자인 가이드](design/changelog.md#reader-birth-icons) |
-| 1.13.81-549dfa07 | `549dfa0` | 루미의 탐험 수첩과 나리의 임무·보상 화면 | [탐험 정책](currency-adventure-history.md#lumi-notebook) · [탭 기준](design/screens.md#nari-lumi-tabs) |
+| 1.13.81-549dfa07 | `549dfa0` | 루미의 탐험 수첩과 나리의 임무·보상 화면 | [탐험 정책](currency-adventure-history.md#lumi-notebook) · [탭 기준](design/screens-history.md#nari-lumi-tabs) |
 
 <a id="postcard-release"></a>
 
