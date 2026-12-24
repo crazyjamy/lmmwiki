@@ -1,0 +1,55 @@
+ℹ tests 1229
+ℹ suites 0
+ℹ pass 1229
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5070.45175
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-e658c3e8dfb9d6d6.mjs 1816702 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+g10live-growth
+375 ko motion PASS
+320 en static PASS
+390 ko static PASS
+1280 en motion PASS
+g10live-lumi
+360 dismiss PASS
+350 failed save PASS
+320 PASS
+390 PASS
+1280 PASS
+375 PASS
+g10live-nari
+OK 375 ko
+OK 320 en
+OK 390 ko
+OK 1280 en
+g10live-results
+discovery 320 PASS
+discovery 375 PASS
+trip 320 PASS
+trip 375 PASS
+wish 320 PASS
+wish 375 PASS
+repeat 320 PASS
+repeat 375 PASS
+failed 320 PASS
+failed 375 PASS

@@ -303,6 +303,22 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-review-10"></a>
+
+### 상황별 표정 · 10단계
+
+[일곱 장면 확대 및 52px 비교](../../docs/design-examples/guide-results/index.html) · [반응 조건](motion.md#guide-review-10) · [검사 기록](../sources.md#guide-review-10)
+
+375px 테스트판에서 결과 창을 닫은 뒤의 모습이다. 위쪽 두 장은 같은 발견에서 이어지는 장면이다.
+
+| 첫 표정 | 약 1.5초 뒤 |
+| --- | --- |
+| ![새 별을 본 세 요정](../../raw/2026-12-24-guide-results/discovery.png) | ![미소로 바뀐 모아와 나리, 기대하는 루미](../../raw/2026-12-24-guide-results/settled.png) |
+
+| 새 도안을 가져온 루미 | 고마움을 받은 나리 |
+| --- | --- |
+| ![눈을 반짝이는 루미](../../raw/2026-12-24-guide-results/trip.png) | ![볼을 붉힌 나리](../../raw/2026-12-24-guide-results/wish.png) |
+
 <a id="guide-review-9"></a>
 
 ### 별을 만난 세 요정 · 9단계
