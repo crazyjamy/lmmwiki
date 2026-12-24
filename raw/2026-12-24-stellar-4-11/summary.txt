@@ -1,0 +1,14 @@
+0 0 public 858 554 604 14726 0 4728 1996 0 target 24 extra 0
+0 0 home 858 858 858 18975 2475 0 0 14 target 36 extra 0
+3 0 public 30 30 30 750 0 0 0 0 target 12 extra 0
+3 0 home 30 30 30 750 0 0 0 0 target 12 extra 0
+20 0 public 234 162 186 4508 0 606 736 0 target 12 extra 0
+20 0 home 234 234 234 5850 0 0 0 0 target 12 extra 0
+50 0 public 594 362 388 9468 0 4122 1260 0 target 0 extra 0
+50 0 home 594 594 594 12375 2475 0 0 14 target 12 extra 0
+50 320 public 198 40 66 2030 0 2116 804 0 target 0 extra 0
+50 320 home 198 198 198 2475 2475 0 0 14 target 4 extra 0
+50 390 public 198 178 178 3888 0 892 170 0 target 0 extra 0
+50 390 home 198 198 198 4950 0 0 0 0 target 4 extra 0
+50 820 public 198 144 144 3550 0 1114 286 0 target 0 extra 0
+50 820 home 198 198 198 4950 0 0 0 0 target 4 extra 0

@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-11"></a>
+
+## 2026-12-24 · 4-11 두 별을 다시 찾는 밤
+
+기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-11) · [변경 기록](log.md#stellar-4-11)
+
+- [공개 79 원본](https://github.com/crazyjamy/dustgame/tree/6f932f6151384fc46babd85b777aa675820b82ae/web) · [선택 처리](https://github.com/crazyjamy/dustgame/blob/6f932f6151384fc46babd85b777aa675820b82ae/web/dust.mjs#L2053) · [4-10 상태](../raw/2026-12-24-stellar-4-10/model.js) · [체험 시안](../raw/2026-12-24-stellar-4-10/home-4-10.html). 게임 작업 폴더와 분리한 공개 79 복사본과 기존 시안을 사용했다.
+- [비교표와 기록지](../raw/2026-12-24-stellar-4-11/review-4-11.html) · [재현 절차와 열 정의](../raw/2026-12-24-stellar-4-11/README.md) · [화면 검사](../raw/2026-12-24-stellar-4-11/compare.cjs) · [72행 결과](../raw/2026-12-24-stellar-4-11/touch.csv) · [별도 위치 비교](../raw/2026-12-24-stellar-4-11/auto.csv). 320×568, 390×844, 820×1024에서 합성 상태를 같은 조건으로 준비하고 판본 순서를 교대했다. 화면 판정과 자동 터치를 분리했다.
+- [후보 선택](../raw/2026-12-24-stellar-4-11/candidates.txt) · [개체 전이 검사](../raw/2026-12-24-stellar-4-11/boundaries.cjs) · [결과](../raw/2026-12-24-stellar-4-11/boundaries.txt) · [기록지 검사](../raw/2026-12-24-stellar-4-11/review-test.txt). 저장·귀환·합치기 검사는 시안 내부에서 실행했다. 실서비스 사용자 자료, 성능 측정, 장기 행동 관찰과 실제 계정의 저장 이전은 포함하지 않았다.
+
 <a id="stellar-4-10"></a>
 
 ## 2026-12-24 · 4-10 돌아온 밤

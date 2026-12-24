@@ -1,0 +1,6 @@
+3 individual PASS double claim, shared cooldown, storage, trip, reverse merge, old sender, new twin
+3 Moa PASS double claim, shared cooldown, storage, trip, reverse merge, old sender, new twin
+20 individual PASS double claim, shared cooldown, storage, trip, reverse merge, old sender, new twin
+20 Moa PASS double claim, shared cooldown, storage, trip, reverse merge, old sender, new twin
+50 individual PASS double claim, shared cooldown, storage, trip, reverse merge, old sender, new twin
+50 Moa PASS double claim, shared cooldown, storage, trip, reverse merge, old sender, new twin
