@@ -1,3 +1,25 @@
+// 이력으로 옮긴 요정 절의 예전 주소를 새 문서로 보내고, 링크로 들어온 이력은 펼친다
+(() => {
+  const moved = { 'art-icons.html': 'fairies-art-history.html', 'motion.html': 'fairies-motion-history.html' };
+  const reveal = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    const target = document.getElementById(id);
+    const next = moved[location.pathname.split('/').pop()];
+    if (!target) {
+      if (next && /^(guide|moa|nari|lumi|fairy|fairies|soft-moa|shop-moa)-/.test(id + '-')) location.replace(next + location.hash);
+      return;
+    }
+    const near = target.closest('details') || target.parentElement.nextElementSibling;
+    if (near && near.matches('details.history') && !near.open) {
+      near.open = true;
+      target.scrollIntoView();
+    }
+  };
+  reveal();
+  addEventListener('hashchange', reveal);
+})();
+
 // 위키 목차: 좁은 화면의 목차 열기, 지금 읽는 소제목 표시
 (() => {
   const side = document.getElementById('wiki-side');

@@ -36,9 +36,13 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 [두 친구의 이름과 지난 놀이](stellar-life-backlog.md#thread-5-9)를 네 조건에서 비교했다. [공개판 성장 계산과 독립 시안 검사](sources.md#stellar-5-9)를 구분하고 5-8 기록 링크를 해당 항목에 맞췄다. 게임 변경과 배포는 진행하지 않았다.
 
+## 2026-12-24 · 요정 가이드와 이력 분리
+
+현재 기준과 새 장면에 넣는 순서를 [요정 가이드](design/fairies.md)에 모았다. 이전 원화와 시안은 [원화 이력](design/fairies-art-history.md), 단계별 검토는 [모션 이력](design/fairies-motion-history.md)으로 본문을 바꾸지 않고 옮겼다. 두 이력은 웹 위키에서 제목만 보이고 누르면 열린다. [대조한 자료](sources.md#fairy-guide)
+
 ## 2026-12-24 · 공개 81 요정 디자인 등록
 
-[원화의 색상 비교](design/art-icons.md#soft-moa)와 [모아의 동작 시간표](design/motion.md#shop-moa-81)를 디자인 가이드에 등록했다. [예시 출처](sources.md#fairies-81-example).
+[원화의 색상 비교](design/fairies-art-history.md#soft-moa)와 [모아의 동작 시간표](design/fairies-motion-history.md#shop-moa-81)를 디자인 가이드에 등록했다. [예시 출처](sources.md#fairies-81-example).
 
 ## 2026-12-24 · 공개 81
 
@@ -50,10 +54,6 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 ## 2026-12-24 · 5-8 별명 추천과 보관 후 복귀
 
 직접 이름을 짓기 번거로울 수 있다는 프로젝트 담당자 의견을 [주사위 추천 시안](stellar-life-backlog.md#thread-5-8)에 반영했다. [공개판 별명과 시안의 놀이 검사](sources.md#stellar-5-8)를 분리했다. 기존 별명 창의 해금 조건과 실제 계정은 변경하지 않았다.
-
-## 2026-12-24 · 상점 모아의 인사
-
-[세 요정의 색과 이마 반사광](design/art-icons.md#soft-moa)을 조정하고 상점에서 모아의 표정과 손짓을 연결했다. [테스트판 검증](sources.md#soft-moa)까지 진행했다.
 
 <a id="stellar-5-7"></a>
 
@@ -169,41 +169,45 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 [기능별 판정](stellar-life-backlog.md#thread-4-1) · [근거](sources.md#stellar-4-1) · [검토 대기](open-questions.md#proposals). 소수 육성 실험에서 표시와 보관의 소득 차이, 활동만으로 만렙에 도달한 경로를 확인해 보유 제한과 경험 성장 일괄 적용을 권하지 않았다. 같은 항로의 종별 엽서와 같은 종 안의 개체별 놀이를 함께 비교하도록 제안했다. 기존 기록·원본·현행 정책을 유지했다. 게임 코드 수정과 배포는 없었다.
 
+## 2026-12-24 · 상점 모아의 인사
+
+[세 요정의 색과 이마 반사광](design/fairies-art-history.md#soft-moa)을 조정하고 상점에서 모아의 표정과 손짓을 연결했다. [테스트판 검증](sources.md#soft-moa)까지 진행했다.
+
 ## 2026-12-24 · 공개 80 · 세 요정의 표정과 움직임
 
 [공개 80](release-history.md#public80)에 세 요정의 모습과 행동을 반영하고 [공개판의 기존 기록, 수령과 복원](sources.md#fairies-public80)을 확인했다. 테스트판은 기존 파일을 유지하고 공개판의 이력을 병합했다.
 
 ## 2026-12-24 · 저장 오류 재발과 최종 동작 재검사
 
-[검수표](design/motion.md#guide-save-recheck)에 실기기 저장 대조와 한 번의 읽기 실패, 두 탭의 동시 수령, 저장 실패 후 재시도 결과를 추가했다. [검사 기록](sources.md#guide-save-recheck)을 남겼다. 게임 배포는 변경하지 않았다.
+[검수표](design/fairies-motion-history.md#guide-save-recheck)에 실기기 저장 대조와 한 번의 읽기 실패, 두 탭의 동시 수령, 저장 실패 후 재시도 결과를 추가했다. [검사 기록](sources.md#guide-save-recheck)을 남겼다. 게임 배포는 변경하지 않았다.
 
 ## 2026-12-24 · 요정 공개 전 검수
 
-[12단계](design/motion.md#guide-review-12)에 iPhone 반복 측정, 저장 실패와 재검사, 테마·이야기 보상과 복원 결과를 기록했다. [검사 출력](sources.md#guide-review-12)을 추가했다. 이번 변경은 문서와 검사 기록에 한정한다.
+[12단계](design/fairies-motion-history.md#guide-review-12)에 iPhone 반복 측정, 저장 실패와 재검사, 테마·이야기 보상과 복원 결과를 기록했다. [검사 출력](sources.md#guide-review-12)을 추가했다. 이번 변경은 문서와 검사 기록에 한정한다.
 
 ## 2026-12-24 · 안내와 보상 창의 요정
 
-[11단계](design/motion.md#guide-review-11)에 첫날 안내와 결과별 표정, 첫 탐험 보상 뒤의 날갯짓을 기록했다. [재생](../docs/design-examples/guide-panels/index.html) · [게임 화면](design/art-icons.md#guide-review-11) · [검사 기록](sources.md#guide-review-11)
+[11단계](design/fairies-motion-history.md#guide-review-11)에 첫날 안내와 결과별 표정, 첫 탐험 보상 뒤의 날갯짓을 기록했다. [재생](../docs/design-examples/guide-panels/index.html) · [게임 화면](design/fairies-art-history.md#guide-review-11) · [검사 기록](sources.md#guide-review-11)
 
 ## 2026-12-24 · 상황별 감정
 
-[10단계](design/motion.md#guide-review-10)에 새 별 발견, 탐험 귀환, 보상 종류별 표정을 정리했다. [비교 재생](../docs/design-examples/guide-results/index.html), [게임 화면](design/art-icons.md#guide-review-10), [검사 기록](sources.md#guide-review-10)을 추가했다.
+[10단계](design/fairies-motion-history.md#guide-review-10)에 새 별 발견, 탐험 귀환, 보상 종류별 표정을 정리했다. [비교 재생](../docs/design-examples/guide-results/index.html), [게임 화면](design/fairies-art-history.md#guide-review-10), [검사 기록](sources.md#guide-review-10)을 추가했다.
 
 ## 2026-12-24 · 별과 요정의 교감
 
-[9단계](design/motion.md#guide-review-9)에 근접 손짓과 합치기 후 반응을 기록했다. [비교 재생](../docs/design-examples/guide-bond/index.html), [게임 화면](design/art-icons.md#guide-review-9), [검사 기록](sources.md#guide-review-9)을 추가했다.
+[9단계](design/fairies-motion-history.md#guide-review-9)에 근접 손짓과 합치기 후 반응을 기록했다. [비교 재생](../docs/design-examples/guide-bond/index.html), [게임 화면](design/fairies-art-history.md#guide-review-9), [검사 기록](sources.md#guide-review-9)을 추가했다.
 
 ## 2026-12-24 · 루미와 나리의 성격별 몸짓
 
-루미의 날갯짓과 발짓, 나리가 고리 위 별을 살피는 동작을 추가했다. 귀환과 임무 완료 때 기존 보상 동작에 맞춰 고개를 움직인다. [세 요정 기준](design/motion.md#guide-review-8) · [게임 화면](design/art-icons.md#guide-review-8) · [검사 기록](sources.md#guide-review-8)
+루미의 날갯짓과 발짓, 나리가 고리 위 별을 살피는 동작을 추가했다. 귀환과 임무 완료 때 기존 보상 동작에 맞춰 고개를 움직인다. [세 요정 기준](design/fairies-motion-history.md#guide-review-8) · [게임 화면](design/fairies-art-history.md#guide-review-8) · [검사 기록](sources.md#guide-review-8)
 
 ## 2026-12-24 · 모아의 기본 불꽃과 골드 수령 동작
 
-산책 시안에서 검토한 머리 모양을 모아 원화에 반영했다. 방에서 고개와 두 발을 움직이고 골드를 받을 때 가슴의 별을 안았다가 팔을 펼친다. [게임 화면](design/art-icons.md#moa-crest) · [검사 기록](sources.md#moa-crest) · 정식판과 재화 규칙은 유지했다.
+산책 시안에서 검토한 머리 모양을 모아 원화에 반영했다. 방에서 고개와 두 발을 움직이고 골드를 받을 때 가슴의 별을 안았다가 팔을 펼친다. [게임 화면](design/fairies-art-history.md#moa-crest) · [검사 기록](sources.md#moa-crest) · 정식판과 재화 규칙은 유지했다.
 
 ## 2026-12-24 · 모아의 기본 불꽃 복원
 
-[산책 시안](design/motion.md#moa-search)에서 정지하면 머리의 불꽃까지 없어지던 모습을 수정했다. [원화의 굴곡을 반영한 화면](design/art-icons.md#moa-search)과 [검사 결과](sources.md#moa-search)를 남겼다. 게임 본편은 변경하지 않았다.
+[산책 시안](design/fairies-motion-history.md#moa-search)에서 정지하면 머리의 불꽃까지 없어지던 모습을 수정했다. [원화의 굴곡을 반영한 화면](design/fairies-art-history.md#moa-search)과 [검사 결과](sources.md#moa-search)를 남겼다. 게임 본편은 변경하지 않았다.
 
 ## 2026-12-24 · QA-015 해결과 공개 79
 
@@ -213,35 +217,35 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-24 · 모아의 불꽃이 사라지는 순간
 
-[산책 시안](design/motion.md#moa-search)의 긴 머리카락을 걷어냈다. 비행 중에만 불꽃과 불씨가 나타나고 멈추면 사라진다. [게임 크기와 확대 화면](design/art-icons.md#moa-search)에서 확인할 수 있다. 게임 본편은 변경하지 않았다.
+[산책 시안](design/fairies-motion-history.md#moa-search)의 긴 머리카락을 걷어냈다. 비행 중에만 불꽃과 불씨가 나타나고 멈추면 사라진다. [게임 크기와 확대 화면](design/fairies-art-history.md#moa-search)에서 확인할 수 있다. 게임 본편은 변경하지 않았다.
 
 ## 2026-12-24 · 모아의 비행 방향과 발짓
 
-[별빛 산책](design/motion.md#moa-search)에서 모아가 방향을 바꾸면 시선과 고개, 머리카락과 두 발이 서로 다른 속도로 따라온다. [비행과 복귀 화면](design/art-icons.md#moa-search)과 [검사 기록](sources.md#moa-search)을 추가했다. 독립 시안에만 적용했다.
+[별빛 산책](design/fairies-motion-history.md#moa-search)에서 모아가 방향을 바꾸면 시선과 고개, 머리카락과 두 발이 서로 다른 속도로 따라온다. [비행과 복귀 화면](design/fairies-art-history.md#moa-search)과 [검사 기록](sources.md#moa-search)을 추가했다. 독립 시안에만 적용했다.
 
 ## 2026-12-24 · 모아의 별빛 산책
 
-기존 모아의 표정을 발견, 접근, 수집, 복귀에 연결한 [독립 플레이 화면](../docs/design-examples/moa-search/index.html)을 추가했다. [검토 기준](design/motion.md#moa-search)과 [검사 기록](sources.md#moa-search)을 남겼다. 실제 게임의 보상과 저장은 유지했다.
+기존 모아의 표정을 발견, 접근, 수집, 복귀에 연결한 [독립 플레이 화면](../docs/design-examples/moa-search/index.html)을 추가했다. [검토 기준](design/fairies-motion-history.md#moa-search)과 [검사 기록](sources.md#moa-search)을 남겼다. 실제 게임의 보상과 저장은 유지했다.
 
 ## 2026-12-24 · 요정 7단계 부유 방식 수정
 
-방과 나리 팝업의 발밑 그림자를 없애고 몸이 좌우와 상하로 흐르게 했다. [현재 기준](design/motion.md#guide-review-7) · [검사 기록](sources.md#guide-drift)
+방과 나리 팝업의 발밑 그림자를 없애고 몸이 좌우와 상하로 흐르게 했다. [현재 기준](design/fairies-motion-history.md#guide-review-7) · [검사 기록](sources.md#guide-drift)
 
 ## 2026-12-24 · 요정 모션 7단계
 
-방에서 세 요정의 그림자를 몸과 분리하고 각자 떠오르는 높이에 맞춰 크기와 농도를 조정했다. [재생 화면](../docs/design-examples/guide-depth/index.html)과 [다음 단계 계획](design/motion.md#guide-review-7), [테스트판 결과](sources.md#guide-depth)를 남겼다.
+방에서 세 요정의 그림자를 몸과 분리하고 각자 떠오르는 높이에 맞춰 크기와 농도를 조정했다. [재생 화면](../docs/design-examples/guide-depth/index.html)과 [다음 단계 계획](design/fairies-motion-history.md#guide-review-7), [테스트판 결과](sources.md#guide-depth)를 남겼다.
 
 ## 2026-12-24 · 나리 발밑 그림자
 
-임무 팝업에서 나리가 뜨는 높이에 따라 그림자의 크기와 농도가 변한다. 축하할 때 그림자가 같이 튀지 않도록 나리만 움직였다. [변경 전후](design/art-icons.md#nari-intro) · [테스트판 검사](sources.md#nari-shadow)
+임무 팝업에서 나리가 뜨는 높이에 따라 그림자의 크기와 농도가 변한다. 축하할 때 그림자가 같이 튀지 않도록 나리만 움직였다. [변경 전후](design/fairies-art-history.md#nari-intro) · [테스트판 검사](sources.md#nari-shadow)
 
 ## 2026-12-24 · 임무 카드 나리와 별 조작
 
-[나리의 인사와 대기](design/motion.md#nari-intro)를 테스트판에 반영했다. [원화와 게임 화면](design/art-icons.md#nari-intro), [모션 재생](../docs/design-examples/nari-intro/index.html), [창을 닫은 뒤 조작과 보상 검사](sources.md#nari-intro)를 추가했다. 정식판은 유지했다.
+[나리의 인사와 대기](design/fairies-motion-history.md#nari-intro)를 테스트판에 반영했다. [원화와 게임 화면](design/fairies-art-history.md#nari-intro), [모션 재생](../docs/design-examples/nari-intro/index.html), [창을 닫은 뒤 조작과 보상 검사](sources.md#nari-intro)를 추가했다. 정식판은 유지했다.
 
 ## 2026-12-24 · 세 요정의 보상일과 환영 동작
 
-[6단계](design/motion.md#guide-review-6)를 테스트판에 적용했다. [날짜 이동 체험](../docs/design-examples/guide-familiar/index.html), [게임 화면](design/art-icons.md#guide-familiar), [저장 기준](save-release.md#guide-familiar), [1~6단계 종합 검사](sources.md#guide-familiar)를 추가했다. 공개 게임에는 반영하지 않았다.
+[6단계](design/fairies-motion-history.md#guide-review-6)를 테스트판에 적용했다. [날짜 이동 체험](../docs/design-examples/guide-familiar/index.html), [게임 화면](design/fairies-art-history.md#guide-familiar), [저장 기준](save-release.md#guide-familiar), [1~6단계 종합 검사](sources.md#guide-familiar)를 추가했다. 공개 게임에는 반영하지 않았다.
 
 <a id="stellar-playtest"></a>
 
@@ -273,11 +277,11 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 세 요정 환영 동작 비교 시안
 
-[6단계 점검표](design/motion.md#guide-review-6)에 [재방문과 보상 수령 시안](../docs/design-examples/guide-welcome/index.html)과 [저장 비교 결과](sources.md#guide-welcome)를 추가했다. 기존 기록으로 요정별 친밀도를 구분하기 어려워 게임 자동 적용은 보류했다.
+[6단계 점검표](design/fairies-motion-history.md#guide-review-6)에 [재방문과 보상 수령 시안](../docs/design-examples/guide-welcome/index.html)과 [저장 비교 결과](sources.md#guide-welcome)를 추가했다. 기존 기록으로 요정별 친밀도를 구분하기 어려워 게임 자동 적용은 보류했다.
 
 ## 2026-12-23 · 아침 기지개와 밤 하품을 테스트판에 적용
 
-[5단계 점검표](design/motion.md#guide-review-5)에 [시간대별 비교 화면](../docs/design-examples/guide-routine/index.html)과 [검증 기록](sources.md#guide-routine)을 추가했다. 공개 게임은 변경하지 않았다.
+[5단계 점검표](design/fairies-motion-history.md#guide-review-5)에 [시간대별 비교 화면](../docs/design-examples/guide-routine/index.html)과 [검증 기록](sources.md#guide-routine)을 추가했다. 공개 게임은 변경하지 않았다.
 
 ## 2026-12-23 · 별 교감 검증 기록 보완
 
@@ -289,7 +293,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 세 요정 인사와 화답을 테스트판에 적용
 
-[4단계 점검표](design/motion.md#guide-review-4)에 [두 조합 비교 화면](../docs/design-examples/guide-greeting/index.html)과 [검증 기록](sources.md#guide-greeting)을 추가했다. 공개 78은 변경하지 않았다.
+[4단계 점검표](design/fairies-motion-history.md#guide-review-4)에 [두 조합 비교 화면](../docs/design-examples/guide-greeting/index.html)과 [검증 기록](sources.md#guide-greeting)을 추가했다. 공개 78은 변경하지 않았다.
 
 ## 2026-12-23 · 나리 임무 개편 공개
 
@@ -297,7 +301,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 몸과 장식의 움직임을 테스트판에 적용
 
-[세 요정 3단계](design/motion.md#guide-review-3)에 [이전 동작과 비교하는 화면](../docs/design-examples/guide-follow/index.html)과 [검증 기록](sources.md#guide-follow)을 추가했다. 공개 게임은 변경하지 않았다.
+[세 요정 3단계](design/fairies-motion-history.md#guide-review-3)에 [이전 동작과 비교하는 화면](../docs/design-examples/guide-follow/index.html)과 [검증 기록](sources.md#guide-follow)을 추가했다. 공개 게임은 변경하지 않았다.
 
 <a id="nari-phase6"></a>
 
@@ -307,7 +311,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 세 요정 시선 반응 테스트판 적용
 
-[2단계 점검표](design/motion.md#guide-review-2)에 별 드래그와 터치 취소 결과를 반영하고 [비교 화면](../docs/design-examples/guide-gaze/index.html)과 [검증 기록](sources.md#guide-gaze)을 추가했다. 공개 게임은 변경하지 않았다.
+[2단계 점검표](design/fairies-motion-history.md#guide-review-2)에 별 드래그와 터치 취소 결과를 반영하고 [비교 화면](../docs/design-examples/guide-gaze/index.html)과 [검증 기록](sources.md#guide-gaze)을 추가했다. 공개 게임은 변경하지 않았다.
 
 ## 2026-12-23 · 3-57 별 모션 공개 77 배포
 
@@ -321,7 +325,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 요정 모션 공개 전 6단계 점검
 
-[검토 순서와 보류 기준](design/motion.md#guide-review)을 정리했다. 1단계 [나리의 박수와 윙크](design/art-icons.md#nari-clap)는 테스트판 84edc52에서 확인했다. [검증 기록](sources.md#guide-review) · npm test 1,203 통과, 실패·건너뜀 0. 공개판 변경 없음.
+[검토 순서와 보류 기준](design/fairies-motion-history.md#guide-review)을 정리했다. 1단계 [나리의 박수와 윙크](design/fairies-art-history.md#nari-clap)는 테스트판 84edc52에서 확인했다. [검증 기록](sources.md#guide-review) · npm test 1,203 통과, 실패·건너뜀 0. 공개판 변경 없음.
 
 ## 2026-12-23 · 3-56 아이폰 검증과 별 모션 공개 범위
 
@@ -339,7 +343,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 세 요정 대기 모션 (테스트판)
 
-[서로 다른 호흡과 시선](design/motion.md#guide-idle)을 적용하고 [비교 화면](../docs/design-examples/guide-idle/index.html)을 추가했다. [facd5a5 배포와 검사](sources.md#guide-idle) · npm test 1,196 통과, 실패·건너뜀 0. Vercel 성공, 공개판 미반영.
+[서로 다른 호흡과 시선](design/fairies-motion-history.md#guide-idle)을 적용하고 [비교 화면](../docs/design-examples/guide-idle/index.html)을 추가했다. [facd5a5 배포와 검사](sources.md#guide-idle) · npm test 1,196 통과, 실패·건너뜀 0. Vercel 성공, 공개판 미반영.
 
 <a id="nari-phase3"></a>
 
@@ -353,7 +357,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 루미의 탐험 복귀 환영 (테스트판)
 
-[루미의 손짓과 날개](design/art-icons.md#lumi-return)를 탐험 보상 저장 후 방 복귀에 연결했다. [배포와 검사 기록](sources.md#lumi-return) · 최종 da7a82d, Vercel 성공, npm test 1,187 통과, 실패·건너뜀 0. 공개판 미반영.
+[루미의 손짓과 날개](design/fairies-art-history.md#lumi-return)를 탐험 보상 저장 후 방 복귀에 연결했다. [배포와 검사 기록](sources.md#lumi-return) · 최종 da7a82d, Vercel 성공, npm test 1,187 통과, 실패·건너뜀 0. 공개판 미반영.
 
 <a id="nari-phase2"></a>
 
@@ -367,7 +371,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 모아 골드 수령 반응 (테스트판)
 
-[모아의 금빛과 몸짓](design/art-icons.md#moa-gold)을 골드 모두 받기 성공에 연결하고 숫자를 버튼 왼쪽에 표시했다. [004ef93 배포와 검증](sources.md#moa-gold) · npm test 1,182 통과, 실패·건너뜀 0. Vercel 성공, 공개판 미반영.
+[모아의 금빛과 몸짓](design/fairies-art-history.md#moa-gold)을 골드 모두 받기 성공에 연결하고 숫자를 버튼 왼쪽에 표시했다. [004ef93 배포와 검증](sources.md#moa-gold) · npm test 1,182 통과, 실패·건너뜀 0. Vercel 성공, 공개판 미반영.
 
 <a id="nari-plan-1"></a>
 
@@ -377,7 +381,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 세 요정의 테스트 방 적용 제안
 
-[적용 순서](design/art-icons.md#guide-room)와 [플레이 상황별 시안](../docs/design-examples/guide-room/index.html)을 추가했다. [기존 테스트판에서 확인한 동작](sources.md#guide-room)과 새 제안을 구분했다. 게임 미반영.
+[적용 순서](design/fairies-art-history.md#guide-room)와 [플레이 상황별 시안](../docs/design-examples/guide-room/index.html)을 추가했다. [기존 테스트판에서 확인한 동작](sources.md#guide-room)과 새 제안을 구분했다. 게임 미반영.
 
 ## 2026-12-23 · 3-52 밀집 방 교감 시작 지연 개선
 
@@ -385,7 +389,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 세 요정의 감정색과 별 반짝임
 
-[비교 화면](../docs/design-examples/guide-gestures/index.html?v=light-1)에 몸색과 별 장식 효과를 따로 확인하는 버튼을 추가하고 [감정별 동작표](design/art-icons.md#guide-light)를 기록했다. 위키 검토용이며 게임 미반영.
+[비교 화면](../docs/design-examples/guide-gestures/index.html?v=light-1)에 몸색과 별 장식 효과를 따로 확인하는 버튼을 추가하고 [감정별 동작표](design/fairies-art-history.md#guide-light)를 기록했다. 위키 검토용이며 게임 미반영.
 
 ## 2026-12-23 · 3-51 수령과 교감 중 겹치는 움직임 정리
 
@@ -393,7 +397,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 루미 표정 수정
 
-[루미의 눈과 볼터치](design/art-icons.md#guide-gestures)를 작고 둥글게 정리하고 여덟 가지 표정을 한 장에 모았다. 나리와 모아의 표정 및 세 요정의 몸짓은 유지했다. 위키 검토용.
+[루미의 눈과 볼터치](design/fairies-art-history.md#guide-gestures)를 작고 둥글게 정리하고 여덟 가지 표정을 한 장에 모았다. 나리와 모아의 표정 및 세 요정의 몸짓은 유지했다. 위키 검토용.
 
 <a id="qa030"></a>
 
@@ -415,7 +419,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 세 요정의 눈매와 볼터치
 
-[동작 비교 화면](../docs/design-examples/guide-gestures/index.html?v=faces-1)과 [기본 원화](design/art-icons.md#guide-gestures)에 루미의 부드러운 홍조, 나리의 사선, 모아의 별빛 주근깨를 반영했다. 입과 몸짓은 그대로 두었다. 게임 미반영.
+[동작 비교 화면](../docs/design-examples/guide-gestures/index.html?v=faces-1)과 [기본 원화](design/fairies-art-history.md#guide-gestures)에 루미의 부드러운 홍조, 나리의 사선, 모아의 별빛 주근깨를 반영했다. 입과 몸짓은 그대로 두었다. 게임 미반영.
 
 ## 2026-12-23 · QA-030 나리 본문 스크롤과 진행도 (테스트판)
 
@@ -427,7 +431,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 루미와 나리의 손짓과 몸짓
 
-[기본 원화와 대표 자세](design/art-icons.md#guide-gestures)를 등록하고 [세 요정 비교 화면](../docs/design-examples/guide-gestures/index.html)에 루미와 나리의 동작을 각각 8종씩 추가했다. [검토 기록](sources.md#guide-gestures) · 게임 미반영.
+[기본 원화와 대표 자세](design/fairies-art-history.md#guide-gestures)를 등록하고 [세 요정 비교 화면](../docs/design-examples/guide-gestures/index.html)에 루미와 나리의 동작을 각각 8종씩 추가했다. [검토 기록](sources.md#guide-gestures) · 게임 미반영.
 
 ## 2026-12-23 · 3-49 하루 반짝이 낙하와 안착
 
@@ -447,19 +451,19 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 모아의 빛방울 움직임
 
-[모아 동작 검토안](design/art-icons.md#moa-gestures)의 두 점을 흐르는 빛방울로 바꾸고 [크기별 확인 결과](sources.md#moa-gestures)를 기록했다.
+[모아 동작 검토안](design/fairies-art-history.md#moa-gestures)의 두 점을 흐르는 빛방울로 바꾸고 [크기별 확인 결과](sources.md#moa-gestures)를 기록했다.
 
 ## 2026-12-23 · 모아의 팔 길이와 머리카락 조정
 
-[모아 검토안](design/art-icons.md#moa-gestures)에 짧은 팔과 두 갈래 머리카락의 움직임을 추가하고 [반복 재생 확인 결과](sources.md#moa-gestures)를 남겼다.
+[모아 검토안](design/fairies-art-history.md#moa-gestures)에 짧은 팔과 두 갈래 머리카락의 움직임을 추가하고 [반복 재생 확인 결과](sources.md#moa-gestures)를 남겼다.
 
 ## 2026-12-23 · 모아의 몸 전체 외곽선 제거
 
-[손짓 검토 화면과 기본 원화](design/art-icons.md#moa-gestures)를 갱신하고 [두 크기의 검사 결과](sources.md#moa-gestures)를 남겼다.
+[손짓 검토 화면과 기본 원화](design/fairies-art-history.md#moa-gestures)를 갱신하고 [두 크기의 검사 결과](sources.md#moa-gestures)를 남겼다.
 
 ## 2026-12-23 · 모아의 팔 윤곽 개선
 
-[손짓과 몸짓 검토안](design/art-icons.md#moa-gestures)의 손목 경계를 없애고 [수정 전후와 확인 결과](sources.md#moa-gestures)를 기록했다.
+[손짓과 몸짓 검토안](design/fairies-art-history.md#moa-gestures)의 손목 경계를 없애고 [수정 전후와 확인 결과](sources.md#moa-gestures)를 기록했다.
 
 ## 2026-12-23 · 3-48 하루 반짝이 위치 복원
 
@@ -479,11 +483,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 모아의 손짓과 몸짓 검토안
 
-[손짓과 몸짓 8종](design/art-icons.md#moa-gestures)과 [재생 검증 기록](sources.md#moa-gestures)을 추가했다. 게임 반영 전 검토 단계다.
+[손짓과 몸짓 8종](design/fairies-art-history.md#moa-gestures)과 [재생 검증 기록](sources.md#moa-gestures)을 추가했다. 게임 반영 전 검토 단계다.
 
 ## 2026-12-23 · 기본 원화와 성격별 감정 반응
 
-[세 요정의 기본 원화와 표정 도감](design/art-icons.md#fairy-moods), [복귀·합치기·보상 수령 검증](sources.md#fairy-moods)을 추가했다.
+[세 요정의 기본 원화와 표정 도감](design/fairies-art-history.md#fairy-moods), [복귀·합치기·보상 수령 검증](sources.md#fairy-moods)을 추가했다.
 
 ## 2026-12-23 · 3-47 별 가까이에 보상 배치 및 연속 수령 보호
 
@@ -499,7 +503,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 세 요정의 원화와 모션 수정
 
-[모아·루미·나리의 외곽선과 움직임](design/art-icons.md#fairy-soft), [테스트판 검증 결과](sources.md#fairy-soft)를 기록했다.
+[모아·루미·나리의 외곽선과 움직임](design/fairies-art-history.md#fairy-soft), [테스트판 검증 결과](sources.md#fairy-soft)를 기록했다.
 
 ## 2026-12-23 · QA-029 팝업 헤더 × 아이콘 정렬 등록
 
@@ -523,7 +527,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 혜성 정령 모아 테스트판
 
-[원화와 표정 3종](design/art-icons.md#moa-comet), [상점과 은하계 수령 검증](sources.md#moa-comet)을 추가했다. 이전 원화는 이력으로 유지한다.
+[원화와 표정 3종](design/fairies-art-history.md#moa-comet), [상점과 은하계 수령 검증](sources.md#moa-comet)을 추가했다. 이전 원화는 이력으로 유지한다.
 
 ## 2026-12-23 · 3-45 iPhone Safari에서 별 교감 재검사
 
@@ -577,7 +581,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 세 요정의 원화와 모션 검토안
 
-[혜성·초승달·고리 행성 시안](design/art-icons.md#fairy-review)을 기존 원화와 비교하는 화면을 추가했다. [검토 범위](sources.md#fairy-review). 게임 변경 없음.
+[혜성·초승달·고리 행성 시안](design/fairies-art-history.md#fairy-review)을 기존 원화와 비교하는 화면을 추가했다. [검토 범위](sources.md#fairy-review). 게임 변경 없음.
 
 ## 2026-12-23 · 3-43 별 교감 공개 후보 점검
 
@@ -587,11 +591,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 요정 원화 보관
 
-[세 요정의 기본·웃는 원화 6점과 모아의 이전 원화](design/art-icons.md#fairy-originals)를 같은 배율로 비교할 수 있게 정리했다. [출처](sources.md#fairy-originals)
+[세 요정의 기본·웃는 원화 6점과 모아의 이전 원화](design/fairies-art-history.md#fairy-originals)를 같은 배율로 비교할 수 있게 정리했다. [출처](sources.md#fairy-originals)
 
 ## 2026-12-23 · 요정 반응 테스트판
 
-[모아의 금빛 종과 세 요정의 표정](design/art-icons.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)을 기록했다. 공개 72 유지.
+[모아의 금빛 종과 세 요정의 표정](design/fairies-art-history.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)을 기록했다. 공개 72 유지.
 
 ## 2026-12-23 · 팝업의 뒤로가기와 닫기 통일
 

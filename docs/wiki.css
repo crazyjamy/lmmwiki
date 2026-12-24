@@ -391,6 +391,9 @@ summary {
   cursor: pointer;
 }
 details[open] { padding-bottom: var(--space-action); }
+.history { margin: 0 0 var(--space-related); }
+.history > summary h3 { margin: 0; font-size: var(--type-task); }
+.history > summary .heading-date { margin: 0; }
 
 /* 본문 그림은 본문 폭을 넘지 않고 비율을 유지한다 */
 main img { max-width: 100%; height: auto; }

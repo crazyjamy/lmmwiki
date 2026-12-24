@@ -240,11 +240,18 @@ GAME에 dustgame 루트, WEB에 공개 81 web 폴더를 지정하고 자료 폴�
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="fairy-guide"></a>
+
+## 2026-12-24 · 요정 가이드
+
+- [공개 81 a3b44a6](https://github.com/crazyjamy/dustgame/commit/a3b44a6)의 [원화](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/icons.mjs), [표정과 반응 조건](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/fairy-moods.mjs), [움직임](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust-growth.css), [시간 토큰](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/motion-tokens.css), [만난 날 기록](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/fairy-visits.mjs)을 위키의 기존 요정 절과 대조했다. 배포와 공개 화면 확인은 [공개 81 기록](#public81)을 따른다.
+- [기본 원화](../docs/design-examples/assets/fairies/public81.svg)와 [표정 여덟 가지](../docs/design-examples/assets/fairies/moods81.svg)는 같은 커밋의 `fairyArt()`와 `showMood()` 출력을 나란히 놓은 것이다. 새 플레이 검증은 하지 않았다.
+
 <a id="fairies-81-example"></a>
 
 ## 2026-12-24 · 세 요정 디자인 예시
 
-[공개 80](../wiki/release-history.md#public80)과 [공개 81](release-history.md#public81)의 요정 SVG를 같은 크기로 놓았다. [비교 예시](../docs/design-examples/fairies-81/index.html)는 공개 81의 표정 함수와 CSS를 발췌해 재생한다. 인사 다시 보기와 동작 줄이기는 비교용 조작이다. [실제 게임 확인](#public81) · [디자인 기준](design/art-icons.md#soft-moa)
+[공개 80](../wiki/release-history.md#public80)과 [공개 81](release-history.md#public81)의 요정 SVG를 같은 크기로 놓았다. [비교 예시](../docs/design-examples/fairies-81/index.html)는 공개 81의 표정 함수와 CSS를 발췌해 재생한다. 인사 다시 보기와 동작 줄이기는 비교용 조작이다. [실제 게임 확인](#public81) · [디자인 기준](design/fairies-art-history.md#soft-moa)
 
 <a id="public81"></a>
 
@@ -260,13 +267,13 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 [원화](https://github.com/crazyjamy/dustgame/commit/0d9c9d3f56944ffbca916109f168c6af263e3a1f)와 [상점](https://github.com/crazyjamy/dustgame/commit/74419128f4a36647d5cd4f47ae594d37727e95dd)에서 각각 `npm test` 1,231개와 1,232개 통과, 실패·건너뜀 0개. 상점 첫 실행은 로컬 의존성 누락으로 3개 실패해 연결 후 다시 확인했다. 두 커밋 모두 Vercel success.
 
-[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 첫날 안내 → 은하계로 가기 → 상점으로 진입했다. Chrome 375px에서 인사와 눈웃음, [평온](../raw/2026-12-24-soft-moa/shop375rest.png), 터치 반응을 확인했다. 1280px에서 마우스 반응을 확인했다. 두 화면에서 [동작 줄이기](../raw/2026-12-24-soft-moa/shop375reduce.png)를 켜면 손짓과 반사광 이동이 멈췄다. [화면 비교](design/art-icons.md#soft-moa). 구매·저장·보상은 변경하지 않았고 실구매와 영어 화면은 확인하지 않았다. 공개판에는 적용하지 않았다.
+[일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 첫날 안내 → 은하계로 가기 → 상점으로 진입했다. Chrome 375px에서 인사와 눈웃음, [평온](../raw/2026-12-24-soft-moa/shop375rest.png), 터치 반응을 확인했다. 1280px에서 마우스 반응을 확인했다. 두 화면에서 [동작 줄이기](../raw/2026-12-24-soft-moa/shop375reduce.png)를 켜면 손짓과 반사광 이동이 멈췄다. [화면 비교](design/fairies-art-history.md#soft-moa). 구매·저장·보상은 변경하지 않았고 실구매와 영어 화면은 확인하지 않았다. 공개판에는 적용하지 않았다.
 
 <a id="fairies-public80"></a>
 
 ## 2026-12-24 · 공개 80 · 모아·루미·나리
 
-[배포 이력](release-history.md#public80) · [공개 화면](design/art-icons.md#fairies-public80) · [검사 출력](../raw/2026-12-24-fairies-public80/results.txt) · [테스트판 → 공개판 커밋 대조](../raw/2026-12-24-fairies-public80/mapping.txt)
+[배포 이력](release-history.md#public80) · [공개 화면](design/fairies-art-history.md#fairies-public80) · [검사 출력](../raw/2026-12-24-fairies-public80/results.txt) · [테스트판 → 공개판 커밋 대조](../raw/2026-12-24-fairies-public80/mapping.txt)
 
 - 공개판의 `npm test` 1,216건 통과, 실패·건너뜀 0건. `npm run build:web` 성공. `npm run test:design:browser` 한영 10개 조합과 배포 전 check-fairy-results 20개 조건 통과. [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/51577732290) 성공 뒤 HTML, VERSION.json, game-8a18f84bb44054fe.mjs, motion-tokens.css, notebook-layout.css, dust-growth.css가 로컬 빌드와 바이트 단위로 일치했다.
 - 공개 79에서 별도 Chrome 환경에 만들어 둔 기존 기록으로 공개 80을 열었다. 첫 실행 안내가 생략되는 기존 기록에 시작 버튼을 기다리던 검사 코드를 바로잡았다. 방 레벨 10, 별 경험치 4, 골드 60과 반짝이 6을 확인했다. 모아로 골드 수령 후 75, 새로고침 뒤에도 75와 방문 1회였다.
@@ -278,7 +285,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 저장 오류 재발 및 최종 동작 확인
 
-[검수표](design/motion.md#guide-save-recheck) · [게임 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-save-recheck/results.txt) · [읽기 실패와 두 탭 검사 코드](../raw/2026-12-24-save-recheck/conflict.mjs.txt) · [파일 복원 검사 코드](../raw/2026-12-24-guide-check/restore-test.mjs.txt)
+[검수표](design/fairies-motion-history.md#guide-save-recheck) · [게임 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-save-recheck/results.txt) · [읽기 실패와 두 탭 검사 코드](../raw/2026-12-24-save-recheck/conflict.mjs.txt) · [파일 복원 검사 코드](../raw/2026-12-24-guide-check/restore-test.mjs.txt)
 
 - Vercel 상태 성공. 배포판과 로컬 빌드의 게임 파일명이 game-b36663841af21ae6.mjs로 일치했다. 게임 저장소는 수정하지 않았다.
 - 실기기에서는 같은 커밋을 빌드하여 임시 주소로 열었다. `node scripts/check-room-device.mjs --save`로 주소를 바꾸며 5회 실행했다. 여섯 번째는 검사 도구의 교감 횟수만 5회로 늘렸다. 실제 Safari 저장을 사용했다. 각 검사에서 수령 전보다 잔액이 증가한 뒤 새로고침을 거쳐 저장된 골드·반짝이·선택한 별이 일치해야 reload-ok를 남긴다.
@@ -290,7 +297,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 요정 공개 전 검수
 
-[검사한 게임 커밋](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-guide-check/results.txt) · [복원 검사 코드](../raw/2026-12-24-guide-check/restore-test.mjs.txt) · [검수표](design/motion.md#guide-review-12)
+[검사한 게임 커밋](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-guide-check/results.txt) · [복원 검사 코드](../raw/2026-12-24-guide-check/restore-test.mjs.txt) · [검수표](design/fairies-motion-history.md#guide-review-12)
 
 - Vercel 성공 상태와 일반 테스트판의 game-b36663841af21ae6.mjs를 확인했다. 게임 코드와 배포는 변경하지 않았다. `npm test` 1,230건 통과, 실패·건너뜀 0건.
 - 배포판 Chrome에서 `scripts/check-fairy-encounter.mjs` 4건, `check-fairy-results.mjs` 20건, `check-fairy-growth.mjs` 4건, `check-moa-crest.mjs` 5건을 실행했다. 브라우저별 테스트 기록을 주입하고 실제 게임 버튼을 조작했다.
@@ -302,7 +309,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 안내와 보상 창의 요정
 
-[게임 변경 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-guide-panels/results.txt) · [확인 경로](design/motion.md#guide-review-11)
+[게임 변경 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62) · [검사 출력](../raw/2026-12-24-guide-panels/results.txt) · [확인 경로](design/fairies-motion-history.md#guide-review-11)
 
 - Vercel 테스트판 배포 성공. game-b36663841af21ae6.mjs 이름과 dust-growth.css 내용을 대조했다. 공개 79와 저장 형식, 보상 규칙을 유지했다.
 - `npm test` 1,230건 통과, 실패·건너뜀 0건. `npm run build:web` 성공. `npm run test:design:browser` 한영 10개 조합 통과.
@@ -315,7 +322,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 상황별 감정
 
-[게임 변경](https://github.com/crazyjamy/dustgame/commit/d303ae831192d029049ba6873b99edfb83703b09) · [검사 출력](../raw/2026-12-24-guide-results/results.txt) · [화면 기록](design/art-icons.md#guide-review-10)
+[게임 변경](https://github.com/crazyjamy/dustgame/commit/d303ae831192d029049ba6873b99edfb83703b09) · [검사 출력](../raw/2026-12-24-guide-results/results.txt) · [화면 기록](design/fairies-art-history.md#guide-review-10)
 
 - 테스트판 배포 성공. game-e658c3e8dfb9d6d6.mjs 파일명과 dust-growth.css 내용을 대조했다. 정식판은 유지했다.
 - npm test 1,229건과 웹 빌드, 한·영 디자인 브라우저 검사 10개 조합을 통과했다.
@@ -326,7 +333,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 별과 요정의 교감
 
-[게임 변경](https://github.com/crazyjamy/dustgame/commit/710d2d66e6044a0cd5e65d3df1d1d37bdb938916) · [검사 캡처 경로 수정](https://github.com/crazyjamy/dustgame/commit/989f786020ddd48f6141b6b0102db7de732f7a84) · [검사 출력](../raw/2026-12-24-guide-bond/results.txt) · [화면 기록](design/art-icons.md#guide-review-9)
+[게임 변경](https://github.com/crazyjamy/dustgame/commit/710d2d66e6044a0cd5e65d3df1d1d37bdb938916) · [검사 캡처 경로 수정](https://github.com/crazyjamy/dustgame/commit/989f786020ddd48f6141b6b0102db7de732f7a84) · [검사 출력](../raw/2026-12-24-guide-bond/results.txt) · [화면 기록](design/fairies-art-history.md#guide-review-9)
 
 - 테스트판 배포 성공. 빌드와 배포본의 game-3b195de7edb21ebc.mjs 이름과 dust-growth.css 내용을 대조했다. 정식판은 유지했다.
 - npm test 1,227건, 웹 빌드, 디자인 브라우저 검사 10개 조합 통과.
@@ -338,7 +345,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 루미와 나리의 성격별 대기와 보상 반응
 
-[게임 3c98078](https://github.com/crazyjamy/dustgame/commit/3c9807811019b5e83bb82cd8cf38a657c56d9951) · [게임 화면](design/art-icons.md#guide-review-8) · [검사 출력](../raw/2026-12-24-guide-personality/results.txt)
+[게임 3c98078](https://github.com/crazyjamy/dustgame/commit/3c9807811019b5e83bb82cd8cf38a657c56d9951) · [게임 화면](design/fairies-art-history.md#guide-review-8) · [검사 출력](../raw/2026-12-24-guide-personality/results.txt)
 
 - `npm test` 1,224건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10건 통과. Vercel 성공 후 게임 번들 이름과 변경한 CSS 내용을 대조했다.
 - 일반 테스트판에서 격리된 저장으로 게임을 시작했다. `scripts/check-guide-depth.mjs` 4조건에서 10초간 41시점을 비교했다. 머리와 두 발이 몸통에서 떨어지지 않았고 버튼 중심은 고정됐다. 동작 줄이기와 효과 간소화에서는 새 동작이 없었다.
@@ -349,7 +356,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 모아의 기본 불꽃과 골드 수령 동작
 
-[게임 5ffd685](https://github.com/crazyjamy/dustgame/commit/5ffd685296ec5e1d92fd15bfdc546ef2d9f9e24b) · [화면 비교](design/art-icons.md#moa-crest) · [검사 출력](../raw/2026-12-24-moa-crest/results.txt)
+[게임 5ffd685](https://github.com/crazyjamy/dustgame/commit/5ffd685296ec5e1d92fd15bfdc546ef2d9f9e24b) · [화면 비교](design/fairies-art-history.md#moa-crest) · [검사 출력](../raw/2026-12-24-moa-crest/results.txt)
 
 - 첫 화면 확인에서 발의 기본 회전과 발짓 중심이 겹쳐 발이 떨어져 보였다. 두 회전을 별도 요소로 분리하고 몸과 발이 겹치는지 검사했다. 320px 동작 줄이기에서 수령 숫자를 늦게 읽어 한 차례 실패했다. 숫자는 수령 직후, 자세는 이후에 나눠 확인했다.
 - 최종 `npm test` 1,223건 통과, 실패·건너뜀 0건. `npm run build:web` 성공과 `npm run test:design:browser` 한영 10건 통과. Vercel 성공 뒤 테스트판 번들 이름과 CSS 내용을 대조했다.
@@ -362,7 +369,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 **기본 불꽃과 방향 전환 검사** · 프로젝트 담당자가 제공한 콘셉트 원화에 맞춰 산책 시안의 기본 불꽃을 복원했다. [Chrome 검사 코드](../raw/2026-12-24-moa-search/flight.mjs)로 375px 확대·0.5배속에서 양방향 비행, 정지와 재개, 도착 후 잔광 소멸을 확인했다. 대기와 복귀, 동작 줄이기 모두 머리의 기본 윤곽을 유지했다. 기존 네 화면 조건의 수집 검사도 통과했다. 실제 기기 체감은 미확인이다.
 
-[게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb)의 모아 SVG와 표정 함수, [자유 부유 시안](../docs/design-examples/guide-drift/index.html)의 모션 CSS를 사용했다. 이동 경로와 대사, 수집 대상은 검토용이다. [화면 비교](design/art-icons.md#moa-search)
+[게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb)의 모아 SVG와 표정 함수, [자유 부유 시안](../docs/design-examples/guide-drift/index.html)의 모션 CSS를 사용했다. 이동 경로와 대사, 수집 대상은 검토용이다. [화면 비교](design/fairies-art-history.md#moa-search)
 
 - [Chrome 검사](../raw/2026-12-24-moa-search/check.mjs)에서 320·375·390·960px 네 조건 통과. 움직이는 버튼이 정지할 때까지 기다리는 첫 검사에서 시간 초과가 발생해 현재 위치를 직접 눌러 재검사했다. 390px은 동작 줄이기를 적용했다.
 - 모아 쓰다듬기, 레벨별 대상 활성화, 대사 감추기, 일시정지와 재개, 골드·반짝이·새 별의 복귀 후 카운트와 초기화를 확인했다. 자동 산책은 다음 목표 탐색까지 확인했다. 320px 확대에서 별 장식과 입이 겹쳐 장식을 내렸다.
@@ -372,7 +379,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 요정의 자유 부유
 
-[게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb) · [실제 화면](design/art-icons.md#guide-drift) · [검사 출력](../raw/2026-12-24-guide-drift/results.txt)
+[게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb) · [실제 화면](design/fairies-art-history.md#guide-drift) · [검사 출력](../raw/2026-12-24-guide-drift/results.txt)
 
 - `npm test` 1,222건 통과, 실패·건너뜀 0건. `npm run build:web` 성공과 `npm run test:design:browser` 한영 10건 통과. Vercel 성공 후 게임 번들 이름과 CSS 내용을 대조했다.
 - 일반 테스트판에서 게임 시작 → 방의 세 요정 → 나리 임무 → 창 닫기 → 별 이동과 취소를 확인했다. `scripts/check-guide-depth.mjs` 4조건에서 10초간 41시점의 위치를 비교했다. 일반 모드에서는 요정이 두 방향으로 움직이고 버튼 중심은 고정됐다. 동작 줄이기와 효과 간소화에서는 부유하지 않았다.
@@ -382,7 +389,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 요정 모션 7단계
 
-[게임 15aa377](https://github.com/crazyjamy/dustgame/commit/15aa377f856f1f6b894ff9115f40af1fc76b9979) · [실제 화면](design/art-icons.md#guide-depth) · [재생 기준](design/motion.md#guide-review-7) · [검사 출력](../raw/2026-12-24-guide-depth/results.txt)
+[게임 15aa377](https://github.com/crazyjamy/dustgame/commit/15aa377f856f1f6b894ff9115f40af1fc76b9979) · [실제 화면](design/fairies-art-history.md#guide-depth) · [재생 기준](design/fairies-motion-history.md#guide-review-7) · [검사 출력](../raw/2026-12-24-guide-depth/results.txt)
 
 - 첫 검사에서 아이콘 모듈에만 다른 버전을 붙여 공통 주소 검사 1건이 실패했다. 기존 공통 주소를 복구하고 CSS 버전과 빌드에서 생성하는 번들 이름으로 구분했다. 최종 `npm test` 1,222건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10건 통과.
 - Vercel 성공 후 일반 테스트판의 번들 이름과 CSS 내용을 대조했다. 격리된 저장에서 게임 시작 → 방 오른쪽 요정 세 명을 확인했다. `scripts/check-guide-depth.mjs`로 375·1280px에서 동작 시작과 최고점을 비교하고 320·390px에서 동작 줄이기와 효과 간소화를 확인했다. 발밑 중심과 버튼 위치가 유지됐다.
@@ -393,7 +400,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 나리 발밑 그림자
 
-[게임 2b6dc69](https://github.com/crazyjamy/dustgame/commit/2b6dc6969153c13e34890983af4b9f4f4a81986d) · [화면 전후](design/art-icons.md#nari-intro) · [검사 출력](../raw/2026-12-24-nari-shadow/results.txt)
+[게임 2b6dc69](https://github.com/crazyjamy/dustgame/commit/2b6dc6969153c13e34890983af4b9f4f4a81986d) · [화면 전후](design/fairies-art-history.md#nari-intro) · [검사 출력](../raw/2026-12-24-nari-shadow/results.txt)
 
 - 첫 검사에서 고정 색상 사용으로 디자인 검사 1건이 실패해 공통 그림자 토큰으로 바꿨다. 완료 카드의 보상 버튼이 다음 영역에 있어 검사 범위를 목표 패널로 수정했다. 동시 변경된 말풍선 수정을 포함한 최종본에서 `npm test` 1,221건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10건 통과.
 - Vercel 성공 후 일반 테스트판의 번들 이름과 두 CSS를 빌드와 대조했다. `node scripts/check-nari-motion.mjs`에 테스트판 주소를 전달해 진입 버튼 → 나리 → 오늘 할 일 경로에서 320~1280px 7건 통과. 첫 임무와 완료, 목표 전환, 동작 줄이기와 효과 간소화를 포함한다. 제목과 버튼은 고정되고 그림자는 터치를 받지 않았다.
@@ -403,7 +410,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 나리 임무 카드와 공개 전 조작 점검
 
-[게임 a09290a](https://github.com/crazyjamy/dustgame/commit/a09290ad70f3d737370f2bfd72c320ec9542cd80) · [화면 비교](design/art-icons.md#nari-intro) · [동작 기준](design/motion.md#nari-intro) · [검사 출력](../raw/2026-12-24-nari-intro/results.txt)
+[게임 a09290a](https://github.com/crazyjamy/dustgame/commit/a09290ad70f3d737370f2bfd72c320ec9542cd80) · [화면 비교](design/fairies-art-history.md#nari-intro) · [동작 기준](design/fairies-motion-history.md#nari-intro) · [검사 출력](../raw/2026-12-24-nari-intro/results.txt)
 
 - 로컬에서 `npm test` 1,221건과 한영 브라우저 검사 10건을 통과했다. 웹 빌드와 Vercel 배포 성공 후 일반 테스트판의 게임 번들 이름과 동작 관련 CSS 두 파일의 내용을 대조했다.
 - 배포판에서 `scripts/check-nari-motion.mjs`로 320~1280px 여섯 조건을 확인했다. 인사 전후 카드 배치, 고리의 앞뒤 각도, 목표 전환, 첫 임무와 동작 줄이기·효과 간소화를 살폈다. 임무와 단서, 가구, 지도 스크롤 12건도 통과했다.
@@ -415,7 +422,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-24 · 세 요정 1~6단계 테스트판 종합 점검
 
-[게임 803e842](https://github.com/crazyjamy/dustgame/commit/803e842d589ffa05b22b8bd307a092235425ca75) · [6단계 기준](design/motion.md#guide-review-6) · [실제 화면](design/art-icons.md#guide-familiar) · [저장과 복원](save-release.md#guide-familiar)
+[게임 803e842](https://github.com/crazyjamy/dustgame/commit/803e842d589ffa05b22b8bd307a092235425ca75) · [6단계 기준](design/fairies-motion-history.md#guide-review-6) · [실제 화면](design/fairies-art-history.md#guide-familiar) · [저장과 복원](save-release.md#guide-familiar)
 
 - `npm test` 1,220건 통과, 실패·건너뜀 0건. 첫 실행에서 새 모듈 주소의 버전 누락을 발견해 기존 버전 규칙을 적용하고 재실행했다. `npm run build:web`와 `npm run test:design:browser` 한영 10개 조합 통과. [검사 출력](../raw/2026-12-24-guide-familiar/tests.txt)과 Vercel 성공, 일반 테스트판 번들 `game-e3d191164ebd97ec.mjs` 및 두 스타일 파일 일치를 확인했다. 검사 중 [별 말풍선 후속 수정](https://github.com/crazyjamy/dustgame/commit/0a32b434ec843c70d854f4d528446fa3cf953e0e)이 배포되어 나리 보상과 6단계 전체 경로는 해당 수정이 포함된 테스트판에서도 다시 확인했다.
 - 격리한 Chrome 저장본에서 일반 진입 버튼으로 시작했다. [보상일 검사](../raw/2026-12-24-guide-familiar/familiar24.mjs)는 이틀치 기록을 준비하고 세 번째 날 게임 조작으로 수령했다. 이전 날짜부터 순서대로 준비했다. 최초 검사에서 날짜를 거꾸로 넣어 이전 날짜가 제외됐으며, 배포판에서 진입과 순간 표정을 고정 시점에 읽다 놓친 경우가 있어 실제 표정 전환을 기다리도록 바꿨다.
@@ -503,7 +510,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 세 요정 모션 6단계 시안과 저장 기록 검토
 
-[게임 기준 743423e](https://github.com/crazyjamy/dustgame/tree/743423ecb2acfd84b3c942f57039e9015612edd3/web) · [점검표](design/motion.md#guide-review-6) · [장면 6종](design/art-icons.md#guide-welcome)
+[게임 기준 743423e](https://github.com/crazyjamy/dustgame/tree/743423ecb2acfd84b3c942f57039e9015612edd3/web) · [점검표](design/fairies-motion-history.md#guide-review-6) · [장면 6종](design/fairies-art-history.md#guide-welcome)
 
 - `web/economy.mjs`의 `fairyOwned`는 모아 보유 여부다. `moaGold`는 당일 첫 골드 보너스 정산용이며 개별 수령과 모두 받기가 공유한다. `web/star-trips.mjs`와 `web/adventures.mjs`의 `adventureCount`는 탐험을 완료할 때 증가한다. `web/dust.mjs`의 `nariObservation`은 관측 엽서 진행도 0~2로, 누락 시 `web/star-lifecycle.mjs`에서 0으로 복원한다.
 - [저장 비교 코드](../raw/2026-12-23-guide-welcome/welcomecheck.mjs) · [결과](../raw/2026-12-23-guide-welcome/welcomechecks.txt) · 게임 루트에서 합성한 신규·진행·엽서 항목 누락·내보낸 파일 복원 상태로 기본 환영과 종료를 확인했다. 신규 방에는 미보유 모아가 나오지 않았다. 나머지 세 상태에서 같은 행동을 각각 실행하니 골드 모두 받기 후 골드 62, 탐험 보상 수령 후 골드 65와 탐험 7회, 임무 보상 수령 후 램프 보유로 일치했다. 각 반응 재생 전후 저장값도 같았다. 실제 이용자의 과거 저장 파일은 사용하지 않았다.
@@ -514,7 +521,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 세 요정 모션 5단계 검증
 
-[테스트판 82a93ad](https://github.com/crazyjamy/dustgame/commit/82a93ad9d2d9d66263703c355669c672bf6f2fa2) · [불빛 잘림 수정 743423e](https://github.com/crazyjamy/dustgame/commit/743423ecb2acfd84b3c942f57039e9015612edd3) · [점검표](design/motion.md#guide-review-5) · [확대 화면](design/art-icons.md#guide-routine)
+[테스트판 82a93ad](https://github.com/crazyjamy/dustgame/commit/82a93ad9d2d9d66263703c355669c672bf6f2fa2) · [불빛 잘림 수정 743423e](https://github.com/crazyjamy/dustgame/commit/743423ecb2acfd84b3c942f57039e9015612edd3) · [점검표](design/fairies-motion-history.md#guide-review-5) · [확대 화면](design/fairies-art-history.md#guide-routine)
 
 - `web/fairy-moods.mjs`에서 대기 차례와 보상 상태를 확인한다. `web/dust.mjs`에서 요정 재생 간격은 경과 시간으로 계산하고 아침과 밤 판정에는 현지 시각을 쓴다. `web/dust-growth.css`에서 기지개와 하품을 적용했다. 기지개를 켤 때 잘리던 모아 머리 위 불빛도 보이게 했다.
 - 첫 `npm test`에서 저장 검사 환경에 `performance`가 없어 1건 실패했다. 검사 환경에 해당 시계를 제공하고 재실행했다. 최종 1,217건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한국어·영어 10개 조합 통과. Vercel 성공, 번들 `game-e6e766d1dadf60fa.mjs`와 CSS 일치 확인.
@@ -526,7 +533,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 세 요정 모션 4단계 검증
 
-[테스트판 2ce7ff1](https://github.com/crazyjamy/dustgame/commit/2ce7ff17f0002bdf34a3de655e26fe91b85f7085) · [점검표](design/motion.md#guide-review-4) · [확대 화면](design/art-icons.md#guide-greeting)
+[테스트판 2ce7ff1](https://github.com/crazyjamy/dustgame/commit/2ce7ff17f0002bdf34a3de655e26fe91b85f7085) · [점검표](design/fairies-motion-history.md#guide-review-4) · [확대 화면](design/fairies-art-history.md#guide-greeting)
 
 - `web/fairy-moods.mjs`에서 모아와 상대 한 명이 같은 시작 시각을 쓴다. 기존 대기 순서를 따르고 화답이 다른 인사를 예약하지 않는다. `web/dust.mjs`에서 누르는 즉시 두 동작을 취소한다. 저장 형식과 보상 조건은 그대로다.
 - `npm test` 1,213건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10개 조합 통과. Vercel 성공과 테스트판 번들 `game-2b5967d512472c00.mjs`, CSS 일치를 확인했다.
@@ -572,7 +579,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 세 요정 모션 3단계 검증
 
-[테스트판 30eb57a](https://github.com/crazyjamy/dustgame/commit/30eb57a190d762fc4908cc9558ba19924dc06aa9) · [점검표](design/motion.md#guide-review-3) · [확대 화면](design/art-icons.md#guide-follow)
+[테스트판 30eb57a](https://github.com/crazyjamy/dustgame/commit/30eb57a190d762fc4908cc9558ba19924dc06aa9) · [점검표](design/fairies-motion-history.md#guide-review-3) · [확대 화면](design/fairies-art-history.md#guide-follow)
 
 - `web/icons.mjs`와 `web/dust-growth.css`에서 대기 중 장식에 회전축을 추가했다. 별을 따라 몸이 0.45초 동안 기울 때 루미 날개는 0.60초, 모아 머리카락은 0.70초, 나리 고리는 0.80초에 같은 방향으로 기울기를 마친다. 판정 영역과 저장 데이터는 그대로다.
 - `npm test` 1,210건 통과, 실패·건너뜀 0건. `npm run build:web` 성공, `npm run test:design:browser` 한영 10개 조합 통과. Vercel 성공과 일반 테스트판 번들 `game-dc1352d87bbc34c0.mjs`, CSS 일치 확인.
@@ -593,7 +600,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 세 요정 모션 2단계 검증
 
-[테스트판 d002806](https://github.com/crazyjamy/dustgame/commit/d002806d14cb57dd44124aa5fbb87f973cb03a57) · [점검표](design/motion.md#guide-review-2) · [화면 기록](design/art-icons.md#guide-gaze)
+[테스트판 d002806](https://github.com/crazyjamy/dustgame/commit/d002806d14cb57dd44124aa5fbb87f973cb03a57) · [점검표](design/fairies-motion-history.md#guide-review-2) · [화면 기록](design/fairies-art-history.md#guide-gaze)
 
 - 게임의 `web/fairy-moods.mjs`에서 드래그 시작 시 세 요정의 위치를 한 번 읽는다. 반응 반경은 그림 너비의 3배, 나리는 2.15배다. 현재 대상에는 너비의 32%만큼 여유를 둔다. [비교 화면](../docs/design-examples/guide-gaze/index.html)은 게임 SVG와 같은 시선 함수를 쓰며 배치는 비교용이다.
 - 전체 테스트 1,208건과 한국어·영어 디자인 브라우저 검사 10개 조합 통과. 웹 빌드 후 Vercel 배포 성공과 번들 `game-239cf5654e9b6675.mjs`, CSS 일치를 확인했다.
@@ -626,7 +633,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 요정 모션 6단계와 나리 축하 동작
 
-[단계별 계획](design/motion.md#guide-review) · [실제 화면](design/art-icons.md#nari-clap) · [게임 84edc52](https://github.com/crazyjamy/dustgame/commit/84edc528e6dfad7e39466d96589f288d9a9c2ae0)
+[단계별 계획](design/fairies-motion-history.md#guide-review) · [실제 화면](design/fairies-art-history.md#nari-clap) · [게임 84edc52](https://github.com/crazyjamy/dustgame/commit/84edc528e6dfad7e39466d96589f288d9a9c2ae0)
 
 프로젝트 담당자가 요청한 공개 전 단계별 검토를 바탕으로 작성했다. 2~6단계의 세부 동작과 판정 방식은 제안이다. 1단계는 테스트판의 기존 임무 수령 성공 신호를 사용한다. [나리 임무 진행 표시](nari-missions.md#nari-phase4)와 별개로 방 안의 나리만 바뀐다.
 
@@ -755,7 +762,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 모아 골드 수령 반응 · 테스트판
 
-[게임 004ef93](https://github.com/crazyjamy/dustgame/commit/004ef9301e1e7a5ad21b840fa683eb32802bdc93) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/9H8ZXp85vD5Bo9GDG8CKCiA9Ki9X) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [원화와 동작](design/art-icons.md#moa-gold)
+[게임 004ef93](https://github.com/crazyjamy/dustgame/commit/004ef9301e1e7a5ad21b840fa683eb32802bdc93) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/9H8ZXp85vD5Bo9GDG8CKCiA9Ki9X) · [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [원화와 동작](design/fairies-art-history.md#moa-gold)
 
 - npm test 1,182건 통과, 실패 0, 건너뜀 0. 저장 실패, 개별·빈 수령, 중복 신호, 화면 재생성 회귀 검사를 포함한다. npm run test:design:browser 한영 5개 너비 총 10조합 통과. npm run build:web 성공. 테스트 주소에서 로컬과 동일한 game-e7cb254215ec5822.mjs를 확인했다.
 - [검사 스크립트](../raw/2026-12-23-moa-gold/goldproof.mjs)를 게임 작업 폴더 루트에서 node goldproof.mjs 뒤에 테스트 주소를 지정해 실행했다. [배포 후 결과](../raw/2026-12-23-moa-gold/moalive.log). 새 브라우저 컨텍스트에 모아를 보유한 테스트 저장을 넣고 시작 버튼부터 진행했다.
@@ -842,7 +849,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 세 요정의 손짓 비교
 
-[솔라의 감정색](design/art-icons.md#solar-light)을 참고해 [요정의 몸색과 별 장식](design/art-icons.md#guide-light)을 조정했다. 요정의 색은 원화 그라데이션에 섞고 별 장식의 크기와 각도는 동작에 맞춰 바꾼다. Chrome에서 8종의 동작별로 확대 및 52px 그림의 효과 전환, 일시정지 위치 유지, 반복 끝에서의 기본색 복귀를 검사했다.
+[솔라의 감정색](design/art-icons.md#solar-light)을 참고해 [요정의 몸색과 별 장식](design/fairies-art-history.md#guide-light)을 조정했다. 요정의 색은 원화 그라데이션에 섞고 별 장식의 크기와 각도는 동작에 맞춰 바꾼다. Chrome에서 8종의 동작별로 확대 및 52px 그림의 효과 전환, 일시정지 위치 유지, 반복 끝에서의 기본색 복귀를 검사했다.
 
 위키 6c3d1b8에서 루미의 눈과 홍조를 수정한 뒤 [루미 표정 8종](../docs/design-examples/guide-gestures/lumi-poses.png)을 동작별 대표 시점에서 캡처했다.
 
@@ -891,15 +898,15 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 모아 손짓과 몸짓 검토
 
-[빛방울 움직임](design/art-icons.md#moa-gestures) · [직전 검토안](https://github.com/crazyjamy/lmmwiki/commit/45580af)의 두 점에 생성과 소멸, 머리카락에서 떨어져 흐르는 움직임을 추가했다. Chrome에서 8개 동작을 20ms 간격으로 확인했다. 확대 화면과 52px 화면에서 두 빛방울의 위치와 투명도가 일치했고 3.2초 주기마다 약 0.3초간 둘 다 사라졌다. 검토 화면에만 적용했다.
+[빛방울 움직임](design/fairies-art-history.md#moa-gestures) · [직전 검토안](https://github.com/crazyjamy/lmmwiki/commit/45580af)의 두 점에 생성과 소멸, 머리카락에서 떨어져 흐르는 움직임을 추가했다. Chrome에서 8개 동작을 20ms 간격으로 확인했다. 확대 화면과 52px 화면에서 두 빛방울의 위치와 투명도가 일치했고 3.2초 주기마다 약 0.3초간 둘 다 사라졌다. 검토 화면에만 적용했다.
 
-[팔 길이와 두 갈래 머리카락 검토](design/art-icons.md#moa-gestures) · [직전 검토안](https://github.com/crazyjamy/lmmwiki/commit/034ff32)과 비교해 인사·만세의 팔 뻗기를 줄이고 별빛을 던지고 받는 위치를 손에 맞췄다. Chrome에서 8개 동작의 머리카락 곡선을 20ms 간격으로 검사했다. 확대와 52px의 좌표가 일치하며, 처음과 끝의 곡선이 같고 재생 막대로 같은 시점에 돌아왔을 때 모양이 유지됐다. 320·375·960px에서 동작 선택과 52px 표시도 확인했다. 게임 변경은 없다.
+[팔 길이와 두 갈래 머리카락 검토](design/fairies-art-history.md#moa-gestures) · [직전 검토안](https://github.com/crazyjamy/lmmwiki/commit/034ff32)과 비교해 인사·만세의 팔 뻗기를 줄이고 별빛을 던지고 받는 위치를 손에 맞췄다. Chrome에서 8개 동작의 머리카락 곡선을 20ms 간격으로 검사했다. 확대와 52px의 좌표가 일치하며, 처음과 끝의 곡선이 같고 재생 막대로 같은 시점에 돌아왔을 때 모양이 유지됐다. 320·375·960px에서 동작 선택과 52px 표시도 확인했다. 게임 변경은 없다.
 
-[몸 전체 외곽선 수정](design/art-icons.md#moa-gestures) · [이전 검토안](https://github.com/crazyjamy/lmmwiki/commit/1b0986f)에서 머리·몸통·다리·꼬리의 선을 제거했다. Chrome에서 8개 동작을 100ms 간격으로 각각 33회, 확대와 52px 화면에서 총 528회 검사해 몸의 외곽선이 남지 않았음을 확인했다. 검토용 기본 SVG도 같은 원화에서 추출했다. 게임은 변경하지 않았다.
+[몸 전체 외곽선 수정](design/fairies-art-history.md#moa-gestures) · [이전 검토안](https://github.com/crazyjamy/lmmwiki/commit/1b0986f)에서 머리·몸통·다리·꼬리의 선을 제거했다. Chrome에서 8개 동작을 100ms 간격으로 각각 33회, 확대와 52px 화면에서 총 528회 검사해 몸의 외곽선이 남지 않았음을 확인했다. 검토용 기본 SVG도 같은 원화에서 추출했다. 게임은 변경하지 않았다.
 
 팔 윤곽 수정 · [초기 버전](https://github.com/crazyjamy/lmmwiki/blob/ac9b1f8/docs/design-examples/moa-gestures/moa.js)의 팔 선과 손 타원을 [연속된 곡선](../docs/design-examples/moa-gestures/moa.js)으로 교체했다. 8가지 동작을 각 7개 시점에서 비교하고 20ms 간격으로 회전 변화를 확인했다. 눈 비비기와 별빛 주고받기의 손 위치도 다듬었다. 검토 화면에서만 변경했다.
 
-[게임 d8fa092의 기본 원화](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/icons.mjs)와 [표정](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/fairy-moods.mjs)을 바탕으로 [동작 8종](design/art-icons.md#moa-gestures)을 만들었다. [비교 화면](../docs/design-examples/moa-gestures/index.html)은 동작당 3.2초다. [대표 자세](../docs/design-examples/moa-gestures/poses.png)는 동작 줄이기 설정에서 보이는 장면을 추출했다.
+[게임 d8fa092의 기본 원화](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/icons.mjs)와 [표정](https://github.com/crazyjamy/dustgame/blob/d8fa092fbcb7789682af27a13679afa0f9febb74/web/fairy-moods.mjs)을 바탕으로 [동작 8종](design/fairies-art-history.md#moa-gestures)을 만들었다. [비교 화면](../docs/design-examples/moa-gestures/index.html)은 동작당 3.2초다. [대표 자세](../docs/design-examples/moa-gestures/poses.png)는 동작 줄이기 설정에서 보이는 장면을 추출했다.
 
 Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 기본 정지와 가로 넘침 여부를 확인했다. 375px에서 재생, 일시정지, 0.35배속, 반복 해제 후 종료와 재생 위치 이동을 확인했다. 휴대폰 실기기는 미확인이다. 위키 검토용이며 게임 변경과 배포는 없다.
 
@@ -907,7 +914,7 @@ Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 �
 
 ## 2026-12-23 · 세 요정의 성격과 표정 도감
 
-[게임 d8fa092fbcb7789682af27a13679afa0f9febb74](https://github.com/crazyjamy/dustgame/commit/d8fa092fbcb7789682af27a13679afa0f9febb74)의 실제 SVG와 표정 함수, CSS를 사용해 [기본 원화](design/art-icons.md#fairy-moods)와 [비교 화면](../docs/design-examples/fairy-moods/index.html)을 만들었다. Chrome 320·375·1080px에서 감정 8종과 52px 보기, 저속 재생, 정지 원화를 확인했다.
+[게임 d8fa092fbcb7789682af27a13679afa0f9febb74](https://github.com/crazyjamy/dustgame/commit/d8fa092fbcb7789682af27a13679afa0f9febb74)의 실제 SVG와 표정 함수, CSS를 사용해 [기본 원화](design/fairies-art-history.md#fairy-moods)와 [비교 화면](../docs/design-examples/fairy-moods/index.html)을 만들었다. Chrome 320·375·1080px에서 감정 8종과 52px 보기, 저속 재생, 정지 원화를 확인했다.
 
 첫 `npm test`에서 새 모듈의 버전 누락으로 1,174개 통과, 1개 실패, 건너뜀 0개. 버전 표기 수정 후 최종 `npm test` 1,175개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. 공개 73은 유지했다.
 
@@ -946,7 +953,7 @@ Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 �
 
 ## 2026-12-23 · 세 요정 원화와 움직임 테스트판
 
-[게임 276ef20726334aa377267bf7fd8d70d2aca5e1a5](https://github.com/crazyjamy/dustgame/commit/276ef20726334aa377267bf7fd8d70d2aca5e1a5)의 SVG와 모션 스타일을 사용해 [원화](design/art-icons.md#fairy-soft)와 [비교 화면](../docs/design-examples/fairy-motion/index.html)을 만들었다. 이전 원화는 변경 직전 테스트판 0b5cbee 기준이다. Chrome 375·1080px에서 보상 전환, 0.35배속, 일시정지와 재생, 52px 전환을 확인했다.
+[게임 276ef20726334aa377267bf7fd8d70d2aca5e1a5](https://github.com/crazyjamy/dustgame/commit/276ef20726334aa377267bf7fd8d70d2aca5e1a5)의 SVG와 모션 스타일을 사용해 [원화](design/fairies-art-history.md#fairy-soft)와 [비교 화면](../docs/design-examples/fairy-motion/index.html)을 만들었다. 이전 원화는 변경 직전 테스트판 0b5cbee 기준이다. Chrome 375·1080px에서 보상 전환, 0.35배속, 일시정지와 재생, 52px 전환을 확인했다.
 
 `npm test` 1,168개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. 공개 73 유지.
 
@@ -986,7 +993,7 @@ Chrome 320·375·960px에서 8개 동작 선택, 52px 표시, 동작 줄이기 �
 
 ## 2026-12-23 · 혜성 정령 모아 테스트판
 
-프로젝트 담당자가 선택한 [생성 원화](../docs/design-examples/assets/moa-comet/concept.png)를 바탕으로 그린 [게임용 SVG와 표정](design/art-icons.md#moa-comet). [게임 a014c6911ca8f6f212f9e60e2b88c2303bc13baa](https://github.com/crazyjamy/dustgame/commit/a014c6911ca8f6f212f9e60e2b88c2303bc13baa)의 SVG와 모션 스타일을 사용해 정지 장면을 추출했다.
+프로젝트 담당자가 선택한 [생성 원화](../docs/design-examples/assets/moa-comet/concept.png)를 바탕으로 그린 [게임용 SVG와 표정](design/fairies-art-history.md#moa-comet). [게임 a014c6911ca8f6f212f9e60e2b88c2303bc13baa](https://github.com/crazyjamy/dustgame/commit/a014c6911ca8f6f212f9e60e2b88c2303bc13baa)의 SVG와 모션 스타일을 사용해 정지 장면을 추출했다.
 
 `npm test` 1,167개 통과, 실패 0개, 건너뜀 0개. `npm run build:web` 성공. GitHub Vercel success 확인. [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에서 별도 저장으로 진입 버튼을 누르고 확인했다. 공개판은 72 유지.
 
@@ -1029,7 +1036,7 @@ iPhone Safari 402×714, 화면 배율 3. 배포된 game-2970792892913ca2.mjs와 
 
 ## 2026-12-23 · 요정 원화와 모션 검토안
 
-프로젝트 담당자의 요청에 따라 [테스트판의 기존 원화](#fairy-originals)를 기준으로 [우주 모티브 검토안](design/art-icons.md#fairy-review)을 제작했다. [비교 화면](../docs/design-examples/fairies/index.html)에서 평온·기쁨·설렘·놀람·수줍음·졸림·뿌듯함을 직접 선택한다. Chrome 320·375·1080px에서 감정 전환, 가로 넘침, 정지 원화와 재생을 확인했다. 실제 게임 화면과 실기기에서의 동작은 미확인이다.
+프로젝트 담당자의 요청에 따라 [테스트판의 기존 원화](#fairy-originals)를 기준으로 [우주 모티브 검토안](design/fairies-art-history.md#fairy-review)을 제작했다. [비교 화면](../docs/design-examples/fairies/index.html)에서 평온·기쁨·설렘·놀람·수줍음·졸림·뿌듯함을 직접 선택한다. Chrome 320·375·1080px에서 감정 전환, 가로 넘침, 정지 원화와 재생을 확인했다. 실제 게임 화면과 실기기에서의 동작은 미확인이다.
 
 ## 2026-12-23 · 은하계 iPhone Safari 8차 점검
 
@@ -1086,7 +1093,7 @@ iPhone Safari 402×714, 화면 배율 3. 배포된 game-2970792892913ca2.mjs와 
 
 ## 2026-12-23 · 요정 원화 보관
 
-[테스트판 c193aec](https://github.com/crazyjamy/dustgame/blob/c193aec0d41956a15c309ca96141e40e3870d456/web/icons.mjs)과 [공개 72 9c8588d](https://github.com/crazyjamy/dustgame/blob/9c8588d/web/icons.mjs)의 `fairyArt()`에서 [요정 원화](design/art-icons.md#fairy-originals)를 추출했다. 기본 좌표계 56×52와 색상, 그라데이션을 유지하고 [홈의 표정 규칙](https://github.com/crazyjamy/dustgame/blob/c193aec/web/dust-growth.css)에 맞춰 눈과 홍조를 표시했다. 비교 그림의 배경과 글자는 위키에서 추가했다.
+[테스트판 c193aec](https://github.com/crazyjamy/dustgame/blob/c193aec0d41956a15c309ca96141e40e3870d456/web/icons.mjs)과 [공개 72 9c8588d](https://github.com/crazyjamy/dustgame/blob/9c8588d/web/icons.mjs)의 `fairyArt()`에서 [요정 원화](design/fairies-art-history.md#fairy-originals)를 추출했다. 기본 좌표계 56×52와 색상, 그라데이션을 유지하고 [홈의 표정 규칙](https://github.com/crazyjamy/dustgame/blob/c193aec/web/dust-growth.css)에 맞춰 눈과 홍조를 표시했다. 비교 그림의 배경과 글자는 위키에서 추가했다.
 
 <a id="fairy-bell"></a>
 
@@ -1094,7 +1101,7 @@ iPhone Safari 402×714, 화면 배율 3. 배포된 game-2970792892913ca2.mjs와 
 
 [게임 c193aec](https://github.com/crazyjamy/dustgame/commit/c193aec0d41956a15c309ca96141e40e3870d456)에서 npm test 1,165개 통과, 실패와 건너뜀 각 0개. GitHub Vercel success 및 [일반 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) 확인. 공개판은 유지했다.
 
-Chrome에서 별도 테스트 저장으로 은하계에 진입했다. [한국어 375px](../raw/2026-12-23-fairies/home375.png)와 [영어 1280px](../raw/2026-12-23-fairies/home1280.png) 모두 골드 3개, 귀환 1건, 임무 보상 4개에 맞춰 [세 요정의 웃는 표정과 동작](design/art-icons.md#fairy-bell)이 적용됐다. 모션 감소 시 웃는 표정은 유지되고 동작은 멈췄다. 모아를 누르면 골드가 모이는 중으로 돌아왔다. 루미와 나리 보상 수령 후 동작과 실기기는 미확인이다.
+Chrome에서 별도 테스트 저장으로 은하계에 진입했다. [한국어 375px](../raw/2026-12-23-fairies/home375.png)와 [영어 1280px](../raw/2026-12-23-fairies/home1280.png) 모두 골드 3개, 귀환 1건, 임무 보상 4개에 맞춰 [세 요정의 웃는 표정과 동작](design/fairies-art-history.md#fairy-bell)이 적용됐다. 모션 감소 시 웃는 표정은 유지되고 동작은 멈췄다. 모아를 누르면 골드가 모이는 중으로 돌아왔다. 루미와 나리 보상 수령 후 동작과 실기기는 미확인이다.
 
 <a id="room342"></a>
 

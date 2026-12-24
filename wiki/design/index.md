@@ -8,7 +8,7 @@
 
 ## 공개 81 · 세 요정의 빛과 모아의 인사 · 2026-12-24
 
-[원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [세 요정의 색과 반사광](art-icons.md#soft-moa) · [상점 표정과 동작 줄이기](motion.md#shop-moa-81)
+[원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [세 요정의 색과 반사광](fairies-art-history.md#soft-moa) · [상점 표정과 동작 줄이기](fairies-motion-history.md#shop-moa-81)
 
 ## 은하계 성장 UX · 2026-12-23
 
@@ -102,6 +102,7 @@
 - [글자와 여백](type-spacing.md) · 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 - [모션과 접근성](motion.md) · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
 - [원화와 아이콘](art-icons.md) · 별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스
+- [요정](fairies.md) · 모아·루미·나리의 모습과 색, 표정, 반응 조건, 새 장면에 넣는 순서 · [원화 이력](fairies-art-history.md) · [모션 이력](fairies-motion-history.md)
 
 ## 적용
 
