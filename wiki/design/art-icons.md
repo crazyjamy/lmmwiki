@@ -303,9 +303,19 @@
 
 ## 요정과 수령용 골드
 
+<a id="guide-drift"></a>
+
+### 7단계 · 별처럼 떠다니는 요정
+
+[세 요정 함께 재생](../../docs/design-examples/guide-drift/index.html) · [나리 임무 카드 재생](../../docs/design-examples/nari-intro/index.html?v=drift1) · [움직임 기준](motion.md#guide-review-7)
+
+| 방 | 오늘 할 일 |
+| --- | --- |
+| ![세 요정이 있는 방](../../raw/2026-12-24-guide-drift/375.png) | ![나리 임무 카드](../../raw/2026-12-24-guide-drift/320-normal-rest.png) |
+
 <a id="guide-depth"></a>
 
-### 세 요정의 발밑 · 7단계
+### 이전 시안 · 발밑 그림자
 
 2026-12-24 · [그림자 켜기와 끄기](../../docs/design-examples/guide-depth/index.html) · [부유 높이와 주기](motion.md#guide-review-7) · [검사 결과](../sources.md#guide-depth)
 
@@ -319,7 +329,7 @@
 
 ### 나리 · 임무 카드의 인사와 대기
 
-**발밑 그림자 추가** · [모션 비교용 재생 화면](../../docs/design-examples/nari-intro/index.html?v=shadow1)
+**이전 시안** · 아래는 그림자를 검토할 때의 기록이다. [현재 나리 재생](../../docs/design-examples/nari-intro/index.html?v=drift1)
 
 | 변경 전 | 변경 후 | 임무 완료 |
 | --- | --- | --- |

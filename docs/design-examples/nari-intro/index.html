@@ -19,16 +19,6 @@ button{padding:10px 14px;border:1px solid #ffffff26;background:#27283f;border-ra
 button:first-child{color:#211631;background:#dec7ff;font-weight:700}
 button:disabled{opacity:.45;cursor:default}
 /* Nari's Today card. Keep the frame, title and controls still. */
-#goalPanel .guide-fairy { position: relative; }
-#goalPanel .guide-fairy::before {
-  content: "";
-  position: absolute;
-  inset: 94% 20% -8%;
-  pointer-events: none;
-  background: radial-gradient(ellipse closest-side, var(--color-shadow) 15%, transparent),
-              radial-gradient(ellipse closest-side, var(--color-shadow) 30%, transparent);
-}
-#goalPanel .guide-fairy svg { position: relative; }
 @media (prefers-reduced-motion: no-preference) {
   html:not(.reduce-motion, .simple-effects) #modal:not(.hidden) #goalPanel .guide-fairy {
     --nari-intro: var(--motion-nari-intro) var(--motion-easing-gesture) var(--guide-offset, 0ms);
@@ -40,12 +30,10 @@ button:disabled{opacity:.45;cursor:default}
     transform-origin: 28px 40px;
     animation: guide-breath var(--motion-nari-breath) var(--nari-drift);
   }
-  #goalPanel .guide-fairy::before {
-    animation: nari-card-shadow var(--motion-nari-float) var(--nari-drift);
-  }
   #goalPanel .guide-fairy .fairy-pose {
     transform-origin: 28px 36px;
-    animation: nari-card-float var(--motion-nari-float) var(--nari-drift);
+    animation: nari-card-float var(--motion-nari-float) var(--nari-drift),
+               nari-card-sway calc(2 * var(--motion-blink)) var(--nari-drift);
   }
   #goalPanel .guide-fairy .fairy-eyes {
     transform-box: fill-box;
@@ -71,15 +59,14 @@ button:disabled{opacity:.45;cursor:default}
   }
   #goalPanel .is-earned .guide-fairy .nari-right { animation: none; }
 }
+@keyframes nari-card-sway {
+  0%, 100% { transform: translateX(1.6px); }
+  50% { transform: translateX(-1.6px); }
+}
 @keyframes nari-card-float {
   0%, 100% { translate: 0 0; rotate: 0deg; }
-  41% { translate: 0 -1.5px; rotate: -2.2deg; }
+  41% { translate: 0 -2.4px; rotate: -2.2deg; }
   76% { translate: 0 -.3px; rotate: 1deg; }
-}
-@keyframes nari-card-shadow {
-  0%, 100% { opacity: 1; scale: 1; }
-  41% { opacity: .68; scale: .84; }
-  76% { opacity: .94; scale: .97; }
 }
 @keyframes nari-card-wave {
   0%, 12%, 86%, 100% { translate: 0 0; }
@@ -91,7 +78,7 @@ button:disabled{opacity:.45;cursor:default}
 
 </style>
 <main><a href="../../wiki/design/motion.html#nari-intro">← 요정 모션 점검표</a>
-<h1>나리의 첫인사</h1><p>웃으며 손을 흔드는 1.6초가 지나면 몸이 떠오르며 발밑 그림자가 작고 옅어져요.</p>
+<h1>나리의 첫인사</h1><p>웃으며 손을 흔드는 1.6초가 지나면 나리가 좌우로 천천히 떠다녀요.</p>
 <div id="modal" class="large"><div id="goalPanel"><div class="guide-intro">
 <div><small>내가 고른 별</small><strong>움브라 단서</strong></div>
 <span class="guide-fairy" role="img" aria-label="별빛 임무지기 나리"><svg class="material-icon fairy-art " data-fairy="nari" viewBox="0 0 56 52" fill="none" stroke="none" aria-hidden="true">
@@ -105,7 +92,7 @@ button:disabled{opacity:.45;cursor:default}
 
   <linearGradient id="fairy-nari-1-ring" x2="1" y2="0"><stop stop-color="#ad97ff"/><stop offset=".45" stop-color="#fff3ce"/><stop offset="1" stop-color="#ffc4eb"/></linearGradient>
  </defs>
- <g class="fairy-pose"><g class="fairy-attitude">
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude">
   <g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
   <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-1-ring)" stroke-width="3.1"/>
 
@@ -141,7 +128,7 @@ button:disabled{opacity:.45;cursor:default}
    <ellipse class="nari-left" cx="21" cy="38" rx="3" ry="4.4" transform="rotate(38 21 38)"/>
    <ellipse class="nari-right" cx="35" cy="38" rx="3" ry="4.4" transform="rotate(-38 35 38)"/>
   </g>
- </g></g></svg></span></div></div></div>
+ </g></g></g></svg></span></div></div></div>
 <nav><button id="again">다시 인사</button><button id="pause">일시 정지</button><button id="speed">0.5배속</button><button id="zoom">카드 크기</button></nav>
 <p id="hint">카드 크기로 바꾸면 작은 화면에서 손과 얼굴이 어떻게 보이는지 비교할 수 있어요.</p></main>
 <script type="module">

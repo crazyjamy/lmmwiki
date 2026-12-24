@@ -1,0 +1,52 @@
+ℹ tests 1222
+ℹ suites 0
+ℹ pass 1222
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3707.175167
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-c6cb411d6ddeba5c.mjs 1814265 bytes
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+{"width":390,"locale":"en","mode":"simple","results":[{"id":"#fairyCollect","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[],"range":[0,0,0,0]}]}
+{"width":320,"locale":"ko","mode":"reduce","results":[{"id":"#fairyCollect","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[],"range":[0,0,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[],"range":[0,0,0,0]}]}
+{"width":375,"locale":"ko","mode":"normal","results":[{"id":"#fairyCollect","ground":false,"cycles":[5000,8600],"range":[6.987467472044987,4.751847327836984,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[5800,6800],"range":[6.991943972834939,5.240640760999046,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[4300,10000],"range":[4.997087852172051,4.006551432781251,0,0]}]}
+{"width":1280,"locale":"en","mode":"normal","results":[{"id":"#fairyCollect","ground":false,"cycles":[5000,8600],"range":[6.987467472044987,4.751847327836984,0,0]},{"id":"#adventureDoor","ground":false,"cycles":[5800,6800],"range":[6.991943972834932,5.2406407609990495,0,0]},{"id":"#roomQuestGuide","ground":false,"cycles":[4300,10000],"range":[4.997087852172047,4.006551432781251,0,0]}]}
+[['nari', '1', 361.6037139892578, 606.4303283691406, 581], ['keeper', '1', 362.0141906738281, 92.97150421142578, 65], ['fairy', '1', 367.01617431640625, 523.4306488037109, 498.359375]]
+[['nari', '1', 359.21983337402344, 607.4317016601562, 581], ['keeper', '1', 365.29661560058594, 96.15746688842773, 65], ['fairy', '1', 367.396240234375, 523.8894195556641, 498.359375]]
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 271.671875, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.22px', '-1.17981deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20432deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20406deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20377deg' ] ]
+320 PASS
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.908792, 0)"],"ring":[["0.292894deg","0.292894deg"],["2.94113deg","2.94113deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"sway":["matrix(1, 0, 0, 1, 1.54679, 0)","matrix(1, 0, 0, 1, 0.93345, 0)"],"ring":[["0.274941deg","0.274941deg"],["2.87259deg","2.87259deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"sway":["matrix(1, 0, 0, 1, 1.54679, 0)","matrix(1, 0, 0, 1, 0.933446, 0)"],"ring":[["0.274954deg","0.274954deg"],["2.87261deg","2.87261deg"]],"stable":true}
+{"width":375,"height":812,"locale":"ko","mode":"earned","portrait":[271.484375,114,71.515625,66.40625],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.921168, 0)"],"ring":[["0.292918deg","0.292918deg"],["2.90708deg","2.90708deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.896317, 0)"],"ring":[["0.292912deg","0.292912deg"],["2.97475deg","2.97475deg"]],"stable":true}

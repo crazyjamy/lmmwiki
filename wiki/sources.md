@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="guide-drift"></a>
+
+## 2026-12-24 · 요정의 자유 부유
+
+[게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb) · [실제 화면](design/art-icons.md#guide-drift) · [검사 출력](../raw/2026-12-24-guide-drift/results.txt)
+
+- `npm test` 1,222건 통과, 실패·건너뜀 0건. `npm run build:web` 성공과 `npm run test:design:browser` 한영 10건 통과. Vercel 성공 후 게임 번들 이름과 CSS 내용을 대조했다.
+- 일반 테스트판에서 게임 시작 → 방의 세 요정 → 나리 임무 → 창 닫기 → 별 이동과 취소를 확인했다. `scripts/check-guide-depth.mjs` 4조건에서 10초간 41시점의 위치를 비교했다. 일반 모드에서는 요정이 두 방향으로 움직이고 버튼 중심은 고정됐다. 동작 줄이기와 효과 간소화에서는 부유하지 않았다.
+- `scripts/check-nari-motion.mjs` 팝업 7조건과 별 1·9·24·50개 방의 [터치 검사](../raw/2026-12-24-nari-intro/postnari24.mjs)를 통과했다. 로컬 빌드의 iOS 시뮬레이터 Safari에서 두 시점의 위치를 비교했다. 실제 휴대폰은 미확인이다. 정식판은 변경하지 않았다.
+
 <a id="guide-depth"></a>
 
 ## 2026-12-24 · 요정 모션 7단계

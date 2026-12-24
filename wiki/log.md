@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 요정 7단계 부유 방식 수정
+
+방과 나리 팝업의 발밑 그림자를 없애고 몸이 좌우와 상하로 흐르게 했다. [현재 기준](design/motion.md#guide-review-7) · [검사 기록](sources.md#guide-drift)
+
 ## 2026-12-24 · 요정 모션 7단계
 
 방에서 세 요정의 그림자를 몸과 분리하고 각자 떠오르는 높이에 맞춰 크기와 농도를 조정했다. [재생 화면](../docs/design-examples/guide-depth/index.html)과 [다음 단계 계획](design/motion.md#guide-review-7), [테스트판 결과](sources.md#guide-depth)를 남겼다.
