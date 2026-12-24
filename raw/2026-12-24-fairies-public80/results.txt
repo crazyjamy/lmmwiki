@@ -1,0 +1,117 @@
+main npm test
+ℹ tests 1216
+ℹ suites 0
+ℹ pass 1216
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2600.706042
+
+> build:web
+> node web/build.cjs
+
+Web entry: game-8a18f84bb44054fe.mjs 1809547 bytes
+{
+  "version": "1.13.81",
+  "build": "1.13.81-2c77a6c1-public.80",
+  "sourceCommit": "2c77a6c162cd401e56c61a01a83ffdaa3626c07c",
+  "basePath": "/dustgame/"
+}
+
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+preview npm test
+ℹ tests 1230
+ℹ suites 0
+ℹ pass 1230
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2218.558333
+upgrade
+gold 60 75 75 visits 1
+PASS
+375 ko fresh intro, Nari, settings, DEV unavailable PASS
+1280 en fresh intro, Nari, settings, DEV unavailable PASS
+live-check-fairy-encounter
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 273.703125, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.23px', '-1.17989deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.00095deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20398deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20424deg' ] ]
+320 PASS
+live-check-fairy-growth
+375 ko motion PASS
+320 en static PASS
+390 ko static PASS
+1280 en motion PASS
+live-check-fairy-results
+trip 390 PASS
+trip 320 PASS
+trip 1280 PASS
+trip 375 PASS
+wish 390 PASS
+wish 320 PASS
+wish 375 PASS
+wish 1280 PASS
+intro 320 PASS
+intro 390 PASS
+intro 375 PASS
+intro 1280 PASS
+discovery 375 PASS
+discovery 320 PASS
+discovery 390 PASS
+discovery 1280 PASS
+repeat 320 PASS
+repeat 375 PASS
+failed 320 PASS
+failed 375 PASS
+live-check-moa-crest
+live 320 reduce {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 1280 batch {"mood":"proud","shade":"rgb(193, 100, 86)","anim":1,"gap":31,"gold":"63","disabled":true}
+live 390 simple {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 375 batch {"mood":"proud","shade":"rgb(194, 101, 85)","anim":1,"gap":7,"gold":"63","disabled":true}
+live 360 single {"mood":"calm","shade":"rgb(173, 71, 107)","anim":0,"gap":169.7421875,"gold":"63","disabled":true}
+320 PASS
+1280 PASS
+390 PASS
+360 PASS
+375 PASS
+live-check-nari-motion
+{"width":320,"height":568,"locale":"ko","mode":"normal","portrait":[216.328125,114,71.671875,66.546875],"sway":["matrix(1, 0, 0, 1, 1.54679, 0)","matrix(1, 0, 0, 1, 0.969674, 0)"],"ring":[["0.274949deg","0.274949deg"],["2.76682deg","2.76682deg"]],"stable":true}
+{"width":375,"height":812,"locale":"en","mode":"normal","portrait":[255.921875,114,87.078125,80.84375],"sway":["matrix(1, 0, 0, 1, 1.5468, 0)","matrix(1, 0, 0, 1, 0.969667, 0)"],"ring":[["0.274913deg","0.274913deg"],["2.76684deg","2.76684deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"first","portrait":[283.03125,114,74.96875,69.609375],"sway":["matrix(1, 0, 0, 1, 1.54335, 0)","matrix(1, 0, 0, 1, 0.9577, 0)"],"ring":[["0.29291deg","0.29291deg"],["2.80246deg","2.80246deg"]],"stable":true}
+{"width":375,"height":812,"locale":"ko","mode":"earned","portrait":[271.484375,114,71.515625,66.40625],"sway":["matrix(1, 0, 0, 1, 1.54679, 0)","matrix(1, 0, 0, 1, 0.957708, 0)"],"ring":[["0.274956deg","0.274956deg"],["2.80244deg","2.80244deg"]],"stable":true}
+{"width":390,"height":844,"locale":"ko","mode":"reduce","portrait":[266.734375,114,91.265625,84.734375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":375,"height":740,"locale":"en","mode":"simple","portrait":[255.921875,114,87.078125,80.84375],"sway":["none","none"],"ring":[["none","none"],["none","none"]],"stable":true}
+{"width":1280,"height":820,"locale":"en","mode":"normal","portrait":[815,175,104,96.5625],"sway":["matrix(1, 0, 0, 1, 1.5468, 0)","matrix(1, 0, 0, 1, 0.969679, 0)"],"ring":[["0.27493deg","0.27493deg"],["2.76681deg","2.76681deg"]],"stable":true}
+live-conflict12
+missing-once 60 63 1 PASS
+two-tabs 60 63 1 PASS
+live-retry12
+failed save rolled back PASS
+day 1 neighbors visits 1 PASS
+day 2 forest visits 2 PASS
+day 3 moon visits 3 PASS
+chapter 10 PASS
+export import reload duplicate PASS
+restore previous record PASS

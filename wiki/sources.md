@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="fairies-public80"></a>
+
+## 2026-12-24 · 공개 80 · 모아·루미·나리
+
+[배포 이력](release-history.md#public80) · [공개 화면](design/art-icons.md#fairies-public80) · [검사 출력](../raw/2026-12-24-fairies-public80/results.txt) · [테스트판 → 공개판 커밋 대조](../raw/2026-12-24-fairies-public80/mapping.txt)
+
+- 공개판의 `npm test` 1,216건 통과, 실패·건너뜀 0건. `npm run build:web` 성공. `npm run test:design:browser` 한영 10개 조합과 배포 전 check-fairy-results 20개 조건 통과. [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/51577732290) 성공 뒤 HTML, VERSION.json, game-8a18f84bb44054fe.mjs, motion-tokens.css, notebook-layout.css, dust-growth.css가 로컬 빌드와 바이트 단위로 일치했다.
+- 공개 79에서 별도 Chrome 환경에 만들어 둔 기존 기록으로 공개 80을 열었다. 첫 실행 안내가 생략되는 기존 기록에 시작 버튼을 기다리던 검사 코드를 바로잡았다. 방 레벨 10, 별 경험치 4, 골드 60과 반짝이 6을 확인했다. 모아로 골드 수령 후 75, 새로고침 뒤에도 75와 방문 1회였다.
+- 공개 주소에 새 기록으로 들어가 첫날 안내 4쪽 → 시작 → 나리 → 설정을 375px 한국어·1280px 영어에서 확인했다. 공개판에는 DEV 진입이 노출되지 않았다.
+- 공개 주소의 격리된 Chrome 기록으로 check-fairy-encounter 4건, check-fairy-results 20건, check-fairy-growth 4건, check-moa-crest 5건, check-nari-motion 7건 통과. 일시적 읽기 실패와 두 탭 수령에서 골드 60 → 63, 모아 방문 1회였다. 테마 보상 저장 실패 후 재시도와 기록 내보내기·불러오기·이전 기록 복구도 통과했다.
+- 병합 후 테스트판은 `npm test` 1,230건 통과, 실패·건너뜀 0건. Vercel 성공, 진입 파일 game-b36663841af21ae6.mjs 유지. [기존 iPhone 측정](#guide-save-recheck)은 테스트판 기준이다. 공개판 재검사는 브라우저에서 했다. 발열과 배터리 검사는 연기했고 화면 잠금은 제외했다.
+
 <a id="guide-save-recheck"></a>
 
 ## 2026-12-24 · 저장 오류 재발 및 최종 동작 확인

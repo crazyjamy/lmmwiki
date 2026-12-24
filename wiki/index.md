@@ -184,6 +184,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [공개 80 · 세 요정의 표정과 움직임](release-history.md#public80) · [공개판 화면](design/art-icons.md#fairies-public80) · [저장 및 동작 검증](sources.md#fairies-public80)
+
 - 2026-12-24 · [iPhone 저장 재검사와 최종 동작 확인](design/motion.md#guide-save-recheck) · [검사 기록](sources.md#guide-save-recheck)
 
 - 2026-12-24 · [12단계 실기기 반복 및 저장 복원 검사](design/motion.md#guide-review-12) · [나리의 보상 화면](design/art-icons.md#guide-review-12)

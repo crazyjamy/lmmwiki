@@ -10,7 +10,7 @@
 
 <a id="guide-familiar"></a>
 
-**2026-12-24 · 테스트판 요정별 보상일** · 선택 항목 `fairyVisits`에 요정별로 마지막으로 센 한국 날짜 번호와 누적 일수만 기록한다. 3일을 채우면 갱신을 멈춘다. 보상과 같은 저장에 포함하고 실패하면 함께 되돌린다. 예전 기록은 소급하지 않는다. 항목이 없거나 손상된 요정은 기본 표정으로 시작하며 정상인 다른 요정의 기록은 유지한다. 내보내기 형식과 보상량은 그대로다. [판정 기준](design/motion.md#guide-review-6) · [검증](sources.md#guide-familiar)
+**2026-12-24 · 공개 80 요정별 보상일** · 선택 항목 `fairyVisits`에 요정별로 마지막으로 센 한국 날짜 번호와 누적 일수만 기록한다. 3일을 채우면 갱신을 멈춘다. 보상과 같은 저장에 포함하고 실패하면 함께 되돌린다. 예전 기록은 소급하지 않는다. 항목이 없거나 손상된 요정은 기본 표정으로 시작하며 정상인 다른 요정의 기록은 유지한다. 내보내기 형식과 보상량은 그대로다. [판정 기준](design/motion.md#guide-review-6) · [검증](sources.md#guide-familiar)
 
 - 기준 날짜: 2026-12-18 · 공개 54 (아래 운영 기준과 변경 이력은 항목별 날짜)
 - 최종 수정일: 2026-12-24
@@ -19,11 +19,11 @@
 
 <a id="current-preview"></a>
 
-## 현행 기준 · 2026-12-23
+## 현행 기준 · 2026-12-24
 
 | 채널 | 확인한 기준 |
 | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [공개 78 · 2871908](https://github.com/crazyjamy/dustgame/commit/28719087578e2bf7f530f52f62790e8462a4837b) · 1.13.81-d388bb20-public.78 · [배포 및 검증](release-history.md#public78) |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [공개 80 · fe2e15c](https://github.com/crazyjamy/dustgame/commit/fe2e15cf19981d2645de4464added6613e2cec05) · 1.13.81-2c77a6c1-public.80 · [배포 및 검증](release-history.md#public80) |
 | 비공개 테스트 | 공개판과 분리한다. 나리 빈 은하계 추천은 [잔여 검증 후 공개](log-2026-12-11.md#empty-galaxy-nari-20261213)했고, 성장 지도 개선도 [테스트 후 승인 범위만 공개](log-2026-12-11.md#growth-map-focus-public-20261213)했다. 별도의 DEV 은하계 비교와 테스트 검증 도구는 공개판에 포함하지 않는다. |
 | 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현재 배포 기준으로 사용하지 않는다. |
 
