@@ -184,6 +184,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-24 · [요정 모션 1~6단계 테스트판 점검](design/motion.md#guide-review) · [세 번째 보상일 체험](../docs/design-examples/guide-familiar/index.html) · [실제 화면](design/art-icons.md#guide-familiar)
+
 - 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog.md#thread-3-8) · [측정값과 화면](sources.md#stellar-playtest) · 게임 변경 없음
 
 - 2026-12-24 · [QA 진행 목록](qa.md#issues) · 별빛 창가 가림 재개와 도감 버튼 글자 크기 [측정 근거](sources.md#play1224)

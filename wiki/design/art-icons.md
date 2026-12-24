@@ -9,7 +9,7 @@
 별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-23
+- 최종 수정일: 2026-12-24
 - 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
 
 <a id="current-preview"></a>
@@ -302,6 +302,20 @@
 <a id="art-fairies"></a>
 
 ## 요정과 수령용 골드
+
+<a id="guide-familiar"></a>
+
+### 2026-12-24 · 세 번째 보상일과 재방문 (테스트판)
+
+[사흘 체험하기](../../docs/design-examples/guide-familiar/index.html) · [기본과 비교하기](../../docs/design-examples/guide-welcome/index.html) · [단계별 점검표](motion.md#guide-review-6)
+
+이틀치 기록을 준비한 뒤 게임에서 세 번째 보상을 받았다. 아래 재방문 사진은 세 요정 모두 기준을 채운 저장본으로 촬영했다. 나리가 웃을 때 고리가 입을 가리지 않게 낮췄다.
+
+| 요정 | 세 번째 보상일 | 재방문 |
+|---|---|---|
+| 모아 | ![모아 골드 수령](../../raw/2026-12-24-guide-familiar/live-familiar-gold-fairy.png) | ![모아의 눈웃음](../../raw/2026-12-24-guide-familiar/live-familiar-welcome-fairy.png) |
+| 루미 | ![루미 귀환 보상](../../raw/2026-12-24-guide-familiar/live-familiar-return-keeper.png) | ![두 손을 모은 루미](../../raw/2026-12-24-guide-familiar/live-familiar-welcome-keeper.png) |
+| 나리 | ![임무 수령 뒤 나리](../../raw/2026-12-24-guide-familiar/live-familiar-mission-nari.png) | ![반짝이는 눈의 나리](../../raw/2026-12-24-guide-familiar/live-familiar-welcome-nari.png) |
 
 <a id="guide-welcome"></a>
 

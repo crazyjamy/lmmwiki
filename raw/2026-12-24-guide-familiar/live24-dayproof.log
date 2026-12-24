@@ -1,0 +1,13 @@
+390 nari [22,["nari","sleep","yawn",null],["keeper","joy",null,null],["fairy","joy",null,null]]
+380 simple [22,["nari","joy",null,null],["keeper","calm",null,null],["fairy","bored",null,null]]
+320 reduce [7,["nari","joy",null,null],["keeper","calm",null,null],["fairy","bored",null,null]]
+375 fairy [7,["nari","joy",null,null],["keeper","joy",null,null],["fairy","joy","stretch",null]]
+360 day [14,["nari","joy",null,null],["keeper","calm",null,"reply"],["fairy","eager",null,"wave"]]
+1280 keeper [23,["nari","joy",null,null],["keeper","sleep","yawn",null]]
+375 PASS
+390 PASS
+380 PASS
+320 PASS
+360 PASS
+resume [7,["nari","joy",null,null],["keeper","eager",null,null]]
+1280 PASS

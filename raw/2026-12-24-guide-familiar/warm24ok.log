@@ -1,0 +1,7 @@
+375 gold PASS {"fairy":{"day":20811,"count":3},"keeper":{"day":20810,"count":2},"nari":{"day":20810,"count":2}}
+390 return PASS {"fairy":{"day":20810,"count":2},"keeper":{"day":20811,"count":3},"nari":{"day":20810,"count":2}}
+375 mission PASS {"fairy":{"day":20810,"count":2},"keeper":{"day":20810,"count":2},"nari":{"day":20811,"count":3}}
+390 welcome PASS {"fairy":{"day":20810,"count":3},"keeper":{"day":20810,"count":3},"nari":{"day":20810,"count":3}}
+320 reduce PASS {"fairy":{"day":20810,"count":3},"keeper":{"day":20810,"count":3},"nari":{"day":20810,"count":3}}
+1280 simple PASS {"fairy":{"day":20810,"count":3},"keeper":{"day":20810,"count":3},"nari":{"day":20810,"count":3}}
+360 normal PASS undefined

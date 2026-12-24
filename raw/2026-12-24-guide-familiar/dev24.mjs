@@ -1,0 +1,31 @@
+import {chromium} from 'playwright-core';
+import assert from 'node:assert/strict';
+import {createState} from './web/dust-engine.mjs';
+import {rememberFairyVisit} from './web/fairy-visits.mjs';
+const browser=await chromium.launch({channel:'chrome'});
+try{
+ const p=await browser.newPage({viewport:{width:375,height:812},locale:'ko'});
+ p.setDefaultTimeout(9000);
+ const now=Date.now(),s=createState(now);s.fairyOwned=true;
+ rememberFairyVisit(s,'fairy',now-86400000);
+ const key='tiny-dust-club-v1';
+ await p.addInitScript(([key,s])=>{if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify(s))},[key,s]);
+ const read=()=>p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key);
+ await p.goto(process.argv[2]);
+ await p.locator('#devSceneType').selectOption('denseRewards');
+ await p.click('#devOpenScene');
+ await p.locator('.room-dust.selected').waitFor();
+ await p.waitForTimeout(750);
+ if(await p.locator('#fairyCollect:enabled').count())await p.click('#fairyCollect');
+ await p.waitForTimeout(600);
+ assert.deepEqual(await read(),s);
+ await p.click('#devHomeTools [data-dev-scenes]');
+ await p.locator('#practiceMode').evaluate(el=>el.click());
+ await p.waitForFunction(()=>!sessionStorage.getItem('dustgame-practice-mode'));
+ await p.waitForTimeout(1300);
+ if(await p.locator('#beginPlaying').isVisible())await p.click('#beginPlaying');
+ await p.locator('#fairyCollect').waitFor();
+ const after=await read();
+ assert.deepEqual(after.fairyVisits,s.fairyVisits);assert.equal(after.gold,s.gold);assert.equal(after.dusts.length,1);
+ console.log('DEV exit PASS normal visit record, gold and star count unchanged');
+}finally{await browser.close()}

@@ -1,0 +1,63 @@
+390 centers [ 353, 611.65625 ] [ 352, 96 ] [ 352, 707 ] [
+  [ 175.7520294189453, 528.0619506835938 ],
+  [ 77.72642517089844, 579.5408935546875 ]
+]
+375 centers [ 338, 611.65625 ] [ 337, 96 ] [ 337, 707 ] [
+  [ 169.79586791992188, 527.4204711914062 ],
+  [ 73.3888168334961, 578.699951171875 ]
+]
+390 moa [ [ 'none', NaN ] ]
+320 centers [ 283, 611.65625 ] [ 282, 96 ] [ 282, 707 ] [ [ 144, 528.265625 ], [ 70.390625, 586.0625 ] ]
+1280 centers [ 1153, 551 ] [ 1159.109375, 175.703125 ] [ 1224.5, 666.5 ] [
+  [ 578.2030639648438, 520.5478515625 ],
+  [ 271.9272766113281, 569.626220703125 ]
+]
+390 moa []
+375 moa [ [ 'guide-settle', 1.2592097218974951 ] ]
+375 moa [["fairy","calm","-1.92px -0.32px","-3.36deg"]]
+320 moa [ [ 'none', NaN ] ]
+390 nari [ [ 'none', NaN ], [ 'none', NaN ] ]
+1280 moa [ [ 'guide-settle', 1.3639824800863285 ] ]
+320 moa []
+390 nari []
+1280 moa [["fairy","calm","-2px 0.02px","-3.5deg"]]
+375 nari [
+  [ 'guide-settle', 1.5621700539240613 ],
+  [ 'guide-settle', 1.5621700539240613 ]
+]
+320 nari [ [ 'none', NaN ], [ 'none', NaN ] ]
+375 nari [["nari","joy","-1.48px -0.2px","-3.45deg"]]
+390 lumi [ [ 'none', NaN ] ]
+1280 nari [
+  [ 'guide-settle', 1.4842589153693484 ],
+  [ 'guide-settle', 1.4842589153693484 ]
+]
+320 nari []
+390 lumi []
+1280 nari [["nari","joy","-1.41px 0.4px","-3.28deg"]]
+375 lumi [ [ 'guide-settle', 1.4966486383677542 ] ]
+320 lumi [ [ 'none', NaN ] ]
+1280 lumi [ [ 'guide-settle', 1.252491947342186 ] ]
+375 lumi [["keeper","calm","-1.4px 0.42px","-5.58deg"]]
+320 lumi []
+390 null []
+1280 lumi [["keeper","calm","-1.2px 0.69px","-4.78deg"]]
+320 null []
+390 null []
+1280 null []
+375 null []
+320 null []
+375 null [["keeper","calm","-1.41px 0.39px","-5.64deg"]]
+1280 null [["keeper","calm","-1.21px 0.68px","-4.83deg"]]
+390 null []
+320 null []
+1280 null []
+375 null []
+390 door Lumi’s expedition journal
+320 door 루미의 탐험 수첩
+1280 door Lumi’s expedition journal
+375 door 루미의 탐험 수첩
+390 PASS
+320 PASS
+375 PASS
+1280 PASS

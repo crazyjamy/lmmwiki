@@ -6,6 +6,26 @@
 
 # 자료 목록과 출처
 
+<a id="guide-familiar"></a>
+
+## 2026-12-24 · 세 요정 1~6단계 테스트판 종합 점검
+
+[게임 803e842](https://github.com/crazyjamy/dustgame/commit/803e842d589ffa05b22b8bd307a092235425ca75) · [6단계 기준](design/motion.md#guide-review-6) · [실제 화면](design/art-icons.md#guide-familiar) · [저장과 복원](save-release.md#guide-familiar)
+
+- `npm test` 1,220건 통과, 실패·건너뜀 0건. 첫 실행에서 새 모듈 주소의 버전 누락을 발견해 기존 버전 규칙을 적용하고 재실행했다. `npm run build:web`와 `npm run test:design:browser` 한영 10개 조합 통과. [검사 출력](../raw/2026-12-24-guide-familiar/tests.txt)과 Vercel 성공, 일반 테스트판 번들 `game-e3d191164ebd97ec.mjs` 및 두 스타일 파일 일치를 확인했다. 검사 중 [별 말풍선 후속 수정](https://github.com/crazyjamy/dustgame/commit/0a32b434ec843c70d854f4d528446fa3cf953e0e)이 배포되어 나리 보상과 6단계 전체 경로는 해당 수정이 포함된 테스트판에서도 다시 확인했다.
+- 격리한 Chrome 저장본에서 일반 진입 버튼으로 시작했다. [보상일 검사](../raw/2026-12-24-guide-familiar/familiar24.mjs)는 이틀치 기록을 준비하고 세 번째 날 게임 조작으로 수령했다. 이전 날짜부터 순서대로 준비했다. 최초 검사에서 날짜를 거꾸로 넣어 이전 날짜가 제외됐으며, 배포판에서 진입과 순간 표정을 고정 시점에 읽다 놓친 경우가 있어 실제 표정 전환을 기다리도록 바꿨다.
+
+| 단계 | 관측 결과와 기록 |
+|---|---|
+| 1 · 나리 축하 | [4개 화면](../raw/2026-12-24-guide-familiar/clap24ok.log)에서 박수·윙크와 재진입을 검사했다. [저장 실패 후 재시도와 연속 클릭](../raw/2026-12-24-guide-familiar/clap24.mjs)에서도 행성 고리 하나와 보상일 하루만 남았다. |
+| 2 · 시선 | [별 1·9·24·50개](../raw/2026-12-24-guide-familiar/live24-gazetouch.log)에서 경계 왕복과 터치 취소 후 시선 해제를 확인했다. |
+| 3 · 장식 | [모아 머리끝과 루미 날개, 나리 고리](../raw/2026-12-24-guide-familiar/live24-followproof.log)의 지연과 고리 양쪽 일치, 별 이동·합치기·탐험 수첩 열기를 확인했다. |
+| 4 · 인사 | [모아의 손짓과 두 화답](../raw/2026-12-24-guide-familiar/live24-pairproof.log), 보상 목록 열기와 설치물 수령을 확인했다. |
+| 5 · 시간대 | [기지개와 하품](../raw/2026-12-24-guide-familiar/live24-dayproof.log), 시간대 변경과 화면 복귀 이벤트 뒤 반복 억제를 확인했다. |
+| 6 · 환영 | [7개 조건](../raw/2026-12-24-guide-familiar/warm24ok.log)에서 모아 모두 받기·루미 탐험·나리 설치물 수령 시 해당 요정만 3일에 도달했다. 재진입 후 날짜·골드·탐험 횟수·설치물이 유지됐다. 기록 없음·동작 줄이기·효과 간소화에서는 추가 동작이 없었다. |
+
+[연습 모드 검사](../raw/2026-12-24-guide-familiar/dev24.mjs)와 [결과](../raw/2026-12-24-guide-familiar/live24-dev24.log)에서 종료 후 일반 기록의 요정 보상일과 골드, 별 수가 유지됐다. [위키 체험 검사](../raw/2026-12-24-guide-familiar/checkmeet24.mjs)는 실제 저장과 분리했다. 실제 사흘 경과와 기기 간 백업 복원, 모바일 실기 발열·장시간 프레임, 모든 임무 종류의 개별 수령은 미확인이다.
+
 <a id="stellar-playtest"></a>
 
 ## 2026-12-24 · 차기 게임성 3-2~3-8 실험 자료
