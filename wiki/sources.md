@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-6-1"></a>
+
+## 2026-12-24 · 6-1 움브라의 밤
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-24 · [판단과 다음 단계](stellar-life-backlog.md#thread-6-1) · [이력](log.md#stellar-6-1)
+
+- 프로젝트 담당자의 6-1 요청과 [5-11 수첩](#stellar-5-11)을 바탕으로 만들었다. [5-3 단일 HTML](../raw/2026-12-24-stellar-5-3/night.html)의 은하계 배경·움브라 SVG·눈과 입 표현을 재사용했다. 빛의 궤적과 몸의 이동은 시안 전용이다.
+- 공개 81 [종별 성격과 개체·친구 기록](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust-life.mjs) · [개체별 표정 순환과 우선순위](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/star-emotion-policy.mjs) · [교감 가이드](design/bond.md). 원격 main a3b44a6과 미리보기 fd9e425의 커밋을 확인했다. 게임은 코드 대조만 했다.
+- [단일 HTML](../raw/2026-12-24-stellar-6-1/night.html) · [검사 코드](../raw/2026-12-24-stellar-6-1/verify.cjs) · [측정 결과](../raw/2026-12-24-stellar-6-1/results.txt). 자료 폴더에서 GAME을 dustgame 절대 경로로 두고 node verify.cjs를 실행한다. Chrome 오프라인 320×568, 360×640(동작 줄이기), 390×844, 430×932에서 시간을 앞당겨 두 조건의 일시 정지·관찰·선택·메모와 좌우 경계를 검사했다. 320 화면 질문 영역의 13px 초과를 고친 뒤 재검사했다. REAL=1로 390 화면에서 첫 질문까지 약 30초를 무입력으로 별도 확인했다.
+- 메모는 탭 안에만 유지한다. 조건과 선택을 확인하는 기록은 직접 복사할 수 있다. 실제 기기, 장기 저장, 5분 연속 생활, 만족도와 자발적 재방문은 검사 범위 밖이다.
+
 <a id="stellar-5-11"></a>
 
 ## 2026-12-24 · 5-11 종합 검토와 독립 체험 수첩

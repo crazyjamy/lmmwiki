@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-1 성격과 행동 성향
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-2 생활 패턴
+
+**[6-1 · 개별 성격과 행동 성향](stellar-life-backlog.md#thread-6-1)** · [움브라의 밤 단일 HTML](../raw/2026-12-24-stellar-6-1/night.html)
 
 **[5-11 · 수집·성장·애착 종합 검토](stellar-life-backlog.md#thread-5-11)** · [독립 시안 8개 체험 수첩](../raw/2026-12-24-stellar-5-11/review.html)
 
@@ -235,6 +237,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-24 · [6-1 움브라의 밤](stellar-life-backlog.md#thread-6-1) · 무입력 30초 비교 시안과 6-2 검토 방향
 
 - 2026-12-24 · [별 교감 가이드](design/bond.md) · [적용 이력](design/bond-history.md)과 [시안 이력](design/bond-study-history.md) 분리
 
