@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-1"></a>
+
+## 2026-12-24 · 4-1 통합 검토 근거
+
+기준일·최종 수정일 2026-12-24 · [검토안](stellar-life-backlog.md#thread-4-1) · [변경 기록](log.md#stellar-4-1)
+
+- 프로젝트 담당자의 이번 요청 요약. 많은 별을 모으고 각 개체를 특별하게 느끼는 경험을 함께 평가한다. 3~6마리는 실험 조건이다. 30초와 5분의 모바일 방문을 기준으로 하며 승인 전에 게임을 수정하거나 배포하지 않는다.
+- [공개 78](release-history.md#public78) 코드 2871908 · [조합과](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
+- [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
+
 <a id="guide-familiar"></a>
 
 ## 2026-12-24 · 세 요정 1~6단계 테스트판 종합 점검

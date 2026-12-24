@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="stellar-4-1"></a>
+
+## 2026-12-24 · 4-1 공개판과 실험 통합 기획 검토
+
+[기능별 판정](stellar-life-backlog.md#thread-4-1) · [근거](sources.md#stellar-4-1) · [검토 대기](open-questions.md#proposals). 소수 육성 실험에서 표시와 보관의 소득 차이, 활동만으로 만렙에 도달한 경로를 확인해 보유 제한과 경험 성장 일괄 적용을 권하지 않았다. 같은 항로의 종별 엽서와 같은 종 안의 개체별 놀이를 함께 비교하도록 제안했다. 기존 기록·원본·현행 정책을 유지했다. 게임 코드 수정과 배포는 없었다.
+
 ## 2026-12-24 · 세 요정의 보상일과 환영 동작
 
 [6단계](design/motion.md#guide-review-6)를 테스트판에 적용했다. [날짜 이동 체험](../docs/design-examples/guide-familiar/index.html), [게임 화면](design/art-icons.md#guide-familiar), [저장 기준](save-release.md#guide-familiar), [1~6단계 종합 검사](sources.md#guide-familiar)를 추가했다. 공개 게임에는 반영하지 않았다.
