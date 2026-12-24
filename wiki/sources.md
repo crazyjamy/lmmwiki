@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-plan-10"></a>
+
+## 2026-12-24 · 게임성 개선 로드맵의 범위
+
+고양이 개발자 제니 · [단계별 계획](stellar-life-backlog.md#stellar-plan-10) · [변경 이력](log.md#stellar-plan-10)
+
+프로젝트 담당자와 논의한 수집·애착 기준, [초기 로드맵](../raw/2026-12-24-stellar-life/stellar-gameplay-roadmap.md), [통합 기획](stellar-life-backlog.md#thread-4-11), [5-9 합치기 실험](stellar-life-backlog.md#thread-5-9)까지의 기록을 바탕으로 정리했다. 5-10 이후는 제안 순서이며 기존 주간 UX 로드맵과 별도로 관리한다.
+
 <a id="stellar-5-9"></a>
 
 ## 2026-12-24 · 5-9 합치기 선택과 기록
