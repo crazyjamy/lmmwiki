@@ -147,7 +147,7 @@
 
 [세 번의 만남](../../docs/design-examples/guide-familiar/index.html)에서 한 요정을 고른 뒤 같은 날 두 번 받아 본다. 불빛이 하나만 켜진 상태에서 **다음 날 받기**를 두 번 누르고 **다시 만나기**를 선택한다. 다른 두 요정의 기본 반응과 비교한다. 불빛과 날짜 이동은 위키에서만 제공한다.
 
-[게임 화면](fairies-art-history.md#guide-familiar) · [기록과 복원](../save-release.md#guide-familiar) · [1~6단계 검사 내역](../sources.md#guide-familiar)
+[게임 화면](fairies-art-history.md#guide-familiar) · [기록과 복원](../save-release-history.md#guide-familiar) · [1~6단계 검사 내역](../sources.md#guide-familiar)
 
 <a id="guide-review-7"></a>
 

@@ -400,7 +400,7 @@ main img { max-width: 100%; height: auto; }
 main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); height: auto; margin: var(--space-panel) 0; }
 
 /* ── 첫 화면: 주제별 문서는 독립 카드 격자 ── */
-.wiki-home > h2#주제별-문서 + ul {
+.wiki-home > h2.home-docs + ul {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
   gap: var(--space-action);
@@ -408,7 +408,7 @@ main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); hei
   margin: var(--space-action) 0 var(--space-section);
   padding: 0;
 }
-.wiki-home > h2#주제별-문서 + ul li {
+.wiki-home > h2.home-docs + ul li {
   position: relative;
   min-width: 0;
   margin: 0;
@@ -417,19 +417,19 @@ main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); hei
   background: var(--color-surface-raised);
   transition: background-color var(--motion-state) var(--motion-easing-state);
 }
-.wiki-home > h2#주제별-문서 + ul li:is(:hover, :focus-within) { background: var(--color-surface-control-hover); }
-.wiki-home > h2#주제별-문서 + ul p { margin: 0; }
-.wiki-home > h2#주제별-문서 + ul p:first-child { font-size: var(--type-item-title); font-weight: 700; }
-.wiki-home > h2#주제별-문서 + ul p:first-child a:first-child { color: var(--color-text-primary); text-decoration: none; }
-.wiki-home > h2#주제별-문서 + ul p:first-child a:first-child::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-card); }
-.wiki-home > h2#주제별-문서 + ul p + p {
+.wiki-home > h2.home-docs + ul li:is(:hover, :focus-within) { background: var(--color-surface-control-hover); }
+.wiki-home > h2.home-docs + ul p { margin: 0; }
+.wiki-home > h2.home-docs + ul p:first-child { font-size: var(--type-item-title); font-weight: 700; }
+.wiki-home > h2.home-docs + ul p:first-child a:first-child { color: var(--color-text-primary); text-decoration: none; }
+.wiki-home > h2.home-docs + ul p:first-child a:first-child::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-card); }
+.wiki-home > h2.home-docs + ul p + p {
   margin-top: var(--space-caption);
   color: var(--color-text-secondary);
   font-size: var(--type-task);
   line-height: 1.6;
 }
-.wiki-home > h2#주제별-문서 + ul p + p a,
-.wiki-home > h2#주제별-문서 + ul p:first-child a:not(:first-child) { position: relative; z-index: 1; }
+.wiki-home > h2.home-docs + ul p + p a,
+.wiki-home > h2.home-docs + ul p:first-child a:not(:first-child) { position: relative; z-index: 1; }
 
 /* 첫 화면 바로가기: 작은 조작 칩 */
 .wiki-home .link-row {

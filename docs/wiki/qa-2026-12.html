@@ -143,7 +143,7 @@
 <p><a id="closed-qa-021-2026-12-21"></a></p>
 <h2 id="2026-12-21--qa-021--나리-문서의-별의-부탁-반짝이-수치가-계산식과-다름"><span class="heading-date">2026-12-21</span>QA-021 · 나리 문서의 별의 부탁 반짝이 수치가 계산식과 다름</h2>
 <ul>
-<li><strong>발견</strong> 2026-12-21 · P2 · DOC · <a href="sources.html#qa002-1221">QA-002-2 점검</a>. <a href="nari-missions.html">나리 임무</a>는 심우주 송신기 레벨만큼 늘어 Lv.2면 부탁 한 건당 5개라고 적었다. 공개 64 계산식은 <code>3+ceil(L/2)</code>(<a href="https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/furniture.mjs#L60">furniture.mjs:60</a>)라 Lv.2면 4개다. <a href="room-furniture.html#balance35">설치물 효과표</a>와 재화 10-1 절은 계산식과 같다.</li>
+<li><strong>발견</strong> 2026-12-21 · P2 · DOC · <a href="sources.html#qa002-1221">QA-002-2 점검</a>. <a href="nari-missions.html">나리 임무</a>는 심우주 송신기 레벨만큼 늘어 Lv.2면 부탁 한 건당 5개라고 적었다. 공개 64 계산식은 <code>3+ceil(L/2)</code>(<a href="https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/furniture.mjs#L60">furniture.mjs:60</a>)라 Lv.2면 4개다. <a href="room-furniture-history.html#balance35">설치물 효과표</a>와 재화 10-1 절은 계산식과 같다.</li>
 <li><strong>재현</strong> 은하계 Lv.18, 송신기 Lv.2를 배치하고 부탁 조건을 맞춘 뒤 받으면 실서버 390×844 한국어에서 ‘고마움 받기 · ✧ 4’였고 반짝이가 30 → 34가 됐다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-qa002/nari-wish-ko-after.png">화면</a></li>
 <li><strong>수정</strong> 나리 문서를 ‘레벨의 절반(올림)만큼, Lv.2면 4개·Lv.10이면 8개’로 고치고 계산식 링크를 공개 64로 바꿨다. 게임 코드는 바꾸지 않았다.</li>
 <li><strong>재검증</strong> 고친 문장이 계산식·효과표와 같다. 웹 위키 빌드의 링크 검사를 통과했다.</li>
@@ -154,7 +154,7 @@
 <ul>
 <li><strong>발견</strong> 2026-12-21 · P1 · RELEASE · <a href="sources.html#qa007">QA-007 대조</a>. 공개판의 먼 하늘 원정 시간이 1.5배·최소 90초였다. 위키에는 ‘테스트판 한정’과 ‘공개 보류’로 적혀 있었다. 추적해 보니 10-8 커밋 <a href="https://github.com/crazyjamy/dustgame/commit/009629f">009629f</a>·<a href="https://github.com/crazyjamy/dustgame/commit/720ca05">720ca05</a>가 main에 직접 들어갔고, 2026-12-18 17:06 <a href="https://github.com/crazyjamy/dustgame/commit/ad51fff">ad51fff</a>(1.13.81-720ca051-public.48)로 배포됐다. 바뀐 것은 모아 첫 수령 25%, 관측 할인 20, 예정 귀환 시각부터 생산 재개, 먼 하늘 원정 시간이다.</li>
 <li><strong>원인</strong> 공개 승인 없이 테스트판을 거치지 않고 main에 커밋해 배포했다. 개발 절차 7·8항(별도 승인, <code>cherry-pick -x</code>)을 어겼다. 배포 기록도 남기지 않았다. 위키와 이 컴퓨터의 작업 기록에서 올린 세션을 찾지 못했다. 17:13에 다른 세션이 공개된 사실을 발견했지만 기록하지 않았다. 이어진 공개 49가 그 위에 쌓였다.</li>
-<li><strong>수정</strong> 되돌리지 않았다. 공개 49~63이 그 위에 쌓였고, 이미 받은 보상과 탐험 시각이 저장돼 있다. 2026-12-21 프로젝트 담당자가 사후 승인했다. 기록이 없던 <a href="release-history.html#public48">공개 48</a> 절을 추가했다. 재화(<a href="currency-adventure.html#economy108">10-8</a>)·별자리·<a href="ux-roadmap.html#economy108">로드맵</a>에 남아 있던 ‘테스트판 한정·공개 보류’ 표기를 공개 48로 고쳤다. 공개 30~63 중 위키 어디에도 기록이 없던 번호는 48뿐이었다.</li>
+<li><strong>수정</strong> 되돌리지 않았다. 공개 49~63이 그 위에 쌓였고, 이미 받은 보상과 탐험 시각이 저장돼 있다. 2026-12-21 프로젝트 담당자가 사후 승인했다. 기록이 없던 <a href="release-history.html#public48">공개 48</a> 절을 추가했다. 재화(<a href="currency-adventure-history.html#economy108">10-8</a>)·별자리·<a href="ux-roadmap.html#economy108">로드맵</a>에 남아 있던 ‘테스트판 한정·공개 보류’ 표기를 공개 48로 고쳤다. 공개 30~63 중 위키 어디에도 기록이 없던 번호는 48뿐이었다.</li>
 <li><strong>재검증</strong> 공개 63 코드에서 네 변경이 동작한다(economy.mjs:105-122, economy-support.mjs:10·29, economy.mjs:54). QA-002 골드 점검도 이 상태에서 진행했다. 게임 코드는 바꾸지 않았다.</li>
 <li><strong>공개 여부</strong> 게임 배포 없음. 위키 기록만 바꿨다.</li>
 </ul>
@@ -220,7 +220,7 @@
 <p><a id="closed-qa-015-2026-12-21"></a></p>
 <h2 id="2026-12-21--qa-015--별-말풍선이-별빛-창가-이름표를-가림"><span class="heading-date">2026-12-21</span>QA-015 · 별 말풍선이 ‘별빛 창가’ 이름표를 가림</h2>
 <ul>
-<li><strong>발견</strong> 2026-12-20 · P2 · UI. <a href="dust-growth.html#mature-base-voice">성숙한 별 기본 성장 날 대사</a>를 검증하다가 찾았다. 모바일 320~430에서 선택한 별의 긴 대사 말풍선이 ‘별빛 창가’ 아이콘과 이름 일부를 덮었다. 말풍선은 누름을 통과시켜(<code>pointer-events: none</code>) 창가는 눌렸다. 수정 전 일상 날(12-21)에 Lv.5·6 별 5종 × 한영 6개 크기 60건 중 21건이었고, 기본 성장 날 대사 변경 후 기본 날에는 29건이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/qa015-before-ko-320-lavender.jpg">수정 전 320</a></li>
+<li><strong>발견</strong> 2026-12-20 · P2 · UI. <a href="dust-growth-history.html#mature-base-voice">성숙한 별 기본 성장 날 대사</a>를 검증하다가 찾았다. 모바일 320~430에서 선택한 별의 긴 대사 말풍선이 ‘별빛 창가’ 아이콘과 이름 일부를 덮었다. 말풍선은 누름을 통과시켜(<code>pointer-events: none</code>) 창가는 눌렸다. 수정 전 일상 날(12-21)에 Lv.5·6 별 5종 × 한영 6개 크기 60건 중 21건이었고, 기본 성장 날 대사 변경 후 기본 날에는 29건이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/qa015-before-ko-320-lavender.jpg">수정 전 320</a></li>
 <li><strong>원인</strong> 말풍선 위치 조정이 ‘새 별 만나기’만 피하도록(위아래 이동) 되어 있었다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/c435b30">c435b30</a>에서 위치 조정을 <code>fitRoomSpeech</code>로 분리했다. 새 별 만나기를 피한 뒤에도 별빛 창가와 겹치면 말풍선 폭을 줄여 창가 6px 앞에서 끝낸다(최소 150px). Design checks 320 단계에 가장 긴 Lv.5 대사(라벤더) 검사를 추가했다. 이 검사는 수정 전 코드에서 실패하고 수정 후 통과한다. <code>npm test</code> 1112/1112, Design checks 성공, Vercel success.</li>
 <li><strong>공개</strong> 2026-12-21 프로젝트 담당자 승인으로 <a href="release-history.html#public60">공개 60</a>에 반영했다.</li>

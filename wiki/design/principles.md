@@ -18,7 +18,7 @@
 >
 > - [문구와 버튼](#ui-copy)의 ‘도감 → 엽서 → 모험’: 모은 별의 엽서 탭은 [공개 42](screens.md#album-studio-public42)에서 추억 앨범 탭으로 통합됐다. 엽서를 다시 찾는 현재 경로는 모은 별 → 추억 앨범이다.
 > - [도움 문구와 획득 보상](#도움-문구와-획득-보상)의 줄 높이 1.55·굵기 600: 값은 유지됐지만 지금은 숫자 대신 [줄 높이 토큰](type-spacing.md#line-height-tokens)(공개 51)과 [글자 굵기 토큰](type-spacing.md#weight-tokens)(공개 54)을 참조한다.
-> - 같은 절의 ‘직접 탐사의 안내·추가 반짝이’: 직접 탐사는 2026-12-11 공개판부터 [신규 진입을 보이지 않는다](../currency-adventure.md#hide-survey-records)([공개 기록](../log-2026-12-11.md#public-launch-20261211)).
+> - 같은 절의 ‘직접 탐사의 안내·추가 반짝이’: 직접 탐사는 2026-12-11 공개판부터 [신규 진입을 보이지 않는다](../currency-adventure-history.md#hide-survey-records)([공개 기록](../log-2026-12-11.md#public-launch-20261211)).
 > - [게임 화면 점검 결과](#review)와 [이야기 노트 순서](#story-notes)는 11-29~12-01 테스트판 기준이다. 이후 공개 화면과의 재대조는 하지 않았다(**미확인**).
 
 <a id="review"></a>
@@ -90,7 +90,7 @@
 | 구분 | 내용 |
 | --- | --- |
 | 구현 | 페이지 전체에 `user-select: none`과 `-webkit-touch-callout: none`을 적용했다. 이미지와 SVG에는 `-webkit-user-drag: none`을 적용했다. `copy`·`cut`·`contextmenu`·`dragstart`는 `#nicknameInput` 밖에서 취소한다. `selectstart`는 입력칸·선택 상자 밖에서 취소한다. |
-| 공개 | 게임 저장소 `main`의 빌드 **1.13.81-f72b4696**으로 처음 들어갔다. 이후 빌드인 [1.13.81-549dfa07](../save-release.md#public-549dfa07)에도 남아 있다. |
+| 공개 | 게임 저장소 `main`의 빌드 **1.13.81-f72b4696**으로 처음 들어갔다. 이후 빌드인 [1.13.81-549dfa07](../save-release-history.md#public-549dfa07)에도 남아 있다. |
 | 검증 | 코드에서만 확인했다. 브라우저나 iPhone에서 복사가 막히는지, 별명 입력칸이 정상인지는 **미확인**이다. 우클릭 메뉴를 막는 범위가 홈 설치물에서 게임 전체로 넓어졌다. 그래서 홈 설치물 끌기와 길게 누르기 조작도 함께 확인할 필요가 있다. |
 | 요청·승인 | 이 변경을 요청하거나 공개를 승인한 기록은 위키 자료에 없다(**미확인**). 커밋 메시지만 근거로 남긴다. |
 

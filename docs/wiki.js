@@ -1,8 +1,13 @@
-// 이력으로 옮긴 요정과 별 교감 절의 예전 주소를 새 문서로 보내고, 링크로 들어온 이력은 펼친다
+// 이력으로 옮긴 절의 예전 주소를 새 문서로 보내고, 링크로 들어온 이력은 펼친다
 (() => {
   const fairy = /^(guide|moa|nari|lumi|fairy|fairies|soft-moa|shop-moa)-/;
   const bond = /^(room3\d\d|dock340|pickup339|star-(review338|(soak|render|perf)337|\w+-live|emotion-motion)|(daily-|growth-)?bond-.+|relationship-care-followup-test|dense-reward-targets|story-emotion-motion|live-motion-policy|life-priority|motion-sec-(138|145|148|152|162))$/;
   const moved = {
+    // 기획 문서는 본 문서에 없는 주소를 모두 변경 이력에서 찾는다
+    'currency-adventure.html': [[/^(?!현재-기준)/, 'currency-adventure-history.html']],
+    'dust-growth.html': [[/^(?!현재-기준)/, 'dust-growth-history.html']],
+    'room-furniture.html': [[/^(?!현재-기준)/, 'room-furniture-history.html']],
+    'save-release.html': [[/^(?!현재-기준)/, 'save-release-history.html']],
     'art-icons.html': [[fairy, 'fairies-art-history.html']],
     'motion.html': [[fairy, 'fairies-motion-history.html'], [bond, 'bond-history.html'], [/^(star|solar)-/, 'bond-study-history.html']],
   };

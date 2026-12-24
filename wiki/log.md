@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 기획 문서의 현재 기준과 이력 분리
+
+[별 수집과 성장](dust-growth.md), [방과 가구](room-furniture.md), [재화와 모험](currency-adventure.md), [저장과 배포](save-release.md)에는 현재 기준만 남겼다. 날짜별 이력과 초기 기록은 본문을 바꾸지 않고 각각의 변경 이력 문서로 옮겼다. 현재 기준은 공개 81로 갱신했다. [대조한 자료](sources.md#plan-history)
+
+웹 첫 화면에서 문서 목록이 ‘지난 소식’ 안에 접히던 문제를 고쳤다. 최근 소식에는 최신 업데이트를 표시한다.
+
 <a id="stellar-6-1"></a>
 
 ## 2026-12-24 · 6-1 개별 성격과 행동 성향
@@ -261,7 +267,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-24 · 세 요정의 보상일과 환영 동작
 
-[6단계](design/fairies-motion-history.md#guide-review-6)를 테스트판에 적용했다. [날짜 이동 체험](../docs/design-examples/guide-familiar/index.html), [게임 화면](design/fairies-art-history.md#guide-familiar), [저장 기준](save-release.md#guide-familiar), [1~6단계 종합 검사](sources.md#guide-familiar)를 추가했다. 공개 게임에는 반영하지 않았다.
+[6단계](design/fairies-motion-history.md#guide-review-6)를 테스트판에 적용했다. [날짜 이동 체험](../docs/design-examples/guide-familiar/index.html), [게임 화면](design/fairies-art-history.md#guide-familiar), [저장 기준](save-release-history.md#guide-familiar), [1~6단계 종합 검사](sources.md#guide-familiar)를 추가했다. 공개 게임에는 반영하지 않았다.
 
 <a id="stellar-playtest"></a>
 
@@ -765,7 +771,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · iOS 앱에 공개 69 반영
 
-프로젝트 담당자 요청으로 공개 69를 iOS 앱에 동기화하고 iPhone 18 Pro 시뮬레이터에서 빌드·실행했다. 앞서 앱 탭 이름이 받을 보상 안내로 길어지지 않게 `mobile/tab-bar.mjs`를 고쳤다(공개판 44b5d9c, 웹 변경 없음). TestFlight·실기기·Android는 하지 않았다. [상세](save-release.md#ios-20776f43)
+프로젝트 담당자 요청으로 공개 69를 iOS 앱에 동기화하고 iPhone 18 Pro 시뮬레이터에서 빌드·실행했다. 앞서 앱 탭 이름이 받을 보상 안내로 길어지지 않게 `mobile/tab-bar.mjs`를 고쳤다(공개판 44b5d9c, 웹 변경 없음). TestFlight·실기기·Android는 하지 않았다. [상세](save-release-history.md#ios-20776f43)
 
 ## 2026-12-22 · 우주 배경 6단계 테스트판 적용
 

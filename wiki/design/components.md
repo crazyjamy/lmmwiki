@@ -406,7 +406,7 @@
 
 미제작 장식만 업그레이드 옆에 표시한다. Lv.2부터 재료가 부족하면 미리보기, 충분하면 제작을 제공한다. 제작이 끝나면 카드에서 장식 버튼을 숨기고 일반·탐험 가구 상세의 ‘장식 변경’으로 미리보기를 열고, ‘장식 해제’ 또는 ‘다시 장착’을 눌러 무료로 적용한다. Lv.10에서 아직 제작하지 않았다면 장식 버튼만 남긴다.
 
-[가구 상태별 표시 기준](../room-furniture.md#furniture-customization)
+[가구 상태별 표시 기준](../room-furniture-history.md#furniture-customization)
 
 <a id="comp-sec-409"></a>
 
@@ -430,7 +430,7 @@
 | 목록 필터 | 장소 Select와 **미수집 엽서 포함** 스위치를 독립적으로 조작한다. 결과만 갱신되어 조작한 입력에 포커스가 유지된다. |
 | 테마별 수집 진행 막대 | `collectionProgress(label, value, total, color)`로 표시 문구, 수집 수, 전체 수, 색상을 넘긴다. 막대 폭은 전체 수 대비 최대 100%이며 장식 막대는 `aria-hidden`으로 숨기고 문구로 진행을 읽는다. |
 
-2026-11-30 기준. [게임 공통 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/434e6564328c004b331f3bf77ba6dfb16444ef1c/COMPONENT-GUIDE.md) · `collectionProgress` 행은 2026-12-17 추가: [공개판 09daf2d](https://github.com/crazyjamy/dustgame/blob/09daf2db02455d4160fe7bc8c96911c124f716a6/web/journal-components.mjs)·테스트판 dd79f0e의 공통 렌더러 구현, [디자인 검사](../log-2026-12-11.md#design-qa-20261217) · [한·영 엽서 제목 전체 목록](../currency-adventure.md#postcard-titles) · [공개 빌드 확인](../save-release.md#postcard-release)
+2026-11-30 기준. [게임 공통 컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/434e6564328c004b331f3bf77ba6dfb16444ef1c/COMPONENT-GUIDE.md) · `collectionProgress` 행은 2026-12-17 추가: [공개판 09daf2d](https://github.com/crazyjamy/dustgame/blob/09daf2db02455d4160fe7bc8c96911c124f716a6/web/journal-components.mjs)·테스트판 dd79f0e의 공통 렌더러 구현, [디자인 검사](../log-2026-12-11.md#design-qa-20261217) · [한·영 엽서 제목 전체 목록](../currency-adventure-history.md#postcard-titles) · [공개 빌드 확인](../save-release-history.md#postcard-release)
 
 <a id="completed-cards"></a>
 
@@ -845,7 +845,7 @@ FAQ식 목차·카드형 목록은 사용하지 않는다. 첫 방문과 설정�
 
 현재 은하계 이름·레벨·자리 수를 한데 놓고, 다음 목표의 레벨과 자리 수 변화를 확장 비용 위에 표시한다. 첫 두 확장은 동등한 두 가격 버튼을 사용한다. 이후 확장의 반짝이 진행 막대는 버튼과 양 끝을 맞추고 높이 6px, 버튼과의 간격 12px를 적용한다. 바탕과 채움에 공통 진행률 색상을 쓴다. ‘나리의 은하계 성장 보기’는 카드 전체 폭을 쓰는 하단 보조 행이며, 누르면 나리의 성장 탭을 연다. [하단 행 가이드](#card-footer-action) · [테스트 기록](../log-2026-12-01.md#shop-galaxy-ui-test)
 
-**테스트판 414 (2026-12-06)** · 처음 두 확장은 목표 자리 수 아래에 사용할 재화를 고르는 안내와 같은 위계의 가격 버튼 두 개를 둔다. 버튼에 아이콘·재화명·가격을 표시하고 그 아래에 보유량과 부족량을 표시한다. [초반 확장 정책](../room-furniture.md#early-expansions)
+**테스트판 414 (2026-12-06)** · 처음 두 확장은 목표 자리 수 아래에 사용할 재화를 고르는 안내와 같은 위계의 가격 버튼 두 개를 둔다. 버튼에 아이콘·재화명·가격을 표시하고 그 아래에 보유량과 부족량을 표시한다. [초반 확장 정책](../room-furniture-history.md#early-expansions)
 
 현재 상태는 배경 없는 요약, 다음 목표는 한 단계 밝은 단색 카드로 표시한다. 목표 제목(16px) → 보유/필요 반짝이와 진행 막대 → 확장 버튼 순서다. 카드 안쪽 16px, 관련 정보 8px, 행동 앞 12px를 쓴다. 루미 달력의 읽을 회차도 같은 면·여백을 쓰고 별자리와 회차 → 제목 → 첫 문장 → 오른쪽 꺾쇠를 붙인 44px 읽기 버튼 순으로 표시한다. 왼쪽 장식선은 생략한다.
 

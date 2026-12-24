@@ -336,7 +336,7 @@
 
 ### 2026-12-10 · 설치물 장식 디자인 시스템 (검토용 디자인 가이드)
 
-[재료 활용 상세 정책안](../currency-adventure.md#surplus-material-audit)에 따른 디자인 기준이다. 실제 테스트 게임 [49c14fa](https://github.com/crazyjamy/dustgame/tree/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web)의 `icons.mjs`, `space-items.mjs`, `furniture-designs.mjs`, `galaxy-theme.css`, `color-tokens.css`에서 기본 SVG 원화와 기존 장식을 그대로 가져와 신규 레이어를 별도로 설계했다. 신규 외형 및 제작 정책은 검토 중이며 게임에는 미반영.
+[재료 활용 상세 정책안](../currency-adventure-history.md#surplus-material-audit)에 따른 디자인 기준이다. 실제 테스트 게임 [49c14fa](https://github.com/crazyjamy/dustgame/tree/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web)의 `icons.mjs`, `space-items.mjs`, `furniture-designs.mjs`, `galaxy-theme.css`, `color-tokens.css`에서 기본 SVG 원화와 기존 장식을 그대로 가져와 신규 레이어를 별도로 설계했다. 신규 외형 및 제작 정책은 검토 중이며 게임에는 미반영.
 
 #### 비교 시트 (23종, 외형 69개)
 
@@ -435,6 +435,6 @@
 
 2026-11-30 기준. **작은 기록과 설정 → 라이선스와 출처**에서 항목을 펼치면 사용처와 저작권 원문을 읽을 수 있다. 표준 조작에 맞춘 아이콘은 useAnimations 3.1.1, 별 표시 전환의 눈과 빗금 등 선 도형은 Feather Icons에서 왔다. 두 MIT 아이콘을 수정해 배포할 때도 저작권 표시와 허가문을 함께 제공한다. [아이콘 가이드](../../raw/2026-11-30-game-licenses/ICON-GUIDE.md) · [useAnimations 원문](../../raw/2026-11-30-game-licenses/web/assets/useanimations-LICENSE.txt) · [Feather 원문](../../raw/2026-11-30-game-licenses/web/assets/licenses/feather-MIT.txt)
 
-영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. [게임 라이선스 목록](../../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](../sources.md#local-game-licenses) · [공개 게임의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/29bfb30a608881e191452d3c73403fdf06df9932/LICENSES.md) · [공개 검증 기록](../save-release.md#public-game-design)
+영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. [게임 라이선스 목록](../../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](../sources.md#local-game-licenses) · [공개 게임의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/29bfb30a608881e191452d3c73403fdf06df9932/LICENSES.md) · [공개 검증 기록](../save-release-history.md#public-game-design)
 
 [디자인 가이드](index.md) › 원화와 아이콘

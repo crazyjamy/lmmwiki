@@ -302,7 +302,7 @@
 
 프로젝트 담당자 승인. 테스트판 커밋 셋을 공개 59 [114ae1a](https://github.com/crazyjamy/dustgame/commit/114ae1a) 위에 `cherry-pick -x`로 옮겼다.
 
-- [bb24200](https://github.com/crazyjamy/dustgame/commit/bb24200) → [191c5a4](https://github.com/crazyjamy/dustgame/commit/191c5a4): 선택한 Lv.5 이상 별이 기본 성장 날에도 성장 원본 대사를 한다([기획](dust-growth.md#mature-base-voice)).
+- [bb24200](https://github.com/crazyjamy/dustgame/commit/bb24200) → [191c5a4](https://github.com/crazyjamy/dustgame/commit/191c5a4): 선택한 Lv.5 이상 별이 기본 성장 날에도 성장 원본 대사를 한다([기획](dust-growth-history.md#mature-base-voice)).
 - [c435b30](https://github.com/crazyjamy/dustgame/commit/c435b30) → [e2920c0](https://github.com/crazyjamy/dustgame/commit/e2920c0): 말풍선이 별빛 창가와 겹치면 폭을 줄인다([QA-015](qa-2026-12.md#closed-qa-015-2026-12-21)).
 - [8110d9e](https://github.com/crazyjamy/dustgame/commit/8110d9e) → [c5befc2](https://github.com/crazyjamy/dustgame/commit/c5befc2): 디자인 브라우저 검사의 날짜 고정(검사 스크립트만).
 
@@ -494,7 +494,7 @@
 
 ## 2026-11-27 · 공개 은하계 반복 배경
 
-빌드 **1.13.81-bd316faf**에서 반복 배경의 장식 연결선 4개를 제거했습니다. 별빛 점과 오늘의 별자리, 달력 진입은 유지했습니다. [공개 배포 및 검증 기록](save-release.md#public-background-lines)
+빌드 **1.13.81-bd316faf**에서 반복 배경의 장식 연결선 4개를 제거했습니다. 별빛 점과 오늘의 별자리, 달력 진입은 유지했습니다. [공개 배포 및 검증 기록](save-release-history.md#public-background-lines)
 
 ## 2026-11-25 · 랜덤 탐험과 제작 가구
 
