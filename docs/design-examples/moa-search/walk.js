@@ -88,38 +88,58 @@ function pause(on){
 // Flight is measured in fractions of the play area, independent of zoom.
 const part=name=>svg.querySelector('.'+name);
 const head=part('flight-head'),flame=part('flame');
+const crown=part('crown'),[body,sheen,drop,dust]=crown.children;
 const [glow,...embers]=flame.children;
 const wisps=[...glow.children];
 const leftFoot=part('foot-left'),rightFoot=part('foot-right');
 const joints=[head,leftFoot,rightFoot];
-let previous,lean,nod,flow,rise,speed,stride,footAngle;
+let curl,previous,lean,nod,flow,rise,speed,stride,footAngle;
 function restJoints(){
  previous=null;lean=nod=flow=rise=speed=stride=footAngle=0;
- flame.setAttribute('opacity',0);
+ curl=.87;
+ drawFlame(0);
  for(const joint of joints)joint.removeAttribute('transform');
 }
-// A single soft flame grows from behind the crown. Its tip fades before the base.
+// Interpolate through a symmetric upright silhouette when changing direction.
+// The solid crest and its two droplets remain after the heated trail dissipates.
 function drawFlame(t){
  const heat=Math.max(0,Math.min(1,(speed-.025)*1.3));
- if(!heat){flame.setAttribute('opacity',0);return}
- const flicker=Math.sin(t*8)+.45*Math.sin(t*13);
- const bend=-flow*17+flicker;
- const root=22-flow*6;
- const top=9-heat*(9+rise*2+flicker);
+ const side=curl<0?-1:1;
+ const k=Math.abs(curl);
+ const wave=Math.sin(t*3.2)+.35*Math.sin(t*5.6);
+ const tipX=22+k*(28+1.1*wave);
+ const tipY=-5+k*4+wave-rise*2;
+ const x=(upright,swept)=>upright+(swept-upright)*k;
+ crown.setAttribute('transform',side<0?'translate(44 0) scale(-1 1)':'translate(0)');
+ body.setAttribute('d',`M4.6 23.5
+   C4.6 15 12 9 18 8.8
+   C${x(19,30)} 8 ${x(15,19)} 4 ${x(17,25)} 1
+   C${x(19,32)} ${x(-1,-5)+wave} ${x(22,47)} ${x(-2,9)+wave} ${tipX} ${tipY}
+   C${x(22,50)} ${x(-2,13)+wave} ${x(25,34)} ${x(-1,3)+wave} ${x(27,34)} ${x(1,9)}
+   C${x(29,34)} ${x(4,12)} ${x(25,36)} ${x(8,13)} ${x(26,37.5)} ${x(8.8,16)}
+   C${x(32,38.6)} ${x(9,18)} 39.4 ${x(15,20)} 39.4 23.5
+   C39.4 43.2 4.6 43.2 4.6 23.5Z`);
+ sheen.setAttribute('d',`M${x(17,20)} 10 Q${x(16,28)} 8 ${x(19,24)} 4 Q${x(18,23)} 1 ${x(21,31)} ${.6+wave*.7}`);
+ drop.setAttribute('cx',tipX-3.8*k);
+ drop.setAttribute('cy',tipY-1.8+.5*Math.sin(t*3.4));
+ dust.setAttribute('cx',tipX+.6);
+ dust.setAttribute('cy',tipY-3.8+.55*Math.cos(t*3.4));
  flame.setAttribute('opacity',ease(heat));
+ if(!heat)return;
+ const end=22+side*(tipX-22);
  wisps.forEach((wisp,i)=>{
   const u=i/(wisps.length-1);
   const ripple=Math.sin(t*10-u*5);
-  wisp.setAttribute('cx',root+bend*u*u+u*ripple*1.8);
-  wisp.setAttribute('cy',12+(top-12)*u);
-  wisp.setAttribute('r',9-6*u+ripple*.7);
-  wisp.setAttribute('opacity',.95-u*.72);
+  wisp.setAttribute('cx',end+side*(u*13-5)*k+u*ripple*1.4);
+  wisp.setAttribute('cy',tipY+4-u*(6+rise*3)+ripple);
+  wisp.setAttribute('r',6-3.7*u+ripple*.55);
+  wisp.setAttribute('opacity',.7-u*.56);
  });
  embers.forEach((spark,i)=>{
   const age=(t*1.65+i*.5)%1;
-  spark.setAttribute('cx',root+bend*(.8+age*.55)+Math.sin(age*4+i*3)*2);
-  spark.setAttribute('cy',top+2-age*9);
-  spark.setAttribute('r',1.1*(1-age));
+  spark.setAttribute('cx',end+side*age*12*k+Math.sin(age*4+i*3)*2);
+  spark.setAttribute('cy',tipY-age*8);
+  spark.setAttribute('r',1.05*(1-age));
   spark.setAttribute('opacity',Math.sin(Math.PI*age)*.85);
  });
 }
@@ -137,7 +157,9 @@ function animateFlight(dt,t){
  lean=follow(lean,look,105);
  nod=follow(nod,pitch,115);
  speed=follow(speed,Math.min(1,Math.hypot(vx,vy)),150);
- flow=follow(flow,vx,155);
+ flow=follow(flow,vx,115);
+ const wind=Math.min(1,Math.abs(flow)*2.6);
+ curl=follow(curl,.87*(1-wind)-Math.sign(flow)*wind,190);
  rise=follow(rise,vy,175);
  stride+=dt*(.0022+speed*.0052);
  const bob=Math.sin(t*2.6);
