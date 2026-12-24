@@ -303,6 +303,16 @@
 
 ## 요정과 수령용 골드
 
+<a id="moa-search"></a>
+
+### 모아의 별빛 산책 · 감정 비교 시안
+
+[직접 플레이](../../docs/design-examples/moa-search/index.html) · [관찰 순서](motion.md#moa-search)
+
+| 반짝이 발견 | 수집 직후 | 새 별과 인사 · 확대 |
+| --- | --- | --- |
+| ![놀란 모아](../../raw/2026-12-24-moa-search/search375notice.png) | ![활짝 웃는 모아](../../raw/2026-12-24-moa-search/search375happy.png) | ![볼을 붉히는 모아](../../raw/2026-12-24-moa-search/search320happy.png) |
+
 <a id="guide-drift"></a>
 
 ### 7단계 · 별처럼 떠다니는 요정

@@ -59,6 +59,16 @@
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="moa-search"></a>
+
+## 2026-12-24 · 모아 감정과 수집 독립 시안
+
+[게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb)의 모아 SVG와 표정 함수, [자유 부유 시안](../docs/design-examples/guide-drift/index.html)의 모션 CSS를 사용했다. 이동 경로와 대사, 수집 대상은 검토용이다. [화면 비교](design/art-icons.md#moa-search)
+
+- [Chrome 검사](../raw/2026-12-24-moa-search/check.mjs)에서 320·375·390·960px 네 조건 통과. 움직이는 버튼이 정지할 때까지 기다리는 첫 검사에서 시간 초과가 발생해 현재 위치를 직접 눌러 재검사했다. 390px은 동작 줄이기를 적용했다.
+- 모아 쓰다듬기, 레벨별 대상 활성화, 대사 감추기, 일시정지와 재개, 골드·반짝이·새 별의 복귀 후 카운트와 초기화를 확인했다. 자동 산책은 다음 목표 탐색까지 확인했다. 320px 확대에서 별 장식과 입이 겹쳐 장식을 내렸다.
+- 실기 사용성, 대사 없이 표정을 읽을 수 있는지에 대한 플레이어 평가, 실제 재화 연동은 미확인이다. 위키 독립 시안만 변경했다.
+
 <a id="guide-drift"></a>
 
 ## 2026-12-24 · 요정의 자유 부유
