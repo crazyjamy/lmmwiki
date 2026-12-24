@@ -1,0 +1,81 @@
+/* 공개 81 · a3b44a6 · motion-tokens.css, dust-growth.css */
+:root {
+  --motion-duration-long1: 450ms;
+  --motion-easing-gesture: ease-in-out;
+  --motion-moa-breath: 3700ms;
+  --motion-nari-intro: 1600ms;
+  --motion-nari-float: 4300ms;
+  --motion-fairy-float: 3000ms;
+  --motion-fairy-float-slow: 3500ms;
+}
+.fairy-attitude { transform-origin: 26px 35px; }
+[data-fairy="fairy"] { --lean: -6deg; --lift: -2px; }
+[data-fairy="keeper"] { --lean: 5deg; --lift: -1px; }
+[data-fairy="nari"] { --lean: -9deg; --lift: -1.5px; }
+[data-mood="proud"] .fairy-attitude { translate: 0 var(--lift); scale: 1.025; }
+[data-mood="shy"] .fairy-attitude { rotate: var(--lean); translate: 0 1px; }
+[data-mood="shy"] .moa-star { translate: 0 -6px; }
+[data-mood="shy"] .moa-left,[data-mood="shy"] .moa-right { translate: 0 -5px; }
+[data-mood="shy"] .nari-ring { translate: 0 -5px; }
+[data-mood="shy"] .lumi-wings { transform: scaleX(.78); }
+[data-mood="eager"] .fairy-attitude { translate: 0 var(--lift); rotate: calc(var(--lean) * -.45); }
+@keyframes moa-flicker {
+  50% { d: path("M4.6 23.5C4.6 15 12 9 18 8.8C27 8 19 4 25 1C32 -4 43 8 48 -1C49 10 34 5 34 10C34 12 36 13 37.5 16C38.6 18 39.4 20 39.4 23.5C39.4 43.2 4.6 43.2 4.6 23.5Z"); }
+}
+@keyframes moa-wave {
+  0%, 16%, 84%, 100% { translate: var(--wave-start, 0 0); rotate: var(--wave-angle, 0deg); }
+  33%, 67% { translate: 7px -3px; rotate: -106deg; }
+  50% { translate: 6px -1px; rotate: -46deg; }
+}
+@keyframes nari-card-float {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  41% { translate: 0 -2.4px; rotate: -2.2deg; }
+  76% { translate: 0 -.3px; rotate: 1deg; }
+}
+[data-panel-fairy] { pointer-events: none; overflow: visible; }
+[data-panel-fairy]:not([data-mood="joy"],[data-mood="calm"]) .fairy-base,
+[data-panel-fairy][data-mood="joy"] .fairy-eyes { display: none; }
+[data-panel-fairy][data-mood="joy"] .fairy-joy { display: inline; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion,.simple-effects) [data-panel-fairy] {
+    --panel-loop: var(--motion-easing-gesture) infinite;
+  }
+  html:not(.reduce-motion,.simple-effects) [data-panel-fairy="intro"] {
+    --panel-hello: var(--motion-nari-intro) var(--motion-easing-gesture);
+  }
+  [data-panel-fairy][data-fairy="fairy"] { --panel-cycle: var(--motion-moa-breath); }
+  [data-panel-fairy][data-fairy="keeper"] { --panel-cycle: var(--motion-lumi-breath); }
+  [data-panel-fairy] .fairy-pose {
+    transform-origin: 26px 36px;
+    animation: nari-card-float var(--panel-cycle,var(--motion-nari-float)) var(--panel-loop);
+  }
+  [data-panel-fairy] .moa-crown { animation: moa-flicker var(--motion-moa-breath) var(--panel-loop); }
+  [data-panel-fairy] .moa-right { transform-origin: 26px 38px; animation: moa-wave var(--panel-hello); }
+  [data-panel-fairy] .lumi-wings { animation: lumi-flutter var(--panel-hello); }
+  [data-panel-fairy] .nari-ring { animation: nari-orbit var(--motion-blink) var(--panel-loop); }
+  [data-panel-fairy] .nari-right { animation: nari-card-wave var(--panel-hello); }
+}
+
+/* Slide the reflection along the forehead's local tilt. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion, .simple-effects) .fairy-art .fairy-sheen {
+    animation: fairy-sheen calc(2 * var(--sheen-cycle, var(--motion-fairy-float))) var(--motion-easing-gesture) infinite;
+  }
+  .fairy-art[data-fairy="keeper"] { --sheen-cycle: var(--motion-fairy-float-slow); }
+  .fairy-art[data-fairy="nari"] { --sheen-cycle: var(--motion-nari-float); }
+}
+@keyframes fairy-sheen {
+  0%, 100% { opacity: .17; transform: translateX(-.65px) scaleX(.85); }
+  50% { opacity: .35; transform: translateX(.65px); }
+}
+
+/* Use the panel greeting instead of floating the entire shop icon twice. */
+.fairy-shop-card .fairy-portrait > .comet-moa { animation: none; }
+.fairy-portrait .moa-star { transform-origin: 20.5px 37.5px; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduce-motion,.simple-effects) .fairy-portrait :is(.fairy-attitude,.moa-star,.moa-left,.moa-right) {
+    transition: translate var(--motion-duration-long1) var(--motion-easing-gesture),
+                rotate var(--motion-duration-long1) var(--motion-easing-gesture),
+                scale var(--motion-duration-long1) var(--motion-easing-gesture);
+  }
+}

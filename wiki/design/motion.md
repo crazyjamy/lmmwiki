@@ -16,7 +16,7 @@
 
 <a id="current-preview"></a>
 
-## 현재 기준 · 2026-12-23
+## 현재 기준 · 2026-12-24
 
 모션 묶음마다 최근 공개 기준과 관련 검증 기록, 비교 시안을 연결한다. 본문은 아래 묶음별로 모았고, 묶음 안에서는 날짜 역순이며 날짜가 없는 절은 원래 순서대로 뒤에 둔다. 각 절의 상태 표기는 기록 당시 그대로다.
 
@@ -26,6 +26,7 @@
 | [별 교감과 감정 모션](#motion-bond) | [공개 77 · 별 50종 교감과 보상 배치](#room357) · [공개 78 · 아이폰 재검사](../sources.md#qa78-review) | [이전 공개 기준](#bond-public38) · [공개 전 점검](#star-review338) · [30분 실기기 검사](#star-soak337) · [표정 갱신 최적화](#star-render337) · [교감 성능 비교](#star-perf337) · [교감 테스트판 검증](#star-preview-live) · [iPhone 실측과 적용 검토](#star-device-live) · [밀집도와 반복 교감](#star-density-live) · [가까운 친구의 반응](#star-neighbor-live) · [선택과 직접 교감](#star-touch-live) · [50종 성장 비교](#star-growth-live) · [여섯 별의 표정과 빛](#star-room-live) · [솔라 다섯 감정 적용](#star-solar-live) · [게임 적용 전 통합 설계](#star-integration) · [밀집도별 생활](#star-habitat) · [여섯 별의 생활](#star-life) · [주변 별의 공감](#star-neighbor) · [자연 행동과 여운](#star-rest) · [성장별 답례](#star-age) · [여섯 별의 답례](#star-reply) · [두 번의 손길](#star-touch) · [한 별에 집중하기](#star-focus) · [성격별 떠오르기](#star-tempo) · [패널 위로 떠오르기](#star-lift) · [은하계와 교감 패널](#star-room) · [34px 표정 비교](#star-compact) · [종합 검증](#star-audit) · [자율 인사와 손길](#star-encounter) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [성장 연결](#star-continuity) · [색 비교](#star-palette) · [어린 별 50종](#star-nursery) · [밀집 비교](#star-density) · [성장과 빛](#solar-radiance) · [감정과 빛](#star-reactions) · [눈 표정 12종](#star-eyes) · [고유 재질](#star-materials) · [솔라 원근감](#solar-depth) · [여섯 별의 빛과 표정](#star-light) · [솔라 발광](#solar-glow) · [대기 모션](#star-idle) · [고유 얼굴과 모션 비교](#star-shapes) · [표시 크기](#solar-sizes) · [성장 단계 비교](#solar-growth) · [5종 비교](#solar-five) · [솔라 32종 재생](#solar-demo) · [표정과 몸짓의 시차](#star-timing-21) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
+| 세 요정 | [공개 81 · 상점 모아와 반사광](#shop-moa-81) | [세 요정 모션 점검표](#guide-review) |
 | [개별 연출](#motion-scenes) | 공개 기준 미확인 | [마지막 관측 엽서의 빛과 뒤집기](#final-letter-motion)는 2026-12-06 기록이며 공개 반영 기록을 찾지 못했다(**미확인**). |
 
 ‘가장 최근 공개 기준’은 제목에 공개 표기가 있는 가장 최근 절이다. 이후 공개된 변경이 다른 문서에만 기록된 경우가 있으므로 채널별 상태는 [저장과 배포](../save-release.md#current-preview)와 [컴포넌트와 패턴](components.md#current-preview)을 함께 본다.
@@ -218,6 +219,25 @@
 - **다른 일 보기**를 눌러도 처음부터 손을 흔들지 않는다. 글과 버튼은 움직이지 않는다.
 - 완료한 첫 임무에는 기존 축하 동작을 유지하고 손짓은 겹치지 않는다. 동작 줄이기나 효과 간소화를 선택하면 새 동작을 생략한다.
 - [6단계 이후 점검](#guide-review)에서 창을 닫은 뒤 별 조작과 보상 반응을 다시 확인했다. 실제 기기의 장시간 발열, 앱 복귀와 사흘간의 플레이는 남아 있다.
+
+<a id="shop-moa-81"></a>
+
+### 공개 81 · 상점 모아의 인사와 세 요정의 반사광
+
+2026-12-24 · [원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [원화와 색상](art-icons.md#soft-moa) · [공개판 검증](../sources.md#public81)
+
+모아를 데려오기 전 상점에 들어가면 손을 흔들며 인사한다. 상점 안에서 탭만 바꿀 때는 인사를 다시 시작하지 않는다.
+
+| 시점 | 표정과 몸짓 |
+| --- | --- |
+| 입장 후 0~1.8초 | 눈에 별빛을 띄운다. 처음 1.6초 동안 오른손을 흔든다. |
+| 1.8~3.3초 | 눈을 둥글게 접고 웃는다. |
+| 3.3초 이후 | 18초마다 같은 순서로 반복한다. 각 주기의 4.8~6.6초에는 별을 자랑하고, 12.4~14초에는 수줍게 안는다. 나머지 시간은 편안한 표정으로 쉰다. |
+| 초상화에 손을 대거나 마우스를 올릴 때, 구매 버튼에 초점이 올 때 | 1.5초 동안 별을 안고 원래 주기로 돌아간다. |
+
+세 요정의 반사광은 이마의 기울기를 따라 중심에서 좌우로 0.65씩 이동하며 불투명도가 17~35% 사이에서 바뀐다. 동작 줄이기나 간소화 효과를 사용하면 빛은 26%로 고정되고 상점 모아는 눈웃음을 유지한다.
+
+[표정 함수](https://github.com/crazyjamy/dustgame/blob/a3b44a6b034ef46d1df93c27b0558990028a19d8/web/fairy-moods.mjs#L143-L152) · [반사광과 몸짓](https://github.com/crazyjamy/dustgame/blob/a3b44a6b034ef46d1df93c27b0558990028a19d8/web/dust-growth.css#L1304)
 
 <a id="guide-review"></a>
 
