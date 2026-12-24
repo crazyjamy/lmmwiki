@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="guide-review-9"></a>
+
+## 2026-12-24 · 별과 요정의 교감
+
+[게임 변경](https://github.com/crazyjamy/dustgame/commit/710d2d66e6044a0cd5e65d3df1d1d37bdb938916) · [검사 캡처 경로 수정](https://github.com/crazyjamy/dustgame/commit/989f786020ddd48f6141b6b0102db7de732f7a84) · [검사 출력](../raw/2026-12-24-guide-bond/results.txt) · [화면 기록](design/art-icons.md#guide-review-9)
+
+- 테스트판 배포 성공. 빌드와 배포본의 game-3b195de7edb21ebc.mjs 이름과 dust-growth.css 내용을 대조했다. 정식판은 유지했다.
+- npm test 1,227건, 웹 빌드, 디자인 브라우저 검사 10개 조합 통과.
+- Chrome에서 check-fairy-encounter로 별 1·9·24·50개 방의 터치 이동과 취소를 확인했다. 캡처 경로 구문 오류 수정 후 네 조건을 다시 통과했다.
+- check-fairy-growth에서 375·1280px 일반 동작, 320px 동작 줄이기, 390px 효과 간소화와 재접속을 확인했다. check-guide-depth와 check-moa-crest도 통과했다.
+- 비교 화면은 게임 SVG와 동작 규칙을 사용한다. 실제 휴대폰에서의 장시간 플레이는 별도 점검 대상이다.
+
 <a id="guide-review-8"></a>
 
 ## 2026-12-24 · 루미와 나리의 성격별 대기와 보상 반응

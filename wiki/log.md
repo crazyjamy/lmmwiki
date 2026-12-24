@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-24 · 별과 요정의 교감
+
+[9단계](design/motion.md#guide-review-9)에 근접 손짓과 합치기 후 반응을 기록했다. [비교 재생](../docs/design-examples/guide-bond/index.html), [게임 화면](design/art-icons.md#guide-review-9), [검사 기록](sources.md#guide-review-9)을 추가했다.
+
 ## 2026-12-24 · 루미와 나리의 성격별 몸짓
 
 루미의 날갯짓과 발짓, 나리가 고리 위 별을 살피는 동작을 추가했다. 귀환과 임무 완료 때 기존 보상 동작에 맞춰 고개를 움직인다. [세 요정 기준](design/motion.md#guide-review-8) · [게임 화면](design/art-icons.md#guide-review-8) · [검사 기록](sources.md#guide-review-8)
