@@ -1,0 +1,7 @@
+lower, equal, higher [ 606, 366, 278 ]
+1800s lower, equal, higher [ 326, 646, 278 ]
+[
+  'soot', 3,   4,
+  72,     45,  72,
+  432,    432
+]

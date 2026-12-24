@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-4-5"></a>
+
+## 2026-12-24 · 4-5 합치기와 기억 실험
+
+기준일·최종 수정일 2026-12-24 · [검토 결과](stellar-life-backlog.md#thread-4-5) · [변경 기록](log.md#stellar-4-5)
+
+- [독립 단일 HTML](../raw/2026-12-24-stellar-4-5/merge-4-5.html) · [가상 상태](../raw/2026-12-24-stellar-4-5/model.js). 공개 78의 [확인창과 첫 솔라 예외](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust.mjs#L1333), [합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs#L54), [후일담](https://github.com/crazyjamy/dustgame/blob/2871908/web/story-aftermath.mjs#L101), [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs), [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs)을 대조했다. 기존 배경·움브라 Lv.3~5 원화·눈 표정과 공개 계산 함수를 활용했다. 미리보기 347ceb4는 비교에서 제외했다.
+- [계산 검사](../raw/2026-12-24-stellar-4-5/audit.cjs) · [출력](../raw/2026-12-24-stellar-4-5/audit.txt) · [양방향 2,500건](../raw/2026-12-24-stellar-4-5/growth.csv). 두 레벨이 2 이상이면 같은 종류의 후일담 기록을, 오른쪽이 3 이상이면 당일 선물 기록을 넣어 이관을 검사했다. 보관·파견·최대 레벨·다른 종의 합치기 차단 16건과 첫 솔라 쌍 정렬도 확인했다. 파견은 후보를 거르기 위한 임시 플래그만 썼다. 공개 UI의 첫 안내를 직접 플레이한 것은 아니다.
+- [보관 별 보충 검사](../raw/2026-12-24-stellar-4-5/refill.cjs) · [출력](../raw/2026-12-24-stellar-4-5/refill.txt) · [계산표](../raw/2026-12-24-stellar-4-5/refill.csv). 가상 시작 5분 뒤 정산하고 그 시점부터 각각 300초·1,800초가 흐른 값을 독립 계산했다. 같은 종 Lv.1을 미리 보관한 가정이다. 새 별 획득 비용과 시간은 포함하지 않았다.
+- [브라우저 검사](../raw/2026-12-24-stellar-4-5/verify.cjs) · [실행 결과](../raw/2026-12-24-stellar-4-5/results.txt). Chrome 320×568 동작 줄이기, 360×740·390×844·820×900 일반 모션에서 각 세 방식 × 두 방향을 시험했다. 새로고침 시 시안 전용 키의 선택값으로 동일한 가상 결과를 재구성한다. 합치기 계산의 저장 복원 검사와 분리했다. 실기기나 실제 계정 전환은 미검증이다.
+- 재현하려면 임시 폴더에 HTML과 model.js, 검사 파일 3개를 복사하고 GAME 환경 변수에 공개 78과 기존 의존성이 있는 게임 저장소 경로를 지정한다. Chrome 환경에서 `node audit.cjs`, `node refill.cjs`, `node verify.cjs` 순서로 실행한다. 첫 검사가 HTML에 포함된 계산 코드의 일치 여부를 확인하고 다음 검사에 쓸 fixture.cjs를 만든다. 체험에는 HTML 하나만 필요하다.
+
 <a id="stellar-4-4"></a>
 
 ## 2026-12-24 · 4-4 개성과 놀이 기억

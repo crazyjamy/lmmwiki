@@ -26,6 +26,8 @@
 
 ## 차기 기획 시안
 
+**[4-5 · 밤이를 남기면 달이의 구름은 어디로 갈까](stellar-life-backlog.md#thread-4-5)** · [두 별 합치기 HTML](../raw/2026-12-24-stellar-4-5/merge-4-5.html)
+
 **[4-4 · 이름표 없이 밤이 알아보기](stellar-life-backlog.md#thread-4-4)** · [두 움브라와 50종 비교 HTML](../raw/2026-12-24-stellar-4-4/stars-4-4.html)
 
 **[4-3 · 함께 놀던 별 찾기와 친구 이사](stellar-life-backlog.md#thread-4-3)** · [단일 HTML 체험](../raw/2026-12-24-stellar-4-3/space-4-3.html)

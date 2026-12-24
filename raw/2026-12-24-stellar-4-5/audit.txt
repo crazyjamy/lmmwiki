@@ -1,0 +1,11 @@
+merge 2500 blocked 16 first Sola OK
+income differences for 1250 pairs [ 1250, 0, 0 ]
+1800 seconds [ 1250, 0, 0 ]
+soot [
+  [
+    'soot', 3,   4,
+    2,      5,   72,
+    0,      72,  45,
+    432,    270
+  ]
+]
