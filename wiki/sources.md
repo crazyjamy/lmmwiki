@@ -47,6 +47,16 @@
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과 합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [감정](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
 
+<a id="guide-drift"></a>
+
+## 2026-12-24 · 요정의 자유 부유
+
+[게임 347ceb4](https://github.com/crazyjamy/dustgame/commit/347ceb4b2cf1b1341a020aac5ead9a8045ef65eb) · [실제 화면](design/art-icons.md#guide-drift) · [검사 출력](../raw/2026-12-24-guide-drift/results.txt)
+
+- `npm test` 1,222건 통과, 실패·건너뜀 0건. `npm run build:web` 성공과 `npm run test:design:browser` 한영 10건 통과. Vercel 성공 후 게임 번들 이름과 CSS 내용을 대조했다.
+- 일반 테스트판에서 게임 시작 → 방의 세 요정 → 나리 임무 → 창 닫기 → 별 이동과 취소를 확인했다. `scripts/check-guide-depth.mjs` 4조건에서 10초간 41시점의 위치를 비교했다. 일반 모드에서는 요정이 두 방향으로 움직이고 버튼 중심은 고정됐다. 동작 줄이기와 효과 간소화에서는 부유하지 않았다.
+- `scripts/check-nari-motion.mjs` 팝업 7조건과 별 1·9·24·50개 방의 [터치 검사](../raw/2026-12-24-nari-intro/postnari24.mjs)를 통과했다. 로컬 빌드의 iOS 시뮬레이터 Safari에서 두 시점의 위치를 비교했다. 실제 휴대폰은 미확인이다. 정식판은 변경하지 않았다.
+
 <a id="guide-depth"></a>
 
 ## 2026-12-24 · 요정 모션 7단계
