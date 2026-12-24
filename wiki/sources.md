@@ -24,6 +24,17 @@
 - 프로젝트 담당자의 이번 요청 요약. 많은 별을 모으고 각 개체를 특별하게 느끼는 경험을 함께 평가한다. 3~6마리는 실험 조건이다. 30초와 5분의 모바일 방문을 기준으로 하며 승인 전에 게임을 수정하거나 배포하지 않는다.
 - [공개 78](release-history.md#public78) 코드 2871908 · [조합과](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-engine.mjs) · [합치기](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-lifecycle.mjs) · [배웅과 재초대](https://github.com/crazyjamy/dustgame/blob/2871908/web/dust-life.mjs) · [친구와 엽서](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-gifts.mjs) · [선물](https://github.com/crazyjamy/dustgame/blob/2871908/web/rooms.mjs) · [은하계](https://github.com/crazyjamy/dustgame/blob/2871908/web/economy.mjs) · [생산](https://github.com/crazyjamy/dustgame/blob/2871908/web/adventures.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-trips.mjs) · [모험](https://github.com/crazyjamy/dustgame/blob/2871908/web/nari-progress.mjs) · [나리](https://github.com/crazyjamy/dustgame/blob/2871908/web/star-emotion-policy.mjs)
 - [3-1 검토표](../raw/2026-12-24-stellar-integration/stellar-3-1/review.md) · [3-2~3-8 자료](#stellar-playtest). 단일 HTML의 SHA-256이 3-8 기록과 일치했다. 3-8 당시 미리보기 743423e와 이번 확인 시점의 [0a32b43](https://github.com/crazyjamy/dustgame/commit/0a32b43)을 구분한다. 비교 대상은 공개판이다. 코드와 기존 측정 기록을 대조했으며 새 플레이 측정은 하지 않았다.
+<a id="nari-intro"></a>
+
+## 2026-12-24 · 나리 임무 카드와 공개 전 조작 점검
+
+[게임 a09290a](https://github.com/crazyjamy/dustgame/commit/a09290ad70f3d737370f2bfd72c320ec9542cd80) · [화면 비교](design/art-icons.md#nari-intro) · [동작 기준](design/motion.md#nari-intro) · [검사 출력](../raw/2026-12-24-nari-intro/results.txt)
+
+- 로컬에서 `npm test` 1,221건과 한영 브라우저 검사 10건을 통과했다. 웹 빌드와 Vercel 배포 성공 후 일반 테스트판의 게임 번들 이름과 동작 관련 CSS 두 파일의 내용을 대조했다.
+- 배포판에서 `scripts/check-nari-motion.mjs`로 320~1280px 여섯 조건을 확인했다. 인사 전후 카드 배치, 고리의 앞뒤 각도, 목표 전환, 첫 임무와 동작 줄이기·효과 간소화를 살폈다. 임무와 단서, 가구, 지도 스크롤 12건도 통과했다.
+- iOS 27.2 시뮬레이터 Safari에서 로컬 빌드에 검사 코드를 덧붙여 402×714에서 확인했다. 눈웃음 불투명도가 1에서 0으로 바뀌고 손짓이 끝난 뒤에도 호흡과 고리 움직임이 이어졌다.
+- [창 닫기와 터치 취소 검사](../raw/2026-12-24-nari-intro/postnari24.mjs)에서 별 1·9·24·50개로 각각 모아와 나리 사이를 오갔다. 경계에서 2px씩 흔들어도 시선이 튀지 않았고 터치 취소 뒤 끌던 별과 시선 상태가 정리됐다. [이전 단계](#guide-familiar)의 보상 박수와 친밀도 검사도 다시 통과했다.
+- 로컬 Chrome에서 `node scripts/check-room-density.mjs soak`로 별 50개 방을 123초 동안 18회 반복 조작했다. 매회 재화가 유지되고 조작 상태와 임시 효과가 정리됐다. 실제 휴대폰의 발열, 앱 복귀, 사흘간의 실사용은 추가 확인이 필요하다.
 
 <a id="guide-familiar"></a>
 

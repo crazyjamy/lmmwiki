@@ -303,6 +303,18 @@
 
 ## 요정과 수령용 골드
 
+<a id="nari-intro"></a>
+
+### 나리 · 임무 카드의 인사와 대기
+
+2026-12-24 · [확대·반속 재생](../../docs/design-examples/nari-intro/index.html) · [동작 기준](motion.md#nari-intro) · [검증 기록](../sources.md#nari-intro)
+
+| 눈웃음과 손짓 | 인사 뒤 대기 | 첫 임무 |
+| --- | --- | --- |
+| ![인사](../../raw/2026-12-24-nari-intro/320-normal-intro.png) | ![대기](../../raw/2026-12-24-nari-intro/320-normal-rest.png) | ![첫 임무](../../raw/2026-12-24-nari-intro/390-first-intro.png) |
+
+기존 나리 원화의 눈과 손, 고리와 별을 따로 움직인다. 왼쪽 두 화면에서 카드 제목과 버튼이 같은 자리에 남는지 비교한다.
+
 <a id="guide-familiar"></a>
 
 ### 2026-12-24 · 세 번째 보상일과 재방문 (테스트판)
