@@ -6,6 +6,27 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-playtest"></a>
+
+## 2026-12-24 · 차기 게임성 3-2~3-8 실험 자료
+
+기준일·최종 수정일 2026-12-24. [차기 기획 백로그](stellar-life-backlog.md#thread-3-8) · [변경 기록](log.md#stellar-playtest) · [3-1까지의 자료](#stellar-integration) · [이번 보관 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/raw/2026-12-24-stellar-playtest)
+
+프로젝트 담당자의 위키 기록 요청에 따라 작업 공간의 단계별 검토서와 검사 산출물 38개, [3-7 및 3-8 단일 HTML](../raw/2026-12-24-stellar-playtest/stellar-2-4B-3/stellar-2-4B-3.html)을 보존했다. 검토서 7편의 [원본 ZIP](../raw/2026-12-24-stellar-playtest/original-reviews.zip)을 함께 두고, 아래 열람본은 저장소 경로에 맞게 상대 링크만 조정했다. 대화 요약과 검토 의견은 백로그에 기록했다. 테스트판 또는 공개판의 실사용자 통계와 구분한다.
+
+|검토서|주요 근거|
+|---|---|
+|[3-2 수집과 생활](../raw/2026-12-24-stellar-playtest/stellar-3-2/review.md)|[거주·보관·파견·재초대 검사](../raw/2026-12-24-stellar-playtest/stellar-3-2/check.mjs)|
+|[3-3 성장과 구매력](../raw/2026-12-24-stellar-playtest/stellar-3-3/review.md)|[계산 코드](../raw/2026-12-24-stellar-playtest/stellar-3-3/check.mjs) · [250경로](../raw/2026-12-24-stellar-playtest/stellar-3-3/results.csv)|
+|[3-4 홈과 답장](../raw/2026-12-24-stellar-playtest/stellar-3-4/review.md)|[화면 검사](../raw/2026-12-24-stellar-playtest/stellar-3-4/check.cjs) · [관찰 코드](../raw/2026-12-24-stellar-playtest/stellar-3-4/observe.cjs) · [30초 관찰](../raw/2026-12-24-stellar-playtest/stellar-3-4/observed.csv)|
+|[3-5 모험과 성격](../raw/2026-12-24-stellar-playtest/stellar-3-5/review.md)|[50종 함수 검사](../raw/2026-12-24-stellar-playtest/stellar-3-5/check.mjs) · [수첩 화면 검사](../raw/2026-12-24-stellar-playtest/stellar-3-5/browser.cjs)|
+|[3-6 부재와 반복](../raw/2026-12-24-stellar-playtest/stellar-3-6/review.md)|[공개판 계산](../raw/2026-12-24-stellar-playtest/stellar-3-6/public.csv) · [400회 모의 결과](../raw/2026-12-24-stellar-playtest/stellar-3-6/pace.csv) · [복귀 검사](../raw/2026-12-24-stellar-playtest/stellar-3-6/check.cjs)|
+|[3-7 통합 플레이](../raw/2026-12-24-stellar-playtest/stellar-3-7/review.md)|[통합 경로](../raw/2026-12-24-stellar-playtest/stellar-3-7/play.cjs) · [귀환](../raw/2026-12-24-stellar-playtest/stellar-3-7/return.cjs) · [이전 실험실](../raw/2026-12-24-stellar-playtest/stellar-3-7/lab.cjs)|
+|[3-8 종합 검토](../raw/2026-12-24-stellar-playtest/stellar-3-8/review.md)|[시간별 요약](../raw/2026-12-24-stellar-playtest/stellar-3-8/summary.csv) · [빠른 진행](../raw/2026-12-24-stellar-playtest/stellar-3-8/boundary.json) · [짧은 접속](../raw/2026-12-24-stellar-playtest/stellar-3-8/short.json) · [가상 재접속](../raw/2026-12-24-stellar-playtest/stellar-3-8/revisit.json)|
+
+- 3-8에서 검사한 HTML의 SHA-256은 `da7bc906dfa6fbfdcb0773c96255d58974660ede01be322dc5af2d888b2961d0`이다. 파일명은 초기 시안 이름을 이어 썼다. 3-2~3-6 시점별 HTML 사본은 별도로 남아 있지 않다. 당시 측정값과 코드를 보존했고, 이전 화면은 통합판의 실험실에서 확인할 수 있다.
+- 재현할 때는 보관 폴더의 하위 폴더들과 [공개 78 소스](https://github.com/crazyjamy/dustgame/tree/2871908)를 담은 dustgame 폴더를 같은 상위 경로에 둔다. Chrome과 게임 저장소의 playwright-core를 사용한다. 3-4~3-6 당시 화면 검사는 통합 전 시안 기준이다. 현재 통합판의 이전 화면은 3-7의 lab.cjs로 검사한다. 결과를 다시 쓸 때는 별도 작업 사본에서 실행한다.
+
 <a id="play1224"></a>
 
 ## 2026-12-24 · 공개 78과 테스트판 화면 검사

@@ -1,0 +1,116 @@
+[
+ {
+  "test": "none",
+  "dur": 30.031,
+  "before": {
+   "receipt": false,
+   "level": "Lv.1",
+   "focus": 0
+  },
+  "after": {
+   "first": "normal",
+   "focus": 0,
+   "solo": false,
+   "read": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "test": "touch",
+  "dur": 30.003,
+  "before": {
+   "receipt": false,
+   "level": "Lv.1",
+   "focus": 2
+  },
+  "after": {
+   "first": "normal",
+   "focus": 2,
+   "solo": false,
+   "read": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "test": "cut",
+  "dur": 4.004,
+  "before": {
+   "receipt": false,
+   "level": "Lv.2",
+   "focus": 0
+  },
+  "after": {
+   "first": "normal",
+   "focus": 0,
+   "solo": false,
+   "read": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "test": "finish",
+  "dur": 30.031,
+  "before": {
+   "receipt": true,
+   "level": "Lv.2",
+   "focus": 0
+  },
+  "after": {
+   "first": "play",
+   "focus": 0,
+   "solo": false,
+   "read": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "test": "read",
+  "dur": 30.031,
+  "before": {
+   "receipt": true,
+   "level": "Lv.3",
+   "focus": 0
+  },
+  "after": {
+   "first": "drawing",
+   "focus": 0,
+   "solo": false,
+   "read": [
+    1,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "test": "solo",
+  "dur": 30.009,
+  "before": {
+   "receipt": false,
+   "level": "Lv.3",
+   "focus": 2
+  },
+  "after": {
+   "first": "normal",
+   "focus": 2,
+   "solo": false,
+   "read": [
+    0,
+    0,
+    1
+   ]
+  }
+ }
+]

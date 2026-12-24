@@ -1,0 +1,182 @@
+[
+ {
+  "width": 320,
+  "h": 568,
+  "layout": {
+   "doc": 621,
+   "dockBottom": 611.1875,
+   "innerHeight": 568,
+   "innerWidth": 320,
+   "overflow": 0
+  },
+  "fast": {
+   "taps": 13,
+   "seconds": 0.66,
+   "level": 6,
+   "read": [
+    0
+   ],
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "discover",
+    "sky"
+   ],
+   "visits": 0
+  },
+  "catalog": {
+   "seconds": 2.3,
+   "taps": 46,
+   "known": 50,
+   "people": 3
+  },
+  "afterCollection": {
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "trip"
+   ],
+   "hint": "모은 별에서 낯선 빛을 따라가 보세요.",
+   "who": 1,
+   "remaining": 0
+  },
+  "errors": []
+ },
+ {
+  "width": 360,
+  "h": 740,
+  "layout": {
+   "doc": 740,
+   "dockBottom": 717.1875,
+   "innerHeight": 740,
+   "innerWidth": 360,
+   "overflow": 0
+  },
+  "fast": {
+   "taps": 13,
+   "seconds": 0.66,
+   "level": 6,
+   "read": [
+    0
+   ],
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "discover",
+    "sky"
+   ],
+   "visits": 0
+  },
+  "catalog": {
+   "seconds": 2.3,
+   "taps": 46,
+   "known": 50,
+   "people": 3
+  },
+  "afterCollection": {
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "trip"
+   ],
+   "hint": "모은 별에서 낯선 빛을 따라가 보세요.",
+   "who": 1,
+   "remaining": 0
+  },
+  "errors": []
+ },
+ {
+  "width": 390,
+  "h": 844,
+  "layout": {
+   "doc": 844,
+   "dockBottom": 821.1875,
+   "innerHeight": 844,
+   "innerWidth": 390,
+   "overflow": 0
+  },
+  "fast": {
+   "taps": 13,
+   "seconds": 0.69,
+   "level": 6,
+   "read": [
+    0
+   ],
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "discover",
+    "sky"
+   ],
+   "visits": 0
+  },
+  "catalog": {
+   "seconds": 2.3,
+   "taps": 46,
+   "known": 50,
+   "people": 3
+  },
+  "afterCollection": {
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "trip"
+   ],
+   "hint": "모은 별에서 낯선 빛을 따라가 보세요.",
+   "who": 1,
+   "remaining": 0
+  },
+  "errors": []
+ },
+ {
+  "width": 430,
+  "h": 844,
+  "layout": {
+   "doc": 844,
+   "dockBottom": 821.1875,
+   "innerHeight": 844,
+   "innerWidth": 430,
+   "overflow": 0
+  },
+  "fast": {
+   "taps": 13,
+   "seconds": 0.69,
+   "level": 6,
+   "read": [
+    0
+   ],
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "discover",
+    "sky"
+   ],
+   "visits": 0
+  },
+  "catalog": {
+   "seconds": 2.3,
+   "taps": 46,
+   "known": 50,
+   "people": 3
+  },
+  "afterCollection": {
+   "events": [
+    "play",
+    "answer",
+    "gift",
+    "trip"
+   ],
+   "hint": "모은 별에서 낯선 빛을 따라가 보세요.",
+   "who": 1,
+   "remaining": 0
+  },
+  "errors": []
+ }
+]

@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[차기 게임성 논의 전체 인수인계 · 3-1 결과와 다음 작업 3-2](stellar-life-backlog.md#thread-3-1)**
+**[3-2~3-8 실험 결과 · 기존 수집형 게임에 가져갈 경험](stellar-life-backlog.md#thread-3-8)**
+
+[처음부터 3-1까지의 인수인계](stellar-life-backlog.md#thread-3-1) · [통합 HTML과 측정 자료](sources.md#stellar-playtest)
 
 [Orca 인수인계와 체험 순서](stellar-life-backlog.md#prototype-handoff) · [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)
 
@@ -181,6 +183,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog.md#thread-3-8) · [측정값과 화면](sources.md#stellar-playtest) · 게임 변경 없음
 
 - 2026-12-24 · [QA 진행 목록](qa.md#issues) · 별빛 창가 가림 재개와 도감 버튼 글자 크기 [측정 근거](sources.md#play1224)
 

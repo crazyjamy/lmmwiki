@@ -1,0 +1,8 @@
+gapSeconds,gold,unclaimedDrops,welcome,windowClaimable
+30,4,0,false,false
+59,11,0,false,true
+60,13,0,true,true
+300,79,0,true,true
+1800,480,0,true,true
+86400,480,3,true,true
+604800,480,3,true,true

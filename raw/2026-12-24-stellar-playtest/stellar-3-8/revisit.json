@@ -1,0 +1,272 @@
+[
+ {
+  "width": 320,
+  "days": 1,
+  "gap": 86400,
+  "view": "letter",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 320,
+  "days": 7,
+  "gap": 518400,
+  "view": "pass",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 320,
+  "days": 30,
+  "gap": 1987200,
+  "view": "memory",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 320,
+  "days": 90,
+  "gap": 5184000,
+  "view": "idle",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 320,
+  "days": 365,
+  "gap": 23760000,
+  "view": "idle",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 390,
+  "days": 1,
+  "gap": 86400,
+  "view": "letter",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 390,
+  "days": 7,
+  "gap": 518400,
+  "view": "pass",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 390,
+  "days": 30,
+  "gap": 1987200,
+  "view": "memory",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 390,
+  "days": 90,
+  "gap": 5184000,
+  "view": "idle",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "width": 390,
+  "days": 365,
+  "gap": 23760000,
+  "view": "idle",
+  "who": 0,
+  "events": [
+   "play",
+   "answer",
+   "gift"
+  ],
+  "read": [
+   0
+  ],
+  "known": 3,
+  "gold": 60,
+  "balances": [
+   90,
+   78,
+   69
+  ],
+  "stock": [
+   0,
+   1,
+   1
+  ]
+ }
+]

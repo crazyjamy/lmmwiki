@@ -1,0 +1,45 @@
+const {chromium}=require('../dustgame/node_modules/playwright-core'),assert=require('node:assert/strict')
+const url=require('url').pathToFileURL(require('path').resolve(__dirname,'../stellar-2-4B-3/stellar-2-4B-3.html')).href
+;(async()=>{
+const browser=await chromium.launch({channel:'chrome'})
+try{
+for(const width of [390,320,360,820]){
+ const p=await browser.newPage({viewport:{width,height:width===320?655:805},reducedMotion:width===320?'reduce':'no-preference'})
+ const errors=[];p.on('pageerror',e=>{errors.push(e.message);console.error(e)})
+ p.setDefaultTimeout(4000)
+ const go=async cmd=>{await p.locator((await p.isVisible('#sheet37')?'#sheet37 ':'')+'[data-do="'+cmd+'"]').first().click()
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&(!document.querySelector('#sheet37').open||document.querySelector('#sheet37').scrollWidth<=document.querySelector('#sheet37').clientWidth)),cmd)}
+ const click=x=>p.locator(x).click()
+ const state=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('stellar37.home.v1')))
+ const snap=async n=>{if(process.env.CAP37&&width===390)await p.screenshot({path:'/tmp/test37-'+n+'.png'})}
+ await p.goto(url)
+ assert.equal((await state()).who,0)
+ await click('#roll');await go('story');await snap('story')
+ await go('answer:0');await go('close');await go('gift');await go('offer:0');await go('give:0');await snap('gift')
+ assert.equal((await state()).stock[0],0)
+ await go('close');await go('gift');assert.equal(await p.locator('[data-do="offer:1"]').count(),0)
+ await go('close');await go('stars');await go('find:3');await snap('catalog');await go('close')
+ await go('trip');await snap('trip');await go('depart:1')
+ assert(!await p.isVisible('#touch0'));assert((await state()).trip)
+ await p.reload();assert(!await p.isVisible('#touch0'));await click('#touch2');await click('#up')
+ assert.equal((await state()).people[2].events[0],'play')
+ await go('trip');assert(await p.isDisabled('#return37'))
+ await p.evaluate(()=>{const now=Date.now();Date.now=()=>now+50000})
+ await p.waitForFunction(()=>!document.querySelector('#return37').disabled)
+ await go('back');await snap('welcome')
+ let s=await state();assert.equal(s.trip,null);assert.equal(s.people[0].after,true);assert.equal(s.people[0].events.length,5)
+ assert.equal(s.spark,13)
+ await go('close');await go('trip');assert.equal(await p.locator('#return37').count(),0);await go('close')
+ await go('shop');await go('buy:1');await go('purchase:1')
+ assert.equal((await state()).gold,30)
+ await p.reload();s=await state();assert.equal(s.spark,13);assert.equal(s.placed,1);assert.deepEqual(s.known,[0,1,2,3])
+ await go('journal');await go('card:1');assert.match(await p.innerText('#inside37'),/러그에 가져갈 온기/)
+ await go('close');await go('sky');await click('#readWith')
+ await go('settings');await go('lab');await p.waitForSelector('#entry33')
+ assert(await p.evaluate(()=>!document.body.classList.contains('live37')))
+ await click('#goback37');await p.waitForSelector('#top37');assert.equal((await state()).spark,13)
+ assert.deepEqual(errors,[]);console.log(width,'passed')
+ await p.close()
+}
+}finally{await browser.close()}
+})()

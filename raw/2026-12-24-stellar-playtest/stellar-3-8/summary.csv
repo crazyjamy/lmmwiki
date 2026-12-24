@@ -1,0 +1,7 @@
+path,seconds,taps,pairStarts,types,repeats,dialogSeconds,focus,known,readTotal,spark
+watch,30,0,3,3,0,0.0,0,3,0,6
+watch,120,0,11,9,2,0.0,0,3,0,6
+watch,300,0,26,11,15,0.0,0,3,0,6
+play,30,5,3,3,0,12.0,0,3,1,6
+play,120,18,9,6,3,53.0,0,4,1,11
+play,300,42,21,11,10,132.0,0,5,2,14
