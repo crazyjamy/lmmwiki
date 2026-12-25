@@ -64,7 +64,7 @@
 - [공통 표면과 콘텐츠 역할](components.md#comp-cards): card/group/muted/surface/row의 공통 경계와 바탕, title/description/meta/media/actions/action/footer, 구역 제목 역할. 기능 화면 전용 CSS에서 카드 스타일을 중복 정의하지 않는다.
 - [기초 토큰](tokens.md#current-preview), [글자와 여백](type-spacing.md#current-preview): 구역 18·항목 16·설명 14·메타 12px. 기본 행동 44px, 주요 행동 48px. 공방 표지 최소 84px.
 - [성장 지도·나리](screens-history.md#map56) 및 [지도 외 화면](screens-history.md#shared56): 공통 그룹·행·진행 표시의 재사용, 좁은 화면의 가격 및 영문 구매 버튼 규칙.
-- [5-9/5-10 모션과 렌더링](motion.md#perf510): 보이는 도감 카드만 등장 효과, 나리 첫 콘텐츠 구성 후 포커스, 닫힌 화면의 강조 작업 생략. 기존 모션 토큰과 감소 설정 유지.
+- [5-9/5-10 모션과 렌더링](motion-history.md#perf510): 보이는 도감 카드만 등장 효과, 나리 첫 콘텐츠 구성 후 포커스, 닫힌 화면의 강조 작업 생략. 기존 모션 토큰과 감소 설정 유지.
 - 새 콘텐츠 화면은 [공방](screens-history.md#studio42ui) · [추억 앨범](screens-history.md#album44) · [공간](screens-history.md#zone46) · [공간 꾸미기](screens-history.md#style47) · [개인 별자리](screens-history.md#sky48) 참고.
 
 기준은 [현재 Vercel 테스트](../save-release.md#current-preview)이며 공개판과 구분한다. 이번 문서 정리는 게임 스타일을 변경하지 않는다.
@@ -92,15 +92,15 @@
 | 지금 받기·새 소식 | 노랑 `#F1D397` | [색상과 명도](color.md#color-use) |
 | 지속 혜택 | 연보라 `#D6C4FF` | [색상과 명도](color.md#color-use) |
 | 모서리 | 버튼 12 · 카드·목록 그룹 16 · 팝업 24px | [기초 토큰](tokens.md#token-radius) |
-| 모션 | `motion-tokens.css`의 역할 토큰 | [모션과 접근성](motion.md#motion-tokens) |
-| 행동별 모션 | 컴포넌트와 사용자 행동마다 `--motion-*` 토큰 연결 (공개판) | [모션과 접근성](motion.md#interaction-motion) |
+| 모션 | `motion-tokens.css`의 역할 토큰 | [모션과 접근성](motion.md#move-time) |
+| 행동별 모션 | 컴포넌트와 사용자 행동마다 `--motion-*` 토큰 연결 (공개판) | [모션과 접근성](motion.md#move-press) |
 
 ## 기초
 
 - [기초 토큰](tokens.md) · 토큰 고르는 순서, 여백·크기·모서리·글자·깊이의 현재 값 · [토큰 이력](tokens-history.md)
 - [색상과 명도](color.md) · 뜻에 맞는 색, 면의 밝기, 상태와 글자 대비, 레벨별 우주 배경 · [색상 이력](color-history.md)
 - [글자와 여백](type-spacing.md) · 읽는 순서, 글자 크기, 서체, 굵기, 줄 높이, 간격과 줄바꿈 · [글자 이력](type-spacing-history.md)
-- [모션과 접근성](motion.md) · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
+- [모션과 접근성](motion.md) · 누름, 팝업, 화면 전환, 읽기와 보상의 시간, 움직임 줄이기, 새 동작의 시간과 곡선 · [모션 이력](motion-history.md)
 - [원화와 아이콘](art-icons.md) · 별, 설치물 23종과 장식, 재료, 조작 아이콘의 그림표와 그리는 기준, 새 그림을 넣는 순서 · [원화 이력](art-icons-history.md)
 - [별 교감](bond.md) · 별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 동작의 우선순위, 새 별을 넣는 순서 · [적용 이력](bond-history.md) · [시안 이력](bond-study-history.md)
 - [요정](fairies.md) · 모아·루미·나리의 모습과 색, 표정, 반응 조건, 새 장면에 넣는 순서 · [원화 이력](fairies-art-history.md) · [모션 이력](fairies-motion-history.md)

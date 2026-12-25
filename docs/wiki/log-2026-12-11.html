@@ -1120,14 +1120,14 @@
 <ul>
 <li>공개 후보 npm test 753/753(실패·건너뜀 0). 공방 테스트 1개 제외. 일반 버튼과 공통 행/카드의 95% 토큰, 단일 그룹의 테두리와 면 동시 스케일 및 이중 축소 방지, 다중 행, 잠김·선택·동작 줄이기, 포인터 해제·스크롤 취소, 캐시/분할 CSS 일치 검증.</li>
 <li>실제 공개 PC 다시 접속 후 motion-tokens.css, galaxy-theme-1.css, card-surfaces.css의 새 캐시 및 CSS 변수 <code>--motion-button-scale = .95</code> 로딩 확인. 솔라 Lv.2 → 별 상세 → 함께 쓴 이야기 → 자리 후일담 및 열린 성장 회차 각각 열람·뒤로가기 정상. 단일 자리 후일담 행과 부모 너비 580px, 기본 행 scale 1·그룹 기본 identity, 그룹 scale 160ms ease-out 복귀 설정 확인. 잠긴 회차 영역은 비활성 상태 유지. 골드 275·반짝이 24·성장 1/5·자리 1 유지, 복귀 뒤 눌림 속성 0개.</li>
-<li>실제 눌림 중 계산된 95% 스케일은 브라우저 입력/관측 동시 실행에서 포착하지 못했으며 iPhone 실기기, 엽서·친구 보유 항목과 다중 행 실제 모션은 미검증(자동 회귀만 검증). 게임 기능·정책·저장 변경 없음. <a href="design/components-history.html#shared-card-scale-20261213">컴포넌트</a> · <a href="design/motion.html#shared-card-scale-20261213">모션</a>.</li>
+<li>실제 눌림 중 계산된 95% 스케일은 브라우저 입력/관측 동시 실행에서 포착하지 못했으며 iPhone 실기기, 엽서·친구 보유 항목과 다중 행 실제 모션은 미검증(자동 회귀만 검증). 게임 기능·정책·저장 변경 없음. <a href="design/components-history.html#shared-card-scale-20261213">컴포넌트</a> · <a href="design/motion-history.html#shared-card-scale-20261213">모션</a>.</li>
 </ul>
 <p><a id="shared-card-scale-20261213"></a></p>
 <h2 id="2026-12-13--이야기-목록과-공통-카드-누름-스케일-복원-테스트판"><span class="heading-date">2026-12-13</span>이야기 목록과 공통 카드 누름 스케일 복원 (테스트판)</h2>
 <p>혜린님의 공개 iPhone '함께 쓴 이야기' 친구 기록 캡처 및 스케일 누락 제보. 원인은 이전 공통 카드 규칙이 독립 카드만 95%로 축소하고, 묶음 행(친구·엽서·자리 등)은 scale 1로 고정했던 것. 일반 버튼 및 클릭 가능한 공통 카드/행의 동일한 95% pressed 스케일을 단일 <code>--motion-button-scale</code>로 연결했다. 단일 행 그룹은 외곽 면과 행이 함께 움직이고, 다중 행은 누른 행만 축소. Hover 100%, 기존 색상·시간·복귀, 입력 취소와 접근성 유지.</p>
 <ul>
 <li>테스트 <a href="https://github.com/crazyjamy/dustgame/commit/2804f9061015ae953dda75c6bde12e1add373d25">2804f90</a> · Vercel success · npm test 754/754(실패·건너뜀 0). 공통 역할별 누름 상태, 단일 그룹의 중복 스케일 방지·다중 행, 감소 모션 게이트, 모션 토큰과 분할 CSS 일치·캐시 갱신 검사. 기존 포인터 및 저장 회귀 통과. 변경 7개 파일, Blob SHA 일치.</li>
-<li>실제 테스트 화면은 Vercel 로그인 제한과 로컬 브라우저 실행 파일 부재로 열지 못함. PC/iPhone 실화면 누름·복귀 검증 잔여. 공개판 main 4922dc6 유지(공방 배너도 테스트판 유지). 게임 기능·읽기·저장 정책 변경 없음. <a href="design/components-history.html#shared-card-scale-20261213">공통 컴포넌트</a> · <a href="design/motion.html#shared-card-scale-20261213">모션</a>.</li>
+<li>실제 테스트 화면은 Vercel 로그인 제한과 로컬 브라우저 실행 파일 부재로 열지 못함. PC/iPhone 실화면 누름·복귀 검증 잔여. 공개판 main 4922dc6 유지(공방 배너도 테스트판 유지). 게임 기능·읽기·저장 정책 변경 없음. <a href="design/components-history.html#shared-card-scale-20261213">공통 컴포넌트</a> · <a href="design/motion-history.html#shared-card-scale-20261213">모션</a>.</li>
 </ul>
 <p><a id="shared-card-feedback-public-20261213"></a></p>
 <h2 id="2026-12-13--공통-카드그룹-행-인터랙션-공개-배포"><span class="heading-date">2026-12-13</span>공통 카드·그룹 행 인터랙션 공개 배포</h2>
@@ -1136,14 +1136,14 @@
 <li>공개 후보 npm test 753/753(실패·건너뜀 0). 별빛 공방 테스트 1개 제외로 테스트판 754개와 차이.</li>
 <li>실제 공개 PC에서 재접속해 새 CSS와 card-feedback 모듈 로딩 및 모듈의 마우스 입력 상태 확인. 솔라 Lv.2 선택 → 별 상세보기에서 함께 쓴 이야기·성장/조합 보기·좋아하는 설치물에 실제 마우스 hover를 적용해 모두 #2B3138 확인. 독립 카드의 기본 #1F242A 및 그룹 행 투명 기본 면, 포인터 이탈 및 전환 후 기본 면 복귀 확인.</li>
 <li>성장·조합 진입 및 뒤로가기 → 함께 쓴 이야기 → 열린 성장 회차 hover #2B3138, 잠김 #161A1F 유지 → 스크롤 → 행성 고리 곁에서 hover #2B3138, 행/부모 너비 580px 및 scale 1 유지 → 읽은 후일담 → 돌아가기. 눌림 속성 0개 및 골드 275·반짝이 24·성장 1/5·자리 1 유지 확인.</li>
-<li>실제 PC에서 누르고 있는 도중의 .95 scale 및 pressed #313840, iPhone 실기기 터치/스크롤과 엽서·친구 보유 목록은 직접 측정하지 못했다. 버튼 클릭·복귀와 hover는 실화면 확인, 나머지 상태는 자동 회귀로 검증. <a href="design/components-history.html#shared-card-feedback-20261213">공통 컴포넌트</a> · <a href="design/motion.html#shared-card-feedback-20261213">모션</a>.</li>
+<li>실제 PC에서 누르고 있는 도중의 .95 scale 및 pressed #313840, iPhone 실기기 터치/스크롤과 엽서·친구 보유 목록은 직접 측정하지 못했다. 버튼 클릭·복귀와 hover는 실화면 확인, 나머지 상태는 자동 회귀로 검증. <a href="design/components-history.html#shared-card-feedback-20261213">공통 컴포넌트</a> · <a href="design/motion-history.html#shared-card-feedback-20261213">모션</a>.</li>
 </ul>
 <p><a id="shared-card-feedback-20261213"></a></p>
 <h2 id="2026-12-13--이야기와-일반-카드의-포인터-인터랙션-통일-테스트판"><span class="heading-date">2026-12-13</span>이야기와 일반 카드의 포인터 인터랙션 통일 (테스트판)</h2>
 <p>혜린님의 별 상세 iPhone 캡처 및 이야기만 PC/모바일 분리하지 말고 다른 컴포넌트와 같은 색/상태 적용 요청. 이전 이야기 전용 고정 scale과 hover/press 동일 색을 독립 카드/그룹 행의 공통 역할에 따라 변경했다. <code>card-surfaces.css</code>의 공통 상태는 hover #2B3138, pressed #313840. 독립 카드 95%, 그룹 행 scale 1 및 전체 면/바깥 반경 유지. 기존 실제 입력 위임을 <code>card-feedback.mjs</code>로 일반화하고 새 HTML에만 로드한다. 실제 마우스 hover 구분은 잔류 강조 방지를 위한 입력 조건이며 색상이나 모션의 기기별 예외는 아니다.</p>
 <ul>
 <li>테스트 <a href="https://github.com/crazyjamy/dustgame/commit/7a6d32baf9f989e1a84a24150ffd569a40645b6e">7a6d32b</a> · Vercel success · npm test 754/754(실패·건너뜀 0). 공통 카드/그룹 역할, 동일 Hover·Pressed 색 토큰, 독립 카드 spring과 행 geometry, 비활성/잠김/선택 상태, 터치 취소·이탈·스크롤·모드 전환, 캐시 일관성 검증. 초기 테스트에서 별도 모듈 캐시 키 및 이전 그룹 선택자에 실패하여 공통 module 경로/캐시 계약과 검사 갱신 후 전부 통과했다. 수정 5개 파일 및 Blob SHA 일치 확인.</li>
-<li>비공개 테스트 사이트 로그인 제한과 로컬 실행 브라우저 부재로 실제 모바일·PC 시각/포인터 검증 미완료. 공개 main 902b9f6 유지(별빛 공방 배너 수정도 테스트판에만 유지). 읽기·해금·보상·저장 정책 변경 없음. <a href="design/components-history.html#shared-card-feedback-20261213">컴포넌트</a> · <a href="design/motion.html#shared-card-feedback-20261213">모션</a>.</li>
+<li>비공개 테스트 사이트 로그인 제한과 로컬 실행 브라우저 부재로 실제 모바일·PC 시각/포인터 검증 미완료. 공개 main 902b9f6 유지(별빛 공방 배너 수정도 테스트판에만 유지). 읽기·해금·보상·저장 정책 변경 없음. <a href="design/components-history.html#shared-card-feedback-20261213">컴포넌트</a> · <a href="design/motion-history.html#shared-card-feedback-20261213">모션</a>.</li>
 </ul>
 <p><a id="studio-cover-20261213"></a></p>
 <h2 id="2026-12-13--별빛-공방-입구-테마-가림-개선-테스트판"><span class="heading-date">2026-12-13</span>별빛 공방 입구 테마 가림 개선 (테스트판)</h2>
@@ -1160,7 +1160,7 @@
 <li>실제 공개 PC 브라우저 1363×936에서 새 CSS 캐시와 story-feedback 모듈 로딩 확인. 솔라 빛방울 선택 → 별 상세보기 → 함께 쓴 이야기 → 스크롤 → 좋아하는 자리의 추억에서 행성 고리 곁에서 열기 → 뒤로가기 확인.</li>
 <li>그룹 행 너비 580px, hover 전·중·후 scale 1 유지. 마우스 hover의 공통 색 #2B3138, 포인터 이탈 시 투명면 복귀, 읽기 종료 후 눌림 속성 제거 확인. 잠긴 회차 색 유지.</li>
 <li>재접속 및 읽은 후일담 왕복 후 골드 275·반짝이 24와 성장 1/5·자리 1 기록 유지. 해당 저장의 엽서·친구 기록은 0편이므로 실제 항목 UI는 확인하지 못했다. 실제 iPhone 터치·스크롤은 미검증이며 터치 취소 및 잔류 방지는 자동화 회귀로 확인했다.</li>
-<li><a href="design/components-history.html#story-touch-20261213">공통 컴포넌트</a> · <a href="design/motion.html#story-touch-20261213">모션</a>.</li>
+<li><a href="design/components-history.html#story-touch-20261213">공통 컴포넌트</a> · <a href="design/motion-history.html#story-touch-20261213">모션</a>.</li>
 </ul>
 <p><a id="story-touch-20261213"></a></p>
 <h2 id="2026-12-13--iphone-이야기-목록-행-눌림-크기잔류-강조-재점검-테스트판"><span class="heading-date">2026-12-13</span>iPhone 이야기 목록 행 눌림 크기/잔류 강조 재점검 (테스트판)</h2>
@@ -1282,7 +1282,7 @@
 </ul>
 <p><a id="perf510"></a></p>
 <h2 id="2026-12-12--5-10-도감나리-렌더링-확인"><span class="heading-date">2026-12-12</span>5-10 도감·나리 렌더링 확인</h2>
-<p>프로젝트 담당자의 다음 단계 요청으로 <a href="design/motion.html#perf510">등장 효과와 팝업 처리</a>를 조정했다. <a href="sources.html#perf510">비교 자료</a>. codex/vercel-preview 1e23873 Vercel success, npm test 744건 통과, 실패·건너뜀 0건. 공개판 유지.</p>
+<p>프로젝트 담당자의 다음 단계 요청으로 <a href="design/motion-history.html#perf510">등장 효과와 팝업 처리</a>를 조정했다. <a href="sources.html#perf510">비교 자료</a>. codex/vercel-preview 1e23873 Vercel success, npm test 744건 통과, 실패·건너뜀 0건. 공개판 유지.</p>
 <p>일반 테스트판 (주소 비공개) Chrome 390×844 한국어에서 생활 수첩 닫기 → 나리 오늘·별 단서·은하계 성장·오늘 → 닫기 → 모은 별 → 발견 1/50 → 미발견 49 → 50번 별 단서 팝업 → 전체 50 복귀를 확인했다. 로컬 360·1280px 영어와 390px 한국어 동작 줄이기에서 나리 상단 복귀·탭 선택, 도감 필터 5종 및 마지막 카드 열기 통과. 첫 360px 검사는 스크롤로 접힌 탭을 눌러 실패해 상단 복귀 후 확인했다.</p>
 <p>로컬 Chromium 390px 한국어 Lv.30 모의 저장으로 기존→수정→수정→기존 순서로 재측정했다. 단위는 ms이며 클릭에서 두 번째 프레임까지는 애니메이션 종료를 의미하지 않는다.</p>
 <div class="table-wrap"><table>
@@ -1322,7 +1322,7 @@
 <p>미발견 카드 49개 중 등장 효과 대상은 49→4개였다. 앞선 별도 측정에서는 수정판 도감 진입이 최대 139ms까지 지연됐다. 재측정에서 재현되지 않았고 원인은 확정하지 못했다. 모바일 실기기와 장시간 플레이는 미검증이다.</p>
 <p><a id="perf59"></a></p>
 <h2 id="2026-12-12--5-9-모바일-스크롤과-도감-전환"><span class="heading-date">2026-12-12</span>5-9 모바일 스크롤과 도감 전환</h2>
-<p>프로젝트 담당자의 다음 단계 요청에 따라 <a href="design/motion.html#perf59">동작을 정리</a>했다. <a href="sources.html#perf59">비교 커밋과 배포</a>. codex/vercel-preview 0b90855의 Vercel 상태는 success. 테스트판 (주소 비공개) 로그인 화면까지 확인했다. 배포 환경 플레이와 모바일 실기기 성능은 미확인이다. 공개판은 유지했다.</p>
+<p>프로젝트 담당자의 다음 단계 요청에 따라 <a href="design/motion-history.html#perf59">동작을 정리</a>했다. <a href="sources.html#perf59">비교 커밋과 배포</a>. codex/vercel-preview 0b90855의 Vercel 상태는 success. 테스트판 (주소 비공개) 로그인 화면까지 확인했다. 배포 환경 플레이와 모바일 실기기 성능은 미확인이다. 공개판은 유지했다.</p>
 <ul>
 <li>npm test 743건 통과, 실패 0건, 건너뜀 0건. 모듈 버전 perf59.</li>
 <li>로컬 Chromium 390px 한국어, Lv.30 모의 저장. 도감 50종을 끝까지 내리고 상단으로 복귀하는 테스트를 버전별 4회 실시했다. 매회 스크롤 이벤트 146건에 대한 이야기 강조 프레임 예약이 146→0회로 줄었다. 프레임 간격 95백분위는 양쪽 모두 16.7~16.8ms였다.</li>

@@ -187,7 +187,7 @@
 - 단일 클릭 행으로 구성된 그룹은 외곽 면과 테두리를 포함한 그룹 자체를 95% 축소(내부 행은 scale 1로 중복 축소 방지)한다. 여러 행은 누른 행만 95% 축소하고 그룹 외곽과 다른 행은 유지한다. 평상시 행 전체 폭·텍스트 시작선·구분선과 반경은 변경하지 않는다.
 - 성장 회차·엽서·자리·친구 기록과 공통 행 기반 화면에 동일 적용. 잠김/비활성/선택 상태, 동작 줄이기, 포인터 해제·취소·스크롤 해제, Hover 잔류 방지 및 키보드 포커스는 기존 규칙 유지. 읽기·해금·보상·저장 변경 없음.
 
-[모션 가이드](motion.md#shared-card-scale-20261213) · [공개 검증](../log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 검증](../log-2026-12-11.md#shared-card-scale-20261213).
+[모션 가이드](motion-history.md#shared-card-scale-20261213) · [공개 검증](../log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 검증](../log-2026-12-11.md#shared-card-scale-20261213).
 
 <a id="shared-card-feedback-20261213"></a>
 
@@ -204,7 +204,7 @@
 | 상태 | `--color-surface-hover` (#2B3138) / `--color-surface-pressed` (#313840). PC/터치/펜 동일 토큰. 잠김·비활성·선택·현재·완료 상태는 제외. 미열람 기본 보상 면과 텍스트 유지. |
 | 입력 | `card-feedback.mjs`의 공통 포인터 이벤트로 실제 누름 동안만 pressed. 해제·취소·스크롤·8 CSS px 이상 이동·이탈·창 비활성 시 색/크기 복귀. 마우스만 hover, 터치 후 가상 hover 배제. 키보드 포커스 및 동작 줄이기 존중. |
 
-별 프로필의 함께 쓴 이야기/새 이야기, 성장·조합 보기, 좋아하는 설치물, 독립 성장 회차, 엽서 카드 및 친구·자리 기록 등 역할이 일치하는 클릭 가능한 카드/행이 같은 CSS와 입력 상태를 사용한다. 기존 이야기 모듈 경로는 캐시 호환을 위해 파일로 남지만 새 HTML에는 공통 모듈만 로드한다. 일반 버튼·선택 탭·보상·저장 정책 유지. [모션](motion.md#shared-card-feedback-20261213) · [테스트 검증](../log-2026-12-11.md#shared-card-feedback-20261213) · [공개 검증](../log-2026-12-11.md#shared-card-feedback-public-20261213).
+별 프로필의 함께 쓴 이야기/새 이야기, 성장·조합 보기, 좋아하는 설치물, 독립 성장 회차, 엽서 카드 및 친구·자리 기록 등 역할이 일치하는 클릭 가능한 카드/행이 같은 CSS와 입력 상태를 사용한다. 기존 이야기 모듈 경로는 캐시 호환을 위해 파일로 남지만 새 HTML에는 공통 모듈만 로드한다. 일반 버튼·선택 탭·보상·저장 정책 유지. [모션](motion-history.md#shared-card-feedback-20261213) · [테스트 검증](../log-2026-12-11.md#shared-card-feedback-20261213) · [공개 검증](../log-2026-12-11.md#shared-card-feedback-public-20261213).
 
 <a id="studio-cover-20261213"></a>
 
@@ -436,7 +436,7 @@
 
 - 공통 chapter-list-row와 이야기 진입 star-link에는 scale 1을 유지한다. 묶음 행 너비·텍스트 시작선·구분선·외곽/첫/마지막 행 반경은 평상시와 누름 상태에서 동일하다. 카드/그룹 면과 잠김·미열람 상태 토큰은 그대로다.
 - 실제 마우스 hover는 hover:hover 및 pointer:fine 조건의 `--color-surface-hover`에 한정한다. 터치/펜 입력 후 잔류 hover는 제외하고, 실제 포인터 눌림은 같은 공통 색을 사용하며 취소·손 떼기·스크롤·8 CSS px 이상 이동·창 비활성화 시 즉시 해제한다. 이때 게임 클릭 및 스크롤 이벤트를 가로채지 않는다. 키보드 포커스 및 일반 버튼 모션은 유지한다.
-- `card-surfaces.css`의 공통 규칙과 `story-feedback.mjs`의 위임형 입력 상태를 재사용한다. [모션 가이드](motion.md#story-touch-20261213) · [검증](../log-2026-12-11.md#story-touch-20261213). 테스트 [feb7d01](https://github.com/crazyjamy/dustgame/commit/feb7d01155ba20528c71951cdfad3ea1352fceb3), Vercel success, npm test 751/751. 공개 [902b9f6](https://github.com/crazyjamy/dustgame/commit/902b9f639bac820c7c00f2266bde5bcf4aa87256), Pages success, 공개 후보 751/751. [공개 검증](../log-2026-12-11.md#story-touch-public-20261213).
+- `card-surfaces.css`의 공통 규칙과 `story-feedback.mjs`의 위임형 입력 상태를 재사용한다. [모션 가이드](motion-history.md#story-touch-20261213) · [검증](../log-2026-12-11.md#story-touch-20261213). 테스트 [feb7d01](https://github.com/crazyjamy/dustgame/commit/feb7d01155ba20528c71951cdfad3ea1352fceb3), Vercel success, npm test 751/751. 공개 [902b9f6](https://github.com/crazyjamy/dustgame/commit/902b9f639bac820c7c00f2266bde5bcf4aa87256), Pages success, 공개 후보 751/751. [공개 검증](../log-2026-12-11.md#story-touch-public-20261213).
 
 <a id="story-hover-20261212"></a>
 

@@ -49,7 +49,7 @@
 <li><a href="components.html#comp-cards">공통 표면과 콘텐츠 역할</a>: card/group/muted/surface/row의 공통 경계와 바탕, title/description/meta/media/actions/action/footer, 구역 제목 역할. 기능 화면 전용 CSS에서 카드 스타일을 중복 정의하지 않는다.</li>
 <li><a href="tokens.html#current-preview">기초 토큰</a>, <a href="type-spacing.html#current-preview">글자와 여백</a>: 구역 18·항목 16·설명 14·메타 12px. 기본 행동 44px, 주요 행동 48px. 공방 표지 최소 84px.</li>
 <li><a href="screens-history.html#map56">성장 지도·나리</a> 및 <a href="screens-history.html#shared56">지도 외 화면</a>: 공통 그룹·행·진행 표시의 재사용, 좁은 화면의 가격 및 영문 구매 버튼 규칙.</li>
-<li><a href="motion.html#perf510">5-9/5-10 모션과 렌더링</a>: 보이는 도감 카드만 등장 효과, 나리 첫 콘텐츠 구성 후 포커스, 닫힌 화면의 강조 작업 생략. 기존 모션 토큰과 감소 설정 유지.</li>
+<li><a href="motion-history.html#perf510">5-9/5-10 모션과 렌더링</a>: 보이는 도감 카드만 등장 효과, 나리 첫 콘텐츠 구성 후 포커스, 닫힌 화면의 강조 작업 생략. 기존 모션 토큰과 감소 설정 유지.</li>
 <li>새 콘텐츠 화면은 <a href="screens-history.html#studio42ui">공방</a> · <a href="screens-history.html#album44">추억 앨범</a> · <a href="screens-history.html#zone46">공간</a> · <a href="screens-history.html#style47">공간 꾸미기</a> · <a href="screens-history.html#sky48">개인 별자리</a> 참고.</li>
 </ul>
 <p>기준은 <a href="../save-release.html#current-preview">현재 Vercel 테스트</a>이며 공개판과 구분한다. 이번 문서 정리는 게임 스타일을 변경하지 않는다.</p>
@@ -119,12 +119,12 @@
 <tr>
 <td>모션</td>
 <td><code>motion-tokens.css</code>의 역할 토큰</td>
-<td><a href="motion.html#motion-tokens">모션과 접근성</a></td>
+<td><a href="motion.html#move-time">모션과 접근성</a></td>
 </tr>
 <tr>
 <td>행동별 모션</td>
 <td>컴포넌트와 사용자 행동마다 <code>--motion-*</code> 토큰 연결 (공개판)</td>
-<td><a href="motion.html#interaction-motion">모션과 접근성</a></td>
+<td><a href="motion.html#move-press">모션과 접근성</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -133,7 +133,7 @@
 <li><a href="tokens.html">기초 토큰</a> · 토큰 고르는 순서, 여백·크기·모서리·글자·깊이의 현재 값 · <a href="tokens-history.html">토큰 이력</a></li>
 <li><a href="color.html">색상과 명도</a> · 뜻에 맞는 색, 면의 밝기, 상태와 글자 대비, 레벨별 우주 배경 · <a href="color-history.html">색상 이력</a></li>
 <li><a href="type-spacing.html">글자와 여백</a> · 읽는 순서, 글자 크기, 서체, 굵기, 줄 높이, 간격과 줄바꿈 · <a href="type-spacing-history.html">글자 이력</a></li>
-<li><a href="motion.html">모션과 접근성</a> · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기</li>
+<li><a href="motion.html">모션과 접근성</a> · 누름, 팝업, 화면 전환, 읽기와 보상의 시간, 움직임 줄이기, 새 동작의 시간과 곡선 · <a href="motion-history.html">모션 이력</a></li>
 <li><a href="art-icons.html">원화와 아이콘</a> · 별, 설치물 23종과 장식, 재료, 조작 아이콘의 그림표와 그리는 기준, 새 그림을 넣는 순서 · <a href="art-icons-history.html">원화 이력</a></li>
 <li><a href="bond.html">별 교감</a> · 별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 동작의 우선순위, 새 별을 넣는 순서 · <a href="bond-history.html">적용 이력</a> · <a href="bond-study-history.html">시안 이력</a></li>
 <li><a href="fairies.html">요정</a> · 모아·루미·나리의 모습과 색, 표정, 반응 조건, 새 장면에 넣는 순서 · <a href="fairies-art-history.html">원화 이력</a> · <a href="fairies-motion-history.html">모션 이력</a></li>
