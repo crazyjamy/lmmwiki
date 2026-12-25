@@ -26,9 +26,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-1 다수 생활 구조
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-2 화면 밀집과 모바일 성능
 
-**[새 스레드에서 7-1 이어가기](stellar-life-backlog.md#resume-7-1)** · 6단계까지의 판단, 미검증 가설, 다음 비교 조건과 작업 범위
+**[새 스레드에서 7-2 이어가기](stellar-life-backlog.md#resume-7-2)** · 다음 비교 조건과 작업 범위
+
+**[7-1 · 어느 하늘에 있을까](stellar-life-backlog.md#thread-7-1)** · [20·50마리 공간 비교 HTML](../raw/2026-12-25-stellar-7-1/sky.html)
 
 **[6-9 · 세 친구가 머무는 밤](stellar-life-backlog.md#thread-6-9)** · [5분 통합 체험 HTML](../raw/2026-12-25-stellar-6-9/night.html)
 
@@ -250,6 +252,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [7-1 다수 생활 구조](stellar-life-backlog.md#thread-7-1)에서 화면에 보인 별과 행동을 본 별을 구분했다.
 
 - 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
 - 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.

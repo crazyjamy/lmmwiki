@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-7-1"></a>
+
+## 2026-12-25 · 7-1 다수 생활 구조 비교
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 로드맵](stellar-life-backlog.md#thread-7-1)
+
+[인계 조건](stellar-life-backlog.md#resume-7-1) · [변경 기록](log.md#stellar-7-1) · [시안](../raw/2026-12-25-stellar-7-1/sky.html) · [검사 코드](../raw/2026-12-25-stellar-7-1/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-1/results.txt)
+
+- [6-9 원본](../raw/2026-12-25-stellar-6-9/night.html)의 은하계 배경, 50종 SVG와 도감 정보, 세 친구의 감정 표현, 18개 시작 시각을 활용했다. 새 시안의 행동과 짝은 고정 순서다. 직접 놀이 기억은 이번 실행에만 남는다. 시간표를 멈추는 메뉴, 직접 놀이와 겹친 사건, 장기 부재와 저장은 무입력 집계 밖이다.
+- 공개 82 [공간](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/galaxy-zones.mjs), [생활](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust-life.mjs#L87-L96), [표시](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust.mjs#L395), [수용량](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/rooms.mjs#L52), [생산](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/economy.mjs#L33-L55)을 대조했다. 테스트판 기준은 73e9895다. 별도 은하계의 성장·재화를 새로 나누지 않고 기존 다섯 공간으로 생활 분리만 모사했다.
+- 재현은 게임 저장소의 a6ed7e6에서 git archive로 web의 mjs 파일을 임시 폴더에 풀고 시안 폴더에서 GAME에 playwright-core가 설치된 게임 저장소 절대 경로, PUB에 추출한 web 절대 경로를 지정해 node verify.cjs를 실행한다. Chrome 터치 모사 3크기 × 2규모 × 3조건에서 검색을 열고 달이를 입력해 선택했다. 18/18 성공, 0.090~0.180초는 자동 입력 시간이다. 도감에서 밤이 선택과 6초 놀이 완료도 확인했다.
+- 5분은 시간표 계산이다. 결과의 M은 0 한곳, 1 분산 고정, 2 순회다. miss는 미등장, idle은 전체 차례 없음, off는 화면 내 차례 없음이다. 각 공간 내 두 별 조합을 검사했다. 공개 goldProduction에 같은 개체별 xp 0, Lv.40, 가구 없음, 첫 생산까지 한 주기, 300초 미수령을 넣고 공간만 바꿔 개체별로 대조했다. HTML은 생산 참여 수만 표시한다. 실제 게임 저장·수령이나 실기기 성능은 검사하지 않았다.
+
 <a id="color-guide"></a>
 
 ## 2026-12-25 · 색상과 명도 정리
