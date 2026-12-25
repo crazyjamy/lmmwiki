@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-9 통합 체험
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-1 다수 생활 구조
+
+**[6-9 · 세 친구가 머무는 밤](stellar-life-backlog.md#thread-6-9)** · [5분 통합 체험 HTML](../raw/2026-12-25-stellar-6-9/night.html)
 
 **[6-8 · 다시 만났을 때 남아 있는 것](stellar-life-backlog.md#thread-6-8)** · [별이 남긴 자리 HTML](../raw/2026-12-25-stellar-6-8/night.html)
 
@@ -246,6 +248,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
 
 - 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
 

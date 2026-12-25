@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-6-9"></a>
+
+## 2026-12-25 · 6-9 통합 체험과 5분 경로 대조
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 로드맵](stellar-life-backlog.md#thread-6-9) · [변경 기록](log.md#stellar-6-9)
+
+[단일 HTML](../raw/2026-12-25-stellar-6-9/night.html)에 [도감 기준](stellar-life-backlog.md#thread-5-4), [표정과 모션](../raw/2026-12-25-stellar-6-6/night.html), [생활과 복귀](../raw/2026-12-25-stellar-6-8/night.html)를 이었다. 공개판 82의 [생활 처리](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust-life.mjs#L212-L234)와 [감정 정책](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-emotion-policy.mjs)을 참조했다. 시안의 시간표와 부재 계산은 실험용이다. 긴 부재는 처음 600초까지만 사건을 계산하고 지난 시간을 건너뛴다. 브라우저 로컬 저장소에 시안 전용 키 stellar69.sky.v1을 쓰며 관찰 메모는 직접 내려받아 보관한다.
+
+- [실시간 5분 검사](../raw/2026-12-25-stellar-6-9/watch.cjs) · [기록](../raw/2026-12-25-stellar-6-9/watch.txt). Chrome 오프라인 390×844 두 화면에서 무입력과 지정 행동을 동시에 실행했다. [실제 닫기와 다시 열기](../raw/2026-12-25-stellar-6-9/return.cjs) · [96초 부재 기록](../raw/2026-12-25-stellar-6-9/return.txt)에서 밤이의 구름과 솔라의 응답, 첫 선택, 흔적 종료를 확인했다.
+- [최종 경로 검사](../raw/2026-12-25-stellar-6-9/paths.cjs) · [시간별 결과](../raw/2026-12-25-stellar-6-9/paths.txt). 실시간 검사 도중 기록 메뉴, 긴 부재 처리, 다음 주기 순서와 화면 겹침을 손봤다. 최종 파일에서 시간을 앞당겨 두 경로의 5분 완료 수와 조합이 일치하는지 확인하고 시작 시각 271개씩 세 친구의 대기 시간을 계산했다.
+- [화면과 상태 검사](../raw/2026-12-25-stellar-6-9/verify.cjs) · [결과](../raw/2026-12-25-stellar-6-9/results.txt). 320·360·390·430px 폭에서 중심점 총 7,212개와 친구·놀이·부재 조합 총 72건을 검사했다. 재현 시 GAME 환경 변수에 dustgame 경로를 지정하고 시안 폴더에서 Node로 각 검사 파일을 실행한다. Chrome과 playwright-core를 사용했다. 실기기 조작성과 사람이 자발적으로 돌아오는지는 확인하지 못했다.
+
 <a id="roadmap-guide"></a>
 
 ## 2026-12-25 · 주간 UX 로드맵 정리와 12·13단계 결과

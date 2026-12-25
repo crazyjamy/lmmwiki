@@ -1,0 +1,2 @@
+{"visit":{"at":102.31320000000001,"route":"다시 열기","seconds":96.081,"actions":[]},"trace":{"start":84,"from":0,"to":2,"kind":0,"learned":true,"game":1,"cancelled":false,"at":94,"expires":132.3132},"log":[{"at":94,"text":"밤이가 그린 구름에 솔라가 작은 별을 얹었어요."},{"at":6.1992,"text":"밤이와 구름 그리기를 함께했어요."}]}
+{"actions":[{"kind":"친구","at":0.046300000005956576,"who":"u17"},{"kind":"수첩","at":0.0797000000059569,"who":null}],"learned":1,"el":false}
