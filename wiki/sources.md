@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-8-2"></a>
+
+## 2026-12-25 · 8-2 성장·합치기 경제
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 다음 단계](stellar-life-backlog.md#thread-8-2)
+
+[공개 84](release-history.md#public84)의 [합치기와 저장](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/dust-engine.mjs#L57) · [확인 화면](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/dust.mjs) · [첫 만남 재연결](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/story-aftermath.mjs#L101) · [선물](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/star-gifts.mjs#L27) · [골드](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/economy.mjs) · [적립 상한](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/gold-clock.mjs) · [가구](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/furniture.mjs) · [보충](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/economy-support.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/adventures.mjs) · [성장 완료](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/star-lifecycle.mjs).
+
+- [시안](../raw/2026-12-25-stellar-8-2/sky.html) · [화면](../raw/2026-12-25-stellar-8-2/stage.tpl) · [동작](../raw/2026-12-25-stellar-8-2/life.js) · [공통 계산](../raw/2026-12-25-stellar-8-2/model.js) · [조립](../raw/2026-12-25-stellar-8-2/pack.cjs). [7-3](../raw/2026-12-25-stellar-7-3/sky.html)의 원화·표정·배경을 사용했다. ♥와 회상은 임시 예시이며 새로고침하면 초기화한다. 실제 저장을 읽거나 쓰지 않는다.
+- [규칙 검사](../raw/2026-12-25-stellar-8-2/check.cjs) · [계산표](../raw/2026-12-25-stellar-8-2/data.json). 합성 계정 3종 × 보관 여부 × 달 착륙 포드 Lv.3 유무다. Lv.1 솔라 1+1, Lv.5 움브라 3+4, Lv.25 움브라 5+3 조합이고 나머지 별은 도감 순서 Lv.1이다. 포드는 효과만 분리한 가정이다. 요정·다른 가구·별도 보상은 제외했다. 5분·7일은 시각을 대입해 개별 수령액을 합산했다. 둘 다 하늘에 있을 때만 무료 보충 50종을 모두 비교했다. 공개 모듈로 합치기 전후 복원, 교대 후 선택, 첫 만남, 선물, 읽은 이야기, 마지막 관측 조건도 검사했다. 장기 저장 이관과 실계정 분포는 미확인이다.
+- [Chrome 검사](../raw/2026-12-25-stellar-8-2/verify.cjs) · [결과](../raw/2026-12-25-stellar-8-2/results.txt). 터치 모사 [320×568](../raw/2026-12-25-stellar-8-2/320.png), [390×844](../raw/2026-12-25-stellar-8-2/390.png), [430×932](../raw/2026-12-25-stellar-8-2/430.png)에서 인사·♥·유지·선택 바꾸기·합치기·교대 결과를 조작했다. 430은 동작 줄이기다. 너비별 100개 상태의 넘침과 실행 오류를 각각 빈 목록으로 확인했다. 실기기와 사람의 체험은 미검증이다.
+- 재현할 때 GAME은 esbuild와 playwright-core가 있는 게임 저장소, PUB는 git archive로 추출한 f3062e3의 web 절대 경로다. 이 폴더에서 node pack.cjs로 HTML과 검사용 public.cjs를 만들고 node check.cjs와 node verify.cjs를 실행한다.
+
 <a id="stellar-8-1"></a>
 
 ## 2026-12-25 · 8-1 발견 주기

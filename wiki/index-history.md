@@ -19,6 +19,19 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
+- 2026-12-25 · [배포 기준 동기화](sources.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
+- 2026-12-25 · [모션과 접근성](design/motion.md)을 공개 83 기준으로 다시 정리 · [모션 이력 분리](design/motion-history.md)
+- 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
+
+- 2026-12-25 · [7-2 화면 밀집](stellar-life-backlog.md#thread-7-2)에서 공개판의 버튼 가림과 시안의 터치·선택·성능을 비교했다.
+
+- 2026-12-25 · [기초 토큰](design/tokens.md)을 공개 82 크기 견본과 함께 다시 정리 · [토큰 이력 분리](design/tokens-history.md)
+
+- 2026-12-25 · [7-1 다수 생활 구조](stellar-life-backlog.md#thread-7-1)에서 화면에 보인 별과 행동을 본 별을 구분했다.
+
+- 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
+
 - 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
 - 2026-12-25 · [원화와 아이콘](design/art-icons.md)을 공개 82 그림표와 함께 다시 정리 · [원화 이력 분리](design/art-icons-history.md)
 - 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
