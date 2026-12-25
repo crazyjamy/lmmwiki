@@ -45,7 +45,7 @@
 
 ### 검토 중 · 미확정
 
-- 소수 배치의 이야기 간격 개선안과 Lv.85·95 추가 단서([5-4](dust-growth-history.md#growth54) · [확인할 사항](open-questions.md#growth54)).
+- 소수 배치의 이야기 간격 개선안과 Lv.85·95 추가 단서([5-4](dust-growth-history.md#growth54) · [확인할 사항](open-questions.md#oq-decide)).
 - 마지막 관측 한 줄을 나머지 47종으로 넓히는 것([12-07 기록](dust-growth-history.md#mature-home-notes)).
 - 생활 감정에는 강한 분노·슬픔·두려움을 쓰지 않는다([생활 감정 정책](dust-growth-history.md#live-emotion-policy)). 다만 [성장 이야기 지정 감정 250개](dust-growth-history.md#story-emotions-2026)는 12-11 공개부터 Lv.3 이상 첫 읽기 때 재생되며, 슬픔·두려움 장면이 있다. 2026-12-21 프로젝트 담당자가 이야기 연출에는 분노도 허용했다. [테스트판 30f56bd](https://github.com/crazyjamy/dustgame/commit/30f56bd)에서 목성 3화 ‘지워지지 않은 자국’과 성간운 3화 ‘안 열리는 노트’를 짜증(annoyed)에서 화남(angry)으로 바꿨고, [공개 64](release-history.md#public64)에 반영했다. 생활·맥락 감정에는 계속 분노를 쓰지 않는다([화면](../raw/2026-12-21-story-angry/cookie-ch3-ko-390-550ms.png))([QA-007 대조](sources.md#qa007)).
 - 친구 관계·공간별 거리 판정([4-3](dust-growth-history.md#map43) · [4-6](dust-growth-history.md#zone46))은 12-12 테스트판 기록이다. 같은 공간 친구 판정은 공개 63 코드에 있다. 공개 81의 거리 기준은 방 좌표 14 이내다([QA-007 대조](sources.md#qa007) · [공개 81 대조](sources.md#plan-history)).

@@ -445,7 +445,7 @@ iOS·Android 실기기 터치·스크롤·안전 영역은 대기 중이다.
 
 12·24마리 상한을 두고 정원이 차면 새 관측을 멈춘 20개 기록 모두 30일 이후 90일까지 새 성장 이야기가 열리지 않았다. 같은 종류끼리 합친 뒤 새 별이 들어오지 않으면 합칠 짝이 소진된다. 별을 적게 배치하는 모든 이용자가 겪는 결과로 일반화할 수 없다. 합치기 없이 첫 관측 전 교감만 방문당 5번 한 대조군도 새 성장 이야기가 열리지 않았다.
 
-추가 비교에서는 90일까지만 하루 한 번, 목표 인원을 채우고 빈자리가 남아 있을 때 추가 관측을 했다. 짝이 있으면 기존 별과 합치고 없으면 새 별을 보관했다. 90일 누적 성장 이야기 중앙값은 12마리에서 2편에서 19.5편으로, 24마리에서 8편에서 44편으로 늘었다. 보관함 관리와 관측을 더 해야 하는 방식이다. [제안](open-questions.md#growth54)
+추가 비교에서는 90일까지만 하루 한 번, 목표 인원을 채우고 빈자리가 남아 있을 때 추가 관측을 했다. 짝이 있으면 기존 별과 합치고 없으면 새 별을 보관했다. 90일 누적 성장 이야기 중앙값은 12마리에서 2편에서 19.5편으로, 24마리에서 8편에서 44편으로 늘었다. 보관함 관리와 관측을 더 해야 하는 방식이다. [제안](open-questions-history.md#growth54)
 
 #### 후반의 성장 지도
 
@@ -511,7 +511,7 @@ iOS·Android 실기기 터치·스크롤·안전 영역은 대기 중이다.
 
 [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
 
-**연결 문서:** [화면/엽서](design/screens-history.md#player-choice-farewell-ui) · [은하계 자리](room-furniture-history.md#galaxy-capacity) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [나리](nari-missions-history.md#farewell-missions) · [저장/QA](save-release-history.md#farewell-migration-qa) · [잔여 결정](open-questions.md#farewell-open-review).
+**연결 문서:** [화면/엽서](design/screens-history.md#player-choice-farewell-ui) · [은하계 자리](room-furniture-history.md#galaxy-capacity) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [나리](nari-missions-history.md#farewell-missions) · [저장/QA](save-release-history.md#farewell-migration-qa) · [잔여 결정](open-questions-history.md#farewell-open-review).
 
 ### 2026-12-11 · 배웅 뒤 이어받은 별의 구분 (이전 테스트판 기록)
 
@@ -609,7 +609,7 @@ Lv.2 〈얼음의 가는 선〉에서 유로파는 얼음 사진 속 균열을 �
 - 도감은 전체/발견/미발견/성장 완료/배웅 5개 필터로 구성한다. 미발견 별은 원화 대신 실루엣과 단서만 제공한다. [도감 전환 가이드](design/motion-history.md#perf510)
 - 12월 17일 통합 전에는 모은 별 → 별 도감에서 앨범을 열며 모험 엽서·첫 만남·읽은 성장 이야기(및 Lv.30 손님)를 재열람한다. 최초 친구 기록은 개체 쌍 기준, 성장 원고는 종·회차 기준으로 중복 제거한다. [앨범](#album44)
 - 테스트판 공간 이동 시 친구/선호 가구의 거리를 같은 공간에서만 판정한다. 목록 합치기는 공간 간 가능하며 남는 별의 공간을 유지한다. [친구·합치기](#sync52).
-- 5-4의 소수 배치 개선안 및 Lv.85·95 추가 단서는 검토 중이고 현재 콘텐츠로 확정하지 않았다. [검토](open-questions.md#growth54)
+- 5-4의 소수 배치 개선안 및 Lv.85·95 추가 단서는 검토 중이고 현재 콘텐츠로 확정하지 않았다. [검토](open-questions-history.md#growth54)
 
 [현행 버전과 확인 범위](save-release.md#current-preview).
 

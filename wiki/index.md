@@ -243,9 +243,9 @@
 
 - [QA 및 정합성 관리](qa.md) · 진행 목록, [재화 점검](qa.md#qa002), 최근 해결 5건, 월별 해결 이력과 기록 기준 · [기획 제안 목록](open-questions.md#proposals)
 
-- [확인이 필요한 사항](open-questions.md)
+- [확인이 필요한 사항](open-questions.md) · [지난 기록](open-questions-history.md)
 
-  기획과 코드 차이, 확인한 변경과 미확인 항목
+  기획 제안 목록, 정할 것, 아직 확인하지 않은 것
 
 - [자료 목록과 출처](sources.md)
 
@@ -259,6 +259,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
 - 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
 - 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
 - 2026-12-25 · [배포 기준 동기화](sources.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
@@ -730,19 +731,19 @@
 
 - [5-6 은하계 성장 지도 공통 컴포넌트](design/screens-history.md#map56) · [검증](log-2026-12-11.md#map56)
 
-- [5-5 화면·문구 3건 수정 완료](open-questions.md#audit55) · [검증](log-2026-12-11.md#audit55) · [근거](sources.md#audit55)
+- [5-5 화면·문구 3건 수정 완료](open-questions-history.md#audit55) · [검증](log-2026-12-11.md#audit55) · [근거](sources.md#audit55)
 
-- [모아 영입가 변경](currency-adventure-history.md#growth54) · [5-4 성장과 이야기 간격](dust-growth-history.md#growth54) · [검토 제안](open-questions.md#growth54) · [검증](log-2026-12-11.md#growth54)
+- [모아 영입가 변경](currency-adventure-history.md#growth54) · [5-4 성장과 이야기 간격](dust-growth-history.md#growth54) · [검토 제안](open-questions-history.md#growth54) · [검증](log-2026-12-11.md#growth54)
 
-- [5-3 경제 시뮬레이션](currency-adventure-history.md#audit53) · [제안](open-questions.md#audit53) · [검증](log-2026-12-11.md#audit53)
+- [5-3 경제 시뮬레이션](currency-adventure-history.md#audit53) · [제안](open-questions-history.md#audit53) · [검증](log-2026-12-11.md#audit53)
 
 - [5-2 동시 저장과 보상 오류 수정](save-release-history.md#lock52) · [테스트판 검증](log-2026-12-11.md#lock52) · [수정 근거](sources.md#lock52)
 
-- [5-2 저장·보상 안정성 점검](open-questions.md#audit52) · [복구 및 수령 검증](log-2026-12-11.md#audit52) · [기준 버전](sources.md#audit52)
+- [5-2 저장·보상 안정성 점검](open-questions-history.md#audit52) · [복구 및 수령 검증](log-2026-12-11.md#audit52) · [기준 버전](sources.md#audit52)
 
 - [5-1 후속 수정과 공간 정책](log-2026-12-11.md#sync52) · [저장 충돌](save-release-history.md#sync52) · [친구와 합치기](dust-growth-history.md#sync52) · [반짝이](currency-adventure-history.md#sync52) · [손님과 가구](room-furniture-history.md#sync52)
 
-- [5-1 정책 대조와 오류 재현](open-questions.md#audit51) · [검증 기록](log-2026-12-11.md#audit51) · [기준 버전](sources.md#audit51)
+- [5-1 정책 대조와 오류 재현](open-questions-history.md#audit51) · [검증 기록](log-2026-12-11.md#audit51) · [기준 버전](sources.md#audit51)
 
 - [4-8 나만의 별자리](room-furniture-history.md#sky48) · [화면](design/screens-history.md#sky48) · [검증](log-2026-12-11.md#sky48)
 
@@ -865,7 +866,7 @@
 - [공통 카드 5역할](design/components-history.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 c6b7e03](https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291) · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경. 실제 PC 및 390px 대표 화면 확인; 전수 하위/실기기 미검증.
 
 ### 2026-12-11 성장 완료와 배웅 선택 분리 (확정 · 테스트 적용)
-- [핵심 정책](dust-growth-history.md#player-choice-farewell) · [화면·엽서](design/screens-history.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [저장 QA](save-release-history.md#farewell-migration-qa) · [추가 결정](open-questions.md#farewell-open-review). 도감에서 동일 개체 다시 초대 확정·테스트 적용. [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
+- [핵심 정책](dust-growth-history.md#player-choice-farewell) · [화면·엽서](design/screens-history.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [저장 QA](save-release-history.md#farewell-migration-qa) · [추가 결정](open-questions-history.md#farewell-open-review). 도감에서 동일 개체 다시 초대 확정·테스트 적용. [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
 
 ### 2026-12-11 배웅 뒤 이어받은 별의 구분 (테스트판)
 - [성장·배웅](dust-growth.md) · [변경 기록](log.md). 기존 정책 유지, 자동 155/155, 실제 화면 미검증. 공개 미변경.
