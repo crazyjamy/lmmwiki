@@ -48,7 +48,7 @@
 | 표면 | `--color-surface-page` `#101216`, `--color-surface-panel` `#161A1F`, `--color-surface-raised` `#1F242A`, `--color-surface-tag` `#252A30` |
 | 반투명 표면 | `--color-glass-card` `#161A1FB0` (카드), `--color-glass-overlay` `#161A1FED` (팝업), `--color-glass-reading` `#161A1FF5` (설정·토스트), `--color-glass-surface` `#1F242ABF` (하단 메뉴) |
 | 글자와 포커스 | `--color-text-primary` `#EEF5FB`, `--color-text-secondary` `#A4ABB4`, `--color-text-disabled` `#8B939D`, `--color-focus` `#A9D1FF` |
-| 글꼴과 크기 | DM Sans → Noto Sans KR → sans-serif. 기본 16px 환경에서 `--text-caption` / `--text-meta` 11 / 12px, `--text-label` 13px, `--text-body` / `--text-body-large` 14 / 16px, `--text-title-small` / `--text-title` / `--text-title-large` 18 / 20 / 24px, `--text-heading` / `--text-heading-large` 28 / 32px. 장식 문자와 기호는 40–68px |
+| 글꼴과 크기 | Noto Sans KR → sans-serif, 이야기 본문은 Noto Serif KR → serif. 기본 16px 환경에서 `--text-caption` / `--text-meta` 11 / 12px, `--text-label` 13px, `--text-body` / `--text-body-large` 14 / 16px, `--text-title-small` / `--text-title` / `--text-title-large` 18 / 20 / 24px, `--text-heading` / `--text-heading-large` 28 / 32px. 장식 문자와 기호는 40–68px |
 | 여백과 크기 | `--size-reading-target` 2.75rem (44px), `--dialog-desktop-width` 40rem. 공통 간격은 4·8·12·16·24px이며 개별 화면의 예외는 컴포넌트별 선언을 참조합니다. 로컬 테스트판의 은하계 별 돌봄 패널 안쪽 상하 12px·좌우 16px, 도안 헤더 간격 12px·아래 10px, 도안 재료 행 간격 6px |
 | 모서리 | `--radius-tab` 0px, `--radius-field` 10px, `--radius-button` 12px, `--radius-card` 16px, `--radius-popup` 24px, `--radius-pill` 999px |
 | 반사와 깊이 | `--glass-backdrop` 5px 블러, `--glass-panel-sheen` 카드 그라데이션, `--glass-edge-light` 가장자리 반사, `--glass-card-shadow` 안쪽 1px, `--glass-floating-shadow` 안쪽 반사와 바깥 0 12px 32px −16px 그림자 |

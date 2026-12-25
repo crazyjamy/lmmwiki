@@ -462,9 +462,9 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 ### 32종 감정 검증 화면 (독립 테스트판)
 
-별 50종, Lv.3~5, 일반/선호 재생 및 감정/컨디션 4개 분류 선택(32종), 모션 감소, 목표/관측 시간 표시. 136px 초상과 190px 무대 높이 유지, 별 실루엣·상세 목록을 이동시키지 않는다. 실제 선물 소비 버튼이 아니라 검증용이며 결과 문구도 공통 임시 문구다. 플레이어용 화면에 감정 선택기를 그대로 노출하는 정책은 아니다. [원화](art-icons.md#emotion-library-32) · [모션](bond-history.md#star-emotion-motion) · 검증 화면 (주소 비공개).
+별 50종, Lv.3~5, 일반/선호 재생 및 감정/컨디션 4개 분류 선택(32종), 모션 감소, 목표/관측 시간 표시. 136px 초상과 190px 무대 높이 유지, 별 실루엣·상세 목록을 이동시키지 않는다. 실제 선물 소비 버튼이 아니라 검증용이며 결과 문구도 공통 임시 문구다. 플레이어용 화면에 감정 선택기를 그대로 노출하는 정책은 아니다. [원화](art-icons-history.md#emotion-library-32) · [모션](bond-history.md#star-emotion-motion) · 검증 화면 (주소 비공개).
 
-2026-12-10 테스트판 · 선물 모션과 기존 쓰다듬기의 눈 압축 제거. [공통 눈 표정 원화 기준](art-icons.md#star-eye-curves). 모션 소요 시간, 재화/성장/저장 정책 변경 없음. 실제 재생 시간·모바일 시각은 미검증.
+2026-12-10 테스트판 · 선물 모션과 기존 쓰다듬기의 눈 압축 제거. [공통 눈 표정 원화 기준](art-icons-history.md#star-eye-curves). 모션 소요 시간, 재화/성장/저장 정책 변경 없음. 실제 재생 시간·모바일 시각은 미검증.
 
 <a id="public-expedition-scroll"></a>
 
@@ -790,7 +790,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 ### 2026-12-10 · 선물 및 설치물 꾸미기 모바일 UI (검토 중)
 
-기준: [테스트판 49c14fa의 실제 별 상세·설치물 상세](https://github.com/crazyjamy/dustgame/blob/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web/dust.mjs), [경제/대사](../currency-adventure-history.md#gift-economy-simulation), [장식 원화](art-icons.md#ornament-design-sheet). 기존 헤더·팝업 스크롤·44px 터치 기준과 기존 14/16/18px 계층 유지. 360px 정적 시안이며 재고는 예시, 실제 플레이 화면 캡처가 아니다.
+기준: [테스트판 49c14fa의 실제 별 상세·설치물 상세](https://github.com/crazyjamy/dustgame/blob/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web/dust.mjs), [경제/대사](../currency-adventure-history.md#gift-economy-simulation), [장식 원화](art-icons-history.md#ornament-design-sheet). 기존 헤더·팝업 스크롤·44px 터치 기준과 기존 14/16/18px 계층 유지. 360px 정적 시안이며 재고는 예시, 실제 플레이 화면 캡처가 아니다.
 
 ![선물 UI](assets/ornaments/gift-ui.svg)
 

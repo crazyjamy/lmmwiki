@@ -136,7 +136,7 @@
 
 - [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#screen-collection) · [상점 혜택 색상](design/color.md#shop-benefits)
 
-  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227) · [별 상세의 표시 순서](design/screens.md#screen-detail)
+  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons-history.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons-history.md#가구-원화와-언어-선택--테스트판-227) · [별 상세의 표시 순서](design/screens.md#screen-detail)
 
 - [기초 토큰](design/tokens.md)
 
@@ -166,7 +166,7 @@
 
   모아·루미·나리의 모습과 표정, 반응 조건, 새 장면에 넣는 순서
 
-- [원화와 아이콘](design/art-icons.md)
+- [원화와 아이콘](design/art-icons.md) · [원화 이력](design/art-icons-history.md)
 
   별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스
 
@@ -231,6 +231,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [원화와 아이콘](design/art-icons.md)을 공개 82 그림표와 함께 다시 정리 · [원화 이력 분리](design/art-icons-history.md)
 - 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
 - 2026-12-25 · [나리의 미션 정책](nari-missions.md)을 공개 82에 맞춰 다시 정리 · [변경 이력 분리](nari-missions-history.md)
 - 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history.md#public82)
@@ -861,17 +862,17 @@
 
 **2026-12-11 테스트 승인 및 구현** · [감정 발생 조건](dust-growth-history.md#live-emotion-policy) · [모션 충돌 정책](design/bond-history.md#live-motion-policy) · [선물 및 재료](currency-adventure-history.md#gift-live-test) · [장식 23종](room-furniture-history.md#variant-live-test) · [검증 및 배포](log-2026-12-11.md#dec11-life-test). 공개판 정책은 이전 기준 유지.
 
-**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons.md#emotion-library-32) · [별 표정 모션](design/bond-history.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth-history.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure-history.md#surplus-material-audit) · [기록 탭 4상태](design/screens-history.md#record-tab-states).
+**2026-12-10 오늘의 스레드 통합 기준** · [공개/테스트/검토 정책 및 다음 검증](log-2026-12-01.md#dec10-thread-policy) · [32종 표정 디자인 시트](design/art-icons-history.md#emotion-library-32) · [별 표정 모션](design/bond-history.md#star-emotion-motion) · [감정의 게임 적용 범위](dust-growth-history.md#star-emotion-policy) · [재료·장식 상세안](currency-adventure-history.md#surplus-material-audit) · [기록 탭 4상태](design/screens-history.md#record-tab-states).
 
-2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons.md#eye-expression-benchmark).
+2026-12-10 테스트판 · [32종 감정·컨디션 및 성격별 모션](design/art-icons-history.md#eye-expression-benchmark).
 
-2026-12-10 테스트판 · [반달 눈 라운딩 및 성격별 5감정](design/art-icons.md#eye-expression-benchmark).
+2026-12-10 테스트판 · [반달 눈 라운딩 및 성격별 5감정](design/art-icons-history.md#eye-expression-benchmark).
 
-2026-12-10 테스트판 · [성격별 일반/선호 선물 표정 및 4단계 모션](design/art-icons.md#eye-expression-benchmark).
+2026-12-10 테스트판 · [성격별 일반/선호 선물 표정 및 4단계 모션](design/art-icons-history.md#eye-expression-benchmark).
 
-검토 중 · [눈 표정 벤치마킹 및 성격별 일반/선호 표정 시안](design/art-icons.md#eye-expression-benchmark).
+검토 중 · [눈 표정 벤치마킹 및 성격별 일반/선호 표정 시안](design/art-icons-history.md#eye-expression-benchmark).
 
-2026-12-10 테스트판 · [별 눈 표정 및 깜빡임 공통 원화 개선](design/art-icons.md#star-eye-curves).
+2026-12-10 테스트판 · [별 눈 표정 및 깜빡임 공통 원화 개선](design/art-icons-history.md#star-eye-curves).
 
 검토 중 · [별 선물 반응 모션 검증용 화면](design/screens-history.md#gift-motion-preview).
 
@@ -881,7 +882,7 @@
 
 검토 중 · [재료 경제 시뮬레이션](currency-adventure-history.md#gift-economy-simulation) · [전체 50종 선물 대사와 반응](currency-adventure-history.md#gift-voices-50).
 
-검토용 디자인 가이드 · [설치물 23종 기본·기존·신규 장식 비교 시트](design/art-icons.md#ornament-design-sheet).
+검토용 디자인 가이드 · [설치물 23종 기본·기존·신규 장식 비교 시트](design/art-icons-history.md#ornament-design-sheet).
 
 검토 중 · [50종 별·23종 설치물 전수 검토 및 상세 정책안](currency-adventure-history.md#surplus-material-audit).
 
@@ -905,7 +906,7 @@
 
 2026-12-10 공개판 · [비활성 면 버튼 가독성 및 상점 설치물 원화](design/components-history.md#flat-action-buttons).
 
-2026-12-10 공개판 · [별 위 수령용 골드 24px](design/art-icons.md#collectible-gold-size).
+2026-12-10 공개판 · [별 위 수령용 골드 24px](design/art-icons-history.md#collectible-gold-size).
 
 2026-12-10 공개판 · [설치물 획득 퀘스트 개별 팝업](design/components-history.md#furniture-unlock-detail).
 
@@ -915,7 +916,7 @@
 
 2026-12-09 공개판 · [모아 태양 불꽃형](design/fairies-art-history.md#moa-solar-flame) · [게임 사용법·첫 방문 안내 UX](design/components.md#first-visit-guide).
 
-2026-12-09 공개판 · [별 위 수령용 골드 원화](design/art-icons.md#collectible-gold).
+2026-12-09 공개판 · [별 위 수령용 골드 원화](design/art-icons-history.md#collectible-gold).
 
 2026-12-09 공개 브랜치 · [루미·모아·나리 공통 원화 및 이전·컨셉 비교](design/fairies-art-history.md#fairy-portraits).
 
@@ -989,7 +990,7 @@
 
 [목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
 
-[모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing.md#hierarchy) · [명도와 간격](design/type-spacing.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
+[모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons-history.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons-history.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons-history.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing.md#hierarchy) · [명도와 간격](design/type-spacing.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
 [루미의 탐험·발견 정책](currency-adventure-history.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design/screens-history.md#nari-lumi-tabs)
 

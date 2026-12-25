@@ -51,12 +51,12 @@
 <tr>
 <td>잉여 재료 선물/꾸미기</td>
 <td>기획 검토</td>
-<td><a href="currency-adventure-history.html#gift-economy-simulation">50종 선호·100개 대사·23종 장식·경제 시뮬레이션</a>, <a href="design/screens-history.html#gift-ornament-ui-review">화면</a>, <a href="design/art-icons.html#ornament-design-sheet">외형</a></td>
+<td><a href="currency-adventure-history.html#gift-economy-simulation">50종 선호·100개 대사·23종 장식·경제 시뮬레이션</a>, <a href="design/screens-history.html#gift-ornament-ui-review">화면</a>, <a href="design/art-icons-history.html#ornament-design-sheet">외형</a></td>
 </tr>
 <tr>
 <td>선물 및 32종 감정</td>
 <td>독립 테스트판 적용</td>
-<td><a href="design/art-icons.html#emotion-library-32">감정 원화</a>, <a href="design/bond-history.html#star-emotion-motion">모션 및 접근성</a>, <a href="dust-growth-history.html#star-emotion-policy">게임 적용 범위</a></td>
+<td><a href="design/art-icons-history.html#emotion-library-32">감정 원화</a>, <a href="design/bond-history.html#star-emotion-motion">모션 및 접근성</a>, <a href="dust-growth-history.html#star-emotion-policy">게임 적용 범위</a></td>
 </tr>
 <tr>
 <td>실제 게임의 모든 일상 감정</td>
@@ -69,15 +69,15 @@
 <h2 id="2026-12-10--32종-감정컨디션-표정-확대-테스트판"><span class="heading-date">2026-12-10</span>32종 감정·컨디션 표정 확대 (테스트판)</h2>
 <p>별 50종·Lv.3~5에 공통 32종 감정/컨디션 확장. 긍정·애착 8(기쁨, 환희, 웃김, 애정, 뿌듯함, 고마움, 안도, 편안함), 호기심·사고 7(놀람, 호기심, 경이로움, 혼란, 집중, 의심, 기대), 컨디션 6(졸림, 피곤함, 늘어짐, 지루함, 하품, 잠듦), 불편·슬픔 11(슬픔, 실망, 외로움, 걱정, 두려움, 민망함, 수줍음, 화남, 짜증, 싫음, 울먹임). <a href="https://link.springer.com/article/10.3758/s13428-013-0421-3">기본 감정 및 FACS 참고 연구</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/28874542/">Cowen &amp; Keltner 27개 경험 범주 연구</a> 참고; 별 표정은 독자 디자인, 신체 컨디션 별도 분류. 눈과 입 연속 보간 유지, 눈썹 기울기·눈물·볼·광택도 연속 보간. 감정별 몸 동작 및 성격별 진폭, 1450ms/감소 0ms. 50×3×32=4800 조합 연속성·복귀 검사, 대표 별 32종 정적 렌더 비교, npm test 129/129. 실제 모바일 재생은 미검증. 감정은 독립 검증 전용으로 기존 선물 결과·저장·경제·공개판 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/91d600a0a229c909700c2c4698b6035d225056ec">테스트 커밋</a>.</p>
 <h2 id="2026-12-10--반달-눈-라운딩과-성격별-5감정-테스트판"><span class="heading-date">2026-12-10</span>반달 눈 라운딩과 성격별 5감정 (테스트판)</h2>
-<p>반달 눈의 폭·높이·곡률 및 끝 라운딩을 조정하고, 기쁨·놀람·슬픔·수줍음·편안함 5종을 실제 별 50종의 성격에 연결. 눈·입·시선·볼·광택·몸 반응을 조합하며 중립에서 목표 표정으로 연속 보간하고 복귀. 감정 검증 1450ms/감소 0ms, 기존 일반/선호 선물 시간과 보상 정책 유지. 슬픔은 독립 감정 검증이며 선물 실패·패널티 없음. 대표 5종×5감정 실제 원화 정적 렌더, 전체 128개 자동 테스트 통과. 실제 모바일 재생 및 FPS 미검증; 기존 쓰다듬기·경제·저장·공개판 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/702c54eeb0e4df69205e757808ca4632094ae01e">테스트 커밋</a>. <a href="design/art-icons.html#eye-expression-benchmark">원화 기준</a>.</p>
+<p>반달 눈의 폭·높이·곡률 및 끝 라운딩을 조정하고, 기쁨·놀람·슬픔·수줍음·편안함 5종을 실제 별 50종의 성격에 연결. 눈·입·시선·볼·광택·몸 반응을 조합하며 중립에서 목표 표정으로 연속 보간하고 복귀. 감정 검증 1450ms/감소 0ms, 기존 일반/선호 선물 시간과 보상 정책 유지. 슬픔은 독립 감정 검증이며 선물 실패·패널티 없음. 대표 5종×5감정 실제 원화 정적 렌더, 전체 128개 자동 테스트 통과. 실제 모바일 재생 및 FPS 미검증; 기존 쓰다듬기·경제·저장·공개판 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/702c54eeb0e4df69205e757808ca4632094ae01e">테스트 커밋</a>. <a href="design/art-icons-history.html#eye-expression-benchmark">원화 기준</a>.</p>
 <h2 id="2026-12-10--선물-표정-연속-모션-개선-테스트판"><span class="heading-date">2026-12-10</span>선물 표정 연속 모션 개선 (테스트판)</h2>
-<p>단계별 SVG 재생성 대신 동일 눈/입 폐곡선 제어점 연속 보간, 볼/눈 광택 투명도 보간 및 구간별 몸 easing 적용. 기존 1.10/1.45초와 감소 설정 유지. 전체 50종×3레벨×2종 매 1ms 숫자 검사, 대표 5종 7시점 정적 렌더 검토. npm test 127/127(실패/건너뜀 0). <a href="https://github.com/crazyjamy/dustgame/commit/8eef330f685bc9e4fc1a2225c92b1d9116dd1a73">테스트 커밋</a>, Vercel success. 실제 모바일 재생 미검증, 기존 쓰다듬기 및 공개판 미변경. <a href="design/art-icons.html#eye-expression-benchmark">원화 기준</a>.</p>
+<p>단계별 SVG 재생성 대신 동일 눈/입 폐곡선 제어점 연속 보간, 볼/눈 광택 투명도 보간 및 구간별 몸 easing 적용. 기존 1.10/1.45초와 감소 설정 유지. 전체 50종×3레벨×2종 매 1ms 숫자 검사, 대표 5종 7시점 정적 렌더 검토. npm test 127/127(실패/건너뜀 0). <a href="https://github.com/crazyjamy/dustgame/commit/8eef330f685bc9e4fc1a2225c92b1d9116dd1a73">테스트 커밋</a>, Vercel success. 실제 모바일 재생 미검증, 기존 쓰다듬기 및 공개판 미변경. <a href="design/art-icons-history.html#eye-expression-benchmark">원화 기준</a>.</p>
 <h2 id="2026-12-10--성격별-선물-표정-개선-테스트판"><span class="heading-date">2026-12-10</span>성격별 선물 표정 개선 (테스트판)</h2>
-<p>사용자 승인에 따라 다섯 성격별 일반/선호 표정 10조합 및 움브라 윙크 예외를 독립 선물 검증 화면에 구현. 실제 게임 원화, 기존 몸 동작, 1.10/1.45초 유지, 4단계 얼굴 변화와 평소 얼굴 복귀, 감소 설정 0초. 50종 일반/선호 차이 및 단계 경계 자동 검사, npm test 126/126 통과(실패/건너뜀 0). <a href="https://github.com/crazyjamy/dustgame/commit/fb683020151b29d1099b427007a6ffc7e274a427">테스트 커밋</a>, Vercel success 확인. 실제 모바일 모션 미검증(기존 인증 제한), 공개판·기존 쓰다듬기·재료/저장 변동 없음. <a href="design/art-icons.html#eye-expression-benchmark">원화 기준</a>.</p>
+<p>사용자 승인에 따라 다섯 성격별 일반/선호 표정 10조합 및 움브라 윙크 예외를 독립 선물 검증 화면에 구현. 실제 게임 원화, 기존 몸 동작, 1.10/1.45초 유지, 4단계 얼굴 변화와 평소 얼굴 복귀, 감소 설정 0초. 50종 일반/선호 차이 및 단계 경계 자동 검사, npm test 126/126 통과(실패/건너뜀 0). <a href="https://github.com/crazyjamy/dustgame/commit/fb683020151b29d1099b427007a6ffc7e274a427">테스트 커밋</a>, Vercel success 확인. 실제 모바일 모션 미검증(기존 인증 제한), 공개판·기존 쓰다듬기·재료/저장 변동 없음. <a href="design/art-icons-history.html#eye-expression-benchmark">원화 기준</a>.</p>
 <h2 id="2026-12-10--눈-표정-벤치마킹-및-감정별-시안-검토-중"><span class="heading-date">2026-12-10</span>눈 표정 벤치마킹 및 감정별 시안 (검토 중)</h2>
-<p>50종 선물 face 지정 전수 검사에서 일반/선호 동일 face 및 CSS 4가지 실질 눈 상태로 수렴 확인. 다마고치, Slime Rancher, Kirby 및 인터랙티브 마스코트 사례의 표현 원리를 참고하여 5개 성격의 실제 별 원화에 일반/선호 표정 10개와 기존 표정 5개를 비교하는 정적 시안 작성. <a href="design/art-icons.html#eye-expression-benchmark">디자인 가이드</a>. 신규 표정 모션 및 실제 모바일 미검증, 게임 변경 없음.</p>
+<p>50종 선물 face 지정 전수 검사에서 일반/선호 동일 face 및 CSS 4가지 실질 눈 상태로 수렴 확인. 다마고치, Slime Rancher, Kirby 및 인터랙티브 마스코트 사례의 표현 원리를 참고하여 5개 성격의 실제 별 원화에 일반/선호 표정 10개와 기존 표정 5개를 비교하는 정적 시안 작성. <a href="design/art-icons-history.html#eye-expression-benchmark">디자인 가이드</a>. 신규 표정 모션 및 실제 모바일 미검증, 게임 변경 없음.</p>
 <h2 id="2026-12-10--별-눈-표정-곡선-개선-테스트판"><span class="heading-date">2026-12-10</span>별 눈 표정 곡선 개선 (테스트판)</h2>
-<p>사용자 피드백에 따라 기존 세로 압축 방식 제거, 공통 눈 SVG에서 타원/감은 눈/눈웃음·윙크를 독립 곡선으로 표시. 선물 검증 및 기존 쓰다듬기·행복·휴식·깜빡임 개선, 기쁜 동안만 미소 표시. 50종×5레벨 원화 마크업 검사 및 실제 3종 정적 SVG 시각 검토. npm test 125개 통과(실패/건너뜀 0), 변경분 일치 및 Vercel success 확인. 이전 Vercel 인증 및 로컬 브라우저 제약으로 실제 모바일 모션 미검증. 공개 및 게임 경제·저장 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/22f9b31edb6c6165c9c3ecb66d0485d9a72b9905">테스트 커밋</a> · <a href="design/art-icons.html#star-eye-curves">원화 기준</a>.</p>
+<p>사용자 피드백에 따라 기존 세로 압축 방식 제거, 공통 눈 SVG에서 타원/감은 눈/눈웃음·윙크를 독립 곡선으로 표시. 선물 검증 및 기존 쓰다듬기·행복·휴식·깜빡임 개선, 기쁜 동안만 미소 표시. 50종×5레벨 원화 마크업 검사 및 실제 3종 정적 SVG 시각 검토. npm test 125개 통과(실패/건너뜀 0), 변경분 일치 및 Vercel success 확인. 이전 Vercel 인증 및 로컬 브라우저 제약으로 실제 모바일 모션 미검증. 공개 및 게임 경제·저장 미변경. <a href="https://github.com/crazyjamy/dustgame/commit/22f9b31edb6c6165c9c3ecb66d0485d9a72b9905">테스트 커밋</a> · <a href="design/art-icons-history.html#star-eye-curves">원화 기준</a>.</p>
 <h2 id="2026-12-10--선물-반응-모션-프로토타입-테스트판-검토-중"><span class="heading-date">2026-12-10</span>선물 반응 모션 프로토타입 (테스트판 검토 중)</h2>
 <p>50종 실제 원화 기반 독립 모션 검증 화면, 일반 1,100ms/선호 1,450ms/감소 0ms, 실제 측정 표시 구현. npm test 123개 통과, 실패·건너뜀 0. <a href="https://github.com/crazyjamy/dustgame/commit/04b0ea1fd77211aca5a5087562d2147ddb21c0a4">테스트 커밋</a> Vercel success. 실제 재생 관측은 인증 보호 및 로컬 브라우저 부재로 미완료. 모션 검증 외 기존 게임/저장/재화/공개판 미변경. <a href="design/screens-history.html#gift-motion-preview">검증 가이드</a>.</p>
 <h2 id="2026-12-10--탐험-기록-스크롤-공개-배포"><span class="heading-date">2026-12-10</span>탐험 기록 스크롤 공개 배포</h2>
@@ -89,7 +89,7 @@
 <h2 id="2026-12-10--재료-경제-및-별-선물-콘텐츠-전수-검토-검토-중"><span class="heading-date">2026-12-10</span>재료 경제 및 별 선물 콘텐츠 전수 검토 (검토 중)</h2>
 <p>실제 탐험 엔진 3개 목적지 각 5회 수령을 확인, 기존·신규 제작 합계 109개 및 7일 재료 수급/소비 시나리오 계산. 별 50종 ID, 실제 성격·대표 대사·전용 모션을 대조해 일반/선호 대사 총 100개와 반응을 작성. <a href="currency-adventure-history.html#gift-economy-simulation">경제 시뮬레이션</a> · <a href="currency-adventure-history.html#gift-voices-50">대사/반응</a>. 신규 기능 미구현, 기존 게임 및 공개판 미변경.</p>
 <h2 id="2026-12-10--설치물-장식-디자인-시트-및-가이드-검토용"><span class="heading-date">2026-12-10</span>설치물 장식 디자인 시트 및 가이드 (검토용)</h2>
-<p>실제 게임 SVG 기본 원화 23종과 기존 장식 23종에 신규 장식 레이어 23종을 설계하여 확대/36px 축소 비교 시트 3장 및 신규 SVG path 데이터를 위키에 저장했다. 기존 디자인 토큰, 실루엣, 기능 유지와 모바일 검증 기준을 <a href="design/art-icons.html#ornament-design-sheet">원화 가이드</a>에 정립했다. 시트 렌더링 및 시각 검토 완료, 게임 코드·보상 정책·공개판 미변경.</p>
+<p>실제 게임 SVG 기본 원화 23종과 기존 장식 23종에 신규 장식 레이어 23종을 설계하여 확대/36px 축소 비교 시트 3장 및 신규 SVG path 데이터를 위키에 저장했다. 기존 디자인 토큰, 실루엣, 기능 유지와 모바일 검증 기준을 <a href="design/art-icons-history.html#ornament-design-sheet">원화 가이드</a>에 정립했다. 시트 렌더링 및 시각 검토 완료, 게임 코드·보상 정책·공개판 미변경.</p>
 <h2 id="2026-12-10--잉여-탐험-재료-활용-데이터-전수-점검-검토-중"><span class="heading-date">2026-12-10</span>잉여 탐험 재료 활용 데이터 전수 점검 (검토 중)</h2>
 <p>50종 캐릭터, 5종 성격, 20+3종 설치물·23종 장식, 3종 재료 수급·장식 비용 및 성장·합치기·관측 완료 상태를 실제 소스와 대조했다. <a href="currency-adventure-history.html#surplus-material-audit">전체 대상 매핑 및 상세 정책안</a>. 게임 코드 및 확정 정책 변경 없음.</p>
 <p><a id="expedition-journal-limit"></a></p>
@@ -1098,7 +1098,7 @@
 <h2 id="2026-12-03--팝업-섹션의-순차-등장-기준-정리"><span class="heading-date">2026-12-03</span>팝업 섹션의 순차 등장 기준 정리</h2>
 <p>프로젝트 담당자의 요청으로 등장 시간·곡선, 시작 간격, 최대 지연, 불투명도와 이동 거리를 역할 토큰으로 정리했다. 테스트판의 기본 시간표와 동작 줄이기 기준을 디자인 가이드에 기록했다. <a href="design/motion.html#popup-section-motion">팝업 섹션 모션</a> · <a href="sources.html#popup-section-motion-source">원본과 검증 범위</a></p>
 <h2 id="2026-12-03--공개-게임의-코드에셋-재사용-조건-반영"><span class="heading-date">2026-12-03</span>공개 게임의 코드·에셋 재사용 조건 반영</h2>
-<p>공개 게임의 라이선스에 맞춰 자체 제작물의 사전 허락 조건과 Material Shapes를 참고한 범위를 정리했다. <a href="design/art-icons.html#game-licenses">게임 라이선스 안내</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/47009100691">게임 배포 기록</a></p>
+<p>공개 게임의 라이선스에 맞춰 자체 제작물의 사전 허락 조건과 Material Shapes를 참고한 범위를 정리했다. <a href="design/art-icons-history.html#game-licenses">게임 라이선스 안내</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/47009100691">게임 배포 기록</a></p>
 <h2 id="2026-12-03--가구-장식-도안-그림-보관"><span class="heading-date">2026-12-03</span>가구 장식 도안 그림 보관</h2>
 <p>게임 저장소에 커밋되지 않고 남아 있던 가구 장식 전후 비교 그림 2개를 위키 원본 폴더로 옮기고 출처에 연결했다. <a href="sources.html">자료 목록</a> · <a href="room-furniture-history.html#furniture-customization">방과 가구</a></p>
 <h2 id="2026-12-03--솔라유로파-이야기-공개판-반영"><span class="heading-date">2026-12-03</span>솔라·유로파 이야기 공개판 반영</h2>

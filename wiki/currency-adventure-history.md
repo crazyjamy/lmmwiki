@@ -883,7 +883,7 @@ Lv.3 이상 보관/탐험 중이 아닌 별의 상세에서 탐험 재료 한 �
 
 저장: 신규 `starGifts` 버전 1, 종 취향 공개 여부와 개체별 날짜 및 최초/선호 기억 분리. 합칠 때 최근 선물 날짜와 최초 기억을 보존, 떠난 별의 역사 보존, 신규 개체에 같은 날 중복 제한을 상속. 저장 실패 시 재료/기록 롤백, 다중 탭 충돌 시 최신 저장 보호. 기존 저장의 재화/진행 유지. [설치물 꾸미기](room-furniture-history.md#variant-live-test).
 
-2026-12-10 통합 기준: 신규 직접 탐사 진입 중지는 공개, 기록 비노출과 30개 상세 저장 상한은 테스트 승인 상태이며 공개는 통합 기록 5개씩 더 보기만 반영. [공개/테스트 비교](save-release-history.md#dec10-release-matrix). 선물·장식·선호 재료·100개 대사는 기존 상세안을 최신 검토안으로 사용한다. 이전 ‘장식 1~2종/특별 외형/소유 직후 해금’ 초기 아이디어보다 [Lv.2·23종 각각 1개·신규 외형 재료 3개·별모빌 제외 상세안](#surplus-material-audit)을 우선 검토하되 승인 전 실제 경제를 변경하지 않는다. [32종 표정](design/art-icons.md#emotion-library-32)은 독립 모션 구현으로만 연결되며 선물 소비, 선호 발견, 보상 및 저장 시스템은 미구현. 화남·싫음·슬픔 등은 선물을 잘못 준 결과로 사용하지 않는다. 생계형 재료 소비/의무화 없는 선택적 애착 활동을 원칙으로 한다.
+2026-12-10 통합 기준: 신규 직접 탐사 진입 중지는 공개, 기록 비노출과 30개 상세 저장 상한은 테스트 승인 상태이며 공개는 통합 기록 5개씩 더 보기만 반영. [공개/테스트 비교](save-release-history.md#dec10-release-matrix). 선물·장식·선호 재료·100개 대사는 기존 상세안을 최신 검토안으로 사용한다. 이전 ‘장식 1~2종/특별 외형/소유 직후 해금’ 초기 아이디어보다 [Lv.2·23종 각각 1개·신규 외형 재료 3개·별모빌 제외 상세안](#surplus-material-audit)을 우선 검토하되 승인 전 실제 경제를 변경하지 않는다. [32종 표정](design/art-icons-history.md#emotion-library-32)은 독립 모션 구현으로만 연결되며 선물 소비, 선호 발견, 보상 및 저장 시스템은 미구현. 화남·싫음·슬픔 등은 선물을 잘못 준 결과로 사용하지 않는다. 생계형 재료 소비/의무화 없는 선택적 애착 활동을 원칙으로 한다.
 
 검토 중 · [선물하기·장식 변경 모바일 시안과 UI 상태 표](design/screens-history.md#gift-ornament-ui-review). 경제/선호 정책안의 화면 연결이며 새로운 확정 정책은 아님.
 
@@ -891,7 +891,7 @@ Lv.3 이상 보관/탐험 중이 아닌 별의 상세에서 탐험 재료 한 �
 
 ### 2026-12-10 · 탐험 재료 경제 시뮬레이션 및 선물 콘텐츠 (검토 중)
 
-기준: [실제 테스트판 49c14fa](https://github.com/crazyjamy/dustgame/tree/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web)의 `star-trips.mjs`, `dust-data.mjs`, `dust-life.mjs`, `dust-character.mjs`, `furniture-designs.mjs`, [신규 SVG 디자인](design/art-icons.md#ornament-design-sheet). 기존 정책은 유지하며 아래 수치는 실제 이용자 통계가 아닌 가정 기반 시뮬레이션. 각 목적지 지정 탐험 5회씩 실제 depart/collectTrip 실행: 해당 stock 각각 5개, 중복 재료 없음. 별 50종 ID와 대사 50행 1:1 대조, 선호 암석20/감람석15/현무암15, 성격 각10종 확인.
+기준: [실제 테스트판 49c14fa](https://github.com/crazyjamy/dustgame/tree/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web)의 `star-trips.mjs`, `dust-data.mjs`, `dust-life.mjs`, `dust-character.mjs`, `furniture-designs.mjs`, [신규 SVG 디자인](design/art-icons-history.md#ornament-design-sheet). 기존 정책은 유지하며 아래 수치는 실제 이용자 통계가 아닌 가정 기반 시뮬레이션. 각 목적지 지정 탐험 5회씩 실제 depart/collectTrip 실행: 해당 stock 각각 5개, 중복 재료 없음. 별 50종 ID와 대사 50행 1:1 대조, 선호 암석20/감람석15/현무암15, 성격 각10종 확인.
 
 #### 재료 경제
 
@@ -989,7 +989,7 @@ Lv.3 이상 보관/탐험 중이 아닌 별의 상세에서 탐험 재료 한 �
 
 ### 2026-12-10 · 전체 별 및 설치물 데이터 기반 재료 활용 상세안 (검토 중)
 
-검토용 [전체 23종 설치물 장식 디자인 시트 및 원화 기준](design/art-icons.md#ornament-design-sheet) 작성 완료. 신규 아트 레이어는 검토용, 게임 구현은 미진행.
+검토용 [전체 23종 설치물 장식 디자인 시트 및 원화 기준](design/art-icons-history.md#ornament-design-sheet) 작성 완료. 신규 아트 레이어는 검토용, 게임 구현은 미진행.
 
 기준: [테스트 게임 소스 49c14fa](https://github.com/crazyjamy/dustgame/tree/49c14fa1c3d0b0c4b5c1e903fe079a6ecaea6f70/web). 데이터 모듈 DUSTS, personality, CHARACTERS, PET_REACTIONS, FURNITURE, designs, destinations, designLevel, mergeDust, star-lifecycle 실제 실행으로 전수 대조. 50종, 성격 5종 각 10종, 고유 행동 프로필 5종(솔라/움브라/로제타/네뷸라/리라), 쓰다듬기 전용 반응 3종(로제타/아이오/베가). 기본 설치물 20종+탐험 제작 3종에 장식 23개; 귀가의 별모빌은 별도 특별 보상(1차 제외). 선호 설치물은 기존 10종에만 배정.
 

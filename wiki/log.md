@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-25 · 원화와 아이콘을 공개 82 그림표로 재정리
+
+[원화와 아이콘](design/art-icons.md)에 별, 설치물, 재료, 골드, 조작 아이콘의 현재 기준과 새로 그리는 순서만 남겼다. 공개 82 코드로 만든 그림표 네 장을 넣었다. 이전 본문은 [원화 이력](design/art-icons-history.md)으로 옮겼다. 공개 여부가 ‘미확인’이던 별빛 분광기와 궤도 실험실의 장식 수정은 공개판에 있음을 확인했다. [기초 토큰](design/tokens.md)의 글꼴에서 이미 빠진 DM Sans를 지웠다. 게임은 바꾸지 않았다. [대조 기록](sources.md#art-guide)
+
 ## 2026-12-25 · 주간 UX 로드맵을 지금 상태와 남은 일로 재정리
 
 [주간 UX 로드맵](ux-roadmap.md)에 14개 단계의 상태, 남은 실기기 확인, 결정을 기다리는 제안, 운영 원칙만 남겼다. 이전 본문은 [단계별 결과](ux-roadmap-history.md)로 옮겼다. 위키에 없던 [12단계 성능 측정](ux-roadmap-history.md#ux12)과 [13단계 통합 검수](ux-roadmap-history.md#ux13) 결과를 추가했다. 새 정책 결정과 게임 변경은 없다. [대조 기록](sources.md#roadmap-guide)
@@ -974,7 +978,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 여섯 별의 고유 재질 비교 3-7-4단계
 
-[여섯 별의 재질](design/bond-study-history.md#star-materials)을 같은 자세에서 기존 발광, 공통 음영, 고유 재질로 바꿔 볼 수 있게 했다. [재질별 표현](design/art-icons.md#star-material-guide) · [제작과 측정 근거](sources.md#star-material-source) · 게임 미변경.
+[여섯 별의 재질](design/bond-study-history.md#star-materials)을 같은 자세에서 기존 발광, 공통 음영, 고유 재질로 바꿔 볼 수 있게 했다. [재질별 표현](design/art-icons-history.md#star-material-guide) · [제작과 측정 근거](sources.md#star-material-source) · 게임 미변경.
 
 ## 2026-12-22 · 솔라 원근감과 그림자 비교 3-7-3단계
 
@@ -1029,7 +1033,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-21 · 여섯 별의 외형별 모션 비교 3단계
 
-[솔라와 다섯 별](design/bond-study-history.md#star-shapes)의 몸과 표정에 같은 감정 5종을 적용했다. 해왕성의 볼 위치를 보정했다. [원화 기준](design/art-icons.md#shape-fit) · [검사 범위](sources.md#shape-motion-source) · 위키 시안만 변경했다.
+[솔라와 다섯 별](design/bond-study-history.md#star-shapes)의 몸과 표정에 같은 감정 5종을 적용했다. 해왕성의 볼 위치를 보정했다. [원화 기준](design/art-icons-history.md#shape-fit) · [검사 범위](sources.md#shape-motion-source) · 위키 시안만 변경했다.
 
 ## 2026-12-21 · 솔라 표시 크기 비교 2단계
 
@@ -1073,7 +1077,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-21 · 솔라 눈웃음과 감은 눈 수정
 
-[위키 예시](design/bond-study-history.md#solar-demo)에서 눈을 감는 12종의 선 굵기와 끝 모양을 맞췄다. [표정별 차이](design/art-icons.md#face-variants-21) · [요청](sources.md#solar-demo-source)
+[위키 예시](design/bond-study-history.md#solar-demo)에서 눈을 감는 12종의 선 굵기와 끝 모양을 맞췄다. [표정별 차이](design/art-icons-history.md#face-variants-21) · [요청](sources.md#solar-demo-source)
 
 ## 2026-12-21 · 솔라 시선과 감정색 비교
 
@@ -1081,7 +1085,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-21 · 솔라 예시의 입 모양 수정
 
-[솔라 32종 예시](design/bond-study-history.md#solar-demo)에서 기본 미소와 다문 입을 끝이 둥근 선으로 바꿨다. 웃음의 크기와 입꼬리 각도는 [표정별 기준](design/art-icons.md#face-variants-21)에 정리했다. [참고 자료](sources.md#solar-demo-source)
+[솔라 32종 예시](design/bond-study-history.md#solar-demo)에서 기본 미소와 다문 입을 끝이 둥근 선으로 바꿨다. 웃음의 크기와 입꼬리 각도는 [표정별 기준](design/art-icons-history.md#face-variants-21)에 정리했다. [참고 자료](sources.md#solar-demo-source)
 
 ## 2026-12-21 · 솔라의 32가지 표정에 몸짓 연결
 
@@ -1089,7 +1093,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-21 · 별의 표정과 몸짓 개선안 정리
 
-[참고 그림과 코드](sources.md#star-expression-21)를 바탕으로 [표정 6쌍](design/art-icons.md#face-variants-21)과 [선호 선물 1,450ms 반응 시안](design/bond-study-history.md#star-timing-21)을 연결했다. 디자인 검토용으로 게임과 공개 기준은 변경하지 않았다.
+[참고 그림과 코드](sources.md#star-expression-21)를 바탕으로 [표정 6쌍](design/art-icons-history.md#face-variants-21)과 [선호 선물 1,450ms 반응 시안](design/bond-study-history.md#star-timing-21)을 연결했다. 디자인 검토용으로 게임과 공개 기준은 변경하지 않았다.
 
 ## 2026-12-21 · 루미 탭 키보드 조작과 재화 검사
 
