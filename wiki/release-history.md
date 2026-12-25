@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public83"></a>
+
+## 2026-12-25 · 공개 83 · 큰 행동 버튼과 보관함 카드 여백 (QA-032·QA-033)
+
+프로젝트 담당자 승인으로 [QA-032](qa-2026-12.md#closed-qa-032-2026-12-25)와 [QA-033](qa-2026-12.md#closed-qa-033-2026-12-25) 수정을 공개했다. 역할 없이 기본 크기로 그려지던 전체 폭 버튼 일곱 곳(도감 성장 단서, 두 별 꺼내기·합치기, 재료 조합하러 가기, 한 종 먼저 완성하기, 모은 별·상점 도안 제작)을 큰 행동(48px·14px)으로 맞추고, 보관함 두 별 카드에 안쪽 여백과 다음 카드 간격을 넣었다. 버튼 색, 문구, 동작, 저장은 바뀌지 않는다. [버튼 기준](design/components.md#comp-buttons)
+
+- 테스트판 [b5e62c0](https://github.com/crazyjamy/dustgame/commit/b5e62c0)를 git cherry-pick -x로 옮겼다. [기능 90f2e77](https://github.com/crazyjamy/dustgame/commit/90f2e77b4c09bdeff5fe3374b442ae4663c03a00) · [배포 52efc69](https://github.com/crazyjamy/dustgame/commit/52efc6941d8eb20bb1db9eca8461cb8c402a49b2) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51727320972) · 빌드 `1.13.81-90f2e77b-public.83` · 화면 진입점 캐시에 `action83`, `card-surfaces.css`·`journal-components.css` 캐시에 `qa033p83`·`qa032p83` 추가.
+- [공개 화면 확인](sources.md#public83) · [테스트판 이력 병합 4e29da8](https://github.com/crazyjamy/dustgame/commit/4e29da8). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public82"></a>
 
 ## 2026-12-25 · 공개 82 · 도안 제작 버튼 색 통일
@@ -378,7 +387,7 @@
 
 ## 2026-12-18 · 공개 54 · 글자 굵기 여섯 단계
 
-[테스트판 변경 1780ed2](https://github.com/crazyjamy/dustgame/commit/1780ed2)을 [933093c](https://github.com/crazyjamy/dustgame/commit/933093c)로 옮기고 [810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63)에서 빌드 값과 스타일 캐시를 갱신했다. [공개 53](#notice53)의 화면 구성과 줄 높이를 유지했다. [공개판 검증](sources.md#weight54) 후속 기록과 [글자 굵기 기준](design/type-spacing.md#weight-tokens)을 참고한다.
+[테스트판 변경 1780ed2](https://github.com/crazyjamy/dustgame/commit/1780ed2)을 [933093c](https://github.com/crazyjamy/dustgame/commit/933093c)로 옮기고 [810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63)에서 빌드 값과 스타일 캐시를 갱신했다. [공개 53](#notice53)의 화면 구성과 줄 높이를 유지했다. [공개판 검증](sources.md#weight54) 후속 기록과 [글자 굵기 기준](design/type-spacing-history.md#weight-tokens)을 참고한다.
 
 <a id="notice53"></a>
 
@@ -398,7 +407,7 @@
 
 ## 2026-12-18 · 공개 51 · 줄 높이
 
-[줄 높이 16단계](design/type-spacing.md#line-height-tokens)를 [b6664e2](https://github.com/crazyjamy/dustgame/commit/b6664e2)로 적용했다. [09a0429](https://github.com/crazyjamy/dustgame/commit/09a0429) · 1.13.81-b6664e25-public.51 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50260791724).
+[줄 높이 16단계](design/type-spacing-history.md#line-height-tokens)를 [b6664e2](https://github.com/crazyjamy/dustgame/commit/b6664e2)로 적용했다. [09a0429](https://github.com/crazyjamy/dustgame/commit/09a0429) · 1.13.81-b6664e25-public.51 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50260791724).
 
 <a id="bond50"></a>
 

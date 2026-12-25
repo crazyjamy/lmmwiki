@@ -197,7 +197,7 @@
 
 ### 상태별 목록 카드 · 1.13.81-40e8e832
 
-2026-11-30 · 프로젝트 담당자의 화면 코멘트 요청으로 적용하고 같은 날 [공개 배포](../save-release-history.md#public-comment-release)했다. 나리의 ‘부탁’과 ‘설치물’ 탭의 항목은 [생활 수첩](type-spacing.md#hierarchy)의 기록처럼 하나씩 카드로 나눈다. 카드 면만 보고도 지금 받을 것, 할 수 있는 것, 끝난 것을 구분할 수 있게 한다.
+2026-11-30 · 프로젝트 담당자의 화면 코멘트 요청으로 적용하고 같은 날 [공개 배포](../save-release-history.md#public-comment-release)했다. 나리의 ‘부탁’과 ‘설치물’ 탭의 항목은 [생활 수첩](type-spacing-history.md#hierarchy)의 기록처럼 하나씩 카드로 나눈다. 카드 면만 보고도 지금 받을 것, 할 수 있는 것, 끝난 것을 구분할 수 있게 한다.
 
 | 상태 | 카드 면 | 상태 문구와 행동 |
 | --- | --- | --- |
@@ -254,7 +254,7 @@
 
 **12월 1일 검증 범위.** 이전 테스트판의 색이 있는 바탕에서 측정한 본문 대비는 기본 상태에서 7.61~7.85:1이었다. 공개판의 중립 바탕은 실기기 대비를 별도로 측정해야 한다.
 
-[기존 명도 대비와 간격](type-spacing.md#contrast-spacing) · [퀘스트 상태별 카드](#review-surfaces) · [행동과 보상 색상](#action-and-reward-colors) · [이야기 노트 순서](principles.md#story-notes)
+[기존 명도 대비와 간격](type-spacing-history.md#contrast-spacing) · [퀘스트 상태별 카드](#review-surfaces) · [행동과 보상 색상](#action-and-reward-colors) · [이야기 노트 순서](principles.md#story-notes)
 
 <a id="grouped-list-surfaces"></a>
 

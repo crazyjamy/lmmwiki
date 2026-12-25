@@ -83,11 +83,11 @@
 
 | 항목 | 기준 | 문서 |
 | --- | --- | --- |
-| 글꼴 | Noto Sans KR, 이야기 본문은 Noto Serif KR | [기초 토큰](tokens.md) |
-| 읽는 본문 | 16px · `--type-reading` | [글자와 여백](type-spacing.md#hierarchy) |
-| 간격 단계 | 4 · 8 · 12 · 16 · 24px | [글자와 여백](type-spacing.md#contrast-spacing) |
+| 글꼴 | Noto Sans KR, 이야기 본문은 Noto Serif KR | [글자와 여백](type-spacing.md#type-font) |
+| 읽는 본문 | 16px · `--type-reading` | [글자와 여백](type-spacing.md#type-size) |
+| 간격 단계 | 4 · 8 · 12 · 16 · 24px | [글자와 여백](type-spacing.md#type-gap) |
 | 최소 터치 높이 | 44px · `--size-reading-target` | [기초 토큰](tokens.md#token-size) |
-| 본문 대비 | 배경과 4.5:1 이상 | [글자와 여백](type-spacing.md#contrast-spacing) |
+| 본문 대비 | 배경과 4.5:1 이상 | [색상과 명도](color.md#color-text) |
 | 주요 행동 | 파랑 `#265AA3` | [색상과 명도](color.md#color-use) |
 | 지금 받기·새 소식 | 노랑 `#F1D397` | [색상과 명도](color.md#color-use) |
 | 지속 혜택 | 연보라 `#D6C4FF` | [색상과 명도](color.md#color-use) |
@@ -99,7 +99,7 @@
 
 - [기초 토큰](tokens.md) · 토큰 고르는 순서, 여백·크기·모서리·글자·깊이의 현재 값 · [토큰 이력](tokens-history.md)
 - [색상과 명도](color.md) · 뜻에 맞는 색, 면의 밝기, 상태와 글자 대비, 레벨별 우주 배경 · [색상 이력](color-history.md)
-- [글자와 여백](type-spacing.md) · 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
+- [글자와 여백](type-spacing.md) · 읽는 순서, 글자 크기, 서체, 굵기, 줄 높이, 간격과 줄바꿈 · [글자 이력](type-spacing-history.md)
 - [모션과 접근성](motion.md) · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
 - [원화와 아이콘](art-icons.md) · 별, 설치물 23종과 장식, 재료, 조작 아이콘의 그림표와 그리는 기준, 새 그림을 넣는 순서 · [원화 이력](art-icons-history.md)
 - [별 교감](bond.md) · 별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 동작의 우선순위, 새 별을 넣는 순서 · [적용 이력](bond-history.md) · [시안 이력](bond-study-history.md)

@@ -45,7 +45,7 @@
 | 별자리·탐험 | 루미 → 별자리에서 서울 관측이 가능한 별자리를 골라 지정 원정을 보낼 수 있다([공개 43](monthly-constellations.md#seoul-expedition-public43)). 완성한 별자리가 없으면 ‘한 종 먼저 완성하기’ 목표를 고를 수 있다([공개 46](monthly-constellations.md#sky-goal-public46)). 탐험 귀환 뒤 다음 행동 연결과 장소별 발견 임무·도안 단서가 공개됐다([1-8](log-2026-12-11.md#expedition-return-public-20261214) · [2-3](log-2026-12-11.md#expedition-discoveries-public-25)). |
 | 기록 | 모은 별의 엽서 탭과 별 도감의 추억 팝업을 추억 앨범 탭으로 통합했고, 조합 수첩은 새 별 만나기에서 연다([공개 42](dust-growth-history.md#album-studio-public42)). 보관함의 쉬고 있는 별·보유 설치물은 유지한다. |
 | 탐험·생활 | 파견한 별은 [예정 귀환 시각부터 골드 생산 재개](currency-adventure.md#gold-qa002), 하루 반짝이·부탁·생활 수첩과 선물. 복귀 생활 수첩은 받을 보상을 먼저 보여 준다([공개 24](log-2026-12-11.md#journal-public24)). 직접 탐사는 보류된 경로로 구분한다. |
-| 화면과 글자 | 줄 높이 16단계([공개 51](design/type-spacing.md#line-height-tokens)), 글자 굵기 여섯 단계([공개 52·54](design/type-spacing.md#weight-tokens)), Lv.6 첫 안내와 말풍선 가림 개선([공개 53](design/screens-history.md#notice53)). |
+| 화면과 글자 | 줄 높이 16단계([공개 51](design/type-spacing.md#type-line)), 글자 굵기 여섯 단계([공개 52·54](design/type-spacing.md#type-weight)), Lv.6 첫 안내와 말풍선 가림 개선([공개 53](design/screens-history.md#notice53)). |
 | 저장 | 브라우저별 저장과 JSON 이전. 탭 간 쓰기 보호·수령 실패 복구 및 캐시 정리는 5-12 통합 공개 기준을 유지한다. [저장](save-release-history.md#lock52) |
 
 각 공개분의 iOS·Android 실기기 확인은 대부분 미검증이다. 공개분별 확인 범위는 링크한 기록을 따른다. 골드·반짝이 수급 조정안([10-7](currency-adventure-history.md#economy107))은 검토 중이며 위 표에 포함하지 않았다.
