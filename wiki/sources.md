@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-7-5"></a>
+
+## 2026-12-25 · 7-5 좋아하는 친구와 다시 만나기
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 다음 단계](stellar-life-backlog.md#thread-7-5)
+
+[7-3 원본](../raw/2026-12-25-stellar-7-3/sky.html)의 원화·배경·표정 모션과 [7-4 포드 단서](stellar-life-backlog.md#thread-7-4)를 활용했다. 공개 83의 [선택](https://github.com/crazyjamy/dustgame/blob/52efc69/web/adventures.mjs#L73), [복원](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-engine.mjs#L27), [합치기](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-engine.mjs#L58-L74), [보관](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-engine.mjs#L91-L92), [도감 상세](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust.mjs#L1513-L1524)를 대조했다. [변경 기록](log.md#stellar-7-5)
+
+- [시안](../raw/2026-12-25-stellar-7-5/sky.html) · [화면](../raw/2026-12-25-stellar-7-5/stage.tpl) · [동작](../raw/2026-12-25-stellar-7-5/life.js) · [조립](../raw/2026-12-25-stellar-7-5/pack.cjs). 시안 키 stellar75.visit.v1에 예시 번호, 최근 선택, ♡, 공간별 선택, 직접 선택 횟수와 끝낸 놀이를 저장한다. 저장을 막은 환경에서는 현재 탭에서만 이어진다. 부재와 이사는 예시로 설정하며 공개 게임 저장을 읽거나 쓰지 않는다.
+- [공개 함수 검사](../raw/2026-12-25-stellar-7-5/public.cjs)와 [결과](../raw/2026-12-25-stellar-7-5/public.txt)는 4-10의 합성 저장에서 실제 선택·보관·여행·합치기 함수를 실행한 뒤 일부러 이전 번호 3을 넣고 복원했다. 정상 합치기가 선택한 생존자 번호 2와 낡은 번호를 넣은 결과를 구분한다. 시안의 달이는 2번이다.
+- [경로 검사](../raw/2026-12-25-stellar-7-5/routes.cjs) · [경과 밀리초](../raw/2026-12-25-stellar-7-5/routes.txt). 열은 폭, 보유 수, 예시 번호, 최근·♡·목록·도감 순서다. 자동 입력과 다시 접속 버튼을 포함한다. [상황 검사](../raw/2026-12-25-stellar-7-5/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-5/results.txt). 첫 줄은 보유 수, 공간 번호, 정책, 등장한 별·관심 외 행동 개체·놀이 짝·관심 별 미등장 차례의 범위다. none은 순환, keep은 자리 유지, replace는 단독 차례 대체다. 320·390·430px × 20·50마리 × 7상황을 검사했다. 각 폭에서 6초 놀이 완료와 중단, 실제 파일 새로고침을 확인했다. 5분은 시간표 계산이며 실기기·사람의 반응은 미확인이다.
+- 재현은 GAME에 playwright-core와 esbuild가 있는 게임 저장소, PUB에 공개 83 커밋 52efc69의 web 추출 경로를 넣고 시안 폴더에서 node pack.cjs, node public.cjs, node verify.cjs, node routes.cjs를 실행한다.
+
 <a id="stellar-7-4"></a>
 
 ## 2026-12-25 · 7-4 가구와 행동

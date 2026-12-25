@@ -1,0 +1,10 @@
+20 home after action 3 restore requested 3 -> 3 can directly pick true
+20 storage after action 1 restore requested 3 -> 1 can directly pick false
+20 away after action 3 restore requested 3 -> 1 can directly pick false
+20 pending after action 3 restore requested 3 -> 1 can directly pick false
+20 merged after action 2 restore requested 3 -> 1 can directly pick false
+50 home after action 3 restore requested 3 -> 3 can directly pick true
+50 storage after action 1 restore requested 3 -> 1 can directly pick false
+50 away after action 3 restore requested 3 -> 1 can directly pick false
+50 pending after action 3 restore requested 3 -> 1 can directly pick false
+50 merged after action 2 restore requested 3 -> 1 can directly pick false
