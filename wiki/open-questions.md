@@ -30,7 +30,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 
 ## 2026-12-18 · 오늘 밤 별자리 위젯의 현재 표시
 
-[위젯 정책](widget-ideas.md#widget-policy)은 월간 별자리·다음 공개일을 기준으로 승인됐다. 2026-12-08 공개판에서 [월간 순차 해금이 폐지](monthly-constellations.md#observation-based-stories)됐고 위젯용 요약은 스키마를 유지한 채 일별 대상을 넘긴다. iOS 위젯이 지금 ‘다음 공개일’과 회차를 어떻게 표시하는지, 눌렀을 때 [루미의 별자리 탭](design/screens-history.md#lumi-three-tabs)으로 가는지는 기록이 없다. 위젯 정책을 고칠지는 실제 표시를 확인한 뒤 프로젝트 담당자가 정한다.
+[위젯 정책](widget-ideas.md#widget-policy)은 월간 별자리·다음 공개일을 기준으로 승인됐다. 2026-12-08 공개판에서 [월간 순차 해금이 폐지](monthly-constellations-history.md#observation-based-stories)됐고 위젯용 요약은 스키마를 유지한 채 일별 대상을 넘긴다. iOS 위젯이 지금 ‘다음 공개일’과 회차를 어떻게 표시하는지, 눌렀을 때 [루미의 별자리 탭](design/screens-history.md#lumi-three-tabs)으로 가는지는 기록이 없다. 위젯 정책을 고칠지는 실제 표시를 확인한 뒤 프로젝트 담당자가 정한다.
 
 **보류** · 2026-12-18 프로젝트 담당자 결정. 위젯 확인과 정리는 현재 공개 기능 전체 점검이 끝난 뒤 다시 시작한다.
 
