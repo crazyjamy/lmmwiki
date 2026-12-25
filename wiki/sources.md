@@ -6,6 +6,12 @@
 
 # 자료 목록과 출처
 
+<a id="play1225"></a>
+
+## 2026-12-25 · 배포 기준 동기화
+
+정기 플레이 검사에서 [저장과 배포](../raw/2026-12-25-qa/beforesave-release.png)와 [QA 상단](../raw/2026-12-25-qa/beforeqa.png)의 공개 82 표시를 [공개 83 이력](release-history.md#public83) 및 [버전 파일](https://github.com/crazyjamy/dustgame/blob/52efc6941d8eb20bb1db9eca8461cb8c402a49b2/web/VERSION.json)과 비교했다. 공개판 52efc69와 테스트판 4e29da8의 격리 빌드는 각각 실제 HTML·버전 파일·스크립트·스타일 24개와 일치했다. 게임과 운영 정책은 그대로다.
+
 <a id="motion-guide"></a>
 
 ## 2026-12-25 · 모션과 접근성 정리
