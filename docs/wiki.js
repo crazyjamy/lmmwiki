@@ -16,6 +16,7 @@
     'nari-missions.html': [[/^(?!현재-기준)/, 'nari-missions-history.html']],
     'components.html': [[/^(?!현재-기준)/, 'components-history.html']],
     'screens.html': [[/^(?!현재-기준)/, 'screens-history.html']],
+    'principles.html': [[/./, 'principles-history.html']],
     'type-spacing.html': [[/./, 'type-spacing-history.html']],
     'tokens.html': [[/./, 'tokens-history.html']],
     'color.html': [[/./, 'color-history.html']],

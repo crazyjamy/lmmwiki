@@ -284,7 +284,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-12-01 · iOS 앱에 1.13.81-5bcf25d8 반영 (시뮬레이터)
 
-프로젝트 담당자의 요청으로 [공개 웹 빌드](#share-preview) **1.13.81-5bcf25d8**을 iOS 앱에 넣었다. `npm run ios:sync`로 `web/`을 `ios/App/App/public/`에 복사했고, 복사된 `VERSION.json`의 빌드가 같은 것을 확인했다. 복사본과 빌드 결과는 Git에서 제외되는 폴더라 게임 저장소 커밋은 없다. 이전 iOS 반영(1.13.81-40e8e832) 이후의 공개 변경이 함께 들어갔다. [복사 방지](design/principles.md#copy-guard)도 이번에 처음 iOS 앱에 들어갔다.
+프로젝트 담당자의 요청으로 [공개 웹 빌드](#share-preview) **1.13.81-5bcf25d8**을 iOS 앱에 넣었다. `npm run ios:sync`로 `web/`을 `ios/App/App/public/`에 복사했고, 복사된 `VERSION.json`의 빌드가 같은 것을 확인했다. 복사본과 빌드 결과는 Git에서 제외되는 폴더라 게임 저장소 커밋은 없다. 이전 iOS 반영(1.13.81-40e8e832) 이후의 공개 변경이 함께 들어갔다. [복사 방지](design/principles-history.md#copy-guard)도 이번에 처음 iOS 앱에 들어갔다.
 
 | 확인 | 결과 |
 | --- | --- |
@@ -321,7 +321,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 | 빌드 | 소스 커밋 | 변경 | 위키 기록 |
 | --- | --- | --- | --- |
-| 1.13.81-f72b4696 | `f72b469` | 게임 안 글자·이미지 복사 방지 | [디자인 가이드](design/principles.md#copy-guard) |
+| 1.13.81-f72b4696 | `f72b469` | 게임 안 글자·이미지 복사 방지 | [디자인 가이드](design/principles-history.md#copy-guard) |
 | 1.13.81-dc7cafe3 | `dc7cafe` | 별자리 달력 날짜 조작과 미발견 별 단서 간격 | [디자인 가이드](design/changelog.md#mobile-popup-spacing) |
 | 1.13.81-1b9647fa | `1b9647f` | 전체 기록 Menu V4와 별 생성 Infinity | [디자인 가이드](design/changelog.md#reader-birth-icons) |
 | 1.13.81-549dfa07 | `549dfa0` | 루미의 탐험 수첩과 나리의 임무·보상 화면 | [탐험 정책](currency-adventure-history.md#lumi-notebook) · [탭 기준](design/screens-history.md#nari-lumi-tabs) |
@@ -426,7 +426,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-11-29 · 시각 위계·명도·간격과 게임 안내 공개
 
-테스트판 v256–258의 디자인과 문구 점검 결과를 공개 게임에 반영했다. 재료 구매, 설치물 획득·강화, 탐험 귀환 및 월간 이야기 안내를 포함한다. 공개 빌드는 1.13.81-cf4d2669다. [점검 결과](design/principles.md#review) · [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5526c5b969825471baa64bd18a984eee51ae47f5)
+테스트판 v256–258의 디자인과 문구 점검 결과를 공개 게임에 반영했다. 재료 구매, 설치물 획득·강화, 탐험 귀환 및 월간 이야기 안내를 포함한다. 공개 빌드는 1.13.81-cf4d2669다. [점검 결과](design/principles-history.md#review) · [공개 커밋](https://github.com/crazyjamy/dustgame/commit/5526c5b969825471baa64bd18a984eee51ae47f5)
 
 ### 2026-11-27 · 탐험 수첩·별 도감 공개 게임 반영
 

@@ -19,6 +19,7 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
 - 2026-12-25 · [기초 토큰](design/tokens.md)을 공개 82 크기 견본과 함께 다시 정리 · [토큰 이력 분리](design/tokens-history.md)
 - 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
 - 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
@@ -823,7 +824,7 @@
 
 [목록 그룹과 면의 밝기 · 공개 기준](design/color-history.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color-history.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion-history.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion-history.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
 
-[모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons-history.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons-history.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons-history.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing-history.md#hierarchy) · [명도와 간격](design/type-spacing-history.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
+[모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles-history.md#story-notes) · [조작 아이콘의 움직임](design/art-icons-history.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons-history.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons-history.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles-history.md#review) · [시각 위계](design/type-spacing-history.md#hierarchy) · [명도와 간격](design/type-spacing-history.md#contrast-spacing) · [문구와 행동](design/principles-history.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
 [루미의 탐험·발견 정책](currency-adventure-history.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design/screens-history.md#nari-lumi-tabs)
 
