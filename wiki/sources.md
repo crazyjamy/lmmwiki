@@ -11,7 +11,7 @@
 ## 2026-12-25 · 컴포넌트 기준의 공개 81 대조
 
 - 공개 81의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/COMPONENT-GUIDE.md)를 [버튼](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/action-surfaces.css), [카드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/card-surfaces.css), [이야기 행](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/story-timeline.mjs), [모바일 팝업](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/mobile-dialog.css), [화면 코드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust.mjs)와 비교했다. 둘이 다르면 코드를 따랐다. 가이드의 처음 안내 ‘네 장’과 팝업 최대 500px이 그런 경우다.
-- 도안 제작 버튼은 `destinationCards`에서 보상 색, `blueprintCard`에서 주요 색이다.
+- 공개 81의 도안 제작 버튼은 `destinationCards`에서 보상 색, `blueprintCard`에서 주요 색이다. 담당자 결정에 따라 [테스트판 bb92494](https://github.com/crazyjamy/dustgame/commit/bb92494)에서 주요 색으로 맞췄다. `npm test` 1,233개와 `npm run test:design:browser`를 통과했다. 테스트판 배포 화면에서 390px 한국어·영어와 1280px 한국어로 두 버튼의 색과 제작 뒤 재료 차감을 확인했다.
 - 크기와 간격은 스타일 값으로 확인했다. 게임을 새로 플레이하거나 화면을 재지 않았다.
 
 <a id="screens-guide"></a>
