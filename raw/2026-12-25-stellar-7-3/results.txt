@@ -1,0 +1,89 @@
+320 20 PASS
+320 50 PASS
+390 20 PASS
+390 50 PASS
+6s personal memory PASS
+430 20 PASS
+430 50 PASS
+[
+  {
+    "N": 20,
+    "stats": [
+      {
+        "label": "stay",
+        "again": 1,
+        "moon": 0,
+        "all": 12,
+        "ready": 668
+      },
+      {
+        "label": "visit",
+        "again": 1,
+        "moon": 0,
+        "all": 12,
+        "ready": 668
+      },
+      {
+        "label": "alone",
+        "again": 0,
+        "moon": 0,
+        "all": 12,
+        "ready": 668
+      },
+      {
+        "label": "pair",
+        "again": 0,
+        "moon": 1,
+        "all": 12,
+        "ready": 668
+      },
+      {
+        "label": "empty",
+        "again": 5,
+        "moon": 0,
+        "all": 17,
+        "ready": 668
+      }
+    ]
+  },
+  {
+    "N": 50,
+    "stats": [
+      {
+        "label": "stay",
+        "again": 0,
+        "moon": 0,
+        "all": 12,
+        "ready": 1688
+      },
+      {
+        "label": "visit",
+        "again": 0,
+        "moon": 0,
+        "all": 12,
+        "ready": 1688
+      },
+      {
+        "label": "alone",
+        "again": 0,
+        "moon": 0,
+        "all": 12,
+        "ready": 1688
+      },
+      {
+        "label": "pair",
+        "again": 0,
+        "moon": 0,
+        "all": 12,
+        "ready": 1688
+      },
+      {
+        "label": "empty",
+        "again": 5,
+        "moon": 0,
+        "all": 17,
+        "ready": 1688
+      }
+    ]
+  }
+]

@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-7-3"></a>
+
+## 2026-12-25 · 7-3 은하계별 생활과 이동
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 로드맵](stellar-life-backlog.md#thread-7-3)
+
+[7-2 원본](../raw/2026-12-25-stellar-7-2/sky.html)의 원화, 배경, 감정 모션과 차례를 활용했다. [7-3 시안](../raw/2026-12-25-stellar-7-3/sky.html)에는 공개 83의 [초기 상태](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-engine.mjs), [공간](https://github.com/crazyjamy/dustgame/blob/52efc69/web/galaxy-zones.mjs), [골드](https://github.com/crazyjamy/dustgame/blob/52efc69/web/economy.mjs), [반짝이](https://github.com/crazyjamy/dustgame/blob/52efc69/web/daily-sparkles.mjs) 함수를 포함했다. 직접 작성한 시간표·공간별 선택·이사 미리보기·도착 표현·수첩은 기획 실험이다. [변경 기록](log.md#stellar-7-3)
+
+- [현행 선택](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust.mjs#L2434-L2446) · [다중 이동](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust.mjs#L2533-L2564) · [추천 배치](https://github.com/crazyjamy/dustgame/blob/52efc69/web/related-zones.mjs) · [생활 이웃](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-life.mjs#L87-L96). [공개판 로컬 검사](../raw/2026-12-25-stellar-7-3/public.cjs)와 [결과](../raw/2026-12-25-stellar-7-3/public.txt)는 390px에서 4-10의 합성 저장을 썼다. 이 검사에서만 솔라 1, 밤이 2, 달이 3번이다. 시안은 밤이 1, 달이 2, 솔라 3번이다.
+- [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
+- 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
+
 <a id="type-guide"></a>
 
 ## 2026-12-25 · 글자와 여백 정리
