@@ -6,127 +6,174 @@
 
 # 기초 토큰
 
+여백, 크기, 모서리, 글자, 깊이에 어떤 토큰을 쓸지 고르는 현재 기준.
+
+- 기준 날짜: 2026-12-25 · 공개 82 코드
+- 최종 수정일: 2026-12-25
+- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [모션 토큰](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/motion-tokens.css). [대조 기록](../sources.md#token-guide)
+
 <a id="current-preview"></a>
 
-## 역할 토큰 · 5-6 테스트판 기준
-
-[토큰 선언](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/color-tokens.css) · [공통 역할 스타일](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/card-surfaces.css) · [적용 화면](screens-history.md#shared56).
-
-| 역할 | 공통 토큰 |
+| 찾는 것 | 이동 |
 | --- | --- |
-| 독립 카드·그룹 외곽의 내부 경계 | `--color-card-edge: rgba(163, 175, 188, .05)` · 1px 내부 경계 |
-| 구역/항목/설명/메타 | `--type-section-title` 18px / `--type-item-title` 16px / `--text-body` 14px / `--type-metadata` 12px |
-| 기본/큰 행동 | `--size-reading-target` 2.75rem / `--size-action-large` 3rem |
-| 공방 표지 최소 높이 | `--size-cover-min` 5.25rem (84px) |
-| 그룹의 연속 행 | `--color-border-subtle` 1px 구분선; 개별 카드 경계와 겹치지 않음 |
+| 토큰 이름 읽는 법 | [이름과 고르는 순서](#token-name) |
+| 사이 간격, 화면 폭별 여백 | [여백](#token-space) |
+| 버튼 높이, 팝업 너비 | [크기](#token-size) |
+| 둥근 정도 | [모서리](#token-radius) |
+| 글자 크기 | [글자](#token-type) |
+| 유리와 그림자 | [깊이](#token-depth) |
+| 새 토큰이 필요할 때 | [추가 순서](#token-new) |
+| 이전 기준 | [달라진 점](#token-changes) · [토큰 이력](tokens-history.md) |
 
-공통 표면과 반경은 [컴포넌트 역할](components.md#comp-cards)과 연결한다. 기존 토큰을 참조하며 원화·특수 상태·장문 읽기에는 적합한 전용 표현을 유지한다.
+색 값은 [색상과 명도](color.md), 시간과 곡선은 [모션과 접근성](motion.md)에 있다.
 
-색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준.
+![여백 다섯 단계, 모서리 다섯 종류, 누르는 높이 견본](assets/token-82/sizes.png)
 
-- 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-12
-- 출처: 각 항목의 근거 링크. 2026-12-02에 기존 단일 문서 [디자인 가이드](https://github.com/crazyjamy/lmmwiki/blob/2a1820a/wiki/design-guide.md)에서 내용을 바꾸지 않고 주제별로 옮겼습니다.
+<a id="token-name"></a>
 
-## 기초 토큰
+## 이름과 고르는 순서
 
-<a id="tab-content-spacing"></a>
-
-### 탭 콘텐츠 여백
-
-모은 별·보관함·상점의 탭과 첫 콘텐츠 사이, 마지막 콘텐츠 아래에는 `--space-panel`(기본 16px)을 한 번 적용한다. 엽서처럼 탭이 중첩되면 마지막 콘텐츠 아래 여백은 바깥 패널이 담당한다.
-
-나리의 별빛 임무와 루미의 탐험 수첩은 탭을 고정하고 본문만 스크롤한다. 시작 여백 16px은 본문 안쪽에 둔다. 본문을 올린 거리만큼 여백도 줄어 16px 이상 올리면 탭 아래 고정 여백은 0px이다. 맨 위로 돌아오면 16px이 다시 보인다.
-
-2026-12-02 프로젝트 담당자 확정. [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)
-
-2026-11-30 로컬 테스트판은 기존 게임 색을 Material 3 역할에 연결한다. `primary`와 `on-primary`는 주 행동의 표면과 글자에, `surface-container` 계열은 카드와 팝업에, `outline`과 `outline-variant`는 조작과 구분선에 쓴다. 별의 몸색은 종별 원화 색을 따른다. [게임의 색상 역할표](../../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)
-
-| 역할 | 현재 코드 값과 적용 |
+| 앞부분 | 정하는 것 |
 | --- | --- |
-| 강조와 재화 | `--color-brand-primary` `#8DBDFF` (선택 표시), `--color-glass-action` `#265AA3` (주요 버튼 표면), `--color-currency-gold` `#F1D397`, `--color-currency-sparkle` `#8ECBFF` |
-| 표면 | `--color-surface-page` `#101216`, `--color-surface-panel` `#161A1F`, `--color-surface-raised` `#1F242A`, `--color-surface-tag` `#252A30` |
-| 반투명 표면 | `--color-glass-card` `#161A1FB0` (카드), `--color-glass-overlay` `#161A1FED` (팝업), `--color-glass-reading` `#161A1FF5` (설정·토스트), `--color-glass-surface` `#1F242ABF` (하단 메뉴) |
-| 글자와 포커스 | `--color-text-primary` `#EEF5FB`, `--color-text-secondary` `#A4ABB4`, `--color-text-disabled` `#8B939D`, `--color-focus` `#A9D1FF` |
-| 글꼴과 크기 | Noto Sans KR → sans-serif, 이야기 본문은 Noto Serif KR → serif. 기본 16px 환경에서 `--text-caption` / `--text-meta` 11 / 12px, `--text-label` 13px, `--text-body` / `--text-body-large` 14 / 16px, `--text-title-small` / `--text-title` / `--text-title-large` 18 / 20 / 24px, `--text-heading` / `--text-heading-large` 28 / 32px. 장식 문자와 기호는 40–68px |
-| 여백과 크기 | `--size-reading-target` 2.75rem (44px), `--dialog-desktop-width` 40rem. 공통 간격은 4·8·12·16·24px이며 개별 화면의 예외는 컴포넌트별 선언을 참조합니다. 로컬 테스트판의 은하계 별 돌봄 패널 안쪽 상하 12px·좌우 16px, 도안 헤더 간격 12px·아래 10px, 도안 재료 행 간격 6px |
-| 모서리 | `--radius-tab` 0px, `--radius-field` 10px, `--radius-button` 12px, `--radius-card` 16px, `--radius-popup` 24px, `--radius-pill` 999px |
-| 반사와 깊이 | `--glass-backdrop` 5px 블러, `--glass-panel-sheen` 카드 그라데이션, `--glass-edge-light` 가장자리 반사, `--glass-card-shadow` 안쪽 1px, `--glass-floating-shadow` 안쪽 반사와 바깥 0 12px 32px −16px 그림자 |
+| `--space-` | 여백 |
+| `--size-` | 높이와 너비 |
+| `--radius-` | 모서리 |
+| `--type-` / `--text-` | 역할별 글자 / 글자 크기 |
+| `--line-height-` | 줄 높이 |
+| `--glass-` | 비치는 면의 빛과 그림자 |
+| `--color-`, `--motion-` | 색, 움직임 |
 
-근거 · [토큰 선언](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/color-tokens.css#L5-L122) · [기본 글꼴과 컨트롤](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/dust.css#L1-L2) · [별 상세 여백](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2261) · [도안 여백](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/galaxy-theme.css#L2630-L2634)
+1. 역할 이름을 먼저 쓴다. 구역 제목이면 `--text-title-small`보다 `--type-section-title`을 고른다.
+2. 값이 같아도 역할이 다르면 바꿔 쓰지 않는다. 한쪽 기준만 바뀔 수 있다.
+3. 맞는 토큰이 있으면 화면 CSS에 숫자를 적지 않는다.
 
-<a id="radius-roles"></a>
+아래 px 값은 기본 글자 크기 16px일 때다. 여백과 글자는 rem이라 사용자가 글자를 키우면 함께 커진다. 모서리는 px로 고정된다.
 
-## 역할별 모서리 기준 · 2026-12-02 공개 게임 적용
+<a id="token-space"></a>
 
-| 역할 | 공통 반경 |
+## 여백
+
+| 토큰 | 쓰는 곳 |
 | --- | --- |
-| 밑줄 탭 / 한 그룹의 연속 행 | 0px |
-| 선택 필드·카드 안의 작은 안내 면 | 10px |
-| 독립 행동 버튼 | 12px |
-| 콘텐츠 카드·목록 그룹 외곽 | 16px |
-| 팝업 외곽 | 24px |
-| 캡슐 칩 / 원형 요소 / 별 이름 옆 레벨 배지 | 999px / 50% / 5px |
+| `caption` 4px | 제목과 날짜 |
+| `related` 8px | 이름과 혜택, 나란한 버튼 |
+| `action` 12px | 그림과 글, 본문과 행동 |
+| `panel` 16px | 카드 안쪽, 탭과 첫 내용 |
+| `section` 24px | 구역 사이 |
 
-게임 CSS에서는 `color-tokens.css`의 역할별 `--radius-*`를 참조한다. 부모와 윤곽이 이어지는 장식은 `inherit`를 쓴다. 누를 수 있는 이야기 카드는 카드 반경을, 카드 안의 행동 버튼은 버튼 반경을 따른다. 한 바탕을 공유하는 상점 구매 행은 평평하게 연결한다. 선택·완료·비활성 상태와 화면 폭이 바뀌어도 같은 역할은 같은 반경을 사용한다. 캐릭터·창문 등의 비대칭 실루엣은 전용 형태 토큰으로 관리한다.
+아래 세 토큰은 화면 너비 701px과 1024px에서 값이 자동으로 바뀐다.
 
-<a id="hover-radius"></a>
+| 토큰 | 너비에 따른 값 |
+| --- | --- |
+| `page` 화면 좌우 | 16 → 24 → 32px |
+| `grid` 카드 사이 | 12 → 16 → 16px |
+| `dialog` 팝업 좌우 | 16 → 24 → 24px |
 
-### 호버 시 모서리 · 2026-12-02 공개판
+### 행 전체를 누르는 목록
 
-호버 배경은 조작 요소 자체에 그린다. 반경은 기본 상태의 역할 토큰을 따르고, 버튼 위를 덮는 반사광에는 `border-radius: inherit`를 쓴다. 별이나 재화의 뱃지, 포커스 링처럼 바깥에 표시할 요소는 유지한다.
+아이콘과 글은 제자리에 두고 누르는 면만 양옆으로 8px 넓힌다. 토큰은 `--space-action-row-outset`이다. 설정 바로가기, 이야기 회차, 이어진 테마, 루미의 관측 자료 링크가 이 모양을 쓴다.
 
-| 조작 | 반경 | 포인터를 올렸을 때 |
+- 그룹 끝에서 글까지 16px, 누르는 면까지 8px
+- 높이 44px 이상, 모서리 12px
+- 올리거나 포커스해도 아이콘과 글이 움직이지 않는다.
+
+### 탭과 내용 사이
+
+탭과 첫 내용 사이, 마지막 내용 아래에 16px을 한 번씩만 둔다. 탭이 겹치면 바깥 패널이 아래 여백을 맡는다. 나리와 루미의 수첩은 767px 이하에서 내리면 탭을 접고, 올리면 다시 보인다.
+
+<a id="token-size"></a>
+
+## 크기
+
+| 토큰 | 값 | 쓰는 곳 |
 | --- | --- | --- |
-| 상단 골드·반짝이·생활 수첩·설정 | `--radius-button` · 12px | 버튼 안쪽 배경을 밝힌다. |
-| 설정 바로가기와 나리의 테마 단서 목록 | `--radius-button` · 12px | 포인터가 올라간 행 하나를 밝힌다. [목록 버튼의 좌우 여백](#action-list-spacing)을 따른다. |
-| 하단 메뉴 | `--radius-pill` · 999px | 선택 전 메뉴의 캡슐 안을 밝힌다. 현재 메뉴는 선택 표시를 유지한다. |
-| 상점·도감·탐험 수첩의 밑줄 탭 | `--radius-tab` · 0px | 글자와 아래 선을 강조한다. |
-| 엽서 종류 탭 | `--radius-segment` · 현재 7px | 바깥 필드의 10px에서 안쪽 여백 3px을 뺀 모양으로 강조한다. |
-| 별 도감·엽서 카드 | `--radius-card` · 16px | 누를 수 있는 카드 면을 밝힌다. 카드 안 버튼은 자체 반경을 쓴다. |
+| `reading-target` | 44px | 버튼과 누르는 행의 최소 높이 |
+| `action-large` | 48px | 카드나 팝업의 큰 행동 |
+| `primary-touch-target` | 48px | 은하계에서 줍는 것, 휴대폰 상단 메뉴 |
+| `cover-min` | 84px | 공방 표지의 최소 높이 |
+| `furniture-art` | 36px | 목록의 설치물과 재료 그림 |
 
-이번에 추가한 호버는 호버를 지원하는 입력 환경에 적용한다. 선택한 날짜와 엽서 종류의 선택색을 유지하고, 잠긴 항목과 완료된 테마 링크에는 새 호버 배경을 적용하지 않는다. 키보드 탐색에는 기존 포커스 표시를 사용한다.
+팝업 너비는 PC에서 최대 640px(`--dialog-desktop-width`)이다. 두 줄이 되는 버튼은 높이를 늘린다.
 
-<a id="action-list-spacing"></a>
+<a id="token-radius"></a>
 
-### 아이콘이 있는 목록 버튼의 좌우 여백
+## 모서리
 
-그룹 안에서 한 행 전체를 눌러 이동하거나 실행하는 목록에 적용한다. 설정의 ‘게임 새로고침’·‘처음 안내 다시 보기’, 나리의 ‘별 단서 → 이 별과 이어진 테마’가 이 패턴을 쓴다.
+| 토큰 | 값 | 쓰는 곳 |
+| --- | --- | --- |
+| `tab` | 0px | 밑줄 탭, 이어진 행 |
+| `field` | 10px | 선택 필드, 카드 안 작은 면, 툴팁 |
+| `button` | 12px | 버튼, 상단 메뉴, 누르는 목록 행 |
+| `card` | 16px | 카드, 목록 묶음 |
+| `popup` | 24px | 팝업, 토스트 |
+| `pill` | 999px | 칩, 하단 메뉴 |
+| `circle` | 50% | 점, 원형 표시 |
 
-| 재는 위치 | 기준 |
+- 안쪽 면은 바깥 면보다 작은 단계를 고른다. 엽서 종류 전환은 바깥 10px, 안쪽 7px(`--radius-segment`)이다.
+- 부모와 이어지는 반사나 장식은 `inherit`를 쓴다.
+- 올림, 선택, 비활성에서 모서리를 바꾸지 않는다.
+- 휴대폰에서 화면을 채우는 팝업은 0px이다.
+- 별, 창문, 말풍선처럼 형태가 정해진 그림은 전용 토큰을 쓴다.
+
+<a id="token-type"></a>
+
+## 글자
+
+| 토큰 | 값 | 쓰는 곳 |
+| --- | --- | --- |
+| `--type-view-title` | 20~24px | 화면과 팝업 제목 |
+| `--type-section-title` | 18px | 구역 제목 |
+| `--type-item-title` | 16px | 카드와 항목 이름 |
+| `--type-reading` | 16px | 이야기와 기록 본문 |
+| `--text-body` | 14px | 설명, 큰 버튼 |
+| `--type-metadata` | 12px | 날짜, 상태, 수량 |
+
+역할 이름이 없는 11px(`--text-caption`)도 별 이름표 같은 곳에 쓰인다. 새 글자는 위 역할에서 먼저 고른다. 굵기, 줄 높이, 서체는 [글자와 여백](type-spacing.md)을 따른다.
+
+<a id="token-depth"></a>
+
+## 깊이
+
+| 면 | 기준 |
 | --- | --- |
-| 그룹 가장자리에서 콘텐츠 정렬선까지 | 16px · `--space-panel` |
-| 그룹 가장자리에서 버튼 면까지 | 좌우 8px |
-| 버튼 면에서 첫 아이콘 또는 오른쪽 끝 콘텐츠까지 | 8px · `--space-action-row-outset` (`--space-related`) |
-| 버튼 높이와 모서리 | 최소 44px · `--size-reading-target`, 반경 12px · `--radius-button` |
+| 하단 메뉴, 토스트 | 비치는 면, 흐림 5px, 위쪽 빛, 바깥 그림자 |
+| 이야기의 이전, 목록, 다음 버튼 | 비치는 면, 흐림 16px |
+| 팝업 | 불투명한 단색. PC에서만 바깥 그림자 |
+| 카드 | 단색과 안쪽 선. [면의 밝기](color.md#color-surface) |
+| 그 밖의 버튼 | 단색. 테두리와 그림자 없음 |
 
-설정 바로가기와 테마 단서의 각 행에는 같은 여백 토큰을 적용한다. 버튼 면을 콘텐츠 정렬선에서 양옆으로 8px씩 넓히고 같은 값만큼 안쪽 여백을 준다. 기본·호버·키보드 포커스에서 같은 크기를 유지하므로 아이콘과 텍스트가 움직이지 않는다. 넓어진 면 전체가 클릭·터치 영역이다. 호버 배경은 호버를 지원하는 환경에서 활성 행에 표시한다.
+투명도 줄이기 설정에서는 흐림을 끄고 단색으로 바꾼다.
 
-<a id="lumi-note-spacing"></a>
+<a id="token-new"></a>
 
-#### 루미의 관측 노트와 나리의 노트
+## 토큰을 새로 만들 때
 
-공개 게임에서는 ‘오늘’ 탭과 이야기 화면의 노트를 작성자별로 한 장씩 펼친다. 작성자, 본문, 해당 출처를 같은 카드에 담는다. ‘오늘’에서는 지금 할 일 카드 다음에 노트를 배치한다.
+1. 위 표에 같은 역할이 있는지 먼저 찾는다.
+2. 값이 아니라 역할로 이름을 짓고 `color-tokens.css`에 추가한다.
+3. 이 문서의 표에 값과 쓰는 곳을 적는다.
+4. 게임 저장소에서 `npm run test:design`을 실행한다.
+5. 390px, 800px, 1280px에서 확인한다.
 
-**공통 노트 카드 스타일**
+모서리와 굵기는 숫자를 직접 쓰면 테스트가 실패한다. 줄 높이는 단계에 있는 값을 숫자로 쓰면 실패한다. 여백과 글자 크기는 검사하지 않으므로 직접 확인한다.
 
-나리의 ‘오늘’ 탭과 월간 별자리 이야기를 포함해 노트가 있는 팝업에는 단색 `--color-surface-panel`(#161a1f)을 쓴다. 그 위에 `--color-surface-raised`(#1f242a) 노트를 놓아 이야기 본문과 작성자의 글을 구분한다. 예를 들어 오리온자리 1일편 〈나란한 단추〉는 이야기 본문 → 루미의 관측 노트 → 회차 탐색 순서로 표시한다.
+<a id="token-open"></a>
 
-두 카드 모두 단색 차콜 바탕 `--color-surface-raised`, 모서리 `--radius-card`(16px), 안쪽 여백 `--space-panel`(16px)을 쓴다. 나란히 이어지는 노트 사이는 `--space-related`(8px)이다. 제목과 본문은 왼쪽에 맞추고 제목 앞 점은 나리는 분홍, 루미는 연보라로 표시한다. 처음 읽을 때와 다시 읽을 때 모두 정적인 본문을 쓴다.
+## 확인할 것
 
-루미의 ‘관측 자료 읽기’ 링크는 본문과 왼쪽을 맞춘다. 단색 호버 영역은 카드 양 끝에서 8px 안쪽까지 표시하고 `--radius-button`(12px)을 쓴다. 클릭·터치 영역 높이는 최소 44px이다.
+- 여백에는 숫자를 직접 쓴 곳이 많다. 6px, 10px처럼 단계에 없는 값도 남아 있다. 한꺼번에 바꾸면 화면이 달라지므로 그 화면을 고칠 때 맞춘다.
+- `--glass-control-sheen`, `--modal-scroll-fade`, `--radius-glass-control`은 선언만 있고 쓰는 곳을 찾지 못했다. 게임에서 지우지는 않았다.
 
-[디자인 가이드](index.md) › 기초 토큰
+<a id="token-changes"></a>
 
+## 옛 기준과 달라진 점
 
-### 버튼 크기 토큰 (2026-12-09 테스트판)
+| 이전 기록 | 지금 |
+| --- | --- |
+| [팝업과 설정도 비치는 유리 면](tokens-history.md#token-values) | 불투명한 단색 |
+| [카드에 반사 그라데이션](tokens-history.md#token-values) | 공통 카드는 단색과 안쪽 선 |
+| [수첩의 탭은 늘 고정](tokens-history.md#tab-content-spacing) | 767px 이하에서는 내릴 때 접힘 |
+| [목록 여백은 설정과 테마 단서에만](tokens-history.md#action-list-spacing) | 이야기 회차와 관측 자료 링크도 같음 |
 
-- 주요 행동: `--size-action-large: 3rem` (48px), 콘텐츠에 따라 늘어날 수 있다.
-- 개별·상세·하단 행동: 기존 `--size-reading-target: 2.75rem` (44px) 이상.
-- 개별 버튼 안쪽 여백: 세로 `--space-related`(8px), 가로 `--space-action`(12px), `--radius-button`(12px).
-- 아이콘 단독: 44px 정사각형. 색상 상태와 기존 역할별 반경 토큰 유지.
+## 이 문서를 고칠 때
 
-
-### 모바일 수첩 탭 접기 (2026-12-09 테스트판)
-
-기존 고정 탭 원칙의 모바일 예외: 나리·루미(767px 이하)는 아래 방향 12px 이상 스크롤하면 탭을 접고 위 방향 스크롤 또는 상단 복귀 시 표시한다. 제목·닫기는 고정하며 데스크톱 탭은 기존 정책 유지. 본문 상단 여백은 기존 `--space-panel` 사용. [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/3182156c07c0e82677a4a4f099b1e4fe8811f498).
+공개판의 현재 값만 둔다. 값이 바뀌면 표와 견본 그림을 함께 고치고, 이전 값은 위 표와 [토큰 이력](tokens-history.md)에 남긴다.

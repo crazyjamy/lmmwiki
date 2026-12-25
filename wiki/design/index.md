@@ -86,18 +86,18 @@
 | 글꼴 | Noto Sans KR, 이야기 본문은 Noto Serif KR | [기초 토큰](tokens.md) |
 | 읽는 본문 | 16px · `--type-reading` | [글자와 여백](type-spacing.md#hierarchy) |
 | 간격 단계 | 4 · 8 · 12 · 16 · 24px | [글자와 여백](type-spacing.md#contrast-spacing) |
-| 최소 터치 높이 | 44px · `--size-reading-target` | [기초 토큰](tokens.md) |
+| 최소 터치 높이 | 44px · `--size-reading-target` | [기초 토큰](tokens.md#token-size) |
 | 본문 대비 | 배경과 4.5:1 이상 | [글자와 여백](type-spacing.md#contrast-spacing) |
 | 주요 행동 | 파랑 `#265AA3` | [색상과 명도](color.md#color-use) |
 | 지금 받기·새 소식 | 노랑 `#F1D397` | [색상과 명도](color.md#color-use) |
 | 지속 혜택 | 연보라 `#D6C4FF` | [색상과 명도](color.md#color-use) |
-| 모서리 | 버튼 12 · 카드·목록 그룹 16 · 팝업 24px | [기초 토큰](tokens.md#radius-roles) |
+| 모서리 | 버튼 12 · 카드·목록 그룹 16 · 팝업 24px | [기초 토큰](tokens.md#token-radius) |
 | 모션 | `motion-tokens.css`의 역할 토큰 | [모션과 접근성](motion.md#motion-tokens) |
 | 행동별 모션 | 컴포넌트와 사용자 행동마다 `--motion-*` 토큰 연결 (공개판) | [모션과 접근성](motion.md#interaction-motion) |
 
 ## 기초
 
-- [기초 토큰](tokens.md) · 색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준
+- [기초 토큰](tokens.md) · 토큰 고르는 순서, 여백·크기·모서리·글자·깊이의 현재 값 · [토큰 이력](tokens-history.md)
 - [색상과 명도](color.md) · 뜻에 맞는 색, 면의 밝기, 상태와 글자 대비, 레벨별 우주 배경 · [색상 이력](color-history.md)
 - [글자와 여백](type-spacing.md) · 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 - [모션과 접근성](motion.md) · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
