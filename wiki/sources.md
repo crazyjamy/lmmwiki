@@ -56,6 +56,14 @@
 - [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
 - 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
 
+<a id="public84"></a>
+
+## 2026-12-25 · 공개 84 실서버 확인
+
+- **테스트** 공개 트리 전체 1,223개 통과, 실패와 건너뜀 0. 실서버 `index.html`, `VERSION.json`, `dust.css`, `dust-growth.css`, 화면 묶음 `game-d366244809ac9035.mjs`가 로컬 공개 빌드와 바이트 단위로 같았다.
+- **화면** 실서버에서 새 게임을 Chrome 390px와 1280px로 열어 되풀이되는 동작을 셌다. 장식 효과를 끄면 5개(별 넷, 떠다니는 골드 하나), 켜면 40개, 움직임 줄이기는 0개다. 바꾸기 전 공개 83은 끈 상태에서 9개였다.
+- **미확인** 실기기, 앱(Capacitor) 화면, 별과 설치물이 많은 은하계.
+
 <a id="overview-guide"></a>
 
 ## 2026-12-25 · 게임 개요 정리

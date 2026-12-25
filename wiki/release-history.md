@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public84"></a>
+
+## 2026-12-25 · 공개 84 · 반짝이 장식 효과 끄기
+
+프로젝트 담당자 승인으로 ‘반짝이 장식 효과’를 끄면 배경, 별을 만나는 자리, 선택한 별의 반짝임도 멈추게 했다. 별과 떠다니는 골드의 느린 움직임, 선택 표시의 빛은 유지한다. 효과를 켠 화면과 움직임 줄이기, 저장은 바뀌지 않는다. [설정별 동작](design/motion.md#move-reduce)
+
+- 테스트판 [3358492](https://github.com/crazyjamy/dustgame/commit/3358492)를 git cherry-pick -x로 옮겼다. [기능 70bda5e](https://github.com/crazyjamy/dustgame/commit/70bda5ed043565cfe7d265842e0e7dea36a8c7da) · [배포 f3062e3](https://github.com/crazyjamy/dustgame/commit/f3062e331320c3a55914062c6da923f0861bc020) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51759933017) · 빌드 `1.13.81-70bda5ed-public.84` · `dust.css`와 `dust-growth.css` 캐시에 `effects84` 추가.
+- [공개 화면 확인](sources.md#public84) · [테스트판 이력 병합 bf20ee7](https://github.com/crazyjamy/dustgame/commit/bf20ee7). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public83"></a>
 
 ## 2026-12-25 · 공개 83 · 큰 행동 버튼과 보관함 카드 여백 (QA-032·QA-033)
