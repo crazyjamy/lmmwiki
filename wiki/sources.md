@@ -23,6 +23,16 @@
 - [실시간 5분 검사](../raw/2026-12-25-stellar-6-9/watch.cjs) · [기록](../raw/2026-12-25-stellar-6-9/watch.txt). Chrome 오프라인 390×844 두 화면에서 무입력과 지정 행동을 동시에 실행했다. [실제 닫기와 다시 열기](../raw/2026-12-25-stellar-6-9/return.cjs) · [96초 부재 기록](../raw/2026-12-25-stellar-6-9/return.txt)에서 밤이의 구름과 솔라의 응답, 첫 선택, 흔적 종료를 확인했다.
 - [최종 경로 검사](../raw/2026-12-25-stellar-6-9/paths.cjs) · [시간별 결과](../raw/2026-12-25-stellar-6-9/paths.txt). 실시간 검사 도중 기록 메뉴, 긴 부재 처리, 다음 주기 순서와 화면 겹침을 손봤다. 최종 파일에서 시간을 앞당겨 두 경로의 5분 완료 수와 조합이 일치하는지 확인하고 시작 시각 271개씩 세 친구의 대기 시간을 계산했다.
 - [화면과 상태 검사](../raw/2026-12-25-stellar-6-9/verify.cjs) · [결과](../raw/2026-12-25-stellar-6-9/results.txt). 320·360·390·430px 폭에서 중심점 총 7,212개와 친구·놀이·부재 조합 총 72건을 검사했다. 재현 시 GAME 환경 변수에 dustgame 경로를 지정하고 시안 폴더에서 Node로 각 검사 파일을 실행한다. Chrome과 playwright-core를 사용했다. 실기기 조작성과 사람이 자발적으로 돌아오는지는 확인하지 못했다.
+<a id="art-guide"></a>
+
+## 2026-12-25 · 원화와 아이콘 정리
+
+- 수치는 공개 82 커밋 [a6ed7e6](https://github.com/crazyjamy/dustgame/tree/a6ed7e6/web)의 `star-art.mjs`, `star-eyes.mjs`, `dust.mjs`, `icons.mjs`, `space-items.mjs`, `furniture-designs.mjs`, `ornament-variants.mjs`, `ui-icons.mjs`와 스타일에서 확인했다.
+- 별빛 분광기와 궤도 실험실의 장식 좌표는 테스트판 수정 커밋 [c6c53ee](https://github.com/crazyjamy/dustgame/commit/c6c53ee541f4d903e248c0c3727acb7486fd3ca8)와 공개 82가 같다.
+- 그림표 네 장은 같은 커밋의 원화 함수를 로컬 Chrome에서 그려 저장했다. 게임 화면을 찍은 것이 아니며 방의 빛과 움직임은 뺐다. [그림 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/wiki/design/assets/art-82)
+- 공개 82 사본에서 눈, 실루엣, 장식, 골드 원화 테스트 7개가 통과했다.
+- 아이콘 사용처는 코드 검색으로 확인했다. 실행 중에만 정해지는 이름은 놓칠 수 있어 `menu4`, `send`, `moon`, `upgrade`는 ‘찾지 못함’으로 적었다.
+- 글꼴은 공개 82의 `dust.css`와 `LICENSES.md`에 Noto Sans KR과 Noto Serif KR만 있다. DM Sans를 뺀 기록은 [12-15 테스트판](log-2026-12-11.md#story-fonts-15)에 있다.
 
 <a id="roadmap-guide"></a>
 
@@ -1021,7 +1031,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 ## 2026-12-23 · 세 요정의 손짓 비교
 
-[솔라의 감정색](design/art-icons.md#solar-light)을 참고해 [요정의 몸색과 별 장식](design/fairies-art-history.md#guide-light)을 조정했다. 요정의 색은 원화 그라데이션에 섞고 별 장식의 크기와 각도는 동작에 맞춰 바꾼다. Chrome에서 8종의 동작별로 확대 및 52px 그림의 효과 전환, 일시정지 위치 유지, 반복 끝에서의 기본색 복귀를 검사했다.
+[솔라의 감정색](design/art-icons-history.md#solar-light)을 참고해 [요정의 몸색과 별 장식](design/fairies-art-history.md#guide-light)을 조정했다. 요정의 색은 원화 그라데이션에 섞고 별 장식의 크기와 각도는 동작에 맞춰 바꾼다. Chrome에서 8종의 동작별로 확대 및 52px 그림의 효과 전환, 일시정지 위치 유지, 반복 끝에서의 기본색 복귀를 검사했다.
 
 위키 6c3d1b8에서 루미의 눈과 홍조를 수정한 뒤 [루미 표정 8종](../docs/design-examples/guide-gestures/lumi-poses.png)을 동작별 대표 시점에서 캡처했다.
 
@@ -2036,7 +2046,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 캐릭터별 얼굴 비교 3-1단계
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/individual-request.md) · [비교 화면](design/bond-study-history.md#star-shapes) · [표정별 차이](design/art-icons.md#individual-faces)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/individual-request.md) · [비교 화면](design/bond-study-history.md#star-shapes) · [표정별 차이](design/art-icons-history.md#individual-faces)
 
 [3단계 위키 시안](#shape-motion-source)의 몸짓과 시간을 공통으로 사용하고 [별마다 다른 눈과 입](../docs/design-examples/solar/shape-motion.js)을 선택할 수 있게 했다. 6종 × 기본 표정과 감정 5종을 비교한다. 새 비율은 위키 검토용이다. 얼굴만 보고 캐릭터를 구별하는 사용자 평가는 진행하지 않았다.
 
@@ -2101,7 +2111,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 ## 2026-12-21 · 솔라 시선과 감정색 예시
 
-[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/light-request.md) · [표정 재생](design/bond-study-history.md#solar-demo) · [색상 비교](design/art-icons.md#solar-light)
+[프로젝트 담당자 요청](../raw/2026-12-21-star-expression/light-request.md) · [표정 재생](design/bond-study-history.md#solar-demo) · [색상 비교](design/art-icons-history.md#solar-light)
 
 프로젝트 담당자가 만든 Lottie 5종의 키프레임에서 wow의 시선 이동, sad의 눈물 시차, love의 박동, fun의 웃음 반동, angry의 색 변화를 참고했다. 원본 파일은 위키에 복사하지 않았다. [솔라 예시 코드](../docs/design-examples/solar/sheet.js)에서 시선 방향과 색, 타이밍을 별도로 정했다.
 
@@ -2123,7 +2133,7 @@ Chrome 320px 터치 에뮬레이션과 1280px에서 각각 30가지 순서를 0~
 
 - 기준일·최종 수정일 2026-12-21. [프로젝트 담당자 요청](../raw/2026-12-21-star-expression/request.md)과 대화에 첨부한 표정 28개 참고 그림. 그림의 작가와 제작일, 재배포 조건은 미확인으로 원본은 로컬에만 보관한다.
 - 공개판 소스 6630268의 [동작과 시간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-motion.mjs), [표정 보간](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/gift-face-tween.mjs), [재생과 복귀](https://github.com/crazyjamy/dustgame/blob/6630268bf49d0ed94e7465763304f9654519bc01/web/live-star-motion.mjs). 코드 대조 범위이며 실제 플레이는 미확인이다.
-- [표정 6쌍](design/art-icons.md#face-variants-21)과 [반응 시간표](design/bond-study-history.md#star-timing-21)는 고양이 개발자 제니의 검토안이다. 적용 여부는 미정이다.
+- [표정 6쌍](design/art-icons-history.md#face-variants-21)과 [반응 시간표](design/bond-study-history.md#star-timing-21)는 고양이 개발자 제니의 검토안이다. 적용 여부는 미정이다.
 
 <a id="play1221"></a>
 
@@ -2982,7 +2992,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-03 · 공개 게임 라이선스
 
-공개 게임 커밋에서 [자체 제작물 이용 조건](../raw/2026-12-03-game-license/LICENSE)과 [라이선스·출처 목록](../raw/2026-12-03-game-license/LICENSES.md)을 원본 그대로 보관했다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/a9fd42e) · [위키 이용 안내](design/art-icons.md#game-licenses)
+공개 게임 커밋에서 [자체 제작물 이용 조건](../raw/2026-12-03-game-license/LICENSE)과 [라이선스·출처 목록](../raw/2026-12-03-game-license/LICENSES.md)을 원본 그대로 보관했다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/a9fd42e) · [위키 이용 안내](design/art-icons-history.md#game-licenses)
 
 ## 2026-12-02 · 탭 스크롤 여백 승인
 
@@ -3070,17 +3080,17 @@ S38 · 공개 게임에서 받은 [버전 파일](../raw/2026-11-30-public-game-
 
 ## 2026-11-30 · 로컬 테스트판 라이선스와 출처
 
-S37 · 게임 작업본에서 [전체 목록](../raw/2026-11-30-game-licenses/LICENSES.md), [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md), 목록에서 연결한 배포용 라이선스 원문을 보관했다. 모바일 범위는 npm 잠금 파일, Swift 패키지 고정 버전과 Android 릴리스 실행 의존성을 기준으로 확인했다. [설정 메뉴와 디자인 가이드](design/art-icons.md#game-licenses)
+S37 · 게임 작업본에서 [전체 목록](../raw/2026-11-30-game-licenses/LICENSES.md), [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md), 목록에서 연결한 배포용 라이선스 원문을 보관했다. 모바일 범위는 npm 잠금 파일, Swift 패키지 고정 버전과 Android 릴리스 실행 의존성을 기준으로 확인했다. [설정 메뉴와 디자인 가이드](design/art-icons-history.md#game-licenses)
 
 ## 2026-11-30 · 게임 조작 아이콘
 
-S36 · 로컬 웹 테스트판의 [아이콘 가이드 사본](../raw/2026-11-30-icon-motion/ICON-GUIDE.md)과 [useAnimations 3.1.1 배포본 라이선스](../raw/2026-11-30-icon-motion/web/assets/useanimations-LICENSE.txt). [적용 규칙](design/art-icons.md#game-icon-motion)
+S36 · 로컬 웹 테스트판의 [아이콘 가이드 사본](../raw/2026-11-30-icon-motion/ICON-GUIDE.md)과 [useAnimations 3.1.1 배포본 라이선스](../raw/2026-11-30-icon-motion/web/assets/useanimations-LICENSE.txt). [적용 규칙](design/art-icons-history.md#game-icon-motion)
 
 <a id="local-growth-spacing"></a>
 
 ## 2026-11-30 · 로컬 테스트판의 화면 간격과 별 성장 원화
 
-S35 · 프로젝트 담당자의 요청에 따라 게임 작업본의 [간격과 성장 디자인 기준](../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)과 [별 윤곽 원본](../raw/2026-11-30-growth-spacing/star-art.mjs)을 보관했다. 두 파일은 게임 기준 커밋 `f31c42a` 위에서 수정한 로컬 테스트판의 사본이다. [디자인 가이드](design/art-icons.md#star-growth-shapes)
+S35 · 프로젝트 담당자의 요청에 따라 게임 작업본의 [간격과 성장 디자인 기준](../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)과 [별 윤곽 원본](../raw/2026-11-30-growth-spacing/star-art.mjs)을 보관했다. 두 파일은 게임 기준 커밋 `f31c42a` 위에서 수정한 로컬 테스트판의 사본이다. [디자인 가이드](design/art-icons-history.md#star-growth-shapes)
 
 ## 2026-11-30 · 화면 코멘트 반영 공개 배포
 
@@ -3245,9 +3255,9 @@ S27 · 2026-11-25 게임 빌드 1.13.81-1974fe9c. 빌드 식별자와 아이콘 
 
 - 2026-11-27 · 프로젝트 담당자의 행성 고리 및 가구 이야기 회차 주석. 별빛 창가의 밝기·선 두께, 숫자 왼쪽·제목 오른쪽 정렬의 근거. 테스트판 229 (비공개 링크 제거) 소스 `3e539c16`.
 
-- 2026-11-27 · 프로젝트 담당자가 작은 상점의 항법 비콘과 꾸미기 재료에 같은 원화 기준을 요청했다. 테스트판 228 (비공개 링크 제거) 소스 `d53c8ed3`. [상점 원화 기준](design/art-icons.md#작은-상점의-가구와-재료)
+- 2026-11-27 · 프로젝트 담당자가 작은 상점의 항법 비콘과 꾸미기 재료에 같은 원화 기준을 요청했다. 테스트판 228 (비공개 링크 제거) 소스 `d53c8ed3`. [상점 원화 기준](design/art-icons-history.md#작은-상점의-가구와-재료)
 
-- 2026-11-27 · 프로젝트 담당자의 화면 주석 2건. 언어 선택의 시각적 무게와 가구 전체의 채도·윤곽 기준을 조정했다. 테스트판 227 (비공개 링크 제거) 소스 `734c5e98`. [가구 원화와 언어 선택](design/art-icons.md#가구-원화와-언어-선택--테스트판-227)
+- 2026-11-27 · 프로젝트 담당자의 화면 주석 2건. 언어 선택의 시각적 무게와 가구 전체의 채도·윤곽 기준을 조정했다. 테스트판 227 (비공개 링크 제거) 소스 `734c5e98`. [가구 원화와 언어 선택](design/art-icons-history.md#가구-원화와-언어-선택--테스트판-227)
 
 - 2026-11-26 프로젝트 담당자가 첫 번째 캡처인 별 선택 카드의 디자인을 기준으로 지정했습니다. 테스트 사이트 소스 `ade256fb`. [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/b97408eff078c0323c56d015deee8badf2c74b2f).
 

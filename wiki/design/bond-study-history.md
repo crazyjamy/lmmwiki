@@ -546,7 +546,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **움브라의 긴 눈과 로제타의 작은 점눈을 번갈아 보세요.** 위쪽에서 이름을 고르면 Lv.1과 Lv.2의 기본 원화와 개선안이 나란히 보입니다. ‘웃어 보기’를 누르면 개선안의 눈이 접힙니다. 아래 목록에서도 별에 마우스를 올리거나 탭할 수 있습니다.
 
-[어린 별만 열기](../../docs/design-examples/solar/nursery.html) · [성장 윤곽](art-icons.md#star-growth-shapes) · [솔라 성장과 빛](#solar-radiance) · [제작 근거](../sources.md#star-density-source)
+[어린 별만 열기](../../docs/design-examples/solar/nursery.html) · [성장 윤곽](art-icons-history.md#star-growth-shapes) · [솔라 성장과 빛](#solar-radiance) · [제작 근거](../sources.md#star-density-source)
 
 <!-- star-nursery -->
 
@@ -631,7 +631,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **‘행복’과 ‘환희’에 번갈아 마우스를 올려 보세요.** 행복은 둥글게 웃고 환희는 두 눈을 더 힘주어 접습니다. 클릭하거나 탭하면 선택이 고정됩니다. 다른 표정을 잠시 미리 본 뒤 마우스를 버튼 영역 밖으로 옮기면 고정해 둔 표정으로 돌아옵니다.
 
-[눈 표정만 열기](../../docs/design-examples/solar/eyes.html) · [표정별 눈 모양](art-icons.md#eye-shapes-12) · [기준 재질](#star-materials) · [제작과 검사 근거](../sources.md#star-eyes-source)
+[눈 표정만 열기](../../docs/design-examples/solar/eyes.html) · [표정별 눈 모양](art-icons-history.md#eye-shapes-12) · [기준 재질](#star-materials) · [제작과 검사 근거](../sources.md#star-eyes-source)
 
 <!-- star-eyes -->
 
@@ -647,7 +647,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **‘자동 회전’을 누르고 루나와 셀레네를 비교해 보세요.** 루나는 은빛 띠가 표면을 가로지르고, 셀레네는 물방울 가장자리에 얇은 빛이 남습니다. 회전을 멈추고 ‘공통 음영’과 ‘고유 재질’을 바꾸면 같은 각도와 자세에서 빛이 맺히는 모양을 비교할 수 있습니다.
 
-[재질 비교 화면만 열기](../../docs/design-examples/solar/materials.html) · [재질별 원화 기준](art-icons.md#star-material-guide) · [솔라의 원근감](#solar-depth) · [제작과 측정 근거](../sources.md#star-material-source)
+[재질 비교 화면만 열기](../../docs/design-examples/solar/materials.html) · [재질별 원화 기준](art-icons-history.md#star-material-guide) · [솔라의 원근감](#solar-depth) · [제작과 측정 근거](../sources.md#star-material-source)
 
 <!-- star-materials -->
 
@@ -688,7 +688,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **해왕성을 눌러 한쪽 눈을 뜬 순간에 멈춘 뒤 C와 D를 번갈아 보세요.** 입을 가려도 눈과 기울기만으로 장난스러운 표정이 읽히는지 비교할 수 있습니다. 재생하면 여섯 별이 [3-3의 30초 대기 동작](#star-idle)에 맞춰 서로 다른 방식으로 빛납니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/star-light.html) · [기존 눈과 입](art-icons.md#individual-faces) · [솔라 색감 비교](#solar-glow) · [제작 근거](../sources.md#star-light-source)
+[비교 화면만 열기](../../docs/design-examples/solar/star-light.html) · [기존 눈과 입](art-icons-history.md#individual-faces) · [솔라 색감 비교](#solar-glow) · [제작 근거](../sources.md#star-light-source)
 
 <!-- star-light -->
 
@@ -784,7 +784,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 ‘기존 얼굴’은 3단계 위키 시안입니다. ‘고유 얼굴’은 눈 크기와 간격, 눈꺼풀과 입의 곡선을 별마다 조정한 새 시안입니다. 얼굴을 바꿔도 재생 위치와 몸짓은 유지됩니다. 몸체를 다시 표시하면 감정색도 켜고 끌 수 있습니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/shapes.html) · [별마다 달라지는 표정](art-icons.md#individual-faces) · [제작과 검사 방법](../sources.md#individual-faces-source)
+[비교 화면만 열기](../../docs/design-examples/solar/shapes.html) · [별마다 달라지는 표정](art-icons-history.md#individual-faces) · [제작과 검사 방법](../sources.md#individual-faces-source)
 
 #### 재생 막대에서 비교할 순간
 
@@ -835,7 +835,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **기쁨에 마우스를 올리거나 탭해 보세요.** Lv.1의 작은 눈웃음이 Lv.3의 첫 점프, Lv.4의 착지 반동, Lv.5의 큰 도약으로 이어집니다. Lv.6은 낮게 뛰고, 자리를 잡은 뒤 좌우로 천천히 몸을 눌러요.
 
-[성장 단계 비교만 열기](../../docs/design-examples/solar/growth.html) · [성장 단계별 원화](art-icons.md#solar-young) · [요청과 제작 근거](../sources.md#solar-growth-source)
+[성장 단계 비교만 열기](../../docs/design-examples/solar/growth.html) · [성장 단계별 원화](art-icons-history.md#solar-young) · [요청과 제작 근거](../sources.md#solar-growth-source)
 
 <!-- solar-growth -->
 
@@ -861,7 +861,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **감정 이름에 마우스를 올리거나 탭하면 왼쪽과 오른쪽이 함께 움직인다.** 왼쪽은 [기존 32종 예시](#solar-demo)에서 가져온 동작을 마친 뒤 마지막 자세를 유지한다. 오른쪽은 1.8초 동안 반응한 뒤 1.2초 동안 한 번 숨을 고른다. 마지막 1.2초에는 몸이 최대 1.6% 길어지고 꼭짓점이 살짝 펴졌다가 제자리로 돌아온다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/compare.html) · [원화와 꼭짓점 변형](art-icons.md#solar-tips) · [제작 근거](../sources.md#solar-five-source)
+[비교 화면만 열기](../../docs/design-examples/solar/compare.html) · [원화와 꼭짓점 변형](art-icons-history.md#solar-tips) · [제작 근거](../sources.md#solar-five-source)
 
 <!-- solar-five -->
 
@@ -885,9 +885,9 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **솔라에게 마우스를 올려 보세요.** 눈과 입이 바뀌고 몸짓이 이어집니다. 마우스를 떼면 기본 얼굴로 돌아옵니다. 터치 화면에서는 한 번 더 누르고, 키보드에서는 Tab으로 이동하세요. ‘모든 표정 보기’를 누르면 같은 크기로 비교할 수 있습니다.
 
-[예시만 크게 열기](../../docs/design-examples/solar/index.html) · [표정 6쌍 비교 기준](art-icons.md#face-variants-21) · [반응 시간표](#star-timing-21)
+[예시만 크게 열기](../../docs/design-examples/solar/index.html) · [표정 6쌍 비교 기준](art-icons-history.md#face-variants-21) · [반응 시간표](#star-timing-21)
 
-**시선과 별빛 비교** · 호기심에서는 눈을 따라 얼굴이 돌아가고, 화남에서는 눈썹이 움직인 뒤에 별빛이 붉어진다. ‘모든 표정 보기’를 누르고 ‘감정색 표시’를 껐다 켜면 자세를 유지한 채 [솔라의 원래 색과 감정색](art-icons.md#solar-light)을 비교할 수 있다.
+**시선과 별빛 비교** · 호기심에서는 눈을 따라 얼굴이 돌아가고, 화남에서는 눈썹이 움직인 뒤에 별빛이 붉어진다. ‘모든 표정 보기’를 누르고 ‘감정색 표시’를 껐다 켜면 자세를 유지한 채 [솔라의 원래 색과 감정색](art-icons-history.md#solar-light)을 비교할 수 있다.
 
 <!-- solar-sheet -->
 
@@ -907,7 +907,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 고마움과 안도를 번갈아 보면 눈을 감는 방향이 다르다. 점눈의 위아래 윤곽이 만나면 양 끝이 둥근 선이 되고, 마우스를 떼면 다시 벌어진다.
 
-기쁨과 환희를 번갈아 보면 [닫힌 미소와 열린 웃음](art-icons.md#face-variants-21)의 차이를 볼 수 있다. 닫힌 입은 선 굵기를 일정하게 유지하고, 입이 열릴 때는 위아래 윤곽이 같은 선에서 벌어진다.
+기쁨과 환희를 번갈아 보면 [닫힌 미소와 열린 웃음](art-icons-history.md#face-variants-21)의 차이를 볼 수 있다. 닫힌 입은 선 굵기를 일정하게 유지하고, 입이 열릴 때는 위아래 윤곽이 같은 선에서 벌어진다.
 
 2026-12-21 디자인 검토용 예시. [솔라 원화와 표정 자료](../sources.md#solar-demo-source)를 바탕으로 만들었다. ‘환희’는 1,050ms까지 도약과 착지를 보여 준다. 비교를 위해 표정은 마우스를 올린 동안 유지하고, 벗어나는 순간부터 400ms에 걸쳐 복귀한다. 동작 줄이기에서는 표정만 즉시 교체한다. 실제 게임에는 적용하지 않았다.
 
@@ -915,7 +915,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 ### 2026-12-21 · 시선이 먼저 움직이고 미소가 남는 별 (검토안)
 
-[코드와 요청 근거](../sources.md#star-expression-21) · [표정 6쌍 비교](art-icons.md#face-variants-21) · [기존 감정 모션](bond-history.md#star-emotion-motion)
+[코드와 요청 근거](../sources.md#star-expression-21) · [표정 6쌍 비교](art-icons-history.md#face-variants-21) · [기존 감정 모션](bond-history.md#star-emotion-motion)
 
 **첫 시안은 선호 선물을 받고 뛰는 별 한 마리다.** 선물을 알아보고, 기뻐서 뛰고, 자리에 내려온 뒤에도 잠깐 웃는 세 순간이 읽히게 한다. 다른 별의 고유 동작과 선물별 표정 선택은 유지한다.
 
@@ -955,7 +955,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 #### 비교 순서와 통과 조건
 
 1. 같은 별과 선물로 기존 재생, 표정 시차만 적용한 재생, 몸의 가감속까지 적용한 재생을 비교한다. 보통 속도에서 인지·도약·여운이 읽히고 느린 재생에서 정점의 멈칫거림, 착지 순간의 위치 튐, 얼굴 겹침이 없어야 한다.
-2. 모바일 은하계와 상세에서 [표정 6쌍](art-icons.md#face-variants-21)을 이름 없이 비교한다. 정지 상태에서도 차이가 남아야 한다. 화남과 짜증은 같은 크기로 나란히 확인한다.
+2. 모바일 은하계와 상세에서 [표정 6쌍](art-icons-history.md#face-variants-21)을 이름 없이 비교한다. 정지 상태에서도 차이가 남아야 한다. 화남과 짜증은 같은 크기로 나란히 확인한다.
 3. 반응 도중 별 전환·연속 입력·동작 줄이기 전환을 시험한다. 이전 표정과 입력 잠금이 남지 않고 선물 차감과 보상이 한 번만 처리돼야 한다. 9마리와 10마리 공간을 오가며 10마리일 때 미선택 별의 반복 효과가 제한되는지 확인한다.
 
 수치와 순서는 시안용이다. 구현·플레이 검증 전이며 감정 발생 빈도와 저장·보상 규칙은 변경 대상에서 제외한다.

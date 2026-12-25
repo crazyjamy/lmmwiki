@@ -46,7 +46,7 @@
 
 ## 검토안 · 별의 표정과 움직임, 발광 (2026-12-22)
 
-[별 교감 시안 이력](bond-study-history.md) · [적용과 검사 이력](bond-history.md) · [표정 6쌍](art-icons.md#face-variants-21)
+[별 교감 시안 이력](bond-study-history.md) · [적용과 검사 이력](bond-history.md) · [표정 6쌍](art-icons-history.md#face-variants-21)
 
 ## 테스트 반영 · 튜토리얼 분리 (2026-12-13)
 [나리 오늘과 보관함 다시 읽기](screens-history.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components-history.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).
@@ -69,7 +69,7 @@
 
 기준은 [현재 Vercel 테스트](../save-release.md#current-preview)이며 공개판과 구분한다. 이번 문서 정리는 게임 스타일을 변경하지 않는다.
 
-2026-12-10 추가 기준 · [별 감정 32종 원화 시트](art-icons.md#emotion-library-32) · [별 모션·접근성](bond-history.md#star-emotion-motion) · [루미 기록 탭 4상태](screens-history.md#record-tab-states) · [선물 및 장식 모바일 검토안](screens-history.md#gift-ornament-ui-review) · [설치물 장식 69개 외형](art-icons.md#ornament-design-sheet). 상태별로 공개/테스트/검토를 구분한다.
+2026-12-10 추가 기준 · [별 감정 32종 원화 시트](art-icons-history.md#emotion-library-32) · [별 모션·접근성](bond-history.md#star-emotion-motion) · [루미 기록 탭 4상태](screens-history.md#record-tab-states) · [선물 및 장식 모바일 검토안](screens-history.md#gift-ornament-ui-review) · [설치물 장식 69개 외형](art-icons-history.md#ornament-design-sheet). 상태별로 공개/테스트/검토를 구분한다.
 
 「별이 머무는 곳」 게임 화면의 색상·글자·여백·모션 기준과 컴포넌트, 화면별 적용 기록을 주제별로 나눠 정리합니다.
 
@@ -83,7 +83,7 @@
 
 | 항목 | 기준 | 문서 |
 | --- | --- | --- |
-| 글꼴 | DM Sans → Noto Sans KR → sans-serif | [기초 토큰](tokens.md) |
+| 글꼴 | Noto Sans KR, 이야기 본문은 Noto Serif KR | [기초 토큰](tokens.md) |
 | 읽는 본문 | 16px · `--type-reading` | [글자와 여백](type-spacing.md#hierarchy) |
 | 간격 단계 | 4 · 8 · 12 · 16 · 24px | [글자와 여백](type-spacing.md#contrast-spacing) |
 | 최소 터치 높이 | 44px · `--size-reading-target` | [기초 토큰](tokens.md) |
@@ -101,7 +101,7 @@
 - [색상과 명도](color.md) · 파랑·노랑·연보라의 역할, 카드별 명도, 목록 그룹의 면 밝기
 - [글자와 여백](type-spacing.md) · 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 - [모션과 접근성](motion.md) · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
-- [원화와 아이콘](art-icons.md) · 별·가구·재료 원화, 조작 아이콘의 움직임, 아이콘 라이선스
+- [원화와 아이콘](art-icons.md) · 별, 설치물 23종과 장식, 재료, 조작 아이콘의 그림표와 그리는 기준, 새 그림을 넣는 순서 · [원화 이력](art-icons-history.md)
 - [별 교감](bond.md) · 별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 동작의 우선순위, 새 별을 넣는 순서 · [적용 이력](bond-history.md) · [시안 이력](bond-study-history.md)
 - [요정](fairies.md) · 모아·루미·나리의 모습과 색, 표정, 반응 조건, 새 장면에 넣는 순서 · [원화 이력](fairies-art-history.md) · [모션 이력](fairies-motion-history.md)
 
