@@ -1,0 +1,68 @@
+[
+  {
+    "w": 320,
+    "n": 20,
+    "center": 12,
+    "wrong": 84,
+    "empty": 149,
+    "choices": 149,
+    "left": 0,
+    "masked": 143,
+    "picked": "3"
+  },
+  {
+    "w": 320,
+    "n": 50,
+    "center": 16,
+    "wrong": 489,
+    "empty": 285,
+    "choices": 901,
+    "left": 0,
+    "masked": 278,
+    "picked": "20"
+  },
+  {
+    "w": 390,
+    "n": 20,
+    "center": 16,
+    "wrong": 53,
+    "empty": 55,
+    "choices": 110,
+    "left": 0,
+    "masked": 55,
+    "picked": "3"
+  },
+  {
+    "w": 390,
+    "n": 50,
+    "center": 43,
+    "wrong": 219,
+    "empty": 80,
+    "choices": 715,
+    "left": 0,
+    "masked": 75,
+    "picked": "20"
+  },
+  {
+    "w": 430,
+    "n": 20,
+    "center": 16,
+    "wrong": 48,
+    "empty": 40,
+    "choices": 93,
+    "left": 0,
+    "masked": 40,
+    "picked": "3"
+  },
+  {
+    "w": 430,
+    "n": 50,
+    "center": 44,
+    "wrong": 188,
+    "empty": 60,
+    "choices": 525,
+    "left": 0,
+    "masked": 60,
+    "picked": "20"
+  }
+]

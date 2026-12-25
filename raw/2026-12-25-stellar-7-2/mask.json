@@ -1,0 +1,22 @@
+[
+  {
+    "w": 320,
+    "n": 50,
+    "types": {
+      "birth-glow room-full": 14,
+      "room-fairy": 143,
+      "quest-guide has-reward": 39,
+      "button secondary zone-switch": 76,
+      "other": 7,
+      "button secondary": 6
+    },
+    "center": 16,
+    "wrong": 489,
+    "empty": 285,
+    "choices": 901,
+    "left": 0,
+    "masked": 278,
+    "reward": 0,
+    "picked": "20"
+  }
+]

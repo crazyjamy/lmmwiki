@@ -26,9 +26,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-2 화면 밀집과 모바일 성능
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-3 은하계별 생활과 이동
 
-**[새 스레드에서 7-2 이어가기](stellar-life-backlog.md#resume-7-2)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 7-3 이어가기](stellar-life-backlog.md#resume-7-3)** · 다음 비교 조건과 작업 범위
+
+**[7-2 · 저 별을 좀 더 가까이](stellar-life-backlog.md#thread-7-2)** · [6·12·전원 비교 HTML](../raw/2026-12-25-stellar-7-2/sky.html)
 
 **[7-1 · 어느 하늘에 있을까](stellar-life-backlog.md#thread-7-1)** · [20·50마리 공간 비교 HTML](../raw/2026-12-25-stellar-7-1/sky.html)
 
@@ -252,6 +254,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [7-2 화면 밀집](stellar-life-backlog.md#thread-7-2)에서 공개판의 버튼 가림과 시안의 터치·선택·성능을 비교했다.
 
 - 2026-12-25 · [기초 토큰](design/tokens.md)을 공개 82 크기 견본과 함께 다시 정리 · [토큰 이력 분리](design/tokens-history.md)
 

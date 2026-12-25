@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-7-2"></a>
+
+## 2026-12-25 · 7-2 화면 밀집과 모바일 성능
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [검토 결과와 다음 단계](stellar-life-backlog.md#thread-7-2)
+
+[7-1 시안](../raw/2026-12-25-stellar-7-1/sky.html)의 원화·배경·감정 표현·시간표와 [4-11 조건](stellar-life-backlog.md#thread-4-11)을 이어 받았다. [변경 기록](log.md#stellar-7-2)
+
+- [공개 82](../raw/2026-12-25-stellar-7-2/public82.json) · [공개 83](../raw/2026-12-25-stellar-7-2/public83.json) · [공개판 검사](../raw/2026-12-25-stellar-7-2/public.cjs) · [버튼 분류](../raw/2026-12-25-stellar-7-2/mask.cjs) · [재검사](../raw/2026-12-25-stellar-7-2/mask.json). [공개 83 홈](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust.mjs#L395)과 [생활 배치](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-life.mjs)를 대조했다. 공개 82 결과를 보존하고 83부터 골드 슬롯·일일 반짝이 구분을 추가했다. 합성 저장은 격리된 Chrome 문맥에서만 사용했다.
+- [시안](../raw/2026-12-25-stellar-7-2/sky.html) · [터치와 성능 검사](../raw/2026-12-25-stellar-7-2/verify.cjs) · [18조건 수치](../raw/2026-12-25-stellar-7-2/results.json) · [430 재검사](../raw/2026-12-25-stellar-7-2/repeat.cjs) · [재측정 수치](../raw/2026-12-25-stellar-7-2/repeat.json) · [선택 검사](../raw/2026-12-25-stellar-7-2/pin.cjs) · [결과](../raw/2026-12-25-stellar-7-2/pin.txt). M은 0부터 6마리, 12마리, 전원이다. 매 장면의 25지점은 가로·세로 각각 −12, −6, 0, 6, 12 CSS px이다. 얼굴 가림은 SVG 중심의 폭 44%, 높이 32% 사각형끼리의 교차로 근사했다. 선택 번호와 자리, 차례를 바꾼 74,880개 계산 및 동작 줄이기에서 놀이 중 표시 수 변경도 확인했다.
+- 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node mask.cjs, node verify.cjs, node pin.cjs, node repeat.cjs 순으로 각각 실행한다. 공개판 검사는 약 6초, 시안의 프레임은 1.8초와 재검사 3초 구간이다. 메모리는 쓰레기 수집 후 CDP Runtime.getHeapUsage의 usedSize다. GPU와 전체 프로세스는 제외한다. 5분 검사는 18차례를 건너가며 계산했다. 장시간 실행이나 실기기 검증은 하지 않았다.
+
 <a id="token-guide"></a>
 
 ## 2026-12-25 · 기초 토큰 정리
