@@ -104,7 +104,7 @@
 
   신규 검토안. 아래 현행 문서와 구분한다.
 
-- [게임 개요](overview.md)
+- [게임 개요](overview.md) · [이전 구성](overview-history.md)
 
   게임의 기본 흐름, 자료별 상태
 
@@ -259,6 +259,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [게임 개요](overview.md)를 처음 읽는 사람에게 맞춰 공개 83 기준으로 다시 정리 · [이전 구성 분리](overview-history.md)
 - 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
 - 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
 - 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리

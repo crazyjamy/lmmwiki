@@ -10,6 +10,7 @@
     'save-release.html': [[/^(?!현재-기준)/, 'save-release-history.html']],
     'monthly-constellations.html': [[/^(sky-[a-z]{3}|별자리-찾기|\d+일--.*|완성-엽서(-\d+)?|[가-힣]+자리--.*)$/, 'constellation-stories.html'], [/^(?!현재-기준)/, 'monthly-constellations-history.html']],
     'galaxy-stories.html': [[/^(?!현재-기준)/, 'galaxy-stories-history.html']],
+    'overview.html': [[/./, 'overview-history.html']],
     'open-questions.html': [[/./, 'open-questions-history.html']],
     'ux-roadmap.html': [[/^(?!현재-기준)/, 'ux-roadmap-history.html']],
     'nari-missions.html': [[/^(?!현재-기준)/, 'nari-missions-history.html']],

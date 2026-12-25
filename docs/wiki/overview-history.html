@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ko" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>게임 개요 이력 · 별이 머무는 곳</title>
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<header class="site-header"><nav class="site-nav" aria-label="위키 메뉴">
+<a href="../index.html" class="wiki-brand">별이 머무는 곳</a>
+<button type="button" class="side-toggle" aria-controls="wiki-side" aria-expanded="false">목차</button>
+<a href="https://github.com/crazyjamy/lmmwiki">GitHub</a>
+</nav></header>
+<div class="wiki-shell">
+<nav class="wiki-side" id="wiki-side" aria-label="위키 목차"><h2 class="side-group">시작하기</h2><ul><li><a href="../index.html">전체 목차</a></li><li><a href="overview.html" aria-current="page">게임 개요</a></li><li><a href="../README.html">저장소 안내</a></li></ul><h2 class="side-group">게임 기획</h2><ul><li><a href="dust-growth.html">별 수집과 성장</a></li><li><a href="../stories.html">캐릭터 이야기</a></li><li><a href="galaxy-stories.html">은하계 성장 이야기</a></li><li><a href="shelter-tutorial.html">작은 쉼터의 기억 (튜토리얼)</a></li><li><a href="galaxy-story-review-20261213.html">은하계 성장 이야기 전수 검토</a></li><li><a href="monthly-constellations.html">별자리 이야기</a></li><li><a href="constellation-stories.html">별자리 이야기 원고</a></li><li><a href="room-furniture.html">방과 가구</a></li><li><a href="nari-missions.html">나리의 미션 정책</a></li><li><a href="currency-adventure.html">재화와 모험</a></li><li><a href="widget-ideas.html">앱 위젯</a></li><li><a href="stellar-life-backlog.html">차기 기획 백로그</a></li></ul><h2 class="side-group">디자인 기초</h2><ul><li><a href="design/index.html">디자인 가이드 개요</a></li><li><a href="design/tokens.html">기초 토큰</a></li><li><a href="design/color.html">색상과 명도</a></li><li><a href="design/type-spacing.html">글자와 여백</a></li><li><a href="design/motion.html">모션과 접근성</a></li><li><a href="design/art-icons.html">원화와 아이콘</a></li><li><a href="design/fairies.html">요정</a></li><li><a href="design/bond.html">별 교감</a></li></ul><h2 class="side-group">디자인 적용</h2><ul><li><a href="design/public-galaxy-20261212.html">현행 공개 은하계 디자인</a></li><li><a href="design/galaxy-growth-ux.html">은하계 성장 UX 점검</a></li><li><a href="design/principles.html">화면 원칙과 문구</a></li><li><a href="design/components.html">컴포넌트와 패턴</a></li><li><a href="design/screens.html">화면별 기준</a></li><li><a href="design/changelog.html">디자인 변경 기록</a></li><li><a href="design/examples.html">컴포넌트 예시</a></li></ul><h2 class="side-group">운영과 기록</h2><ul><li><a href="save-release.html">저장과 배포</a></li><li><a href="release-history.html">배포 이력</a></li><li><a href="ux-roadmap.html">주간 UX 로드맵</a></li><li><a href="qa.html">QA 및 정합성 관리</a></li><li><a href="open-questions.html">확인이 필요한 사항</a></li><li><a href="log.html">변경 기록</a></li><li><a href="log-2026-12-11.html">변경 기록 · 12월 11~20일</a></li><li><a href="log-2026-12-01.html">변경 기록 · 12월 1~10일</a></li><li><a href="log-2026-11.html">변경 기록 · 11월</a></li><li><a href="sources.html">자료 목록과 출처</a></li><li><a href="../AGENTS.html">위키 관리 규칙</a></li></ul></nav>
+<main><h1 id="게임-개요-이력">게임 개요 이력</h1>
+<p>공개 54까지의 플레이 구조와 v1.4.1부터 이어진 이름, 구성의 기록이다. 지금 게임은 <a href="overview.html">게임 개요</a>에 있다. 제목을 누르면 본문이 열린다. ‘현행’, ‘테스트’ 같은 표기는 기록 당시 그대로다.</p>
+<ul>
+<li>기준 날짜: 항목별 표기</li>
+<li>최종 수정일: 2026-12-25</li>
+<li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="overview.html">게임 개요</a>에서 본문을 바꾸지 않고 옮겼다.</li>
+</ul>
+<h2 id="플레이-구조">플레이 구조</h2>
+<p><a id="structure-54"></a></p>
+<details class="history"><summary><h3 id="현행-공개-플레이-구조--2026-12-18--공개-54">현행 공개 플레이 구조 · 2026-12-18 · 공개 54</h3></summary>
+<p><a href="https://github.com/crazyjamy/dustgame/commit/810dd63e7faba93e71e99bcd4f47cbde1f12ce8c">공개 54 · 810dd63</a> · 1.13.81-933093c6-public.54 기준이다. 아래 <a href="#public-structure-20261213">2026-12-13 기준</a> 이후 공개된 변경을 더했다. 채널별 상태는 <a href="save-release.html#current-preview">저장과 배포</a>, 공개 순서는 <a href="release-history.html">배포 이력</a>을 따른다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>축</th>
+<th>공개판에서 구현된 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수집·성장</td>
+<td>50종, 종별 성장 이야기 5편. Lv.6 마지막 관측의 성장 완료와 배웅은 독립 선택. 빈 은하계도 저장 가능하며 같은 개체를 다시 초대할 수 있다. <a href="dust-growth-history.html#player-choice-farewell">성장 정책</a> 별 50종마다 성장 단계별 교감 표현과 장시간 안정성 개선이 공개됐다(<a href="dust-growth-history.html#bond-public36">공개 36~38</a>). 나흘 주기의 일상 몸짓·대사가 있고 Lv.3부터 직접 말하며, 후일담의 친구가 가까이 있으면 친구 이름을 부른다(<a href="dust-growth-history.html#bond50">공개 50</a>). 선호 선물을 기억하고 별 상세에 발견한 재료명을 보여 준다(<a href="dust-growth-history.html#bond-ux-45-public">공개 28</a>). 나리 별 단서가 보관한 같은 종 두 마리를 추천해 첫 이야기를 열 수 있다(<a href="nari-missions-history.html#growth98">공개 47</a>).</td>
+</tr>
+<tr>
+<td>은하계·경제</td>
+<td>Lv.1~100, 별 자리 2~200, 기능 가구 자리 2~23, 골드 또는 반짝이 한 종류로 확장. 20종 일반·3종 제작 가구와 강화 조건. 설치물 보관·재설치, 강화 비교, 장식, 공간 이동이 공개됐다(<a href="room-furniture-history.html#shelf-51">공개 32</a>). Lv.100 성장 지도와 보유 설치물 탭이 연결된다(<a href="design/screens-history.html#economy-63">6-5</a>). 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다(<a href="release-history.html#economy1010">공개 49</a>). <a href="room-furniture.html#current-preview">공간 및 가구</a> · <a href="currency-adventure.html#current-preview">경제</a></td>
+</tr>
+<tr>
+<td>장기 콘텐츠</td>
+<td>은하계 Lv.1~100마다 성장 이야기 한 편(<a href="galaxy-stories.html#gal-read">공개 32</a>). Lv.10 별빛 공방·공간 꾸미기, 매 10레벨마다 무료 공간 1개, Lv.30 손님, Lv.90 나만의 별자리, Lv.100 기존 완성 이야기와 특별 장식은 5-12 통합 공개 기준을 유지한다. 작은 상점의 공방 입구는 장착한 하늘을 배경으로 보여 준다(<a href="design/screens-history.html#album-studio-public42">공개 42</a>).</td>
+</tr>
+<tr>
+<td>별자리·탐험</td>
+<td>루미 → 별자리에서 서울 관측이 가능한 별자리를 골라 지정 원정을 보낼 수 있다(<a href="monthly-constellations-history.html#seoul-expedition-public43">공개 43</a>). 완성한 별자리가 없으면 ‘한 종 먼저 완성하기’ 목표를 고를 수 있다(<a href="monthly-constellations-history.html#sky-goal-public46">공개 46</a>). 탐험 귀환 뒤 다음 행동 연결과 장소별 발견 임무·도안 단서가 공개됐다(<a href="log-2026-12-11.html#expedition-return-public-20261214">1-8</a> · <a href="log-2026-12-11.html#expedition-discoveries-public-25">2-3</a>).</td>
+</tr>
+<tr>
+<td>기록</td>
+<td>모은 별의 엽서 탭과 별 도감의 추억 팝업을 추억 앨범 탭으로 통합했고, 조합 수첩은 새 별 만나기에서 연다(<a href="dust-growth-history.html#album-studio-public42">공개 42</a>). 보관함의 쉬고 있는 별·보유 설치물은 유지한다.</td>
+</tr>
+<tr>
+<td>탐험·생활</td>
+<td>파견한 별은 <a href="currency-adventure.html#gold-qa002">예정 귀환 시각부터 골드 생산 재개</a>, 하루 반짝이·부탁·생활 수첩과 선물. 복귀 생활 수첩은 받을 보상을 먼저 보여 준다(<a href="log-2026-12-11.html#journal-public24">공개 24</a>). 직접 탐사는 보류된 경로로 구분한다.</td>
+</tr>
+<tr>
+<td>화면과 글자</td>
+<td>줄 높이 16단계(<a href="design/type-spacing.html#type-line">공개 51</a>), 글자 굵기 여섯 단계(<a href="design/type-spacing.html#type-weight">공개 52·54</a>), Lv.6 첫 안내와 말풍선 가림 개선(<a href="design/screens-history.html#notice53">공개 53</a>).</td>
+</tr>
+<tr>
+<td>저장</td>
+<td>브라우저별 저장과 JSON 이전. 탭 간 쓰기 보호·수령 실패 복구 및 캐시 정리는 5-12 통합 공개 기준을 유지한다. <a href="save-release-history.html#lock52">저장</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>각 공개분의 iOS·Android 실기기 확인은 대부분 미검증이다. 공개분별 확인 범위는 링크한 기록을 따른다. 골드·반짝이 수급 조정안(<a href="currency-adventure-history.html#economy107">10-7</a>)은 검토 중이며 위 표에 포함하지 않았다.</p>
+</details>
+<p><a id="public-structure-20261213"></a></p>
+<details class="history"><summary><h3 id="이전-기준--2026-12-13-공개-플레이-구조">이전 기준 · 2026-12-13 공개 플레이 구조</h3></summary>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>축</th>
+<th>공개판에서 구현된 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수집·성장</td>
+<td>50종, 종별 성장 이야기 5편. Lv.6 마지막 관측의 성장 완료와 배웅은 독립 선택. 빈 은하계도 저장 가능하며 같은 개체를 다시 초대할 수 있다. <a href="dust-growth-history.html#player-choice-farewell">성장 정책</a></td>
+</tr>
+<tr>
+<td>은하계·경제</td>
+<td>Lv.1~100, 별 자리 2~200, 기능 가구 자리 2~23, 골드 또는 반짝이 한 종류로 확장. 20종 일반·3종 제작 가구와 강화 조건. <a href="room-furniture.html#current-preview">공간 및 가구</a> · <a href="currency-adventure.html#current-preview">경제</a></td>
+</tr>
+<tr>
+<td>장기 콘텐츠</td>
+<td>Lv.10 별빛 공방·공간 꾸미기, 매 10레벨마다 무료 공간 1개와 은하계 이야기, Lv.30 손님, Lv.90 나만의 별자리, Lv.100 기존 완성 이야기와 특별 장식. 공방·공간·앨범·새 방문 기록·개인 별자리는 5-12 통합 공개에 포함됐다.</td>
+</tr>
+<tr>
+<td>기록 (공개판)</td>
+<td>모은 별의 별 도감·별자리·엽서·수집과 보관함의 쉬고 있는 별·보유 설치물. 별 도감에서 추억 앨범을 연다. <a href="design/screens-history.html#bottom-tabs-ia-20261211">화면</a></td>
+</tr>
+<tr>
+<td>탐험·생활</td>
+<td>귀환 수령까지 파견한 별의 골드 생산 일시정지, 하루 반짝이·부탁·생활 수첩과 선물. 직접 탐사는 보류된 경로로 구분한다.</td>
+</tr>
+<tr>
+<td>저장</td>
+<td>브라우저별 저장과 JSON 이전. 탭 간 쓰기 보호·수령 실패 복구 및 캐시 정리는 5-12 통합 공개에 포함됐다. <a href="save-release-history.html#lock52">저장</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="sources.html#public-integrated-20261212">공개 통합 검증 및 근거</a> · <a href="open-questions.html#current-preview">이전 기록과 남은 검토</a></p>
+<p>아래는 이 게임의 기본 방향과 과거 설명이다.</p>
+<ul>
+<li><strong>별이 머무는 곳</strong>은 별을 만나고, 같은 종류끼리 합치고, 이야기와 설치물로 은하계를 키우는 수집·육성 게임입니다.</li>
+<li>2026-12-13 당시 공개판은 <strong>5-12 통합 릴리스 및 후속 디자인 개선, 나리 추천 정합성, 성장 지도 정보 우선순위 개선</strong>까지 반영됐습니다. <a href="design/screens-history.html#growth-map-focus-20261213">성장 지도 화면 기준</a>. 현재는 <a href="#structure-54">공개 54 기준</a>과 <a href="save-release.html#current-preview">채널별 배포 상태</a>를 따릅니다.</li>
+<li>확정된 방향은 수집·돌봄·공간·이야기가 이어지는 <strong>편안한 육성·탐험 게임</strong>입니다. 장기 엔딩과 세부 우선순위는 아직 정하지 않았습니다.</li>
+</ul>
+</details>
+<h2 id="세-요정의-기록">세 요정의 기록</h2>
+<details class="history"><summary><h3 id="모아의-태양-불꽃-기원--공개판">모아의 태양 불꽃 기원 · 공개판</h3></summary>
+<p>태양의 작은 불꽃에서 깨어난 모아는 별들이 건넨 온기를 하나도 놓치지 않고 모은다. 관측 이야기 ‘늦게 도착한 인사’의 기존 제목과 천문 정보는 유지하고 기원과 성격을 연결한다. 골드 일괄 수령 해금·가격·보상은 유지한다. <a href="https://github.com/crazyjamy/dustgame/commit/7e0ed6204c7c2720c163abce250c64856afb53e5">테스트 커밋</a>. <a href="https://github.com/crazyjamy/dustgame/commit/f66e47a72a35745f4491c4a3f71b3e86ff421ca3">공개 커밋</a>. GitHub Pages 배포 #97 성공.</p>
+<p>현재 모아는 이마에서 이어지는 S자 불꽃으로 이 기원을 드러낸다. 세 요정의 모습과 표정은 <a href="design/fairies.html">요정 가이드</a>에 있다.</p>
+</details>
+<details class="history"><summary><h3 id="게임에서-확인한-역할">게임에서 확인한 역할</h3></summary>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>캐릭터</th>
+<th>플레이어가 찾는 순간</th>
+<th>이야기에서 드러나는 모습</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>루미 · 모험 관리인</strong></td>
+<td>별을 탐험에 보내거나 돌아온 별을 맞을 때 탐험 수첩을 연다. 수첩에는 도안 단서와 별자리 달력도 있다.</td>
+<td>루미는 항로 끝을 점선으로 남겨 돌아온 별이 자기 엽서를 끼울 자리를 마련한다. ‘루미의 관측 노트’에는 별이 만난 풍경과 연결되는 천문 이야기를 담는다. 엽서의 보낸 이는 탐험한 별이다.</td>
+</tr>
+<tr>
+<td><strong>나리 · 별빛 임무지기</strong></td>
+<td>다음에 무엇을 할지 궁금할 때 찾는다. 지금 할 일, 받을 보상, 오늘의 부탁, 쉼터의 기억을 한 화면에서 확인한다. 추천에 따라 ‘별 단서’와 ‘은하계 성장’으로 이어진다. ‘설치물 획득 조건’은 보관함의 보유 설치물에서 연다. <a href="nari-missions.html#nari-order">추천 순서</a></td>
+<td>첫 설치물 이야기에서 나리는 별들이 함께 앉아 사진을 볼 수 있도록 행성 고리를 펴 달라고 부탁한다. 해야 할 일에 누구를 위한 일인지 이유를 붙여주는 장면이다. 오늘의 부탁을 건네는 주인공은 각 별이다.</td>
+</tr>
+<tr>
+<td><strong>모아 · 골드 모으는 요정</strong></td>
+<td>작은 상점에서 <a href="currency-adventure.html#moa-price">반짝이 80개</a>로 데려온다. 이후 은하계에서 모아를 누르면 별들이 모아 둔 골드를 한 번에 받는다.</td>
+<td>‘늦게 도착한 인사’에서 모아는 서로 다른 때 도착한 빛을 모아 한 장의 편지에 담는다. 은하계 여기저기에 쌓인 것을 한데 모아 건네는 게임 속 행동과 이어진다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>탐험의 세부 조건은 <a href="currency-adventure.html">재화와 모험</a>, 나리의 화면 구성은 <a href="design/index.html">디자인 가이드</a>, 설치물 보상은 <a href="room-furniture.html">방과 가구</a>를 따른다.</p>
+</details>
+<details class="history"><summary><h3 id="말투와-성격-제안--검토-중">말투와 성격 제안 · 검토 중</h3></summary>
+<p>아래 대사는 기존 장면을 바탕으로 새로 쓴 문구 예시다. 기준 장면은 같은 별이 탐험에서 돌아온 날이다.</p>
+<ul>
+<li><strong>루미</strong>는 별이 보고 온 것을 궁금해한다. 엽서가 실제로 도착했을 때 “솔라가 위성 온실에서 엽서를 보냈어. 어떤 풍경이었는지 같이 볼까?”</li>
+<li><strong>나리</strong>는 지금 할 수 있는 작은 일 하나와 그 이유를 짚어준다. 행성 고리를 받을 수 있을 때 “솔라가 돌아왔네. 같이 앉아서 사진을 볼 수 있게 고리를 펴 줄래?”</li>
+<li><strong>모아</strong>는 모아 둔 것을 건네며 짧게 말을 맺는다. 받을 골드가 있을 때 “별들이 모아 둔 골드야. 한 번에 받아 갈래?”</li>
+</ul>
+<p>근거는 2026-11-26 테스트 소스 <code>cfa66303</code>의 탐험 수첩·별빛 임무·모아 상점 화면과 관측 이야기 원문이다. <a href="sources.html">자료 목록</a></p>
+</details>
+<h2 id="이름과-버전별-구성">이름과 버전별 구성</h2>
+<details class="history"><summary><h3 id="v11335에서-정한-이름과-구성">v1.13.35에서 정한 이름과 구성</h3></summary>
+<p><strong>확정 · 이름:</strong> 게임 이름은 <strong>별이 머무는 곳</strong>입니다. 영어 부제 없이 한글 한 줄로 표시합니다.</p>
+<ul>
+<li>사용자 요청: <a href="sources.html">S20</a></li>
+<li>구현: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/package-manifest.json">S21 패키지 명세</a></li>
+<li>확인 범위: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/verification.json">S22 검증 기록</a></li>
+</ul>
+<p><strong>구현·검증 · 이야기와 성장</strong></p>
+<ul>
+<li>50종마다 고유한 질문과 다섯 성장 이야기가 있습니다.</li>
+<li>천문 설명은 본문 다음에 ‘루미의 관측 노트’로 표시합니다. 나리의 장면이나 감상이 함께 있으면 두 노트를 각각 읽을 수 있습니다. <a href="design/principles.html#story-notes">이야기 노트 표시 기준</a></li>
+<li>플레이 행동에 이어지는 후일담과, 별 상세의 ‘함께 쓴 이야기’를 제공합니다.</li>
+<li>같은 종류라면 레벨이 달라도 합칠 수 있고, 높은 쪽보다 한 레벨 성장합니다.</li>
+<li>본편은 기존 Lv.2~6 해금을 유지하며, 추가 발견을 필수 조건으로 두지 않습니다.</li>
+</ul>
+<p><strong>화면</strong></p>
+<ul>
+<li>하단 플로팅 메뉴를 고정합니다.</li>
+<li>콘텐츠 탭은 밑줄형, 하위 필터는 작은 선택 버튼으로 구분합니다.</li>
+<li>첫 읽기 쉬머는 문장별로 흐릅니다.</li>
+<li>선택 카드에는 상황과 다음 단서 하나를 표시합니다.</li>
+<li>수집 단서는 필요·보유 재료와 준비 상태를 나눠 보여줍니다.</li>
+</ul>
+<p>v1.13.36~63의 변경은 <a href="release-history.html">배포 이력</a>에 있습니다.</p>
+</details>
+<details class="history"><summary><h3 id="이전-v11324-구성-기록">이전 v1.13.24 구성 기록</h3></summary>
+<p>v1.8.0부터 방은 <strong>은하계</strong>, 수집하는 친구는 <strong>별</strong>로 표현합니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>버전</th>
+<th>확인한 구성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v1.9.4</td>
+<td>별 50종, 별 성장 이야기 250편, 은하계 100레벨, 구매 가구 20종·최대 Lv.10, 시간제 파견 3개 경로, 직접 걷는 <strong>외곽 관측소</strong></td>
+</tr>
+<tr>
+<td>v1.11.0</td>
+<td>루미가 최대 세 마리의 별을 시간제로 파견</td>
+</tr>
+<tr>
+<td>v1.13.12</td>
+<td>별 탄생 버튼을 홈 중앙 아래에 배치</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>별빛 임무:</strong> 지금 할 일, 오늘의 부탁, 다음 수집 단서, 작은 쉼터의 기억과 은하계 성장 지도를 확인합니다. 홈 오른쪽 아래 요정 버튼으로 엽니다.</li>
+<li><strong>모은 별 화면:</strong> 필터는 도감 종수를, 필터 아래는 보유 및 포근한 별의 마릿수를 표시합니다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.24/ICON-GUIDE.md">아이콘 가이드</a></li>
+<li><strong>디자인 가이드:</strong> PC 팝업 너비, 첫 읽기 쉬머, 스위치·선택 메뉴, 스크롤·알림·도움말 기준을 담았습니다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.17/COLOR-TOKENS.md">디자인 가이드</a></li>
+</ul>
+<p>구현과 배포 범위는 <a href="release-history.html">배포 이력</a>과 <a href="sources.html">자료 목록</a>을 참고하세요.</p>
+</details>
+<details class="history"><summary><h3 id="초기-v141-자료에서-설명한-게임">초기 v1.4.1 자료에서 설명한 게임</h3></summary>
+<p>작은 먼지를 만나고, 같은 친구를 합쳐 성장시키며, 이야기와 가구로 방을 채워가는 수집·육성 웹 게임입니다. S2-R의 게임 설명을 정리한 내용입니다.</p>
+<p><strong>위키 주제:</strong> 사용자가 「작고소중한 먼지키우기」를 첫 위키 주제로 지정했습니다. 문서에서는 ZIP 내부 제목을 따라 「작고 소중한 먼지 키우기」로 표기합니다.</p>
+<h4 id="기본-플레이-흐름">기본 플레이 흐름</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>행동</th>
+<th>이어지는 경험</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>작은 빛으로 먼지 탄생</td>
+<td>랜덤 또는 재료 조합으로 친구 수집</td>
+<td>S2-R, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-engine.mjs">성장 코드</a></td>
+</tr>
+<tr>
+<td>같은 종류·같은 레벨의 먼지 합치기</td>
+<td>레벨 상승과 이야기 해금</td>
+<td>성장 코드</td>
+</tr>
+<tr>
+<td>쓰다듬기·골드 수령·하루 반짝이 줍기</td>
+<td>재화 획득</td>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/dust-engine.mjs">성장 코드</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/economy.mjs">재화 코드</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/daily-sparkles.mjs">하루 반짝이 코드</a></td>
+</tr>
+<tr>
+<td>재료 구매·방 확장·가구 배치</td>
+<td>다음 수집과 방 성장</td>
+<td>재화 코드</td>
+</tr>
+<tr>
+<td>시간제 모험 또는 책상 아래 직접 탐험</td>
+<td>재료·수집 기록 획득</td>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/adventures.mjs">모험 코드</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/desk-exploration.mjs">탐험 코드</a></td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="제공된-버전에서-확인한-규모">제공된 버전에서 확인한 규모</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>v1.4.1 코드 확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>먼지 종류</td>
+<td>50종</td>
+</tr>
+<tr>
+<td>먼지 레벨</td>
+<td>Lv.1~6, Lv.2~6에서 이야기 해금</td>
+</tr>
+<tr>
+<td>방</td>
+<td>100레벨, 수용 한도 2~200마리</td>
+</tr>
+<tr>
+<td>구매 가구</td>
+<td>10종, 최대 Lv.5</td>
+</tr>
+<tr>
+<td>시간제 모험</td>
+<td>3개 경로</td>
+</tr>
+<tr>
+<td>직접 걷는 탐험</td>
+<td>책상 아래</td>
+</tr>
+<tr>
+<td>기록 보관</td>
+<td>브라우저 저장, JSON 내보내기·불러오기</td>
+</tr>
+</tbody>
+</table></div>
+<p>개수는 코드 모듈에서 확인했습니다. 세부 근거는 주제별 문서에 연결했습니다.</p>
+</details>
+<details class="history"><summary><h3 id="게임-목표">게임 목표</h3></summary>
+<p><strong>확정된 방향:</strong> 수집하고 돌보며 나만의 공간과 이야기를 만들어가는 편안한 육성·탐험 게임을 지향합니다. 근거는 사용자가 제공한 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.35/user-request-excerpts.md">프로젝트 목표 원문</a>입니다.</p>
+<p><strong>결정 필요:</strong> 장기 엔딩과 세부 반복 플레이의 우선순위.</p>
+<p>관련 문서: <a href="../index.html">목차</a>, <a href="dust-growth.html">별 수집과 성장</a>, <a href="room-furniture.html">방과 가구</a>, <a href="currency-adventure.html">재화와 모험</a></p>
+</details>
+<details class="history"><summary><h3 id="제니-소개의-출처">제니 소개의 출처</h3></summary>
+<p>출처 · 2026-11-27 제니 사진과 개발 위키 반영 요청</p>
+</details>
+<details class="history"><summary><h3 id="정리-전-문서의-기준-정보">정리 전 문서의 기준 정보</h3></summary>
+<p><a id="album-1217"></a></p>
+<p><strong>2026-12-17 테스트판</strong> · 모은 별은 별 도감·별자리·추억 앨범·수집 순서다. 엽서와 추억을 한 탭에서 읽고 새 별 만나기의 책 아이콘으로 조합 수첩을 연다. <a href="log-2026-12-11.html#album-1217">변경 근거</a></p>
+<ul>
+<li>기준 날짜: 2026-12-18 · 공개 54 810dd63 · 초기 자료 v1.4.1</li>
+<li>최종 수정일: 2026-12-19</li>
+<li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/earlier-plan/README.md">S1 기존 기획</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.4.1/source/README.md">S2-R 버전 설명</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-11-18-wiki-request.md">S3 위키 구성 요청</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/v1.13.63/verification.json">S23 v1.13.63 검증 기록</a></li>
+<li>상태: 주제 선택은 확정. 게임 규칙은 제공된 코드 기준이며 기획 승인·실제 플레이 검증과 구분합니다.</li>
+</ul>
+</details>
+</main>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#플레이-구조">플레이 구조</a></li><li><a href="#세-요정의-기록">세 요정의 기록</a></li><li><a href="#이름과-버전별-구성">이름과 버전별 구성</a></li></ul></aside>
+</div>
+<script src="../wiki.js" defer></script>
+</body></html>
