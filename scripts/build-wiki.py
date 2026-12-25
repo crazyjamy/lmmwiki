@@ -352,6 +352,9 @@ def render(source):
         )
     if source.parent == Path('wiki/design'):
         for anchor in re.findall(r'id="([^"]+)"', content):
+            # 이력에 같은 제목이 남아 있어도 첫 화면의 제목은 첫 화면으로 보낸다
+            if source.name == 'index.md':
+                DESIGN_ANCHORS[anchor] = destination
             DESIGN_ANCHORS.setdefault(anchor, destination)
     if destination == OUTPUT / 'index.html':
         content = home_layout(link_rows(content))

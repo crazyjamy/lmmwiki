@@ -75,7 +75,7 @@
 
 ## 디자인 가이드
 
-- [디자인 가이드](design/index.md) · [컴포넌트 예시](../docs/design-examples/index.html)
+- [디자인 가이드](design/index.md) · [이력](design/index-history.md) · [컴포넌트 예시](../docs/design-examples/index.html)
 
   디자인 문서의 시작점과 직접 눌러 보는 견본
 
@@ -155,6 +155,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
 - 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
 - 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history.md#public84)
 - 2026-12-25 · [게임 개요](overview.md)를 처음 읽는 사람에게 맞춰 공개 83 기준으로 다시 정리 · [이전 구성 분리](overview-history.md)
@@ -164,6 +165,5 @@
 - 2026-12-25 · [배포 기준 동기화](sources-2026-12-21.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
 - 2026-12-25 · [모션과 접근성](design/motion.md)을 공개 83 기준으로 다시 정리 · [모션 이력 분리](design/motion-history.md)
 - 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
-- 2026-12-25 · [기초 토큰](design/tokens.md)을 공개 82 크기 견본과 함께 다시 정리 · [토큰 이력 분리](design/tokens-history.md)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

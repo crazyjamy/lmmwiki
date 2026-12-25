@@ -32,6 +32,7 @@
 | [나리의 미션](nari-missions.md) | [12-25](sources-2026-12-21.md#nari-guide) |
 | [은하계 성장 이야기](galaxy-stories.md) | [12-25](sources-2026-12-21.md#galaxy-guide) |
 | [별자리 이야기](monthly-constellations.md) | [12-25](sources-2026-12-21.md#sky-guide) |
+| [디자인 가이드](design/index.md)의 한눈에 보기 | [12-25](sources-2026-12-21.md#design-guide) |
 | [색상과 명도](design/color.md) | [12-25](sources-2026-12-21.md#color-guide) |
 | [글자와 여백](design/type-spacing.md) | [12-25](sources-2026-12-21.md#type-guide) |
 | [기초 토큰](design/tokens.md) | [12-25](sources-2026-12-21.md#token-guide) |

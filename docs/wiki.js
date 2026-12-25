@@ -23,6 +23,7 @@
     'motion.html': [[fairy, 'fairies-motion-history.html'], [bond, 'bond-history.html'], [/^(star|solar)-/, 'bond-study-history.html'], [/./, 'motion-history.html']],
   };
   const home = [[/./, 'wiki/index-history.html']];
+  const design = [[/./, 'index-history.html']];
   // 검증 기록은 기간별 문서로 나뉘어 있어, 옮긴 주소를 본문에 연결된 기간 문서에서 찾는다
   const findPeriod = async (id) => {
     const pages = [...new Set([...document.querySelectorAll('main a[href^="sources-20"]')].map((a) => a.getAttribute('href').split('#')[0]))];
@@ -35,7 +36,7 @@
     const id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
     const target = document.getElementById(id);
-    const next = (document.querySelector('main.wiki-home') ? home : moved[location.pathname.split('/').pop()] || []).find(([old]) => old.test(id + '-') || old.test(id));
+    const next = (document.querySelector('main.wiki-home') ? home : /\/wiki\/design\/(index\.html)?$/.test(location.pathname) ? design : moved[location.pathname.split('/').pop()] || []).find(([old]) => old.test(id + '-') || old.test(id));
     if (!target) {
       if (next) location.replace(next[1] + location.hash);
       else if (/\/sources\.html$/.test(location.pathname)) findPeriod(id);
