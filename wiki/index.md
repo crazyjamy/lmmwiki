@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-25 · 공개 85
+- 기준 날짜: 2026-12-25 · 공개 86
 - 최종 수정일: 2026-12-25
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -155,7 +155,8 @@
 
 ## 최근 업데이트
 
-- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
+- 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history.md#public86)
+- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history.md#public85)
 - 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
 - 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
 - 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
@@ -164,6 +165,5 @@
 - 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
 - 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
 - 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
-- 2026-12-25 · [배포 기준 동기화](sources-2026-12-21.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

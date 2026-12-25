@@ -56,7 +56,6 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | 날씨와 시간대에 따라 하늘을 바꿀지 | 후보. [색상 이력](design/color-history.md#sky-horizon) |
 | 글자 굵기 650을 700과 구분할지 | 화면에서 같게 보임. [글자와 여백](design/type-spacing.md) |
 | 글자와 이미지 복사를 막는 기준을 확정할지 | 공개판에 있으나 요청과 승인 기록이 없음. [복사 방지](design/principles.md#copy-guard) |
-| 용어를 ‘설치물’로 통일한 판을 공개판에 올릴지 | 테스트판에만 있음. [바뀌는 곳](design/principles.md#copy-left) |
 | 위젯 정책을 고칠지 | **보류** · 공개 기능 전체 점검 뒤 다시 시작. [12-18 결정](open-questions-history.md#widget-20261218) |
 
 <a id="oq-check"></a>
