@@ -8,7 +8,7 @@
 
 게임 기록의 저장 방식과 테스트·공개 배포 기준을 다룬다. 바뀐 과정은 [변경 이력](save-release-history.md)에 둔다.
 
-- 기준 날짜: 2026-12-25 · [공개 85](release-history.md#public85) (운영 기준은 항목별 날짜)
+- 기준 날짜: 2026-12-25 · [공개 86](release-history.md#public86) (운영 기준은 항목별 날짜)
 - 최종 수정일: 2026-12-25
 - 출처: [버전 파일](../raw/v1.4.1/source/VERSION.json), [배포 안내](../raw/v1.4.1/source/DEPLOY.md), [화면·저장 처리](../raw/v1.4.1/source/dust.mjs), [기록 내보내기·불러오기](../raw/v1.4.1/source/save-files.mjs), [플레이어 설정](../raw/v1.4.1/source/player-settings.mjs)
 - 상태: 2026-11-24 테스트 배포와 공개 버전 확인. 저장 키와 내보내기 스키마는 v1.13.12 코드에서도 확인했습니다.
@@ -19,7 +19,7 @@
 
 | 채널 | 확인한 기준 |
 | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [공개 85 · 1b24e60](https://github.com/crazyjamy/dustgame/commit/1b24e60784bd527a7c58882c190ec4c6fe036173) · 1.13.81-628477d9-public.85 · [배포 및 검증](release-history.md#public85) |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | main [공개 86 · 5a01264](https://github.com/crazyjamy/dustgame/commit/5a012642e878767268b0e8f931bd4432b78751a3) · 1.13.81-4e80b1a2-public.86 · [배포 및 검증](release-history.md#public86) |
 | 비공개 테스트 | 공개판과 분리한다. 나리 빈 은하계 추천은 [잔여 검증 후 공개](log-2026-12-11.md#empty-galaxy-nari-20261213)했고, 성장 지도 개선도 [테스트 후 승인 범위만 공개](log-2026-12-11.md#growth-map-focus-public-20261213)했다. 별도의 DEV 은하계 비교와 테스트 검증 도구는 공개판에 포함하지 않는다. |
 | 구형 ChatGPT Site·ZIP | 과거 배포 자료. 현재 배포 기준으로 사용하지 않는다. |
 

@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public86"></a>
+
+## 2026-12-25 · 공개 86 · ‘설치물’ 용어 통일
+
+프로젝트 담당자 승인으로 게임 안의 ‘가구’를 모두 ‘설치물’로 바꿨다. 자리 수, 성장표, 공간 옮기기, 보관함과 상점, 안내 문장, 은하계 성장 이야기 10편이 해당한다. 영어 문구, 동작, 저장은 바뀌지 않는다. [부르는 말](design/principles.md#copy-left)
+
+- [테스트 078e9d7](https://github.com/crazyjamy/dustgame/commit/078e9d72f6ba9054315d1bbe1b46dc50f37441c5)를 git cherry-pick -x로 옮겼다. 테스트판에만 있는 은하계 비교 도구는 넣지 않았다. [기능 4e80b1a](https://github.com/crazyjamy/dustgame/commit/4e80b1a2196eba9ecc1984dd1f32df1e43c8aa65) · [배포 5a01264](https://github.com/crazyjamy/dustgame/commit/5a012642e878767268b0e8f931bd4432b78751a3) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51803040222) · 빌드 `1.13.81-4e80b1a2-public.86` · 화면 진입점 캐시에 `term86` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public86) · [테스트판 이력 병합 1287cdb](https://github.com/crazyjamy/dustgame/commit/1287cdbae080f94a0dabb76e4593679a7cfea955). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public85"></a>
 
 ## 2026-12-25 · 공개 85 · 엽서 위치 안내와 맞춤법 수정
