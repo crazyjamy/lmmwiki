@@ -130,9 +130,13 @@
 
   1~8차 화면 비교, 공통 컴포넌트와 iPhone Safari 검증 · 웹 공개 73
 
-- [은하계 성장 이야기](galaxy-stories.md)
+- [은하계 성장 이야기](galaxy-stories.md) · [변경 이력](galaxy-stories-history.md)
 
-  은하계 Lv.1~100의 성장 이야기 공개 정책과 원고, 초기 원고와 검토 이력
+  이야기가 열리는 때, 읽음 기록, 레벨별 보상, 원고 고치는 순서
+
+- [은하계 성장 이야기 원고](galaxy-story-texts.md)
+
+  은하계 Lv.1~100의 이야기 100편 전문
 
 - [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md)
 
@@ -271,6 +275,7 @@
 
 - 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
 
+- 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
 - 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
 - 2026-12-25 · [배포 기준 동기화](sources.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
 - 2026-12-25 · [모션과 접근성](design/motion.md)을 공개 83 기준으로 다시 정리 · [모션 이력 분리](design/motion-history.md)
@@ -710,11 +715,11 @@
 
 2026-12-14 테스트판 · [이야기 읽기 위치와 마지막 편](design/components-history.md#reader-position-20261214)
 
-- [신규 성장 이야기 21편 보완 및 기존 보상 정정](galaxy-stories.md#revised-stories-20261213) · [전수 대조표](galaxy-story-review-20261213.md)
+- [신규 성장 이야기 21편 보완 및 기존 보상 정정](galaxy-stories-history.md#revised-stories-20261213) · [전수 대조표](galaxy-story-review-20261213.md)
 
 - [Lv.1~100 해금·이야기 전수 검토](galaxy-story-review-20261213.md) · [테스트 실화면 검증](log-2026-12-11.md#shelter-qa-20261213) (테스트 반영, 공개 게임 유지)
 
-- [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log-2026-12-11.md#shelter-story-20261213)
+- [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories-history.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories-history.md#level-story-draft-20261213) · [작업 기록](log-2026-12-11.md#shelter-story-20261213)
 
 - [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens-history.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components-history.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
 

@@ -43,6 +43,14 @@
 - [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
 - 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
 
+<a id="galaxy-guide"></a>
+
+## 2026-12-25 · 은하계 성장 이야기 정리
+
+- [원고 문서](galaxy-story-texts.md)의 100편은 공개 83([52efc69](https://github.com/crazyjamy/dustgame/tree/52efc69/web))의 데이터에서 만들고, 만든 뒤 제목과 본문, 관측 노트, 자료 링크, 보상을 다시 한 글자씩 비교했다. 영어는 빠진 문장이 없는지만 확인했다.
+- 해금, 읽음, 보상 규칙은 코드에서 확인했다. 로컬 Chrome 390px에서 Lv.21로 맞춘 기록을 열어 안 읽은 이야기 바로가기, 읽음 저장, Lv.20 보상을 받을 때 장식이 바뀌는 것을 확인했다. 실기기는 확인하지 않았다.
+- 이야기와 은하계 성장 관련 게임 테스트 133개가 통과했다. [그림 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/wiki/design/assets/story-83)
+
 <a id="sky-guide"></a>
 
 ## 2026-12-25 · 별자리 이야기 정리
@@ -2809,7 +2817,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 ## 2026-12-13 · 성장 이야기 보완 근거
 
 - 프로젝트 담당자의 전수 검토 후 보완 요청, [공개 기준](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad), [테스트 efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff290ccd463f3a29c38c411e1696bc8e6d44). [rooms 보상 문구](https://github.com/crazyjamy/dustgame/blob/efc9ff290ccd463f3a29c38c411e1696bc8e6d44/web/rooms.mjs), [성장 지도](https://github.com/crazyjamy/dustgame/blob/efc9ff290ccd463f3a29c38c411e1696bc8e6d44/web/galaxy-looks.mjs), [회귀 테스트](https://github.com/crazyjamy/dustgame/blob/efc9ff290ccd463f3a29c38c411e1696bc8e6d44/tests/galaxy-story-copy.test.mjs).
-- [NASA 심우주 통신망 현행 공식 링크](https://www.nasa.gov/communicating-with-missions/dsn/) (기존 원본 주소 및 관측 노트 본문 보존). [신규 원고 21편 보완본](galaxy-stories.md#revised-stories-20261213) · [보완 및 검증 기록](log-2026-12-11.md#galaxy-story-copy-20261213).
+- [NASA 심우주 통신망 현행 공식 링크](https://www.nasa.gov/communicating-with-missions/dsn/) (기존 원본 주소 및 관측 노트 본문 보존). [신규 원고 21편 보완본](galaxy-stories-history.md#revised-stories-20261213) · [보완 및 검증 기록](log-2026-12-11.md#galaxy-story-copy-20261213).
 
 <a id="shelter-qa-20261213"></a>
 
@@ -2824,7 +2832,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 
 - 프로젝트 담당자의 기존 원고 보존 및 별도 문서 정리 요청, 제안 순서 진행 승인(2026-12-13).
 - 공개 코드 기준 [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad). [원본 rooms](../raw/2026-12-13-galaxy-story-originals/rooms.mjs), [room-memory](../raw/2026-12-13-galaxy-story-originals/room-memory.mjs), [field-book](../raw/2026-12-13-galaxy-story-originals/field-book.mjs), [star-observations](../raw/2026-12-13-galaxy-story-originals/star-observations.mjs).
-- [기존 성장 원고 및 신규 창작 구분](galaxy-stories.md) · [기존 튜토리얼 원고](shelter-tutorial.md). 기존 관측 노트가 연결한 천문학 출처는 원문대로 보존했으며 외부 출처의 현재 유효성은 재검증하지 않았다.
+- [기존 성장 원고 및 신규 창작 구분](galaxy-stories-history.md) · [기존 튜토리얼 원고](shelter-tutorial.md). 기존 관측 노트가 연결한 천문학 출처는 원문대로 보존했으며 외부 출처의 현재 유효성은 재검증하지 않았다.
 - [로컬 후보 작업 및 검증 범위](log-2026-12-11.md#shelter-story-20261213). 공개 코드와 로컬 후보를 혼동하지 않는다.
 
 
