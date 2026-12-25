@@ -1,0 +1,2 @@
+{"ms":30040,"phase":"answer","changes":[[0,"밤이가 그린 구름 위에 솔라가 작은 별을 얹었어요."],[8.08,""]],"initial":{"resumed":false,"first":null,"bookAt":null,"duration":30,"shown":true,"scenario":0}}
+{"ms":30091,"phase":"answer","changes":[[0,""]],"initial":{"resumed":false,"first":null,"bookAt":null,"duration":30,"shown":false,"scenario":0}}

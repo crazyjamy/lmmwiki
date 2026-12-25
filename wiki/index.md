@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-7 부재 중 이야기
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-8 다시 접속했을 때의 변화
+
+**[6-7 · 밤이가 그린 구름에 솔라가 별을 얹은 밤](stellar-life-backlog.md#thread-6-7)** · [밤사이의 일 HTML](../raw/2026-12-25-stellar-6-7/night.html)
 
 **[6-6 · 빛이 돌아온 순간, 밤이의 얼굴](stellar-life-backlog.md#thread-6-6)** · [세 표정 비교 HTML](../raw/2026-12-25-stellar-6-6/night.html)
 
@@ -242,6 +244,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [6-7 부재 중 이야기](stellar-life-backlog.md#thread-6-7) · 한 줄 소식과 조용한 복귀 비교
 
 - 2026-12-25 · [6-6 감정과 기존 모션](stellar-life-backlog.md#thread-6-6) · 세 표정과 반응 우선순위 비교
 

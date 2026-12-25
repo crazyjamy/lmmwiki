@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-6-7"></a>
+
+## 2026-12-25 · 6-7 부재 중 이야기
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-25 · [판단과 다음 작업](stellar-life-backlog.md#thread-6-7) · [이력](log.md#stellar-6-7)
+
+- 프로젝트 담당자의 후속 요청과 [6-6 인수인계](stellar-life-backlog.md#thread-6-6). [독립 HTML](../raw/2026-12-25-stellar-6-7/night.html)은 [6-3](#stellar-6-3)의 두 놀이와 [6-5](#stellar-6-5)의 배경·원화·기본 표정을 활용한다. 공개 82 a6ed7e6의 [resumeLife](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust-life.mjs#L212-L234)와 [복귀 알림 및 생활 수첩 안내](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust.mjs#L3737-L3751)를 코드로 대조했다. 미리보기 73e9895는 커밋만 확인했다.
+- 시안 전용 localStorage 키 stellar67.oneVisit.v1에 완료한 놀이와 개체 선택, 조건, 좌우 배치와 방문 단계를 둔다. 같은 입력으로 부재 사례를 다시 계산하고 식별자로 구분한다. 저장할 수 없는 브라우저에서는 같은 창에서 이어 본다. 자유 답과 첫 관찰 메모는 창에만 남고 ‘처음부터’는 시안 키만 지운다. 실제 계정, 날짜별 일지 누적, 다중 탭 동기화와는 연결하지 않았다.
+- [검사 코드](../raw/2026-12-25-stellar-6-7/verify.cjs) · [결과](../raw/2026-12-25-stellar-6-7/results.txt) · [작은 화면](../raw/2026-12-25-stellar-6-7/320.png). 자료 폴더에서 GAME에 dustgame 절대 경로를 설정하고 node verify.cjs를 실행한다. Chrome 오프라인 320×568, 360×640(동작 줄이기), 390×844, 430×932에서 개체 2 × 놀이 2 × 좌우 2 × 부재 상황 6 × 표시 2를 각각 시간 이동으로 검사했다. 중단, 저장 제한, 새로고침, 조기 종료, 수첩과 첫 선택 기록도 별도로 확인했다.
+- [실시간 검사](../raw/2026-12-25-stellar-6-7/watch.cjs) · [결과](../raw/2026-12-25-stellar-6-7/watch.txt). node watch.cjs로 390×844에서 밤이와 구름 그리기를 마치고 모의 5분 뒤 두 조건의 30초를 무입력으로 관찰했다. 먼저 표시한 글은 약 8초 후 사라졌고 조용한 조건에서는 자동 표시되지 않았다. 양쪽 모두 별 선택과 수첩 열기는 없었다. 실기기와 실제 부재·재방문, 글을 읽었는지는 미확인이다.
+
 <a id="public82"></a>
 
 ## 2026-12-25 · 공개 82 확인
