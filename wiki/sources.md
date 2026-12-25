@@ -6,6 +6,18 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-7-4"></a>
+
+## 2026-12-25 · 7-4 가구와 행동
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 다음 단계](stellar-life-backlog.md#thread-7-4)
+
+[7-3 원본](../raw/2026-12-25-stellar-7-3/sky.html)의 원화·배경·표정 모션·시간표와 공개 83의 [설치물 원화](https://github.com/crazyjamy/dustgame/blob/52efc69/web/icons.mjs#L224), [생활과 취향](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-life.mjs#L81-L109), [기억](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-life.mjs#L156-L167), [개인 행동 표시](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust.mjs#L3146-L3154), [설치 효과](https://github.com/crazyjamy/dustgame/blob/52efc69/web/furniture.mjs#L53-L56), [골드](https://github.com/crazyjamy/dustgame/blob/52efc69/web/economy.mjs#L36-L60), [공간 이동](https://github.com/crazyjamy/dustgame/blob/52efc69/web/galaxy-zones.mjs)을 대조했다. [변경 기록](log.md#stellar-7-4)
+
+- [50종 검사](../raw/2026-12-25-stellar-7-4/favorites.cjs)와 [취향별 목록](../raw/2026-12-25-stellar-7-4/favorites.json). 종마다 한 마리씩 가까이·경계·멀리·다른 공간·미설치 5조건이다. Lv.3의 기억을 두 번 관찰해 중복 여부를 확인하고 설치한 네 조건의 미수령 골드를 대조했다. 10종 선호 가구 전체의 행동을 그린 것은 아니다.
+- [단일 HTML](../raw/2026-12-25-stellar-7-4/sky.html) · [화면](../raw/2026-12-25-stellar-7-4/stage.tpl) · [시안 로직](../raw/2026-12-25-stellar-7-4/life.js) · [조립](../raw/2026-12-25-stellar-7-4/pack.cjs) · [검사](../raw/2026-12-25-stellar-7-4/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-4/results.txt). 시안 폴더에서 GAME은 playwright-core와 esbuild가 설치된 게임 저장소, PUB은 git archive로 추출한 52efc69의 web 절대 경로다. node pack.cjs, node verify.cjs, node favorites.cjs 순으로 재현한다.
+- 결과의 m은 0부터 가까이·멀리·다른 공간·미설치, cycle은 순환 여부, priority는 비교용 가구 우선이다. Chrome 터치 모사 320×568, 390×844, 430×932에서 20·50마리, 취소·별만·가구만·동행·중단·수령을 검사했다. 430은 동작 줄이기다. 50마리의 두 시간표는 1초 간격으로 전개해 화면에 나온 별의 중심과 완료 수를 확인했다. 390에서 직접 6초 놀이도 검사했다. 실제 사람의 반응 구분, 피로도와 실기기 성능은 미확인이다.
+
 <a id="stellar-7-3"></a>
 
 ## 2026-12-25 · 7-3 은하계별 생활과 이동

@@ -26,9 +26,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-4 가구와 행동
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-5 좋아하는 친구와 다시 만나기
 
-**[새 스레드에서 7-4 이어가기](stellar-life-backlog.md#resume-7-4)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 7-5 이어가기](stellar-life-backlog.md#resume-7-5)** · 다음 비교 조건과 작업 범위
+
+**[7-4 · 포드에 남은 온기](stellar-life-backlog.md#thread-7-4)** · [포드 배치 비교 HTML](../raw/2026-12-25-stellar-7-4/sky.html)
 
 **[7-3 · 같은 하늘에서](stellar-life-backlog.md#thread-7-3)** · [방문·이사 HTML](../raw/2026-12-25-stellar-7-3/sky.html)
 
@@ -256,6 +258,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [7-4 가구와 행동](stellar-life-backlog.md#thread-7-4)에서 포드 거리, 두 움브라의 행동, 친구 놀이와 생산량을 비교했다.
 
 - 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
 
