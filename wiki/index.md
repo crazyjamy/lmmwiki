@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-8 다시 접속했을 때의 변화
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-9 통합 체험
+
+**[6-8 · 다시 만났을 때 남아 있는 것](stellar-life-backlog.md#thread-6-8)** · [별이 남긴 자리 HTML](../raw/2026-12-25-stellar-6-8/night.html)
 
 **[6-7 · 밤이가 그린 구름에 솔라가 별을 얹은 밤](stellar-life-backlog.md#thread-6-7)** · [밤사이의 일 HTML](../raw/2026-12-25-stellar-6-7/night.html)
 
@@ -244,6 +246,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [6-8 복귀 후 달라진 은하계](stellar-life-backlog.md#thread-6-8) · 수첩과 놀이 흔적, 재입장 경로와 첫 행동
 
 - 2026-12-25 · [나리의 미션 정책](nari-missions.md)을 공개 82에 맞춰 다시 정리 · [변경 이력 분리](nari-missions-history.md)
 

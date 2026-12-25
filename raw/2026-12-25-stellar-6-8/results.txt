@@ -1,0 +1,4 @@
+430 932 96 cases OK, 4 first actions, boundaries, reload, interruption, storage blocked OK
+320 568 96 cases OK, 4 first actions, boundaries, reload, interruption, storage blocked OK
+360 640 96 cases OK, 4 first actions, boundaries, reload, interruption, storage blocked OK
+390 844 96 cases OK, 4 first actions, boundaries, reload, interruption, storage blocked OK
