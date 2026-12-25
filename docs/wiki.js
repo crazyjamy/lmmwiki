@@ -8,6 +8,7 @@
     'dust-growth.html': [[/^(?!현재-기준)/, 'dust-growth-history.html']],
     'room-furniture.html': [[/^(?!현재-기준)/, 'room-furniture-history.html']],
     'save-release.html': [[/^(?!현재-기준)/, 'save-release-history.html']],
+    'ux-roadmap.html': [[/^(?!현재-기준)/, 'ux-roadmap-history.html']],
     'nari-missions.html': [[/^(?!현재-기준)/, 'nari-missions-history.html']],
     'components.html': [[/^(?!현재-기준)/, 'components-history.html']],
     'screens.html': [[/^(?!현재-기준)/, 'screens-history.html']],
