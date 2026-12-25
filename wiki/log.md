@@ -36,7 +36,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-25 · 배포 기준 동기화
 
-[현행 배포 표](save-release.md#current-preview)와 [QA](qa.md)의 기준을 공개 83으로 맞췄다. [확인 근거](sources.md#play1225)
+[현행 배포 표](save-release.md#current-preview)와 [QA](qa.md)의 기준을 공개 83으로 맞췄다. 공개 웹 위키에서 확인하고 [QA-034](qa-2026-12.md#closed-qa-034-2026-12-25)를 종료했다. [확인 근거](sources.md#play1225)
 
 ## 2026-12-25 · 모션과 접근성을 공개 83 기준으로 재정리
 
