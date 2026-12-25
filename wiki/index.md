@@ -26,9 +26,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-6 통합 체험
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-1 발견 주기
 
-**[새 스레드에서 7-6 이어가기](stellar-life-backlog.md#resume-7-6)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 8-1 이어가기](stellar-life-backlog.md#resume-8-1)** · 다음 비교 조건과 작업 범위
+
+**[7-6 · 하늘을 건너 다시 만난 밤](stellar-life-backlog.md#thread-7-6)** · [7단계 통합 HTML](../raw/2026-12-25-stellar-7-6/sky.html)
 
 **[7-5 · 오늘도 너를 만나러](stellar-life-backlog.md#thread-7-5)** · [친구 다시 만나기 HTML](../raw/2026-12-25-stellar-7-5/sky.html)
 
@@ -268,6 +270,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [7-6 통합 체험](stellar-life-backlog.md#thread-7-6)에서 재회·이사·가구·도감 단서를 잇고 다음을 8-1로 옮겼다.
 
 - 2026-12-25 · [7-5 다시 만나기](stellar-life-backlog.md#thread-7-5)에서 최근 선택·♡·친구 목록·도감과 부재 상황을 비교했다.
 

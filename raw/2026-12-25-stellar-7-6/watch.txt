@@ -1,0 +1,6 @@
+short 29.1 {"t":29,"z":0,"focus":0,"pin":0,"mem":{"0":1},"interest":19,"events":3,"round":1}
+second 89.3 {"t":89,"z":1,"focus":1,"pin":0,"mem":{"0":1,"1":1},"interest":19,"events":9,"round":1}
+back 240.6 {"t":240,"z":2,"focus":0,"pin":0,"mem":{"0":1,"1":1},"interest":19,"events":22,"round":1}
+end 300.6 {"t":300,"z":2,"focus":0,"pin":0,"mem":{"0":1,"1":1},"interest":19,"events":27,"round":1}
+reload 300.6 {"t":0,"z":2,"focus":0,"pin":0,"mem":{"0":1,"1":1},"interest":19,"events":27,"round":2}
+PASS

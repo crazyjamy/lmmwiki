@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-7-6"></a>
+
+## 2026-12-25 · 7-6 통합 체험
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 다음 단계](stellar-life-backlog.md#thread-7-6)
+
+[7-3 원본](../raw/2026-12-25-stellar-7-3/sky.html)의 원화·모션·배경, [7-4 가구](stellar-life-backlog.md#thread-7-4), [7-5 재회](stellar-life-backlog.md#thread-7-5)를 연결했다. 공개 83 [공간](https://github.com/crazyjamy/dustgame/blob/52efc69/web/galaxy-zones.mjs), [선택](https://github.com/crazyjamy/dustgame/blob/52efc69/web/adventures.mjs#L73), [생활](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-life.mjs#L99), [생산](https://github.com/crazyjamy/dustgame/blob/52efc69/web/economy.mjs#L100), [저장 복원](https://github.com/crazyjamy/dustgame/blob/52efc69/web/dust-engine.mjs#L27)을 대조했다. [기록](log.md#stellar-7-6)
+
+- [시안](../raw/2026-12-25-stellar-7-6/sky.html) · [화면](../raw/2026-12-25-stellar-7-6/stage.tpl) · [동작](../raw/2026-12-25-stellar-7-6/life.js) · [조립](../raw/2026-12-25-stellar-7-6/pack.cjs). 합성 상태를 stellar76.home.v1에만 저장한다. 은하계 Lv.25, 별 경험치 8, 포드 Lv.3이다. 다시 접속하면 생활 장면은 새로 시작하고 생산은 플레이한 시간만 누적한다. 실제 부재 생산·장기 관계·미션·성장·합치기 실행·신규 탄생은 범위 밖이다.
+- [20마리 실시간 경로](../raw/2026-12-25-stellar-7-6/watch.cjs) · [기록](../raw/2026-12-25-stellar-7-6/watch.txt) · [50마리 짧은 경로](../raw/2026-12-25-stellar-7-6/short.cjs) · [기록](../raw/2026-12-25-stellar-7-6/short.txt). 20마리 실시간 검사는 초기 통합본에서 시작했다. 수첩과 큰 공간의 차례를 고친 뒤 [최종본 재현](../raw/2026-12-25-stellar-7-6/replay.cjs)과 [결과](../raw/2026-12-25-stellar-7-6/replay.txt)로 같은 경로를 시간 이동해 대조했다. [첫 짝 조정 전](../raw/2026-12-25-stellar-7-6/replay-first.txt)과 수정 후 번호는 시안 내부의 0부터 시작하는 순번이다.
+- [화면과 경계 검사](../raw/2026-12-25-stellar-7-6/verify.cjs) · [실행 결과](../raw/2026-12-25-stellar-7-6/results.txt) · [비교표](../raw/2026-12-25-stellar-7-6/comparison.json). Chrome 터치 모사 320×568, 390×844, 430×932 × 20·50마리 × 카드·상단 × 8상황이다. 430은 동작 줄이기다. 5분 무입력은 1초 간격 계산, 위치는 각 차례 4초 후 중심과 가로·세로 ±6·12px의 25지점이다. 실기기와 실제 사용자 반응은 미확인이다.
+- 재현 시 GAME에 playwright-core와 esbuild가 있는 게임 저장소, PUB에 git archive로 추출한 52efc69의 web 절대 경로를 지정한다. 시안 폴더에서 node pack.cjs, node verify.cjs, node short.cjs, node watch.cjs, node replay.cjs를 실행한다.
+
 <a id="stellar-7-5"></a>
 
 ## 2026-12-25 · 7-5 좋아하는 친구와 다시 만나기
