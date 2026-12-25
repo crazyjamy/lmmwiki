@@ -45,7 +45,7 @@
 
 ## 공개 검증 및 변경 기록
 
-- 최신 2026-12-13 성장 지도: 정확한 공개 후보 npm test 766/766, 실패·건너뜀 0, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997). 한국어 실제 공개 Lv.1 지도에서 Lv.2 확장 정보, 비용표 기본 접힘/펼침(Lv.3~9), 단일 화살표 및 미래 구간 열림, 공통 640×700 모달, 보유 골드 275/반짝이 24 및 솔라 유지 확인. 결제·보상 수령·초기화 미실행. [검증](../log-2026-12-11.md#growth-map-focus-public-20261213) · [화면/정보 기준](screens-history.md#growth-map-focus-20261213) · [컴포넌트](components.md#growth-map-focus-components-20261213).
+- 최신 2026-12-13 성장 지도: 정확한 공개 후보 npm test 766/766, 실패·건너뜀 0, [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997). 한국어 실제 공개 Lv.1 지도에서 Lv.2 확장 정보, 비용표 기본 접힘/펼침(Lv.3~9), 단일 화살표 및 미래 구간 열림, 공통 640×700 모달, 보유 골드 275/반짝이 24 및 솔라 유지 확인. 결제·보상 수령·초기화 미실행. [검증](../log-2026-12-11.md#growth-map-focus-public-20261213) · [화면/정보 기준](screens-history.md#growth-map-focus-20261213) · [컴포넌트](components-history.md#growth-map-focus-components-20261213).
 
 ### 2026-12-12 통합 공개 디자인 위키 점검 이력
 
@@ -55,4 +55,4 @@
 - 모바일 실기기, 공방·공간의 모든 해금 구간, 장시간 실플레이 및 실사용자 보상 수령 재검증은 이번 문서 점검에서 미확인이다.
 - 위키 최신화 작업이며 게임 소스·공개 게임 배포 자체는 변경하지 않았다.
 
-관련 기존 문서: [화면 기준](screens-history.md#map56) · [기존 공통 컴포넌트](components.md#shared56) · [기초 토큰](tokens.md#current-preview) · [방과 가구](../room-furniture-history.md#studio41) · [디자인 변경 기록](changelog.md) · [배포 이력](../release-history.md).
+관련 기존 문서: [화면 기준](screens-history.md#map56) · [기존 공통 컴포넌트](components-history.md#shared56) · [기초 토큰](tokens.md#current-preview) · [방과 가구](../room-furniture-history.md#studio41) · [디자인 변경 기록](changelog.md) · [배포 이력](../release-history.md).

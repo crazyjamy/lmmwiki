@@ -54,13 +54,13 @@
 - **성장 완료 별 상세**: 함께 쓴 이야기 다음에 마지막 관측 카드와 이 별 배웅하기 버튼을 8px 간격으로 배치한다. 별자리에서 지내는 별은 구역 제목 아래 독립 카드, 가로 식별 정보, 보조 설명, 재초대 버튼 순서로 정리한다. 기존 좋아하는 설치물·성장/조합 카드와 공통 역할을 공유한다.
 - 배웅 경로, 재초대 및 모든 저장/보상 정책은 기존과 동일하다. 테스트판 및 공개판에 같은 디자인 역할과 토큰을 적용한다.
 
-[공통 컴포넌트](components.md#farewell-memories-20261213) · [공개 검증](../log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](../log-2026-12-11.md#farewell-memories-20261213).
+[공통 컴포넌트](components-history.md#farewell-memories-20261213) · [공개 검증](../log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](../log-2026-12-11.md#farewell-memories-20261213).
 
 <a id="final-observation-reading-20261211"></a>
 
 ### 2026-12-11 · 마지막 관측 읽기 화면 (테스트판)
 
-엽서 → 앞/뒷면 보기 → 과거 엽서의 마지막 이야기(기본 펼침) → 루미의 관측 노트(기본 펼침, 출처 포함) → 함께한 기록(공통 아코디언) → 별의 기록 → 해당 시 별자리에서 지내는 별/재초대 카드 순. 신규 관측은 동일 관측 글의 중복을 제거하고 노트 한 번만 표시한다. 기존 엽서의 원고·앞뒤 모습·모션 및 기존 선택·저장·보상은 보존; 공통 모달 크기/스크롤 규칙 유지. 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9)에서 뒤집기/별의 기록 44px 타깃 보완; PC 640×700·390×844 두 폭으로 확인. [컴포넌트 기준](components.md#final-observation-components-20261211) · [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success.
+엽서 → 앞/뒷면 보기 → 과거 엽서의 마지막 이야기(기본 펼침) → 루미의 관측 노트(기본 펼침, 출처 포함) → 함께한 기록(공통 아코디언) → 별의 기록 → 해당 시 별자리에서 지내는 별/재초대 카드 순. 신규 관측은 동일 관측 글의 중복을 제거하고 노트 한 번만 표시한다. 기존 엽서의 원고·앞뒤 모습·모션 및 기존 선택·저장·보상은 보존; 공통 모달 크기/스크롤 규칙 유지. 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9)에서 뒤집기/별의 기록 44px 타깃 보완; PC 640×700·390×844 두 폭으로 확인. [컴포넌트 기준](components-history.md#final-observation-components-20261211) · [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success.
 
 <a id="player-choice-farewell-ui"></a>
 
@@ -218,7 +218,7 @@
 
 ### 수집과 탐험 기록 · 2026-12-10 공개 기준
 
-**모은 별 › 수집**에는 ‘도안과 설치물’을 세로 목록으로 배치하고 그 아래에 테마 수집 카드를 둔다. 도안 이름, 발견·제작 상태, 재료 이름과 보유량·필요량을 카드에서 읽는다. 제목 오른쪽 책 버튼을 누르면 해당 탐험 상세가 열린다. [도안 카드 규격](components.md#blueprint-materials)
+**모은 별 › 수집**에는 ‘도안과 설치물’을 세로 목록으로 배치하고 그 아래에 테마 수집 카드를 둔다. 도안 이름, 발견·제작 상태, 재료 이름과 보유량·필요량을 카드에서 읽는다. 제목 오른쪽 책 버튼을 누르면 해당 탐험 상세가 열린다. [도안 카드 규격](components-history.md#blueprint-materials)
 
 **탐험 상세**의 ‘탐험 정보’에는 장소, 재료, 참여 조건과 탐험 설명을 모은다. 도안을 얻기 전에는 ‘도안 단서’를 강조하고, ‘남은 발견’에는 아직 찾을 항목이 있을 때만 목록을 표시한다. 하단 ‘함께 쓴 이야기’에는 열린 편 수와 전체 편 수를 함께 표시한다. 행 전체를 누르면 해당 장소의 이야기 목록이 열린다.
 
@@ -366,7 +366,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 - 오늘 탭: 보상과 오늘의 목표 사이에 진행 중인 튜토리얼 한 카드만 표시한다. 튜토리얼 분류, 제목, 조각 수, 세 조건과 다음 할 일 순서. 같은 행동의 기존 목표 CTA가 있으면 튜토리얼의 중복 CTA만 숨긴다.
 - 성장 탭: 튜토리얼을 제외한다. 별모빌 획득 이후에는 오늘 탭에서도 제외하고 보관함 → 보유 설치물 → 귀가의 별모빌(배치/보관 공통) 카드의 다시 읽기로 진입한다.
-- 다시 읽기, 첫 보상, 뒤로 가기 및 완료 후 포커스 대체 목적지 유지. 기존 성장·보상·경제·저장 정책은 변경하지 않는다. 테스트 PC 한국어 진행·완료·보관함 진입 실화면 확인. 모바일/영어 실화면은 잔여, 공개 게임에 아직 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213) · [튜토리얼](../shelter-tutorial.md) · [공통 컴포넌트](components.md#shelter-story-20261213) · [검증](../log-2026-12-11.md#shelter-story-20261213).
+- 다시 읽기, 첫 보상, 뒤로 가기 및 완료 후 포커스 대체 목적지 유지. 기존 성장·보상·경제·저장 정책은 변경하지 않는다. 테스트 PC 한국어 진행·완료·보관함 진입 실화면 확인. 모바일/영어 실화면은 잔여, 공개 게임에 아직 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213) · [튜토리얼](../shelter-tutorial.md) · [공통 컴포넌트](components-history.md#shelter-story-20261213) · [검증](../log-2026-12-11.md#shelter-story-20261213).
 
 <a id="screen-sec-776"></a>
 
@@ -439,13 +439,13 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 ### 2026-12-11 · 탐험 보상 칩 공개 반영
 
-기존 [공통 보상 칩](components.md#expedition-reward-chips-20261211) 화면 정책을 [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6)로 공개 배포 완료. PC 탐험/기록 진입 및 기존 데이터 유지 확인. 실제 칩 표시와 모바일 실기기는 미검증.
+기존 [공통 보상 칩](components-history.md#expedition-reward-chips-20261211) 화면 정책을 [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6)로 공개 배포 완료. PC 탐험/기록 진입 및 기존 데이터 유지 확인. 실제 칩 표시와 모바일 실기기는 미검증.
 
 <a id="screen-sec-276"></a>
 
 ### 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
 
-루미의 탐험 수첩 탐험 탭에서는 귀환 예상 보상을 조건이 포함된 아이콘 칩으로, 기록 탭에서는 실제 획득 기록을 아이콘 칩으로 표시. 귀환 결과와 동일한 [공통 보상 칩](components.md#expedition-reward-chips-20261211) 및 기존 notificationRow·카드·버튼을 사용한다. 결과·조건·수량·저장 정책 변화 없음. [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 실제 모바일 및 테스트 화면은 로그인 제한으로 미검증. 공개판 유지.
+루미의 탐험 수첩 탐험 탭에서는 귀환 예상 보상을 조건이 포함된 아이콘 칩으로, 기록 탭에서는 실제 획득 기록을 아이콘 칩으로 표시. 귀환 결과와 동일한 [공통 보상 칩](components-history.md#expedition-reward-chips-20261211) 및 기존 notificationRow·카드·버튼을 사용한다. 결과·조건·수량·저장 정책 변화 없음. [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 실제 모바일 및 테스트 화면은 로그인 제한으로 미검증. 공개판 유지.
 
 <a id="record-tab-states"></a>
 
@@ -535,7 +535,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 ### 탐험 귀환 1-7 · 모바일 폭 QA (테스트판)
 
-360×844 및 390×844 CSS px의 격리 DEV 프레임으로 첫 엽서·귀환·이야기·제작·선물·다른 별 선택을 확인했다. 귀환/이야기 핵심 버튼 44px 이상, 재접속 후 재료/배치/일지 유지. iOS·Android 실기기 터치 및 시스템 안전 영역은 미확인으로 남긴다. 제작 완료 카드 표시 보완은 [컴포넌트](components.md#expedition-return-components-20261214) 및 [변경 기록](../log-2026-12-11.md#expedition-return-mobile-qa-20261214) 참조.
+360×844 및 390×844 CSS px의 격리 DEV 프레임으로 첫 엽서·귀환·이야기·제작·선물·다른 별 선택을 확인했다. 귀환/이야기 핵심 버튼 44px 이상, 재접속 후 재료/배치/일지 유지. iOS·Android 실기기 터치 및 시스템 안전 영역은 미확인으로 남긴다. 제작 완료 카드 표시 보완은 [컴포넌트](components-history.md#expedition-return-components-20261214) 및 [변경 기록](../log-2026-12-11.md#expedition-return-mobile-qa-20261214) 참조.
 
 ## 별자리
 
@@ -588,7 +588,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 ### 별자리 달력과 모은 이야기 (2026-12-09 테스트판)
 
-기존 월간 공개일 기준 화면 안내보다 [관측 기반 정책](../monthly-constellations.md#observation-based-stories) 및 [달력·수집 분리](../monthly-constellations.md#calendar-collection-separation)가 우선한다. 달력은 날짜 입력/빠른 선택 → 두 하늘 비교 → 대상 행동 → 미열람 추천 → 모은 별자리 이야기 링크 순서. 모은 별의 별자리 영역에서 수집한 별자리별 상세로 진입하고 실제 연결선, 5편 타임라인과 읽음/잠김 조건을 확인한다. [공통 컴포넌트](components.md#날짜-선택-및-별자리-이야기-상세-2026-12-09-테스트판).
+기존 월간 공개일 기준 화면 안내보다 [관측 기반 정책](../monthly-constellations.md#observation-based-stories) 및 [달력·수집 분리](../monthly-constellations.md#calendar-collection-separation)가 우선한다. 달력은 날짜 입력/빠른 선택 → 두 하늘 비교 → 대상 행동 → 미열람 추천 → 모은 별자리 이야기 링크 순서. 모은 별의 별자리 영역에서 수집한 별자리별 상세로 진입하고 실제 연결선, 5편 타임라인과 읽음/잠김 조건을 확인한다. [공통 컴포넌트](components-history.md#날짜-선택-및-별자리-이야기-상세-2026-12-09-테스트판).
 
 ## 은하계 성장 지도와 공간
 
@@ -633,13 +633,13 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 - 이미 열린 기능은 진입 동작을 유지한다. 미수령 구간 이야기·보상은 상단에서 한 번만 접근하고 수령한 이야기·장식 관리 등 과거 기록은 별도 접힌 지난 성장 기록에서 다시 접근 가능하다. Lv.100은 확장 대신 최종 도달 안내를 표시하며 미수령 보상은 유지한다.
 - 기존 나리 축약 성장 화면, 실제 Lv.1~100 공간·자리·테마·가격·보상·저장 정책, 공통 모달과 접근 경로는 변경하지 않는다. 이전 12월 12일 지도 문서의 전체 표·현재 행·상단 다음 두 목표 표기는 당시 이력이며, 전체 지도는 이 기준을 우선 적용한다.
 
-[공통 컴포넌트](components.md#growth-map-focus-components-20261213) · [공개 검증](../log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](../sources.md#growth-map-focus-20261213).
+[공통 컴포넌트](components-history.md#growth-map-focus-components-20261213) · [공개 검증](../log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](../sources.md#growth-map-focus-20261213).
 
 <a id="shared56"></a>
 
 ### 2026-12-12 · 5-6 지도 외 화면의 컴포넌트 적용 (테스트판)
 
-[공통 기준](components.md#shared56) · [검증](../log-2026-12-11.md#shared56)
+[공통 기준](components-history.md#shared56) · [검증](../log-2026-12-11.md#shared56)
 
 - 나리의 부탁·목표·보상·단서·설치물 조건과 작은 쉼터의 기억에 정보 역할을 연결한다. 설치물 획득 조건은 목록 외곽에만 그룹을 둔다.
 - 루미의 탐험·기록·별자리, 생활 수첩, 별빛 창가와 설정은 구역 제목과 항목 제목, 시간과 분류, 부연 설명을 구분한다. 별자리 미수집 목록은 하나의 그룹으로 묶는다.
@@ -663,7 +663,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 - 전체 지도 상단은 별빛 임무로 이동(설정 진입 제외) → 현재 은하계 요약 → 다음 확장 → 다음 해금 목표·진행선 → 기존 구간 및 보상 순서로 읽는다. 나리의 축약 성장 탭은 기존 구성 유지. 현재 은하계 이름은 18px 구역 제목, 현재 Lv.는 20px 강조색, 별·가구·보관함은 세 열의 라벨 14px / 값 16px과 공통 구분선으로 표시한다. 빈자리·귀환 예약 자리·골드 보상은 14px 본문으로 유지한다. 보관함은 기존 총 수용량이고 가구는 배치 수/한도다.
 - 다음 확장은 제목 16px, 별 자리 증가와 재화 선택 설명 14px, 금액 16px, 잔액·부족 안내 12px로 구분한다. 부족한 버튼은 공통 비활성 면·색을 유지한다. 다음 목표 레벨은 14px 굵은 읽기 텍스트와 목표 목록의 8px 관련 간격을 쓴다. 구역 사이 16px, 요약 안쪽의 공통 여백과 구분선을 사용하며 추가 카드 중첩 없음. Lv.100에는 확장 카드 미노출.
-- 일반 지도 진입의 '별빛 임무로 돌아가기'는 44px 공통 터치 영역, 왼쪽 아이콘과 14px 문구를 사용하며 나리의 은하계 성장 탭으로 이동한다. 설정 진입은 기존 헤더 뒤로가기만 사용한다. [이동 버튼 기준](components.md#map-reading-navigation) · [검증](../log-2026-12-11.md#map-reading-20261212). 가격·해금·보상·저장·공통 모달 크기는 변경하지 않음. [0dee798](https://github.com/crazyjamy/dustgame/commit/0dee79833160bce89ce086dd15b96fd951a31553); 공개 [4b4c018](https://github.com/crazyjamy/dustgame/commit/4b4c018d0d008f897038681c067b5f8e4d7e13dd), [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48987605461). [공개 검증](../log-2026-12-11.md#map-reading-public-20261212).
+- 일반 지도 진입의 '별빛 임무로 돌아가기'는 44px 공통 터치 영역, 왼쪽 아이콘과 14px 문구를 사용하며 나리의 은하계 성장 탭으로 이동한다. 설정 진입은 기존 헤더 뒤로가기만 사용한다. [이동 버튼 기준](components-history.md#map-reading-navigation) · [검증](../log-2026-12-11.md#map-reading-20261212). 가격·해금·보상·저장·공통 모달 크기는 변경하지 않음. [0dee798](https://github.com/crazyjamy/dustgame/commit/0dee79833160bce89ce086dd15b96fd951a31553); 공개 [4b4c018](https://github.com/crazyjamy/dustgame/commit/4b4c018d0d008f897038681c067b5f8e4d7e13dd), [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48987605461). [공개 검증](../log-2026-12-11.md#map-reading-public-20261212).
 
 <a id="style47"></a>
 
@@ -746,7 +746,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 ### 2026-12-13 · 작은 상점 › 별빛 공방 입구 표지 (테스트판)
 
-혜린님의 모바일 공개판 캡처와 테마 가림 제보에 따라 기존 고리 행성의 큰 오버레이를 제거하고 제목 옆 공통 planet 아이콘으로 이동한다. 왼쪽 제목과 보유/해금 정보, 오른쪽 이동 표시 사이 영역에 현재 공간 테마가 보이도록 한다. 기존 라일락 기본 표지와 실제 적용된 테마의 합성, 접근 경로, 구매·저장 정책 유지. [공통 컴포넌트](components.md#studio-cover-20261213) · [검증](../log-2026-12-11.md#studio-cover-20261213).
+혜린님의 모바일 공개판 캡처와 테마 가림 제보에 따라 기존 고리 행성의 큰 오버레이를 제거하고 제목 옆 공통 planet 아이콘으로 이동한다. 왼쪽 제목과 보유/해금 정보, 오른쪽 이동 표시 사이 영역에 현재 공간 테마가 보이도록 한다. 기존 라일락 기본 표지와 실제 적용된 테마의 합성, 접근 경로, 구매·저장 정책 유지. [공통 컴포넌트](components-history.md#studio-cover-20261213) · [검증](../log-2026-12-11.md#studio-cover-20261213).
 
 <a id="studio42ui"></a>
 
@@ -899,7 +899,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 - 보관함 설치물: 강화 효과·다음 레벨·비용/버튼은 기본 표시하고, 장식 재료의 해금/보유 상태 및 이용 버튼도 필요한 행동이므로 숨기지 않는다. 후일담은 새 장면이 있을 때 기본 펼침.
 - 별자리 및 캐릭터 이야기의 일반 콘텐츠 팝업은 데스크톱 고정 크기와 모바일 전체 화면 정책을 공유한다. 관측 노트와 탐사 조작 설명의 기존 역할은 유지한다.
 
-[공통 기준](components.md#공통-아코디언과-필수-행동--2026-12-09-테스트판) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/6f55516fba95c2d9e486eea35268fa41b8fb141d).
+[공통 기준](components-history.md#공통-아코디언과-필수-행동--2026-12-09-테스트판) · [테스트 커밋](https://github.com/crazyjamy/dustgame/commit/6f55516fba95c2d9e486eea35268fa41b8fb141d).
 
 <a id="story-chapter-list"></a>
 
