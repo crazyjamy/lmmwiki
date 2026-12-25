@@ -58,7 +58,7 @@
 | [화면별 기준](screens.md) | 홈, 도감, 나리, 루미, 상점, 위젯에서 보여 줄 것과 순서 | [이력](screens-history.md) |
 | [컴포넌트와 패턴](components.md) | 버튼, 탭, 카드, 이야기, 팝업, 토스트 | [이력](components-history.md) |
 | [컴포넌트 예시](../../docs/design-examples/index.html) | 상태별 모습을 직접 눌러 비교 | |
-| [화면 원칙과 문구](principles.md) | 버튼 문구, 이야기 노트의 순서, 도움말 | 본문에 함께 있음 |
+| [화면 원칙과 문구](principles.md) | 버튼 이름, 안내 문장, 보상 표시, 이야기 노트 | [이력](principles-history.md) |
 
 ## 기록
 

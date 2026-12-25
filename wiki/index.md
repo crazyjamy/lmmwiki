@@ -133,7 +133,7 @@
 
   홈, 도감, 상점, 나리 등 화면의 배치
 
-- [화면 원칙과 문구](design/principles.md)
+- [화면 원칙과 문구](design/principles.md) · [이력](design/principles-history.md)
 
   버튼 문구, 도움말, 읽는 순서
 
@@ -173,6 +173,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
 - 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.
 - 2026-12-25 · [8-2 성장·합치기 경제](stellar-life-backlog.md#thread-8-2)에서 두 친구를 남기거나 합친 뒤의 일주일과 기억을 비교했다. 다음은 8-3이다.
 - 2026-12-25 · [8-1 발견 주기](stellar-life-backlog.md#thread-8-1)에서 특정 종의 조합과 무료 만남을 비교했다. 다음은 8-2다.

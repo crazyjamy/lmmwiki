@@ -59,6 +59,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | 날씨와 시간대에 따라 하늘을 바꿀지 | 후보. [색상 이력](design/color-history.md#sky-horizon) |
 | 글자 굵기 650을 700과 구분할지 | 화면에서 같게 보임. [글자와 여백](design/type-spacing.md) |
 | 글자와 이미지 복사를 막는 기준을 확정할지 | 공개판에 있으나 요청과 승인 기록이 없음. [복사 방지](design/principles.md#copy-guard) |
+| 게임에 남은 옛 문구를 고칠지 | 엽서의 옛 위치, 맞춤법 두 곳, ‘설치물’과 ‘가구’ 혼용. [기준과 다른 곳](design/principles.md#copy-left) |
 | 위젯 정책을 고칠지 | **보류** · 공개 기능 전체 점검 뒤 다시 시작. [12-18 결정](open-questions-history.md#widget-20261218) |
 
 <a id="oq-check"></a>
@@ -71,7 +72,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | --- | --- |
 | iPhone과 Android 실기기 | [로드맵의 실기기 표](ux-roadmap.md#roadmap-left)에서 관리 |
 | 앱 실행 (Q8) | iOS는 [공개 72 시뮬레이터](release-history.md#public72)까지. iPhone 앱, TestFlight, Android는 기록 없음 |
-| 복사 방지 | 코드만 확인. 별명 붙여넣기와 설치물 끌기도 함께 확인 필요 |
+| 복사 방지 | 공개 84의 PC Chrome에서 [글 복사와 우클릭 차단 확인](sources-2026-12-21.md#copy-guide). 실제 별명 창, 설치물 끌기, iPhone은 확인 필요 |
 | 여러 날 뒤에 돌아왔을 때의 하루 반짝이 | 화면에서 확인한 기록을 찾지 못함 |
 | 배웅 엽서 50종의 한국어와 영어 감수 | 끝냈다는 기록을 찾지 못함. [12-11 요청](open-questions-history.md#farewell-open-review) |
 | 오래 플레이할 때의 재미와 재화 균형 | 계산과 자동 실행만 있음. 여러 사람이 플레이한 기록을 찾지 못함 |

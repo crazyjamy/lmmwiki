@@ -211,7 +211,7 @@
 
 출처 · [2026-11-30 화면 코멘트](../../raw/2026-11-30-screen-comments/feedback.json) · [게임 커밋 40e8e83](https://github.com/crazyjamy/dustgame/commit/40e8e83) (`web/dust.mjs`의 `dailyWishesContent`, `web/galaxy-theme.css` 끝부분)
 
-나리의 ‘할 일’은 목표 제목, 필요한 행동과 남은 수량, 주요 버튼, 다음 보상 순서로 읽는다. 두 필자의 글은 [이야기 노트 표시 기준](principles.md#story-notes)에 따라 각자 제목과 본문을 바로 보여 준다. ‘할 일’과 ‘별 단서’는 팝업 안의 여백으로 구분한다. 재료에는 해당 정수 아이콘과 보유량/필요량을 함께 표시한다. 보관함 설치물의 다음 강화 효과는 별 상세의 ‘다음 단서’ 양식을 쓴다.
+나리의 ‘할 일’은 목표 제목, 필요한 행동과 남은 수량, 주요 버튼, 다음 보상 순서로 읽는다. 두 필자의 글은 [이야기 노트 표시 기준](principles-history.md#story-notes)에 따라 각자 제목과 본문을 바로 보여 준다. ‘할 일’과 ‘별 단서’는 팝업 안의 여백으로 구분한다. 재료에는 해당 정수 아이콘과 보유량/필요량을 함께 표시한다. 보관함 설치물의 다음 강화 효과는 별 상세의 ‘다음 단서’ 양식을 쓴다.
 
 ### 합치기·설치물 이야기·은하계 성장 카드
 
@@ -254,7 +254,7 @@
 
 **12월 1일 검증 범위.** 이전 테스트판의 색이 있는 바탕에서 측정한 본문 대비는 기본 상태에서 7.61~7.85:1이었다. 공개판의 중립 바탕은 실기기 대비를 별도로 측정해야 한다.
 
-[기존 명도 대비와 간격](type-spacing-history.md#contrast-spacing) · [퀘스트 상태별 카드](#review-surfaces) · [행동과 보상 색상](#action-and-reward-colors) · [이야기 노트 순서](principles.md#story-notes)
+[기존 명도 대비와 간격](type-spacing-history.md#contrast-spacing) · [퀘스트 상태별 카드](#review-surfaces) · [행동과 보상 색상](#action-and-reward-colors) · [이야기 노트 순서](principles-history.md#story-notes)
 
 <a id="grouped-list-surfaces"></a>
 
