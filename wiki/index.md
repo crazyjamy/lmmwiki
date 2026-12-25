@@ -116,9 +116,9 @@
 
   별자리 88개의 이야기, 루미의 관측 노트, 완성 엽서, [공개 달력 사용법](monthly-constellations.md#sky-calendar-ui), [모은 이야기와 날짜별 기록](monthly-constellations.md#collected-dates)
 
-- [별빛 임무지기 나리의 미션 정책](nari-missions.md)
+- [별빛 임무지기 나리의 미션 정책](nari-missions.md) · [변경 이력](nari-missions-history.md)
 
-  오늘의 추천 순서, 별의 부탁과 자정 갱신, 설치물 20종의 조건, 은하계 이야기 보상
+  첫 이야기와 첫 탐험, 다음 할 일의 추천 순서, 별의 부탁, 설치물 20종의 조건, 은하계 이야기 보상
 
 - [방과 가구](room-furniture.md) · [강화 후 꾸미기](room-furniture-history.md#furniture-customization)
 
@@ -231,6 +231,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [나리의 미션 정책](nari-missions.md)을 공개 82에 맞춰 다시 정리 · [변경 이력 분리](nari-missions-history.md)
 - 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history.md#public82)
 - 2026-12-25 · [컴포넌트와 패턴](design/components.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/components-history.md)
 - 2026-12-24 · [화면별 기준](design/screens.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/screens-history.md)
@@ -301,29 +302,29 @@
 
 - 2026-12-23 · [세 요정 모션 3단계](design/fairies-motion-history.md#guide-review-3) 테스트판 적용 · [머리카락·날개·고리 비교하기](../docs/design-examples/guide-follow/index.html) · [확대 화면](design/fairies-art-history.md#guide-follow)
 
-- 2026-12-23 · [나리 6단계](nari-missions.md#nari-phase6) · [실기기 전후 비교](design/screens-history.md#nari-phase6) · 테스트판
+- 2026-12-23 · [나리 6단계](nari-missions-history.md#nari-phase6) · [실기기 전후 비교](design/screens-history.md#nari-phase6) · 테스트판
 
 - 2026-12-23 · [세 요정 모션 2단계](design/fairies-motion-history.md#guide-review-2) 테스트판 적용 · [별을 직접 움직여 보기](../docs/design-examples/guide-gaze/index.html) · [세 요정 확대 화면](design/fairies-art-history.md#guide-gaze)
 
-- 2026-12-23 · [나리 5단계](nari-missions.md#nari-phase5) · [작은 화면 전후 비교](design/screens-history.md#nari-phase5) · 테스트판
+- 2026-12-23 · [나리 5단계](nari-missions-history.md#nari-phase5) · [작은 화면 전후 비교](design/screens-history.md#nari-phase5) · 테스트판
 
 2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/fairies-motion-history.md#guide-review) · [나리 축하 화면](design/fairies-art-history.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
 
-- 2026-12-23 · [나리 4단계](nari-missions.md#nari-phase4) · [진행과 획득 화면](design/screens-history.md#nari-phase4) · 테스트판
+- 2026-12-23 · [나리 4단계](nari-missions-history.md#nari-phase4) · [진행과 획득 화면](design/screens-history.md#nari-phase4) · 테스트판
 
 2026-12-23 · [세 요정의 호흡과 시선](design/fairies-motion-history.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)
 
-- 2026-12-23 · [나리 3단계 성장 추천](nari-missions.md#nari-phase3) · [강화와 지정 목표 유지 확인](log.md#nari-phase3) · 테스트판
+- 2026-12-23 · [나리 3단계 성장 추천](nari-missions-history.md#nari-phase3) · [강화와 지정 목표 유지 확인](log.md#nari-phase3) · 테스트판
 
 2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/fairies-art-history.md#lumi-return) · [검증 기록](sources.md#lumi-return)
 
-- 2026-12-23 · [나리 2단계](nari-missions.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
+- 2026-12-23 · [나리 2단계](nari-missions-history.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
 
 2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources.md#public76)
 
 2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/fairies-art-history.md#moa-gold) · [플레이 검증](sources.md#moa-gold)
 
-2026-12-23 · [나리 퀘스트 1단계 설계 검토](nari-missions.md#nari-plan-1) · [100레벨 분기 점검](sources.md#nari-plan-1)
+2026-12-23 · [나리 퀘스트 1단계 설계 검토](nari-missions-history.md#nari-plan-1) · [100레벨 분기 점검](sources.md#nari-plan-1)
 
 2026-12-23 · [방에서 만나는 세 요정 적용 제안](design/fairies-art-history.md#guide-room) · [여섯 상황 재생](../docs/design-examples/guide-room/index.html)
 
@@ -339,7 +340,7 @@
 
 2026-12-23 · [루미와 나리의 손짓과 몸짓 8종](design/fairies-art-history.md#guide-gestures) · [모아와 함께 재생](../docs/design-examples/guide-gestures/index.html)
 
-2026-12-23 · [나리의 다음 행동 안내](nari-missions.md#nari-next) · [테스트 결과](log.md#nari-next)
+2026-12-23 · [나리의 다음 행동 안내](nari-missions-history.md#nari-next) · [테스트 결과](log.md#nari-next)
 
 2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/fairies-art-history.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
 
@@ -509,13 +510,13 @@
 
 2026-12-18 · [10-1 공개 47 골드·반짝이·재료 15종 획득과 소비](currency-adventure-history.md#economy101) · [검증 근거](sources.md#economy101)
 
-2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions.md#growth98) · [9-8 공개판 검증](log-2026-12-11.md#growth98) · [배포 근거](release-history.md#growth98)
+2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions-history.md#growth98) · [9-8 공개판 검증](log-2026-12-11.md#growth98) · [배포 근거](release-history.md#growth98)
 
-2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions.md#growth97) · [목록 복귀 기준](design/screens-history.md#growth97)
+2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions-history.md#growth97) · [목록 복귀 기준](design/screens-history.md#growth97)
 
-2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions.md#growth96) · [테스트판 화면 기준](design/screens-history.md#growth96)
+2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions-history.md#growth96) · [테스트판 화면 기준](design/screens-history.md#growth96)
 
-2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth-history.md#growth95) · [나리 추천 설계안](nari-missions.md#growth95) · [분석 근거](sources.md#growth95)
+2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth-history.md#growth95) · [나리 추천 설계안](nari-missions-history.md#growth95) · [분석 근거](sources.md#growth95)
 
 2026-12-18 · [9단계 장기 성장 비교](dust-growth-history.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap.md#growth9)
 
@@ -643,7 +644,7 @@
 
 - [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens-history.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components-history.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
 
-- [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
+- [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions-history.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
 
 - [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens-history.md#farewell-memories-20261213) · [공통 컴포넌트](design/components-history.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
 

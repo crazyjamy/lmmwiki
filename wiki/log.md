@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-25 · 나리의 미션 정책을 공개 82로 재정리
+
+[별빛 임무지기 나리](nari-missions.md)를 화면 구성, 첫 안내, 추천 순서, 부탁, 설치물 조건 순으로 다시 썼다. 이전 본문은 [변경 이력](nari-missions-history.md)으로 옮겼다. 설치물과 고마움 수치는 바뀌지 않았다. [개요](overview.md)의 나리 화면 설명을 지금 구성에 맞추고, [열린 질문](open-questions.md)에서 이미 해결된 빈 은하계 항목에 해결 표시를 붙였다. [대조 기록](sources.md#nari-guide)
+
 ## 2026-12-25 · 공개 82 · 도안 제작 버튼 색 통일
 
 프로젝트 담당자 승인으로 아래 테스트판 변경을 공개했다. [배포 이력](release-history.md#public82) · [공개 화면 확인](sources.md#public82)
@@ -341,7 +345,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 나리 6단계 iPhone Safari 실기기 검수 (테스트판)
 
-[나리](nari-missions.md#nari-phase6)를 가리던 복귀 알림을 옮기고 임무 화면을 열 때 닫도록 했다. [실기기 검증 기록](sources.md#nari-phase6) · 공개판 배포 없음.
+[나리](nari-missions-history.md#nari-phase6)를 가리던 복귀 알림을 옮기고 임무 화면을 열 때 닫도록 했다. [실기기 검증 기록](sources.md#nari-phase6) · 공개판 배포 없음.
 
 ## 2026-12-23 · 세 요정 시선 반응 테스트판 적용
 
@@ -355,7 +359,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 나리 5단계 첫 화면 사용성 (테스트판)
 
-[첫 행동과 완료 내역 배치](nari-missions.md#nari-phase5)를 개선하고 고마움 경로를 통합했다. [016e73c 배포와 검증](sources.md#nari-phase5) · npm test 1,206건, 디자인 10건, 배포판 52건 통과. 공개 게임 미변경.
+[첫 행동과 완료 내역 배치](nari-missions-history.md#nari-phase5)를 개선하고 고마움 경로를 통합했다. [016e73c 배포와 검증](sources.md#nari-phase5) · npm test 1,206건, 디자인 10건, 배포판 52건 통과. 공개 게임 미변경.
 
 ## 2026-12-23 · 요정 모션 공개 전 6단계 점검
 
@@ -369,7 +373,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 나리 4단계 진행 표시와 보상 연출 (테스트판)
 
-[성장 단계와 보상 미리보기](nari-missions.md#nari-phase4)를 추가했다. [16508f3 배포와 검증](sources.md#nari-phase4) · npm test 1,202건, 디자인 10건, 배포판 24건 통과. 공개 게임 미변경.
+[성장 단계와 보상 미리보기](nari-missions-history.md#nari-phase4)를 추가했다. [16508f3 배포와 검증](sources.md#nari-phase4) · npm test 1,202건, 디자인 10건, 배포판 24건 통과. 공개 게임 미변경.
 
 ## 2026-12-23 · 3-55 밀집 방 골드 배치 개선
 
@@ -383,7 +387,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 나리 3단계 성장 추천 (테스트판)
 
-[도감 목표와 성장 후보](nari-missions.md#nari-phase3)를 나리에 연결했다. [aa8c1b2 배포와 검증](sources.md#nari-phase3) · npm test 1,194건, 디자인 10건, 배포판 성장 4건·첫 귀환 4건·스크롤 12건 통과. 공개 게임 미변경.
+[도감 목표와 성장 후보](nari-missions-history.md#nari-phase3)를 나리에 연결했다. [aa8c1b2 배포와 검증](sources.md#nari-phase3) · npm test 1,194건, 디자인 10건, 배포판 성장 4건·첫 귀환 4건·스크롤 12건 통과. 공개 게임 미변경.
 
 ## 2026-12-23 · 3-54 공개 전 별 모션 통합 검증
 
@@ -397,7 +401,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 나리 2단계와 QA-031 (테스트판)
 
-[첫 이야기와 첫 귀환](nari-missions.md#nari-phase2)을 연결하고 보상 연출과 버튼 여백을 수정했다. [00269ab 검증](sources.md#nari-phase2) · npm test 1,187건, 디자인 10건, 배포판 첫 귀환 4건과 스크롤 12건 통과. QA-031 공개 대기. 공개 게임 미변경.
+[첫 이야기와 첫 귀환](nari-missions-history.md#nari-phase2)을 연결하고 보상 연출과 버튼 여백을 수정했다. [00269ab 검증](sources.md#nari-phase2) · npm test 1,187건, 디자인 10건, 배포판 첫 귀환 4건과 스크롤 12건 통과. QA-031 공개 대기. 공개 게임 미변경.
 
 ## 2026-12-23 · 3-53 장시간 교감 검사
 
@@ -411,7 +415,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-23 · 나리 퀘스트 1단계 설계 (검토안)
 
-[설계 요약](nari-missions.md#nari-plan-1) · [원본과 점검 코드](sources.md#nari-plan-1). 6c4f104에서 초반·복귀 등 16개 상태와 레벨 100개를 비교했다. 선행 단계와 열린 장을 완료하고 모아 보유·도감 목표를 고정한 경우 Lv.1~99 모두 확장 추천이었다. 기존 npm test 최초 실행은 분리한 작업 폴더의 의존성 누락으로 1,174 통과·3 실패, 연결 후 1,180 통과·실패 및 건너뜀 0. 게임 변경·배포 없음. 제안한 우선순위의 플레이 검증은 다음 단계다.
+[설계 요약](nari-missions-history.md#nari-plan-1) · [원본과 점검 코드](sources.md#nari-plan-1). 6c4f104에서 초반·복귀 등 16개 상태와 레벨 100개를 비교했다. 선행 단계와 열린 장을 완료하고 모아 보유·도감 목표를 고정한 경우 Lv.1~99 모두 확장 추천이었다. 기존 npm test 최초 실행은 분리한 작업 폴더의 의존성 누락으로 1,174 통과·3 실패, 연결 후 1,180 통과·실패 및 건너뜀 0. 게임 변경·배포 없음. 제안한 우선순위의 플레이 검증은 다음 단계다.
 
 ## 2026-12-23 · 세 요정의 테스트 방 적용 제안
 
@@ -475,7 +479,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 나리의 다음 행동 안내 (테스트판)
 
-[나리와 기능별 이동 경로](nari-missions.md#nari-next) · [출처](sources.md#nari-next). codex/vercel-preview `2c96507dfd20bb3b5c4415b11e5ee4d935a8ce63` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4AMWm59WnNcWYzECiiYmkrKW1JMN). 공개판 미반영.
+[나리와 기능별 이동 경로](nari-missions-history.md#nari-next) · [출처](sources.md#nari-next). codex/vercel-preview `2c96507dfd20bb3b5c4415b11e5ee4d935a8ce63` [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4AMWm59WnNcWYzECiiYmkrKW1JMN). 공개판 미반영.
 
 - `npm test` 1,177 통과, 실패·건너뜀 0. `npm run build:web` 성공. 로컬 공통 디자인 검사 `npm run test:design:browser` 5개 너비 × 한영 통과.
 - [일반 테스트](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?rev=2c96507)에서 빌드 game-5b8aee451295a510.mjs 확인. 한국어 375·1280, 영어 320에서 은하계로 가기 → 나리 → 추천 버튼으로 관측 화면을 열었다. 부탁 펼치기, 별 도감 단서, 추억 앨범 첫 관측 엽서 간직하기, 보유 설치물 획득 조건, 상점 성장 지도 진입 확인.

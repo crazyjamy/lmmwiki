@@ -49,7 +49,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 - **테스트 적용됨:** 5-1·5-2 저장 및 수령 보호, 모아 80개, 탐험 출발/할인 문구, 5-6 공통 UI 역할, 5-8~5-10 캐시·스크롤·도감/나리 최적화. 아래 과거 재현·제안은 해당 날짜의 기록이며 현재 미해결로 일괄 해석하지 않는다.
 - **공개 전:** 4~5단계의 채택·승인은 별도. [공개 준비](save-release-history.md#perf57)와 [5-10 QA](log-2026-12-11.md#perf510) 및 [5-11 반복 QA](log-2026-12-11.md#perf511)를 종합한다. 5-11에서 입력/계측 방식에 따라 DOM·리스너 수치가 달랐으므로 누수 원인을 확정하지 않는다. 실기기·장시간/저사양·새 배포 전 저장 호환 및 공개 전용 파일 대조는 남아 있다.
 - **기획 검토 중:** [소수 배치와 이야기 간격](#growth54), 후반 추가 관측·Lv.100 추가 기념 콘텐츠, 개인 별자리 대체 해금. 테스트에 아직 구현되지 않은 제안을 현행으로 표시하지 않는다.
-- **구현-정책 차이(추가 확인):** [나리의 확정 정책](nari-missions.md#farewell-missions)은 미완성 종이 남은 빈 은하계에서 무료 관측을 안내하도록 적고 있다. 현재 [nextGoal](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/progression.mjs)는 배웅 기록이 하나라도 있고 보유 별이 0이면 성장 완료 종수 확인 전 도감 재초대를 우선한다. 나리의 추천 우선순위와 무료 관측 경로를 후속 QA에서 검증한다. 이번 문서 동기화에서 코드 또는 확정 정책은 변경하지 않는다.
+- **해결됨(2026-12-13 [공개 반영](nari-missions-history.md#empty-galaxy-nari-20261213), 2026-12-25 공개 82 코드로 재확인) · 구현-정책 차이:** 아래는 당시 기록이다. [나리의 확정 정책](nari-missions-history.md#farewell-missions)은 미완성 종이 남은 빈 은하계에서 무료 관측을 안내하도록 적고 있다. 현재 [nextGoal](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/progression.mjs)는 배웅 기록이 하나라도 있고 보유 별이 0이면 성장 완료 종수 확인 전 도감 재초대를 우선한다. 나리의 추천 우선순위와 무료 관측 경로를 후속 QA에서 검증한다. 이번 문서 동기화에서 코드 또는 확정 정책은 변경하지 않는다.
 
 [비교 근거](https://github.com/crazyjamy/lmmwiki/blob/c43b141705054e1f761d69467c70dd862f2f5869/wiki/sources.md#perf510) · [현행 배포](save-release.md#current-preview).
 

@@ -377,13 +377,13 @@
 
 ### 2026-12-18 · 9-8 공개 47 배포와 모바일 통합 검증 완료
 
-프로젝트 담당자 승인으로 [9-6~9-7 변경](nari-missions.md#growth98)을 공개했다. [배포와 테스트판 동기화](release-history.md#growth98) · [실행 결과와 미확인 범위](log-2026-12-11.md#growth98). iOS·Android 실기기 확인은 남아 있다.
+프로젝트 담당자 승인으로 [9-6~9-7 변경](nari-missions-history.md#growth98)을 공개했다. [배포와 테스트판 동기화](release-history.md#growth98) · [실행 결과와 미확인 범위](log-2026-12-11.md#growth98). iOS·Android 실기기 확인은 남아 있다.
 
 <a id="growth97"></a>
 
 ### 2026-12-18 · 9-7 긴 목록과 반복 합치기 테스트 완료
 
-[모바일 23쌍 처리와 배포판 3쌍 확인](nari-missions.md#growth97) · [목록 복귀 기준](design/screens-history.md#growth97)
+[모바일 23쌍 처리와 배포판 3쌍 확인](nari-missions-history.md#growth97) · [목록 복귀 기준](design/screens-history.md#growth97)
 
 보관함으로 바로 돌아올 때의 위치를 복원했다. iOS·Android 실기기 점검은 남아 있다. 9-6과 9-7은 테스트판에만 적용했으며 공개 배포는 별도 승인 후 진행한다.
 
@@ -391,7 +391,7 @@
 
 ### 2026-12-18 · 9-6 나리 별 단서와 보관함 추천 테스트 완료
 
-[첫 이야기와 재보관 결과](nari-missions.md#growth96) · [화면 기준](design/screens-history.md#growth96)
+[첫 이야기와 재보관 결과](nari-missions-history.md#growth96) · [화면 기준](design/screens-history.md#growth96)
 
 다음 점검 후보는 긴 보관 목록의 위치 복원과 실기기 검증이다. 공개판 반영은 별도 승인 후 진행한다.
 
@@ -399,7 +399,7 @@
 
 ### 2026-12-18 · 9-5 보관함 첫 이야기 추천 설계 완료 · 9-6 테스트 적용 승인
 
-[주 1회와 매일 이용 비교](dust-growth-history.md#growth95) · [나리 별 단서와 보관함 화면 설계](nari-missions.md#growth95) · [재현 자료](sources.md#growth95)
+[주 1회와 매일 이용 비교](dust-growth-history.md#growth95) · [나리 별 단서와 보관함 화면 설계](nari-missions-history.md#growth95) · [재현 자료](sources.md#growth95)
 
 12·24마리에서 첫 화를 더 열 수 있었지만 꺼내기와 재보관 동작이 늘었다. 다음 검증은 사용자가 두 별을 직접 확인하고 꺼낸 뒤, 기존 합치기를 별도로 확정하는 흐름에 집중한다. 게임 코드와 공개판은 유지했다.
 
