@@ -28,6 +28,8 @@
 
 **[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-1 다수 생활 구조
 
+**[새 스레드에서 7-1 이어가기](stellar-life-backlog.md#resume-7-1)** · 6단계까지의 판단, 미검증 가설, 다음 비교 조건과 작업 범위
+
 **[6-9 · 세 친구가 머무는 밤](stellar-life-backlog.md#thread-6-9)** · [5분 통합 체험 HTML](../raw/2026-12-25-stellar-6-9/night.html)
 
 **[6-8 · 다시 만났을 때 남아 있는 것](stellar-life-backlog.md#thread-6-8)** · [별이 남긴 자리 HTML](../raw/2026-12-25-stellar-6-8/night.html)
