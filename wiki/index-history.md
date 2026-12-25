@@ -19,6 +19,9 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
+- 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
+
 - 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
 - 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history.md#public84)
 
