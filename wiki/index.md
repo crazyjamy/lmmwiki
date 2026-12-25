@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-6 감정과 기존 모션
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-7 부재 중 이야기
+
+**[6-6 · 빛이 돌아온 순간, 밤이의 얼굴](stellar-life-backlog.md#thread-6-6)** · [세 표정 비교 HTML](../raw/2026-12-25-stellar-6-6/night.html)
 
 **[6-5 · 밤이가 보낸 빛을 솔라가 돌려준다면](stellar-life-backlog.md#thread-6-5)** · [작은 빛 하나 HTML](../raw/2026-12-25-stellar-6-5/night.html)
 
@@ -240,6 +242,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [6-6 감정과 기존 모션](stellar-life-backlog.md#thread-6-6) · 세 표정과 반응 우선순위 비교
 
 - 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history.md#public82)
 - 2026-12-25 · [컴포넌트와 패턴](design/components.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/components-history.md)

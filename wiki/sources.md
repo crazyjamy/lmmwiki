@@ -22,6 +22,17 @@
 - 공개 81의 도안 제작 버튼은 `destinationCards`에서 보상 색, `blueprintCard`에서 주요 색이다. 담당자 결정에 따라 [테스트판 bb92494](https://github.com/crazyjamy/dustgame/commit/bb92494)에서 주요 색으로 맞췄다. `npm test` 1,233개와 `npm run test:design:browser`를 통과했다. 테스트판 배포 화면에서 390px 한국어·영어와 1280px 한국어로 두 버튼의 색과 제작 뒤 재료 차감을 확인했다.
 - 크기와 간격은 스타일 값으로 확인했다. 게임을 새로 플레이하거나 화면을 재지 않았다.
 
+<a id="stellar-6-6"></a>
+
+## 2026-12-25 · 6-6 감정과 기존 모션
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-25 · [판단과 다음 실험](stellar-life-backlog.md#thread-6-6) · [이력](log.md#stellar-6-6)
+
+- 프로젝트 담당자의 후속 요청과 [6-5](#stellar-6-5) 인수인계에 따른 [독립 HTML](../raw/2026-12-25-stellar-6-6/night.html). 기존 시안의 원화, 배경과 처음 30초의 빛 놀이·낮잠을 사용했다. 표정만 분리하기 위해 무작위 눈 깜빡임을 껐다. 첫 관찰 뒤 비교는 10초 놀이를 반복해서 보는 구성이다.
+- [공개 82](release-history.md#public82) a6ed7e6의 [공용 표정 경로와 전환](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/gift-face-tween.mjs), [동작과 성격별 강도](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/gift-motion.mjs), [반응 우선순위](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-emotion-policy.mjs)를 사용했다. Lv.3 공용 얼굴을 기준으로 편안함·기쁨을 비교한다. 겹침 검사는 귀환에 안도, 이야기에 호기심, 첫 손길에 기쁨, 선물에 일반 선물 동작을 사용한다. [실제 적용 경로](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/live-star-motion.mjs) 중 공용 표정과 우선순위만 대조했다. 미리보기 bb92494는 커밋만 확인했다.
+- [자동 검사](../raw/2026-12-25-stellar-6-6/verify.cjs) · [결과](../raw/2026-12-25-stellar-6-6/results.txt). 자료 폴더에서 GAME 환경 변수에 dustgame 절대 경로를 설정하고 node verify.cjs를 실행한다. Chrome 오프라인 320×568, 360×640(동작 줄이기), 390×844, 430×932에서 10초를 0.01초 간격으로 대조했다. 각 화면 1,001시점에서 세 조건의 빛 SVG와 몸의 위치·변환이 일치했다. 서로 다른 표정 경로, 잔광과의 비중첩, 기록 화면과 개체별 선택도 확인했다. 두 개체 × 먼저 시작한 5종 × 뒤에 요청한 5종 × 4화면으로 200건을 검사했다. 우선순위와 종료 뒤 표정 레이어 투명도 및 동작 해제를 확인했다.
+- [실시간 검사](../raw/2026-12-25-stellar-6-6/watch.cjs) · [상태 기록](../raw/2026-12-25-stellar-6-6/watch.txt). node watch.cjs로 390×844에서 세 조건을 고정해 각각 약 30초간 입력 없이 확인했다. 상태를 50ms 간격으로 읽어 전환 시각은 근삿값이다. 실제 휴대전화와 사람의 인식·선호, 공개 게임 전체 반응 흐름은 미확인이다.
+
 <a id="stellar-6-5"></a>
 
 ## 2026-12-25 · 6-5 함께 노는 사건
