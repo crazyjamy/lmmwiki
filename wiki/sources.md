@@ -18,6 +18,12 @@
 - [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
 - 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
 
+<a id="play1225"></a>
+
+## 2026-12-25 · 배포 기준 동기화
+
+정기 플레이 검사에서 [저장과 배포](../raw/2026-12-25-qa/beforesave-release.png)와 [QA 상단](../raw/2026-12-25-qa/beforeqa.png)의 공개 82 표시를 [공개 83 이력](release-history.md#public83) 및 [버전 파일](https://github.com/crazyjamy/dustgame/blob/52efc6941d8eb20bb1db9eca8461cb8c402a49b2/web/VERSION.json)과 비교했다. 공개판 52efc69와 테스트판 4e29da8의 격리 빌드는 각각 실제 HTML·버전 파일·스크립트·스타일 24개와 일치했다. 게임과 운영 정책은 그대로다.
+
 <a id="motion-guide"></a>
 
 ## 2026-12-25 · 모션과 접근성 정리
