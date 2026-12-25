@@ -239,7 +239,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-12-04 · 별·가구 팝업의 은청색 쉬머
 
-테스트판 373에서 승인한 단서와 장식 재료의 순서·밝기·속도를 공개 빌드 **1.13.81-e2b9e94e**에 반영했다. [모션 가이드](design/motion.md#popup-cue-shimmer) · [공개 게임](https://crazyjamy.github.io/dustgame/) · [배포 결과](https://github.com/crazyjamy/dustgame/actions/runs/47302733341)
+테스트판 373에서 승인한 단서와 장식 재료의 순서·밝기·속도를 공개 빌드 **1.13.81-e2b9e94e**에 반영했다. [모션 가이드](design/motion-history.md#popup-cue-shimmer) · [공개 게임](https://crazyjamy.github.io/dustgame/) · [배포 결과](https://github.com/crazyjamy/dustgame/actions/runs/47302733341)
 
 ### 2026-12-04 · 공개판 탐험 재료와 이야기
 
@@ -249,7 +249,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-12-03 · 화면과 팝업의 순차 등장 공개
 
-프로젝트 담당자의 최종 업로드 요청으로 게임 빌드 **1.13.81-a71c6bdf**를 공개했다. 게임 자동 검사 38개와 모바일 웹 빌드가 통과했다. Pages 배포 성공 후 공개 버전 파일이 저장소와 바이트 단위로 일치함을 확인했다. [공개 게임 소스](https://github.com/crazyjamy/dustgame/commit/a71c6bdfcbfafec38dd44cd993c0c8fb67d2f8b9) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47053829701) · [모션 가이드](design/motion.md#popup-section-motion)
+프로젝트 담당자의 최종 업로드 요청으로 게임 빌드 **1.13.81-a71c6bdf**를 공개했다. 게임 자동 검사 38개와 모바일 웹 빌드가 통과했다. Pages 배포 성공 후 공개 버전 파일이 저장소와 바이트 단위로 일치함을 확인했다. [공개 게임 소스](https://github.com/crazyjamy/dustgame/commit/a71c6bdfcbfafec38dd44cd993c0c8fb67d2f8b9) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47053829701) · [모션 가이드](design/motion-history.md#popup-section-motion)
 
 <a id="tonight-widget-release"></a>
 

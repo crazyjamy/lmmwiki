@@ -184,9 +184,9 @@
 
   별을 눌렀을 때의 순서와 시간, 성장과 성격별 표정, 동작의 우선순위, 새 별을 넣는 순서
 
-- [모션과 접근성](design/motion.md)
+- [모션과 접근성](design/motion.md) · [모션 이력](design/motion-history.md)
 
-  모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
+  누름, 팝업, 화면 전환의 시간과 움직임 줄이기, 새 동작의 시간과 곡선
 
 - [요정](design/fairies.md)
 
@@ -259,6 +259,7 @@
 
 - 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
 
+- 2026-12-25 · [모션과 접근성](design/motion.md)을 공개 83 기준으로 다시 정리 · [모션 이력 분리](design/motion-history.md)
 - 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
 
 - 2026-12-25 · [7-2 화면 밀집](stellar-life-backlog.md#thread-7-2)에서 공개판의 버튼 가림과 시안의 터치·선택·성능을 비교했다.
@@ -707,11 +708,11 @@
 
 - [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens-history.md#farewell-memories-20261213) · [공통 컴포넌트](design/components-history.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
 
-- [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components-history.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-scale-20261213)
+- [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components-history.md#shared-card-scale-20261213) · [모션](design/motion-history.md#shared-card-scale-20261213) · [공개 검증](log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-scale-20261213)
 
-- [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components-history.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [공개 검증](log-2026-12-11.md#shared-card-feedback-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-feedback-20261213)
+- [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components-history.md#shared-card-feedback-20261213) · [모션](design/motion-history.md#shared-card-feedback-20261213) · [공개 검증](log-2026-12-11.md#shared-card-feedback-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-feedback-20261213)
 - [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens-history.md#studio-cover-20261213) · [공통 컴포넌트](design/components-history.md#studio-cover-20261213) · [검증](log-2026-12-11.md#studio-cover-20261213)
-- [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components-history.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213) · [공개 검증](log-2026-12-11.md#story-touch-public-20261213) · [테스트 기록](log-2026-12-11.md#story-touch-20261213)
+- [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components-history.md#story-touch-20261213) · [모션](design/motion-history.md#story-touch-20261213) · [공개 검증](log-2026-12-11.md#story-touch-public-20261213) · [테스트 기록](log-2026-12-11.md#story-touch-20261213)
 - [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components-history.md#story-hover-20261212) · [공개 검증](log-2026-12-11.md#story-hover-public-20261213) · [테스트 기록](log-2026-12-11.md#story-hover-20261212)
 - [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens-history.md#map56) · [공통 이동 버튼](design/components-history.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
 - [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens-history.md#map56) · [공개 검증](log-2026-12-11.md#map-layout-public-20261212) · [테스트 기록](log-2026-12-11.md#map-layout-20261212)
@@ -720,9 +721,9 @@
 
 - [5-11 반복 플레이와 저장 회귀](save-release-history.md#perf511) · [검증 결과](log-2026-12-11.md#perf511) · [재실행 방법](sources.md#perf511)
 
-- [5-10 도감 필터와 나리 팝업](design/motion.md#perf510) · [테스트판 확인 및 측정](log-2026-12-11.md#perf510)
+- [5-10 도감 필터와 나리 팝업](design/motion-history.md#perf510) · [테스트판 확인 및 측정](log-2026-12-11.md#perf510)
 
-- [5-9 모바일 스크롤과 도감 전환](design/motion.md#perf59) · [측정 및 플레이 기록](log-2026-12-11.md#perf59)
+- [5-9 모바일 스크롤과 도감 전환](design/motion-history.md#perf59) · [측정 및 플레이 기록](log-2026-12-11.md#perf59)
 
 - [5-8 모듈 캐시 정리](save-release-history.md#perf58) · [검증 결과](log-2026-12-11.md#perf58)
 
@@ -1019,7 +1020,7 @@
 
 이전 공개 빌드 **1.13.81-48f91ccf** · [설정에서 DEV 장면 선택과 일반 은하계로 돌아가기](save-release.md#dev-scenes) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/48e282ecc7e8c67274ea4b584cf71e2148acf099)
 
-이전 공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth-history.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
+이전 공개 빌드 **1.13.81-ef386478** · [별 50종의 마지막 관측과 성장 완료](dust-growth-history.md#final-observation) · [엽서의 5% 빛 반응과 뒤집기](design/motion-history.md#final-letter-motion) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/1baeeed3da8a8ac2c169c3ccacc1c22e02fbd087)
 
 이전 공개 빌드 **1.13.81-4b77a076** · [나리 추천 카드와 루미 별자리 달력](design/screens-history.md#nari-lumi-cards) · [공개 변경](https://github.com/crazyjamy/dustgame/commit/f28ee077ab022fb79543509e7aba991227d99043)
 
@@ -1035,7 +1036,7 @@
 
 이전 공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components-history.md#welcome-replay) · [화면별 글자 크기](design/type-spacing-history.md#settings-guide-type)
 
-이전 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
+이전 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion-history.md#popup-cue-shimmer)
 
 ### 2026-12-04 · 공개판 탐험 재료와 이야기
 
@@ -1043,9 +1044,9 @@
 
 이전 공개 빌드 **1.13.81-17bf3a55** · [별 조합·가구 UI 변경 기록](log.md) · [가구 장식의 단서와 버튼 배치](design/components-history.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture-history.md#furniture-customization)
 
-[팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion.md#popup-section-motion)
+[팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion-history.md#popup-section-motion)
 
-[목록 그룹과 면의 밝기 · 공개 기준](design/color-history.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color-history.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
+[목록 그룹과 면의 밝기 · 공개 기준](design/color-history.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color-history.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion-history.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion-history.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
 
 [모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons-history.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons-history.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons-history.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing-history.md#hierarchy) · [명도와 간격](design/type-spacing-history.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 

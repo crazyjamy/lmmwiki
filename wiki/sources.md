@@ -18,6 +18,15 @@
 - [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
 - 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
 
+<a id="motion-guide"></a>
+
+## 2026-12-25 · 모션과 접근성 정리
+
+- 로컬 Chrome에 공개 83([52efc69](https://github.com/crazyjamy/dustgame/tree/52efc69/web))을 띄우고 390px와 1280px에서 기본, 기기의 동작 줄이기, 게임의 움직임 줄이기, 반짝이 장식 효과 끄기를 비교했다. 설정 팝업 열기와 닫기, 버튼 올림과 누름을 쟀다.
+- 새로 시작한 은하계에서 되풀이되는 애니메이션은 기본 40개, 두 가지 움직임 줄이기 0개, 장식 효과 끄기 9개였다. 남은 9개는 별의 이동과 호흡, 그림자, 선택한 별의 빛, 별 주변과 배경의 반짝임, 떠다니는 골드였다. 별과 설치물이 늘면 개수도 달라진다.
+- 탭, 필터, 엽서, 재화, 토스트의 시간은 코드에서 확인했고 화면에서 재지 않았다. 실기기도 확인하지 않았다.
+- 공개 83 코드에서 모션 관련 테스트 22개가 통과했다. 그림은 잰 시간으로 그렸다. [그림 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/wiki/design/assets/motion-83)
+
 <a id="type-guide"></a>
 
 ## 2026-12-25 · 글자와 여백 정리
@@ -3061,7 +3070,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 테스트판 372, 소스 `2fb15f5`. 일반 모드의 유로파 팝업을 닫았다 다시 열어 같은 단서의 재생을 확인했다. DEV 장면에서는 미세중력 온실의 ‘다음 레벨’에서 빛이 이동하는 동안 ‘장식 재료’는 정지했고, 순서가 넘어간 뒤 마지막에는 두 문장 모두 멈췄다. 기존 자동 테스트 198개 통과.
 
-프로젝트 담당자의 동시 재생·속도·색감 수정 요청. 테스트판 371, 소스 `7121a67`. 같은 소스의 브라우저 DEV ‘가구 장식 제작’ 장면에서 솔라와 미세중력 온실을 눌러 안내의 활성 문장, 재생 간격과 정지를 확인했다. 테스트 게임 (비공개 링크 제거) · [디자인 기준](design/motion.md#popup-cue-shimmer)
+프로젝트 담당자의 동시 재생·속도·색감 수정 요청. 테스트판 371, 소스 `7121a67`. 같은 소스의 브라우저 DEV ‘가구 장식 제작’ 장면에서 솔라와 미세중력 온실을 눌러 안내의 활성 문장, 재생 간격과 정지를 확인했다. 테스트 게임 (비공개 링크 제거) · [디자인 기준](design/motion-history.md#popup-cue-shimmer)
 
 ## 2026-12-04 · 공개판 탐험 재료와 이야기
 
@@ -3079,13 +3088,13 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-03 · 메인 화면과 탭 전환
 
-비공개 테스트 소스 `0b22fa78` 기준. Chrome 데스크톱과 390px에서 도감·보관함·상점 진입, 월간 엽서 탭, 도감 필터, 상점 재료 바로가기, 은하계 복귀를 확인했다. 같은 상점 화면을 다시 열었을 때와 시스템 동작 줄이기를 켰을 때의 재생 생략도 확인했다. 테스트판 자동 검사 198개 통과. [디자인 가이드](design/motion.md#popup-section-motion)
+비공개 테스트 소스 `0b22fa78` 기준. Chrome 데스크톱과 390px에서 도감·보관함·상점 진입, 월간 엽서 탭, 도감 필터, 상점 재료 바로가기, 은하계 복귀를 확인했다. 같은 상점 화면을 다시 열었을 때와 시스템 동작 줄이기를 켰을 때의 재생 생략도 확인했다. 테스트판 자동 검사 198개 통과. [디자인 가이드](design/motion-history.md#popup-section-motion)
 
 <a id="popup-section-motion-source"></a>
 
 ## 2026-12-03 · 팝업 섹션 모션 토큰
 
-비공개 테스트판 소스 `56f5282b`의 토큰과 섹션 선택 코드를 원본으로 보관했다. 테스트판 자동 검사 198개가 통과했다. Chrome 데스크톱·390px에서 첫날 안내, 별·설치물 빠른 팝업, 별 상세, 조합, 수첩, 임무·탐험 탭, 설정과 확인창을 열었다. 기본 지연과 각 섹션의 재생 시간을 확인하고, 간격 30ms·상한 65ms로 바꾸었을 때 계산값도 확인했다. 시스템 동작 줄이기에서 순차 등장이 생략되는 것을 확인했다. 이번 검증은 브라우저에서 수행했다. [토큰 선언](../raw/2026-12-03-popup-section-motion/motion-tokens.css) · [섹션 선택 코드](../raw/2026-12-03-popup-section-motion/interaction-motion.mjs) · [디자인 가이드](design/motion.md#popup-section-motion)
+비공개 테스트판 소스 `56f5282b`의 토큰과 섹션 선택 코드를 원본으로 보관했다. 테스트판 자동 검사 198개가 통과했다. Chrome 데스크톱·390px에서 첫날 안내, 별·설치물 빠른 팝업, 별 상세, 조합, 수첩, 임무·탐험 탭, 설정과 확인창을 열었다. 기본 지연과 각 섹션의 재생 시간을 확인하고, 간격 30ms·상한 65ms로 바꾸었을 때 계산값도 확인했다. 시스템 동작 줄이기에서 순차 등장이 생략되는 것을 확인했다. 이번 검증은 브라우저에서 수행했다. [토큰 선언](../raw/2026-12-03-popup-section-motion/motion-tokens.css) · [섹션 선택 코드](../raw/2026-12-03-popup-section-motion/interaction-motion.mjs) · [디자인 가이드](design/motion-history.md#popup-section-motion)
 
 ## 2026-12-03 · 공개 게임 라이선스
 
@@ -3125,7 +3134,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 프로젝트 담당자가 공유한 [Material 3 모션 명세](https://m3.material.io/styles/motion/easing-and-duration/tokens-specs)와 [Material Web v0.192 웹 토큰](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)에서 시간 16단계와 표준·강조 곡선을 확인했다. 버튼, 엽서, 이야기, 아이콘의 기존 시간은 [게임 스타일](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/galaxy-theme.css)과 [아이콘 재생 코드](https://github.com/crazyjamy/dustgame/blob/84bca1d/web/ui-icons.mjs)를 대조했다.
 
-비공개 테스트 소스 `9649aaf1`의 [토큰 선언 사본](../raw/2026-12-01-motion-tokens/motion-tokens.css)을 보관했다. 해당 버전의 로컬 브라우저 검증에서 320px 터치로 모은 엽서 열기, 터치 취소, 시스템 동작 줄이기와 데스크톱 호버 재생을 확인했다. 테스트판 자동 검사 190개 통과 후 비공개 배포를 확인했다. [선택 기준](design/motion.md#motion-tokens)
+비공개 테스트 소스 `9649aaf1`의 [토큰 선언 사본](../raw/2026-12-01-motion-tokens/motion-tokens.css)을 보관했다. 해당 버전의 로컬 브라우저 검증에서 320px 터치로 모은 엽서 열기, 터치 취소, 시스템 동작 줄이기와 데스크톱 호버 재생을 확인했다. 테스트판 자동 검사 190개 통과 후 비공개 배포를 확인했다. [선택 기준](design/motion-history.md#motion-tokens)
 
 ## 2026-12-01 · 엽서와 아이콘 터치 반응 공개
 
