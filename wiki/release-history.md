@@ -173,7 +173,7 @@
 
 프로젝트 담당자 승인(14단계 전체 공개). 테스트판 [482bb64](https://github.com/crazyjamy/dustgame/commit/482bb64)·[16f6798](https://github.com/crazyjamy/dustgame/commit/16f6798)·[faa6c90](https://github.com/crazyjamy/dustgame/commit/faa6c90)·[1554e12](https://github.com/crazyjamy/dustgame/commit/1554e12)·[741a7b0](https://github.com/crazyjamy/dustgame/commit/741a7b0)·[1abb429](https://github.com/crazyjamy/dustgame/commit/1abb429)를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [1f3bc0a](https://github.com/crazyjamy/dustgame/commit/1f3bc0a)·[f40ebab](https://github.com/crazyjamy/dustgame/commit/f40ebab)·[2d76b5f](https://github.com/crazyjamy/dustgame/commit/2d76b5f)·[f21338d](https://github.com/crazyjamy/dustgame/commit/f21338d)·[a58e68e](https://github.com/crazyjamy/dustgame/commit/a58e68e)·[20776f4](https://github.com/crazyjamy/dustgame/commit/20776f4)다. 충돌은 두 곳이었다. `dust.mjs`·`ux14-display.test.mjs`는 공개 68이 먼저 반영한 QA-023·024 부분이라 14-1의 나머지(기록 요약·상점 재화 카드)만 더했다. `index.html`은 공개판 캐시 문자열을 유지하고 `shop-compact.css`·`wayfinding.css` 링크를 추가했으며, `collection-layout.css`는 `-ux14-4`로 올렸다. 빌드 값은 [1f6dc73](https://github.com/crazyjamy/dustgame/commit/1f6dc73)에서 갱신했다.
 
-- 바뀐 점([14단계](ux-roadmap.md#ux14)):
+- 바뀐 점([14단계](ux-roadmap-history.md#ux14)):
   - 별 기록 요약에서 0인 항목을 숨기고, 상점 맨 위 보유 재화 카드를 없앴다.
   - 1분 넘게 비운 뒤 열어도 생활 수첩이 자동으로 열리지 않는다. 토스트와 수첩 아이콘 점으로 알린다.
   - 작은 상점: 은하계 확장 카드를 한 줄로 접고, 분류 탭을 고정했으며, 미획득 설치물을 한 줄 목록으로 바꿨다.

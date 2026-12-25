@@ -227,7 +227,7 @@
 
 - [주간 UX 로드맵](ux-roadmap.md)
 
-  단계별 UX 개선의 현재 상태와 확인 근거, 다음 판단
+  단계별 UX 개선의 현재 상태, 남은 실기기 확인과 결정을 기다리는 제안 · [단계별 결과](ux-roadmap-history.md)
 
 - [QA 및 정합성 관리](qa.md) · 진행 목록, [재화 점검](qa.md#qa002), 최근 해결 5건, 월별 해결 이력과 기록 기준 · [기획 제안 목록](open-questions.md#proposals)
 
@@ -246,6 +246,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
 
 - 2026-12-25 · [6-8 복귀 후 달라진 은하계](stellar-life-backlog.md#thread-6-8) · 수첩과 놀이 흔적, 재입장 경로와 첫 행동
 
@@ -524,13 +526,13 @@
 
 <a id="economy109"></a>
 
-2026-12-18 · [10-9 선물 먼저와 장식 제작 검증](room-furniture-history.md#economy109) · [공개 전 확인 사항](ux-roadmap.md#economy109)
+2026-12-18 · [10-9 선물 먼저와 장식 제작 검증](room-furniture-history.md#economy109) · [공개 전 확인 사항](ux-roadmap-history.md#economy109)
 
 <a id="economy108"></a>
 
-2026-12-18 · [10-8 테스트판 원정·재화 검증](currency-adventure-history.md#economy108) · [모바일과 저장 검증](sources.md#economy108) · [공개 전 판단](ux-roadmap.md#economy108)
+2026-12-18 · [10-8 테스트판 원정·재화 검증](currency-adventure-history.md#economy108) · [모바일과 저장 검증](sources.md#economy108) · [공개 전 판단](ux-roadmap-history.md#economy108)
 
-2026-12-18 · [10-7 경제 개선 최종 제안 · 검토 중](currency-adventure-history.md#economy107) · [실행 자료](sources.md#economy107) · [적용 전 확인 순서](ux-roadmap.md#economy107)
+2026-12-18 · [10-7 경제 개선 최종 제안 · 검토 중](currency-adventure-history.md#economy107) · [실행 자료](sources.md#economy107) · [적용 전 확인 순서](ux-roadmap-history.md#economy107)
 
 2026-12-18 · [10-6 지정 원정·반복 탐험 보상 비교](currency-adventure-history.md#economy106) · [88종 완성 후 반복](monthly-constellations.md#economy106) · [실행 자료](sources.md#economy106)
 
@@ -552,9 +554,9 @@
 
 2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth-history.md#growth95) · [나리 추천 설계안](nari-missions-history.md#growth95) · [분석 근거](sources.md#growth95)
 
-2026-12-18 · [9단계 장기 성장 비교](dust-growth-history.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap.md#growth9)
+2026-12-18 · [9단계 장기 성장 비교](dust-growth-history.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap-history.md#growth9)
 
-2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap.md#ux-8-9)
+2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap-history.md#ux-8-9)
 
 2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
 
