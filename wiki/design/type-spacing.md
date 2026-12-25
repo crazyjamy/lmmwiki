@@ -110,7 +110,7 @@
 | 조작 방법·설명 | 14px | 안내 목록의 설명, 기록 관리 설명, 설치물 효과 표, 도감의 별 단서, 보관함 빈 상태, 상점 행동 버튼 |
 | 보조 정보 | 12px | 게임 버전, 재화의 용도, 은하계 배치 보조 문구 |
 
-기본 글꼴 16px일 때의 크기다. 설명 문장 속에서 자원 이름만 굵게 강조할 때는 같은 14px을 쓴다. [설정 공통 행](components.md#settings-action-rows) · [페이지 표시](components.md#welcome-replay)
+기본 글꼴 16px일 때의 크기다. 설명 문장 속에서 자원 이름만 굵게 강조할 때는 같은 14px을 쓴다. [설정 공통 행](components.md#settings-action-rows) · [페이지 표시](components.md#first-visit-guide)
 
 <a id="contrast-spacing"></a>
 

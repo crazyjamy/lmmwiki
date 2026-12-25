@@ -6,6 +6,22 @@
 
 # 자료 목록과 출처
 
+<a id="public82"></a>
+
+## 2026-12-25 · 공개 82 확인
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)의 빌드가 `1.13.81-7ab4f896-public.82`이고 진입 파일 `game-3a260f176aa1ab00.mjs`가 로컬 빌드와 같은 것을 확인했다. [배포 이력](release-history.md#public82). `npm test` 공개 1,219개, 병합한 테스트판 1,233개 통과, 실패와 건너뜀 0개. `npm run test:design:browser` 통과.
+
+도안과 재료를 갖춘 시험 기록을 넣은 Chrome에서 390px 한국어·영어와 1280px 한국어로 모은 별 → 수집, 작은 상점 → 탐험 재료를 열었다. 두 버튼이 같은 파랑이었고, 모은 별에서 제작하면 재료 3개가 차감됐다. 실제 휴대전화에서는 확인하지 않았다.
+
+<a id="components-guide"></a>
+
+## 2026-12-25 · 컴포넌트 기준의 공개 81 대조
+
+- 공개 81의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/COMPONENT-GUIDE.md)를 [버튼](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/action-surfaces.css), [카드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/card-surfaces.css), [이야기 행](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/story-timeline.mjs), [모바일 팝업](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/mobile-dialog.css), [화면 코드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust.mjs)와 비교했다. 둘이 다르면 코드를 따랐다. 가이드의 처음 안내 ‘네 장’과 팝업 최대 500px이 그런 경우다.
+- 공개 81의 도안 제작 버튼은 `destinationCards`에서 보상 색, `blueprintCard`에서 주요 색이다. 담당자 결정에 따라 [테스트판 bb92494](https://github.com/crazyjamy/dustgame/commit/bb92494)에서 주요 색으로 맞췄다. `npm test` 1,233개와 `npm run test:design:browser`를 통과했다. 테스트판 배포 화면에서 390px 한국어·영어와 1280px 한국어로 두 버튼의 색과 제작 뒤 재료 차감을 확인했다.
+- 크기와 간격은 스타일 값으로 확인했다. 게임을 새로 플레이하거나 화면을 재지 않았다.
+
 <a id="stellar-6-5"></a>
 
 ## 2026-12-25 · 6-5 함께 노는 사건
@@ -2796,7 +2812,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-06 · 작은 상점의 확장 카드
 
-프로젝트 담당자가 제공한 Lv.3 상점 화면과 기존 진행률·카드 하단 버튼 가이드, 테스트판 415의 브라우저 실측을 기준으로 정리했다. [표시 기준](design/components.md#shop-galaxy-card) · [확인 기록](log-2026-12-01.md#shop-galaxy-ui-test)
+프로젝트 담당자가 제공한 Lv.3 상점 화면과 기존 진행률·카드 하단 버튼 가이드, 테스트판 415의 브라우저 실측을 기준으로 정리했다. [표시 기준](design/components-history.md#shop-galaxy-card) · [확인 기록](log-2026-12-01.md#shop-galaxy-ui-test)
 
 ## 2026-12-06 · 초반 은하계 확장 비용
 
@@ -2857,7 +2873,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-04 · 처음 안내 다시 보기 검증
 
-테스트판 374, 소스 `1cd23c3`. 프로젝트 담당자의 팝업 크기 통일과 아이콘 버튼 요청을 반영했다. ‘작은 기록과 설정 → 처음 안내 다시 보기’에서 네 장을 왕복하고 닫았다. 360×640, 390×844, 1280×800 화면에서 팝업 실측 크기는 각각 336×616, 366×700, 500×700px로 나리 임무와 같았다. 한국어·영어의 버튼 이름, 44×44px 터치 영역, 페이지 표시 위치를 확인했다. 새 플레이에서는 첫 안내를 거쳐 은하계에 진입했다. 자동 테스트 198개 통과. [컴포넌트 기준](design/components.md#welcome-replay)
+테스트판 374, 소스 `1cd23c3`. 프로젝트 담당자의 팝업 크기 통일과 아이콘 버튼 요청을 반영했다. ‘작은 기록과 설정 → 처음 안내 다시 보기’에서 네 장을 왕복하고 닫았다. 360×640, 390×844, 1280×800 화면에서 팝업 실측 크기는 각각 336×616, 366×700, 500×700px로 나리 임무와 같았다. 한국어·영어의 버튼 이름, 44×44px 터치 영역, 페이지 표시 위치를 확인했다. 새 플레이에서는 첫 안내를 거쳐 은하계에 진입했다. 자동 테스트 198개 통과. [컴포넌트 기준](design/components-history.md#welcome-replay)
 
 <a id="popup-cue-shimmer-test"></a>
 

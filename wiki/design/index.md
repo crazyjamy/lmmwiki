@@ -49,19 +49,19 @@
 [별 교감 시안 이력](bond-study-history.md) · [적용과 검사 이력](bond-history.md) · [표정 6쌍](art-icons.md#face-variants-21)
 
 ## 테스트 반영 · 튜토리얼 분리 (2026-12-13)
-[나리 오늘과 보관함 다시 읽기](screens-history.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).
+[나리 오늘과 보관함 다시 읽기](screens-history.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components-history.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).
 
 
 ## 현행 공개 성장 지도 · 2026-12-13
 
 - [정보 우선순위 및 화면별 기준](screens-history.md#growth-map-focus-20261213): 지금 필요한 정보, 실행 가능한 다음 확장과 미수령 보상 우선. 지난 기록 및 상세 계획 비용은 기본 접힘.
-- [공통 컴포넌트 기준](components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](public-galaxy-20261212.md) · [검증](../log-2026-12-11.md#growth-map-focus-public-20261213).
+- [공통 컴포넌트 기준](components-history.md#growth-map-focus-components-20261213) · [현행 공개 은하계](public-galaxy-20261212.md) · [검증](../log-2026-12-11.md#growth-map-focus-public-20261213).
 
 <a id="current-preview"></a>
 
 ## 현행 테스트 적용 기준 · 2026-12-12
 
-- [공통 표면과 콘텐츠 역할](components.md#shared56): card/group/muted/surface/row의 공통 경계와 바탕, title/description/meta/media/actions/action/footer, 구역 제목 역할. 기능 화면 전용 CSS에서 카드 스타일을 중복 정의하지 않는다.
+- [공통 표면과 콘텐츠 역할](components.md#comp-cards): card/group/muted/surface/row의 공통 경계와 바탕, title/description/meta/media/actions/action/footer, 구역 제목 역할. 기능 화면 전용 CSS에서 카드 스타일을 중복 정의하지 않는다.
 - [기초 토큰](tokens.md#current-preview), [글자와 여백](type-spacing.md#current-preview): 구역 18·항목 16·설명 14·메타 12px. 기본 행동 44px, 주요 행동 48px. 공방 표지 최소 84px.
 - [성장 지도·나리](screens-history.md#map56) 및 [지도 외 화면](screens-history.md#shared56): 공통 그룹·행·진행 표시의 재사용, 좁은 화면의 가격 및 영문 구매 버튼 규칙.
 - [5-9/5-10 모션과 렌더링](motion.md#perf510): 보이는 도감 카드만 등장 효과, 나리 첫 콘텐츠 구성 후 포커스, 닫힌 화면의 강조 작업 생략. 기존 모션 토큰과 감소 설정 유지.

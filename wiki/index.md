@@ -241,6 +241,9 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history.md#public82)
+- 2026-12-25 · [컴포넌트와 패턴](design/components.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/components-history.md)
+
 - 2026-12-25 · [6-5 함께 노는 사건](stellar-life-backlog.md#thread-6-5) · 짧은 인사와 두 별의 빛 놀이
 
 - 2026-12-25 · [6-4 친구 관계](stellar-life-backlog.md#thread-6-4) · 두 번의 인사와 새 친구가 받는 첫 인사
@@ -585,7 +588,7 @@
 
 [5단계 설치물·은하계 성장 통합 검증](log-2026-12-11.md#integration-56) · [주간 UX 로드맵](ux-roadmap.md)
 
-[추억·이야기와 선물·보관 상세 공개 배포](log-2026-12-11.md#reading-public31) · [이야기 컴포넌트](design/components.md#memory-reading-15) · [별 선택과 선물 화면](design/screens-history.md#star-gift-public31)
+[추억·이야기와 선물·보관 상세 공개 배포](log-2026-12-11.md#reading-public31) · [이야기 컴포넌트](design/components-history.md#memory-reading-15) · [별 선택과 선물 화면](design/screens-history.md#star-gift-public31)
 
 [별 도감 카드 영어 마릿수 공개 배포](log-2026-12-11.md#units-public27)
 
@@ -641,17 +644,17 @@
 
 [이야기 버튼 사용 기준과 적용 범위](design/components.md#story-buttons-guide) · 2026-12-14 테스트판
 
-[이야기 하단 목록 캡슐과 비활성 화살표](design/components.md#reader-capsule) · 2026-12-14 테스트판
+[이야기 하단 목록 캡슐과 비활성 화살표](design/components-history.md#reader-capsule) · 2026-12-14 테스트판
 
-[친구 기록 안내와 읽기 하단 바](design/components.md#reader-dock-20261214) · 테스트판, 2026-12-14
+[친구 기록 안내와 읽기 하단 바](design/components-history.md#reader-dock-20261214) · 테스트판, 2026-12-14
 
-2026-12-14 테스트판 · [이야기 버튼과 회차 표시](design/components.md#reader-controls-20261214)
+2026-12-14 테스트판 · [이야기 버튼과 회차 표시](design/components-history.md#reader-controls-20261214)
 
 2026-12-14 테스트판 · [읽기 버튼의 현재 회차](log-2026-12-11.md#reader-footer-20261214)
 
 2026-12-14 공개판 · [이야기 읽기 위치와 마지막 편 실플레이](log-2026-12-11.md#reader-public-20261214)
 
-2026-12-14 테스트판 · [이야기 읽기 위치와 마지막 편](design/components.md#reader-position-20261214)
+2026-12-14 테스트판 · [이야기 읽기 위치와 마지막 편](design/components-history.md#reader-position-20261214)
 
 - [신규 성장 이야기 21편 보완 및 기존 보상 정정](galaxy-stories.md#revised-stories-20261213) · [전수 대조표](galaxy-story-review-20261213.md)
 
@@ -659,19 +662,19 @@
 
 - [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories.md#level-story-draft-20261213) · [작업 기록](log-2026-12-11.md#shelter-story-20261213)
 
-- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens-history.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
+- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens-history.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components-history.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
 
 - [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
 
-- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens-history.md#farewell-memories-20261213) · [공통 컴포넌트](design/components.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
+- [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens-history.md#farewell-memories-20261213) · [공통 컴포넌트](design/components-history.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
 
-- [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-scale-20261213)
+- [이야기 행과 공통 카드 눌림 스케일 복원 · 공개 반영](design/components-history.md#shared-card-scale-20261213) · [모션](design/motion.md#shared-card-scale-20261213) · [공개 검증](log-2026-12-11.md#shared-card-scale-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-scale-20261213)
 
-- [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [공개 검증](log-2026-12-11.md#shared-card-feedback-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-feedback-20261213)
-- [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens-history.md#studio-cover-20261213) · [공통 컴포넌트](design/components.md#studio-cover-20261213) · [검증](log-2026-12-11.md#studio-cover-20261213)
-- [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213) · [공개 검증](log-2026-12-11.md#story-touch-public-20261213) · [테스트 기록](log-2026-12-11.md#story-touch-20261213)
-- [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components.md#story-hover-20261212) · [공개 검증](log-2026-12-11.md#story-hover-public-20261213) · [테스트 기록](log-2026-12-11.md#story-hover-20261212)
-- [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens-history.md#map56) · [공통 이동 버튼](design/components.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
+- [클릭 가능한 공통 카드·그룹 행 인터랙션 통일 · 공개 반영](design/components-history.md#shared-card-feedback-20261213) · [모션](design/motion.md#shared-card-feedback-20261213) · [공개 검증](log-2026-12-11.md#shared-card-feedback-public-20261213) · [테스트 기록](log-2026-12-11.md#shared-card-feedback-20261213)
+- [별빛 공방 배너 테마 가림 개선 · 테스트판](design/screens-history.md#studio-cover-20261213) · [공통 컴포넌트](design/components-history.md#studio-cover-20261213) · [검증](log-2026-12-11.md#studio-cover-20261213)
+- [모바일 이야기 행 눌림·스크롤 보완 · 공개 반영](design/components-history.md#story-touch-20261213) · [모션](design/motion.md#story-touch-20261213) · [공개 검증](log-2026-12-11.md#story-touch-public-20261213) · [테스트 기록](log-2026-12-11.md#story-touch-20261213)
+- [이야기 카드·목록 인터랙션 통일 · 공개 반영](design/components-history.md#story-hover-20261212) · [공개 검증](log-2026-12-11.md#story-hover-public-20261213) · [테스트 기록](log-2026-12-11.md#story-hover-20261212)
+- [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens-history.md#map56) · [공통 이동 버튼](design/components-history.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
 - [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens-history.md#map56) · [공개 검증](log-2026-12-11.md#map-layout-public-20261212) · [테스트 기록](log-2026-12-11.md#map-layout-20261212)
 
 - [5-12 최종 통합 검증 및 공개 배포](log-2026-12-11.md#public-integrated-20261212) · [배포 이력](release-history.md#public-integrated-20261212) · [근거](sources.md#public-integrated-20261212)
@@ -686,7 +689,7 @@
 
 - [5-7 성능 및 공개 준비](save-release-history.md#perf57) · [검증 결과](log-2026-12-11.md#perf57) · [비교 기준](sources.md#perf57)
 
-- [5-6 공통 컴포넌트·토큰 보완](design/components.md#shared56) · [화면별 적용](design/screens-history.md#shared56) · [검증](log-2026-12-11.md#shared56)
+- [5-6 공통 컴포넌트·토큰 보완](design/components-history.md#shared56) · [화면별 적용](design/screens-history.md#shared56) · [검증](log-2026-12-11.md#shared56)
 
 - [5-6 은하계 성장 지도 공통 컴포넌트](design/screens-history.md#map56) · [검증](log-2026-12-11.md#map56)
 
@@ -742,11 +745,11 @@
 
 ### 2026-12-11 · 탐험 보상 칩 공개 반영
 
-- [디자인 가이드](design/components.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6), Pages success, 652/652. 공개 PC 탐험·기록 진입 확인, 실제 칩 출력·모바일 미검증.
+- [디자인 가이드](design/components-history.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [1caf840](https://github.com/crazyjamy/dustgame/commit/1caf84076a1021a05b3b3072397c33ff8ecc1dc6), Pages success, 652/652. 공개 PC 탐험·기록 진입 확인, 실제 칩 출력·모바일 미검증.
 
 ### 2026-12-11 · 탐험 기록·보상 안내 공통 보상 칩 (테스트판)
 
-- [공통 보상 칩](design/components.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 652/652. 테스트 인증 제한으로 실화면 미검증, 공개판 유지.
+- [공통 보상 칩](design/components-history.md#expedition-reward-chips-20261211) · [변경 기록](log.md). [bc56c6a](https://github.com/crazyjamy/dustgame/commit/bc56c6a760e430761a0eaafa512b349004bcc1f4), Vercel success, 652/652. 테스트 인증 제한으로 실화면 미검증, 공개판 유지.
 
 ### 2026-12-11 · 하단 탭 2·3 정보 구조 공개 반영
 
@@ -758,19 +761,19 @@
 
 ### 2026-12-11 · 모바일 이야기 카드 및 별빛 창가 공개 반영
 
-- [공통 컴포넌트](design/components.md#mobile-story-window-20261211) · [변경 기록](log.md). [edc8afb](https://github.com/crazyjamy/dustgame/commit/edc8afbbe361da35f245485dd0309fd23a2ca080) Pages success, 650/650. 공개 PC 카드 전체 너비·라운드 및 별빛 창가 달력 이동 확인; iPhone 실기기 미검증.
+- [공통 컴포넌트](design/components-history.md#mobile-story-window-20261211) · [변경 기록](log.md). [edc8afb](https://github.com/crazyjamy/dustgame/commit/edc8afbbe361da35f245485dd0309fd23a2ca080) Pages success, 650/650. 공개 PC 카드 전체 너비·라운드 및 별빛 창가 달력 이동 확인; iPhone 실기기 미검증.
 
 ### 2026-12-11 · 모바일 이야기 행 및 별빛 창가 잠금 안내 보완 (테스트판)
 
-- [공통 컴포넌트](design/components.md#mobile-story-window-20261211) · [변경 기록](log.md). [ef79973](https://github.com/crazyjamy/dustgame/commit/ef79973c21bc0f63f2284474e9d94a479e4e112e) Vercel success, 650/650. 공개판 유지; 실제 모바일 검증 잔여.
+- [공통 컴포넌트](design/components-history.md#mobile-story-window-20261211) · [변경 기록](log.md). [ef79973](https://github.com/crazyjamy/dustgame/commit/ef79973c21bc0f63f2284474e9d94a479e4e112e) Vercel success, 650/650. 공개판 유지; 실제 모바일 검증 잔여.
 
 ### 2026-12-11 · 별 상세 이야기 공통 호버 공개 반영
 
-- [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [08b6d55](https://github.com/crazyjamy/dustgame/commit/08b6d55f216871104de49969db058c46f3e31395) Pages success, npm test 648/648. 공개 실제 진입·회차·그룹 행의 동일 Hover 색 확인.
+- [공통 컴포넌트](design/components-history.md#story-card-hover-20261211) · [변경 기록](log.md) · [공개 게임](https://crazyjamy.github.io/dustgame/). [08b6d55](https://github.com/crazyjamy/dustgame/commit/08b6d55f216871104de49969db058c46f3e31395) Pages success, npm test 648/648. 공개 실제 진입·회차·그룹 행의 동일 Hover 색 확인.
 
 ### 2026-12-11 · 별 상세 이야기 공통 호버 (테스트판)
 
-- [공통 컴포넌트](design/components.md#story-card-hover-20261211) · [변경 기록](log.md). [2c351f2](https://github.com/crazyjamy/dustgame/commit/2c351f22e8bac796c063dae86a28c5b5b65fa154) Vercel success, npm test 648/648. 실제 포인터 검증 잔여, 공개판 유지.
+- [공통 컴포넌트](design/components-history.md#story-card-hover-20261211) · [변경 기록](log.md). [2c351f2](https://github.com/crazyjamy/dustgame/commit/2c351f22e8bac796c063dae86a28c5b5b65fa154) Vercel success, npm test 648/648. 실제 포인터 검증 잔여, 공개판 유지.
 
 ### 2026-12-11 · 이야기 공통 디자인 및 마지막 관측 공개 반영
 
@@ -778,7 +781,7 @@
 
 ### 2026-12-11 · 마지막 관측 공통 디자인 적용 (테스트판)
 
-- [화면 기준](design/screens-history.md#final-observation-reading-20261211) · [컴포넌트](design/components.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. PC·390px 실제 화면 검증, 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success 및 44px 확인. 공개판 유지.
+- [화면 기준](design/screens-history.md#final-observation-reading-20261211) · [컴포넌트](design/components-history.md#final-observation-components-20261211) · [변경 기록](log.md). [3eb9b03](https://github.com/crazyjamy/dustgame/commit/3eb9b03a7f0df0c4e63163cf88ec39ddfb978a7c) Vercel success, npm test 645/645. PC·390px 실제 화면 검증, 후속 [c6d3911](https://github.com/crazyjamy/dustgame/commit/c6d3911f2dfbfe1efb99e348932e2ae4272916b9) Vercel success 및 44px 확인. 공개판 유지.
 
 ### 2026-12-11 · 가구 보상 개선 공개 반영
 
@@ -813,16 +816,16 @@
 - [저장 이행·롤백 검증](save-release-history.md#final-release-gate-20261211) · [잔여 검토](open-questions.md) · [변경 기록](log.md). 테스트 52700ec, 공개 1b7edad, npm test 163/163; 실제 구형→신형 이행 통과, 신형→구형 복원 실패 재현. 호환 복구 빌드 및 백업/장애 안내 준비 전 공개 보류 권고. 게임 코드/배포 미변경.
 
 ### 2026-12-11 공통 컴포넌트 QA 4단계 (테스트판)
-- [컴포넌트 QA 및 보완](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 52700ec](https://github.com/crazyjamy/dustgame/commit/52700ec550cb450400ada3dbb6067eb26b1db8d0) · Vercel success · npm test 163/163. 360/390/430px·PC, 한영 및 DEV 배웅/재초대 확인. 공개 main 미변경; 실기기·미검증 분기·공개 전 저장 호환 검토 잔여.
+- [컴포넌트 QA 및 보완](design/components-history.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 52700ec](https://github.com/crazyjamy/dustgame/commit/52700ec550cb450400ada3dbb6067eb26b1db8d0) · Vercel success · npm test 163/163. 360/390/430px·PC, 한영 및 DEV 배웅/재초대 확인. 공개 main 미변경; 실기기·미검증 분기·공개 전 저장 호환 검토 잔여.
 
 ### 2026-12-11 카드 내부 콘텐츠 구조 3단계 (테스트판)
-- [공통 카드 콘텐츠 역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 80bd5e4](https://github.com/crazyjamy/dustgame/commit/80bd5e44228548bc76715dcd55ef0f40dd355b7d) · Vercel success · npm test 160/160. 390px 및 PC 대표 화면 확인, 공개 main 미변경.
+- [공통 카드 콘텐츠 역할](design/components-history.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 80bd5e4](https://github.com/crazyjamy/dustgame/commit/80bd5e44228548bc76715dcd55ef0f40dd355b7d) · Vercel success · npm test 160/160. 390px 및 PC 대표 화면 확인, 공개 main 미변경.
 
 ### 2026-12-11 공통 카드 역할 전환 2단계 (테스트판)
-- [공통 카드 5역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 117c9e8](https://github.com/crazyjamy/dustgame/commit/117c9e8fa1d3873a90464a58742fdd7404e923ba) · Vercel success · npm test 159/159. PC/390px 대표 화면 검증, 공개 main 미변경. 기존 ChatGPT Site가 아닌 Vercel 테스트 주소 기준.
+- [공통 카드 5역할](design/components-history.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 117c9e8](https://github.com/crazyjamy/dustgame/commit/117c9e8fa1d3873a90464a58742fdd7404e923ba) · Vercel success · npm test 159/159. PC/390px 대표 화면 검증, 공개 main 미변경. 기존 ChatGPT Site가 아닌 Vercel 테스트 주소 기준.
 
 ### 2026-12-11 공통 카드 역할 구조 정리 (테스트판)
-- [공통 카드 5역할](design/components.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 c6b7e03](https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291) · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경. 실제 PC 및 390px 대표 화면 확인; 전수 하위/실기기 미검증.
+- [공통 카드 5역할](design/components-history.md#card-surface-roles) · [변경 기록](log.md). [테스트 커밋 c6b7e03](https://github.com/crazyjamy/dustgame/commit/c6b7e03a658f932995b1ff46454d496d1b111291) · Vercel success · npm test 158/158(실패·건너뜀 0). 공개 main 미변경. 실제 PC 및 390px 대표 화면 확인; 전수 하위/실기기 미검증.
 
 ### 2026-12-11 성장 완료와 배웅 선택 분리 (확정 · 테스트 적용)
 - [핵심 정책](dust-growth-history.md#player-choice-farewell) · [화면·엽서](design/screens-history.md#player-choice-farewell-ui) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [저장 QA](save-release-history.md#farewell-migration-qa) · [추가 결정](open-questions.md#farewell-open-review). 도감에서 동일 개체 다시 초대 확정·테스트 적용. [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
@@ -909,7 +912,7 @@
 
 2026-12-10 공개판 · [읽음 갱신과 통합 탐험 일지](design/screens-history.md#lumi-records-refresh) · [귀환 기록 저장 정책](currency-adventure-history.md#expedition-return-history).
 
-2026-12-10 공개판 · [기록 탭 표시 순서](design/screens-history.md#lumi-records-order) · [수집과 탐험 기록](design/screens-history.md#collection-expedition) · [도안 카드의 재료와 행동](design/components.md#blueprint-materials)
+2026-12-10 공개판 · [기록 탭 표시 순서](design/screens-history.md#lumi-records-order) · [수집과 탐험 기록](design/screens-history.md#collection-expedition) · [도안 카드의 재료와 행동](design/components-history.md#blueprint-materials)
 
 2026-12-10 테스트판 · [루미 달력 및 발견 기록 정렬](design/screens-history.md#lumi-calendar-controls).
 
@@ -919,15 +922,15 @@
 
 2026-12-10 공개판 · [직접 탐사 백로그 및 보상 이전](currency-adventure-history.md#survey-backlog).
 
-2026-12-10 공개판 · [비활성 면 버튼 가독성 및 상점 설치물 원화](design/components.md#flat-action-buttons).
+2026-12-10 공개판 · [비활성 면 버튼 가독성 및 상점 설치물 원화](design/components-history.md#flat-action-buttons).
 
 2026-12-10 공개판 · [별 위 수령용 골드 24px](design/art-icons.md#collectible-gold-size).
 
-2026-12-10 공개판 · [설치물 획득 퀘스트 개별 팝업](design/components.md#furniture-unlock-detail).
+2026-12-10 공개판 · [설치물 획득 퀘스트 개별 팝업](design/components-history.md#furniture-unlock-detail).
 
-2026-12-10 공개판 · [상점 설치물 이야기 카드 하단 A안](design/components.md#shop-story-footer).
+2026-12-10 공개판 · [상점 설치물 이야기 카드 하단 A안](design/components-history.md#shop-story-footer).
 
-2026-12-10 공개판 · [행동 중요도별 면 버튼](design/color.md#flat-action-surfaces) · [컴포넌트](design/components.md#flat-action-buttons).
+2026-12-10 공개판 · [행동 중요도별 면 버튼](design/color.md#flat-action-surfaces) · [컴포넌트](design/components-history.md#flat-action-buttons).
 
 2026-12-09 공개판 · [모아 태양 불꽃형](design/fairies-art-history.md#moa-solar-flame) · [게임 사용법·첫 방문 안내 UX](design/components.md#first-visit-guide).
 
@@ -969,7 +972,7 @@
 
 테스트판 **416** · [은하계 50자리와 별 50종](room-furniture-history.md#galaxy-capacity) · [첫 배웅 뒤에 남은 별의 성장과 개별 배웅](dust-growth-history.md#individual-farewell)
 
-테스트판 **415** · [작은 상점의 은하계 확장 카드](design/components.md#shop-galaxy-card)
+테스트판 **415** · [작은 상점의 은하계 확장 카드](design/components-history.md#shop-galaxy-card)
 
 테스트판 **414** · [첫 두 번의 은하계 확장에 골드 사용](room-furniture-history.md#early-expansions) · [재화 선택과 재접속 확인](log-2026-12-01.md#early-expansion-test)
 
@@ -991,7 +994,7 @@
 
 이전 공개 빌드 **1.13.81-fa0d4e34** · [소리·설치물 효과 팝업과 설정으로 돌아가기](design/components.md#settings-popup-back)
 
-이전 공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type)
+이전 공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components-history.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type)
 
 이전 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
 
@@ -999,7 +1002,7 @@
 
 이전 공개 빌드 **1.13.81-0cd592f8**. [탐험 조건과 보상](currency-adventure-history.md#expedition-release) · [발견 6편과 가구 이야기 15편](room-furniture-history.md#expedition-stories) · [재료와 가구 원화](design/art-icons.md) · [공개 게임](https://crazyjamy.github.io/dustgame/)
 
-이전 공개 빌드 **1.13.81-17bf3a55** · [별 조합·가구 UI 변경 기록](log.md) · [가구 장식의 단서와 버튼 배치](design/components.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture-history.md#furniture-customization)
+이전 공개 빌드 **1.13.81-17bf3a55** · [별 조합·가구 UI 변경 기록](log.md) · [가구 장식의 단서와 버튼 배치](design/components-history.md#ornament-controls) · [공개판·테스트판 공통 장식 제작 기준](room-furniture-history.md#furniture-customization)
 
 [팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion.md#popup-section-motion)
 

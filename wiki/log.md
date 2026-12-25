@@ -18,6 +18,20 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-25 · 공개 82 · 도안 제작 버튼 색 통일
+
+프로젝트 담당자 승인으로 아래 테스트판 변경을 공개했다. [배포 이력](release-history.md#public82) · [공개 화면 확인](sources.md#public82)
+
+## 2026-12-25 · 도안 제작 버튼을 파랑으로 통일 (테스트판)
+
+프로젝트 담당자 결정에 따라 모은 별의 ‘제작하고 놓기’를 상점과 같은 [주요 버튼](design/components.md#comp-buttons)으로 바꿨다. 제작 조건과 재료 수는 그대로다. [테스트판 변경](https://github.com/crazyjamy/dustgame/commit/bb92494) · [검증](sources.md#components-guide)
+
+## 2026-12-25 · 컴포넌트와 패턴을 공개 81로 재정리
+
+[컴포넌트와 패턴](design/components.md)을 만들 것별로 다시 묶고 공개 81 코드와 대조했다. 이전 본문은 [변경 이력](design/components-history.md)으로 옮겼다. 버튼 표면, 카드 누름, 이야기 하단 버튼, 팝업 크기처럼 바뀐 기준은 [달라진 점](design/components.md#component-changes)에 모았다. [대조한 자료](sources.md#components-guide)
+
+[보관함](design/screens.md#screen-storage)의 설치 중 버튼 이름을 ‘회수하기’에서 실제 문구인 ‘보관하기’로 고쳤다.
+
 <a id="stellar-6-5"></a>
 
 ## 2026-12-25 · 6-5 함께 노는 사건
