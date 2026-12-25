@@ -8,7 +8,7 @@
 
 화면이 언제, 얼마나 움직이고 언제 멈춰야 하는지 정한 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 83 코드
+- 기준 날짜: 2026-12-25 · 공개 84 코드
 - 최종 수정일: 2026-12-25
 - 출처: 공개판 [모션 토큰](https://github.com/crazyjamy/dustgame/blob/52efc69/web/motion-tokens.css) · [등장과 퇴장 처리](https://github.com/crazyjamy/dustgame/blob/52efc69/web/interaction-motion.mjs). [대조 기록](../sources.md#motion-guide)
 
@@ -110,7 +110,7 @@
 | 설정 | 버튼, 팝업 | 은하계 |
 | --- | --- | --- |
 | 기기나 게임에서 움직임 줄이기 | 바로 표시 | 반복 동작 없음 |
-| 반짝이 장식 효과 끄기 | 바로 표시 | 요정은 멈추고 별은 천천히 움직임 |
+| 반짝이 장식 효과 끄기 | 바로 표시 | 요정과 반짝임은 멈추고 별과 떠다니는 골드는 천천히 움직임 |
 
 - 누름은 크기 대신 면 색으로 알린다.
 - 위치 안내는 부드러운 스크롤 없이 바로 이동한다.
@@ -153,7 +153,6 @@
 
 ## 확인할 것
 
-- ‘반짝이 장식 효과’를 꺼도 배경과 별 주변의 반짝임이 계속 움직인다. 이 반짝임도 멈추기로 정했고 [테스트판](https://github.com/crazyjamy/dustgame/commit/3358492)에 적용했다. 별과 떠다니는 골드의 느린 움직임은 유지한다. 공개판 반영은 승인 전이다.
 - 휴대폰 실기기에서 팝업이 열리는 느낌과 끊김은 이번 정리에서 확인하지 않았다.
 
 <a id="move-changes"></a>
@@ -162,6 +161,7 @@
 
 | 이전 기록 | 지금 |
 | --- | --- |
+| [공개 83까지 장식 효과를 꺼도 배경과 별 주변은 반짝임](../release-history.md#public84) | 반짝임을 함께 멈춤 |
 | [모든 팝업을 88%에서 확대](motion-history.md#popup-section-motion) | 휴대폰 전체 화면은 확대하지 않음 |
 | [팝업 열기 250ms, 별 팝업 150ms](motion-history.md#interaction-motion) | 둘 다 350ms |
 | [새 패널은 250ms로 시작](motion-history.md#motion-tokens) | 팝업은 350ms 역할 토큰 사용 |
