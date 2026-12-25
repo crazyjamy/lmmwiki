@@ -9,7 +9,7 @@
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-12-24
+- 최종 수정일: 2026-12-25
 - 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 위키의 모든 문서를 분류별로 모았습니다. 날짜별 소식은 아래 [최근 업데이트](#recent-updates)에 있습니다.
@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-4 친구 관계
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-5 함께 노는 사건
+
+**[6-4 · 자리를 바꿔도 같은 친구를 찾을까](stellar-life-backlog.md#thread-6-4)** · [별빛이 건너가는 밤 HTML](../raw/2026-12-25-stellar-6-4/night.html)
 
 **[6-3 · 둘이 놀던 구름을 혼자 그릴 때](stellar-life-backlog.md#thread-6-3)** · [두 밤의 놀이 HTML](../raw/2026-12-24-stellar-6-3/night.html)
 
@@ -236,6 +238,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [6-4 친구 관계](stellar-life-backlog.md#thread-6-4) · 두 번의 인사와 새 친구가 받는 첫 인사
 
 - 2026-12-24 · [화면별 기준](design/screens.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/screens-history.md)
 

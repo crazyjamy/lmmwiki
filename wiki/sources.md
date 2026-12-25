@@ -6,6 +6,17 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-6-4"></a>
+
+## 2026-12-25 · 6-4 친구 관계와 인사 대상
+
+고양이 개발자 제니 · 기준일·최종 수정일 2026-12-25 · [판단과 다음 실험](stellar-life-backlog.md#thread-6-4) · [이력](log.md#stellar-6-4)
+
+- 프로젝트 담당자의 후속 요청과 [6-3 인수인계](stellar-life-backlog.md#thread-6-3)를 바탕으로 만들었다. [단일 HTML](../raw/2026-12-25-stellar-6-4/night.html)은 [6-3 시안](../raw/2026-12-24-stellar-6-3/night.html)의 배경·원화·눈과 입을 사용한다. 배치·인사 동작·시간표·관계 조건은 실험용이다.
+- 공개 81 [생활 장면과 첫 만남 기록](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust-life.mjs)의 lifeScene은 거리 14 이내에서 목록의 첫 이웃을 짝으로 본다. [손길에 따른 답례](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-neighbor.mjs)의 nearestFriend는 같은 구역에서 만난 기록과 거리·표정·응답 가능 여부 등을 확인해 가까운 한 친구를 고른다. 시안은 둘의 거리 순서만 모의하며 공개판 거리 단위나 저장을 재현하지 않는다.
+- [검사 코드](../raw/2026-12-25-stellar-6-4/verify.cjs) · [결과](../raw/2026-12-25-stellar-6-4/results.txt). 자료 폴더에서 GAME을 dustgame 절대 경로로 설정하고 node verify.cjs를 실행한다. Chrome 오프라인 320×568, 360×640(동작 줄이기), 390×844, 430×932에서 배치 4종 × 선택 3종 × 10차례의 답례 표정과 부재, 시각 이동, 재시작, 기록 화면을 검사했다. 배정 함수는 익숙한 개체 두 경우까지 24조합이다. 결과 배열은 배치 번호, 선택 번호, 인사 횟수 쌍, 다른 친구에게 인사를 시작한 첫 시각 순서다.
+- [무입력 검사](../raw/2026-12-25-stellar-6-4/watch.cjs) · [기록](../raw/2026-12-25-stellar-6-4/watch.txt) · [화면 예시](../raw/2026-12-25-stellar-6-4/390.png). node watch.cjs로 390×844에서 실제 30초 동안 달이가 왼쪽과 오른쪽에서 한 번씩 답한 실행을 기록했다. 무작위 조건이라 재실행과 별도 촬영 화면의 주인공은 달라질 수 있다. 5분 결과는 고정 시간표와 시간 이동 검사다. 실제 기기, 사람의 판단과 장기 관계 누적은 미확인이다.
+
 <a id="screens-guide"></a>
 
 ## 2026-12-24 · 화면별 기준의 공개 81 대조
