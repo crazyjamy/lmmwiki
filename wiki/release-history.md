@@ -378,7 +378,7 @@
 
 ## 2026-12-18 · 공개 54 · 글자 굵기 여섯 단계
 
-[테스트판 변경 1780ed2](https://github.com/crazyjamy/dustgame/commit/1780ed2)을 [933093c](https://github.com/crazyjamy/dustgame/commit/933093c)로 옮기고 [810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63)에서 빌드 값과 스타일 캐시를 갱신했다. [공개 53](#notice53)의 화면 구성과 줄 높이를 유지했다. [공개판 검증](sources.md#weight54) 후속 기록과 [글자 굵기 기준](design/type-spacing.md#weight-tokens)을 참고한다.
+[테스트판 변경 1780ed2](https://github.com/crazyjamy/dustgame/commit/1780ed2)을 [933093c](https://github.com/crazyjamy/dustgame/commit/933093c)로 옮기고 [810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63)에서 빌드 값과 스타일 캐시를 갱신했다. [공개 53](#notice53)의 화면 구성과 줄 높이를 유지했다. [공개판 검증](sources.md#weight54) 후속 기록과 [글자 굵기 기준](design/type-spacing-history.md#weight-tokens)을 참고한다.
 
 <a id="notice53"></a>
 
@@ -398,7 +398,7 @@
 
 ## 2026-12-18 · 공개 51 · 줄 높이
 
-[줄 높이 16단계](design/type-spacing.md#line-height-tokens)를 [b6664e2](https://github.com/crazyjamy/dustgame/commit/b6664e2)로 적용했다. [09a0429](https://github.com/crazyjamy/dustgame/commit/09a0429) · 1.13.81-b6664e25-public.51 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50260791724).
+[줄 높이 16단계](design/type-spacing-history.md#line-height-tokens)를 [b6664e2](https://github.com/crazyjamy/dustgame/commit/b6664e2)로 적용했다. [09a0429](https://github.com/crazyjamy/dustgame/commit/09a0429) · 1.13.81-b6664e25-public.51 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50260791724).
 
 <a id="bond50"></a>
 

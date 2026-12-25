@@ -166,7 +166,7 @@
 
   파랑·노랑·연보라의 역할, 카드별 명도, 목록 그룹의 면 밝기
 
-- [글자와 여백](design/type-spacing.md)
+- [글자와 여백](design/type-spacing.md) · [글자 이력](design/type-spacing-history.md)
 
   읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 
@@ -251,6 +251,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
 - 2026-12-25 · [기초 토큰](design/tokens.md)을 공개 82 크기 견본과 함께 다시 정리 · [토큰 이력 분리](design/tokens-history.md)
 - 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
 - 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
@@ -510,7 +511,7 @@
 
 <a id="weight-tokens"></a>
 
-2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing.md#weight-tokens) · [계산값 비교](sources.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)
+2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing-history.md#weight-tokens) · [계산값 비교](sources.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)
 
 <a id="notice53"></a>
 
@@ -1018,7 +1019,7 @@
 
 이전 공개 빌드 **1.13.81-fa0d4e34** · [소리·설치물 효과 팝업과 설정으로 돌아가기](design/components.md#settings-popup-back)
 
-이전 공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components-history.md#welcome-replay) · [화면별 글자 크기](design/type-spacing.md#settings-guide-type)
+이전 공개 빌드 **1.13.81-24410ed1** · [설정 공통 목록 행](design/components.md#settings-action-rows) · [처음 안내의 페이지 표시](design/components-history.md#welcome-replay) · [화면별 글자 크기](design/type-spacing-history.md#settings-guide-type)
 
 이전 공개 빌드 **1.13.81-e2b9e94e** · [별·가구 팝업의 단서와 장식 재료 강조](design/motion.md#popup-cue-shimmer)
 
@@ -1032,7 +1033,7 @@
 
 [목록 그룹과 면의 밝기 · 공개 기준](design/color-history.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color-history.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
 
-[모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons-history.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons-history.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons-history.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing.md#hierarchy) · [명도와 간격](design/type-spacing.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
+[모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons-history.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons-history.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons-history.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing-history.md#hierarchy) · [명도와 간격](design/type-spacing-history.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 
 [루미의 탐험·발견 정책](currency-adventure-history.md#lumi-notebook) · [나리 보상과 수첩 탭 디자인](design/screens-history.md#nari-lumi-tabs)
 

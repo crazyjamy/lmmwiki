@@ -10,11 +10,11 @@
 
 ## 2026-12-18 · 글자 굵기 여섯 단계
 
-[공개 51 줄 높이](../release-history.md#line51), [공개 52 카드와 글자 굵기](../release-history.md#weight52), [공개 53 첫 안내](../release-history.md#notice53)의 이력을 확인했다. 테스트판에서는 [글자 굵기 기준](type-spacing.md#weight-tokens)에 따라 남은 숫자 굵기를 전환했다. [검증](../sources.md#weight-tokens)
+[공개 51 줄 높이](../release-history.md#line51), [공개 52 카드와 글자 굵기](../release-history.md#weight52), [공개 53 첫 안내](../release-history.md#notice53)의 이력을 확인했다. 테스트판에서는 [글자 굵기 기준](type-spacing-history.md#weight-tokens)에 따라 남은 숫자 굵기를 전환했다. [검증](../sources.md#weight-tokens)
 
 ## 2026-12-18 · 줄 높이 토큰 도입 (테스트판)
 
-[줄 높이 토큰](type-spacing.md#line-height-tokens) 16단계를 정의하고 테스트판 CSS의 숫자 줄 높이 403곳을 같은 값의 토큰으로 옮겼다. 분할 테마 원본 90곳이 포함된 수다. 화면 변화는 없다. [게임 커밋 089a707](https://github.com/crazyjamy/dustgame/commit/089a707) · [검증](../log-2026-12-11.md#line-height-tokens-20261218)
+[줄 높이 토큰](type-spacing-history.md#line-height-tokens) 16단계를 정의하고 테스트판 CSS의 숫자 줄 높이 403곳을 같은 값의 토큰으로 옮겼다. 분할 테마 원본 90곳이 포함된 수다. 화면 변화는 없다. [게임 커밋 089a707](https://github.com/crazyjamy/dustgame/commit/089a707) · [검증](../log-2026-12-11.md#line-height-tokens-20261218)
 
 ## 2026-12-18 · 디자인 자동 검사 기준 위키 반영
 
@@ -26,7 +26,7 @@
 
 ## 2026-12-14 · 모은 별의 별자리 탭 간격 (테스트판)
 
-수집 구역과 관측 기록 사이에 24px, 관측 기록 제목과 집계 사이에 4px, 집계와 다음 내용 사이에 8px을 적용했다. 수집 중과 수집 완료가 함께 보일 때 두 구역 사이에는 24px을 한 번만 적용한다. [기존 간격 기준](type-spacing.md#contrast-spacing) · [게임 수정 7209434](https://github.com/crazyjamy/dustgame/commit/7209434e0436832c03845a5d8da1f4efa9b06ed4)
+수집 구역과 관측 기록 사이에 24px, 관측 기록 제목과 집계 사이에 4px, 집계와 다음 내용 사이에 8px을 적용했다. 수집 중과 수집 완료가 함께 보일 때 두 구역 사이에는 24px을 한 번만 적용한다. [기존 간격 기준](type-spacing-history.md#contrast-spacing) · [게임 수정 7209434](https://github.com/crazyjamy/dustgame/commit/7209434e0436832c03845a5d8da1f4efa9b06ed4)
 
 `npm test` 788개 통과, 실패·건너뜀 0. Vercel 성공. 모은 별 → 별자리에서 0/88 상태의 구역·제목·집계 간격 24/4/8px을 실측했다. 제보의 3/88 상태와 iPhone 실기기는 미검증.
 

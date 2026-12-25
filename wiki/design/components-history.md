@@ -650,7 +650,7 @@
 | 언어 바꾸기 | 행 오른쪽에 현재 언어를 표시하고, 선택 목록에서 언어를 바꾼다. |
 | 복구·새로 시작 | 복구 기록이 있으면 ‘이전 기록 복구’를 표시한다. ‘새로운 은하계에서 시작’은 주의 색으로 구별하고 확인 화면을 거친다. |
 
-구현은 설정의 버튼을 만드는 `settingsAction`과 아이콘·항목명·보조 아이콘을 배치하는 `settingsRowContent`를 공유한다. 설정 하위 팝업을 여는 버튼은 `settingsPage`와 연결하고, 언어 선택은 연결된 `label`과 `select`를 사용한다. [글자 크기](type-spacing.md#settings-guide-type) · [확인 기록](../sources.md#settings-ui-test)
+구현은 설정의 버튼을 만드는 `settingsAction`과 아이콘·항목명·보조 아이콘을 배치하는 `settingsRowContent`를 공유한다. 설정 하위 팝업을 여는 버튼은 `settingsPage`와 연결하고, 언어 선택은 연결된 `label`과 `select`를 사용한다. [글자 크기](type-spacing-history.md#settings-guide-type) · [확인 기록](../sources.md#settings-ui-test)
 
 ### 게임 사용법 및 첫 방문 안내 UX · 공개판
 
