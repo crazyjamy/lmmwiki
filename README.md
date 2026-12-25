@@ -5,7 +5,7 @@
 - 기준 날짜: 2026-12-25
 - 최종 수정일: 2026-12-25
 - 출처: [자료 목록](wiki/sources.md), [위키 구성 요청](raw/2026-11-18-wiki-request.md)
-- 현행 공개 기준: main **[공개 84 · f3062e3](https://github.com/crazyjamy/dustgame/commit/f3062e331320c3a55914062c6da923f0861bc020) / 1.13.81-70bda5ed-public.84** · [배포 및 검증](wiki/release-history.md#public84). 비공개 테스트는 별도 채널로 유지합니다. [저장과 배포](wiki/save-release.md#current-preview)
+- 현행 공개 기준: main **[공개 85 · 1b24e60](https://github.com/crazyjamy/dustgame/commit/1b24e60784bd527a7c58882c190ec4c6fe036173) / 1.13.81-628477d9-public.85** · [배포 및 검증](wiki/release-history.md#public85). 비공개 테스트는 별도 채널로 유지합니다. [저장과 배포](wiki/save-release.md#current-preview)
 
 테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [게임 개요](wiki/overview.md)
 

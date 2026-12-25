@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public85"></a>
+
+## 2026-12-25 · 공개 85 · 엽서 위치 안내와 맞춤법 수정
+
+프로젝트 담당자 승인으로 ‘자세한 게임 설명’의 엽서 위치를 ‘모은 별의 추억 앨범’(영어 Collection → Memories)으로 고치고, ‘설치물예요’와 ‘별예요’를 ‘이에요’로 바로잡았다. 화면 모양, 동작, 저장은 바뀌지 않는다. [문구 기준](design/principles.md#copy-left)
+
+- [테스트 c7cabc0](https://github.com/crazyjamy/dustgame/commit/c7cabc0c81de73b27fc38c44e11783c30ff6f7da)를 git cherry-pick -x로 옮겼다. [기능 628477d](https://github.com/crazyjamy/dustgame/commit/628477d9bd7e6dbbd5eb0cf78cc9bb9d63c42aee) · [배포 1b24e60](https://github.com/crazyjamy/dustgame/commit/1b24e60784bd527a7c58882c190ec4c6fe036173) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51802018040) · 빌드 `1.13.81-628477d9-public.85` · 화면 진입점 캐시에 `copy85` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public85) · [테스트판 이력 병합 6737e20](https://github.com/crazyjamy/dustgame/commit/6737e201b07a6bf9cf1cbbe832d1703fb21c6e3d). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public84"></a>
 
 ## 2026-12-25 · 공개 84 · 반짝이 장식 효과 끄기
