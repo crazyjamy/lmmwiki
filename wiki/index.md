@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-6 모험·엽서
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-7 하루·일주일·한 달 비교
 
-**[새 스레드에서 8-6 이어가기](stellar-life-backlog.md#resume-8-6)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 8-7 이어가기](stellar-life-backlog.md#resume-8-7)** · 다음 비교 조건과 작업 범위
+
+**[8-6 · 돌아온 별이 들려준 이야기](stellar-life-backlog.md#thread-8-6)** · [모험·엽서 HTML](../raw/2026-12-25-stellar-8-6/sky.html)
 
 **[8-5 · 오늘은 무엇을 할까](stellar-life-backlog.md#thread-8-5)** · [퀘스트와 자율 목표 HTML](../raw/2026-12-25-stellar-8-5/sky.html)
 
@@ -177,6 +179,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
 - 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history.md#public86)
 - 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
 - 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
@@ -186,7 +189,5 @@
 - 2026-12-25 · [8-2 성장·합치기 경제](stellar-life-backlog.md#thread-8-2)에서 두 친구를 남기거나 합친 뒤의 일주일과 기억을 비교했다. 다음은 8-3이다.
 - 2026-12-25 · [8-1 발견 주기](stellar-life-backlog.md#thread-8-1)에서 특정 종의 조합과 무료 만남을 비교했다. 다음은 8-2다.
 - 2026-12-25 · [7-6 통합 체험](stellar-life-backlog.md#thread-7-6)에서 재회·이사·가구·도감 단서를 잇고 다음을 8-1로 옮겼다.
-- 2026-12-25 · [7-5 다시 만나기](stellar-life-backlog.md#thread-7-5)에서 최근 선택·♡·친구 목록·도감과 부재 상황을 비교했다.
-- 2026-12-25 · [7-4 가구와 행동](stellar-life-backlog.md#thread-7-4)에서 포드 거리, 두 움브라의 행동, 친구 놀이와 생산량을 비교했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

@@ -1,0 +1,7 @@
+first 2 밤이 soot:window second 달이 card false returns 2
+first 3 달이 soot:window second 밤이 card false returns 2
+pair 0 토끼자리 [ 5, 1 ] 달 뒤편 성운에 다녀왔어요
+pair 30000 도마뱀자리 [ 5, 1 ] 달 뒤편 성운에 다녀왔어요
+seoul 0 오리온자리 [ 5, 1 ] 달 뒤편 성운에 다녀왔어요
+seoul 30000 오리온자리 [ 5, 1 ] 달 뒤편 성운에 다녀왔어요
+total 34 history 30 original name 밤이
