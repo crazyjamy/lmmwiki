@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-4 별자리 이야기
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-5 퀘스트와 자율 목표
 
-**[새 스레드에서 8-4 이어가기](stellar-life-backlog.md#resume-8-4)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 8-5 이어가기](stellar-life-backlog.md#resume-8-5)** · 다음 비교 조건과 작업 범위
+
+**[8-4 · 나란히 읽는 하늘](stellar-life-backlog.md#thread-8-4)** · [별자리 이야기 HTML](../raw/2026-12-25-stellar-8-4/sky.html)
 
 **[8-3 · 엽서가 도착한 밤](stellar-life-backlog.md#thread-8-3)** · [성장 완료 이후 HTML](../raw/2026-12-25-stellar-8-3/sky.html)
 
@@ -173,6 +175,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.
 - 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
 - 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.
 - 2026-12-25 · [8-2 성장·합치기 경제](stellar-life-backlog.md#thread-8-2)에서 두 친구를 남기거나 합친 뒤의 일주일과 기억을 비교했다. 다음은 8-3이다.
@@ -182,7 +185,5 @@
 - 2026-12-25 · [7-4 가구와 행동](stellar-life-backlog.md#thread-7-4)에서 포드 거리, 두 움브라의 행동, 친구 놀이와 생산량을 비교했다.
 - 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
 - 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
-- 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
-- 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history.md#public84)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

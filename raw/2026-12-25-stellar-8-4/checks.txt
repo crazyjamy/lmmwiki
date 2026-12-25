@@ -1,0 +1,6 @@
+Seoul across midnight { points: 5, total: 7, chapters: 5, remaining: 2 } 솔라
+small bookmarks [ [ 2, '밤이', '하늘' ], [ 3, '달이', '합친 뒤' ] ]
+farewell bookmarks [ [ 3, '달이', '하늘' ] ]
+library bookmarks [ [ 2, '밤이', '하늘' ], [ 3, '달이', '합친 뒤' ] ]
+Seoul at cap { points: 7, total: 7, chapters: 5, remaining: 0 }
+library 88 chapters 440 readers 50
