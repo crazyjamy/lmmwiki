@@ -2,12 +2,12 @@
 
 별을 수집하고 돌보는 게임의 기획, 코드에서 확인한 기능, 변경 요청과 확인할 사항을 정리합니다.
 
-- 기준 날짜: 2026-12-18
-- 최종 수정일: 2026-12-18
+- 기준 날짜: 2026-12-25
+- 최종 수정일: 2026-12-25
 - 출처: [자료 목록](wiki/sources.md), [위키 구성 요청](raw/2026-11-18-wiki-request.md)
-- 현행 공개 기준: main **[공개 54 · 810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63e7faba93e71e99bcd4f47cbde1f12ce8c) / 1.13.81-933093c6-public.54** · [배포 및 검증](wiki/release-history.md#weight54). 비공개 테스트는 별도 채널로 유지합니다. [저장과 배포](wiki/save-release.md#current-preview)
+- 현행 공개 기준: main **[공개 83 · 52efc69](https://github.com/crazyjamy/dustgame/commit/52efc6941d8eb20bb1db9eca8461cb8c402a49b2) / 1.13.81-90f2e77b-public.83** · [배포 및 검증](wiki/release-history.md#public83). 비공개 테스트는 별도 채널로 유지합니다. [저장과 배포](wiki/save-release.md#current-preview)
 
-테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [현행 플레이 구조](wiki/overview.md#current-preview) · [공개 54 검증](wiki/sources.md#weight54)
+테스트 구현과 공개 승인 범위는 분리하여 기록합니다. [게임 개요](wiki/overview.md)
 
 ## 여기서 시작하세요
 

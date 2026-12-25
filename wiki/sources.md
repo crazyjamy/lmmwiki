@@ -56,6 +56,13 @@
 - [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
 - 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
 
+<a id="overview-guide"></a>
+
+## 2026-12-25 · 게임 개요 정리
+
+- 별 50종, 별자리 88종, 설치물 20종, 은하계 100레벨, 별 자리 2~200, 설치물 자리 2~23, 공간 11개, 시작 골드 60과 반짝이 6개, 모아 80개를 공개 83([52efc69](https://github.com/crazyjamy/dustgame/tree/52efc69/web)) 코드를 실행해 확인했다.
+- 홈 그림은 같은 코드를 로컬 Chrome 390px에서 새로 시작해 찍었다. 말투 예시는 이전 문서의 제안을 그대로 옮겼다.
+
 <a id="open-guide"></a>
 
 ## 2026-12-25 · 확인할 사항 정리
@@ -3000,7 +3007,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 ## 2026-12-11 · 생활 감정/선물/장식 구현 근거
 
 - [테스트 커밋 c181f61](https://github.com/crazyjamy/dustgame/commit/c181f617e00f34a5210691ddf296bb0d620a4c94): web/star-emotion-policy.mjs, web/live-star-motion.mjs, web/star-gifts.mjs, web/star-gift-voices.mjs, web/ornament-variants.mjs, web/dust.mjs, tests/star-life-gifts-variants.test.mjs.
-- 혜린님 스레드 테스트 적용 승인, 기존 디자인 시트/정책은 이전 기록 유지.
+- 프로젝트 담당자 스레드 테스트 적용 승인, 기존 디자인 시트/정책은 이전 기록 유지.
 
 2026-12-10 · [직접 탐사 정책과 루미 기록 공개 동기화](https://github.com/crazyjamy/dustgame/commit/e3538109e9e9a85c7966bfefdab344ffa75a551c) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/48519336134) · [실제 공개 검증 기록](log-2026-12-01.md#public-lumi-survey-sync).
 

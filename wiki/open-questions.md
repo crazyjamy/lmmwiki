@@ -48,7 +48,6 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 
 | 정할 것 | 지금 상태 |
 | --- | --- |
-| ‘반짝이 장식 효과’를 끄면 남은 반짝임도 멈출지 | 별 주변의 빛과 떠다니는 골드는 계속 움직임. [모션](design/motion.md) |
 | 별을 적게 키울 때 이야기 간격을 줄일지 | 추가 관측 안내와 Lv.45~95의 짧은 기록을 제안. [5-4 제안](open-questions-history.md#growth54) |
 | 나만의 별자리를 다른 조건으로도 열지 | Lv.90과 도감 5종 유지. [5-4 제안](open-questions-history.md#growth54) |
 | 루미의 관측 한 줄을 나머지 47종에 넓힐지 | 솔라, 유로파, 리라만 있음. [기록](dust-growth-history.md#mature-home-notes) |
