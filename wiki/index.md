@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-3 성장 완료 이후
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-4 별자리 이야기
 
-**[새 스레드에서 8-3 이어가기](stellar-life-backlog.md#resume-8-3)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 8-4 이어가기](stellar-life-backlog.md#resume-8-4)** · 다음 비교 조건과 작업 범위
+
+**[8-3 · 엽서가 도착한 밤](stellar-life-backlog.md#thread-8-3)** · [성장 완료 이후 HTML](../raw/2026-12-25-stellar-8-3/sky.html)
 
 **[8-2 · 두 별이 머무는 밤](stellar-life-backlog.md#thread-8-2)** · [성장·합치기 HTML](../raw/2026-12-25-stellar-8-2/sky.html)
 
@@ -171,6 +173,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.
+
 - 2026-12-25 · [8-2 성장·합치기 경제](stellar-life-backlog.md#thread-8-2)에서 두 친구를 남기거나 합친 뒤의 일주일과 기억을 비교했다. 다음은 8-3이다.
 
 - 2026-12-25 · [8-1 발견 주기](stellar-life-backlog.md#thread-8-1)에서 특정 종의 조합과 무료 만남을 비교했다. 다음은 8-2다.
@@ -186,5 +190,5 @@
 - 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history.md#public84)
 - 2026-12-25 · [게임 개요](overview.md)를 처음 읽는 사람에게 맞춰 공개 83 기준으로 다시 정리 · [이전 구성 분리](overview-history.md)
 - 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
-- 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
+
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

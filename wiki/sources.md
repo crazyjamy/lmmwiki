@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-8-3"></a>
+
+## 2026-12-25 · 8-3 성장 완료 이후
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 다음 단계](stellar-life-backlog.md#thread-8-3)
+
+[공개 84](release-history.md#public84)의 [관측·배웅·초대](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/star-lifecycle.mjs) · [친구와 기억](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/star-records.mjs) · [종별 엽서](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/final-postcard-text.mjs) · [손길과 보관](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/dust-engine.mjs) · [확인과 기록 화면](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/dust.mjs#L645). 기존 정책은 [성장과 수집](dust-growth.md)을 참조한다.
+
+- [시안](../raw/2026-12-25-stellar-8-3/sky.html) · [화면](../raw/2026-12-25-stellar-8-3/stage.tpl) · [동작](../raw/2026-12-25-stellar-8-3/life.js) · [합성 상태](../raw/2026-12-25-stellar-8-3/model.js) · [조립](../raw/2026-12-25-stellar-8-3/pack.cjs). [7-3](../raw/2026-12-25-stellar-7-3/sky.html)의 원화·표정·배경을 재사용했다. 밤이 #2와 달이 #3의 첫 만남, 솔라, 오래된 자리 표시를 예시로 넣었다. ♥는 밤이에게 고정했다. 시안은 stellar83.postcard.v1에만 저장하며 설정 변경은 시안만 초기화한다. 실제 계정과 장기 저장 이관, 합치기 이후 관계 복구는 다루지 않았다.
+- [공개 모듈 검사](../raw/2026-12-25-stellar-8-3/check.cjs) · [결과](../raw/2026-12-25-stellar-8-3/checks.txt). 탐험·같은 종 탄생 대기 중 관측 거부, 대상 해제, 동종 성장, 배웅한 친구 이름과 번호, 두 차례 왕복과 부재 생산, 보관·복원, 빈 하늘과 마지막 자리 예약, 50종 관측 뒤 재초대·인사를 검사했다. 왕복 골드 누계 3과 6은 각 배웅 전 하늘에서 60초씩 쌓은 양이다. 시간은 대입했다.
+- [Chrome 검사](../raw/2026-12-25-stellar-8-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-8-3/results.txt). 터치 모사 [320×568](../raw/2026-12-25-stellar-8-3/320.png), [390×844](../raw/2026-12-25-stellar-8-3/390.png), [430×932](../raw/2026-12-25-stellar-8-3/430.png)에서 다섯 설정, 관측 미루기, 보관·배웅 후 새로고침, 양방향 친구 찾기, 재초대와 전종 완료를 조작했다. 430은 동작 줄이기다. 빈 배열은 각각 화면 넘침과 실행 오류가 없었다는 뜻이다. 30초·5분은 체험 제안이며 실제 사용자 시간 측정은 하지 않았다.
+- GAME은 esbuild와 playwright-core가 있는 게임 저장소, PUB는 git archive로 추출한 f3062e3의 web 절대 경로다. 이 폴더에서 node pack.cjs로 단일 HTML과 검사용 public.cjs를 만든 뒤 node check.cjs와 node verify.cjs를 실행한다.
+
 <a id="stellar-8-2"></a>
 
 ## 2026-12-25 · 8-2 성장·합치기 경제
