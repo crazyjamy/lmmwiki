@@ -1,0 +1,3 @@
+{"rule":1,"phase":"answer","ms":29945,"changes":[[0.04,"base"],[8.44,"calm"],[9.87,"base"]]}
+{"rule":2,"phase":"answer","ms":29946,"changes":[[0.04,"base"],[8.41,"happy"],[9.87,"base"]]}
+{"rule":0,"phase":"answer","ms":29971,"changes":[[0.05,"base"]]}

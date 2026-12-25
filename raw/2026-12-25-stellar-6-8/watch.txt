@@ -1,0 +1,4 @@
+0 {"route":"파일 다시 열기","span":78.624,"exists":false,"text":"밤이가 그린 구름 위에 솔라가 작은 별을 얹었어요.","phase":"return"}
+1 {"route":"파일 다시 열기","span":78.62,"exists":true,"text":"밤이가 그린 구름 위에 솔라가 작은 별을 얹었어요.","phase":"return"}
+0 {"elapsed":30,"actions":[]}
+1 {"elapsed":30,"actions":[]}

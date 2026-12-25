@@ -1,0 +1,1 @@
+{"ms":30057.69999998808,"answers":[1,1],"positions":["27.5655%","72.6082%"],"expected":[1,1],"phase":"question","blind":1,"familiar":1,"mirror":0}

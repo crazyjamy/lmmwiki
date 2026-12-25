@@ -9,7 +9,7 @@
 [고양이 개발자 제니](overview.md#고양이-개발자-제니) · 제니예요. 창가 책상에서 별들이 머물 곳을 만들고 있어요.
 
 - 기준 날짜: 2026-11-25 · v1.13.81
-- 최종 수정일: 2026-12-24
+- 최종 수정일: 2026-12-25
 - 출처: [자료 목록](sources.md), [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 위키의 모든 문서를 분류별로 모았습니다. 날짜별 소식은 아래 [최근 업데이트](#recent-updates)에 있습니다.
@@ -26,7 +26,27 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-1 성격과 행동 성향
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 7-1 다수 생활 구조
+
+**[새 스레드에서 7-1 이어가기](stellar-life-backlog.md#resume-7-1)** · 6단계까지의 판단, 미검증 가설, 다음 비교 조건과 작업 범위
+
+**[6-9 · 세 친구가 머무는 밤](stellar-life-backlog.md#thread-6-9)** · [5분 통합 체험 HTML](../raw/2026-12-25-stellar-6-9/night.html)
+
+**[6-8 · 다시 만났을 때 남아 있는 것](stellar-life-backlog.md#thread-6-8)** · [별이 남긴 자리 HTML](../raw/2026-12-25-stellar-6-8/night.html)
+
+**[6-7 · 밤이가 그린 구름에 솔라가 별을 얹은 밤](stellar-life-backlog.md#thread-6-7)** · [밤사이의 일 HTML](../raw/2026-12-25-stellar-6-7/night.html)
+
+**[6-6 · 빛이 돌아온 순간, 밤이의 얼굴](stellar-life-backlog.md#thread-6-6)** · [세 표정 비교 HTML](../raw/2026-12-25-stellar-6-6/night.html)
+
+**[6-5 · 밤이가 보낸 빛을 솔라가 돌려준다면](stellar-life-backlog.md#thread-6-5)** · [작은 빛 하나 HTML](../raw/2026-12-25-stellar-6-5/night.html)
+
+**[6-4 · 자리를 바꿔도 같은 친구를 찾을까](stellar-life-backlog.md#thread-6-4)** · [별빛이 건너가는 밤 HTML](../raw/2026-12-25-stellar-6-4/night.html)
+
+**[6-3 · 둘이 놀던 구름을 혼자 그릴 때](stellar-life-backlog.md#thread-6-3)** · [두 밤의 놀이 HTML](../raw/2026-12-24-stellar-6-3/night.html)
+
+**[6-2 · 밤이를 보러 온 30초](stellar-life-backlog.md#thread-6-2)** · [5분 생활 패턴 비교 HTML](../raw/2026-12-24-stellar-6-2/night.html)
+
+**[6-1 · 개별 성격과 행동 성향](stellar-life-backlog.md#thread-6-1)** · [움브라의 밤 단일 HTML](../raw/2026-12-24-stellar-6-1/night.html)
 
 **[5-11 · 수집·성장·애착 종합 검토](stellar-life-backlog.md#thread-5-11)** · [독립 시안 8개 체험 수첩](../raw/2026-12-24-stellar-5-11/review.html)
 
@@ -232,14 +252,34 @@
 ## 최근 업데이트
 
 - 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
+- 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
 - 2026-12-25 · [원화와 아이콘](design/art-icons.md)을 공개 82 그림표와 함께 다시 정리 · [원화 이력 분리](design/art-icons-history.md)
 - 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
+
+- 2026-12-25 · [6-8 복귀 후 달라진 은하계](stellar-life-backlog.md#thread-6-8) · 수첩과 놀이 흔적, 재입장 경로와 첫 행동
+
 - 2026-12-25 · [나리의 미션 정책](nari-missions.md)을 공개 82에 맞춰 다시 정리 · [변경 이력 분리](nari-missions-history.md)
+
+- 2026-12-25 · [6-7 부재 중 이야기](stellar-life-backlog.md#thread-6-7) · 한 줄 소식과 조용한 복귀 비교
+
+- 2026-12-25 · [6-6 감정과 기존 모션](stellar-life-backlog.md#thread-6-6) · 세 표정과 반응 우선순위 비교
+
 - 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history.md#public82)
 - 2026-12-25 · [컴포넌트와 패턴](design/components.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/components-history.md)
+
+- 2026-12-25 · [6-5 함께 노는 사건](stellar-life-backlog.md#thread-6-5) · 짧은 인사와 두 별의 빛 놀이
+
+- 2026-12-25 · [6-4 친구 관계](stellar-life-backlog.md#thread-6-4) · 두 번의 인사와 새 친구가 받는 첫 인사
+
 - 2026-12-24 · [화면별 기준](design/screens.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/screens-history.md)
 
+- 2026-12-24 · [6-3 경험에 따른 변화](stellar-life-backlog.md#thread-6-3) · 첫날 놀이와 두 번째 밤의 자율 행동
+
+- 2026-12-24 · [6-2 생활 패턴](stellar-life-backlog.md#thread-6-2) · 30초에 보이는 행동과 개별 친구의 공백 비교
+
 - 2026-12-24 · 현재 기준과 변경 이력 분리 · [별 수집과 성장](dust-growth.md) · [방과 가구](room-furniture.md) · [재화와 모험](currency-adventure.md) · [저장과 배포](save-release.md)
+
+- 2026-12-24 · [6-1 움브라의 밤](stellar-life-backlog.md#thread-6-1) · 무입력 30초 비교 시안과 6-2 검토 방향
 
 - 2026-12-24 · [별 교감 가이드](design/bond.md) · [적용 이력](design/bond-history.md)과 [시안 이력](design/bond-study-history.md) 분리
 

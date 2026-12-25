@@ -1,0 +1,155 @@
+320 a 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+320 a 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+320 b 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+320 b 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+320 c 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+320 c 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+[
+  {
+    "mode": "A",
+    "full": 271,
+    "two": 59,
+    "samePrevious": 0,
+    "sameThird": 15,
+    "maxGap": 6.666666666666686,
+    "perStar": [
+      {
+        "name": "밤이",
+        "maxGap": 73.33333333333333,
+        "repeats": 2,
+        "full": 102,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "달이",
+        "maxGap": 73.33333333333331,
+        "repeats": 2,
+        "full": 109,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "솔라",
+        "maxGap": 73.33333333333334,
+        "repeats": 2,
+        "full": 119,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "B",
+    "full": 271,
+    "two": 67,
+    "samePrevious": 0,
+    "sameThird": 5,
+    "maxGap": 10,
+    "perStar": [
+      {
+        "name": "밤이",
+        "maxGap": 74,
+        "repeats": 2,
+        "full": 106,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "달이",
+        "maxGap": 73,
+        "repeats": 0,
+        "full": 112,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "솔라",
+        "maxGap": 74,
+        "repeats": 3,
+        "full": 120,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "C",
+    "full": 271,
+    "two": 67,
+    "samePrevious": 0,
+    "sameThird": 5,
+    "maxGap": 10,
+    "perStar": [
+      {
+        "name": "밤이",
+        "maxGap": 57,
+        "repeats": 1,
+        "full": 106,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "달이",
+        "maxGap": 56,
+        "repeats": 0,
+        "full": 106,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "솔라",
+        "maxGap": 54,
+        "repeats": 1,
+        "full": 126,
+        "counts": [
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  }
+]
+390 a 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+390 a 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+390 b 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+390 b 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+390 c 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+390 c 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+360 a 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+360 a 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+360 b 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+360 b 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+360 c 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+360 c 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+430 a 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+430 a 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+430 b 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+430 b 1 { frames: 601, hits: 601, bad: 0, active: 360 }
+430 c 3 { frames: 601, hits: 1803, bad: 0, active: 360 }
+430 c 1 { frames: 601, hits: 601, bad: 0, active: 360 }

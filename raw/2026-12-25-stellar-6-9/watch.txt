@@ -1,0 +1,6 @@
+0 30s 29962 {"t":30.010399999994185,"turns":1,"learned":0,"mem":[null,null,null],"goal":null,"views":0,"pair":[0,1,0],"log":[]}
+1 30s 29967 {"t":30.012399999988233,"turns":1,"learned":0,"mem":[null,null,null],"goal":null,"views":0,"pair":[0,1,0],"log":[]}
+0 120s 119958 {"t":120.00679999999221,"turns":3,"learned":0,"mem":[null,null,null],"goal":null,"views":0,"pair":[1,2,0],"log":[]}
+1 120s 119967 {"t":120.00889999998616,"turns":4,"learned":1,"mem":[{"game":1,"at":36.07909999998823,"pending":false},null,null],"goal":36,"views":1,"pair":[2,2,0],"log":[{"at":94,"text":"밤이가 그린 구름에 솔라가 작은 별을 얹었어요."},{"at":36.07909999998823,"text":"밤이와 구름 그리기를 함께했어요."}]}
+0 300s 299985 {"t":300.0329000000272,"turns":6,"learned":0,"mem":[null,null,null],"goal":null,"views":0,"pair":[2,3,1],"log":[]}
+1 300s 299969 {"t":300.0017000000213,"turns":7,"learned":2,"mem":[{"game":1,"at":36.07909999998823,"pending":false},{"game":0,"at":126.14219999998616,"pending":false},null],"goal":36,"views":1,"pair":[2,3,2],"log":[{"at":161,"text":"달이가 보낸 빛을 밤이가 다시 굴려 줬어요."},{"at":126.14219999998616,"text":"달이와 빛 굴리기를 함께했어요."},{"at":94,"text":"밤이가 그린 구름에 솔라가 작은 별을 얹었어요."},{"at":36.07909999998823,"text":"밤이와 구름 그리기를 함께했어요."}]}
