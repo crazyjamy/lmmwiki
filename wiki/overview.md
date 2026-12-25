@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · 공개 83
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 [코드](https://github.com/crazyjamy/dustgame/tree/52efc69/web) · [프로젝트 목표 원문](../raw/v1.13.35/user-request-excerpts.md). [대조 기록](sources.md#overview-guide)
+- 출처: 공개판 [코드](https://github.com/crazyjamy/dustgame/tree/52efc69/web) · [프로젝트 목표 원문](../raw/v1.13.35/user-request-excerpts.md). [대조 기록](sources-2026-12-21.md#overview-guide)
 
 <a id="current-preview"></a>
 

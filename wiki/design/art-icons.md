@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · 공개 82 코드
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 [별 원화](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-art.mjs) · [눈](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-eyes.mjs) · [재료와 골드](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/icons.mjs) · [설치물](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/space-items.mjs) · [조작 아이콘](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/ui-icons.mjs). [대조 기록](../sources.md#art-guide)
+- 출처: 공개판 [별 원화](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-art.mjs) · [눈](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-eyes.mjs) · [재료와 골드](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/icons.mjs) · [설치물](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/space-items.mjs) · [조작 아이콘](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/ui-icons.mjs). [대조 기록](../sources-2026-12-21.md#art-guide)
 
 <a id="current-preview"></a>
 

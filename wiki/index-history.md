@@ -19,6 +19,7 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
 - 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
 - 2026-12-25 · [원화와 아이콘](design/art-icons.md)을 공개 82 그림표와 함께 다시 정리 · [원화 이력 분리](design/art-icons-history.md)
 - 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
@@ -61,9 +62,9 @@
 
 - 2026-12-24 · [테스트판 세 요정의 색과 상점 모아의 표정](design/fairies-art-history.md#soft-moa)
 
-- 2026-12-24 · [공개 80 · 세 요정의 표정과 움직임](release-history.md#public80) · [공개판 화면](design/fairies-art-history.md#fairies-public80) · [저장 및 동작 검증](sources.md#fairies-public80)
+- 2026-12-24 · [공개 80 · 세 요정의 표정과 움직임](release-history.md#public80) · [공개판 화면](design/fairies-art-history.md#fairies-public80) · [저장 및 동작 검증](sources-2026-12-21.md#fairies-public80)
 
-- 2026-12-24 · [iPhone 저장 재검사와 최종 동작 확인](design/fairies-motion-history.md#guide-save-recheck) · [검사 기록](sources.md#guide-save-recheck)
+- 2026-12-24 · [iPhone 저장 재검사와 최종 동작 확인](design/fairies-motion-history.md#guide-save-recheck) · [검사 기록](sources-2026-12-21.md#guide-save-recheck)
 
 - 2026-12-24 · [12단계 실기기 반복 및 저장 복원 검사](design/fairies-motion-history.md#guide-review-12) · [나리의 보상 화면](design/fairies-art-history.md#guide-review-12)
 
@@ -91,30 +92,30 @@
 
 - 2026-12-24 · [나리 발밑 그림자 전후 비교](design/fairies-art-history.md#nari-intro) · [확대 재생](../docs/design-examples/nari-intro/index.html?v=shadow1)
 
-- 2026-12-24 · [나리 임무 카드의 첫인사](design/fairies-motion-history.md#nari-intro) · [모션 재생](../docs/design-examples/nari-intro/index.html) · [별 1~50개 조작 점검](sources.md#nari-intro)
+- 2026-12-24 · [나리 임무 카드의 첫인사](design/fairies-motion-history.md#nari-intro) · [모션 재생](../docs/design-examples/nari-intro/index.html) · [별 1~50개 조작 점검](sources-2026-12-21.md#nari-intro)
 
 - 2026-12-24 · [요정 모션 1~6단계 테스트판 점검](design/fairies-motion-history.md#guide-review) · [세 번째 보상일 체험](../docs/design-examples/guide-familiar/index.html) · [실제 화면](design/fairies-art-history.md#guide-familiar)
 
-- 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog.md#thread-3-8) · [측정값과 화면](sources.md#stellar-playtest) · 게임 변경 없음
+- 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog.md#thread-3-8) · [측정값과 화면](sources-2026-12-21.md#stellar-playtest) · 게임 변경 없음
 
-- 2026-12-24 · [QA 진행 목록](qa.md#issues) · 별빛 창가 가림 재개와 도감 버튼 글자 크기 [측정 근거](sources.md#play1224)
+- 2026-12-24 · [QA 진행 목록](qa.md#issues) · 별빛 창가 가림 재개와 도감 버튼 글자 크기 [측정 근거](sources-2026-12-21.md#play1224)
 
-- 2026-12-24 · [차기 기획 1-1~2-1B](stellar-life-backlog.md) · [기획 원자료](sources.md#stellar-life-20261224) · 현행 게임 변경 없음
+- 2026-12-24 · [차기 기획 1-1~2-1B](stellar-life-backlog.md) · [기획 원자료](sources-2026-12-21.md#stellar-life-20261224) · 현행 게임 변경 없음
 
 
 ### 12월 23일
 
-- 2026-12-23 · [세 요정 모션 6단계](design/fairies-motion-history.md#guide-review-6) 위키 시안 · [기본과 더 반가운 환영 비교하기](../docs/design-examples/guide-welcome/index.html) · [저장 기록 검토](sources.md#guide-welcome)
+- 2026-12-23 · [세 요정 모션 6단계](design/fairies-motion-history.md#guide-review-6) 위키 시안 · [기본과 더 반가운 환영 비교하기](../docs/design-examples/guide-welcome/index.html) · [저장 기록 검토](sources-2026-12-21.md#guide-welcome)
 
 - 2026-12-23 · [세 요정 모션 5단계](design/fairies-motion-history.md#guide-review-5) 테스트판 적용 · [아침·낮·밤 비교하기](../docs/design-examples/guide-routine/index.html) · [확대 화면](design/fairies-art-history.md#guide-routine)
 
-2026-12-23 · [별 교감 최적화와 30분 검사부터 공개 후 확인까지](sources.md#bond-checks-337)
+2026-12-23 · [별 교감 최적화와 30분 검사부터 공개 후 확인까지](sources-2026-12-21.md#bond-checks-337)
 
 - 2026-12-23 · [세 요정 모션 4단계](design/fairies-motion-history.md#guide-review-4) 테스트판 적용 · [모아와 인사할 요정 고르기](../docs/design-examples/guide-greeting/index.html) · [확대 화면](design/fairies-art-history.md#guide-greeting)
 
-2026-12-23 · [솔라 교감과 나리 공개 후 재검사](sources.md#qa78-review) · [QA 해결 이력](qa-2026-12.md)
+2026-12-23 · [솔라 교감과 나리 공개 후 재검사](sources-2026-12-21.md#qa78-review) · [QA 해결 이력](qa-2026-12.md)
 
-2026-12-23 · [공개 78 · 나리 임무 개편](release-history.md#public78) · [공개판 검증](sources.md#nari-public78)
+2026-12-23 · [공개 78 · 나리 임무 개편](release-history.md#public78) · [공개판 검증](sources-2026-12-21.md#nari-public78)
 
 - 2026-12-23 · [세 요정 모션 3단계](design/fairies-motion-history.md#guide-review-3) 테스트판 적용 · [머리카락·날개·고리 비교하기](../docs/design-examples/guide-follow/index.html) · [확대 화면](design/fairies-art-history.md#guide-follow)
 
@@ -124,7 +125,7 @@
 
 - 2026-12-23 · [나리 5단계](nari-missions-history.md#nari-phase5) · [작은 화면 전후 비교](design/screens-history.md#nari-phase5) · 테스트판
 
-2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/fairies-motion-history.md#guide-review) · [나리 축하 화면](design/fairies-art-history.md#nari-clap) · [테스트판 결과](sources.md#guide-review)
+2026-12-23 · [요정 모션 6단계와 공개 전 점검표](design/fairies-motion-history.md#guide-review) · [나리 축하 화면](design/fairies-art-history.md#nari-clap) · [테스트판 결과](sources-2026-12-21.md#guide-review)
 
 - 2026-12-23 · [나리 4단계](nari-missions-history.md#nari-phase4) · [진행과 획득 화면](design/screens-history.md#nari-phase4) · 테스트판
 
@@ -132,21 +133,21 @@
 
 - 2026-12-23 · [나리 3단계 성장 추천](nari-missions-history.md#nari-phase3) · [강화와 지정 목표 유지 확인](log.md#nari-phase3) · 테스트판
 
-2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/fairies-art-history.md#lumi-return) · [검증 기록](sources.md#lumi-return)
+2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/fairies-art-history.md#lumi-return) · [검증 기록](sources-2026-12-21.md#lumi-return)
 
 - 2026-12-23 · [나리 2단계](nari-missions-history.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
 
-2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources.md#public76)
+2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources-2026-12-21.md#public76)
 
-2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/fairies-art-history.md#moa-gold) · [플레이 검증](sources.md#moa-gold)
+2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/fairies-art-history.md#moa-gold) · [플레이 검증](sources-2026-12-21.md#moa-gold)
 
-2026-12-23 · [나리 퀘스트 1단계 설계 검토](nari-missions-history.md#nari-plan-1) · [100레벨 분기 점검](sources.md#nari-plan-1)
+2026-12-23 · [나리 퀘스트 1단계 설계 검토](nari-missions-history.md#nari-plan-1) · [100레벨 분기 점검](sources-2026-12-21.md#nari-plan-1)
 
 2026-12-23 · [방에서 만나는 세 요정 적용 제안](design/fairies-art-history.md#guide-room) · [여섯 상황 재생](../docs/design-examples/guide-room/index.html)
 
 2026-12-23 · [세 요정의 감정색과 별 반짝임](design/fairies-art-history.md#guide-light) · [동작 비교](../docs/design-examples/guide-gestures/index.html?v=light-1)
 
-2026-12-23 · [공개 75 · 모바일 별 선택 버튼](release-history.md#public75) · [QA-026·028 확인](sources.md#public75)
+2026-12-23 · [공개 75 · 모바일 별 선택 버튼](release-history.md#public75) · [QA-026·028 확인](sources-2026-12-21.md#public75)
 
 2026-12-23 · [루미의 눈과 볼터치 수정](../docs/design-examples/guide-gestures/lumi-poses.png) · [동작 재생](../docs/design-examples/guide-gestures/index.html?v=lumi-2)
 
@@ -166,61 +167,61 @@
 
 2026-12-23 · [모아의 손목 경계 수정 전후](design/fairies-art-history.md#moa-gestures) · [동작 확인](../docs/design-examples/moa-gestures/index.html?v=continuous-arm-1)
 
-2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources.md#public74)
+2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources-2026-12-21.md#public74)
 
 2026-12-23 · [모아 손짓과 몸짓 8종](design/fairies-art-history.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)
 
 2026-12-23 · [세 요정의 기본 원화와 성격](design/fairies-art-history.md#fairy-moods) · [표정 도감 24종](../docs/design-examples/fairy-moods/index.html)
 
-2026-12-23 · [별과 골드의 움직임, 수령과 팝업 점검](sources.md#play1223) · [QA 진행 목록](qa.md#issues)
+2026-12-23 · [별과 골드의 움직임, 수령과 팝업 점검](sources-2026-12-21.md#play1223) · [QA 진행 목록](qa.md#issues)
 
 2026-12-23 · [세 요정 원화](design/fairies-art-history.md#fairy-soft) · [움직임 비교와 느린 재생](../docs/design-examples/fairy-motion/index.html)
 
-2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/fairies-art-history.md#moa-comet) · [한영 테스트 화면](sources.md#moa-comet)
+2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/fairies-art-history.md#moa-comet) · [한영 테스트 화면](sources-2026-12-21.md#moa-comet)
 
-2026-12-23 · [공개 77 · 별 모션과 보상 배치](release-history.md#public77) · [3-57 검증](sources.md#room357)
+2026-12-23 · [공개 77 · 별 모션과 보상 배치](release-history.md#public77) · [3-57 검증](sources-2026-12-21.md#room357)
 
-2026-12-23 · [3-56 아이폰 검증과 공개 범위](design/bond-history.md#room356) · [후보 파일과 실기기 기록](sources.md#room356)
+2026-12-23 · [3-56 아이폰 검증과 공개 범위](design/bond-history.md#room356) · [후보 파일과 실기기 기록](sources-2026-12-21.md#room356)
 
-2026-12-23 · [3-55 밀집 방 골드 배치](design/bond-history.md#room355) · [비교 화면과 검사](sources.md#room355)
+2026-12-23 · [3-55 밀집 방 골드 배치](design/bond-history.md#room355) · [비교 화면과 검사](sources-2026-12-21.md#room355)
 
-2026-12-23 · [3-54 공개 전 통합 검증](design/bond-history.md#room354) · [저장 왕복과 골드 위치](sources.md#room354)
+2026-12-23 · [3-54 공개 전 통합 검증](design/bond-history.md#room354) · [저장 왕복과 골드 위치](sources-2026-12-21.md#room354)
 
-2026-12-23 · [3-53 장시간 교감 검사](design/bond-history.md#room353) · [아이폰과 Chrome 원자료](sources.md#room353)
+2026-12-23 · [3-53 장시간 교감 검사](design/bond-history.md#room353) · [아이폰과 Chrome 원자료](sources-2026-12-21.md#room353)
 
-2026-12-23 · [3-52 밀집 방 교감 시작 시간 개선](design/bond-history.md#room352) · [교차 측정](sources.md#room352)
+2026-12-23 · [3-52 밀집 방 교감 시작 시간 개선](design/bond-history.md#room352) · [교차 측정](sources-2026-12-21.md#room352)
 
-2026-12-23 · [3-51 반짝이 수령에서 교감까지](design/bond-history.md#room351) · [밀집도별 검사](sources.md#room351)
+2026-12-23 · [3-51 반짝이 수령에서 교감까지](design/bond-history.md#room351) · [밀집도별 검사](sources-2026-12-21.md#room351)
 
-2026-12-23 · [3-50 반짝이를 흘린 별의 답례](design/bond-history.md#room350) · [수령 대상과 저장 검증](sources.md#room350)
+2026-12-23 · [3-50 반짝이를 흘린 별의 답례](design/bond-history.md#room350) · [수령 대상과 저장 검증](sources-2026-12-21.md#room350)
 
-2026-12-23 · [3-49 하루 반짝이 낙하와 안착](design/bond-history.md#room349) · [생성·재진입 검증](sources.md#room349)
+2026-12-23 · [3-49 하루 반짝이 낙하와 안착](design/bond-history.md#room349) · [생성·재진입 검증](sources-2026-12-21.md#room349)
 
-2026-12-23 · [3-48 별이 흘린 반짝이와 골드 분리](design/bond-history.md#room348) · [아이폰 및 저장 검증](sources.md#room348)
+2026-12-23 · [3-48 별이 흘린 반짝이와 골드 분리](design/bond-history.md#room348) · [아이폰 및 저장 검증](sources-2026-12-21.md#room348)
 
-2026-12-23 · [3-47 솔라 보상 거리와 연속 수령 개선](design/bond-history.md#room347) · [지연 입력 재현](sources.md#room347)
+2026-12-23 · [3-47 솔라 보상 거리와 연속 수령 개선](design/bond-history.md#room347) · [지연 입력 재현](sources-2026-12-21.md#room347)
 
-2026-12-23 · [3-46 공개 후보 통합 검증](design/bond-history.md#room346) · [보상 거리와 저장 호환성](sources.md#room346)
+2026-12-23 · [3-46 공개 후보 통합 검증](design/bond-history.md#room346) · [보상 거리와 저장 호환성](sources-2026-12-21.md#room346)
 
-2026-12-23 · [3-45 iPhone 별 교감 검증](design/bond-history.md#room345) · [연속 교감과 앱 복귀 기록](sources.md#room345)
+2026-12-23 · [3-45 iPhone 별 교감 검증](design/bond-history.md#room345) · [연속 교감과 앱 복귀 기록](sources-2026-12-21.md#room345)
 
-2026-12-23 · [3-44 화면 크기 변경 중 별 교감 유지](design/bond-history.md#room344) · [Safari 전후 비교와 보상 검사](sources.md#room344)
+2026-12-23 · [3-44 화면 크기 변경 중 별 교감 유지](design/bond-history.md#room344) · [Safari 전후 비교와 보상 검사](sources-2026-12-21.md#room344)
 
-2026-12-23 · [3-43 별 교감 공개 후보 점검](design/bond-history.md#room343) · [저장 호환성 및 iPhone 재검사](sources.md#room343)
+2026-12-23 · [3-43 별 교감 공개 후보 점검](design/bond-history.md#room343) · [저장 호환성 및 iPhone 재검사](sources-2026-12-21.md#room343)
 
 2026-12-23 · [세 요정의 원화와 모션 검토안](design/fairies-art-history.md#fairy-review) · [감정 7가지 비교](../docs/design-examples/fairies/index.html)
 
 2026-12-23 · [세 요정의 표정별 SVG 원화와 모아 변경 전후](design/fairies-art-history.md#fairy-originals)
 
-2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/fairies-art-history.md#fairy-bell) · [테스트판 검증](sources.md#fairy-bell)
+2026-12-23 · [모아의 금빛 종과 세 요정의 표정](design/fairies-art-history.md#fairy-bell) · [테스트판 검증](sources-2026-12-21.md#fairy-bell)
 
-2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/bond-history.md#room342) · [iPhone과 테스트판 결과](sources.md#room342)
+2026-12-23 · [3-42 같은 자리에서 연속 수령 방지](design/bond-history.md#room342) · [iPhone과 테스트판 결과](sources-2026-12-21.md#room342)
 
-2026-12-23 · [3-41 교감과 수령 통합 검증](design/bond-history.md#room341) · [연속 입력 재현과 성능 기록](sources.md#room341)
+2026-12-23 · [3-41 교감과 수령 통합 검증](design/bond-history.md#room341) · [연속 입력 재현과 성능 기록](sources-2026-12-21.md#room341)
 
-2026-12-23 · [3-40 선택 창과 별의 위치](design/bond-history.md#dock340) · [iPhone Safari 검증](sources.md#dock340)
+2026-12-23 · [3-40 선택 창과 별의 위치](design/bond-history.md#dock340) · [iPhone Safari 검증](sources-2026-12-21.md#dock340)
 
-2026-12-23 · [3-39 별 위 수령 버튼과 교감 후 복귀](design/bond-history.md#pickup339) · [QA-028 비교 화면](sources.md#qa028)
+2026-12-23 · [3-39 별 위 수령 버튼과 교감 후 복귀](design/bond-history.md#pickup339) · [QA-028 비교 화면](sources-2026-12-21.md#qa028)
 
 2026-12-23 · [별과 골드·반짝이 수령 위치](log.md#qa028)
 
@@ -247,7 +248,7 @@
 2026-12-22 · [공개 69](release-history.md#public69) · 첫 화면·정보량 정리(UX 14단계)
 2026-12-22 · [공개 68](release-history.md#public68) · 수첩 닫기 안내와 상단 재화 표시 수정
 
-2026-12-22 · [기획 제안 검토 자료](sources.md#balance1221-extra) · 부탁 보상 추정과 서울·먼 하늘 출발 화면 비교
+2026-12-22 · [기획 제안 검토 자료](sources-2026-12-21.md#balance1221-extra) · 부탁 보상 추정과 서울·먼 하늘 출발 화면 비교
 
 2026-12-20 · [공개 57](release-history.md#public57) · QA-008·011 해결, DEV 장면 영어 이름
 
@@ -271,14 +272,14 @@
 
 2026-12-20 · [QA-012 테스트판 수정](qa-2026-12.md#closed-qa-012-2026-12-20) · 도감 단서 줄바꿈
 
-2026-12-20 · [디자인 검사 QA-010~014 등록](sources.md#qa-design-1219)
+2026-12-20 · [디자인 검사 QA-010~014 등록](sources-2026-12-11.md#qa-design-1219)
 
 
 ### 12월 19일
 
-2026-12-19 · [공개 54 골드 수령과 영어 안내 검사](sources.md#qa-play-1219)
+2026-12-19 · [공개 54 골드 수령과 영어 안내 검사](sources-2026-12-11.md#qa-play-1219)
 
-2026-12-19 · [재화와 보상 점검표](qa.md#qa002) · [골드 검증 자료](sources.md#qa002-gold)
+2026-12-19 · [재화와 보상 점검표](qa.md#qa002) · [골드 검증 자료](sources-2026-12-11.md#qa002-gold)
 
 
 ### 12월 18일
@@ -287,31 +288,31 @@
 
 날짜 역순으로 새 문서와 검증 기록을 연결합니다. 상세 내용은 [변경 기록](log.md)을 참고하세요.
 
-2026-12-18 · [공개 54 · 글자 굵기](release-history.md#weight54) · [실사이트 재검증](sources.md#weight54)
+2026-12-18 · [공개 54 · 글자 굵기](release-history.md#weight54) · [실사이트 재검증](sources-2026-12-11.md#weight54)
 
 <a id="weight-tokens"></a>
 
-2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing-history.md#weight-tokens) · [계산값 비교](sources.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)
+2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing-history.md#weight-tokens) · [계산값 비교](sources-2026-12-11.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)
 
 <a id="notice53"></a>
 
-2026-12-18 · [공개 53 · Lv.6 첫 안내 가림 개선](release-history.md#notice53) · [공개 화면 검증](sources.md#notice53)
+2026-12-18 · [공개 53 · Lv.6 첫 안내 가림 개선](release-history.md#notice53) · [공개 화면 검증](sources-2026-12-11.md#notice53)
 
 <a id="mature-note"></a>
 
-2026-12-18 · [Lv.6 첫 안내와 말풍선 가림 개선](design/screens-history.md#mature-note) · [테스트판 검증](sources.md#mature-note)
+2026-12-18 · [Lv.6 첫 안내와 말풍선 가림 개선](design/screens-history.md#mature-note) · [테스트판 검증](sources-2026-12-11.md#mature-note)
 
 <a id="bond50"></a>
 
-2026-12-18 · [공개 50 · 별 50종의 나흘간 교감과 친구 대화](release-history.md#bond50) · [공개 화면 확인](sources.md#bond50)
+2026-12-18 · [공개 50 · 별 50종의 나흘간 교감과 친구 대화](release-history.md#bond50) · [공개 화면 확인](sources-2026-12-11.md#bond50)
 
 <a id="bond11"></a>
 
-2026-12-18 · [11단계 · 별 50종 일상과 친구 대화 테스트](dust-growth-history.md#bond11) · [검증 기록](sources.md#bond11)
+2026-12-18 · [11단계 · 별 50종 일상과 친구 대화 테스트](dust-growth-history.md#bond11) · [검증 기록](sources-2026-12-11.md#bond11)
 
 <a id="economy1010"></a>
 
-2026-12-18 · [공개 49 · 마지막 선물 재료 선택](release-history.md#economy1010) · [한영 화면 검증](sources.md#economy1010)
+2026-12-18 · [공개 49 · 마지막 선물 재료 선택](release-history.md#economy1010) · [한영 화면 검증](sources-2026-12-11.md#economy1010)
 
 <a id="economy109"></a>
 
@@ -319,21 +320,21 @@
 
 <a id="economy108"></a>
 
-2026-12-18 · [10-8 테스트판 원정·재화 검증](currency-adventure-history.md#economy108) · [모바일과 저장 검증](sources.md#economy108) · [공개 전 판단](ux-roadmap-history.md#economy108)
+2026-12-18 · [10-8 테스트판 원정·재화 검증](currency-adventure-history.md#economy108) · [모바일과 저장 검증](sources-2026-12-11.md#economy108) · [공개 전 판단](ux-roadmap-history.md#economy108)
 
-2026-12-18 · [10-7 경제 개선 최종 제안 · 검토 중](currency-adventure-history.md#economy107) · [실행 자료](sources.md#economy107) · [적용 전 확인 순서](ux-roadmap-history.md#economy107)
+2026-12-18 · [10-7 경제 개선 최종 제안 · 검토 중](currency-adventure-history.md#economy107) · [실행 자료](sources-2026-12-11.md#economy107) · [적용 전 확인 순서](ux-roadmap-history.md#economy107)
 
-2026-12-18 · [10-6 지정 원정·반복 탐험 보상 비교](currency-adventure-history.md#economy106) · [88종 완성 후 반복](monthly-constellations-history.md#economy106) · [실행 자료](sources.md#economy106)
+2026-12-18 · [10-6 지정 원정·반복 탐험 보상 비교](currency-adventure-history.md#economy106) · [88종 완성 후 반복](monthly-constellations-history.md#economy106) · [실행 자료](sources-2026-12-11.md#economy106)
 
-2026-12-18 · [10-5 확장·강화 비용과 장식·선물 재료](currency-adventure-history.md#economy105) · [가격 검산과 장기 비교 자료](sources.md#economy105)
+2026-12-18 · [10-5 확장·강화 비용과 장식·선물 재료](currency-adventure-history.md#economy105) · [가격 검산과 장기 비교 자료](sources-2026-12-11.md#economy105)
 
-2026-12-18 · [10-4 탐험 효율·생산 손실·선호 선물](currency-adventure-history.md#economy104) · [비교 코드와 원자료](sources.md#economy104)
+2026-12-18 · [10-4 탐험 효율·생산 손실·선호 선물](currency-adventure-history.md#economy104) · [비교 코드와 원자료](sources-2026-12-11.md#economy104)
 
-2026-12-18 · [10-3 골드·반짝이 조정안 비교](currency-adventure-history.md#economy103) · [810개 저장과 원자료](sources.md#economy103)
+2026-12-18 · [10-3 골드·반짝이 조정안 비교](currency-adventure-history.md#economy103) · [810개 저장과 원자료](sources-2026-12-11.md#economy103)
 
-2026-12-18 · [10-2 접속·성장 속도별 30·90·180일 수급](currency-adventure-history.md#economy102) · [실행 조건·675행 자료](sources.md#economy102)
+2026-12-18 · [10-2 접속·성장 속도별 30·90·180일 수급](currency-adventure-history.md#economy102) · [실행 조건·675행 자료](sources-2026-12-11.md#economy102)
 
-2026-12-18 · [10-1 공개 47 골드·반짝이·재료 15종 획득과 소비](currency-adventure-history.md#economy101) · [검증 근거](sources.md#economy101)
+2026-12-18 · [10-1 공개 47 골드·반짝이·재료 15종 획득과 소비](currency-adventure-history.md#economy101) · [검증 근거](sources-2026-12-11.md#economy101)
 
 2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions-history.md#growth98) · [9-8 공개판 검증](log-2026-12-11.md#growth98) · [배포 근거](release-history.md#growth98)
 
@@ -341,9 +342,9 @@
 
 2026-12-18 · [9-6 나리 별 단서와 보관함 합치기 검증](nari-missions-history.md#growth96) · [테스트판 화면 기준](design/screens-history.md#growth96)
 
-2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth-history.md#growth95) · [나리 추천 설계안](nari-missions-history.md#growth95) · [분석 근거](sources.md#growth95)
+2026-12-18 · [9-5 보관한 별로 첫 이야기 열기](dust-growth-history.md#growth95) · [나리 추천 설계안](nari-missions-history.md#growth95) · [분석 근거](sources-2026-12-11.md#growth95)
 
-2026-12-18 · [9단계 장기 성장 비교](dust-growth-history.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap-history.md#growth9)
+2026-12-18 · [9단계 장기 성장 비교](dust-growth-history.md#growth9) · [실행 조건·240행 원자료](sources-2026-12-11.md#growth9) · [후속 검토](ux-roadmap-history.md#growth9)
 
 2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations-history.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap-history.md#ux-8-9)
 
@@ -473,9 +474,9 @@
 
 - [작은 쉼터의 기억 · 튜토리얼](shelter-tutorial.md) · [기존 원고 5편](shelter-tutorial.md#original-shelter-tutorial) · [은하계 성장 이야기](galaxy-stories.md) · [기존 원고 11편](galaxy-stories-history.md#original-galaxy-stories) · [Lv.1~100 신규 원고 검토본](galaxy-stories-history.md#level-story-draft-20261213) · [작업 기록](log-2026-12-11.md#shelter-story-20261213)
 
-- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens-history.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components-history.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources.md#growth-map-focus-20261213)
+- [은하계 성장 지도 정보 우선순위 · 공개 반영](design/screens-history.md#growth-map-focus-20261213) · [공통 컴포넌트](design/components-history.md#growth-map-focus-components-20261213) · [현행 공개 은하계](design/public-galaxy-20261212.md) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) · [근거](sources-2026-12-11.md#growth-map-focus-20261213)
 
-- [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions-history.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213) · [근거](sources.md#empty-galaxy-nari-20261213)
+- [빈 은하계 나리 추천 정합성 · 공개 반영/실화면 검증](nari-missions-history.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213) · [근거](sources-2026-12-11.md#empty-galaxy-nari-20261213)
 
 - [함께한 별의 추억·성장 완료 별 상세 디자인 통일 · 공개 반영](design/screens-history.md#farewell-memories-20261213) · [공통 컴포넌트](design/components-history.md#farewell-memories-20261213) · [공개 검증](log-2026-12-11.md#farewell-memories-public-20261213) · [테스트 기록](log-2026-12-11.md#farewell-memories-20261213)
 
@@ -488,9 +489,9 @@
 - [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens-history.md#map56) · [공통 이동 버튼](design/components-history.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
 - [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens-history.md#map56) · [공개 검증](log-2026-12-11.md#map-layout-public-20261212) · [테스트 기록](log-2026-12-11.md#map-layout-20261212)
 
-- [5-12 최종 통합 검증 및 공개 배포](log-2026-12-11.md#public-integrated-20261212) · [배포 이력](release-history.md#public-integrated-20261212) · [근거](sources.md#public-integrated-20261212)
+- [5-12 최종 통합 검증 및 공개 배포](log-2026-12-11.md#public-integrated-20261212) · [배포 이력](release-history.md#public-integrated-20261212) · [근거](sources-2026-12-11.md#public-integrated-20261212)
 
-- [5-11 반복 플레이와 저장 회귀](save-release-history.md#perf511) · [검증 결과](log-2026-12-11.md#perf511) · [재실행 방법](sources.md#perf511)
+- [5-11 반복 플레이와 저장 회귀](save-release-history.md#perf511) · [검증 결과](log-2026-12-11.md#perf511) · [재실행 방법](sources-2026-12-11.md#perf511)
 
 - [5-10 도감 필터와 나리 팝업](design/motion-history.md#perf510) · [테스트판 확인 및 측정](log-2026-12-11.md#perf510)
 
@@ -498,25 +499,25 @@
 
 - [5-8 모듈 캐시 정리](save-release-history.md#perf58) · [검증 결과](log-2026-12-11.md#perf58)
 
-- [5-7 성능 및 공개 준비](save-release-history.md#perf57) · [검증 결과](log-2026-12-11.md#perf57) · [비교 기준](sources.md#perf57)
+- [5-7 성능 및 공개 준비](save-release-history.md#perf57) · [검증 결과](log-2026-12-11.md#perf57) · [비교 기준](sources-2026-12-11.md#perf57)
 
 - [5-6 공통 컴포넌트·토큰 보완](design/components-history.md#shared56) · [화면별 적용](design/screens-history.md#shared56) · [검증](log-2026-12-11.md#shared56)
 
 - [5-6 은하계 성장 지도 공통 컴포넌트](design/screens-history.md#map56) · [검증](log-2026-12-11.md#map56)
 
-- [5-5 화면·문구 3건 수정 완료](open-questions-history.md#audit55) · [검증](log-2026-12-11.md#audit55) · [근거](sources.md#audit55)
+- [5-5 화면·문구 3건 수정 완료](open-questions-history.md#audit55) · [검증](log-2026-12-11.md#audit55) · [근거](sources-2026-12-11.md#audit55)
 
 - [모아 영입가 변경](currency-adventure-history.md#growth54) · [5-4 성장과 이야기 간격](dust-growth-history.md#growth54) · [검토 제안](open-questions-history.md#growth54) · [검증](log-2026-12-11.md#growth54)
 
 - [5-3 경제 시뮬레이션](currency-adventure-history.md#audit53) · [제안](open-questions-history.md#audit53) · [검증](log-2026-12-11.md#audit53)
 
-- [5-2 동시 저장과 보상 오류 수정](save-release-history.md#lock52) · [테스트판 검증](log-2026-12-11.md#lock52) · [수정 근거](sources.md#lock52)
+- [5-2 동시 저장과 보상 오류 수정](save-release-history.md#lock52) · [테스트판 검증](log-2026-12-11.md#lock52) · [수정 근거](sources-2026-12-11.md#lock52)
 
-- [5-2 저장·보상 안정성 점검](open-questions-history.md#audit52) · [복구 및 수령 검증](log-2026-12-11.md#audit52) · [기준 버전](sources.md#audit52)
+- [5-2 저장·보상 안정성 점검](open-questions-history.md#audit52) · [복구 및 수령 검증](log-2026-12-11.md#audit52) · [기준 버전](sources-2026-12-11.md#audit52)
 
 - [5-1 후속 수정과 공간 정책](log-2026-12-11.md#sync52) · [저장 충돌](save-release-history.md#sync52) · [친구와 합치기](dust-growth-history.md#sync52) · [반짝이](currency-adventure-history.md#sync52) · [손님과 가구](room-furniture-history.md#sync52)
 
-- [5-1 정책 대조와 오류 재현](open-questions-history.md#audit51) · [검증 기록](log-2026-12-11.md#audit51) · [기준 버전](sources.md#audit51)
+- [5-1 정책 대조와 오류 재현](open-questions-history.md#audit51) · [검증 기록](log-2026-12-11.md#audit51) · [기준 버전](sources-2026-12-11.md#audit51)
 
 - [4-8 나만의 별자리](room-furniture-history.md#sky48) · [화면](design/screens-history.md#sky48) · [검증](log-2026-12-11.md#sky48)
 
@@ -885,7 +886,7 @@
 
 **[5-3 · 두 번의 밤](stellar-life-backlog.md#thread-5-3)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-3/night.html)
 
-**[5-2 · 수집과 애착의 개발 우선순위](stellar-life-backlog.md#thread-5-2)** · [공개판 기록 검사](sources.md#stellar-5-2)
+**[5-2 · 수집과 애착의 개발 우선순위](stellar-life-backlog.md#thread-5-2)** · [공개판 기록 검사](sources-2026-12-21.md#stellar-5-2)
 
 **[엽서 디자인 유지 결정](stellar-life-backlog.md#postcard-design)** · [공개판 엽서를 적용한 통합 홈 HTML](../raw/2026-12-24-stellar-postcards/home-postcards.html)
 
@@ -913,7 +914,7 @@
 
 **[3-2~3-8 실험 결과 · 기존 수집형 게임에 가져갈 경험](stellar-life-backlog.md#thread-3-8)**
 
-[처음부터 3-1까지의 인수인계](stellar-life-backlog.md#thread-3-1) · [통합 HTML과 측정 자료](sources.md#stellar-playtest)
+[처음부터 3-1까지의 인수인계](stellar-life-backlog.md#thread-3-1) · [통합 HTML과 측정 자료](sources-2026-12-21.md#stellar-playtest)
 
 [Orca 인수인계와 체험 순서](stellar-life-backlog.md#prototype-handoff) · [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)
 
@@ -1041,7 +1042,7 @@
 
 - 우주 배경 1~6단계 · 공개 70
 
-  [1단계 · 레벨 테마와 날씨](design/color-history.md#sky-horizon) · [여섯 별과 다섯 하늘 비교 · 지평선 빛 조정](../docs/design-examples/solar/horizon.html) · [2단계 · 지평선과 별의 자리](design/color-history.md#sky-room) · [은하계 홈 비교](../docs/design-examples/solar/sky-room.html) · [3단계 · 우주의 깊이](design/color-history.md#sky-depth) · [배경 질감 비교](../docs/design-examples/solar/sky-depth.html) · [4단계 · 레벨에 따라 물드는 하늘](design/color-history.md#sky-tiers) · [열 가지 테마 비교](../docs/design-examples/solar/sky-tiers.html) · [5단계 · 별빛 공방과 레벨의 빛](design/color-history.md#sky-studio) · [공방 배경 36조합 비교](../docs/design-examples/solar/sky-studio.html) · [6단계 · 은하계 홈과 공방 공개 70](design/color-history.md#sky-live) · [검증](sources.md#sky-live-source)
+  [1단계 · 레벨 테마와 날씨](design/color-history.md#sky-horizon) · [여섯 별과 다섯 하늘 비교 · 지평선 빛 조정](../docs/design-examples/solar/horizon.html) · [2단계 · 지평선과 별의 자리](design/color-history.md#sky-room) · [은하계 홈 비교](../docs/design-examples/solar/sky-room.html) · [3단계 · 우주의 깊이](design/color-history.md#sky-depth) · [배경 질감 비교](../docs/design-examples/solar/sky-depth.html) · [4단계 · 레벨에 따라 물드는 하늘](design/color-history.md#sky-tiers) · [열 가지 테마 비교](../docs/design-examples/solar/sky-tiers.html) · [5단계 · 별빛 공방과 레벨의 빛](design/color-history.md#sky-studio) · [공방 배경 36조합 비교](../docs/design-examples/solar/sky-studio.html) · [6단계 · 은하계 홈과 공방 공개 70](design/color-history.md#sky-live) · [검증](sources-2026-12-21.md#sky-live-source)
 
 - [별 교감](design/bond.md)
 

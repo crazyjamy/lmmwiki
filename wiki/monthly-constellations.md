@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · 공개 83 코드
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 [이야기 적립](https://github.com/crazyjamy/dustgame/blob/52efc69/web/monthly-sky.mjs) · [관측 조건](https://github.com/crazyjamy/dustgame/blob/52efc69/web/constellation.mjs) · [원고 데이터](https://github.com/crazyjamy/dustgame/blob/52efc69/web/monthly-story-data.mjs). [대조 기록](sources.md#sky-guide)
+- 출처: 공개판 [이야기 적립](https://github.com/crazyjamy/dustgame/blob/52efc69/web/monthly-sky.mjs) · [관측 조건](https://github.com/crazyjamy/dustgame/blob/52efc69/web/constellation.mjs) · [원고 데이터](https://github.com/crazyjamy/dustgame/blob/52efc69/web/monthly-story-data.mjs). [대조 기록](sources-2026-12-21.md#sky-guide)
 
 <a id="current-preview"></a>
 

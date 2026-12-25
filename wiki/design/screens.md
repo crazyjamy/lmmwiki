@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-24 · [공개 81](../release-history.md#public81). 위젯은 2026-12-02 공개 기준
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 [화면 코드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust.mjs) · [대조 기록](../sources.md#screens-guide)
+- 출처: 공개판 [화면 코드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust.mjs) · [대조 기록](../sources-2026-12-21.md#screens-guide)
 
 <a id="current-preview"></a>
 

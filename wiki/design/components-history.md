@@ -84,10 +84,10 @@
 | 화면 상단에 고정됐을 때 | `--color-glass-overlay`와 `--glass-backdrop`으로 목록 글자를 가림 | 불투명한 `--color-surface-page` 적용, 흐림 끔 |
 
 - 탭 글자는 14px, 터치 높이는 최소 48px로 둔다. 480px 이하에서는 세 칸을 같은 너비로 나누고 아이콘을 글자 위에 둔다. 첫 콘텐츠까지 16px을 띄운다. 좌우 방향키로 이동하고 Home과 End로 처음과 끝을 선택한다.
-- 미획득 설치물의 본문과 화살표는 획득 퀘스트를 연다. 작은 이야기는 목록에서 [별도 책 버튼으로 바로 연다](../sources.md#shop-story-keep). 책 버튼은 44×44px로 두고 본문에서 8px 띄운다.
-- 별빛 공방 입구는 현재 공간의 지평선을 보여 준다. 지평선 위에 [공통 카드 테두리](../sources.md#shop-cover-edge)를 표시한다. 안쪽 1px, 불투명도 5%, 모서리 반경 16px을 유지한다. 공방 배경을 장착하면 레벨 빛을 30%로 낮춘다. Lv.10 전에는 성장 지도를, 해금 후에는 공방을 연다.
+- 미획득 설치물의 본문과 화살표는 획득 퀘스트를 연다. 작은 이야기는 목록에서 [별도 책 버튼으로 바로 연다](../sources-2026-12-21.md#shop-story-keep). 책 버튼은 44×44px로 두고 본문에서 8px 띄운다.
+- 별빛 공방 입구는 현재 공간의 지평선을 보여 준다. 지평선 위에 [공통 카드 테두리](../sources-2026-12-21.md#shop-cover-edge)를 표시한다. 안쪽 1px, 불투명도 5%, 모서리 반경 16px을 유지한다. 공방 배경을 장착하면 레벨 빛을 30%로 낮춘다. Lv.10 전에는 성장 지도를, 해금 후에는 공방을 연다.
 
-[탭 상태별 화면](screens-history.md#shop-tabs-clear) · [설치물과 공방 비교](screens-history.md#shop-horizon) · [통합 점검](../sources.md#shop-guide-check)
+[탭 상태별 화면](screens-history.md#shop-tabs-clear) · [설치물과 공방 비교](screens-history.md#shop-horizon) · [통합 점검](../sources-2026-12-21.md#shop-guide-check)
 
 ### 키보드 조작 · 공개 60 확인
 
@@ -97,7 +97,7 @@
 | 탭 목록 | Home · End | 처음·마지막 탭을 선택한다. 비활성 탭은 건너뛴다. |
 | 은하계의 설치물(포커스된 상태) | Alt + ← → ↑ ↓ | 한 번에 화면의 2%씩 옮기고 바로 저장한다. 배치 모드가 아니어도 동작하며, Alt 없이 방향키만 누르면 움직이지 않는다. |
 
-공개 60 한국어·영어 1280×800 Chrome에서 확인했다. 작은 상점 탭에서 End는 탐험 재료, Home은 은하계 꾸미기, 처음 탭에서 ←는 탐험 재료로 넘어갔다. 태양풍 감지기는 Alt+→ 3회와 Alt+↑ 1회 뒤 화면 좌표가 (44, 37.2)에서 (50, 35.1)로 바뀌었고 새로고침 뒤에도 유지됐다. 코드상 별(`data-room-item="dust"`)에도 같은 단축키가 연결되어 있지만 이번에는 설치물만 확인했다. [탭 코드](https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L343-L351) · [이동 코드](https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L2089-L2092) · [검증](../sources.md#qa006) · [QA-006](../qa-2026-12.md)
+공개 60 한국어·영어 1280×800 Chrome에서 확인했다. 작은 상점 탭에서 End는 탐험 재료, Home은 은하계 꾸미기, 처음 탭에서 ←는 탐험 재료로 넘어갔다. 태양풍 감지기는 Alt+→ 3회와 Alt+↑ 1회 뒤 화면 좌표가 (44, 37.2)에서 (50, 35.1)로 바뀌었고 새로고침 뒤에도 유지됐다. 코드상 별(`data-room-item="dust"`)에도 같은 단축키가 연결되어 있지만 이번에는 설치물만 확인했다. [탭 코드](https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L343-L351) · [이동 코드](https://github.com/crazyjamy/dustgame/blob/1d59cc4/web/dust.mjs#L2089-L2092) · [검증](../sources-2026-12-21.md#qa006) · [QA-006](../qa-2026-12.md)
 
 ### 가구 강화와 나리의 별의 부탁
 
@@ -621,7 +621,7 @@
 
 ### 설정에서 연 팝업의 뒤로가기 · 공개 기준
 
-2026-12-04 · 공개 빌드 **1.13.81-fa0d4e34**. [공개판 확인 기록](../sources.md#settings-navigation-public)
+2026-12-04 · 공개 빌드 **1.13.81-fa0d4e34**. [공개판 확인 기록](../sources-2026-12-01.md#settings-navigation-public)
 
 ‘소리와 화면 효과’는 설정 목록의 스피커 행을 눌러 별도 팝업에서 연다. ‘게임 사용법 · 처음 안내’와 같은 공통 크기를 쓰며 효과음·음량·움직임·반짝이 설정은 조작할 때 저장한다.
 
@@ -635,11 +635,11 @@
 | 설정 → 은하계 성장 지도 → 이야기 | 이야기에서 성장 지도로, 성장 지도에서 설정으로 한 단계씩 돌아간다. |
 | 설정 → 불러오기·이전 기록 복구 미리보기·새로 시작 확인 | 설정으로 돌아간다. 변경은 별도의 확인 버튼으로 실행한다. |
 
-첫 방문 안내에는 닫기를 제공한다. 별 상세에서 연 골드 안내는 [팝업 헤더 기준](components.md#dialog-navigation)을 따른다. [설정 탐색 확인 기록](../sources.md#settings-popup-back-test) · [설치물 효과표 확인 기록](../sources.md#furniture-effects-popup-test)
+첫 방문 안내에는 닫기를 제공한다. 별 상세에서 연 골드 안내는 [팝업 헤더 기준](components.md#dialog-navigation)을 따른다. [설정 탐색 확인 기록](../sources-2026-12-01.md#settings-popup-back-test) · [설치물 효과표 확인 기록](../sources-2026-12-01.md#furniture-effects-popup-test)
 
 ### 설정의 공통 목록 행 · 공개 기준
 
-2026-12-09 · 공개 빌드 **1.13.81**. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/f66e47a72a35745f4491c4a3f71b3e86ff421ca3) · 이전 검증: [2026-12-04](../sources.md#settings-ui-public)
+2026-12-09 · 공개 빌드 **1.13.81**. [공개 커밋](https://github.com/crazyjamy/dustgame/commit/f66e47a72a35745f4491c4a3f71b3e86ff421ca3) · 이전 검증: [2026-12-04](../sources-2026-12-01.md#settings-ui-public)
 
 상단 바로가기, 하단 도움말, ‘나의 별 기록’은 같은 목록 행을 사용한다. 공개판의 ‘라이선스와 출처’와 ‘개인정보 처리방침’도 같은 정렬을 쓰며, 개인정보 처리방침은 링크로 연다. 한 묶음에 배경을 한 번만 두고, 24px 아이콘 영역 다음에 항목명을 왼쪽으로 정렬한다. 행 전체의 최소 터치 높이는 44px이다. 그룹 안쪽 16px에 아이콘을 맞추고, 클릭 영역은 양옆으로 8px씩 넓힌다. 항목명이 길면 줄바꿈한다.
 
@@ -650,7 +650,7 @@
 | 언어 바꾸기 | 행 오른쪽에 현재 언어를 표시하고, 선택 목록에서 언어를 바꾼다. |
 | 복구·새로 시작 | 복구 기록이 있으면 ‘이전 기록 복구’를 표시한다. ‘새로운 은하계에서 시작’은 주의 색으로 구별하고 확인 화면을 거친다. |
 
-구현은 설정의 버튼을 만드는 `settingsAction`과 아이콘·항목명·보조 아이콘을 배치하는 `settingsRowContent`를 공유한다. 설정 하위 팝업을 여는 버튼은 `settingsPage`와 연결하고, 언어 선택은 연결된 `label`과 `select`를 사용한다. [글자 크기](type-spacing-history.md#settings-guide-type) · [확인 기록](../sources.md#settings-ui-test)
+구현은 설정의 버튼을 만드는 `settingsAction`과 아이콘·항목명·보조 아이콘을 배치하는 `settingsRowContent`를 공유한다. 설정 하위 팝업을 여는 버튼은 `settingsPage`와 연결하고, 언어 선택은 연결된 `label`과 `select`를 사용한다. [글자 크기](type-spacing-history.md#settings-guide-type) · [확인 기록](../sources-2026-12-01.md#settings-ui-test)
 
 ### 게임 사용법 및 첫 방문 안내 UX · 공개판
 
@@ -662,13 +662,13 @@ FAQ식 목차·카드형 목록은 사용하지 않는다. 첫 방문과 설정�
 
 ### 처음 안내 다시 보기 · 공개 기준
 
-2026-12-04 · 공개 빌드 **1.13.81-24410ed1**. [공개판 검증](../sources.md#settings-ui-public)
+2026-12-04 · 공개 빌드 **1.13.81-24410ed1**. [공개판 검증](../sources-2026-12-01.md#settings-ui-public)
 
 설정에서 여는 ‘처음 안내 다시 보기’는 탐험 수첩·나리 임무·별 조합과 같은 크기를 쓴다. 화면 너비와 배포 버전별 값은 [팝업 크기 기준](components.md#reading-dialog-size)을 따른다. 다섯 장을 넘기는 동안 제목과 하단 탐색 영역의 위치가 일정하며, 내용이 길면 해당 장의 본문을 스크롤한다.
 
 처음 안내와 다시 보기에서 진행 표시는 지름 8px인 원 다섯 개를 6px 간격으로 배치한다. 현재 장은 연한 파란색으로 채우고 나머지는 윤곽선만 그린다. 점의 폭과 위치는 고정한다. 다시 보기에서는 점 양옆에 이전·다음 화살표를 둔다. 첫 장은 다음만, 마지막 장은 이전만 표시한다. 화살표 아이콘은 20px, 터치 영역은 44×44px이다. 화면 읽기용 이름은 선택한 언어로 제공한다. 다시 보기의 어느 장에서든 헤더 왼쪽 화살표로 설정에 돌아가거나 오른쪽 닫기 버튼으로 게임에 돌아간다. 첫 방문 안내에서는 시작·건너뛰기를 제공한다. 최신 페이지 구성과 상세 기준은 [게임 사용법 및 첫 방문 안내 UX](components.md#first-visit-guide)를 따른다.
 
-[공개판 확인 기록](../sources.md#settings-ui-public) · [테스트판 확인 기록](../sources.md#welcome-replay-test)
+[공개판 확인 기록](../sources-2026-12-01.md#settings-ui-public) · [테스트판 확인 기록](../sources-2026-12-01.md#welcome-replay-test)
 
 <a id="comp-sec-607"></a>
 

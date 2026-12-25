@@ -21,7 +21,7 @@
 
 ### 우주 배경 6단계 · 은하계 홈과 공방 공개 70
 
-[2026-12-22 공개 70 적용](../release-history.md#public70)　[변경 코드](https://github.com/crazyjamy/dustgame/commit/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a) · [5단계 조합 비교](#sky-studio) · [검사 근거](../sources.md#sky-live-source)
+[2026-12-22 공개 70 적용](../release-history.md#public70)　[변경 코드](https://github.com/crazyjamy/dustgame/commit/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a) · [5단계 조합 비교](#sky-studio) · [검사 근거](../sources-2026-12-21.md#sky-live-source)
 
 [첫빛 성단](../../docs/design-examples/solar/sky-live/start.png) · [공방 미리보기](../../docs/design-examples/solar/sky-live/preview.png) · [푸른 일식 적용](../../docs/design-examples/solar/sky-live/eclipse.png) · [별 50마리](../../docs/design-examples/solar/sky-live/dense.png)
 
@@ -36,7 +36,7 @@
 
 ### 우주 배경 5단계 · 별빛 공방과 레벨의 빛
 
-**2026-12-22 검토안 · 게임 미적용**　[공방 배경과 레벨 빛 비교하기](../../docs/design-examples/solar/sky-studio.html) · [4단계 레벨별 하늘](#sky-tiers) · [공간별 꾸미기](../room-furniture-history.md#style47) · [자료와 검사](../sources.md#sky-studio-source)
+**2026-12-22 검토안 · 게임 미적용**　[공방 배경과 레벨 빛 비교하기](../../docs/design-examples/solar/sky-studio.html) · [4단계 레벨별 하늘](#sky-tiers) · [공간별 꾸미기](../room-furniture-history.md#style47) · [자료와 검사](../sources-2026-12-21.md#sky-studio-source)
 
 **추천안**　기본 배경은 4단계의 레벨 빛을 그대로 쓴다. 공방 배경을 고르면 레벨 고유색의 빛과 윤곽선만 30%로 낮춘다. 공통 대기, 지평선 높이 57%, 캐릭터의 색과 밝기는 고정한다. 30%는 위키에서 비교하기 위한 기본값이며 게임 설정이나 확정 수치가 아니다.
 
@@ -61,7 +61,7 @@
 
 ### 우주 배경 4단계 · 레벨에 따라 물드는 하늘
 
-**2026-12-22 검토안 · 게임 미적용**　[열 가지 하늘 비교하기](../../docs/design-examples/solar/sky-tiers.html) · [3단계 질감](#sky-depth) · [원본과 검사](../sources.md#sky-tiers-source)
+**2026-12-22 검토안 · 게임 미적용**　[열 가지 하늘 비교하기](../../docs/design-examples/solar/sky-tiers.html) · [3단계 질감](#sky-depth) · [원본과 검사](../sources-2026-12-21.md#sky-tiers-source)
 
 레벨이 오르면 지평선에 번지는 빛의 위치와 색이 달라진다. 하늘의 어두운 여백, 먼 별과 별가루의 위치, 지평선 높이 57%는 고정했다. 게임의 테마 이름과 강조색을 가져와 지평선에 쓸 색과 빛의 폭을 조정했다. **기존 왼쪽 빛**을 켜면 그 구간의 강조색이 왼쪽에도 비친다. 기본은 끔이다.
 
@@ -88,7 +88,7 @@
 
 ### 우주 배경 3단계 · 우주의 깊이
 
-**2026-12-22 검토안 · 게임 미적용**　[2단계와 3단계 비교하기](../../docs/design-examples/solar/sky-depth.html) · [지평선 높이 비교](#sky-room) · [측정과 출처](../sources.md#sky-depth-source)
+**2026-12-22 검토안 · 게임 미적용**　[2단계와 3단계 비교하기](../../docs/design-examples/solar/sky-depth.html) · [지평선 높이 비교](#sky-room) · [측정과 출처](../sources-2026-12-21.md#sky-depth-source)
 
 ② 고요한 우주에 지평선을 위에서 57%에 두고, 행성 위쪽에만 질감을 더했다. 배경의 빛을 연하게 조정한 1단계의 대기 색과 밝기 설정을 이어 쓴다. 공개 68의 캐릭터·가구·화면 요소는 양쪽이 같다.
 
@@ -106,7 +106,7 @@
 
 ### 우주 배경 2단계 · 지평선과 별의 자리
 
-**2026-12-22 검토안 · 게임 미적용**　[은하계 홈 비교하기](../../docs/design-examples/solar/sky-room.html) · [1단계 색과 빛](#sky-horizon) · [캡처와 검사 근거](../sources.md#sky-room-source)
+**2026-12-22 검토안 · 게임 미적용**　[은하계 홈 비교하기](../../docs/design-examples/solar/sky-room.html) · [1단계 색과 빛](#sky-horizon) · [캡처와 검사 근거](../sources-2026-12-21.md#sky-room-source)
 
 **추천 구도는 ② 고요한 우주, 위에서 57%다.** 중앙의 새 별 만나기 아래에 행성 가장자리가 놓이고, 별이 많은 장면에서도 첫 줄 위로 여백이 남는다. 비교 기준은 390 × 844 화면이다. 실제 배치 규칙은 그대로 두었다.
 
@@ -128,7 +128,7 @@
 
 ### 우주 배경 1단계 · 별이 먼저 보이는 하늘
 
-**2026-12-22 검토안 · 게임 미적용**　[여섯 별과 다섯 하늘 비교하기](../../docs/design-examples/solar/horizon.html) · [캐릭터 색과 성장](bond-study-history.md#star-continuity) · [요청과 구현 근거](../sources.md#sky-horizon-source)
+**2026-12-22 검토안 · 게임 미적용**　[여섯 별과 다섯 하늘 비교하기](../../docs/design-examples/solar/horizon.html) · [캐릭터 색과 성장](bond-study-history.md#star-continuity) · [요청과 구현 근거](../sources-2026-12-21.md#sky-horizon-source)
 
 **빛 조정**　별의 표정과 고유색이 먼저 보이도록 다섯 하늘의 대기 불투명도를 첫 시안보다 약 40% 낮췄다. 밝은 띠와 행성 윤곽의 불투명도는 절반 이하로 줄였다. 캐릭터의 발광과 지평선 높이는 유지했다.
 
@@ -283,7 +283,7 @@
 
 **변경 전 공개 소스 점검 결과(빌드 `0508129e`).** 나리의 일반 행은 각자 둥근 배경과 8px 간격을 가진다. `#goalPanel .nari-row:not(.needs-review)`에 해당하는 완료 행에서는 두 ID를 포함한 바탕 규칙이 한 ID의 완료 투명 바탕 규칙보다 우선한다. 생활 수첩은 새 소식 안의 행을 투명하게 처리하지만 기본 기록에는 자체 배경을 적용한다. 상점·보관함·탐험에는 같은 raised 토큰을 쓰는 카드들이 있어, 그룹 역할을 나누기 전에 토큰 하나를 일괄 변경하면 여러 화면이 함께 밝아진다.
 
-**대비 기준.** 불투명 그룹 면 `#1F242A`에서 읽기색과 보조색의 계산 대비는 각각 10.85:1, 6.74:1이다. 가장 밝은 중립 조작 면 `#2B3138`에서는 9.12:1, 5.67:1이다. 테스트판에서는 360px·390px의 실제 합성 면과 긴 한·영 문구, 완료 후 재열람, 수령 전후의 강조를 확인한다. [검토 근거](../sources.md#grouped-list-surfaces)
+**대비 기준.** 불투명 그룹 면 `#1F242A`에서 읽기색과 보조색의 계산 대비는 각각 10.85:1, 6.74:1이다. 가장 밝은 중립 조작 면 `#2B3138`에서는 9.12:1, 5.67:1이다. 테스트판에서는 360px·390px의 실제 합성 면과 긴 한·영 문구, 완료 후 재열람, 수령 전후의 강조를 확인한다. [검토 근거](../sources-2026-12-01.md#grouped-list-surfaces)
 
 **테스트판 확인.** 나리 오늘의 세 구역은 같은 중립 면, 안쪽 16px, 구역 사이 24px를 사용한다. 브라우저에서 세 구역의 실제 스타일과 가로 넘침 0px를 확인했다. 생활 수첩에서 반짝이를 받으면 마지막 보상 구역이 사라지고 기록은 계속 읽을 수 있었다. 모바일 실기기의 줄바꿈·명도는 후속 확인 항목이다.
 

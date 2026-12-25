@@ -1,0 +1,227 @@
+---
+분류: 운영과 기록
+순서: 5.04
+메뉴: 검증 기록 · 11월
+목차: 이력
+---
+
+# 검증 기록 · 2026년 11월
+
+배포, QA, 시안, 문서 정리를 무엇으로 확인했는지 적은 기록이다. 보관한 기록이다. 다른 기간은 [자료 목록과 출처](sources.md#source-periods)에 있다. 제목을 누르면 본문이 열린다. 문구와 상태 표기는 기록 당시 그대로다.
+
+- 기준 날짜: 항목별 표기
+- 최종 수정일: 2026-12-25
+- 출처: 각 항목의 근거 링크. 2026-12-25에 [자료 목록과 출처](sources.md)에서 본문을 바꾸지 않고 옮겼다.
+
+## 초기 원본 자료
+
+<a id="source-originals"></a>
+
+### 원본 자료 S1~S26
+
+2026-11-18부터 11-25까지 받은 초기 자료다. S27은 [랜덤 탐험과 제작 가구](#2026-11-25--랜덤-탐험과-제작-가구)의 빌드 자료다.
+
+| ID | 자료 | 자료 작성일 | 보관일 | 성격과 확인 범위 |
+| --- | --- | --- | --- | --- |
+| S1 | [기존 기획 README](../raw/earlier-plan/README.md) | 미상 | 2026-11-18 | 이전에 생성한 기획 문서. 목표·계획을 포함하므로 확정된 결정이나 구현 완료의 근거로 취급하지 않음 |
+| S2 | [v1.4.1 ZIP](../raw/v1.4.1/dustgame-github-pages-v1.4.1.zip) | 미상 | 2026-11-18 | 전달받은 게임 파일. 실제 서비스의 최신 버전인지는 미확인 |
+| S2-R | [ZIP 내부 README](../raw/v1.4.1/source/README.md) | 미상 | 2026-11-18 | v1.4.1 설명 문서. S2를 바이트 변경 없이 압축 해제 |
+| S2-C | [ZIP 내부 코드](../raw/v1.4.1/source/) | 미상 | 2026-11-18 | 기능의 구현 근거. 실제 플레이 검증과 구분 |
+| S2-V | [VERSION.json](../raw/v1.4.1/source/VERSION.json) | 미상 | 2026-11-18 | version 1.4.1, build 1.4.1-1d15f0c9 |
+| S3 | [위키 구성 요청 발췌](../raw/2026-11-18-wiki-request.md) | 2026-11-18 | 2026-11-18 | 이번 대화의 사용자 메시지 |
+| S4 | [가구 확장 요청 맥락 발췌](../raw/2026-11-18-context-excerpt.md) | 미상 | 2026-11-18 | 별도 대화 요약에서 전달된 요청. 전체 원문·이후 답변·반영 코드 미확보 |
+| S5 | [v1.9.4 릴리스 노트 발췌](../raw/v1.9.4/release-notes-excerpt.md) | 2026-11-19 기준 | 2026-11-19 | 게임 배포 소스의 `release-docs/README.md` 중 v1.5.1~v1.9.4 변경 이력을 원문 그대로 발췌. [색상·글자 크기 토큰 문서](../raw/v1.9.4/COLOR-TOKENS.md)도 함께 보관 |
+| S6 | 비공개 테스트 사이트 배포 소스 및 배포 기록 | 2026-11-19 조회 | 2026-11-19 | 사이트 배포 성공 55건 및 소스 버전 상수 대조. 최신 코드의 별·이야기·가구·파견 수치 확인 |
+| S7 | [공개 게임 저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/b82ecef95cccbb7289069ddd18ecfdd92406b/VERSION.json) | 2026-11-19 조회 | 2026-11-19 | 공개 저장소 `main`의 v1.7.1 표기. 라이브 Pages 버전은 미확인 |
+| S8 | GitHub Pages용 v1.9.4 ZIP 생성 로그 | 2026-11-19 | 2026-11-19 | 생성 및 압축 무결성 검사 성공. [저장과 배포](save-release.md)에 요약 |
+| S9 | 비공개 테스트 사이트 배포 기록과 해당 소스 | 2026-11-19 조회 | 2026-11-19 | 사이트 56~75번 배포 성공 및 소스의 앱 버전 확인. 최신 v1.13.12 |
+| S10 | [공개 저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/b940e28fc44a8c5bda2b2c8c17a007111b053a50/VERSION.json), [서비스 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) | 2026-11-19 조회 | 2026-11-19 | 두 채널 모두 v1.11.0 확인 |
+| S11 | [v1.13.12 버전 파일](../raw/v1.13.12/VERSION.json), [디자인 가이드](../raw/v1.13.12/COLOR-TOKENS.md) | 2026-11-19 | 2026-11-19 | GitHub Pages 업로드용 패키지의 버전 파일과 배포 소스의 원본 디자인 가이드. ZIP 압축 검사 및 소스 테스트 122개 통과 |
+| S12 | 비공개 테스트 사이트 배포 기록과 해당 소스 | 2026-11-19 조회 | 2026-11-19 | 사이트 버전 76~80번 배포 성공과 앱 버전 확인. 최신 v1.13.17 |
+| S13 | [공개 저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/4641c1ccd1c5eea623206b4ed6e5cbe610e0b868/VERSION.json), [서비스 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) | 2026-11-19 조회 | 2026-11-19 | 두 채널에서 v1.13.12 확인 |
+| S14 | [v1.13.17 버전 파일](../raw/v1.13.17/VERSION.json), [디자인 가이드](../raw/v1.13.17/COLOR-TOKENS.md) | 2026-11-19 | 2026-11-19 | GitHub Pages 업로드용 패키지의 버전 및 디자인 가이드 원본. 압축 검사와 소스 테스트 122개 통과 |
+| S15 | 비공개 사이트 배포 기록 81~87 및 각 소스 버전 | 2026-11-20 조회 | 2026-11-20 | 배포 성공 7건을 확인. 최신 소스 커밋은 `19494e89bedb1ba58d35f19cbab05a38ac1e9d28` |
+| S16 | [아이콘 가이드](../raw/v1.13.24/ICON-GUIDE.md), [패키지 버전 파일](../raw/v1.13.24/VERSION.json) | 2026-11-20 | 2026-11-20 | 가이드와 버전 파일을 원본 그대로 보관. 소스 자동 테스트 123개와 Chrome 모바일 너비 점검 확인 |
+| S17 | [공개 저장소 버전 파일](https://github.com/crazyjamy/dustgame/blob/558d2ad37bd7fefbac694e690d037898eded65d7/VERSION.json), [라이브 Pages 버전](https://crazyjamy.github.io/dustgame/VERSION.json) | 2026-11-20 조회 | 2026-11-20 | 업데이트 전 두 채널은 v1.13.12 |
+| S18 | [공개 저장소 버전](https://github.com/crazyjamy/dustgame/blob/7c80480e3f8519a4b72e81032a6d96644fd96686/VERSION.json), [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/44656398886), [운영 버전 파일](https://crazyjamy.github.io/dustgame/VERSION.json) | 2026-11-20 조회 | 2026-11-20 | 공개 main 및 Pages v1.13.24 확인 |
+| S19 | [v1.13.27 패키지 버전](../raw/v1.13.27/VERSION.json), 비공개 사이트 88~90번 배포 기록 및 해당 소스 | 2026-11-23 조회 | 2026-11-23 | v1.13.25~27 비공개 배포 성공, 자동 테스트 125개 통과 및 ZIP 검사 확인. 2026-11-23 공개 `main` 재조회 결과 v1.13.24 |
+| S20 | [사용자 요청 발췌](../raw/v1.13.35/user-request-excerpts.md) | 2026-11-23 | 2026-11-23 | 이번 대화의 명시적 이름 변경·이야기·기록·산출물 요청과 사용자 제공 프로젝트 목표. 전체 대화 원문과 구분 |
+| S21 | [v1.13.35 릴리스 노트](../raw/v1.13.35/RELEASE-NOTES.md), [버전 파일](../raw/v1.13.35/VERSION.json), [패키지 명세](../raw/v1.13.35/package-manifest.json) | 2026-11-23 | 2026-11-23 | 전달용 ZIP의 버전·체크섬과 변경 내용. ZIP·전체 게임 소스는 공개 위키에 추가하지 않으며 사용자에게 별도 다운로드 제공 |
+| S22 | [검증·배포 결과 전사](../raw/v1.13.35/verification.json) | 2026-11-23 | 2026-11-23 | 도구 결과를 필드별로 전사한 검증 기록. 자동 테스트 155개, Chrome 미리보기와 비공개 배포 성공. 게임 저장소 버전 파일 v1.13.27. iPhone Safari 실기기·이번 ZIP의 Pages 배포는 미확인 |
+| S23 | [v1.13.63 패키지 버전 파일](../raw/v1.13.63/VERSION.json), [패키지 명세](../raw/v1.13.63/package-manifest.json), [검증 기록](../raw/v1.13.63/verification.json) | 2026-11-23 | 2026-11-23 | v1.13.36~63 소스 변경 이력과 최신 비공개 배포, 자동 테스트 156개, 공개 저장소 및 성공한 Pages 실행의 소스 확인 |
+| S24 | [별 캐릭터 이야기 개정본](../raw/2026-11-24-story-review/star-stories-revised.html) | 2026-11-24 | 2026-11-24 | 검토용 HTML 원본. 별 50종 · 성장 이야기 250편 · 후일담 200편 |
+| S25 | [v1.13.75 버전 파일](../raw/v1.13.75/VERSION.json), [색상과 인터랙션 가이드](../raw/v1.13.75/COLOR-TOKENS.md) | 2026-11-24 | 2026-11-24 | 배포 버전 및 표·골드 안내·공통 토큰 원문 |
+| S26 | [v1.13.81 버전 파일](../raw/v1.13.81/VERSION.json) | 2026-11-24 | 2026-11-24 | 성장 단계·도감·별 카드 변경의 배포 버전 |
+
+S1은 기존 파일 등록일이 2026-11-17로 전달됐지만, 문서 자체의 작성 날짜는 없어 ‘미상’으로 기록합니다.
+S2도 파일 등록일과 실제 코드 작성·배포 날짜를 동일시하지 않습니다.
+
+### 원본 무결성
+
+| 자료 | SHA-256 |
+| --- | --- |
+| S21 전달용 v1.13.35 ZIP (위키 미포함) | `a7c4933624c94bacb1fec01c5da61f9c81f8e5c6488630c503cb95d2d5bbd0f4` |
+| S1 README | `cbc3775912923d350fb22be2fd603d411b3ff5ade18acb6cd98c5a4f2ee5c320` |
+| S14 v1.13.17 배포용 ZIP | `58b2c2d0e6787aff4326108e18a92592db69064f718827ef447f9b368b1fbb72` |
+| S2 ZIP | `8aa9caf10af2bf99ce3337518ddee0ec4fc9890297a08b91b6ff6ae1f079a6b8` |
+
+기존 S1·S2의 ZIP과 README를 그대로 보관했습니다. S21의 새 ZIP은 체크섬을 기록하고 사용자에게 다운로드로 제공하며, 전체 게임 소스와 ZIP을 이 공개 위키에 추가하지 않습니다. raw/v1.4.1/source/는 S2의 압축 해제본이며 별도 구현 수정은 하지 않았습니다.
+대화 발췌는 출처와 발췌 범위를 표시한 신규 자료로, 전체 대화 원문을 대신하지 않습니다.
+
+## 11월 30일
+
+<a id="postcard-titles"></a>
+
+### 2026-11-30 · 모험 엽서 제목과 공통 UI
+
+S39 · 게임에서 가져온 [한·영 제목 원본](../raw/2026-11-30-postcard-titles/postcard-titles.mjs), [컴포넌트 가이드 원본](../raw/2026-11-30-postcard-titles/COMPONENT-GUIDE.md), 공개 주소에서 받은 [버전 파일](../raw/2026-11-30-postcard-titles/live-VERSION.json)을 보관했다. 위키의 제목 표는 별 ID와 항로 ID를 기준으로 원본과 대조했다. [게임 소스 커밋](https://github.com/crazyjamy/dustgame/commit/434e6564328c004b331f3bf77ba6dfb16444ef1c) · [배포 검증](save-release-history.md#postcard-release)
+
+### 2026-11-30 · 디자인·라이선스 공개 빌드
+
+S38 · 공개 게임에서 받은 [버전 파일](../raw/2026-11-30-public-game-design/live-VERSION.json)이 빌드 **1.13.81-db864d7d**의 저장소 파일과 바이트 단위로 일치한다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46360603478) · [확인 범위](save-release-history.md#public-game-design)
+
+<a id="local-game-licenses"></a>
+
+### 2026-11-30 · 로컬 테스트판 라이선스와 출처
+
+S37 · 게임 작업본에서 [전체 목록](../raw/2026-11-30-game-licenses/LICENSES.md), [아이콘 가이드](../raw/2026-11-30-game-licenses/ICON-GUIDE.md), 목록에서 연결한 배포용 라이선스 원문을 보관했다. 모바일 범위는 npm 잠금 파일, Swift 패키지 고정 버전과 Android 릴리스 실행 의존성을 기준으로 확인했다. [설정 메뉴와 디자인 가이드](design/art-icons-history.md#game-licenses)
+
+### 2026-11-30 · 게임 조작 아이콘
+
+S36 · 로컬 웹 테스트판의 [아이콘 가이드 사본](../raw/2026-11-30-icon-motion/ICON-GUIDE.md)과 [useAnimations 3.1.1 배포본 라이선스](../raw/2026-11-30-icon-motion/web/assets/useanimations-LICENSE.txt). [적용 규칙](design/art-icons-history.md#game-icon-motion)
+
+<a id="local-growth-spacing"></a>
+
+### 2026-11-30 · 로컬 테스트판의 화면 간격과 별 성장 원화
+
+S35 · 프로젝트 담당자의 요청에 따라 게임 작업본의 [간격과 성장 디자인 기준](../raw/2026-11-30-growth-spacing/COLOR-TOKENS.md)과 [별 윤곽 원본](../raw/2026-11-30-growth-spacing/star-art.mjs)을 보관했다. 두 파일은 게임 기준 커밋 `f31c42a` 위에서 수정한 로컬 테스트판의 사본이다. [디자인 가이드](design/art-icons-history.md#star-growth-shapes)
+
+### 2026-11-30 · 화면 코멘트 반영 공개 배포
+
+S34 · `crazyjamy/dustgame` `main` `f31c42a`(소스 `40e8e83`) 공개 배포 후 공개 주소에서 받은 `VERSION.json` 원본. 저장소 파일과 바이트 단위로 같다. [라이브 버전 파일](../raw/2026-11-30-comment-release/live-VERSION.json) · [배포 결과](save-release-history.md#public-comment-release)
+
+### 2026-11-30 · 로컬 화면 코멘트
+
+S33 · 프로젝트 담당자가 로컬 테스트 화면에 단 코멘트 원본(`feedback.json`, 2026-11-30 01:13 UTC 시점 사본). 각 코멘트의 요청 문장, 대상 요소, 화면 상태, 처리 답변을 담는다. 저장 도구는 게임 저장소 밖의 로컬 코멘트 서버다. [코멘트 원본](../raw/2026-11-30-screen-comments/feedback.json) · 같은 날 이후 코멘트까지 담은 사본 [feedback-2.json](../raw/2026-11-30-screen-comments/feedback-2.json)
+
+### 2026-11-30 · 별자리 달력 공개 배포
+
+S32 · 달력의 가독성과 다음 행동 안내를 개선하고 공개 게임에 배포해 달라는 프로젝트 담당자의 요청을 근거로 기록했다. 320px 로컬 플레이와 공개 게임에서 확인한 범위는 배포 문서에 구분해 남겼다. 버전 JSON은 공개 주소에서 받은 원본이다. [게임 커밋](https://github.com/crazyjamy/dustgame/commit/048cca41bae3a05b69bb12f029effacb570ea262) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json) · [검증 범위](save-release-history.md#public-sky-calendar)
+
+## 11월 29일
+
+### 2026-11-29 · 공개 빌드 표기
+
+S31 · 공개 주소에서 받은 `VERSION.json` 원본. 빌드 `1.13.81-88f9a59f`, 게임 커밋 `117de80` 배포 후. [라이브 버전 파일](../raw/2026-11-29-build-88f9a59f/live-VERSION.json)
+
+### 2026-11-29 · 게임 공개 배포
+
+S30 · `crazyjamy/dustgame` `main` `88f9a59` 공개 배포. `live-VERSION.json`은 공개 주소에서 받은 원본이다. `deploy-record.json`은 push·Actions·라이브 확인 결과를 전사한 기록이다. [공개 결과](save-release-history.md#platform-structure)
+
+근거 · [라이브 버전 파일](../raw/2026-11-29-public-release/live-VERSION.json) · [배포 기록 전사](../raw/2026-11-29-public-release/deploy-record.json)
+
+### 2026-11-29 · 게임 저장소 구조 정리
+
+S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업로드, 이후 S30에서 공개)의 설정 파일과 안내 문서 사본. 빌드 1.13.81-notes-dec01. `verification.json`은 원본 파일이 아니라 이 작업의 도구 실행 결과를 전사한 기록이다. [구조와 확인 범위](save-release-history.md#platform-structure)
+
+근거 · [패키지 설정](../raw/2026-11-29-platform-structure/package.json) · [Pages 워크플로](../raw/2026-11-29-platform-structure/pages.yml) · [모바일 개발 안내](../raw/2026-11-29-platform-structure/mobile-README.md) · [배포 안내](../raw/2026-11-29-platform-structure/DEPLOY.md) · [빌드 기록](../raw/2026-11-29-platform-structure/VERSION.json) · [검증 기록 전사](../raw/2026-11-29-platform-structure/verification.json)
+
+### 2026-11-29 · 두 필자의 이야기 노트
+
+프로젝트 담당자가 루미와 나리의 노트를 분리하고 이야기 전반의 접이식 표시를 점검해 달라고 요청했다. 테스트판 262 소스 `52265e5a`의 이야기 화면, 별·별자리·설치물 원고, 일반 플레이와 DEV 장면을 대조했다. [표시 기준](design/principles.md#story-notes) · [검증 기록](log.md)
+
+### 2026-11-29 · 문구와 행동 대조
+
+프로젝트 담당자의 플레이 문구 점검 요청, 테스트판의 재료 구매·설치물 퀘스트·보관함·월간 별빛 처리 코드와 한국어·영어 플레이 화면을 대조했다. 원고 집계에는 테스트판의 별 성장, 월간 별자리, 나리의 설치물 데이터를 사용했다. [디자인 점검 결과](design/principles.md#review) · [검증 기록](log.md)
+
+### 2026-11-29 · 화면 위계 점검
+
+프로젝트 담당자가 요청한 디자인 가이드 전체 점검과 테스트판 256의 화면을 근거로 글자 역할, 화면별 읽는 순서와 행동 강조 기준을 정리했다. [적용 기준](design/type-spacing-history.md#hierarchy)
+
+## 11월 28일
+
+### 2026-11-28 · 작은 상점의 혜택과 배경
+
+프로젝트 담당자의 작은 상점 코멘트 5건. 설치물 목록의 반복 문구, 은하계 카드 배경, 모아와 설치물의 공통 혜택 표기를 요청했다. [디자인 가이드](design/color-history.md#shop-benefits)
+
+### 2026-11-28 · 정보 카드와 추천 별
+
+프로젝트 담당자의 테스트판 화면 코멘트 7건. 생활 수첩, 조합 기록, 별자리 달력의 외곽선과 도감 한 줄 표기, 나리의 테마별 추천 안내를 요청했다. [반영 기준](design/screens-history.md#theme-clues)
+
+### 2026-11-28 · 귀환 알림과 수집 날짜
+
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 11건과 테스트판 250의 플레이 경로를 근거로 기록했다. [확인할 항목의 표시](design/color-history.md#review-surfaces) · [별자리 이야기 수집일](monthly-constellations-history.md#collected-dates) · [검증 기록](log.md)
+
+### 2026-11-28 · 보상 색상과 이야기 목록
+
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 다섯 건과 기존 단서 카드·함께 쓴 이야기·나리의 탐험 보상 화면을 근거로 정리했다. [색상과 화면 기준](design/color-history.md#action-and-reward-colors) · 테스트 사이트 (비공개 링크 제거)
+
+## 11월 27일
+
+### 2026-11-27 · 공개 은하계 반복 배경
+
+프로젝트 담당자의 최종 승인과 공개 저장소·GitHub Pages 조회를 근거로 빌드 **1.13.81-bd316faf**의 반영 범위를 확인했다. 반복 배경의 소스는 장식 연결선 4개를 제거한 근거이며, 브라우저에서 확인한 경로는 저장과 배포에 정리했다.
+
+[보관한 버전 파일](../raw/build-bd316faf/VERSION.json) · [반복 배경 SVG 소스](https://github.com/crazyjamy/dustgame/blob/bd316fafd4ae84c795132ca4522c1d631fefa9ea/assets/galaxy-stars.svg) · [라이브 버전](https://crazyjamy.github.io/dustgame/VERSION.json) · [검증 기록](save-release-history.md#public-background-lines)
+
+## 11월 26일
+
+### 2026-11-26 · 88개 별자리 월간 이야기
+
+[월간 이야기 원본 통합문서](../raw/2026-11-26-monthly-constellations/monthly-stories.xlsx)와 [별자리별 원고 및 관측 자료](monthly-constellations.md)를 연결했습니다. 본문과 별의 엽서는 게임용 창작이며 루미의 노트에서 관측 기록과 전승을 설명합니다.
+
+### 2026-11-26 · 루미·나리·모아
+
+테스트 게임 (비공개 링크 제거) 소스 `cfa66303`의 `dist/dust.mjs`, `dist/field-book.mjs`, `dist/economy.mjs`를 확인했습니다. 세 요정의 화면 명칭, 행성 고리 부탁, 관측 이야기, 모아 구매와 일괄 수령 조건의 근거입니다. [정체성 정리](overview.md#루미나리모아의-정체성)
+
+### 2026-11-26 · 일반 테스트와 DEV 장면
+
+프로젝트 담당자의 DEV 장면 개발·테스트 사이트 반영 요청과 테스트 소스 `339ab8fc`. 자동 테스트 171개 통과. 테스트 사이트 배포 성공. [검증 범위](save-release.md#dev-scenes)
+
+- 2026-11-26 · 프로젝트 담당자의 상시 개발 절차 기록 요청에 따라 [개발 변경의 테스트·공개 절차](save-release.md#development-workflow)를 확정했다.
+
+## 11월 25일
+
+### 2026-11-25 · 랜덤 탐험 엽서와 가구 도안
+
+이 빌드의 버전 파일과 랜덤 탐험 모듈 원본을 보관했습니다.
+
+근거 · [빌드 기록](../raw/build-d7b619b5/VERSION.json) · [탐험 구현](../raw/build-d7b619b5/star-trips.mjs)
+
+### 2026-11-25 · 나리의 수집 단서
+
+나리의 ‘다음 수집 단서’에서 위성 온실 바로가기를 제거했습니다. 정수의 필요 수량과 보유 수량은 이 카드에서 확인하고, ‘단서 살펴보기’로 별의 단서를 읽을 수 있습니다.
+
+근거 · [빌드 1.13.81-3dfe0d36](../raw/build-3dfe0d36/VERSION.json)
+
+### 2026-11-25 · 랜덤 탐험과 제작 가구
+
+S27 · 2026-11-25 게임 빌드 1.13.81-1974fe9c. 빌드 식별자와 아이콘 가이드를 같은 폴더에 보존했습니다.
+
+근거 · [빌드 기록](../raw/build-1974fe9c/VERSION.json) · [아이콘 가이드](../raw/build-1974fe9c/ICON-GUIDE.md)
+
+## 날짜로 묶지 않은 기록
+
+### 제니의 캐릭터 설정
+
+2026-11-27 · 제니의 사진과 개발 위키 반영 요청을 바탕으로 공개 작성자명과 캐릭터 설정을 확정했다.
+
+### 디자인 가이드 출처
+
+- 2026-11-27 · 프로젝트 담당자의 행성 고리 및 가구 이야기 회차 주석. 별빛 창가의 밝기·선 두께, 숫자 왼쪽·제목 오른쪽 정렬의 근거. 테스트판 229 (비공개 링크 제거) 소스 `3e539c16`.
+
+- 2026-11-27 · 프로젝트 담당자가 작은 상점의 항법 비콘과 꾸미기 재료에 같은 원화 기준을 요청했다. 테스트판 228 (비공개 링크 제거) 소스 `d53c8ed3`. [상점 원화 기준](design/art-icons-history.md#작은-상점의-가구와-재료)
+
+- 2026-11-27 · 프로젝트 담당자의 화면 주석 2건. 언어 선택의 시각적 무게와 가구 전체의 채도·윤곽 기준을 조정했다. 테스트판 227 (비공개 링크 제거) 소스 `734c5e98`. [가구 원화와 언어 선택](design/art-icons-history.md#가구-원화와-언어-선택--테스트판-227)
+
+- 2026-11-26 프로젝트 담당자가 첫 번째 캡처인 별 선택 카드의 디자인을 기준으로 지정했습니다. 테스트 사이트 소스 `ade256fb`. [공개 게임 커밋](https://github.com/crazyjamy/dustgame/commit/b97408eff078c0323c56d015deee8badf2c74b2f).
+
+- 2026-11-26 확인 · [Dustgame 공개 `main` 커밋 `1c4270d`](https://github.com/crazyjamy/dustgame/commit/1c4270da10a3fc41dfb3204d2d14a50c515b4c35), [버전 파일](https://github.com/crazyjamy/dustgame/blob/1c4270da10a3fc41dfb3204d2d14a50c515b4c35/VERSION.json). 디자인 가이드의 토큰과 상태 예시의 근거입니다.
+- 2026-11-26 제공 · Next Samsung+ 디자인 위키 HTML. 분류와 목차의 구조를 참고했습니다.
+- 2026-11-26 적용 · [상태별 시각 예시](../docs/design-examples/index.html)의 색상 토큰, 별 배경과 글래스 표면을 웹 위키 공통 디자인에 적용했습니다.
+
+### 정리 전 문서의 기준 정보
+
+- 기준 날짜: 2026-11-24 · v1.13.75
+- 최종 수정일: 2026-12-24
+- 출처: 아래 원본 자료. 문서에 날짜가 없으면 보관일과 작성일을 구분합니다.

@@ -11,7 +11,7 @@
 
 - 기준 날짜: 항목별 표기
 - 최종 수정일: 2026-12-25
-- 출처: 각 항목의 근거 링크. 2026-12-25에 [주간 UX 로드맵](ux-roadmap.md)에서 본문을 바꾸지 않고 옮겼다. 12·13단계 결과는 같은 날 [2026-12-18 검사 자료](sources.md#roadmap-guide)에서 새로 정리했다.
+- 출처: 각 항목의 근거 링크. 2026-12-25에 [주간 UX 로드맵](ux-roadmap.md)에서 본문을 바꾸지 않고 옮겼다. 12·13단계 결과는 같은 날 [2026-12-18 검사 자료](sources-2026-12-21.md#roadmap-guide)에서 새로 정리했다.
 
 ## 14단계 · 첫 화면과 정보량 (2026-12-22)
 
@@ -158,7 +158,7 @@
 
 ### 14-0 결과 · 2026-12-22
 
-테스트판 cc64abe 배포, Lv.20 저장(zones) 주입. 게임은 변경하지 않았다. [원자료](sources.md#ux14-20261222)
+테스트판 cc64abe 배포, Lv.20 저장(zones) 주입. 게임은 변경하지 않았다. [원자료](sources-2026-12-21.md#ux14-20261222)
 
 | 탭 | 한국어 320 / 390 / 430 / 1280 높이(px) | 영어 320 / 390 / 1280 높이(px) | 글자(한 / 영) | 버튼 |
 | --- | --- | --- | --- | --- |
@@ -181,7 +181,7 @@
 
 ### 13단계 · 전체 UX 통합 검수
 
-2026-12-18 · 공개 54 `810dd63`, 테스트판 `1cb07af` · [검사 자료](sources.md#roadmap-guide)
+2026-12-18 · 공개 54 `810dd63`, 테스트판 `1cb07af` · [검사 자료](sources-2026-12-21.md#roadmap-guide)
 
 한국어와 영어, 폭 320·375·390·430·1440에서 공개판 70화면과 테스트판 440화면을 열었다. 열기 실패, 가로 넘침, 페이지 오류, 잘림은 모두 0건이었다. 자동 검사는 공개판 1,081개, 테스트판 1,102개가 통과했다.
 
@@ -189,7 +189,7 @@
 | --- | --- |
 | 영어 보관함 탭과 별 말풍선, 성장 안내에 한국어가 섞임 | [공개 55](release-history.md#public55) |
 | ‘보관함에서 꺼내기’와 ‘마지막 관측 완료하기’ 높이가 48px보다 낮음 | [공개 56](release-history.md#public56) |
-| 영어 DEV 장면 이름에 한국어가 섞임 | [테스트판에서 수정](sources.md#qa-public57-1220). DEV 장면은 공개판에 없다 |
+| 영어 DEV 장면 이름에 한국어가 섞임 | [테스트판에서 수정](sources-2026-12-11.md#qa-public57-1220). DEV 장면은 공개판에 없다 |
 | 공개판 디자인 브라우저 검사가 320px에서 실패 | 저장이 끝나기 전에 새로고침하던 검사 도구 문제. [검사 스크립트 수정](https://github.com/crazyjamy/dustgame/commit/a6e09dd)을 공개판에도 반영 |
 | 성장 지도에서 Lv.100 도달 문구가 겹침 | [기획 제안 목록](open-questions.md#proposals)에서 검토 대기 |
 | 풍경과 모래시계 그림의 폭이 39px | 실기기 터치 미확인 |
@@ -201,7 +201,7 @@
 
 ### 12단계 · 장시간 성능과 안정성
 
-2026-12-18 · 공개 54 `810dd63`, 테스트판 `1cb07af` · 로컬 Chrome, 390×844 · [검사 자료](sources.md#roadmap-guide)
+2026-12-18 · 공개 54 `810dd63`, 테스트판 `1cb07af` · 로컬 Chrome, 390×844 · [검사 자료](sources-2026-12-21.md#roadmap-guide)
 
 브라우저에서는 오래 켜 두어도 느려지거나 게임 기록이 쌓여 메모리가 새는 현상을 찾지 못했다. 공개판과 테스트판의 수치는 거의 같았다.
 
@@ -228,13 +228,13 @@
 
 ### 2026-12-18 · 11단계 별 50종 교감 반복 줄이기
 
-[일상 몸짓·대사 및 친구 후일담](dust-growth-history.md#bond11) · [600개 조합과 60장면 검증](sources.md#bond11). [공개 50 반영 완료](release-history.md#bond50) · [공개판 재검증](sources.md#bond50).
+[일상 몸짓·대사 및 친구 후일담](dust-growth-history.md#bond11) · [600개 조합과 60장면 검증](sources-2026-12-11.md#bond11). [공개 50 반영 완료](release-history.md#bond50) · [공개판 재검증](sources-2026-12-11.md#bond50).
 
 <a id="economy1010"></a>
 
 ### 2026-12-18 · 10-10 마지막 재료 선택 공개 완료
 
-[10-9 선택 경로](room-furniture-history.md#economy109)를 공개 48에서 재검사했다. 작은 화면에서도 선물과 제작이 함께 보이도록 선택 영역을 스크롤한다. 가격과 보상은 유지했다. [공개 49](release-history.md#economy1010) · [검증](sources.md#economy1010)
+[10-9 선택 경로](room-furniture-history.md#economy109)를 공개 48에서 재검사했다. 작은 화면에서도 선물과 제작이 함께 보이도록 선택 영역을 스크롤한다. 가격과 보상은 유지했다. [공개 49](release-history.md#economy1010) · [검증](sources-2026-12-11.md#economy1010)
 
 <a id="economy109"></a>
 
@@ -248,13 +248,13 @@
 
 ### 2026-12-18 · 10-8 테스트판 검증 · 공개 48 (12-21 사후 승인)
 
-[원정·재접속·회귀 검증](sources.md#economy108) · [경제 비교](currency-adventure-history.md#economy108). 2026-12-21 확인: 이 변경은 승인 없이 [공개 48](release-history.md#public48)로 배포됐고, 같은 날 프로젝트 담당자가 사후 승인했다([QA-018](qa-2026-12.md)). 아래 ‘공개 전’ 검토는 당시 계획이다. 지정 관측 부족과 저빈도 성장은 개선됐다. 공개 전에는 선물 우선과 제작 강행의 모바일 경로, 장식 감소와 후반 골드 누적을 검토한다. 공개 결정은 별도다.
+[원정·재접속·회귀 검증](sources-2026-12-11.md#economy108) · [경제 비교](currency-adventure-history.md#economy108). 2026-12-21 확인: 이 변경은 승인 없이 [공개 48](release-history.md#public48)로 배포됐고, 같은 날 프로젝트 담당자가 사후 승인했다([QA-018](qa-2026-12.md)). 아래 ‘공개 전’ 검토는 당시 계획이다. 지정 관측 부족과 저빈도 성장은 개선됐다. 공개 전에는 선물 우선과 제작 강행의 모바일 경로, 장식 감소와 후반 골드 누적을 검토한다. 공개 결정은 별도다.
 
 <a id="economy107"></a>
 
 ### 2026-12-18 · 10-7 경제 개선안 정리 완료 · 정책 승인 전
 
-[여섯 영역 최종 제안](currency-adventure-history.md#economy107) · [공개 47 비교 근거](sources.md#economy107)
+[여섯 영역 최종 제안](currency-adventure-history.md#economy107) · [공개 47 비교 근거](sources-2026-12-11.md#economy107)
 
 승인한 항목만 다음 단계에서 검증한다. 먼저 취향 발견 후 탐험 연결과 마지막 재료 선택을 확인한다. 이어 예정 귀환 후 생산 재개와 먼 하늘 시간 변경을 분리해 검증한다. 마지막으로 모아 영입 후 골드·할인과 전체 조합을 비교한다. 기존 저장·중복 수령·미영입 진행·장식 감소·후반 잔액을 확인한 뒤 공개 여부를 별도로 결정한다.
 
@@ -262,7 +262,7 @@
 
 ### 2026-12-18 · 10-6 별자리 지정 원정·반복 보상 비교 완료
 
-[4개 방식의 시간과 보상](currency-adventure-history.md#economy106) · [완성 후 수령 상한](monthly-constellations-history.md#economy106) · [검증 근거](sources.md#economy106)
+[4개 방식의 시간과 보상](currency-adventure-history.md#economy106) · [완성 후 수령 상한](monthly-constellations-history.md#economy106) · [검증 근거](sources-2026-12-11.md#economy106)
 
 10-7에서는 10-2~10-6 결과를 종합해 첫 수령·지정 관측 비용·귀환 생산 재개·선물 재고 안내·먼 하늘 소요 시간의 유지 또는 변경 후보를 비교한다. 정책 변경은 미확정이다.
 
@@ -270,7 +270,7 @@
 
 ### 2026-12-18 · 10-5 확장·강화와 장식 재료 경쟁 비교 완료
 
-[비용과 선물 경쟁](currency-adventure-history.md#economy105) · [가격 검사와 시뮬레이션](sources.md#economy105)
+[비용과 선물 경쟁](currency-adventure-history.md#economy105) · [가격 검사와 시뮬레이션](sources-2026-12-11.md#economy105)
 
 다음 10-6은 별자리 지정 원정과 반복 탐험의 보상 균형을 검토한다. 10-5에서 비교한 가격과 잔량 안내는 변경하지 않았다.
 
@@ -278,7 +278,7 @@
 
 ### 2026-12-18 · 10-4 탐험과 선호 선물 비교 완료
 
-[시간 대비 보상·생산 중단·재료별 부족](currency-adventure-history.md#economy104) · [실행 근거](sources.md#economy104)
+[시간 대비 보상·생산 중단·재료별 부족](currency-adventure-history.md#economy104) · [실행 근거](sources-2026-12-11.md#economy104)
 
 10-5에서 설치물 제작·강화와 은하계 확장 비용을 비교하고 장식까지 만들 때 선물 재고에 미치는 영향을 확인한다. 선물 재료별 안내와 귀환 시 생산 재개 안내는 검토 중이다.
 
@@ -286,7 +286,7 @@
 
 ### 2026-12-18 · 10-3 골드와 반짝이 조정안 비교 완료
 
-[현행과 후보안 비교](currency-adventure-history.md#economy103) · [실행 근거](sources.md#economy103)
+[현행과 후보안 비교](currency-adventure-history.md#economy103) · [실행 근거](sources-2026-12-11.md#economy103)
 
 다음 10-4는 탐험 장소별 시간 대비 보상과 파견 중 생산 손실, 선물 재료 부족을 비교하는 단계다. 10-3 후보안은 검토 중이며 공개판 기준은 유지한다.
 
@@ -294,7 +294,7 @@
 
 ### 2026-12-18 · 10-2 장기 재화 수급 비교 완료
 
-[30·90·180일 수급과 부족 조건](currency-adventure-history.md#economy102) · [검증 범위와 시드별 기록](sources.md#economy102)
+[30·90·180일 수급과 부족 조건](currency-adventure-history.md#economy102) · [검증 범위와 시드별 기록](sources-2026-12-11.md#economy102)
 
 10-3 검토 후보는 하루 1회 접속의 확장 지연, Lv.100 이후 골드 잔액과 지정 관측 빈도별 반짝이 부족이다. 가격·생산량 변경은 미확정이다.
 
@@ -302,7 +302,7 @@
 
 ### 2026-12-18 · 10-1 공개 47 재화 획득처·소비처 점검 완료
 
-[골드·반짝이·재료 15종](currency-adventure-history.md#economy101) · [검증 범위](sources.md#economy101)
+[골드·반짝이·재료 15종](currency-adventure-history.md#economy101) · [검증 범위](sources-2026-12-11.md#economy101)
 
 10-2 제안은 30·90·180일 수급 비교다. 수령 빈도와 파견 중 생산 손실, 결제 선택, 선물·제작 간 재고 경쟁을 나누어 본다. 수치 조정은 미확정이다.
 
@@ -332,7 +332,7 @@
 
 ### 2026-12-18 · 9-5 보관함 첫 이야기 추천 설계 완료 · 9-6 테스트 적용 승인
 
-[주 1회와 매일 이용 비교](dust-growth-history.md#growth95) · [나리 별 단서와 보관함 화면 설계](nari-missions-history.md#growth95) · [재현 자료](sources.md#growth95)
+[주 1회와 매일 이용 비교](dust-growth-history.md#growth95) · [나리 별 단서와 보관함 화면 설계](nari-missions-history.md#growth95) · [재현 자료](sources-2026-12-11.md#growth95)
 
 12·24마리에서 첫 화를 더 열 수 있었지만 꺼내기와 재보관 동작이 늘었다. 다음 검증은 사용자가 두 별을 직접 확인하고 꺼낸 뒤, 기존 합치기를 별도로 확정하는 흐름에 집중한다. 게임 코드와 공개판은 유지했다.
 
@@ -340,7 +340,7 @@
 
 ### 2026-12-18 · 9단계 장기 성장 균형 점검 완료
 
-[배치 상한별 결과](dust-growth-history.md#growth9) · [모의 저장 80개와 재현 조건](sources.md#growth9)
+[배치 상한별 결과](dust-growth-history.md#growth9) · [모의 저장 80개와 재현 조건](sources-2026-12-11.md#growth9)
 
 | 점검 | 결과 |
 |---|---|

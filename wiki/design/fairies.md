@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-24 · [공개 81](../release-history.md#public81)
 - 최종 수정일: 2026-12-24
-- 출처: 공개판 [원화](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/icons.mjs) · [표정과 반응 조건](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/fairy-moods.mjs) · [움직임](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust-growth.css). [대조 기록](../sources.md#fairy-guide)
+- 출처: 공개판 [원화](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/icons.mjs) · [표정과 반응 조건](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/fairy-moods.mjs) · [움직임](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust-growth.css). [대조 기록](../sources-2026-12-21.md#fairy-guide)
 
 | 찾는 것 | 이동 |
 | --- | --- |
@@ -157,7 +157,7 @@
 
 - [모아의 별빛 산책](fairies-motion-history.md#moa-search)에 나오는 장거리 이동, 자동 수집과 레벨은 게임에 없는 시안이다. 비용과 획득량은 미정이다.
 - [모아](fairies-art-history.md#moa-gestures)와 [루미·나리](fairies-art-history.md#guide-gestures)의 손짓 8종은 검토안이다. 위 표에 있는 동작만 게임에서 쓴다.
-- 실제 휴대폰의 장시간 발열과 배터리, 실제 사흘 동안의 친밀도 변화는 확인하지 않았다. [공개 80](../sources.md#fairies-public80)과 [공개 81](../sources.md#public81)의 검사 범위
+- 실제 휴대폰의 장시간 발열과 배터리, 실제 사흘 동안의 친밀도 변화는 확인하지 않았다. [공개 80](../sources-2026-12-21.md#fairies-public80)과 [공개 81](../sources-2026-12-21.md#public81)의 검사 범위
 
 ## 이 문서를 고칠 때
 

@@ -48,7 +48,7 @@
 | 탐험·생활 | 귀환 수령까지 파견한 별의 골드 생산 일시정지, 하루 반짝이·부탁·생활 수첩과 선물. 직접 탐사는 보류된 경로로 구분한다. |
 | 저장 | 브라우저별 저장과 JSON 이전. 탭 간 쓰기 보호·수령 실패 복구 및 캐시 정리는 5-12 통합 공개에 포함됐다. [저장](save-release-history.md#lock52) |
 
-[공개 통합 검증 및 근거](sources.md#public-integrated-20261212) · [이전 기록과 남은 검토](open-questions.md#current-preview)
+[공개 통합 검증 및 근거](sources-2026-12-11.md#public-integrated-20261212) · [이전 기록과 남은 검토](open-questions.md#current-preview)
 
 아래는 이 게임의 기본 방향과 과거 설명이다.
 

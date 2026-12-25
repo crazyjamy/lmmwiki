@@ -29,7 +29,7 @@
 - 안내 한 문장마다 300ms 쉬고 표시 한 줄당 3200ms 동안 재생한다. 은하계에서 별이나 가구 팝업을 열 때마다 한 차례 재생한다. 열린 채로 두면 마지막 문장에서 멈추고, 같은 팝업 안에서 정보가 갱신될 때는 새 문구만 강조한다.
 - 시스템의 동작 줄이기나 강제 색상이 켜져 있거나 게임에서 시각 효과를 끄면 본문만 표시한다.
 
-공개 빌드 **1.13.81-e2b9e94e**. [공개 게임 소스](https://github.com/crazyjamy/dustgame/commit/e2b9e94ed5223eaa4fcbffccb8fb641db236345a) · [테스트와 검증 기록](../sources.md#popup-cue-shimmer-test)
+공개 빌드 **1.13.81-e2b9e94e**. [공개 게임 소스](https://github.com/crazyjamy/dustgame/commit/e2b9e94ed5223eaa4fcbffccb8fb641db236345a) · [테스트와 검증 기록](../sources-2026-12-01.md#popup-cue-shimmer-test)
 
 <a id="motion-tokens"></a>
 
@@ -70,9 +70,9 @@
 
 **적용 방법.** 공통 진입 함수 `enterSections(container)`에 새로 열린 본문을 전달한다. 단일 레이아웃 래퍼 안에서는 실제 콘텐츠 묶음을 찾아 화면에 보이는 순서로 번호를 붙인다. 숨은 탭과 내비게이션은 순서에서 제외하며, 이미 실행 중인 일러스트나 이야기 애니메이션은 이어서 재생한다. 사용자는 등장 중에도 버튼을 누를 수 있다. 시스템·게임의 동작 줄이기 또는 게임의 시각 효과 끄기를 사용하면 본문을 즉시 표시한다.
 
-**메인 화면과 필터.** 은하계·도감·보관함·상점으로 이동하면 새 화면의 콘텐츠 묶음에 같은 시간표를 적용한다. 은하계는 별과 설치물의 배치를 한 장면으로 표시한다. 같은 화면에서 탭을 바꾸면 해당 탭 본문에, 도감·상점·엽서의 필터를 바꾸면 결과 영역에 적용한다. 현재 탭을 다시 선택하거나 재화·진행 수치가 갱신될 때는 순차 등장을 다시 시작하지 않는다. [메인 화면 적용 근거](../sources.md#main-section-motion-source)
+**메인 화면과 필터.** 은하계·도감·보관함·상점으로 이동하면 새 화면의 콘텐츠 묶음에 같은 시간표를 적용한다. 은하계는 별과 설치물의 배치를 한 장면으로 표시한다. 같은 화면에서 탭을 바꾸면 해당 탭 본문에, 도감·상점·엽서의 필터를 바꾸면 결과 영역에 적용한다. 현재 탭을 다시 선택하거나 재화·진행 수치가 갱신될 때는 순차 등장을 다시 시작하지 않는다. [메인 화면 적용 근거](../sources-2026-12-01.md#main-section-motion-source)
 
-**조정 방법.** 시작 지연은 `min(순번 × 간격, 최대 지연)`이며 첫 순번은 0이다. 섹션 사이의 박자는 `section-stagger`로, 긴 목록의 마지막 섹션이 얼마나 일찍 보여야 하는지는 `section-max-delay`로 조정한다. 기본값에서는 네 번째 이후가 함께 출발하며 전체 등장은 최대 300ms에 끝난다. [테스트판 구현과 검증 범위](../sources.md#popup-section-motion-source)
+**조정 방법.** 시작 지연은 `min(순번 × 간격, 최대 지연)`이며 첫 순번은 0이다. 섹션 사이의 박자는 `section-stagger`로, 긴 목록의 마지막 섹션이 얼마나 일찍 보여야 하는지는 `section-max-delay`로 조정한다. 기본값에서는 네 번째 이후가 함께 출발하며 전체 등장은 최대 300ms에 끝난다. [테스트판 구현과 검증 범위](../sources-2026-12-01.md#popup-section-motion-source)
 
 <a id="interaction-motion"></a>
 
@@ -155,7 +155,7 @@
 
 **입력과 동작 줄이기.** 마우스·터치·키보드는 같은 동작 토큰을 사용한다. 첫 탭에 행동을 처리하고, 손을 떼거나 스크롤로 터치가 취소되면 엽서를 원위치로 돌린다. 시스템 또는 게임에서 동작을 줄이면 아이콘은 정지하고 엽서는 고정된 광택을 보여준다. 게임에서 화면 효과까지 끄면 엽서 하단의 별 고유색 줄만 남는다. 설정을 바꾼 상태에서도 포커스, 선택 표시와 본문을 확인할 수 있어야 한다.
 
-2026-12-01 공개 웹 게임 빌드 **1.13.81-79f21877**에 적용했다. [실게임 검증 기록](../sources.md#motion-tokens) · [Material Web 토큰 원본](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)
+2026-12-01 공개 웹 게임 빌드 **1.13.81-79f21877**에 적용했다. [실게임 검증 기록](../sources-2026-12-01.md#motion-tokens) · [Material Web 토큰 원본](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss)
 
 ### 개별 연출과 접근성
 
@@ -279,7 +279,7 @@ PC와 터치 입력은 같은 Hover/Pressed 상태 색 토큰, 기존 `--motion-
 | 모션 | 가장 최근 공개 기준 | 검증 기록과 비교 시안 |
 | --- | --- | --- |
 | [모션 토큰 · 팝업과 화면 등장 · 동작 줄이기](#motion-basics) | [팝업과 섹션의 등장 · 2026-12-04 공개 기준](#popup-section-motion) · [컴포넌트와 행동별 모션 · 2026-12-02 공개판](#interaction-motion) | 같은 묶음의 ‘팝업 등장 · 테스트판 354’, ‘팝업 확대 · 테스트판 355’는 공개 여부를 이 문서에서 확인하지 못했다. |
-| [별 교감과 감정 모션](#motion-bond) | [별 교감 가이드 · 공개 77](bond.md) · [공개 78 · 아이폰 재검사](../sources.md#qa78-review) | [적용 이력](bond-history.md) · [시안 이력](bond-study-history.md) |
+| [별 교감과 감정 모션](#motion-bond) | [별 교감 가이드 · 공개 77](bond.md) · [공개 78 · 아이폰 재검사](../sources-2026-12-21.md#qa78-review) | [적용 이력](bond-history.md) · [시안 이력](bond-study-history.md) |
 | [누름과 카드 상태](#motion-press) | [2026-12-13 · 보조 버튼 고정 면과 레이블 호버 (공개판)](#motion-sec-92) | — |
 | [스크롤 · 탭 · 화면 전환](#motion-scroll) | [12-09 누락 UI 공개 동기화 · 모바일 수첩 탭](../log-2026-12-01.md#public-dec09-notebook-sync) · [12-12 5-12 통합 공개 · 4~5단계 웹 변경 통합](../log-2026-12-11.md#public-integrated-20261212) | 이 묶음의 5-9·5-10(12-12 테스트판)은 4~5단계 웹 변경을 통합한 5-12 공개에 포함된 것으로 기록돼 있다. 절별 확인 범위는 공개 기록을 따른다. |
 | 세 요정 | [요정 가이드 · 공개 81](fairies.md#reactions) | [요정 모션 이력](fairies-motion-history.md) |

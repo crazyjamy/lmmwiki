@@ -10,7 +10,7 @@
 
 ## 2026-12-18 · 글자 굵기 여섯 단계
 
-[공개 51 줄 높이](../release-history.md#line51), [공개 52 카드와 글자 굵기](../release-history.md#weight52), [공개 53 첫 안내](../release-history.md#notice53)의 이력을 확인했다. 테스트판에서는 [글자 굵기 기준](type-spacing-history.md#weight-tokens)에 따라 남은 숫자 굵기를 전환했다. [검증](../sources.md#weight-tokens)
+[공개 51 줄 높이](../release-history.md#line51), [공개 52 카드와 글자 굵기](../release-history.md#weight52), [공개 53 첫 안내](../release-history.md#notice53)의 이력을 확인했다. 테스트판에서는 [글자 굵기 기준](type-spacing-history.md#weight-tokens)에 따라 남은 숫자 굵기를 전환했다. [검증](../sources-2026-12-11.md#weight-tokens)
 
 ## 2026-12-18 · 줄 높이 토큰 도입 (테스트판)
 

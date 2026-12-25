@@ -18,11 +18,11 @@
 
 [여섯 별의 표정](bond-history.md#star-room-live)에서 [50종 성장 비교](bond-history.md#star-growth-live)로 이어진다. [교감 화면](bond-history.md#star-preview-live)에서 선택과 답례를 보고 [성능 비교](bond-history.md#star-perf337)에서 배경 흐림과 감정 발광의 영향을 확인할 수 있다.
 
-[공개 77](bond-history.md#room357)부터 별 50종의 교감과 보상 배치를 적용했다. 골드는 별 가까이에, 하루 반짝이는 별이 흘린 자리에 남는다. [공개 78 아이폰 검사](../sources.md#qa78-review)에서는 Safari 주소창을 펼치거나 접어도 ‘한 번 더 톡’을 누르면 별이 답례했다.
+[공개 77](bond-history.md#room357)부터 별 50종의 교감과 보상 배치를 적용했다. 골드는 별 가까이에, 하루 반짝이는 별이 흘린 자리에 남는다. [공개 78 아이폰 검사](../sources-2026-12-21.md#qa78-review)에서는 Safari 주소창을 펼치거나 접어도 ‘한 번 더 톡’을 누르면 별이 답례했다.
 
 ## 테스트판 · 우주 배경 6단계 (2026-12-22)
 
-[홈과 공방 적용 화면](color-history.md#sky-live) · [플레이 검증](../sources.md#sky-live-source)
+[홈과 공방 적용 화면](color-history.md#sky-live) · [플레이 검증](../sources-2026-12-21.md#sky-live-source)
 
 ## 검토안 · 우주 배경 5단계 (2026-12-22)
 

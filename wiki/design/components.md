@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · [공개 82](../release-history.md#public82). 제작 버튼 색 외에는 공개 81과 같다.
 - 최종 수정일: 2026-12-25
-- 출처: 게임 저장소의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/COMPONENT-GUIDE.md)와 공개판 코드 · [대조 기록](../sources.md#components-guide)
+- 출처: 게임 저장소의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/COMPONENT-GUIDE.md)와 공개판 코드 · [대조 기록](../sources-2026-12-21.md#components-guide)
 
 <a id="current-preview"></a>
 
@@ -205,7 +205,7 @@
 | 은하계의 별과 설치물 | Alt + 방향키 | 화면의 2%씩 옮기고 저장한다. |
 | 팝업 | Esc | 한 단계 전으로. 없으면 닫는다. |
 
-탭과 설치물 이동은 공개 60에서 직접 확인했다. [검증](../sources.md#qa006)
+탭과 설치물 이동은 공개 60에서 직접 확인했다. [검증](../sources-2026-12-21.md#qa006)
 
 <a id="comp-popup"></a>
 
