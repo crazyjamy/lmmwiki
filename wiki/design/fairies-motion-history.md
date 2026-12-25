@@ -42,7 +42,7 @@
 
 기준·수정 2026-12-24 · [1단계 실제 화면](fairies-art-history.md#nari-clap) · [테스트판 검증 기록](../sources.md#guide-review) · [대기 모션 비교](../../docs/design-examples/guide-idle/index.html) · [감정 8종 시안](../../docs/design-examples/guide-gestures/index.html?v=light-1)
 
-**현재 위치** · 1~11단계는 [공개 80](../release-history.md#public80)에 적용했다. [12단계 저장 재검사](#guide-save-recheck)와 [공개판 확인](../sources.md#fairies-public80)을 마쳤다. [11단계 팝업 비교](#guide-review-11)에서 첫 인사와 다시 돌아왔을 때의 차이를 본다. [10단계 상황별 감정](#guide-review-10)에서 발견, 탐험, 임무 결과에 맞는 표정을 비교한다. [9단계 별과의 교감](#guide-review-9)에서 별을 가까이 끌 때와 합친 뒤의 반응을 확인한다. [8단계 성격별 몸짓](#guide-review-8)에서 세 요정을 비교할 수 있다. [세 번의 만남 체험](../../docs/design-examples/guide-familiar/index.html)에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. [종합 검사 결과](../sources.md#guide-familiar)와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. [나리 임무 진행 단계](../nari-missions.md#nari-phase4)와는 별개다.
+**현재 위치** · 1~11단계는 [공개 80](../release-history.md#public80)에 적용했다. [12단계 저장 재검사](#guide-save-recheck)와 [공개판 확인](../sources.md#fairies-public80)을 마쳤다. [11단계 팝업 비교](#guide-review-11)에서 첫 인사와 다시 돌아왔을 때의 차이를 본다. [10단계 상황별 감정](#guide-review-10)에서 발견, 탐험, 임무 결과에 맞는 표정을 비교한다. [9단계 별과의 교감](#guide-review-9)에서 별을 가까이 끌 때와 합친 뒤의 반응을 확인한다. [8단계 성격별 몸짓](#guide-review-8)에서 세 요정을 비교할 수 있다. [세 번의 만남 체험](../../docs/design-examples/guide-familiar/index.html)에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. [종합 검사 결과](../sources.md#guide-familiar)와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. [나리 임무 진행 단계](../nari-missions-history.md#nari-phase4)와는 별개다.
 
 | 순서와 상태 | 플레이에서 볼 변화 | 다음 단계로 넘어가기 전에 확인할 일 |
 |---|---|---|

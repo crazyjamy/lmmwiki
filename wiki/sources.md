@@ -6,6 +6,15 @@
 
 # 자료 목록과 출처
 
+<a id="nari-guide"></a>
+
+## 2026-12-25 · 나리 미션 기준의 공개 82 대조
+
+- 추천 순서는 공개 82의 [nari-growth.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/nari-growth.mjs)와 [progression.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/progression.mjs), 처음 안내는 [nari-journey.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/nari-journey.mjs)에서 읽었다.
+- 설치물 20종의 레벨과 조건, 송신기 없음·Lv.1·2·10의 고마움(3·4·4·8개)은 해당 모듈을 실행해 표와 대조했다. 모두 같았다.
+- 공개 82 코드를 로컬에서 390px 한국어로 열어 새 게임, 행성 고리 받기 직전, 은하계 Lv.3에서 재화가 모자랄 때와 충분할 때의 나리 화면을 확인했다. 네 경우 모두 탭이 없었고 페이지 오류는 0건이었다.
+- 상태 9가지를 넣어 추천 함수를 실행했고, 나온 순서가 문서의 표와 맞았다. 16개를 모두 화면에서 띄워 보지는 않았다.
+
 <a id="stellar-6-7"></a>
 
 ## 2026-12-25 · 6-7 부재 중 이야기
@@ -760,7 +769,7 @@ Chrome에서 첫날 안내 → 은하계로 가기 → 상점으로 이동했다
 
 [단계별 계획](design/fairies-motion-history.md#guide-review) · [실제 화면](design/fairies-art-history.md#nari-clap) · [게임 84edc52](https://github.com/crazyjamy/dustgame/commit/84edc528e6dfad7e39466d96589f288d9a9c2ae0)
 
-프로젝트 담당자가 요청한 공개 전 단계별 검토를 바탕으로 작성했다. 2~6단계의 세부 동작과 판정 방식은 제안이다. 1단계는 테스트판의 기존 임무 수령 성공 신호를 사용한다. [나리 임무 진행 표시](nari-missions.md#nari-phase4)와 별개로 방 안의 나리만 바뀐다.
+프로젝트 담당자가 요청한 공개 전 단계별 검토를 바탕으로 작성했다. 2~6단계의 세부 동작과 판정 방식은 제안이다. 1단계는 테스트판의 기존 임무 수령 성공 신호를 사용한다. [나리 임무 진행 표시](nari-missions-history.md#nari-phase4)와 별개로 방 안의 나리만 바뀐다.
 
 - npm test 1,203 통과, 실패 0, 건너뜀 0. npm run test:design:browser 한영 5개 너비 10조합 통과. npm run build:web 성공. Vercel 성공과 일반 테스트판의 game-95266485e2dda53d.mjs 파일명, dust-growth.css 일치를 확인했다. 공개 76은 변경하지 않았다.
 - [검사 코드](../raw/2026-12-23-guide-review/nariclap.mjs)를 게임 폴더에서 node nariclap.mjs 뒤에 일반 테스트 주소를 붙여 실행했다. 독립 브라우저에 합칠 별 한 쌍을 준비하고 시작 → 나리 → 합치기 → 첫 이야기 → 오늘 → 행성 고리 수령 → 안내 닫기 → 방 복귀 → 새로고침으로 검사했다. 처음 로컬 새로고침 때 시작 화면에서 대기 시간이 초과되어 재진입 버튼을 누르는 절차를 추가했다.
@@ -2639,7 +2648,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 
 ## 2026-12-13 · 빈 은하계 나리 추천 비교 근거
 
-프로젝트 담당자의 요청(2026-12-13): 공개 코드의 추천과 [기존 확정 정책](nari-missions.md#farewell-missions)을 일치시키고 승인 전에는 원격 반영·배포하지 않는다. 비교 기준 공개 main [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907), 정책 문서 기준 위키 커밋 64a7cda.
+프로젝트 담당자의 요청(2026-12-13): 공개 코드의 추천과 [기존 확정 정책](nari-missions-history.md#farewell-missions)을 일치시키고 승인 전에는 원격 반영·배포하지 않는다. 비교 기준 공개 main [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907), 정책 문서 기준 위키 커밋 64a7cda.
 
 - [추천 로직](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/progression.mjs): 기존 첫 분기에서 배웅 기록과 보유 0마리만 확인해 재초대를 추천한다.
 - [생명주기](https://github.com/crazyjamy/dustgame/blob/f2a095399594e71ba35c7bd67d25835b7668f907/web/star-lifecycle.mjs): 완료 종 및 미완성 종, 같은 UID 재초대.
@@ -2650,7 +2659,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 - [최종 테스트 검증 도구 d8a1f4c](https://github.com/crazyjamy/dustgame/commit/d8a1f4ca3ac73c54244b36d9b0042715a4279922)는 합성 테스트 기록과 반응형 뷰포트로 실제 게임 진입 경로를 확인한다. 공개 브랜치에는 포함하지 않는다.
 - [공개 구현 d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd) · [Pages 실행 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871). 실제 공개 진입 모듈의 캐시 키와 일반 나리 진입을 확인했다.
 
-[공개 적용 정책](nari-missions.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213).
+[공개 적용 정책](nari-missions-history.md#empty-galaxy-nari-20261213) · [검증 기록](log-2026-12-11.md#empty-galaxy-nari-20261213).
 
 <a id="public-integrated-20261212"></a>
 

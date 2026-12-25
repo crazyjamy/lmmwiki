@@ -35,7 +35,7 @@
 
 ### 2026-12-18 · 보관한 별의 첫 이야기 (공개 47)
 
-[9-5 모의 분석](#growth95)에서 제안한 첫 이야기 추천을 [나리 별 단서](nari-missions.md#growth98)에 적용했다. 두 별 꺼내기와 합치기를 따로 확정한다. 성장 속도, 필요 경험치, 이야기 원고, 합치기 보상과 보관 한도는 유지한다. [공개판 확인 기록](log-2026-12-11.md#growth98)
+[9-5 모의 분석](#growth95)에서 제안한 첫 이야기 추천을 [나리 별 단서](nari-missions-history.md#growth98)에 적용했다. 두 별 꺼내기와 합치기를 따로 확정한다. 성장 속도, 필요 경험치, 이야기 원고, 합치기 보상과 보관 한도는 유지한다. [공개판 확인 기록](log-2026-12-11.md#growth98)
 
 <a id="growth95"></a>
 
@@ -56,7 +56,7 @@
 - 보관 마릿수와 정리 동작은 다르다. 기존 관측 후 직접 보관하는 횟수는 줄지 않았다. 한 쌍마다 꺼내기 2회, 합치기 1회, 재보관 1회가 추가됐다. 22쌍이면 상태 변경이 88회 더 생긴다. 실제 탭 횟수나 이용자 피로도는 미측정이다.
 - 50마리는 다른 경로로 같은 첫 화를 나중에 열 수도 있다. 한 시드에서는 두 쌍을 사용했어도 180일 순증은 1편이었다. 만석에는 빈자리 두 칸이 없어 효과가 없었다. 보관한 짝 자체가 없는 경우에도 도움이 되지 않는다.
 
-[나리 화면 제안](nari-missions.md#growth95) · [모형과 480행 결과](sources.md#growth95) · [로드맵](ux-roadmap.md#growth95)
+[나리 화면 제안](nari-missions-history.md#growth95) · [모형과 480행 결과](sources.md#growth95) · [로드맵](ux-roadmap.md#growth95)
 
 <a id="growth9"></a>
 
@@ -511,7 +511,7 @@ iOS·Android 실기기 터치·스크롤·안전 영역은 대기 중이다.
 
 [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
 
-**연결 문서:** [화면/엽서](design/screens-history.md#player-choice-farewell-ui) · [은하계 자리](room-furniture-history.md#galaxy-capacity) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [나리](nari-missions.md#farewell-missions) · [저장/QA](save-release-history.md#farewell-migration-qa) · [잔여 결정](open-questions.md#farewell-open-review).
+**연결 문서:** [화면/엽서](design/screens-history.md#player-choice-farewell-ui) · [은하계 자리](room-furniture-history.md#galaxy-capacity) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [나리](nari-missions-history.md#farewell-missions) · [저장/QA](save-release-history.md#farewell-migration-qa) · [잔여 결정](open-questions.md#farewell-open-review).
 
 ### 2026-12-11 · 배웅 뒤 이어받은 별의 구분 (이전 테스트판 기록)
 
