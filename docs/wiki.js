@@ -22,11 +22,12 @@
     'art-icons.html': [[fairy, 'fairies-art-history.html'], [/./, 'art-icons-history.html']],
     'motion.html': [[fairy, 'fairies-motion-history.html'], [bond, 'bond-history.html'], [/^(star|solar)-/, 'bond-study-history.html'], [/./, 'motion-history.html']],
   };
+  const home = [[/./, 'wiki/index-history.html']];
   const reveal = () => {
     const id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
     const target = document.getElementById(id);
-    const next = (moved[location.pathname.split('/').pop()] || []).find(([old]) => old.test(id + '-') || old.test(id));
+    const next = (document.querySelector('main.wiki-home') ? home : moved[location.pathname.split('/').pop()] || []).find(([old]) => old.test(id + '-') || old.test(id));
     if (!target) {
       if (next) location.replace(next[1] + location.hash);
       return;

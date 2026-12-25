@@ -143,33 +143,16 @@ def link_rows(content):
     return re.sub(r'<p>(.*?)</p>', row, head) + sep + rest
 
 
-# 첫 화면에 보여 줄 최근 소식 수와 차기 기획 시안 수. 나머지는 접어 둔다.
-HOME_RECENT = 8
-HOME_DRAFTS = 3
+# 첫 화면에 보여 줄 최근 소식 수. 넘친 소식은 접어 둔다.
+HOME_RECENT = 10
 # 첫 화면에 카드 목록으로 펼쳐 두는 구역. wiki/index.md의 제목을 바꾸면 함께 고친다.
 HOME_DOCS = ['게임-기획', '디자인-가이드', '운영과-기록']
 
 
-def top_level_blocks(fragment):
-    """HTML 조각을 맨 바깥 블록(문단·목록·표 등) 단위로 나눈다. 중첩 목록은 한 블록으로 둔다."""
-    blocks, depth, start = [], 0, None
-    for tag in re.finditer(r'<(/?)(ul|ol|p|div|table|blockquote|details)\b[^>]*>', fragment):
-        if not tag.group(1):
-            if depth == 0:
-                start = tag.start()
-            depth += 1
-        else:
-            depth -= 1
-            if depth == 0 and start is not None:
-                blocks.append(fragment[start:tag.end()] + '\n')
-                start = None
-    return blocks
-
-
 def home_layout(content):
-    """첫 화면: 문서 목록은 펼쳐 두고, 차기 기획 시안과 최근 업데이트는 앞부분만 보인 뒤 접는다.
+    """첫 화면: 문서 목록은 펼쳐 두고, 최근 업데이트는 앞부분만 보인 뒤 접는다.
 
-    wiki/index.md는 새 소식을 '최근 업데이트' 맨 위에 추가하는 방식 그대로 두고, 화면 배치만 바꾼다.
+    wiki/index.md는 새 소식을 '최근 업데이트' 맨 위에 추가하고, 지난 소식은 wiki/index-history.md로 옮긴다.
     """
     head, *chunks = re.split(r'(?=<h2 )', content)
     sections = {re.match(r'<h2 id="([^"]+)"', c).group(1): c for c in chunks}
@@ -182,21 +165,17 @@ def home_layout(content):
     def folded(label, body):
         return f'<details class="home-archive"><summary>{label}</summary>\n{body}</details>\n'
 
-    title, end, body = sections['차기-기획-시안'].partition('</h2>\n')
-    drafts = top_level_blocks(body)
-    drafts = title + end + ''.join(drafts[:HOME_DRAFTS]) + folded('이전 시안 펼치기', ''.join(drafts[HOME_DRAFTS:]))
-
     title, end, body = sections['최근-업데이트'].partition('</h2>\n')
     first, close, older = body.partition('</ul>')
     lead, *items = re.split(r'(?=<li>)', first)
     recent = title + end + lead + ''.join(items[:HOME_RECENT]) + close
-    recent += '<p class="more-link"><a href="wiki/log.html">전체 변경 기록 보기</a></p>\n'
-    old = '<ul>\n' + ''.join(items[HOME_RECENT:]) + '</ul>' + older
+    if items[HOME_RECENT:]:
+        recent += folded('이어지는 소식 펼치기', '<ul>\n' + ''.join(items[HOME_RECENT:]) + '</ul>')
+    recent += older
     rest = [n for n in sections if n not in {'처음-읽는-순서', '차기-기획-시안', '최근-업데이트', *HOME_DOCS}]
-    old += ''.join(re.sub(r'<(/?)h2\b', r'<\1h3', sections[n]) for n in rest)
     return (
         head + sections.get('처음-읽는-순서', '') + ''.join(sections[n] for n in HOME_DOCS)
-        + recent + drafts + folded('지난 소식 펼치기', old)
+        + recent + sections['차기-기획-시안'] + ''.join(sections[n] for n in rest)
     )
 
 
