@@ -380,7 +380,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-11-30 · 별자리 달력 개선 공개
 
-프로젝트 담당자의 배포 요청으로 **1.13.81-a2af2a36**을 공개 웹 게임에 반영했다. 게임 배포 커밋은 `048cca4`, 달력 소스 커밋은 `a2af2a36`이다. [달력 사용법](monthly-constellations.md#sky-calendar-ui) · [게임 커밋](https://github.com/crazyjamy/dustgame/commit/048cca41bae3a05b69bb12f029effacb570ea262) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json)
+프로젝트 담당자의 배포 요청으로 **1.13.81-a2af2a36**을 공개 웹 게임에 반영했다. 게임 배포 커밋은 `048cca4`, 달력 소스 커밋은 `a2af2a36`이다. [달력 사용법](monthly-constellations-history.md#sky-calendar-ui) · [게임 커밋](https://github.com/crazyjamy/dustgame/commit/048cca41bae3a05b69bb12f029effacb570ea262) · [GitHub Actions](https://github.com/crazyjamy/dustgame/actions/runs/46335050737) · [1.13.81-a2af2a36 버전 파일](../raw/2026-11-30-sky-calendar/live-VERSION.json)
 
 - **로컬 320px:** 달 이동과 윤년 날짜 선택, 랜덤 탐험 시작, 귀환 보상 수령, 새 이야기 열림, 이야기에서 돌아올 때 선택 날짜와 포커스 복귀를 확인했다.
 - **공개 웹:** 오늘 밤 별빛과 월간 이야기 진행률, 다음 행동 버튼, 날짜별 기록 펼치기, 이전 달 이동과 ‘오늘’ 복귀를 확인했다. 공개 버전 파일은 저장소 버전 파일과 바이트 단위로 일치했다.

@@ -30,6 +30,14 @@
 - [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
 - 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
 
+<a id="sky-guide"></a>
+
+## 2026-12-25 · 별자리 이야기 정리
+
+- 위키 원고 88종의 별자리 이름, 제목, 이야기 440편, 관측 노트 440개, 완성 엽서 문구와 그림 설명을 공개 83([52efc69](https://github.com/crazyjamy/dustgame/tree/52efc69/web))의 데이터와 한 글자씩 비교했다. 다른 곳은 없었다. 영어 문장은 비교하지 않았다.
+- 같은 코드로 서울 50종, 먼 하늘 38종, 관측 별점 합계 461개를 셌다. 탐험별 적립은 코드에서 확인했고 원정을 직접 보내 보지는 않았다.
+- 별자리 관련 게임 테스트 43개가 통과했다. 달력 그림은 로컬 Chrome 390px에서 새로 시작한 기록으로 찍었다. [그림 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/wiki/design/assets/sky-83)
+
 <a id="play1225"></a>
 
 ## 2026-12-25 · 배포 기준 동기화
@@ -2599,7 +2607,7 @@ Node 24에서 위키 루트를 기준으로 각 스크립트를 node scripts/파
 
 ## 2026-12-18 · 10-6 별자리 지정 원정과 반복 탐험 검증
 
-기준일·최종 수정일 2026-12-18 · [보상 분석](currency-adventure-history.md#economy106) · [88종 수집](monthly-constellations.md#economy106) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.mjs) · [1,185행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.csv)
+기준일·최종 수정일 2026-12-18 · [보상 분석](currency-adventure-history.md#economy106) · [88종 수집](monthly-constellations-history.md#economy106) · [실행 코드](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.mjs) · [1,185행 CSV](https://github.com/crazyjamy/lmmwiki/blob/main/scripts/sky-106.csv)
 
 [공개 47 웹 원본](https://github.com/crazyjamy/dustgame/tree/da06a9676ac9e71f08af586e8e09e4ca65481c60/web)과 [출발 처리](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4729-L4748), [수령 처리](https://github.com/crazyjamy/dustgame/blob/da06a9676ac9e71f08af586e8e09e4ca65481c60/web/dust.mjs#L4830-L4851)를 대조했다. Node.js 24.24.0에서 공개판을 옆 폴더 dustgame에 두고 위키 루트에서 `node scripts/sky-106.mjs ../dustgame > scripts/sky-106.csv`로 재실행한다.
 
@@ -2720,7 +2728,7 @@ CSV의 rate는 하루 접속 횟수, pace는 하루 성장 시도 상한이다. 
 - 5-4와 고정 상한 30·90일 및 만석 30일의 개별 해금 수가 시드별로 일치했다. 과거 만석 90일 값 174.5편은 Lv.100에서 멈춘 기록을 사용했다. 이번에는 100 이후에도 합치기와 충원을 계속해 90일 234.5편이었다. 수치 차이를 패치 효과로 해석하지 않는다.
 - 관측은 무료 무작위 방식이다. 조합 지정, 실제 이야기 읽기와 보상 수령, 마지막 관측·배웅, 보관 별 재활용, 교감·탐험·선물, 나리 추천을 따라가는 행동은 기본 진행에서 제외했다. 사용자 로그나 실제 이탈률을 나타내지 않는다.
 
-2026-12-17 · 서울 지정 관측의 출발·보상·읽기 복귀 기준. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
+2026-12-17 · 서울 지정 관측의 출발·보상·읽기 복귀 기준. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [서울 지정 원정](monthly-constellations-history.md#seoul-expedition-public43) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
 
 
 2026-12-17 · 공방·앨범·조합 수첩과 Lv.80 전파 관측 원고 자료 링크 공개. [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · [NASA 심우주 통신망](https://www.nasa.gov/communicating-with-missions/dsn/) · [공개 배포·검증](log-2026-12-11.md#album-studio-public42).
@@ -3266,7 +3274,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 
 ## 2026-11-28 · 귀환 알림과 수집 날짜
 
-프로젝트 담당자가 테스트 화면에 남긴 코멘트 11건과 테스트판 250의 플레이 경로를 근거로 기록했다. [확인할 항목의 표시](design/color-history.md#review-surfaces) · [별자리 이야기 수집일](monthly-constellations.md#collected-dates) · [검증 기록](log.md)
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 11건과 테스트판 250의 플레이 경로를 근거로 기록했다. [확인할 항목의 표시](design/color-history.md#review-surfaces) · [별자리 이야기 수집일](monthly-constellations-history.md#collected-dates) · [검증 기록](log.md)
 
 ## 2026-11-28 · 보상 색상과 이야기 목록
 

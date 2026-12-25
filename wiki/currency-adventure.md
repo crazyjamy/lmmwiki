@@ -40,7 +40,7 @@
 ### 탐험
 
 - 목적지는 작은 소행성(Lv.1, 20초, 5골드와 암석 조각 1개), 감람석 능선(Lv.3·이슬 정수 별, 45초, 8골드와 감람석 1개), 달의 바다(Lv.5, 90초, 10골드와 현무암 1개)다([12-04 공개](currency-adventure-history.md#expedition-release)).
-- 랜덤 탐험은 수령일의 서울 밤하늘 별빛과 조건부 새 모험 엽서를 준다. 지정 탐험은 재료와 골드만 준다. 먼 하늘 원정은 출발 때 고른 별자리의 이야기 별빛 1개를 준다. 출발 전에 시간과 예상 보상을 보여 준다([12-14 공개](currency-adventure-history.md#expedition-departure-22)). 서울 별자리 지정 원정은 [별자리 월간 이야기](monthly-constellations.md#seoul-expedition-public43)(공개 43)에 있다.
+- 랜덤 탐험은 수령일의 서울 밤하늘 별빛과 조건부 새 모험 엽서를 준다. 지정 탐험은 재료와 골드만 준다. 먼 하늘 원정은 출발 때 고른 별자리의 이야기 별빛 1개를 준다. 출발 전에 시간과 예상 보상을 보여 준다([12-14 공개](currency-adventure-history.md#expedition-departure-22)). 서울 별자리 지정 원정은 [별자리 이야기](monthly-constellations.md#sky-collect)(공개 43)에 있다.
 - 귀환한 뒤에는 이야기 읽기·제작·선물 같은 다음 행동으로 이어진다([12-14 공개](currency-adventure-history.md#expedition-return-ux-20261214)). 귀환할 때마다 목적지·동행 별·실제 지급량을 기록한다([12-10 공개](currency-adventure-history.md#expedition-return-history)).
 - 직접 탐사는 새로 시작할 수 없다. 이미 진행 중인 탐사는 이어서 마치거나 귀환할 수 있다([12-10 공개](currency-adventure-history.md#survey-backlog)).
 

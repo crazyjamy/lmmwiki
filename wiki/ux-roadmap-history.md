@@ -262,7 +262,7 @@
 
 ### 2026-12-18 · 10-6 별자리 지정 원정·반복 보상 비교 완료
 
-[4개 방식의 시간과 보상](currency-adventure-history.md#economy106) · [완성 후 수령 상한](monthly-constellations.md#economy106) · [검증 근거](sources.md#economy106)
+[4개 방식의 시간과 보상](currency-adventure-history.md#economy106) · [완성 후 수령 상한](monthly-constellations-history.md#economy106) · [검증 근거](sources.md#economy106)
 
 10-7에서는 10-2~10-6 결과를 종합해 첫 수령·지정 관측 비용·귀환 생산 재개·선물 재고 안내·먼 하늘 소요 시간의 유지 또는 변경 후보를 비교한다. 정책 변경은 미확정이다.
 
@@ -355,7 +355,7 @@
 
 프로젝트 담당자 승인 후 [공개 46](https://github.com/crazyjamy/dustgame/commit/31789a7c623a44fee90b96863ab39286d0dbc5a3)에 반영했다. Pages 배포 성공과 공개 파일 일치를 확인했다. 360·390px 모바일 브라우저에서 용자리 목표 저장, 귀환 보상 한 번 수령, 5화에서 귀환 결과 복귀, 새로고침 후 목표 해제와 읽음 기록 유지를 검증했다. 실기기는 미확인이다.
 
-[검증 조건과 수치](log-2026-12-11.md#sky-goal-public46) · [적용 정책](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46)
+[검증 조건과 수치](log-2026-12-11.md#sky-goal-public46) · [적용 정책](monthly-constellations-history.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46)
 
 <a id="ux-8-8"></a>
 
@@ -379,7 +379,7 @@
 
 ### 2026-12-18 · 8-7 별자리 수집 개선안 · 테스트 반영 승인
 
-**제안 범위** — 루미 → 별자리의 기존 추천 카드, 다른 하늘 비교 카드, 수집 완료 안내 세 곳을 개선한다. [관측·보상 정책](monthly-constellations.md#seoul-expedition-public43), 원정 시간, Lv.10 해금, 엽서 확률, 재화 수량, 원고와 수집 기록은 유지한다. 추가 재료 소비처는 이번 변경에서 제외한다. 아래 설계는 테스트판에 한해 승인됐다.
+**제안 범위** — 루미 → 별자리의 기존 추천 카드, 다른 하늘 비교 카드, 수집 완료 안내 세 곳을 개선한다. [관측·보상 정책](monthly-constellations-history.md#seoul-expedition-public43), 원정 시간, Lv.10 해금, 엽서 확률, 재화 수량, 원고와 수집 기록은 유지한다. 추가 재료 소비처는 이번 변경에서 제외한다. 아래 설계는 테스트판에 한해 승인됐다.
 
 #### 1. 첫 완성 전에는 한 종을 목표로 선택할 수 있게 한다
 
@@ -474,7 +474,7 @@
 
 ### 2026-12-18 · 8-4 먼 하늘 38종 수집 난이도
 
-[공개 커밋 3285095](https://github.com/crazyjamy/dustgame/commit/32850956a762cf5ca75e3972ce4bb2472ef21999)의 Pages 배포 성공을 재확인했다(실행 번호 50068428384). [별자리 정책](monthly-constellations.md#starlight-window-expedition)과 공개 모듈을 대조하고 2027년 한국 날짜 기준으로 계산했다.
+[공개 커밋 3285095](https://github.com/crazyjamy/dustgame/commit/32850956a762cf5ca75e3972ce4bb2472ef21999)의 Pages 배포 성공을 재확인했다(실행 번호 50068428384). [별자리 정책](monthly-constellations-history.md#starlight-window-expedition)과 공개 모듈을 대조하고 2027년 한국 날짜 기준으로 계산했다.
 
 | 구분 | 확인 결과 | 플레이 영향 |
 |---|---|---|

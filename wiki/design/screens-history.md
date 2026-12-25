@@ -267,7 +267,7 @@
 
 **정책 변경 시 반영 범위.** 월간 엽서의 해금 판정은 별자리 엽서 목록, 별자리 달력, 상세 열람이 공유한다. 해금 조건이나 읽음 정책이 바뀌면 세 경로와 이전 저장 기록을 함께 점검한다. 카드 모양이나 효과를 바꿀 때는 공통 컴포넌트에 적용하고 모바일·동작 줄이기를 확인한 뒤 이 표를 갱신한다.
 
-[월간 별자리 수집](../monthly-constellations.md#storage-postcards) · [공개판 근거](../sources.md#public-postcards) · [테스트판 변경 과정](../sources.md#storage-postcards)
+[월간 별자리 수집](../monthly-constellations-history.md#storage-postcards) · [공개판 근거](../sources.md#public-postcards) · [테스트판 변경 과정](../sources.md#storage-postcards)
 
 <a id="theme-clues"></a>
 
@@ -550,7 +550,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 - 같은 원정의 진행·귀환 동작은 별자리 탭에 하나만 둔다. 탭을 유지해도 ‘탐험 진행 보기’가 ‘귀환 보상 보기’로 바뀐다. 귀환 결과에서 연 5화의 목록 버튼은 해당 결과로 복귀한다.
 - 88종 모두 완성한 경우에만 완료 문구와 다음 행동을 표시한다. 필터가 비어 있는 경우와 구분한다.
 
-[수집 정책](../monthly-constellations.md#sky-goal-public46) · [검증 결과](../log-2026-12-11.md#sky-goal-public46)
+[수집 정책](../monthly-constellations-history.md#sky-goal-public46) · [검증 결과](../log-2026-12-11.md#sky-goal-public46)
 
 <a id="seoul-expedition-public43"></a>
 
@@ -588,7 +588,7 @@ iPhone 402×714에서 [수정 전](../../raw/2026-12-23-nari-phase6/before.png) 
 
 ### 별자리 달력과 모은 이야기 (2026-12-09 테스트판)
 
-기존 월간 공개일 기준 화면 안내보다 [관측 기반 정책](../monthly-constellations.md#observation-based-stories) 및 [달력·수집 분리](../monthly-constellations.md#calendar-collection-separation)가 우선한다. 달력은 날짜 입력/빠른 선택 → 두 하늘 비교 → 대상 행동 → 미열람 추천 → 모은 별자리 이야기 링크 순서. 모은 별의 별자리 영역에서 수집한 별자리별 상세로 진입하고 실제 연결선, 5편 타임라인과 읽음/잠김 조건을 확인한다. [공통 컴포넌트](components-history.md#날짜-선택-및-별자리-이야기-상세-2026-12-09-테스트판).
+기존 월간 공개일 기준 화면 안내보다 [관측 기반 정책](../monthly-constellations-history.md#observation-based-stories) 및 [달력·수집 분리](../monthly-constellations-history.md#calendar-collection-separation)가 우선한다. 달력은 날짜 입력/빠른 선택 → 두 하늘 비교 → 대상 행동 → 미열람 추천 → 모은 별자리 이야기 링크 순서. 모은 별의 별자리 영역에서 수집한 별자리별 상세로 진입하고 실제 연결선, 5편 타임라인과 읽음/잠김 조건을 확인한다. [공통 컴포넌트](components-history.md#날짜-선택-및-별자리-이야기-상세-2026-12-09-테스트판).
 
 ## 은하계 성장 지도와 공간
 

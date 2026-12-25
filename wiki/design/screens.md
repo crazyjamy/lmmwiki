@@ -20,7 +20,7 @@
 | 별 하나 | [별 상세와 배웅](#screen-detail) | [별 수집과 성장](../dust-growth.md) |
 | 모은 별 · 보관함 | [도감, 별자리, 앨범, 수집](#screen-collection) · [보관함](#screen-storage) | [방과 가구](../room-furniture.md) |
 | 나리 | [오늘, 별 단서, 은하계 성장](#screen-nari) | [나리의 미션 정책](../nari-missions.md) |
-| 루미 | [탐험과 기록](#screen-lumi) · [별자리](#screen-sky) | [별자리 이야기](../monthly-constellations.md) |
+| 루미 | [탐험과 기록](#screen-lumi) · [별자리](#screen-sky) | [별자리 이야기](../monthly-constellations.md#sky-screen) |
 | 은하계 확장 | [성장과 공간](#screen-galaxy) | [은하계 성장 UX 점검](galaxy-growth-ux.md) |
 | 상점 | [상점, 공방, 장식, 선물](#screen-shop) | [재화와 모험](../currency-adventure.md) |
 | 앱 위젯 | [오늘 밤 별자리](#screen-widget) | [앱 위젯](../widget-ideas.md) |

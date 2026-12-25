@@ -140,9 +140,13 @@
 
   2026-12-13 전수 검토. 수정 권고는 승인 전 검토안
 
-- [별자리 월간 이야기](monthly-constellations.md)
+- [별자리 이야기](monthly-constellations.md) · [변경 이력](monthly-constellations-history.md)
 
-  별자리 88개의 이야기, 루미의 관측 노트, 완성 엽서, [공개 달력 사용법](monthly-constellations.md#sky-calendar-ui), [모은 이야기와 날짜별 기록](monthly-constellations.md#collected-dates)
+  이야기 별빛을 모으는 방법, 관측 조건, 달력, 완성 조건
+
+- [별자리 이야기 원고](constellation-stories.md)
+
+  별자리 88종의 이야기 440편, 루미의 관측 노트, 완성 엽서
 
 - [별빛 임무지기 나리의 미션 정책](nari-missions.md) · [변경 이력](nari-missions-history.md)
 
@@ -263,6 +267,7 @@
 
 - 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
 
+- 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
 - 2026-12-25 · [배포 기준 동기화](sources.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
 - 2026-12-25 · [모션과 접근성](design/motion.md)을 공개 83 기준으로 다시 정리 · [모션 이력 분리](design/motion-history.md)
 - 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
@@ -563,7 +568,7 @@
 
 2026-12-18 · [10-7 경제 개선 최종 제안 · 검토 중](currency-adventure-history.md#economy107) · [실행 자료](sources.md#economy107) · [적용 전 확인 순서](ux-roadmap-history.md#economy107)
 
-2026-12-18 · [10-6 지정 원정·반복 탐험 보상 비교](currency-adventure-history.md#economy106) · [88종 완성 후 반복](monthly-constellations.md#economy106) · [실행 자료](sources.md#economy106)
+2026-12-18 · [10-6 지정 원정·반복 탐험 보상 비교](currency-adventure-history.md#economy106) · [88종 완성 후 반복](monthly-constellations-history.md#economy106) · [실행 자료](sources.md#economy106)
 
 2026-12-18 · [10-5 확장·강화 비용과 장식·선물 재료](currency-adventure-history.md#economy105) · [가격 검산과 장기 비교 자료](sources.md#economy105)
 
@@ -585,9 +590,9 @@
 
 2026-12-18 · [9단계 장기 성장 비교](dust-growth-history.md#growth9) · [실행 조건·240행 원자료](sources.md#growth9) · [후속 검토](ux-roadmap-history.md#growth9)
 
-2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap-history.md#ux-8-9)
+2026-12-18 · [별자리 첫 목표와 88종 완성](monthly-constellations-history.md#sky-goal-public46) · [화면 기준](design/screens-history.md#sky-goal-public46) · [공개 46 검증](log-2026-12-11.md#sky-goal-public46) · [로드맵 8-9](ux-roadmap-history.md#ux-8-9)
 
-2026-12-17 · [서울 지정 원정](monthly-constellations.md#seoul-expedition-public43) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
+2026-12-17 · [서울 지정 원정](monthly-constellations-history.md#seoul-expedition-public43) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
 
 2026-12-17 · [공방 입구와 추억 앨범](design/screens-history.md#album-studio-public42) · [조합 수첩](dust-growth-history.md#album-studio-public42) · [공개 배포·검증](log-2026-12-11.md#album-studio-public42)
 
@@ -989,7 +994,7 @@
 
 2026-12-09 공개 웹 · [오늘의 UI 통합 배포](log-2026-12-01.md#public-dec09-ui) · [공통 카드 5%](design/color-history.md#card-brightness) · [컴포넌트](design/components.md) · [화면 기준](design/screens.md). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
 
-2026-12-08 공개 · [관측 기반 별자리 이야기 통합 정책](monthly-constellations.md#observation-based-stories)
+2026-12-08 공개 · [관측 기반 별자리 이야기 통합 정책](monthly-constellations-history.md#observation-based-stories)
 
 [후일담 4/4에서 네 번째 편으로 복귀](log-2026-12-01.md#public-growth-afterword-fourth-return)
 
@@ -1059,7 +1064,7 @@
 
 ### 2026-11-26 · 88개 별자리 월간 이야기
 
-[월간 원고 88개 전체](monthly-constellations.md)에서 별자리를 고르면 5편의 이야기, 루미의 관측 노트, 완성 엽서를 함께 읽을 수 있습니다.
+[월간 원고 88개 전체](constellation-stories.md)에서 별자리를 고르면 5편의 이야기, 루미의 관측 노트, 완성 엽서를 함께 읽을 수 있습니다.
 
 ### 2026-11-25 · 랜덤 탐험 엽서와 가구 도안
 

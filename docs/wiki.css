@@ -392,14 +392,14 @@ summary {
 }
 details[open] { padding-bottom: var(--space-action); }
 .history { margin: 0 0 var(--space-related); }
-.history > summary h3 { margin: 0; font-size: var(--type-task); }
+.history > summary :is(h2, h3) { margin: 0; padding: 0; border: 0; font-size: var(--type-task); }
 .history > summary .heading-date { margin: 0; }
 
 /* 본문 그림은 본문 폭을 넘지 않고 비율을 유지한다 */
 main img { max-width: 100%; height: auto; }
 /* 화면별 기준의 모바일 화면 두 장은 같은 폭으로 보인다 */
 main td img[src$="/714.png"], main td img[src$="/live69-ko-390-collection.jpg"] { display: block; width: min(100%, 14rem); }
-main :is(img[src*="/art-82/"], img[src*="/color-82/"], img[src*="/token-82/"], img[src*="/type-82/"], img[src*="/motion-83/"]) { display: block; width: min(100%, 24.375rem); margin: var(--space-panel) 0; }
+main :is(img[src*="/art-82/"], img[src*="/color-82/"], img[src*="/token-82/"], img[src*="/type-82/"], img[src*="/motion-83/"], img[src*="/sky-83/"]) { display: block; width: min(100%, 24.375rem); margin: var(--space-panel) 0; }
 main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); height: auto; margin: var(--space-panel) 0; }
 
 /* ── 첫 화면: 주제별 문서는 독립 카드 격자 ── */
@@ -497,7 +497,10 @@ main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); hei
   scroll-margin-top: calc(var(--header-height) + var(--space-section));
 }
 .story-reader article:target, main > section[id^="sky-"]:target { box-shadow: inset 0 0 0 1px var(--color-brand-primary); }
-.story-reader h2, main > section[id^="sky-"] > h2 { margin-top: 0; padding-top: 0; border-top: 0; }
+.story-reader h2 { margin-top: 0; padding-top: 0; border-top: 0; }
+/* 별자리 원고는 이름을 누르면 펼쳐진다 */
+main > section[id^="sky-"] { margin-bottom: var(--space-related); padding: 0; }
+main > section[id^="sky-"] > .history { margin: 0; }
 .story-reader h3 { margin: var(--space-section) 0 var(--space-related); }
 .story-reader h4 { margin: var(--space-panel) 0 var(--space-caption); }
 .story-reader p { margin: var(--space-related) 0 var(--space-action); }
