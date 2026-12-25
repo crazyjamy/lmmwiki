@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="token-guide"></a>
+
+## 2026-12-25 · 기초 토큰 정리
+
+- 값은 공개 82 커밋 [a6ed7e6](https://github.com/crazyjamy/dustgame/tree/a6ed7e6/web)의 `color-tokens.css`에서, 쓰는 곳은 같은 커밋에서 불러오는 CSS에서 확인했다.
+- 로컬 Chrome에 공개 82를 띄워 390, 800, 1280px에서 여백 토큰과 하단 메뉴, 상단 메뉴, 팝업, 토스트의 모서리와 배경을 쟀다. 팝업은 설정 화면으로 확인했다. 휴대폰 실기기에서는 재지 않았다.
+- 간격 선언 840개 중 토큰을 쓴 것은 285개다. 나중에 다른 규칙이 덮어쓰는 선언도 포함한 수다.
+- 공개 82 사본에서 `npm run test:design` 29개가 통과했다.
+- 견본은 같은 커밋의 토큰으로 그렸다. [그림 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/wiki/design/assets/token-82)
+
 <a id="color-guide"></a>
 
 ## 2026-12-25 · 색상과 명도 정리
@@ -3016,7 +3026,7 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-02 · 탭 스크롤 여백 승인
 
-프로젝트 담당자가 테스트판에서 확인한 스크롤 여백의 공개 게임·가이드 적용을 요청했다. [탭 콘텐츠 여백](design/tokens.md#tab-content-spacing) · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)
+프로젝트 담당자가 테스트판에서 확인한 스크롤 여백의 공개 게임·가이드 적용을 요청했다. [탭 콘텐츠 여백](design/tokens-history.md#tab-content-spacing) · [공개 게임 변경](https://github.com/crazyjamy/dustgame/commit/14fd799e58721e375fa6a146d126d72ef30b9b1c)
 
 ## 2026-12-02 · 오늘 밤 별자리 위젯 최종 승인
 

@@ -158,7 +158,7 @@
 
   [파랑·노랑과 보상·신규 표시](design/color-history.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons-history.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons-history.md#가구-원화와-언어-선택--테스트판-227) · [별 상세의 표시 순서](design/screens.md#screen-detail)
 
-- [기초 토큰](design/tokens.md)
+- [기초 토큰](design/tokens.md) · [토큰 이력](design/tokens-history.md)
 
   색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준
 
@@ -215,7 +215,7 @@
 
   2026-11-25 이후 화면별 디자인 변경과 테스트 적용 기록
 
-[탭 콘텐츠 여백](design/tokens.md#tab-content-spacing)
+[탭 콘텐츠 여백](design/tokens.md#token-space)
 
 [디자인 가이드](design/index.md)에서 색상·타이포그래피·여백·모션 토큰, 화면별 사용처와 코드 링크를 확인하세요. [컴포넌트 예시](../docs/design-examples/index.html)에서는 버튼·탭·도안·진행률·팝업·토스트의 상태를 직접 비교할 수 있습니다.
 
@@ -251,6 +251,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [기초 토큰](design/tokens.md)을 공개 82 크기 견본과 함께 다시 정리 · [토큰 이력 분리](design/tokens-history.md)
 - 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
 - 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
 - 2026-12-25 · [원화와 아이콘](design/art-icons.md)을 공개 82 그림표와 함께 다시 정리 · [원화 이력 분리](design/art-icons-history.md)
