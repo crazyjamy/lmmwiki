@@ -82,6 +82,20 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 [단일 HTML](../raw/2026-12-25-stellar-7-3/sky.html)에서 방문, 이동 취소, 혼자·동행 이사와 수령을 비교했다. 붐비는 곳과 빈 곳에서 같은 짝의 반복이 달라져 도착한 둘만 잠깐 비추고 놀이 기록은 따로 남겼다. 다음은 7-4 가구와 행동이다. [근거](sources-2026-12-21.md#stellar-7-3) · 게임 변경과 배포 없음.
 
+## 2026-12-25 · 게임 안의 ‘가구’를 ‘설치물’로 통일 (테스트판)
+
+프로젝트 담당자가 ‘설치물’로 통일하기로 정했다. 안내, 자리 수, 성장표, 보관함과 상점, 은하계 성장 이야기 10편까지 73곳을 바꿨다. 영어는 그대로다. [테스트 078e9d7](https://github.com/crazyjamy/dustgame/commit/078e9d72f6ba9054315d1bbe1b46dc50f37441c5) · 공개판에는 아직 없다. [검증 기록](sources-2026-12-21.md#term-installation)
+
+<a id="public85"></a>
+
+## 2026-12-25 · 공개 85 · 엽서 위치 안내와 맞춤법 수정
+
+프로젝트 담당자 승인으로 아래 테스트판 수정을 공개했다. [배포 이력](release-history.md#public85) · [실서버 확인](sources-2026-12-21.md#public85)
+
+## 2026-12-25 · 엽서 위치 안내와 맞춤법 두 곳 수정 (테스트판)
+
+프로젝트 담당자의 요청으로 ‘자세한 게임 설명’의 엽서 위치를 ‘모은 별의 추억 앨범’으로 고쳤다. 영어도 ‘Collection → Memories’로 맞췄다. ‘설치물예요’와 ‘별예요’는 ‘이에요’로 고쳤다. [테스트 c7cabc0](https://github.com/crazyjamy/dustgame/commit/c7cabc0c81de73b27fc38c44e11783c30ff6f7da) · 공개판에는 아직 없다. [검증 기록](sources-2026-12-21.md#copy-fix)
+
 ## 2026-12-25 · 화면 원칙과 문구를 공개 84 기준으로 재정리
 
 [화면 원칙과 문구](design/principles.md)에 버튼, 안내 문장, 보상, 이야기 노트의 현재 기준만 남기고 이전 점검은 [이력](design/principles-history.md)으로 옮겼다. 게임에 남은 옛 문구는 고치지 않고 [정할 것](open-questions.md#oq-decide)에 적었다. [대조 기록](sources-2026-12-21.md#copy-guide)
