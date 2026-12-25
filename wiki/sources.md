@@ -6,6 +6,19 @@
 
 # 자료 목록과 출처
 
+<a id="stellar-8-1"></a>
+
+## 2026-12-25 · 8-1 발견 주기
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [판단과 다음 단계](stellar-life-backlog.md#thread-8-1)
+
+[공개 84](release-history.md#public84)와 공개 83의 web 차이는 CSS 두 파일, 버전과 HTML이다. [탄생](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/dust-engine.mjs#L37) · [성장 후보](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/star-lifecycle.mjs) · [도감](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/collection-book.mjs) · [보충](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/economy-support.mjs) · [탐험](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/adventures.mjs) · [공간](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/rooms.mjs) · [성장 목표](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/progression.mjs#L17) · [목표 표시](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/dust.mjs#L4453). 탄생 결과의 isNew는 현재 보유와 비교하므로 도감 발견 수의 전후 차이를 썼다.
+
+- [단일 HTML](../raw/2026-12-25-stellar-8-1/sky.html) · [화면](../raw/2026-12-25-stellar-8-1/stage.tpl) · [동작](../raw/2026-12-25-stellar-8-1/life.js) · [조립](../raw/2026-12-25-stellar-8-1/pack.cjs). [7-3](../raw/2026-12-25-stellar-7-3/sky.html)의 원화·표정·배경과 공개 84 모듈을 내장했다. 도감 순서로 채우고 19종 이상은 움브라 한 마리를 더 둔다. 백색왜성만 남은 설정은 그 자리에 프리즘성을 넣었다. 초기 재료와 반짝이 6개, 성장 완료 0종으로 비교했다. 합성 상태는 stellar81.discovery.v1만 쓴다. 탐험은 한 번에 하나만 연결했고 생활·생산·성장 실행은 생략했다.
+- [규칙 검사](../raw/2026-12-25-stellar-8-1/compare.mjs) · [수치](../raw/2026-12-25-stellar-8-1/comparison.json). 후보별 난수 구간 중앙을 한 번씩 대입했다. 50개 조합은 매번 재고를 초기화하고 부족분 구매가 불가능한 경우 결과 검증에만 잔액을 보충했다. 30초·5분은 시각 대입, 하루·일주일은 확률 계산이다. 성장 완료 수 비교는 후보 필터만 바꿨다. 공개판 화면 분기는 소스와 함수 결과로 확인했다.
+- [Chrome 검사](../raw/2026-12-25-stellar-8-1/verify.cjs) · [실측](../raw/2026-12-25-stellar-8-1/results.txt). 터치 모사 [320×568](../raw/2026-12-25-stellar-8-1/320.png), [390×844](../raw/2026-12-25-stellar-8-1/390.png), [430×932](../raw/2026-12-25-stellar-8-1/430.png)에서 다섯 설정, 단서 유지, 탄생 중 재접속, 중복 보관과 완성을 확인했다. 430은 동작 줄이기, 탐험 실시간 검사는 390만 진행했다. 실기기·만족도·실제 계정 분포는 미확인이다.
+- 재현하려면 GAME에 esbuild와 playwright-core가 있는 게임 저장소, PUB에 git archive로 추출한 f3062e3의 web 절대 경로를 지정한다. 시안 폴더에서 node pack.cjs, node compare.mjs, node verify.cjs를 실행한다.
+
 <a id="stellar-7-6"></a>
 
 ## 2026-12-25 · 7-6 통합 체험
