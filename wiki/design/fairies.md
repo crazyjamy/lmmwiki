@@ -8,7 +8,7 @@
 
 모아, 루미, 나리를 그리거나 새 장면에 넣을 때 쓰는 현재 기준.
 
-- 기준 날짜: 2026-12-24 · [공개 81](../release-history.md#public81)
+- 기준 날짜: 2026-12-24 · [공개 81](../release-history-2026-12.md#public81)
 - 최종 수정일: 2026-12-24
 - 출처: 공개판 [원화](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/icons.mjs) · [표정과 반응 조건](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/fairy-moods.mjs) · [움직임](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust-growth.css). [대조 기록](../sources-2026-12-21.md#fairy-guide)
 

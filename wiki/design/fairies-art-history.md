@@ -23,7 +23,7 @@
 
 ### 공개 81 · 세 요정의 색과 상점 모아 · 2026-12-24
 
-[원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [동작 시간표](fairies-motion-history.md#shop-moa-81) · [공개 화면 확인](../sources-2026-12-21.md#public81) · [배포 이력](../release-history.md#public81)
+[원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [동작 시간표](fairies-motion-history.md#shop-moa-81) · [공개 화면 확인](../sources-2026-12-21.md#public81) · [배포 이력](../release-history-2026-12.md#public81)
 
 ![위는 공개 80, 아래는 공개 81의 루미·모아·나리](../../raw/2026-12-24-soft-moa/fairy-soft.png)
 
@@ -47,7 +47,7 @@
 
 ### 공개 80 · 첫날 안내와 나리의 첫 임무
 
-[공개 게임](https://crazyjamy.github.io/dustgame/)에서 새 기록으로 진입해 375px 화면을 촬영했다. [배포 기록](../release-history.md#public80) · [동작 비교](../../docs/design-examples/guide-panels/index.html)
+[공개 게임](https://crazyjamy.github.io/dustgame/)에서 새 기록으로 진입해 375px 화면을 촬영했다. [배포 기록](../release-history-2026-12.md#public80) · [동작 비교](../../docs/design-examples/guide-panels/index.html)
 
 | 첫날 안내 4쪽 | 방에서 나리를 누른 뒤 |
 | --- | --- |

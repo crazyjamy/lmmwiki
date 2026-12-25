@@ -8,7 +8,7 @@
 
 지금 공개판의 화면마다 무엇을 어떤 순서로 보여 주는지 정리한다. 버튼과 카드의 모양은 [컴포넌트와 패턴](components.md), 조건과 보상은 각 기획 문서를 따른다.
 
-- 기준 날짜: 2026-12-24 · [공개 81](../release-history.md#public81). 위젯은 2026-12-02 공개 기준
+- 기준 날짜: 2026-12-24 · [공개 81](../release-history-2026-12.md#public81). 위젯은 2026-12-02 공개 기준
 - 최종 수정일: 2026-12-25
 - 출처: 공개판 [화면 코드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust.mjs) · [대조 기록](../sources-2026-12-21.md#screens-guide)
 

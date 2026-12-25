@@ -125,7 +125,7 @@
 
 ## 운영과 기록
 
-- [저장과 배포](save-release.md) · [이력](save-release-history.md) · [배포 이력](release-history.md)
+- [저장과 배포](save-release.md) · [이력](save-release-history.md) · [배포 이력](release-history.md) · [12월 상세](release-history-2026-12.md) · [11월 상세](release-history-2026-11.md)
 
   지금 공개된 버전, 테스트와 공개 절차, 저장 방식
 
@@ -155,15 +155,15 @@
 
 ## 최근 업데이트
 
-- 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history.md#public86)
-- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history.md#public85)
+- 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
+- 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
+- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85)
 - 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
 - 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
 - 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
-- 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history.md#public84)
+- 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history-2026-12.md#public84)
 - 2026-12-25 · [게임 개요](overview.md)를 처음 읽는 사람에게 맞춰 공개 83 기준으로 다시 정리 · [이전 구성 분리](overview-history.md)
 - 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
 - 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
-- 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

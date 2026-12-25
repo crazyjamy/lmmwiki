@@ -265,7 +265,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-12-22 · iOS 앱에 1.13.81-20776f43-public.69 반영 (시뮬레이터)
 
-프로젝트 담당자의 요청으로 [공개 69](release-history.md#public69)(UX 14단계 화면 정리)를 iOS 앱에 넣었다. 먼저 앱 탭 바가 웹 메뉴의 `aria-label`을 탭 이름으로 쓰고 있어, 받을 보상이 있을 때 ‘모은 별 · 받을 보상 1개’가 탭 이름이 되는 문제를 막았다. `mobile/tab-bar.mjs`는 화면의 메뉴 이름(`.nav-label`)을 먼저 읽는다. 테스트판 [b10d012](https://github.com/crazyjamy/dustgame/commit/b10d012) → 공개판 [44b5d9c](https://github.com/crazyjamy/dustgame/commit/44b5d9c)로 `cherry-pick -x`했다. 변경은 `mobile/`·`tests/`뿐이라 웹 게임 파일과 Pages 배포는 바뀌지 않았다(Pages 워크플로 미실행). 테스트판은 [736f3b2](https://github.com/crazyjamy/dustgame/commit/736f3b2)로 병합했고 Vercel 성공.
+프로젝트 담당자의 요청으로 [공개 69](release-history-2026-12.md#public69)(UX 14단계 화면 정리)를 iOS 앱에 넣었다. 먼저 앱 탭 바가 웹 메뉴의 `aria-label`을 탭 이름으로 쓰고 있어, 받을 보상이 있을 때 ‘모은 별 · 받을 보상 1개’가 탭 이름이 되는 문제를 막았다. `mobile/tab-bar.mjs`는 화면의 메뉴 이름(`.nav-label`)을 먼저 읽는다. 테스트판 [b10d012](https://github.com/crazyjamy/dustgame/commit/b10d012) → 공개판 [44b5d9c](https://github.com/crazyjamy/dustgame/commit/44b5d9c)로 `cherry-pick -x`했다. 변경은 `mobile/`·`tests/`뿐이라 웹 게임 파일과 Pages 배포는 바뀌지 않았다(Pages 워크플로 미실행). 테스트판은 [736f3b2](https://github.com/crazyjamy/dustgame/commit/736f3b2)로 병합했고 Vercel 성공.
 
 `npm run ios:sync`로 공개판 `web/`을 `ios/App/App/public/`에 복사했다. 복사된 `VERSION.json` 빌드가 1.13.81-20776f43-public.69인 것과 `wayfinding.css`·`shop-compact.css`·탭 바 수정 반영을 확인했다. 복사본은 Git에서 제외되는 폴더다. 격리 작업 폴더에서 `node_modules` 링크 때문에 바뀐 `CapApp-SPM/Package.swift` 경로는 되돌렸고 커밋하지 않았다.
 

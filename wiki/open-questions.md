@@ -67,7 +67,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | 검사 | 지금까지 확인한 범위 |
 | --- | --- |
 | iPhone과 Android 실기기 | [로드맵의 실기기 표](ux-roadmap.md#roadmap-left)에서 관리 |
-| 앱 실행 (Q8) | iOS는 [공개 72 시뮬레이터](release-history.md#public72)까지. iPhone 앱, TestFlight, Android는 기록 없음 |
+| 앱 실행 (Q8) | iOS는 [공개 72 시뮬레이터](release-history-2026-12.md#public72)까지. iPhone 앱, TestFlight, Android는 기록 없음 |
 | 복사 방지 | 공개 84의 PC Chrome에서 [글 복사와 우클릭 차단 확인](sources-2026-12-21.md#copy-guide). 실제 별명 창, 설치물 끌기, iPhone은 확인 필요 |
 | 여러 날 뒤에 돌아왔을 때의 하루 반짝이 | 화면에서 확인한 기록을 찾지 못함 |
 | 배웅 엽서 50종의 한국어와 영어 감수 | 끝냈다는 기록을 찾지 못함. [12-11 요청](open-questions-history.md#farewell-open-review) |

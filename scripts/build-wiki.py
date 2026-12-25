@@ -83,6 +83,19 @@ def build_nav():
 
 NAV_GROUPS = build_nav()
 
+
+def check_releases():
+    """달별 배포 기록에 있는 공개 번호가 배포 이력 목록에 한 번씩 있는지 확인한다."""
+    listed = re.findall(r'^\| \[(\d+)\]\(', (ROOT / 'wiki/release-history.md').read_text(encoding='utf-8'), flags=re.M)
+    detailed = [n for p in (ROOT / 'wiki').glob('release-history-*.md')
+                for n in re.findall(r'^### .*? · 공개 (\d+) · ', p.read_text(encoding='utf-8'), flags=re.M)]
+    wrong = sorted({n for n in detailed if listed.count(n) != 1} | {n for n in listed if listed.count(n) > 1}, key=int)
+    if wrong:
+        raise SystemExit('배포 이력 목록에 없거나 겹친 공개 번호: ' + ', '.join(wrong))
+
+
+check_releases()
+
 # 사이드바에 소제목을 펼쳐 보이는 문서. 제목이 아주 많은 문서는 오른쪽 목차만 쓴다.
 SIDEBAR_SECTIONS_MAX = 30
 
@@ -191,6 +204,8 @@ def page_sidebar(destination, sections=()):
             inside = key == 'wiki/qa.md' and re.fullmatch(r'qa-\d{4}-\d\d\.html', destination.name)
             # 기간별 검증 기록은 자료 목록에 속한 것으로 표시한다
             inside = inside or (key == 'wiki/sources.md' and destination.name.startswith('sources-'))
+            # 달별 배포 기록은 배포 이력에 속한 것으로 표시한다
+            inside = inside or (key == 'wiki/release-history.md' and destination.name.startswith('release-history-'))
             # 접어 두는 이력 문서(bond-history, fairies-art-history 등)도 본 문서에 속한 것으로 표시한다
             inside = inside or (
                 target.parent == destination.parent and destination.stem.startswith(target.stem + '-')

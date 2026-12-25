@@ -19,6 +19,7 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
 - 2026-12-25 · [배포 기준 동기화](sources-2026-12-21.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
 - 2026-12-25 · [모션과 접근성](design/motion.md)을 공개 83 기준으로 다시 정리 · [모션 이력 분리](design/motion-history.md)
 - 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
@@ -36,7 +37,7 @@
 
 - 2026-12-25 · [6-6 감정과 기존 모션](stellar-life-backlog.md#thread-6-6) · 세 표정과 반응 우선순위 비교
 
-- 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history.md#public82)
+- 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history-2026-12.md#public82)
 - 2026-12-25 · [컴포넌트와 패턴](design/components.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/components-history.md)
 
 - 2026-12-25 · [6-5 함께 노는 사건](stellar-life-backlog.md#thread-6-5) · 짧은 인사와 두 별의 빛 놀이
@@ -62,11 +63,11 @@
 
 - 2026-12-24 · [공개 81 디자인 가이드](design/fairies-art-history.md#soft-moa) · [모아의 인사와 표정 체험](../docs/design-examples/fairies-81/index.html)
 
-- 2026-12-24 · [공개 81 · 세 요정의 빛과 상점 모아의 인사](release-history.md#public81)
+- 2026-12-24 · [공개 81 · 세 요정의 빛과 상점 모아의 인사](release-history-2026-12.md#public81)
 
 - 2026-12-24 · [테스트판 세 요정의 색과 상점 모아의 표정](design/fairies-art-history.md#soft-moa)
 
-- 2026-12-24 · [공개 80 · 세 요정의 표정과 움직임](release-history.md#public80) · [공개판 화면](design/fairies-art-history.md#fairies-public80) · [저장 및 동작 검증](sources-2026-12-21.md#fairies-public80)
+- 2026-12-24 · [공개 80 · 세 요정의 표정과 움직임](release-history-2026-12.md#public80) · [공개판 화면](design/fairies-art-history.md#fairies-public80) · [저장 및 동작 검증](sources-2026-12-21.md#fairies-public80)
 
 - 2026-12-24 · [iPhone 저장 재검사와 최종 동작 확인](design/fairies-motion-history.md#guide-save-recheck) · [검사 기록](sources-2026-12-21.md#guide-save-recheck)
 
@@ -119,7 +120,7 @@
 
 2026-12-23 · [솔라 교감과 나리 공개 후 재검사](sources-2026-12-21.md#qa78-review) · [QA 해결 이력](qa-2026-12.md)
 
-2026-12-23 · [공개 78 · 나리 임무 개편](release-history.md#public78) · [공개판 검증](sources-2026-12-21.md#nari-public78)
+2026-12-23 · [공개 78 · 나리 임무 개편](release-history-2026-12.md#public78) · [공개판 검증](sources-2026-12-21.md#nari-public78)
 
 - 2026-12-23 · [세 요정 모션 3단계](design/fairies-motion-history.md#guide-review-3) 테스트판 적용 · [머리카락·날개·고리 비교하기](../docs/design-examples/guide-follow/index.html) · [확대 화면](design/fairies-art-history.md#guide-follow)
 
@@ -141,7 +142,7 @@
 
 - 2026-12-23 · [나리 2단계](nari-missions-history.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
 
-2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history.md#public76) · [QA-028 확인](sources-2026-12-21.md#public76)
+2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history-2026-12.md#public76) · [QA-028 확인](sources-2026-12-21.md#public76)
 
 2026-12-23 · [모아 골드 수령 반응 · 테스트판](design/fairies-art-history.md#moa-gold) · [플레이 검증](sources-2026-12-21.md#moa-gold)
 
@@ -151,7 +152,7 @@
 
 2026-12-23 · [세 요정의 감정색과 별 반짝임](design/fairies-art-history.md#guide-light) · [동작 비교](../docs/design-examples/guide-gestures/index.html?v=light-1)
 
-2026-12-23 · [공개 75 · 모바일 별 선택 버튼](release-history.md#public75) · [QA-026·028 확인](sources-2026-12-21.md#public75)
+2026-12-23 · [공개 75 · 모바일 별 선택 버튼](release-history-2026-12.md#public75) · [QA-026·028 확인](sources-2026-12-21.md#public75)
 
 2026-12-23 · [루미의 눈과 볼터치 수정](../docs/design-examples/guide-gestures/lumi-poses.png) · [동작 재생](../docs/design-examples/guide-gestures/index.html?v=lumi-2)
 
@@ -171,7 +172,7 @@
 
 2026-12-23 · [모아의 손목 경계 수정 전후](design/fairies-art-history.md#moa-gestures) · [동작 확인](../docs/design-examples/moa-gestures/index.html?v=continuous-arm-1)
 
-2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history.md#public74) · [QA-027·029 검증](sources-2026-12-21.md#public74)
+2026-12-23 · [공개 74 · 골드와 팝업 정렬](release-history-2026-12.md#public74) · [QA-027·029 검증](sources-2026-12-21.md#public74)
 
 2026-12-23 · [모아 손짓과 몸짓 8종](design/fairies-art-history.md#moa-gestures) · [동작 검토 화면](../docs/design-examples/moa-gestures/index.html)
 
@@ -183,7 +184,7 @@
 
 2026-12-23 · [혜성 정령 모아의 콘셉트 원화와 게임용 표정](design/fairies-art-history.md#moa-comet) · [한영 테스트 화면](sources-2026-12-21.md#moa-comet)
 
-2026-12-23 · [공개 77 · 별 모션과 보상 배치](release-history.md#public77) · [3-57 검증](sources-2026-12-21.md#room357)
+2026-12-23 · [공개 77 · 별 모션과 보상 배치](release-history-2026-12.md#public77) · [3-57 검증](sources-2026-12-21.md#room357)
 
 2026-12-23 · [3-56 아이폰 검증과 공개 범위](design/bond-history.md#room356) · [후보 파일과 실기기 기록](sources-2026-12-21.md#room356)
 
@@ -241,36 +242,36 @@
 
 2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens-history.md#qa026) · [검증과 다음 작업](log.md#qa026)
 
-2026-12-23 · [공개 73](release-history.md#public73) · [은하계 성장과 이야기](design/galaxy-growth-ux.md)
+2026-12-23 · [공개 73](release-history-2026-12.md#public73) · [은하계 성장과 이야기](design/galaxy-growth-ux.md)
 
-2026-12-23 · [공개 72](release-history.md#public72) · 팝업의 뒤로가기와 닫기 통일
+2026-12-23 · [공개 72](release-history-2026-12.md#public72) · 팝업의 뒤로가기와 닫기 통일
 
 ### 12월 20~22일
 
-2026-12-22 · [공개 71](release-history.md#public71) · 앱 상태 표시줄 아래 상점 탭 고정
-2026-12-22 · [공개 70](release-history.md#public70) · 지평선·별빛 공방 배경·상점 탭 정리
-2026-12-22 · [공개 69](release-history.md#public69) · 첫 화면·정보량 정리(UX 14단계)
-2026-12-22 · [공개 68](release-history.md#public68) · 수첩 닫기 안내와 상단 재화 표시 수정
+2026-12-22 · [공개 71](release-history-2026-12.md#public71) · 앱 상태 표시줄 아래 상점 탭 고정
+2026-12-22 · [공개 70](release-history-2026-12.md#public70) · 지평선·별빛 공방 배경·상점 탭 정리
+2026-12-22 · [공개 69](release-history-2026-12.md#public69) · 첫 화면·정보량 정리(UX 14단계)
+2026-12-22 · [공개 68](release-history-2026-12.md#public68) · 수첩 닫기 안내와 상단 재화 표시 수정
 
 2026-12-22 · [기획 제안 검토 자료](sources-2026-12-21.md#balance1221-extra) · 부탁 보상 추정과 서울·먼 하늘 출발 화면 비교
 
-2026-12-20 · [공개 57](release-history.md#public57) · QA-008·011 해결, DEV 장면 영어 이름
+2026-12-20 · [공개 57](release-history-2026-12.md#public57) · QA-008·011 해결, DEV 장면 영어 이름
 
-2026-12-21 · [공개 60](release-history.md#public60) · 성숙한 별 기본 성장 날 대사, QA-015 별빛 창가 말풍선
+2026-12-21 · [공개 60](release-history-2026-12.md#public60) · 성숙한 별 기본 성장 날 대사, QA-015 별빛 창가 말풍선
 
 2026-12-20 · [성숙한 별 기본 성장 날 대사](dust-growth-history.md#mature-base-voice) · 공개 60 반영
 
-2026-12-20 · [공개 59](release-history.md#public59) · 태양풍 감지기 기본 자리 이동
+2026-12-20 · [공개 59](release-history-2026-12.md#public59) · 태양풍 감지기 기본 자리 이동
 
 2026-12-20 · [QA-014 테스트판 수정](qa-2026-12.md#closed-qa-014-2026-12-20) · 태양풍 감지기 기본 자리 이동
 
-2026-12-20 · [공개 58](release-history.md#public58) · iOS 탭 바 62pt와 노트북 하단 여백
+2026-12-20 · [공개 58](release-history-2026-12.md#public58) · iOS 탭 바 62pt와 노트북 하단 여백
 
 2026-12-20 · [QA-014 재분류](qa-2026-12.md#closed-qa-014-2026-12-20) · 너비 오탐, ‘새 별 만나기’ 겹침 결정 필요
 
-2026-12-20 · [공개 56](release-history.md#public56) · QA-012 해결, QA-013 공개 반영
+2026-12-20 · [공개 56](release-history-2026-12.md#public56) · QA-012 해결, QA-013 공개 반영
 
-2026-12-20 · [공개 55](release-history.md#public55) · QA-010 해결, QA-008·011 영어 번역 수정
+2026-12-20 · [공개 55](release-history-2026-12.md#public55) · QA-010 해결, QA-008·011 영어 번역 수정
 
 2026-12-20 · [QA-013 테스트판 수정](qa-2026-12.md#closed-qa-013-2026-12-20) · 주 버튼 48px
 
@@ -292,15 +293,15 @@
 
 날짜 역순으로 새 문서와 검증 기록을 연결합니다. 상세 내용은 [변경 기록](log.md)을 참고하세요.
 
-2026-12-18 · [공개 54 · 글자 굵기](release-history.md#weight54) · [실사이트 재검증](sources-2026-12-11.md#weight54)
+2026-12-18 · [공개 54 · 글자 굵기](release-history-2026-12.md#weight54) · [실사이트 재검증](sources-2026-12-11.md#weight54)
 
 <a id="weight-tokens"></a>
 
-2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing-history.md#weight-tokens) · [계산값 비교](sources-2026-12-11.md#weight-tokens) · [공개 51부터 53까지](release-history.md#notice53)
+2026-12-18 · [글자 굵기 여섯 단계](design/type-spacing-history.md#weight-tokens) · [계산값 비교](sources-2026-12-11.md#weight-tokens) · [공개 51부터 53까지](release-history-2026-12.md#notice53)
 
 <a id="notice53"></a>
 
-2026-12-18 · [공개 53 · Lv.6 첫 안내 가림 개선](release-history.md#notice53) · [공개 화면 검증](sources-2026-12-11.md#notice53)
+2026-12-18 · [공개 53 · Lv.6 첫 안내 가림 개선](release-history-2026-12.md#notice53) · [공개 화면 검증](sources-2026-12-11.md#notice53)
 
 <a id="mature-note"></a>
 
@@ -308,7 +309,7 @@
 
 <a id="bond50"></a>
 
-2026-12-18 · [공개 50 · 별 50종의 나흘간 교감과 친구 대화](release-history.md#bond50) · [공개 화면 확인](sources-2026-12-11.md#bond50)
+2026-12-18 · [공개 50 · 별 50종의 나흘간 교감과 친구 대화](release-history-2026-12.md#bond50) · [공개 화면 확인](sources-2026-12-11.md#bond50)
 
 <a id="bond11"></a>
 
@@ -316,7 +317,7 @@
 
 <a id="economy1010"></a>
 
-2026-12-18 · [공개 49 · 마지막 선물 재료 선택](release-history.md#economy1010) · [한영 화면 검증](sources-2026-12-11.md#economy1010)
+2026-12-18 · [공개 49 · 마지막 선물 재료 선택](release-history-2026-12.md#economy1010) · [한영 화면 검증](sources-2026-12-11.md#economy1010)
 
 <a id="economy109"></a>
 
@@ -340,7 +341,7 @@
 
 2026-12-18 · [10-1 공개 47 골드·반짝이·재료 15종 획득과 소비](currency-adventure-history.md#economy101) · [검증 근거](sources-2026-12-11.md#economy101)
 
-2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions-history.md#growth98) · [9-8 공개판 검증](log-2026-12-11.md#growth98) · [배포 근거](release-history.md#growth98)
+2026-12-18 · [공개 47 나리 별 단서와 보관함](nari-missions-history.md#growth98) · [9-8 공개판 검증](log-2026-12-11.md#growth98) · [배포 근거](release-history-2026-12.md#growth98)
 
 2026-12-18 · [9-7 긴 보관함에서 반복 합치기](nari-missions-history.md#growth97) · [목록 복귀 기준](design/screens-history.md#growth97)
 
@@ -493,7 +494,7 @@
 - [은하계 성장 지도 상단 가독성과 별빛 임무 이동 · 공개 반영](design/screens-history.md#map56) · [공통 이동 버튼](design/components-history.md#map-reading-navigation) · [공개 검증](log-2026-12-11.md#map-reading-public-20261212) · [테스트 기록](log-2026-12-11.md#map-reading-20261212)
 - [은하계 성장 지도 표·목록 디자인 보완 · 공개 반영](design/screens-history.md#map56) · [공개 검증](log-2026-12-11.md#map-layout-public-20261212) · [테스트 기록](log-2026-12-11.md#map-layout-20261212)
 
-- [5-12 최종 통합 검증 및 공개 배포](log-2026-12-11.md#public-integrated-20261212) · [배포 이력](release-history.md#public-integrated-20261212) · [근거](sources-2026-12-11.md#public-integrated-20261212)
+- [5-12 최종 통합 검증 및 공개 배포](log-2026-12-11.md#public-integrated-20261212) · [배포 이력](release-history-2026-12.md#public-integrated-20261212) · [근거](sources-2026-12-11.md#public-integrated-20261212)
 
 - [5-11 반복 플레이와 저장 회귀](save-release-history.md#perf511) · [검증 결과](log-2026-12-11.md#perf511) · [재실행 방법](sources-2026-12-11.md#perf511)
 

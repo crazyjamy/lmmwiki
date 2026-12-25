@@ -21,7 +21,7 @@
 
 ### 우주 배경 6단계 · 은하계 홈과 공방 공개 70
 
-[2026-12-22 공개 70 적용](../release-history.md#public70)　[변경 코드](https://github.com/crazyjamy/dustgame/commit/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a) · [5단계 조합 비교](#sky-studio) · [검사 근거](../sources-2026-12-21.md#sky-live-source)
+[2026-12-22 공개 70 적용](../release-history-2026-12.md#public70)　[변경 코드](https://github.com/crazyjamy/dustgame/commit/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a) · [5단계 조합 비교](#sky-studio) · [검사 근거](../sources-2026-12-21.md#sky-live-source)
 
 [첫빛 성단](../../docs/design-examples/solar/sky-live/start.png) · [공방 미리보기](../../docs/design-examples/solar/sky-live/preview.png) · [푸른 일식 적용](../../docs/design-examples/solar/sky-live/eclipse.png) · [별 50마리](../../docs/design-examples/solar/sky-live/dense.png)
 

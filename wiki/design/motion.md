@@ -161,7 +161,7 @@
 
 | 이전 기록 | 지금 |
 | --- | --- |
-| [공개 83까지 장식 효과를 꺼도 배경과 별 주변은 반짝임](../release-history.md#public84) | 반짝임을 함께 멈춤 |
+| [공개 83까지 장식 효과를 꺼도 배경과 별 주변은 반짝임](../release-history-2026-12.md#public84) | 반짝임을 함께 멈춤 |
 | [모든 팝업을 88%에서 확대](motion-history.md#popup-section-motion) | 휴대폰 전체 화면은 확대하지 않음 |
 | [팝업 열기 250ms, 별 팝업 150ms](motion-history.md#interaction-motion) | 둘 다 350ms |
 | [새 패널은 250ms로 시작](motion-history.md#motion-tokens) | 팝업은 350ms 역할 토큰 사용 |

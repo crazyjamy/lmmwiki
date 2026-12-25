@@ -28,12 +28,12 @@
 | [6 · 장기 성장과 경제](log-2026-12-11.md#economy-65) | 공개 | 최고 레벨에서도 설치물 강화로 이어진다 |
 | [7 · 모바일 조작과 목록 복귀](ux-roadmap-history.md#stages-1-7) | 공개 · 실기기 대기 | 목록으로 돌아오면 보던 자리가 유지된다 |
 | [8 · 별자리 수집 균형](ux-roadmap-history.md#ux-8-9) | [공개 46](log-2026-12-11.md#sky-goal-public46) | 첫 목표를 하나 고르고, 다음 원정일과 88종 완성을 구분해서 본다 |
-| [9 · 장기 성장 균형](ux-roadmap-history.md#growth9) | [공개 47](release-history.md#growth98) | 보관한 두 별로 첫 이야기를 열 수 있으면 나리가 알려 준다 |
-| [10 · 재화와 보상 균형](ux-roadmap-history.md#economy1010) | [공개 48](release-history.md#public48) · [공개 49](release-history.md#economy1010) | 모아의 첫 수령 혜택과 재료 할인, 귀환 시각부터 생산 재개, 짧아진 먼 하늘 원정, 선물과 제작 중 선택 |
-| [11 · 교감 반복 줄이기](ux-roadmap-history.md#bond11) | [공개 50](release-history.md#bond50) | 별 50종의 일상 몸짓과 친구 대화가 늘었다 |
+| [9 · 장기 성장 균형](ux-roadmap-history.md#growth9) | [공개 47](release-history-2026-12.md#growth98) | 보관한 두 별로 첫 이야기를 열 수 있으면 나리가 알려 준다 |
+| [10 · 재화와 보상 균형](ux-roadmap-history.md#economy1010) | [공개 48](release-history-2026-12.md#public48) · [공개 49](release-history-2026-12.md#economy1010) | 모아의 첫 수령 혜택과 재료 할인, 귀환 시각부터 생산 재개, 짧아진 먼 하늘 원정, 선물과 제작 중 선택 |
+| [11 · 교감 반복 줄이기](ux-roadmap-history.md#bond11) | [공개 50](release-history-2026-12.md#bond50) | 별 50종의 일상 몸짓과 친구 대화가 늘었다 |
 | [12 · 장시간 성능·안정성](ux-roadmap-history.md#ux12) | 브라우저 측정 완료 · 실기기 일부 확인 | 게임 변경 없음 |
 | [13 · 전체 UX 통합 검수](ux-roadmap-history.md#ux13) | 브라우저 검수 완료 · 실기기 대기 | 섞여 나오던 영어 문구와 낮은 버튼 두 개를 고쳤다 |
-| [14 · 첫 화면·정보량 정리](ux-roadmap-history.md#ux14) | [공개 69](release-history.md#public69) | 상점과 도감이 짧아지고, 다시 들어올 때 수첩이 화면을 덮지 않는다 |
+| [14 · 첫 화면·정보량 정리](ux-roadmap-history.md#ux14) | [공개 69](release-history-2026-12.md#public69) | 상점과 도감이 짧아지고, 다시 들어올 때 수첩이 화면을 덮지 않는다 |
 
 화면의 지금 기준은 [화면별 기준](design/screens.md), 재화 수치는 [재화와 모험](currency-adventure.md)에서 본다.
 
@@ -125,10 +125,10 @@
 
 | 옛 기록 | 지금 |
 | --- | --- |
-| 9-5 게임 적용 전, 9-6·9-7 테스트판에만 적용 | [공개 47](release-history.md#growth98)에 반영 |
-| 10-7 정책 승인 전, 10-9 공개 승인 대기 | 모아 혜택, 생산 재개, 먼 하늘 시간은 [공개 48](release-history.md#public48), 선물과 제작 선택은 [공개 49](release-history.md#economy1010). 영구 외형은 검토 대기 |
+| 9-5 게임 적용 전, 9-6·9-7 테스트판에만 적용 | [공개 47](release-history-2026-12.md#growth98)에 반영 |
+| 10-7 정책 승인 전, 10-9 공개 승인 대기 | 모아 혜택, 생산 재개, 먼 하늘 시간은 [공개 48](release-history-2026-12.md#public48), 선물과 제작 선택은 [공개 49](release-history-2026-12.md#economy1010). 영구 외형은 검토 대기 |
 | 먼 하늘 원정 기본 120·120·180초 (8-3, 8-4) | 90·90·135초 |
 | 12·13단계는 점검 범위만 있음 | 2026-12-18에 브라우저 검사를 마쳤다. [12단계](ux-roadmap-history.md#ux12) · [13단계](ux-roadmap-history.md#ux13) |
-| 14-1~14-6 테스트판, 공개판 미변경 | [공개 69](release-history.md#public69)에 반영 |
-| 모바일 별 선택 창에 짧은 이름 표시 (14-5) | 640px 이하는 아이콘만 표시 ([공개 75](release-history.md#public75)) |
+| 14-1~14-6 테스트판, 공개판 미변경 | [공개 69](release-history-2026-12.md#public69)에 반영 |
+| 모바일 별 선택 창에 짧은 이름 표시 (14-5) | 640px 이하는 아이콘만 표시 ([공개 75](release-history-2026-12.md#public75)) |
 | 실기기 확인 0건 | 탐험 경로는 여전히 기록이 없다. 별 교감, 나리, 은하계 확장, 저장은 iPhone에서 [확인한 범위](#roadmap-left)가 있다 |

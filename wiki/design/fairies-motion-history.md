@@ -42,7 +42,7 @@
 
 기준·수정 2026-12-24 · [1단계 실제 화면](fairies-art-history.md#nari-clap) · [테스트판 검증 기록](../sources-2026-12-21.md#guide-review) · [대기 모션 비교](../../docs/design-examples/guide-idle/index.html) · [감정 8종 시안](../../docs/design-examples/guide-gestures/index.html?v=light-1)
 
-**현재 위치** · 1~11단계는 [공개 80](../release-history.md#public80)에 적용했다. [12단계 저장 재검사](#guide-save-recheck)와 [공개판 확인](../sources-2026-12-21.md#fairies-public80)을 마쳤다. [11단계 팝업 비교](#guide-review-11)에서 첫 인사와 다시 돌아왔을 때의 차이를 본다. [10단계 상황별 감정](#guide-review-10)에서 발견, 탐험, 임무 결과에 맞는 표정을 비교한다. [9단계 별과의 교감](#guide-review-9)에서 별을 가까이 끌 때와 합친 뒤의 반응을 확인한다. [8단계 성격별 몸짓](#guide-review-8)에서 세 요정을 비교할 수 있다. [세 번의 만남 체험](../../docs/design-examples/guide-familiar/index.html)에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. [종합 검사 결과](../sources-2026-12-21.md#guide-familiar)와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. [나리 임무 진행 단계](../nari-missions-history.md#nari-phase4)와는 별개다.
+**현재 위치** · 1~11단계는 [공개 80](../release-history-2026-12.md#public80)에 적용했다. [12단계 저장 재검사](#guide-save-recheck)와 [공개판 확인](../sources-2026-12-21.md#fairies-public80)을 마쳤다. [11단계 팝업 비교](#guide-review-11)에서 첫 인사와 다시 돌아왔을 때의 차이를 본다. [10단계 상황별 감정](#guide-review-10)에서 발견, 탐험, 임무 결과에 맞는 표정을 비교한다. [9단계 별과의 교감](#guide-review-9)에서 별을 가까이 끌 때와 합친 뒤의 반응을 확인한다. [8단계 성격별 몸짓](#guide-review-8)에서 세 요정을 비교할 수 있다. [세 번의 만남 체험](../../docs/design-examples/guide-familiar/index.html)에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. [종합 검사 결과](../sources-2026-12-21.md#guide-familiar)와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. [나리 임무 진행 단계](../nari-missions-history.md#nari-phase4)와는 별개다.
 
 | 순서와 상태 | 플레이에서 볼 변화 | 다음 단계로 넘어가기 전에 확인할 일 |
 |---|---|---|
@@ -290,7 +290,7 @@
 | 쓰기 실패와 복원 | 첫 테마 보상 저장 실패 때 지급을 취소했다. 재시도 후 한 번만 지급됐다. 파일 내보내기, 다른 환경에서 불러오기, 새로고침, 중복 수령 방지와 이전 기록 복구도 통과했다. |
 | 배포판 최종 동작 | 별 1·9·24·50개 방의 드래그와 취소, 합치기, 모아의 수령, 루미의 귀환, 나리의 안내와 보상 반응 등 40개 조건을 확인했다. |
 
-이번 검수에서는 발열과 배터리 측정을 다음으로 미뤘고 화면 잠금은 제외했다. 날짜를 바꾼 모의 검사는 실제 사흘간의 사용과 구분한다. 검사 당시 공개판은 79였다. 이후 [공개 80](../release-history.md#public80)에 반영했다.
+이번 검수에서는 발열과 배터리 측정을 다음으로 미뤘고 화면 잠금은 제외했다. 날짜를 바꾼 모의 검사는 실제 사흘간의 사용과 구분한다. 검사 당시 공개판은 79였다. 이후 [공개 80](../release-history-2026-12.md#public80)에 반영했다.
 
 #### 첫 검사 기록
 

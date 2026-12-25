@@ -26,7 +26,7 @@
 <p><a id="closed-qa-034-2026-12-25"></a></p>
 <h2 id="2026-12-25--qa-034--공개-83-배포-뒤-현행-표와-qa-기준에-남은-공개-82"><span class="heading-date">2026-12-25</span>QA-034 · 공개 83 배포 뒤 현행 표와 QA 기준에 남은 공개 82</h2>
 <ul>
-<li><strong>발견</strong> 2026-12-25 · P2 · DOC · 정기 플레이 검사. 공개 웹 위키의 <a href="save-release.html#current-preview">저장과 배포</a>와 <a href="qa.html">QA</a> 상단을 열면 <a href="release-history.html#public83">배포 이력</a>과 달리 공개 82가 표시돼 검사할 버전을 혼동할 수 있었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-qa/beforesave-release.png">수정 전 표</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-qa/beforeqa.png">QA 상단</a></li>
+<li><strong>발견</strong> 2026-12-25 · P2 · DOC · 정기 플레이 검사. 공개 웹 위키의 <a href="save-release.html#current-preview">저장과 배포</a>와 <a href="qa.html">QA</a> 상단을 열면 <a href="release-history-2026-12.html#public83">배포 이력</a>과 달리 공개 82가 표시돼 검사할 버전을 혼동할 수 있었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-qa/beforesave-release.png">수정 전 표</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-qa/beforeqa.png">QA 상단</a></li>
 <li><strong>원인과 수정</strong> 공개 83 이력과 별도로 관리하는 두 기준 문구와 현행 표의 링크가 이전 값으로 남았다. <a href="https://github.com/crazyjamy/lmmwiki/commit/cec2b7a9572148dc2ed2142c270233d85163239d">위키 cec2b7a</a>에서 공개 83, 52efc69, 1.13.81-90f2e77b-public.83으로 맞췄다. <a href="sources-2026-12-21.html#play1225">대조 근거</a></li>
 <li><strong>재검증</strong> 2026-12-25 · 공개 웹 위키 Chrome 1280×800 한국어에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-qa/aftersave-release.png">현행 표</a>의 버전과 공개 83 이력 링크, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-qa/afterqa.png">QA 상단</a>의 기준을 확인해 종료했다. 게임 배포는 없었다.</li>
 </ul>
@@ -36,7 +36,7 @@
 <li><strong>발견</strong> 2026-12-25 · P2 · UI · 정기 디자인 검사(금요일 확대). 프로젝트 담당자 요청으로 등록했다. 보관함의 ‘별 이름 · 첫 이야기를 열 수 있어요’ 카드에 안쪽 여백이 없어 제목이 카드 윗선에, 글자와 ‘두 별 꺼내기’ 버튼이 카드 가장자리에 붙고 다음 카드와 간격이 0이었다. 공개 82·테스트 73e9895 한영 6개 크기, 공개 74부터 같았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-design-qa/pair-pub82-ko-375.png">수정 전</a> · <a href="sources-2026-12-21.html#design1225">재현</a></li>
 <li><strong>원인</strong> 카드 쌓기(<code>[data-card-stack]</code>)의 안쪽 여백 규칙이 팝업(<code>#modal</code>) 안에만 걸려 있었다. 같은 카드를 보관함 본문에 그리면 배경과 모서리만 남았다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/b5e62c0">b5e62c0</a>에서 규칙을 본문(<code>#main</code>)까지 넓히고 다음 카드와 <code>--space-grid</code> 간격을 둔다. 회귀 테스트 <code>tests/qa032-033-action-roles.test.mjs</code>.</li>
-<li><strong>공개</strong> 2026-12-25 프로젝트 담당자 승인으로 <a href="release-history.html#public83">공개 83</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-25 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public83">공개 83</a>에 반영했다.</li>
 <li><strong>재검증</strong> 공개 83 실서버, 새 Chrome 프로필에 ‘보관함 긴 목록’과 같은 저장을 넣고 한영 터치 모의 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080에서 확인했다. 안쪽 16px, 제목·설명·버튼의 좌우 16px, 다음 카드까지 모바일 12px·PC 16px. 실기기는 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-design-qa/pub83-pair-ko-375.png">공개 83 375</a> · <a href="sources-2026-12-21.html#public83">검증</a></li>
 </ul>
 <p><a id="closed-qa-032-2026-12-25"></a></p>
@@ -45,7 +45,7 @@
 <li><strong>발견</strong> 2026-12-24 · P2 · UI · 정기 디자인 검사. 모은 별 → 별 도감의 성장 단서 버튼 글자가 기준 14px보다 작은 12px이었다. 2026-12-25 금요일 확대 검사에서 같은 원인의 버튼을 프로젝트 담당자 요청으로 합쳤다. 보관함 ‘두 별 꺼내기’, 상점 조합 재료 ‘재료 조합하러 가기 →’, 별자리 ‘한 종 먼저 완성하기’는 높이 43px·12px, 상점 도안 ‘제작하고 놓기’는 12px, 모은 별 도안 버튼은 46px·13px였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-qa/clue.png">수정 전 도감</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-design-qa/combine-preview-ko-375.png">수정 전 조합 재료</a> · <a href="sources-2026-12-21.html#design1225">재현</a></li>
 <li><strong>원인</strong> 크기 역할(<code>action-large</code>·<code>action-compact</code>) 없이 <code>.button.full</code>만 붙은 버튼이 공통 기본값(최소 40px, 위아래 11px, <code>--text-meta</code> 12px)으로 그려졌다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/b5e62c0">b5e62c0</a>에서 일곱 곳에 <a href="design/components.html">큰 행동 역할</a>(48px·14px)을 붙이고, 상점 도안 카드의 44px 규칙보다 큰 행동 높이를 우선한다. 회귀 테스트 <code>tests/qa032-033-action-roles.test.mjs</code>. 상점 도안 버튼은 44px에서 48px로 커진다.</li>
-<li><strong>공개</strong> 2026-12-25 프로젝트 담당자 승인으로 <a href="release-history.html#public83">공개 83</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-25 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public83">공개 83</a>에 반영했다.</li>
 <li><strong>재검증</strong> 공개 83 실서버, 같은 여섯 크기 한영. 도감 단서 버튼 14px(새 저장), 모은 별·상점 도안 버튼 48px·14px 한 줄(제작 가능 저장), 두 별 꺼내기·재료 조합하러 가기·한 종 먼저 완성하기 48px·14px(장면과 같은 저장). 공개 82와 같은 일반 화면 96개를 비교해 새로 생긴 잘림·겹침·44px 미만은 0건이다. 실기기는 미확인. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-design-qa/pub83-clue-en-320.jpg">도감 영어 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-design-qa/pub83-combine-en-320.png">조합 재료 영어 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-design-qa/pub83-craft-shop-ko-375.png">상점 도안 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-design-qa/pub83-calendar-ko-1280.png">별자리 1280</a> · <a href="sources-2026-12-21.html#public83">검증</a></li>
 </ul>
 <p><a id="closed-qa-015-2026-12-24"></a></p>
@@ -54,7 +54,7 @@
 <li><strong>재개</strong> 2026-12-24 · P2 UI · 정기 디자인 검사. <a href="qa-2026-12.html#closed-qa-015-2026-12-21">직전 해결</a> 후 동작 줄이기를 끈 조건에서 처음 확인했다. 공개 78 한영 320·375에서 솔라 말풍선이 0.5초 간격 40회 중 22~23회 창가 이름표와 겹쳤고 최대 17px 가렸다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-qa015/before-pub78-ko-320.png">수정 전</a> · <a href="sources-2026-12-21.html#play1224">재현 조건</a></li>
 <li><strong>원인</strong> 말풍선 위치 조정(<code>fitRoomSpeech</code>)이 별의 떠다니는 움직임(x 0~±22px, y ±8px) 중 임의 순간의 위치로 폭과 이동을 정했다. 반대쪽으로 흘러가면 창가를 덮었다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/0a32b43">0a32b43</a>·<a href="https://github.com/crazyjamy/dustgame/commit/2aeb345">2aeb345</a>·<a href="https://github.com/crazyjamy/dustgame/commit/b37d55b">b37d55b</a>. 별이 쉬는 자리에서 재고 움직임 범위 전체를 피한다. 최소 폭(150px)으로도 피할 수 없으면 말하는 동안 그 별의 흔들림 폭을 남는 공간만큼 줄인다. 움직임 끝에서 화면 밖으로 4px 나가던 말풍선 38건도 방 안에 둔다. 동작 줄이기를 켠 화면은 결과가 그대로다. 회귀 테스트 <code>tests/star-name-badge-fit.test.mjs</code>.</li>
-<li><strong>공개</strong> 2026-12-24 프로젝트 담당자 승인으로 <a href="release-history.html#public79">공개 79</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-24 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public79">공개 79</a>에 반영했다.</li>
 <li><strong>재검증</strong> 동작 켬, DEV 전 장면과 일반 홈 × 한영 6개 크기, 움직임 24위상에서 창가 겹침 108→0, 새 별 만나기 겹침 136→0, 화면 밖 38→0이다. 동작 줄이기 켬의 말풍선 376개 위치는 수정 전과 같다. 공개 79 실서버 한영 320·375 실시간 40회 겹침 0, 가장 가까운 순간 창가까지 4.6~6px. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-qa015/pub79-ko-320.png">공개 79 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-qa015/pub79-en-320.png">영어 320</a> · <a href="sources-2026-12-21.html#qa015-public79">검증</a></li>
 </ul>
 <p><a id="closed-qa-031-2026-12-23"></a></p>
@@ -82,7 +82,7 @@
 <h2 id="2026-12-23--qa-028--밀집한-방의-골드와-반짝이-위치"><span class="heading-date">2026-12-23</span>QA-028 · 밀집한 방의 골드와 반짝이 위치</h2>
 <ul>
 <li><strong>발견</strong> 2026-12-23 · P2 UI · 직접 제보. 밀집한 방에서 별을 선택하고 교감 뒤 보상을 받을 때 골드가 주인과 멀어지거나 선택 창에 가렸다. 같은 자리에서 수령 대상이 바뀌면 연속 입력이 다른 보상에 전달됐다. <a href="sources-2026-12-21.html#qa028">처음 제보와 위치 비교</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-room355/before.png">수정 전</a></li>
-<li><strong>수정</strong> <a href="release-history.html#public76">공개 76</a>의 가림 방지와 별의 임시 배치를 통합했다. 골드는 별 가까이, 하루 반짝이는 흘린 위치에 둔다. 수령 직후 같은 위치에 나타난 다른 보상은 연속 입력을 막는다. <a href="sources-2026-12-21.html#room342">연속 입력</a> · <a href="https://github.com/crazyjamy/dustgame/commit/92fca33b4a47b16907e94c6247b51a6524a53bf6">공개판 최종 수정</a></li>
+<li><strong>수정</strong> <a href="release-history-2026-12.html#public76">공개 76</a>의 가림 방지와 별의 임시 배치를 통합했다. 골드는 별 가까이, 하루 반짝이는 흘린 위치에 둔다. 수령 직후 같은 위치에 나타난 다른 보상은 연속 입력을 막는다. <a href="sources-2026-12-21.html#room342">연속 입력</a> · <a href="https://github.com/crazyjamy/dustgame/commit/92fca33b4a47b16907e94c6247b51a6524a53bf6">공개판 최종 수정</a></li>
 <li><strong>해결</strong> 2026-12-23 · <a href="sources-2026-12-21.html#room357">공개 77 실서버</a> 한국어 Chrome 390px와 아이폰 Safari 402px 로컬 공개 빌드에서 움브라와 골드가 52px 떨어져 있고 두 보상의 중심을 누를 수 있었다. 같은 위치 연속 입력 후 반짝이 한 개만 증가했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-room357/umbra.png">수정 후</a></li>
 </ul>
 <p><a id="closed-qa-029-2026-12-23"></a></p>
@@ -90,21 +90,21 @@
 <ul>
 <li><strong>발견</strong> 2026-12-23 · P2 UI · 설정 → 라이선스와 출처에서 ×가 본문 끝보다 12px 안쪽이었다. 고정 너비 grid 칸에서 끝쪽 음수 여백만으로 버튼이 움직이지 않았다. <a href="sources-2026-12-21.html#qa029">최초 측정</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-qa/public73.png">공개 73</a></li>
 <li><strong>수정</strong> <a href="https://github.com/crazyjamy/dustgame/commit/46af843">테스트판 46af843</a> → <a href="https://github.com/crazyjamy/dustgame/commit/40f4882">공개판 40f4882</a>. 닫기 버튼을 칸 끝에 정렬했다.</li>
-<li><strong>해결</strong> 2026-12-23 <a href="release-history.html#public74">공개 74</a>에서 320·375·390·430·1280·1920px 한영 12개 모두 ←와 × 간격이 각각 0px였다. 닫기 영역 44×44px, 설정 복귀와 닫기 정상. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-public74/header74.png">수정 후</a> · <a href="sources-2026-12-21.html#public74">측정</a></li>
+<li><strong>해결</strong> 2026-12-23 <a href="release-history-2026-12.html#public74">공개 74</a>에서 320·375·390·430·1280·1920px 한영 12개 모두 ←와 × 간격이 각각 0px였다. 닫기 영역 44×44px, 설정 복귀와 닫기 정상. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-public74/header74.png">수정 후</a> · <a href="sources-2026-12-21.html#public74">측정</a></li>
 </ul>
 <p><a id="closed-qa-027-2026-12-23"></a></p>
 <h2 id="2026-12-23--qa-027--별과-개별-골드-아이콘의-움직임-불일치"><span class="heading-date">2026-12-23</span>QA-027 · 별과 개별 골드 아이콘의 움직임 불일치</h2>
 <ul>
 <li><strong>발견</strong> 2026-12-22 · P2 UI · <a href="sources-2026-12-21.html#qa027">테스트판 최초 기록</a>. 홈에서 골드가 쌓인 별을 누르면 별만 멈추고 옆의 골드는 움직였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-public74/gold73.png">공개 73</a></li>
 <li><strong>수정</strong> <a href="https://github.com/crazyjamy/dustgame/commit/22baf68">테스트판 22baf68</a> → <a href="https://github.com/crazyjamy/dustgame/commit/5c96883">공개판 5c96883</a>. 별과 인접한 골드의 정지 조건을 맞췄다.</li>
-<li><strong>해결</strong> 2026-12-23 <a href="release-history.html#public74">공개 74</a> Chrome 390×844 한국어 터치와 1280×800 영어 마우스에서 누름·좌우 이동·해제 후 다른 곳 선택, PC 포인터 진입·이탈을 확인했다. 두 애니메이션의 정지와 재개 시각이 일치했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-public74/gold74.png">수정 후</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-public74/checks.txt">전후 시각</a></li>
+<li><strong>해결</strong> 2026-12-23 <a href="release-history-2026-12.html#public74">공개 74</a> Chrome 390×844 한국어 터치와 1280×800 영어 마우스에서 누름·좌우 이동·해제 후 다른 곳 선택, PC 포인터 진입·이탈을 확인했다. 두 애니메이션의 정지와 재개 시각이 일치했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-public74/gold74.png">수정 후</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-23-public74/checks.txt">전후 시각</a></li>
 </ul>
 <p><a id="closed-qa-025-2026-12-22"></a></p>
 <h2 id="2026-12-22--qa-025--작은-상점의-모바일-분류-탭-정렬"><span class="heading-date">2026-12-22</span>QA-025 · 작은 상점의 모바일 분류 탭 정렬</h2>
 <ul>
 <li><strong>발견</strong> 2026-12-22 · P3 UI · 320~430px 한영에서 긴 탭 이름이 두 줄이 되면 좌우 여백이 없어 아이콘이 가장자리에 붙었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa025/qa025-before-1abb429-ko-320.png">수정 전</a></li>
 <li><strong>수정</strong> <a href="https://github.com/crazyjamy/dustgame/commit/9082f1c">테스트판 9082f1c</a>과 <a href="https://github.com/crazyjamy/dustgame/commit/09c5c42">공개판 09c5c42</a>에서 480px 이하의 세 탭을 같은 폭으로 배치하고 아이콘을 이름 위로 옮겼다. 좌우에는 <code>--space-caption</code>을 적용했다. <a href="sources-2026-12-21.html#qa025-20261222">이전 검증</a></li>
-<li><strong>해결</strong> 2026-12-22 <a href="release-history.html#public70">공개 70</a> Chrome 모바일 화면에서 작은 상점으로 진입했다. 320·375·390·430·480px 한영에서 세 아이콘이 위에 정렬되고 탭 너비가 균일했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-public70/shop-pub70320ko.png">공개 한국어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-public70/shop-pub70320en.png">공개 영어</a></li>
+<li><strong>해결</strong> 2026-12-22 <a href="release-history-2026-12.html#public70">공개 70</a> Chrome 모바일 화면에서 작은 상점으로 진입했다. 320·375·390·430·480px 한영에서 세 아이콘이 위에 정렬되고 탭 너비가 균일했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-public70/shop-pub70320ko.png">공개 한국어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-public70/shop-pub70320en.png">공개 영어</a></li>
 </ul>
 <h3 id="실서버-추가-검증">실서버 추가 검증</h3>
 <ul>
@@ -119,14 +119,14 @@
 <ul>
 <li><strong>발견</strong> 2026-12-22 · P2 UI · Lv.20에서 상단 골드는 200000, 상점은 200,000으로 보였다. 상단은 숫자를 그대로 넣고 상점만 자릿수를 구분했다.</li>
 <li><strong>수정</strong> 테스트 <a href="https://github.com/crazyjamy/dustgame/commit/482bb64">482bb64</a>의 상단 골드·반짝이 갱신 9곳에 적용한 언어별 표시 함수만 <a href="https://github.com/crazyjamy/dustgame/commit/92a2cdb4">공개 수정</a>에 포함했다. 상점 카드는 유지했다.</li>
-<li><strong>해결</strong> 2026-12-22 · <a href="release-history.html#public68">공개 68</a> 한영 7조건에서 상단과 상점 모두 200,000, 상단 잘림과 문서 가로 넘침 없음. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-1/after-482bb64-shop-ko-390.jpg">테스트판 화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-qa/390koclick-shop.png">공개 상점</a> · <a href="sources-2026-12-21.html#public68">검사 결과</a></li>
+<li><strong>해결</strong> 2026-12-22 · <a href="release-history-2026-12.html#public68">공개 68</a> 한영 7조건에서 상단과 상점 모두 200,000, 상단 잘림과 문서 가로 넘침 없음. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-1/after-482bb64-shop-ko-390.jpg">테스트판 화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-qa/390koclick-shop.png">공개 상점</a> · <a href="sources-2026-12-21.html#public68">검사 결과</a></li>
 </ul>
 <p><a id="closed-qa-023-2026-12-22"></a></p>
 <h2 id="2026-12-22--qa-023--생활-수첩을-닫으면-설정-안내가-자동으로-표시됨"><span class="heading-date">2026-12-22</span>QA-023 · 생활 수첩을 닫으면 설정 안내가 자동으로 표시됨</h2>
 <ul>
 <li><strong>발견</strong> 2026-12-22 · P2 UI · 테스트 cc64abe 한국어 390px, Lv.20. 수첩 닫기와 설정 버튼 위치가 겹쳐 마우스로 닫으면 움직이지 않아도 설정 안내가 달 캐릭터를 가렸다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/home-tooltip-after-journal-390.jpg">수정 전</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-ux14-review/14-1/qa023-repro.mjs">재현</a></li>
 <li><strong>수정</strong> 테스트 <a href="https://github.com/crazyjamy/dustgame/commit/482bb64">482bb64</a>에서 포인터 진입 대신 실제 이동으로 표시하도록 바꿨다. 키보드 안내는 유지했다. <a href="https://github.com/crazyjamy/dustgame/commit/92a2cdb4">공개 수정</a></li>
-<li><strong>해결</strong> 2026-12-22 · <a href="release-history.html#public68">공개 68</a> 최초 조건 포함 7조건에서 닫은 직후 안내가 없고 마우스를 움직여 설정에 올리면 안내가 보였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-qa/390koclick.png">공개 390</a> · <a href="sources-2026-12-21.html#public68">검사 결과</a></li>
+<li><strong>해결</strong> 2026-12-22 · <a href="release-history-2026-12.html#public68">공개 68</a> 최초 조건 포함 7조건에서 닫은 직후 안내가 없고 마우스를 움직여 설정에 올리면 안내가 보였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-qa/390koclick.png">공개 390</a> · <a href="sources-2026-12-21.html#public68">검사 결과</a></li>
 </ul>
 <p><a id="closed-qa-022-2026-12-22"></a></p>
 <h2 id="2026-12-22--qa-022--밀집-공간-공유-수령-버튼이-태양풍-감지기를-덮음"><span class="heading-date">2026-12-22</span>QA-022 · 밀집 공간 공유 수령 버튼이 태양풍 감지기를 덮음</h2>
@@ -134,7 +134,7 @@
 <li><strong>발견</strong> 2026-12-22 · P2 · UI · 디자인 검사. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/4728f80">4728f80</a>에서 밀집 공간(별 10마리 이상 또는 가까이 모인 공간)의 공유 골드 수령 버튼(48px)이 고정 자리(가운데 −32px, 높이 38%)에 놓였다. 이 자리가 ‘태양풍 감지기’ 기본 자리(QA-014에서 옮긴 하늘)와 겹쳤다. 모바일 한영 320·375·390·430에서 감지기 가운데를 누르면 이야기 대신 골드를 받았고, 감지기를 누를 수 있는 면적이 51~62% 줄었다. PC 1280은 일부만 겹쳤다. 기대는 <a href="design/components.html">컴포넌트와 패턴</a>대로 설치물과 수령 버튼을 각각 누를 수 있는 것이다. <a href="#closed-qa-014-2026-12-20">QA-014</a>와 대상은 같지만 원인은 새 공유 버튼이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-before-4728f80-ko-320.jpg">수정 전 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-before-4728f80-en-390.jpg">수정 전 390</a></li>
 <li><strong>원인</strong> <code>live-star-motion.css</code>가 공유 버튼 자리를 고정했고, 다른 조작 대상을 피하는 계산이 없었다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/cc64abe">cc64abe</a>. 하늘 5×6 후보 중 다른 조작 대상·설치물·별 누름 영역과 겹치지 않는, 원래 자리에서 가장 가까운 자리를 고른다(<code>pickupSpot</code>, <code>placeRoomPickups</code>). 회귀 테스트 <code>tests/room-pickup-clear.test.mjs</code>. <code>npm test</code> 1125/1125, Vercel success.</li>
-<li><strong>공개</strong> 2026-12-22 프로젝트 담당자 승인으로 밀집 공간 직접 수령 기능과 함께 <a href="release-history.html#public67">공개 67</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-22 프로젝트 담당자 승인으로 밀집 공간 직접 수령 기능과 함께 <a href="release-history-2026-12.html#public67">공개 67</a>에 반영했다.</li>
 <li><strong>재검증</strong> 테스트 배포 화면과 공개 67 실서버(1.13.81-f243c2a7-public.67)에 denseRewards 저장을 새 프로필로 주입했다. 한영 × 320·375·390·430·1280·1920 모두 감지기 가운데가 감지기를 누른다. 누름 면적은 모바일 682/682점, PC 1247/1247점으로, 공유 버튼이 없는 장면과 같다. 공유 버튼이 다른 대상·별을 가린 경우는 0이다. <a href="sources-2026-12-21.html#qa022-20261222">측정</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-after-pub67-ko-320.jpg">공개 67 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-22-design-qa022/qa022-after-pub67-en-390.jpg">공개 67 390</a></li>
 <li><strong>남은 확인</strong> 실기기 터치, 설치물을 직접 옮긴 저장.</li>
 </ul>
@@ -145,7 +145,7 @@
 <li><strong>점검</strong> 2026-12-19~21. 공개 54에서 골드를 시작으로, 공개 63에서 반짝이·확장을, 공개 64에서 나머지 항목을 게임 함수로 검사했다(로직 검사 2,149건, 실패 1건은 문서 수치). 실서버 390×844 한영 모의 저장으로 강화, 장식, 공방, 일괄 구매, 부탁, 골드 수령 10회, 완성 엽서를 확인했다. <a href="sources-2026-12-21.html#qa002-1221">점검 근거</a> · <a href="sources-2026-12-21.html#play1221">배포판 플레이</a></li>
 <li><strong>발견한 문제</strong> 경제 결함은 없었다. <a href="#closed-qa-008-2026-12-20">QA-008</a>·<a href="#closed-qa-009-2026-12-19">QA-009</a>(골드 안내), <a href="#closed-qa-020-2026-12-21">QA-020</a>(영어 완성 엽서 버튼, 공개 65), <a href="#closed-qa-021-2026-12-21">QA-021</a>(나리 부탁 문서)을 각각 번호로 처리했다.</li>
 <li><strong>종료</strong> 2026-12-21 프로젝트 담당자 결정. 끝나는 조건(10개 점검, 발견한 문제 번호 등록)을 채웠다. 실서버 화면으로 보지 않은 범위는 남아 있다: 선물 확정, 도안 제작, 지정·서울 원정 귀환, 합치기 결과, 320 폭·PC·실기기, 저장 실패 시 되돌림, 테스트판 대조. 이 범위는 로직 검사로만 확인했다.</li>
-<li><strong>공개 여부</strong> 이 점검으로 바뀐 게임 수정은 QA-020의 <a href="release-history.html#public65">공개 65</a>뿐이다.</li>
+<li><strong>공개 여부</strong> 이 점검으로 바뀐 게임 수정은 QA-020의 <a href="release-history-2026-12.html#public65">공개 65</a>뿐이다.</li>
 </ul>
 <p><a id="closed-qa-020-2026-12-21"></a></p>
 <h2 id="2026-12-21--qa-020--영어-완성-엽서의-돌아가기-버튼이-starlit-window-로로-표시됨"><span class="heading-date">2026-12-21</span>QA-020 · 영어 완성 엽서의 돌아가기 버튼이 ‘Starlit window 로’로 표시됨</h2>
@@ -153,8 +153,8 @@
 <li><strong>발견</strong> 2026-12-21 · P2 · I18N · <a href="sources-2026-12-21.html#qa002-1221">QA-002-7 점검</a>. 공개 64, 390×844 영어. 먼 하늘 원정 귀환 → 별자리 이야기 → 완성 엽서의 버튼이 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-qa002/final-en-step4.png">‘Starlit window 로’</a>였다.</li>
 <li><strong>원인</strong> 버튼 문구 ‘별빛 창가로’(<a href="https://github.com/crazyjamy/dustgame/blob/52bd0bb/web/dust.mjs#L4272">dust.mjs:4272</a>)의 영어 문구가 없어 조각 번역이 ‘별빛 창가’만 바꿨다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/57baeac">57baeac</a>에 ‘Back to starlit window’를 추가하고 번역 테스트를 넣었다.</li>
-<li><strong>재검증</strong> 테스트판과 <a href="release-history.html#public65">공개 65</a> 실서버에서 같은 경로로 영어 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public65/qa020-en-390.png">‘Back to starlit window’</a>, 한국어 ‘별빛 창가로’, 페이지 오류 0건.</li>
-<li><strong>공개 여부</strong> <a href="release-history.html#public65">공개 65</a>에 반영했다.</li>
+<li><strong>재검증</strong> 테스트판과 <a href="release-history-2026-12.html#public65">공개 65</a> 실서버에서 같은 경로로 영어 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public65/qa020-en-390.png">‘Back to starlit window’</a>, 한국어 ‘별빛 창가로’, 페이지 오류 0건.</li>
+<li><strong>공개 여부</strong> <a href="release-history-2026-12.html#public65">공개 65</a>에 반영했다.</li>
 </ul>
 <p><a id="closed-qa-019-2026-12-21"></a></p>
 <h2 id="2026-12-21--qa-019--루미-탭이-방향키homeend로-바뀌지-않음"><span class="heading-date">2026-12-21</span>QA-019 · 루미 탭이 방향키·Home·End로 바뀌지 않음</h2>
@@ -162,8 +162,8 @@
 <li><strong>발견</strong> 2026-12-21 · P2 · UI · <a href="sources-2026-12-21.html#play1221">배포판 플레이</a>. 공개 63, PC 1280×800·1920×1080 한영. 루미 → 별자리 탭에 포커스를 두고 End·Home·←·→를 눌러도 선택과 포커스가 그대로였다. 기준은 <a href="design/screens-history.html#nari-lumi-tabs">나리와 루미의 탭</a>이다.</li>
 <li><strong>원인</strong> 공통 키 처리가 <code>role="tab"</code>만 찾는데 루미 탭은 <code>.trip-tab</code>·<code>aria-pressed</code> 버튼이다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/57baeac">57baeac</a>에서 공통 처리가 <code>.trip-tab</code>도 찾고, 다시 그려진 탭으로 포커스를 옮긴다. 다른 탭 목록에는 영향이 없다.</li>
-<li><strong>재검증</strong> 테스트판과 <a href="release-history.html#public65">공개 65</a> 실서버 각각 PC 1280·1920 × 한영 × 움직임 줄이기 켬·끔 8개 환경에서 End→기록, Home→탐험, ←→ 순환과 포커스·본문 전환을 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public65/qa019-ko-1920-end.png">공개 65 화면</a></li>
-<li><strong>공개 여부</strong> <a href="release-history.html#public65">공개 65</a>에 반영했다.</li>
+<li><strong>재검증</strong> 테스트판과 <a href="release-history-2026-12.html#public65">공개 65</a> 실서버 각각 PC 1280·1920 × 한영 × 움직임 줄이기 켬·끔 8개 환경에서 End→기록, Home→탐험, ←→ 순환과 포커스·본문 전환을 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public65/qa019-ko-1920-end.png">공개 65 화면</a></li>
+<li><strong>공개 여부</strong> <a href="release-history-2026-12.html#public65">공개 65</a>에 반영했다.</li>
 </ul>
 <p><a id="closed-qa-021-2026-12-21"></a></p>
 <h2 id="2026-12-21--qa-021--나리-문서의-별의-부탁-반짝이-수치가-계산식과-다름"><span class="heading-date">2026-12-21</span>QA-021 · 나리 문서의 별의 부탁 반짝이 수치가 계산식과 다름</h2>
@@ -179,7 +179,7 @@
 <ul>
 <li><strong>발견</strong> 2026-12-21 · P1 · RELEASE · <a href="sources-2026-12-21.html#qa007">QA-007 대조</a>. 공개판의 먼 하늘 원정 시간이 1.5배·최소 90초였다. 위키에는 ‘테스트판 한정’과 ‘공개 보류’로 적혀 있었다. 추적해 보니 10-8 커밋 <a href="https://github.com/crazyjamy/dustgame/commit/009629f">009629f</a>·<a href="https://github.com/crazyjamy/dustgame/commit/720ca05">720ca05</a>가 main에 직접 들어갔고, 2026-12-18 17:06 <a href="https://github.com/crazyjamy/dustgame/commit/ad51fff">ad51fff</a>(1.13.81-720ca051-public.48)로 배포됐다. 바뀐 것은 모아 첫 수령 25%, 관측 할인 20, 예정 귀환 시각부터 생산 재개, 먼 하늘 원정 시간이다.</li>
 <li><strong>원인</strong> 공개 승인 없이 테스트판을 거치지 않고 main에 커밋해 배포했다. 개발 절차 7·8항(별도 승인, <code>cherry-pick -x</code>)을 어겼다. 배포 기록도 남기지 않았다. 위키와 이 컴퓨터의 작업 기록에서 올린 세션을 찾지 못했다. 17:13에 다른 세션이 공개된 사실을 발견했지만 기록하지 않았다. 이어진 공개 49가 그 위에 쌓였다.</li>
-<li><strong>수정</strong> 되돌리지 않았다. 공개 49~63이 그 위에 쌓였고, 이미 받은 보상과 탐험 시각이 저장돼 있다. 2026-12-21 프로젝트 담당자가 사후 승인했다. 기록이 없던 <a href="release-history.html#public48">공개 48</a> 절을 추가했다. 재화(<a href="currency-adventure-history.html#economy108">10-8</a>)·별자리·<a href="ux-roadmap-history.html#economy108">로드맵</a>에 남아 있던 ‘테스트판 한정·공개 보류’ 표기를 공개 48로 고쳤다. 공개 30~63 중 위키 어디에도 기록이 없던 번호는 48뿐이었다.</li>
+<li><strong>수정</strong> 되돌리지 않았다. 공개 49~63이 그 위에 쌓였고, 이미 받은 보상과 탐험 시각이 저장돼 있다. 2026-12-21 프로젝트 담당자가 사후 승인했다. 기록이 없던 <a href="release-history-2026-12.html#public48">공개 48</a> 절을 추가했다. 재화(<a href="currency-adventure-history.html#economy108">10-8</a>)·별자리·<a href="ux-roadmap-history.html#economy108">로드맵</a>에 남아 있던 ‘테스트판 한정·공개 보류’ 표기를 공개 48로 고쳤다. 공개 30~63 중 위키 어디에도 기록이 없던 번호는 48뿐이었다.</li>
 <li><strong>재검증</strong> 공개 63 코드에서 네 변경이 동작한다(economy.mjs:105-122, economy-support.mjs:10·29, economy.mjs:54). QA-002 골드 점검도 이 상태에서 진행했다. 게임 코드는 바꾸지 않았다.</li>
 <li><strong>공개 여부</strong> 게임 배포 없음. 위키 기록만 바꿨다.</li>
 </ul>
@@ -188,8 +188,8 @@
 <ul>
 <li><strong>발견</strong> 2026-12-18 · P2 · SPEC · 점검 계획. 확정된 기획별로 공개판과 테스트판의 구현 여부를 대조한다.</li>
 <li><strong>점검</strong> 2026-12-21 · 공개 63 코드. 재화와 모험, 방과 가구, 은하계 이야기, 별자리 이야기, 개요, 별 성장, 나리 임무, 작은 쉼터의 기억의 ‘현재 기준’ 규칙 120개를 파일·줄 근거로 대조했다. 일치 103, 누락 0, 문서 낡음 10, 미확정 4, 확인 불가 3. <a href="sources-2026-12-21.html#qa007">대조 기록</a></li>
-<li><strong>수정</strong> 실제 누락이 없어 새 번호는 없다. 낡은 상태 표기 10건은 해당 문서에서 고쳤다. 10-8 경제 변경이 공개 48로 배포됐는데 기록이 없어 <a href="release-history.html#public48">공개 48</a> 절을 추가했다. 게임 코드는 바꾸지 않았다.</li>
-<li><strong>남은 판단</strong> 성장 이야기 지정 감정은 2026-12-21 프로젝트 담당자가 분노까지 허용했다. 목성·성간운 3화를 화남으로 바꿔 <a href="release-history.html#public64">공개 64</a>에 반영했다(<a href="dust-growth.html#current-preview">별 성장</a>). 쉼터 완료 뒤 포커스 이동은 브라우저로 확인하지 않았다.</li>
+<li><strong>수정</strong> 실제 누락이 없어 새 번호는 없다. 낡은 상태 표기 10건은 해당 문서에서 고쳤다. 10-8 경제 변경이 공개 48로 배포됐는데 기록이 없어 <a href="release-history-2026-12.html#public48">공개 48</a> 절을 추가했다. 게임 코드는 바꾸지 않았다.</li>
+<li><strong>남은 판단</strong> 성장 이야기 지정 감정은 2026-12-21 프로젝트 담당자가 분노까지 허용했다. 목성·성간운 3화를 화남으로 바꿔 <a href="release-history-2026-12.html#public64">공개 64</a>에 반영했다(<a href="dust-growth.html#current-preview">별 성장</a>). 쉼터 완료 뒤 포커스 이동은 브라우저로 확인하지 않았다.</li>
 <li><strong>공개 여부</strong> 게임 배포 없음. 위키 문서만 바꿨다.</li>
 </ul>
 <p><a id="closed-qa-017-2026-12-21"></a></p>
@@ -197,7 +197,7 @@
 <ul>
 <li><strong>발견</strong> 2026-12-21 · P2 · UI · 디자인 검사. 공개판 코드(공개 60·61) 추억 앨범의 ‘성장’ 필터 칩이 PC 1280·1920 한국어에서 41×44px로, 최소 누름 크기 44px보다 좁았다. 공개 로컬 DEV album 장면에서 측정했다. 테스트판은 44px였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa017-pub60-ko-1280-album.jpg">수정 전</a></li>
 <li><strong>원인</strong> 공개판 <code>collection-layout.css</code>의 앨범 칩 규칙에 최소 너비가 없었다. 테스트판 도감 레이아웃에는 <code>min-width: var(--size-reading-target)</code>이 있었다.</li>
-<li><strong>수정·공개</strong> 별도 수정 없이 <a href="release-history.html#public63">공개 63</a>의 모은 별 네 탭 글자·간격 통일(<a href="https://github.com/crazyjamy/dustgame/commit/46f0ca0">46f0ca0</a>)로 테스트판 규칙이 공개판에 들어왔다.</li>
+<li><strong>수정·공개</strong> 별도 수정 없이 <a href="release-history-2026-12.html#public63">공개 63</a>의 모은 별 네 탭 글자·간격 통일(<a href="https://github.com/crazyjamy/dustgame/commit/46f0ca0">46f0ca0</a>)로 테스트판 규칙이 공개판에 들어왔다.</li>
 <li><strong>재검증</strong> 2026-12-21 공개 63 실서버(1.13.81-46f0ca0a-public.63)에 DEV album 장면과 같은 저장을 새 프로필로 주입해 확인했다. 한영 × 320·375·390·430·1280·1920 12개 환경에서 칩 4개가 모두 44px 이상이다(‘성장’ PC 한국어 44×44, 모바일 49.6~74.1px). 테스트 배포 화면 <a href="https://github.com/crazyjamy/dustgame/commit/c4cc9de">c4cc9de</a>도 같은 값이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa017-after-pub63-ko-1280-album.jpg">공개 63 1280</a></li>
 </ul>
 <p><a id="closed-qa-016-2026-12-21"></a></p>
@@ -206,7 +206,7 @@
 <li><strong>발견</strong> 2026-12-21 · P1 · UI · 디자인 검사(<a href="sources-2026-12-21.html#qa016-20261221">공유 결과</a>). 공개 60 실서버와 테스트판에서 성장 완료한 별을 고르면, 아래 카드 첫 줄의 이름이 ‘성장 완료’ 배지에 밀려 사라졌다. 영어 375에서 0px, 390에서 5px만 남았고 기본 이름 Helia도 보이지 않았다. 영어 320 별 상세 제목은 ‘H…’였다. 12자 별명은 모바일에서 0~110px만 보였다. <a href="design/screens.html">화면별 기준</a>은 첫 줄에 이름과 배지를 나란히 두도록 정한다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-before-pub60-en-375.jpg">수정 전 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-before-pub60-en-390.jpg">수정 전 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-before-pub60-detail-en-320.jpg">수정 전 상세 320</a></li>
 <li><strong>원인</strong> 배지를 줄이지 않는 공통 규칙 <code>.star-identity .compact-name &gt; b { flex-shrink: 0 }</code>(2026-11-29부터)이다. 별 선택 카드와 별 상세가 같은 <code>starIdentity</code>를 쓴다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/044f621">044f621</a>에서 배지가 줄의 절반까지만 쓰고 넘치면 말줄임하게 했다(<code>star-detail.css</code>). 이름 쪽을 60%로 제한한 첫 시도는 PC에서 긴 별명을 새로 잘라 버렸다. 회귀 테스트 <code>tests/star-name-badge-fit.test.mjs</code>. <code>npm test</code> 1115/1115, Vercel success.</li>
-<li><strong>공개</strong> 2026-12-21 프로젝트 담당자 승인으로 <a href="release-history.html#public62">공개 62</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-21 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public62">공개 62</a>에 반영했다.</li>
 <li><strong>재검증</strong> 테스트 배포 화면과 공개 62 실서버를 한영 × 320·375·390·430·1280·1920에서 확인했다. 기본 이름 잘림 0건. 12자 별명은 모바일 40~110px, PC 잘림 없음. 모바일 110px 상한은 기존 설계이고 별 상세 선택 상자에 전체 이름이 나온다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-after-pub62-en-375.jpg">공개 62 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-after-pub62-en-390.jpg">공개 62 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa016-after-pub62-detail-en-320.jpg">공개 62 상세 320</a></li>
 </ul>
 <p><a id="closed-qa-005-2026-12-21"></a></p>
@@ -222,7 +222,7 @@
 <ul>
 <li><strong>발견</strong> 2026-12-18 · P1 · RELEASE · 점검 계획. <a href="shelter-tutorial.html">작은 쉼터의 기억</a>은 공개판에서는 나리 성장 탭에, 테스트판에서는 오늘 탭에 있었다. 테스트판 이동(<a href="https://github.com/crazyjamy/dustgame/commit/58424fc">58424fc</a>, 12-13)이 공개 승인을 받지 않은 상태였다.</li>
 <li><strong>결정</strong> 2026-12-21 · 프로젝트 담당자가 테스트판 구조의 공개를 승인했다.</li>
-<li><strong>수정</strong> 공개 61에 <a href="https://github.com/crazyjamy/dustgame/commit/fe38721">fe38721</a>로 반영했다. 테스트판 후속 <a href="https://github.com/crazyjamy/dustgame/commit/efc9ff2">efc9ff2</a>의 추천 중복 제외도 함께 넣었다. 읽기·해금 조건과 별모빌·엽서 지급 로직은 바꾸지 않았다. <a href="release-history.html#public61">배포 이력</a></li>
+<li><strong>수정</strong> 공개 61에 <a href="https://github.com/crazyjamy/dustgame/commit/fe38721">fe38721</a>로 반영했다. 테스트판 후속 <a href="https://github.com/crazyjamy/dustgame/commit/efc9ff2">efc9ff2</a>의 추천 중복 제외도 함께 넣었다. 읽기·해금 조건과 별모빌·엽서 지급 로직은 바꾸지 않았다. <a href="release-history-2026-12.html#public61">배포 이력</a></li>
 <li><strong>재검증</strong> 2026-12-21 · 공개 61 실서버 · 한국어·영어 · 390×844 터치와 1280×800. 신규·진행 중·완료 저장 모두 끝나는 조건(안내, 다시 읽기, 중복 지급)을 확인했다. 진행 중 저장은 마지막 기억을 읽자 별모빌을 한 번 받고, 새로고침과 다시 읽기 뒤에도 저장이 바뀌지 않았다. 완료 저장은 오늘 탭에 카드가 없고 보관함에서 다시 읽었다. <a href="sources-2026-12-21.html#public61">측정</a></li>
 <li><strong>남은 확인</strong> 처음부터 세 조건을 실제로 달성하는 전체 플레이는 하지 않았다. 각 조건의 해금은 자동 테스트로만 확인했다.</li>
 </ul>
@@ -248,11 +248,11 @@
 <li><strong>발견</strong> 2026-12-20 · P2 · UI. <a href="dust-growth-history.html#mature-base-voice">성숙한 별 기본 성장 날 대사</a>를 검증하다가 찾았다. 모바일 320~430에서 선택한 별의 긴 대사 말풍선이 ‘별빛 창가’ 아이콘과 이름 일부를 덮었다. 말풍선은 누름을 통과시켜(<code>pointer-events: none</code>) 창가는 눌렸다. 수정 전 일상 날(12-21)에 Lv.5·6 별 5종 × 한영 6개 크기 60건 중 21건이었고, 기본 성장 날 대사 변경 후 기본 날에는 29건이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/qa015-before-ko-320-lavender.jpg">수정 전 320</a></li>
 <li><strong>원인</strong> 말풍선 위치 조정이 ‘새 별 만나기’만 피하도록(위아래 이동) 되어 있었다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/c435b30">c435b30</a>에서 위치 조정을 <code>fitRoomSpeech</code>로 분리했다. 새 별 만나기를 피한 뒤에도 별빛 창가와 겹치면 말풍선 폭을 줄여 창가 6px 앞에서 끝낸다(최소 150px). Design checks 320 단계에 가장 긴 Lv.5 대사(라벤더) 검사를 추가했다. 이 검사는 수정 전 코드에서 실패하고 수정 후 통과한다. <code>npm test</code> 1112/1112, Design checks 성공, Vercel success.</li>
-<li><strong>공개</strong> 2026-12-21 프로젝트 담당자 승인으로 <a href="release-history.html#public60">공개 60</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-21 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public60">공개 60</a>에 반영했다.</li>
 <li><strong>재검증</strong> 테스트 배포 화면, 공개 60 후보 로컬 빌드, 공개 60 실서버에서 같은 60건을 기본 성장 날(12-20)과 일상 날(12-21)로 측정했다. 말풍선은 모두 나왔고, 방 밖으로 나가거나 별빛 창가·새 별 만나기·탭 바와 겹친 경우는 0건이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/pub60-ko-320-lavender.jpg">공개 60 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-public60/pub60-en-320-rainbow.jpg">공개 60 영어 320</a></li>
 <li><strong>재개</strong> 2026-12-21 · 디자인 검사. 위 60건 조건 밖인 영어 320 DEV 장면 bondDaily·bondGrowth·shelterReady·galaxy에서, 선택한 별의 말풍선(230px)이 별빛 창가를 덮었다. 창가까지 남는 폭이 130~138px로 최소 150px보다 작아 폭 줄이기를 건너뛰었다. 12-20 테스트 배포 화면도 같아서 수정 후 재발이 아니라 남은 조건이다. 일반 경로 신규 저장 홈은 겹치지 않았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa015-before-preview-en-320-bondGrowth.jpg">수정 전</a></li>
 <li><strong>재개분 수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/044f621">044f621</a> <code>fitRoomSpeech</code>. 남는 폭이 부족하면 말풍선을 방 가장자리 쪽으로 밀어 창가 6px 앞에서 끝낸다(최소 150px 유지). 기존에 폭을 줄이던 경로는 그대로다.</li>
-<li><strong>재개분 공개</strong> 2026-12-21 <a href="release-history.html#public62">공개 62</a>.</li>
+<li><strong>재개분 공개</strong> 2026-12-21 <a href="release-history-2026-12.html#public62">공개 62</a>.</li>
 <li><strong>재개분 재검증</strong> 테스트 배포 화면 DEV 37장면 × 한영 6개 크기 말풍선 552개, 공개 62 후보(배포와 같은 트리) DEV 24장면 444개에서 창가·새 별 만나기·탭 바 겹침, 방 밖, 단어 분리가 0건이다. 해당 장면 말풍선은 x=12~13, 폭 199px로 옮겨졌다. 실서버 번들 <code>game-5aa246f3f26ef44d.mjs</code>에 같은 처리가 들어 있다. 실서버에서는 DEV 장면이 열리지 않아 화면 측정은 하지 못했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-21-design-qa016/qa015-after-preview-en-320-bondGrowth.jpg">수정 후</a></li>
 </ul>
 <p><a id="closed-qa-014-2026-12-20"></a></p>
@@ -260,7 +260,7 @@
 <ul>
 <li><p><strong>발견</strong> 2026-12-19 · P2 · UI. <a href="sources-2026-12-11.html#qa-design-1219">디자인 검사</a>에서 ‘태양풍 감지기’ 버튼이 39px로 측정돼 좁은 누름 영역으로 등록했다. 12-20 재측정에서 너비는 기존 투명 누름 영역(44px, <a href="https://github.com/crazyjamy/dustgame/commit/cc91aa7">cc91aa7</a>)을 놓친 오탐으로 확인됐다. 실제 문제는 320·375 손님 장면에서 감지기 중앙을 누르면 ‘새 별 만나기’가 열리는 것이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/preview-07e5bc9-ko-375-dev-guest.jpg">수정 전 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-qa-014/decor-hit.json">측정 원자료</a></p></li>
 <li><p><strong>수정</strong> 프로젝트 담당자가 ‘기본 위치 이동’을 골랐다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/efd0a9cd89c38cc6d6763dee49e1c4cae653a601">efd0a9c</a>에서 기본 자리를 (45, 18)에서 새 별 만나기 위 하늘 (44, −24)로 옮기고 회귀 테스트 <code>tests/windchime-default-spot.test.mjs</code>를 추가했다. 직접 옮긴 위치는 유지되고, 옮기지 않은 저장은 새 자리로 보인다. 이 설치물을 좋아하는 별도 하늘 쪽에 자동 배치된다. <code>npm test</code> 1108/1108, Vercel success.</p></li>
-<li><p><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public59">공개 59</a>에 반영했다.</p></li>
+<li><p><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public59">공개 59</a>에 반영했다.</p></li>
 <li><p><strong>재검증</strong> 다음 세 곳에서 320·375·390·430 모두 감지기 중앙과 좌우 ±20px가 감지기를 눌렀다.</p>
 <ul>
 <li>테스트 배포 화면 DEV ‘guest’·‘denseLife’</li>
@@ -275,7 +275,7 @@
 <ul>
 <li><strong>발견</strong> 2026-12-19 · P2 · UI. <a href="sources-2026-12-11.html#qa-design-1219">디자인 검사</a>에서 ‘보관함에서 꺼내기 →’는 122×42px, ‘마지막 관측 완료하기’는 579×43px로 주요 행동 기준 48px보다 낮았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-ko-390-dev-stored.jpg">보관함에서 꺼내기</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-ko-390-dev-farewell.jpg">마지막 관측 완료하기</a></li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/1b8ab7a39ee3fc7ff08b4e90839d33080f10547d">1b8ab7a</a>에서 두 버튼에 공통 큰 행동 역할 <code>action-large</code>(<code>--size-action-large</code> 48px)를 붙이고 회귀 테스트 <code>tests/primary-action-height.test.mjs</code>를 추가했다. 테스트 배포 화면에서도 두 버튼이 48px였다.</li>
-<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public56">공개 56</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public56">공개 56</a>에 반영했다.</li>
 <li><strong>재검증</strong> ‘보관함에서 꺼내기 →’는 공개 56 실서버 새 저장에서 솔라를 보관해 320·390·1280 모두 48px로 확인했다. ‘마지막 관측 완료하기’는 공개 59 실서버에서 확인했다. 공개 코드의 마지막 관측 직전 장면과 같은 저장(Lv.6 헬리아)을 새 Chrome 프로필에 넣고, 별 → 상세 → 마지막 관측 순서로 열었다. 320·390·1280 모두 48px였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public59/pub59-ko-320-final-confirm.jpg">공개 59 320</a></li>
 </ul>
 <p><a id="closed-qa-008-2026-12-20"></a></p>
@@ -284,7 +284,7 @@
 <li><strong>발견</strong> 2026-12-19 · P1 · I18N. 영어 ‘Growth and gold guide → How to collect’에 ‘머리 위’, ‘수령해요’ 등이 남고 귀환 시각과 첫 수령 보너스 조건이 섞였다. 공개 54와 테스트판, 영어 6개 화면 크기 모두에서 재현했다. 12-20 디자인 검사에서 나리의 ‘성장 이어가기’ 목표(‘Sola · Grown 이어가기’)와 강조 뒤 공백 누락(‘cyclesbefore’)도 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-002/main-en.png">수정 전 공개판</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-en-390-dev-growthPair.jpg">수정 전 성장 목표</a></li>
 <li><strong>원인</strong> 번역 표의 키는 문장 전체가 같아야 한다. 받는 방법 문단은 <a href="https://github.com/crazyjamy/dustgame/commit/009629f">009629f</a>(12-18), 확장 비용 문단은 <a href="https://github.com/crazyjamy/dustgame/commit/23fe526">23fe526</a>(12-13)에서 한국어만 바뀌어 영어 키가 옛 문장으로 남았다. ‘성장 이어가기’ 목표는 제목과 설명 11개에 영어가 없었다. 공백 누락은 한국어 조사가 굵은 글씨에 바로 붙어(<code>&lt;/b&gt;까지만</code>) 다음 텍스트 노드가 공백 없이 시작해서 생겼다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/28334b1">28334b1</a>에서 영어 문장을 갱신·추가하고, 현재 소스의 한국어 문장을 읽어 원문 변경 시 실패하는 회귀 테스트를 추가했다. <a href="https://github.com/crazyjamy/dustgame/commit/5008630">5008630</a>에서는 옆 인라인 요소와 영어 단어가 맞닿으면 공백을 넣도록 고쳤다.</li>
-<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public55">공개 55</a>(번역)와 <a href="release-history.html#public57">공개 57</a>(공백)에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public55">공개 55</a>(번역)와 <a href="release-history-2026-12.html#public57">공개 57</a>(공백)에 반영했다.</li>
 <li><strong>재검증</strong> 공개 58 실서버를 새 Chrome 프로필로 같은 경로(은하계로 가기 → 설정 English → Growth and gold guide)에서 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080으로 열었다. 안내에 한국어 0줄, ‘production cycles before resting’으로 띄어 쓰였고 받는 방법 문단은 귀환 시각·Lv.99 25%·할인 최대 20개가 영어로 표시됐다. ‘Sola · Keep growing’ 목표는 테스트판 로컬 빌드 DEV ‘growthPair’·‘growthObserve’에서 확인했다. 일반 플레이에서 이 목표가 나오는 저장은 만들지 않았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub58-en-320-guide.jpg">공개 58 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub58-en-1920-guide.jpg">공개 58 1920</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pre-5008630-en-390-growthPair.jpg">테스트판 성장 목표</a> · <a href="sources-2026-12-11.html#qa-public57-1220">검증 근거</a></li>
 </ul>
 <p><a id="closed-qa-011-2026-12-20"></a></p>
@@ -293,7 +293,7 @@
 <li><strong>발견</strong> 2026-12-19 · P2 · I18N. 테스트판 DEV ‘story’를 English로 열면 레몬 대사가 ‘“안녕! 창 너머 볼 거면 이쪽으로 and. Room 금 닦았어.”’로 표시됐다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pre-en-390-dev-story.jpg">수정 전 화면</a></li>
 <li><strong>원인</strong> 화면이 대사를 “…”로 감싸 한 텍스트 노드로 출력해 번역 표의 키와 맞지 않았다. 별 50종 중 47종의 첫 인사가 영어에서 섞였고, 따옴표 포함 키가 따로 있는 솔라 등 3종만 정상이었다.</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/811ac89">811ac89</a>에서 번역 표에 없는 따옴표 문장은 안쪽 문장을 번역해 다시 감싸도록 고치고 50종 회귀 테스트를 추가했다.</li>
-<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public55">공개 55</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public55">공개 55</a>에 반영했다.</li>
 <li><strong>재검증</strong> 원래 경로는 테스트판 로컬 빌드 DEV ‘story’에서 320·390·1280으로 확인했다. 일반 플레이는 공개 57 실서버를 새 Chrome 프로필로 열어 은하계로 가기 → 설정 English → 새 별 만나기 → Meet a surprise star로 새 별을 만났다. ISON(320), Dark Nebula(390), Triton(1280)의 첫 인사가 영어 한 문장으로 표시되고 한국어가 남지 않았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub57-en-390-greeting.jpg">공개 57 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public57/pub57-en-320-greeting.jpg">공개 57 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pre-5008630-en-390-story.jpg">테스트판 DEV</a> · <a href="sources-2026-12-11.html#qa-public57-1220">검증 근거</a></li>
 </ul>
 <p><a id="closed-qa-010-2026-12-20"></a></p>
@@ -302,7 +302,7 @@
 <li><strong>발견</strong> 2026-12-19 · P1 · I18N. <a href="sources-2026-12-11.html#qa-design-1219">디자인 검사</a>에서 영어 보관함 첫 탭이 ‘쉬고 있는 · Star’로 표시됐다. 공개 54와 테스트판의 영어 6개 화면 크기 모두에서 나왔다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-en-390-storage.jpg">수정 전 화면</a></li>
 <li><strong>원인</strong> 탭 이름 ‘쉬고 있는 별’이 번역 표에 없어 단어 단위 대체 번역만 적용됐다(<a href="https://github.com/crazyjamy/dustgame/blob/810dd63/web/dust.mjs#L503">공개 54 코드</a>).</li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/28334b1">28334b1</a>에서 영어 이름 ‘Resting stars’를 등록하고 회귀 테스트를 추가했다. <code>npm test</code> 1104/1104, Vercel success.</li>
-<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public55">공개 55</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public55">공개 55</a>에 반영했다.</li>
 <li><strong>재검증</strong> 공개 55 실서버를 새 Chrome 프로필로 열어 같은 경로(은하계로 가기 → 설정 English → 보관함)를 영어 터치 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080에서 확인했다. 탭 이름이 ‘Resting stars’·‘Your furniture’로 표시되고 두 탭 모두 115·120×48px로 줄바꿈과 가로 넘침이 없었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pub55-en-320-storage.jpg">공개 55 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public55/pub55-en-1920-storage.jpg">공개 55 1920</a> · <a href="sources-2026-12-11.html#qa-public55-1220">검증 근거</a></li>
 </ul>
 <p><a id="closed-qa-012-2026-12-20"></a></p>
@@ -310,7 +310,7 @@
 <ul>
 <li><strong>발견</strong> 2026-12-19 · P2 · UI. <a href="sources-2026-12-11.html#qa-design-1219">디자인 검사</a>에서 별 도감 미발견 카드의 단서가 ‘자리에/서’, ‘모아보/세요’처럼 어절 중간에서 끊겼다. 공개 54와 테스트판의 한국어 6개 화면 크기 모두에서 나왔고 공개 53에서도 같았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-19-qa-design/pub-ko-390-collection.jpg">수정 전 화면</a></li>
 <li><strong>수정</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/2a1296d8814585a4739c5fe1fa45f324d8cecbbf">2a1296d</a>에서 단서 문장에 <code>word-break: keep-all</code>과 <code>overflow-wrap: break-word</code>를 적용하고 회귀 테스트를 추가했다(이후 <a href="https://github.com/crazyjamy/dustgame/commit/de6e7c5">de6e7c5</a>에서 캐시 버전 고정 검사 제거). <code>npm test</code> 1105/1105, Vercel success. 로컬 Chrome 96화면에서 단어 분리 0건이었다. 테스트 배포 화면은 인증 보호로 확인하지 못했다.</li>
-<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history.html#public56">공개 56</a>에 반영했다.</li>
+<li><strong>공개</strong> 2026-12-20 프로젝트 담당자 승인으로 <a href="release-history-2026-12.html#public56">공개 56</a>에 반영했다.</li>
 <li><strong>재검증</strong> 공개 실서버에서 같은 경로(은하계로 가기 → 모은 별 → 별 도감)를 한영 6개 화면 크기로 열었다. 단어 분리 0건, 가로 넘침·잘림 0건이었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-20-public56/public56-ko-320-collection.jpg">공개 56 320</a> · <a href="sources-2026-12-11.html#public56">검증 근거</a></li>
 <li><strong>참고</strong> 수정 전후 GitHub Design checks의 320 말풍선 대기 실패는 이 수정과 무관하다. 수정 전 커밋에서도 같았고 원인은 검사가 실제 날짜를 쓴 것이었다. 선택한 Lv.5 이상 별은 (한국 날짜 + UID) % 4가 0인 날 일부러 말하지 않는데, 그날은 말풍선을 기다리다 시간 초과됐다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/8110d9e">8110d9e</a>에서 320 단계 시계를 말하는 날로 고정했고 Design checks가 통과했다. 2026-12-20 원인 확인: 선택한 Lv.5 이상 별은 나흘에 하루 일부러 말하지 않는데, 검사가 실제 날짜를 써서 그날 빈 말풍선을 기다리다 실패했다. 12-19에 통과한 커밋 811ac89도 12-20에는 같은 곳에서 실패했다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/8110d9eb9bc19f39b2287d7995d36c4d62872dc3">8110d9e</a>에서 검사 시계를 별이 말하는 날로 고정했고 Design checks가 통과했다. 게임 코드는 바꾸지 않았다.</li>
 </ul>
