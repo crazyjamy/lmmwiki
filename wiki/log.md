@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-25 · 색상과 명도를 공개 82 견본으로 재정리
+
+[색상과 명도](design/color.md)에 뜻에 맞는 색, 면의 밝기, 상태, 글자 대비, 우주 배경의 현재 기준만 남겼다. 공개 82 코드로 만든 색 견본과 지평선 그림을 넣었다. 이전 본문은 [색상 이력](design/color-history.md)으로 옮겼다. 문서에 없던 나리 ‘오늘’의 보상 버튼 색을 추가했다. 게임은 바꾸지 않았다. [대조 기록](sources.md#color-guide)
+
 ## 2026-12-25 · 원화와 아이콘을 공개 82 그림표로 재정리
 
 [원화와 아이콘](design/art-icons.md)에 별, 설치물, 재료, 골드, 조작 아이콘의 현재 기준과 새로 그리는 순서만 남겼다. 공개 82 코드로 만든 그림표 네 장을 넣었다. 이전 본문은 [원화 이력](design/art-icons-history.md)으로 옮겼다. 공개 여부가 ‘미확인’이던 별빛 분광기와 궤도 실험실의 장식 수정은 공개판에 있음을 확인했다. [기초 토큰](design/tokens.md)의 글꼴에서 이미 빠진 DM Sans를 지웠다. 게임은 바꾸지 않았다. [대조 기록](sources.md#art-guide)
@@ -799,11 +803,11 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 우주 배경 6단계 테스트판 적용
 
-[홈과 공방](design/color.md#sky-live)에 57% 지평선과 레벨별 빛, 공방 배경 선택 시 30% 레벨 빛을 적용했다. [테스트판 9ed0a60](https://github.com/crazyjamy/dustgame/commit/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a) · Vercel 성공 · 전체 1,137건 통과. [한영 플레이와 DEV 검사](sources.md#sky-live-source) · 공개판 미반영.
+[홈과 공방](design/color-history.md#sky-live)에 57% 지평선과 레벨별 빛, 공방 배경 선택 시 30% 레벨 빛을 적용했다. [테스트판 9ed0a60](https://github.com/crazyjamy/dustgame/commit/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a) · Vercel 성공 · 전체 1,137건 통과. [한영 플레이와 DEV 검사](sources.md#sky-live-source) · 공개판 미반영.
 
 ## 2026-12-22 · 우주 배경 5단계
 
-[공방 배경과 레벨 빛](design/color.md#sky-studio)을 36가지 조합으로 비교한다. 공방 배경에서는 레벨 빛을 30%로 낮추는 안을 추가했다. [자료와 검사](sources.md#sky-studio-source) · 위키 시안에만 적용했다.
+[공방 배경과 레벨 빛](design/color-history.md#sky-studio)을 36가지 조합으로 비교한다. 공방 배경에서는 레벨 빛을 30%로 낮추는 안을 추가했다. [자료와 검사](sources.md#sky-studio-source) · 위키 시안에만 적용했다.
 
 ## 2026-12-22 · 별의 표정과 생활 모션 통합 설계 3-28단계
 
@@ -819,7 +823,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 우주 배경 4단계
 
-[레벨별 하늘](design/color.md#sky-tiers)에서 열 가지 테마를 직전 구간과 비교한다. 3단계의 대기 질감과 지평선 높이를 유지했다. [측정과 근거](sources.md#sky-tiers-source) · 위키 시안에만 적용했다.
+[레벨별 하늘](design/color-history.md#sky-tiers)에서 열 가지 테마를 직전 구간과 비교한다. 3단계의 대기 질감과 지평선 높이를 유지했다. [측정과 근거](sources.md#sky-tiers-source) · 위키 시안에만 적용했다.
 
 ## 2026-12-22 · 14-5 모바일 하단 메뉴 아이콘만 유지
 
@@ -827,7 +831,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 우주 배경 3단계
 
-[우주의 깊이](design/color.md#sky-depth)에서 지평선을 57%로 고정하고 먼 별, 별가루와 대기 질감을 개별 비교한다. [검사와 밝기 측정](sources.md#sky-depth-source) · 위키 시안에만 적용했다.
+[우주의 깊이](design/color-history.md#sky-depth)에서 지평선을 57%로 고정하고 먼 별, 별가루와 대기 질감을 개별 비교한다. [검사와 밝기 측정](sources.md#sky-depth-source) · 위키 시안에만 적용했다.
 
 ## 2026-12-22 · 여섯 별의 생활 모션 통합 3-26단계
 
@@ -835,7 +839,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 우주 배경 2단계
 
-[은하계 홈 시안](design/color.md#sky-room)에 공개 68의 네 가지 밀집도와 다섯 하늘, 세 지평선 높이를 연결했다. 57%는 검토 후보이며 게임에 적용하지 않았다. [검사 근거](sources.md#sky-room-source)
+[은하계 홈 시안](design/color-history.md#sky-room)에 공개 68의 네 가지 밀집도와 다섯 하늘, 세 지평선 높이를 연결했다. 57%는 검토 후보이며 게임에 적용하지 않았다. [검사 근거](sources.md#sky-room-source)
 
 ## 2026-12-22 · 주변 별의 공감 3-25단계
 
@@ -847,7 +851,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 지평선 빛 조정
 
-[다섯 하늘 시안](design/color.md#sky-horizon)에서 대기와 행성 윤곽을 더 은은하게 조정했다. [요청 근거](sources.md#sky-horizon-source) · 위키 시안에만 적용했다.
+[다섯 하늘 시안](design/color-history.md#sky-horizon)에서 대기와 행성 윤곽을 더 은은하게 조정했다. [요청 근거](sources.md#sky-horizon-source) · 위키 시안에만 적용했다.
 
 ## 2026-12-22 · 자연 행동과 감정의 여운 3-24단계
 
@@ -863,7 +867,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-22 · 우주 배경 1단계
 
-[여섯 별과 다섯 하늘](design/color.md#sky-horizon)을 위키에서 비교한다. 기존 성장 테마를 유지하고 날씨 자동 전환만 후속 검토하는 안이다. [근거](sources.md#sky-horizon-source) · 결정 전, 게임 미적용.
+[여섯 별과 다섯 하늘](design/color-history.md#sky-horizon)을 위키에서 비교한다. 기존 성장 테마를 유지하고 날씨 자동 전환만 후속 검토하는 안이다. [근거](sources.md#sky-horizon-source) · 결정 전, 게임 미적용.
 
 ## 2026-12-22 · 밸런스 제안 근거 보충
 

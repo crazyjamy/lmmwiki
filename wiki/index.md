@@ -134,15 +134,15 @@
 
 ## 디자인 가이드
 
-- [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#screen-collection) · [상점 혜택 색상](design/color.md#shop-benefits)
+- [디자인 가이드](design/index.md) · [정보 카드와 테마 추천](design/screens.md#screen-collection) · [상점 혜택 색상](design/color-history.md#shop-benefits)
 
-  [파랑·노랑과 보상·신규 표시](design/color.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons-history.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons-history.md#가구-원화와-언어-선택--테스트판-227) · [별 상세의 표시 순서](design/screens.md#screen-detail)
+  [파랑·노랑과 보상·신규 표시](design/color-history.md#action-and-reward-colors), 토큰, 상태별 시각 예시, 재사용 패턴, 화면과 코드 · [작은 상점의 가구와 재료](design/art-icons-history.md#작은-상점의-가구와-재료) · [별빛 창가를 기준으로 한 가구 선·명도와 언어 선택](design/art-icons-history.md#가구-원화와-언어-선택--테스트판-227) · [별 상세의 표시 순서](design/screens.md#screen-detail)
 
 - [기초 토큰](design/tokens.md)
 
   색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준
 
-- [색상과 명도](design/color.md)
+- [색상과 명도](design/color.md) · [색상 이력](design/color-history.md)
 
   파랑·노랑·연보라의 역할, 카드별 명도, 목록 그룹의 면 밝기
 
@@ -152,7 +152,7 @@
 
 - 우주 배경 1~6단계 · 공개 70
 
-  [1단계 · 레벨 테마와 날씨](design/color.md#sky-horizon) · [여섯 별과 다섯 하늘 비교 · 지평선 빛 조정](../docs/design-examples/solar/horizon.html) · [2단계 · 지평선과 별의 자리](design/color.md#sky-room) · [은하계 홈 비교](../docs/design-examples/solar/sky-room.html) · [3단계 · 우주의 깊이](design/color.md#sky-depth) · [배경 질감 비교](../docs/design-examples/solar/sky-depth.html) · [4단계 · 레벨에 따라 물드는 하늘](design/color.md#sky-tiers) · [열 가지 테마 비교](../docs/design-examples/solar/sky-tiers.html) · [5단계 · 별빛 공방과 레벨의 빛](design/color.md#sky-studio) · [공방 배경 36조합 비교](../docs/design-examples/solar/sky-studio.html) · [6단계 · 은하계 홈과 공방 공개 70](design/color.md#sky-live) · [검증](sources.md#sky-live-source)
+  [1단계 · 레벨 테마와 날씨](design/color-history.md#sky-horizon) · [여섯 별과 다섯 하늘 비교 · 지평선 빛 조정](../docs/design-examples/solar/horizon.html) · [2단계 · 지평선과 별의 자리](design/color-history.md#sky-room) · [은하계 홈 비교](../docs/design-examples/solar/sky-room.html) · [3단계 · 우주의 깊이](design/color-history.md#sky-depth) · [배경 질감 비교](../docs/design-examples/solar/sky-depth.html) · [4단계 · 레벨에 따라 물드는 하늘](design/color-history.md#sky-tiers) · [열 가지 테마 비교](../docs/design-examples/solar/sky-tiers.html) · [5단계 · 별빛 공방과 레벨의 빛](design/color-history.md#sky-studio) · [공방 배경 36조합 비교](../docs/design-examples/solar/sky-studio.html) · [6단계 · 은하계 홈과 공방 공개 70](design/color-history.md#sky-live) · [검증](sources.md#sky-live-source)
 
 - [별 교감](design/bond.md)
 
@@ -231,6 +231,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
 - 2026-12-25 · [원화와 아이콘](design/art-icons.md)을 공개 82 그림표와 함께 다시 정리 · [원화 이력 분리](design/art-icons-history.md)
 - 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
 - 2026-12-25 · [나리의 미션 정책](nari-missions.md)을 공개 82에 맞춰 다시 정리 · [변경 이력 분리](nari-missions-history.md)
@@ -912,7 +913,7 @@
 
 2026-12-10 공개판 · [상점 설치물 이야기 카드 하단 A안](design/components-history.md#shop-story-footer).
 
-2026-12-10 공개판 · [행동 중요도별 면 버튼](design/color.md#flat-action-surfaces) · [컴포넌트](design/components-history.md#flat-action-buttons).
+2026-12-10 공개판 · [행동 중요도별 면 버튼](design/color-history.md#flat-action-surfaces) · [컴포넌트](design/components-history.md#flat-action-buttons).
 
 2026-12-09 공개판 · [모아 태양 불꽃형](design/fairies-art-history.md#moa-solar-flame) · [게임 사용법·첫 방문 안내 UX](design/components.md#first-visit-guide).
 
@@ -924,7 +925,7 @@
 
 2026-12-09 공개 웹 · [마지막 관측 배웅 흐름과 카드 5%](log-2026-12-01.md#public-dec09-farewell) · [성장 정책](dust-growth.md) · [색상 가이드](design/color.md).
 
-2026-12-09 공개 웹 · [오늘의 UI 통합 배포](log-2026-12-01.md#public-dec09-ui) · [공통 카드 5%](design/color.md#card-brightness) · [컴포넌트](design/components.md) · [화면 기준](design/screens.md). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
+2026-12-09 공개 웹 · [오늘의 UI 통합 배포](log-2026-12-01.md#public-dec09-ui) · [공통 카드 5%](design/color-history.md#card-brightness) · [컴포넌트](design/components.md) · [화면 기준](design/screens.md). [공개 커밋](https://github.com/crazyjamy/dustgame/commit/c507389cee0781363ed76f42b370593b4656e7de).
 
 2026-12-08 공개 · [관측 기반 별자리 이야기 통합 정책](monthly-constellations.md#observation-based-stories)
 
@@ -988,7 +989,7 @@
 
 [팝업 확대·탭 전환·메인 화면 순차 등장 · 공개 모션 기준](design/motion.md#popup-section-motion)
 
-[목록 그룹과 면의 밝기 · 공개 기준](design/color.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
+[목록 그룹과 면의 밝기 · 공개 기준](design/color-history.md#grouped-list-surfaces) · [카드별 명도와 강조 범위](design/color-history.md#card-brightness) · [컴포넌트와 행동별 모션 · 공개 기준](design/motion.md#interaction-motion) · [공개 게임 모션 토큰 · 시간과 곡선 선택 기준](design/motion.md#motion-tokens) · [도감의 엽서 탭 · 공개판](design/screens-history.md#collection-postcard-tabs)
 
 [모험 엽서 한·영 제목 150장](currency-adventure-history.md#postcard-titles) · [엽서·단서 공통 컴포넌트](design/components.md#journal-components) · [이야기 노트 표시 기준](design/principles.md#story-notes) · [조작 아이콘의 움직임](design/art-icons-history.md#game-icon-motion) · [게임 코드·에셋 재사용 조건과 외부 자료](design/art-icons-history.md#game-licenses) · [공개 빌드 확인](save-release-history.md#public-game-design) · [별의 단계별 윤곽](design/art-icons-history.md#star-growth-shapes) · [게임 디자인 점검 결과](design/principles.md#review) · [시각 위계](design/type-spacing.md#hierarchy) · [명도와 간격](design/type-spacing.md#contrast-spacing) · [문구와 행동](design/principles.md#ui-copy) · [화면 예시](../docs/design-examples/index.html#hierarchy)
 

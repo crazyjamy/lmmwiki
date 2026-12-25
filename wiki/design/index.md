@@ -22,27 +22,27 @@
 
 ## 테스트판 · 우주 배경 6단계 (2026-12-22)
 
-[홈과 공방 적용 화면](color.md#sky-live) · [플레이 검증](../sources.md#sky-live-source)
+[홈과 공방 적용 화면](color-history.md#sky-live) · [플레이 검증](../sources.md#sky-live-source)
 
 ## 검토안 · 우주 배경 5단계 (2026-12-22)
 
-[별빛 공방과 레벨의 빛](color.md#sky-studio) · [공방 배경 36조합 비교](../../docs/design-examples/solar/sky-studio.html)
+[별빛 공방과 레벨의 빛](color-history.md#sky-studio) · [공방 배경 36조합 비교](../../docs/design-examples/solar/sky-studio.html)
 
 ## 검토안 · 우주 배경 4단계 (2026-12-22)
 
-[레벨에 따라 물드는 하늘](color.md#sky-tiers) · [열 가지 테마 비교](../../docs/design-examples/solar/sky-tiers.html)
+[레벨에 따라 물드는 하늘](color-history.md#sky-tiers) · [열 가지 테마 비교](../../docs/design-examples/solar/sky-tiers.html)
 
 ## 검토안 · 우주 배경 3단계 (2026-12-22)
 
-[우주의 깊이](color.md#sky-depth) · [먼 별·별가루·대기 질감 비교](../../docs/design-examples/solar/sky-depth.html)
+[우주의 깊이](color-history.md#sky-depth) · [먼 별·별가루·대기 질감 비교](../../docs/design-examples/solar/sky-depth.html)
 
 ## 검토안 · 우주 배경 2단계 (2026-12-22)
 
-[지평선과 별의 자리](color.md#sky-room) · [은하계 홈에서 1·9·24·50마리 비교](../../docs/design-examples/solar/sky-room.html)
+[지평선과 별의 자리](color-history.md#sky-room) · [은하계 홈에서 1·9·24·50마리 비교](../../docs/design-examples/solar/sky-room.html)
 
 ## 검토안 · 우주 배경 1단계 (2026-12-22)
 
-[별이 먼저 보이는 하늘과 레벨 테마](color.md#sky-horizon) · [다섯 하늘 비교](../../docs/design-examples/solar/horizon.html)
+[별이 먼저 보이는 하늘과 레벨 테마](color-history.md#sky-horizon) · [다섯 하늘 비교](../../docs/design-examples/solar/horizon.html)
 
 ## 검토안 · 별의 표정과 움직임, 발광 (2026-12-22)
 
@@ -88,9 +88,9 @@
 | 간격 단계 | 4 · 8 · 12 · 16 · 24px | [글자와 여백](type-spacing.md#contrast-spacing) |
 | 최소 터치 높이 | 44px · `--size-reading-target` | [기초 토큰](tokens.md) |
 | 본문 대비 | 배경과 4.5:1 이상 | [글자와 여백](type-spacing.md#contrast-spacing) |
-| 주요 행동 | 파랑 `#265AA3` | [색상과 명도](color.md#action-and-reward-colors) |
-| 지금 받기·새 소식 | 노랑 `#F1D397` | [색상과 명도](color.md#action-and-reward-colors) |
-| 지속 혜택 | 연보라 `#D6C4FF` | [색상과 명도](color.md#shop-benefits) |
+| 주요 행동 | 파랑 `#265AA3` | [색상과 명도](color.md#color-use) |
+| 지금 받기·새 소식 | 노랑 `#F1D397` | [색상과 명도](color.md#color-use) |
+| 지속 혜택 | 연보라 `#D6C4FF` | [색상과 명도](color.md#color-use) |
 | 모서리 | 버튼 12 · 카드·목록 그룹 16 · 팝업 24px | [기초 토큰](tokens.md#radius-roles) |
 | 모션 | `motion-tokens.css`의 역할 토큰 | [모션과 접근성](motion.md#motion-tokens) |
 | 행동별 모션 | 컴포넌트와 사용자 행동마다 `--motion-*` 토큰 연결 (공개판) | [모션과 접근성](motion.md#interaction-motion) |
@@ -98,7 +98,7 @@
 ## 기초
 
 - [기초 토큰](tokens.md) · 색·글꼴·여백·모서리·깊이의 공통 토큰과 코드 값, 역할별 모서리 기준
-- [색상과 명도](color.md) · 파랑·노랑·연보라의 역할, 카드별 명도, 목록 그룹의 면 밝기
+- [색상과 명도](color.md) · 뜻에 맞는 색, 면의 밝기, 상태와 글자 대비, 레벨별 우주 배경 · [색상 이력](color-history.md)
 - [글자와 여백](type-spacing.md) · 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백
 - [모션과 접근성](motion.md) · 모션 토큰의 시간·곡선, 컴포넌트와 행동별 모션, 개별 연출, 동작 줄이기
 - [원화와 아이콘](art-icons.md) · 별, 설치물 23종과 장식, 재료, 조작 아이콘의 그림표와 그리는 기준, 새 그림을 넣는 순서 · [원화 이력](art-icons-history.md)

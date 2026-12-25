@@ -12,6 +12,7 @@
     'nari-missions.html': [[/^(?!현재-기준)/, 'nari-missions-history.html']],
     'components.html': [[/^(?!현재-기준)/, 'components-history.html']],
     'screens.html': [[/^(?!현재-기준)/, 'screens-history.html']],
+    'color.html': [[/./, 'color-history.html']],
     'art-icons.html': [[fairy, 'fairies-art-history.html'], [/./, 'art-icons-history.html']],
     'motion.html': [[fairy, 'fairies-motion-history.html'], [bond, 'bond-history.html'], [/^(star|solar)-/, 'bond-study-history.html']],
   };

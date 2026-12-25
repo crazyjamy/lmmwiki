@@ -6,6 +6,16 @@
 
 # 자료 목록과 출처
 
+<a id="color-guide"></a>
+
+## 2026-12-25 · 색상과 명도 정리
+
+- 값은 공개 82 커밋 [a6ed7e6](https://github.com/crazyjamy/dustgame/tree/a6ed7e6/web)의 `color-tokens.css`, `action-surfaces.css`, `card-surfaces.css`, `galaxy-theme-1.css`~`galaxy-theme-4.css`, `notebook-layout.css`, `level-horizon.mjs`, `galaxy-looks.css`에서 확인했다.
+- 명도 대비는 불투명한 색 값으로 계산했다. 화면을 재서 얻은 값이 아니다.
+- 나리의 연보라와 살구색은 2026-12-23 [4a30c07](https://github.com/crazyjamy/dustgame/commit/4a30c07)과 [3578bb7](https://github.com/crazyjamy/dustgame/commit/3578bb7)에서 들어갔다.
+- 견본과 지평선 그림은 같은 커밋의 토큰과 그리기 함수를 로컬 Chrome에서 그려 저장했다. 게임 화면을 찍은 것이 아니다. 공방 배경 네 장은 귀환의 은하계 위에 겹쳤다. [그림 폴더](https://github.com/crazyjamy/lmmwiki/tree/main/wiki/design/assets/color-82)
+- 공개 82 사본에서 버튼, 카드, 지평선, 공방 테스트 49개가 통과했다.
+
 <a id="art-guide"></a>
 
 ## 2026-12-25 · 원화와 아이콘 정리
@@ -1574,7 +1584,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 우주 배경 6단계
 
-[요청](../raw/2026-12-22-horizon/preview.md) · [적용 화면과 플레이 경로](design/color.md#sky-live) · [검사 결과](../raw/2026-12-22-horizon/preview-checks.txt) · [회귀 검사](https://github.com/crazyjamy/dustgame/blob/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a/tests/level-horizon.test.mjs)
+[요청](../raw/2026-12-22-horizon/preview.md) · [적용 화면과 플레이 경로](design/color-history.md#sky-live) · [검사 결과](../raw/2026-12-22-horizon/preview-checks.txt) · [회귀 검사](https://github.com/crazyjamy/dustgame/blob/9ed0a601972ecdf88a4ecb7b77b2b2799c61868a/tests/level-horizon.test.mjs)
 
 - codex/vercel-preview의 9082f1c 위에 9ed0a601972ecdf88a4ecb7b77b2b2799c61868a를 반영했다. GitHub Vercel success와 일반 테스트 주소를 대조했다. npm run build:web의 game-79cb6ee01dccb3be.mjs와 galaxy-looks.css가 배포 파일과 바이트 단위로 일치했다.
 - npm test 초기 실행에서 모듈 URL 버전과 CSS 캐시 키 위치 검사 2건, 다음 실행에서 CSS 캐시 키 접미사 검사 1건이 실패했다. 기존 버전 형식을 복원한 뒤 최종 1,137건 통과, 실패 0건, 건너뜀 0건. npm run test:design:browser는 320·375·390·430·1280px 한영 10개 환경에서 통과했다.
@@ -1584,7 +1594,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 우주 배경 5단계
 
-[요청](../raw/2026-12-22-horizon/studio.md) · [설계](design/color.md#sky-studio) · [공개 69 공방 목록과 장식](https://github.com/crazyjamy/dustgame/blob/1f6dc73/web/galaxy-looks.mjs) · [공방 스타일](https://github.com/crazyjamy/dustgame/blob/1f6dc73/web/galaxy-looks.css) · [조합 코드](../docs/design-examples/solar/sky-studio.js) · [검사 코드](../scripts/verify-sky-studio.mjs) · [결과](../raw/2026-12-22-horizon/studio-checks.txt)
+[요청](../raw/2026-12-22-horizon/studio.md) · [설계](design/color-history.md#sky-studio) · [공개 69 공방 목록과 장식](https://github.com/crazyjamy/dustgame/blob/1f6dc73/web/galaxy-looks.mjs) · [공방 스타일](https://github.com/crazyjamy/dustgame/blob/1f6dc73/web/galaxy-looks.css) · [조합 코드](../docs/design-examples/solar/sky-studio.js) · [검사 코드](../scripts/verify-sky-studio.mjs) · [결과](../raw/2026-12-22-horizon/studio-checks.txt)
 
 - 공개 69에서 공방의 상품 목록과 정지 장식, 별빛 SVG를 가져왔다. 테스트판 b10d012와 대조한 공방 장식 함수와 정지 스타일은 일치한다. [공개 68의 정지 장면](#sky-room-source)과 [4단계 레벨별 빛](#sky-tiers-source)을 사용했다.
 - Chrome 320·390·768·1200px에서 각 36조합의 배경 선택과 레벨 빛 연결을 검사했다. 레벨 빛 3단계, 기본 배경, 추가 장식 7종, 마릿수와 화면 구성, 초기화는 별도로 확인했다. 공통 코드를 나눈 뒤 4단계도 네 폭에서 재검사했다. 구매·저장·동작 중 가림과 게임 배포는 검사 범위에 포함하지 않았다.
@@ -1593,7 +1603,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 우주 배경 4단계
 
-[요청](../raw/2026-12-22-horizon/tiers.md) · [설계](design/color.md#sky-tiers) · [공개 68의 구간과 색](https://github.com/crazyjamy/dustgame/blob/43ba8a4/web/rooms.mjs) · [왼쪽 빛](https://github.com/crazyjamy/dustgame/blob/43ba8a4/web/dust-growth.css#L273-L279) · [시안 코드](../docs/design-examples/solar/sky-tiers.js) · [검사](../scripts/verify-sky-tiers.mjs) · [결과](../raw/2026-12-22-horizon/tiers-checks.txt)
+[요청](../raw/2026-12-22-horizon/tiers.md) · [설계](design/color-history.md#sky-tiers) · [공개 68의 구간과 색](https://github.com/crazyjamy/dustgame/blob/43ba8a4/web/rooms.mjs) · [왼쪽 빛](https://github.com/crazyjamy/dustgame/blob/43ba8a4/web/dust-growth.css#L273-L279) · [시안 코드](../docs/design-examples/solar/sky-tiers.js) · [검사](../scripts/verify-sky-tiers.mjs) · [결과](../raw/2026-12-22-horizon/tiers-checks.txt)
 
 - 원본 테마 이름과 강조색 10쌍을 대조했다. Chrome 320·390·768·1200px에서 이전 구간 연결, 테마 전환, 왼쪽 빛 표시, 네 가지 마릿수와 화면 구성, 가로 넘침을 검사했다. 질감 함수를 공유하는 3단계도 네 폭에서 다시 검사했다.
 - [3단계 측정 방식](#sky-depth-source)으로 각 구간의 캔버스만 비교했다. 화면에 따로 겹치는 기존 왼쪽 빛과 캐릭터·메뉴는 측정에서 제외했다. 실제 레벨업과 배포판 플레이는 검사하지 않았다.
@@ -1602,7 +1612,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 우주 배경 3단계
 
-[요청](../raw/2026-12-22-horizon/depth.md) · [설계와 시안](design/color.md#sky-depth) · [2단계 캡처](#sky-room-source) · [배경 코드](../docs/design-examples/solar/sky-depth.js) · [검사 코드](../scripts/verify-sky-depth.mjs) · [검사 결과](../raw/2026-12-22-horizon/depth-checks.txt)
+[요청](../raw/2026-12-22-horizon/depth.md) · [설계와 시안](design/color-history.md#sky-depth) · [2단계 캡처](#sky-room-source) · [배경 코드](../docs/design-examples/solar/sky-depth.js) · [검사 코드](../scripts/verify-sky-depth.mjs) · [검사 결과](../raw/2026-12-22-horizon/depth-checks.txt)
 
 - Chrome에서 320·390·768·1200px의 이미지 로딩과 가로 넘침, 효과별 차이와 복원, 마릿수 4종과 화면 구성 4종을 확인했다. 2단계도 320·390·1200px에서 재검사했다.
 - 780 × 1688 배경 캔버스 상단 962행의 RGB에 각각 0.2126·0.7152·0.0722 가중치를 적용해 픽셀 평균을 구했다. 캐릭터와 UI를 제외한 색상 값 비교이며 화면 장치의 실제 휘도와 게임 성능은 측정하지 않았다.
@@ -1611,7 +1621,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 지평선과 별의 자리
 
-[요청과 재현 방법](../raw/2026-12-22-horizon/room.md) · [공개 68](https://github.com/crazyjamy/dustgame/commit/43ba8a4) · [캡처 코드](../raw/2026-12-22-horizon/room-capture.mjs) · [시안](design/color.md#sky-room) · [검사 코드](../scripts/verify-sky-room.mjs)
+[요청과 재현 방법](../raw/2026-12-22-horizon/room.md) · [공개 68](https://github.com/crazyjamy/dustgame/commit/43ba8a4) · [캡처 코드](../raw/2026-12-22-horizon/room-capture.mjs) · [시안](design/color-history.md#sky-room) · [검사 코드](../scripts/verify-sky-room.mjs)
 
 - Chrome에서 320·390·1200px 폭으로 마릿수 4종, 화면 구성 3종, 원본 전환, 레벨 금빛, 하늘 5종과 높이 3종, 가로 넘침과 로딩 오류를 확인했다. [검사 기록](../raw/2026-12-22-horizon/room-checks.txt)
 - 실제 게임의 화면은 로컬에서 390 × 844로 캡처했다. 위키의 다른 폭에서는 같은 장면을 축소한다. 배포판 플레이, 저장과 터치 동작은 검사 범위에서 제외했다.
@@ -1620,7 +1630,7 @@ npm test 첫 실행은 확장 카드 이벤트 코드 형태 검사 1건이 실�
 
 ## 2026-12-22 · 우주 배경 1단계
 
-[검토 요청](../raw/2026-12-22-horizon/request.md) · [빛 조정 요청](../raw/2026-12-22-horizon/light.md) · [디자인 제안](design/color.md#sky-horizon) · [비교 코드](../docs/design-examples/solar/horizon.js)
+[검토 요청](../raw/2026-12-22-horizon/request.md) · [빛 조정 요청](../raw/2026-12-22-horizon/light.md) · [디자인 제안](design/color-history.md#sky-horizon) · [비교 코드](../docs/design-examples/solar/horizon.js)
 
 - 프로젝트 담당자가 공유한 이미지 5장은 첨부 순서대로 보관한다. 시안은 기존 여섯 별과 직접 그린 대기·행성으로 구성했다.
 - 테스트판 1554e12의 [성장 구간과 이전 저장](https://github.com/crazyjamy/dustgame/blob/1554e12/web/rooms.mjs#L52-L70), [공방](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-looks.mjs), [배치 좌표](https://github.com/crazyjamy/dustgame/blob/1554e12/web/room-layout.mjs), [배경](https://github.com/crazyjamy/dustgame/blob/1554e12/web/galaxy-theme.css#L1419-L1469)을 읽었다. 게임 플레이와 레벨별 실화면은 미검증이다.
@@ -3032,7 +3042,7 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 
 ## 2026-11-28 · 작은 상점의 혜택과 배경
 
-프로젝트 담당자의 작은 상점 코멘트 5건. 설치물 목록의 반복 문구, 은하계 카드 배경, 모아와 설치물의 공통 혜택 표기를 요청했다. [디자인 가이드](design/color.md#shop-benefits)
+프로젝트 담당자의 작은 상점 코멘트 5건. 설치물 목록의 반복 문구, 은하계 카드 배경, 모아와 설치물의 공통 혜택 표기를 요청했다. [디자인 가이드](design/color-history.md#shop-benefits)
 
 ## 2026-11-28 · 정보 카드와 추천 별
 
@@ -3040,11 +3050,11 @@ S29 · 게임 저장소 `main` 커밋 `baa9c7c`·`96081e7`(작성 시점 미업�
 
 ## 2026-11-28 · 귀환 알림과 수집 날짜
 
-프로젝트 담당자가 테스트 화면에 남긴 코멘트 11건과 테스트판 250의 플레이 경로를 근거로 기록했다. [확인할 항목의 표시](design/color.md#review-surfaces) · [별자리 이야기 수집일](monthly-constellations.md#collected-dates) · [검증 기록](log.md)
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 11건과 테스트판 250의 플레이 경로를 근거로 기록했다. [확인할 항목의 표시](design/color-history.md#review-surfaces) · [별자리 이야기 수집일](monthly-constellations.md#collected-dates) · [검증 기록](log.md)
 
 ## 2026-11-28 · 보상 색상과 이야기 목록
 
-프로젝트 담당자가 테스트 화면에 남긴 코멘트 다섯 건과 기존 단서 카드·함께 쓴 이야기·나리의 탐험 보상 화면을 근거로 정리했다. [색상과 화면 기준](design/color.md#action-and-reward-colors) · 테스트 사이트 (비공개 링크 제거)
+프로젝트 담당자가 테스트 화면에 남긴 코멘트 다섯 건과 기존 단서 카드·함께 쓴 이야기·나리의 탐험 보상 화면을 근거로 정리했다. [색상과 화면 기준](design/color-history.md#action-and-reward-colors) · 테스트 사이트 (비공개 링크 제거)
 
 ## 2026-11-27 · 공개 은하계 반복 배경
 

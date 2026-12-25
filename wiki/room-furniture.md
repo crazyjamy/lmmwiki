@@ -24,7 +24,7 @@
 - 은하계는 Lv.1~100이고 별 자리는 레벨 × 2(2~200)다. 탐험 중인 별도 돌아올 자리 하나를 쓴다. Lv.25의 50자리는 50종 성장 완료 조건이 아니다([이전 기준](room-furniture-history.md#room-baseline-20261212) · [자리 세는 법](room-furniture-history.md#galaxy-capacity)).
 - 확장마다 골드와 반짝이 중 하나를 골라 결제한다. 도달 레벨 Lv.5~24의 골드 가격을 낮췄다([12-12 3단계 공개](room-furniture-history.md#galaxy-prices) · [재화별 선택](currency-adventure-history.md#galaxy-wallets)).
 - 나리, 상점, 설정에서 같은 확장 카드를 쓴다. 도달한 레벨과 실제 증가량, 새 이야기를 다음 결제보다 먼저 보여 준다([공개 73](release-history.md#public73)).
-- 은하계 레벨에 따라 지평선이 달라진다([공개 70](release-history.md#public70) · [화면 기준](design/color.md#sky-live)).
+- 은하계 레벨에 따라 지평선이 달라진다([공개 70](release-history.md#public70) · [화면 기준](design/color.md#color-sky)).
 - Lv.6에 도달한 별은 홈에서 75% 크기로 보인다([12-07 공개 반영](room-furniture-history.md#home-star-size)).
 
 ### 가구 자리와 수령

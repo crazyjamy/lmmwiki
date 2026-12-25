@@ -145,7 +145,7 @@
 
 [공개 게임](https://crazyjamy.github.io/dustgame/) · [프로젝트 담당자 승인](../raw/2026-12-22-public70/request.md) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51009898620) · [검증 자료](sources.md#public70)
 
-- [은하계 홈과 공방](design/color.md#sky-live)에 레벨별 지평선을 적용했다. 공방 입구에는 현재 공간의 배경 위로 공통 테두리를 표시한다.
+- [은하계 홈과 공방](design/color-history.md#sky-live)에 레벨별 지평선을 적용했다. 공방 입구에는 현재 공간의 배경 위로 공통 테두리를 표시한다.
 - [작은 상점](design/components.md#shop-tab-states)의 분류 탭은 고정됐을 때만 배경을 표시한다. 480px 이하에서는 아이콘을 이름 위에 놓는다. 설치물 이야기와 획득 퀘스트 버튼은 8px 띄웠다.
 - 테스트판 9082f1c, 9ed0a60, f91a89a, 8e5ebf7, d2603fe, fb2faff를 [공개판에 순서대로 반영](https://github.com/crazyjamy/dustgame/compare/44b5d9c...09ca687)했다. 공개 빌드는 `1.13.81-c7a2bcf1-public.70`이다. 별도 작업 중인 캐릭터 표정 변경은 제외했다.
 - [공개판 09ca687](https://github.com/crazyjamy/dustgame/commit/09ca68737cd6e17b2b40430d8f920e8f35e328f7)을 [테스트판 0067849](https://github.com/crazyjamy/dustgame/commit/0067849719309c07442b2724536ab2c8b1922eef)에 병합했다. 테스트판 파일은 fb2faff와 같고 Vercel 배포에 성공했다.
