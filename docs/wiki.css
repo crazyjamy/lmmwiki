@@ -397,6 +397,8 @@ details[open] { padding-bottom: var(--space-action); }
 
 /* 본문 그림은 본문 폭을 넘지 않고 비율을 유지한다 */
 main img { max-width: 100%; height: auto; }
+/* 화면별 기준의 모바일 화면 두 장은 같은 폭으로 보인다 */
+main td img[src$="/714.png"], main td img[src$="/live69-ko-390-collection.jpg"] { display: block; width: min(100%, 14rem); }
 main img[src$="/star-growth.svg"] { display: block; width: min(100%, 38rem); height: auto; margin: var(--space-panel) 0; }
 
 /* ── 첫 화면: 주제별 문서는 독립 카드 격자 ── */

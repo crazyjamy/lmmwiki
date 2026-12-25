@@ -49,7 +49,7 @@
 
 - Lv.10 별빛 공방과 공간 분리(매 10레벨마다 무료 공간 1개, Lv.100에 총 11공간), 공간별 꾸미기, Lv.30 손님, Lv.90 나만의 별자리, Lv.100 완성 이야기와 귀가의 은하수 장식은 12-12 통합 공개에 들어갔다([5-12 통합 공개](log-2026-12-11.md#public-integrated-20261212) · [게임 개요](overview.md#current-preview)). 공간이 늘어도 가구·별 한도와 재화는 공간별로 늘지 않는다([이전 기준](room-furniture-history.md#room-baseline-20261212)).
 - 별을 옮길 때 배치된 선호 가구와 위치를 확인하고, 다른 공간의 선호 가구 곁에 놓으면 그 공간으로 이동한다([5-4 공개판](room-furniture-history.md#zones-54)).
-- Lv.100에서는 성장 지도에서 보유 설치물 탭을 열어 남은 강화를 한다([6-5 공개](design/screens.md#economy-63)).
+- Lv.100에서는 성장 지도에서 보유 설치물 탭을 열어 남은 강화를 한다([6-5 공개](design/screens-history.md#economy-63)).
 
 ### 검토 중 · 미확정
 

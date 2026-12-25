@@ -49,12 +49,12 @@
 [별 교감 시안 이력](bond-study-history.md) · [적용과 검사 이력](bond-history.md) · [표정 6쌍](art-icons.md#face-variants-21)
 
 ## 테스트 반영 · 튜토리얼 분리 (2026-12-13)
-[나리 오늘과 보관함 다시 읽기](screens.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).
+[나리 오늘과 보관함 다시 읽기](screens-history.md#shelter-story-20261213) · [공통 카드/읽기 컴포넌트](components.md#shelter-story-20261213). 테스트 PC 한국어 실화면 확인, 모바일·영문 실화면 잔여, 공개 미적용. [후속 QA](../log-2026-12-11.md#shelter-qa-20261213).
 
 
 ## 현행 공개 성장 지도 · 2026-12-13
 
-- [정보 우선순위 및 화면별 기준](screens.md#growth-map-focus-20261213): 지금 필요한 정보, 실행 가능한 다음 확장과 미수령 보상 우선. 지난 기록 및 상세 계획 비용은 기본 접힘.
+- [정보 우선순위 및 화면별 기준](screens-history.md#growth-map-focus-20261213): 지금 필요한 정보, 실행 가능한 다음 확장과 미수령 보상 우선. 지난 기록 및 상세 계획 비용은 기본 접힘.
 - [공통 컴포넌트 기준](components.md#growth-map-focus-components-20261213) · [현행 공개 은하계](public-galaxy-20261212.md) · [검증](../log-2026-12-11.md#growth-map-focus-public-20261213).
 
 <a id="current-preview"></a>
@@ -63,13 +63,13 @@
 
 - [공통 표면과 콘텐츠 역할](components.md#shared56): card/group/muted/surface/row의 공통 경계와 바탕, title/description/meta/media/actions/action/footer, 구역 제목 역할. 기능 화면 전용 CSS에서 카드 스타일을 중복 정의하지 않는다.
 - [기초 토큰](tokens.md#current-preview), [글자와 여백](type-spacing.md#current-preview): 구역 18·항목 16·설명 14·메타 12px. 기본 행동 44px, 주요 행동 48px. 공방 표지 최소 84px.
-- [성장 지도·나리](screens.md#map56) 및 [지도 외 화면](screens.md#shared56): 공통 그룹·행·진행 표시의 재사용, 좁은 화면의 가격 및 영문 구매 버튼 규칙.
+- [성장 지도·나리](screens-history.md#map56) 및 [지도 외 화면](screens-history.md#shared56): 공통 그룹·행·진행 표시의 재사용, 좁은 화면의 가격 및 영문 구매 버튼 규칙.
 - [5-9/5-10 모션과 렌더링](motion.md#perf510): 보이는 도감 카드만 등장 효과, 나리 첫 콘텐츠 구성 후 포커스, 닫힌 화면의 강조 작업 생략. 기존 모션 토큰과 감소 설정 유지.
-- 새 콘텐츠 화면은 [공방](screens.md#studio42ui) · [추억 앨범](screens.md#album44) · [공간](screens.md#zone46) · [공간 꾸미기](screens.md#style47) · [개인 별자리](screens.md#sky48) 참고.
+- 새 콘텐츠 화면은 [공방](screens-history.md#studio42ui) · [추억 앨범](screens-history.md#album44) · [공간](screens-history.md#zone46) · [공간 꾸미기](screens-history.md#style47) · [개인 별자리](screens-history.md#sky48) 참고.
 
 기준은 [현재 Vercel 테스트](../save-release.md#current-preview)이며 공개판과 구분한다. 이번 문서 정리는 게임 스타일을 변경하지 않는다.
 
-2026-12-10 추가 기준 · [별 감정 32종 원화 시트](art-icons.md#emotion-library-32) · [별 모션·접근성](bond-history.md#star-emotion-motion) · [루미 기록 탭 4상태](screens.md#record-tab-states) · [선물 및 장식 모바일 검토안](screens.md#gift-ornament-ui-review) · [설치물 장식 69개 외형](art-icons.md#ornament-design-sheet). 상태별로 공개/테스트/검토를 구분한다.
+2026-12-10 추가 기준 · [별 감정 32종 원화 시트](art-icons.md#emotion-library-32) · [별 모션·접근성](bond-history.md#star-emotion-motion) · [루미 기록 탭 4상태](screens-history.md#record-tab-states) · [선물 및 장식 모바일 검토안](screens-history.md#gift-ornament-ui-review) · [설치물 장식 69개 외형](art-icons.md#ornament-design-sheet). 상태별로 공개/테스트/검토를 구분한다.
 
 「별이 머무는 곳」 게임 화면의 색상·글자·여백·모션 기준과 컴포넌트, 화면별 적용 기록을 주제별로 나눠 정리합니다.
 

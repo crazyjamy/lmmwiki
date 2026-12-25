@@ -58,7 +58,7 @@
 
 [공통 CSS](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/card-surfaces.css) 기준으로 `data-section-title` 18px/1.45, `data-card-part="title"` 16px/650/1.45, description 14px/1.6, meta 12px/1.5를 적용한다. 글자가 길면 줄바꿈하고 기존 상태색을 유지한다. media는 원화 크기를 강제로 변경하지 않는다. action/footer 최소 44px, action-large 48px. actions는 관련 간격 8px과 줄바꿈을 허용한다. `data-card-layout="related"`·`"action"`은 기존 레이아웃 방향을 유지하며 각각 8px·12px 간격만 연결한다.
 
-구역/항목 제목·본문 위치는 역할을 기준으로 일관되게 정한다. [화면별 연결](screens.md#shared56) · [성장 지도](screens.md#map56).
+구역/항목 제목·본문 위치는 역할을 기준으로 일관되게 정한다. [화면별 연결](screens-history.md#shared56) · [성장 지도](screens-history.md#map56).
 
 읽는 순서와 글자 크기, 명도 대비, 간격 단계와 화면 폭별 여백.
 

@@ -132,7 +132,7 @@
 
 조합 수첩은 새 별 만나기 → 책 아이콘에서 연다. 재료별 보유량과 필요량, 부족 수를 확인하고 미완료 종을 선택하면 재료가 입력된다. 조합 진행 중이거나 완료한 종은 선택을 막는다. 50종 성장 완료 후에는 별 상세 → 성장·조합 → 조합 수첩에서 모든 조합법을 읽는다. 별의 탄생·재초대 조건과 기존 저장·보상 규칙을 유지한다.
 
-[화면별 기준](design/screens.md#album-1217) · [검증과 출처](log-2026-12-11.md#album-1217)
+[화면별 기준](design/screens-history.md#album-1217) · [검증과 출처](log-2026-12-11.md#album-1217)
 
 <a id="bond-public38"></a>
 
@@ -477,7 +477,7 @@ iOS·Android 실기기 터치·스크롤·안전 영역은 대기 중이다.
 
 개별 기록을 모은 별 → 별 도감 → 추억 앨범에서도 다시 읽을 수 있다. 모험 엽서는 기존 종류·항로별 한 장을 사용하고 이야기 엽서는 기존 엽서 메뉴에 둔다. 첫 만남은 개별 별 두 마리의 식별자 순서를 정렬해 한 번만 표시한다. 성장 이야기는 열리고 읽은 편을 종류와 편 번호별로 한 번씩 표시한다. 보관한 별과 마지막 관측 및 배웅 기록을 포함한다.
 
-저장된 내용을 조회만 한다. 읽음 상태, 보상, 재화, 배웅·초대 및 신규 해금 조건은 변경하지 않는다. [화면](design/screens.md#album44) · [검증](log-2026-12-11.md#album44)
+저장된 내용을 조회만 한다. 읽음 상태, 보상, 재화, 배웅·초대 및 신규 해금 조건은 변경하지 않는다. [화면](design/screens-history.md#album44) · [검증](log-2026-12-11.md#album44)
 
 <a id="map43"></a>
 
@@ -511,7 +511,7 @@ iOS·Android 실기기 터치·스크롤·안전 영역은 대기 중이다.
 
 [테스트 커밋 8b43458](https://github.com/crazyjamy/dustgame/commit/8b43458c015cef9768f03a2b3845b60e415a4349) · Vercel success · 자동 158/158 통과(실패·건너뜀 0). 실제 테스트 URL 기존 저장에서 홈→모은 별(도감), 성장 완료 0/50·보유 2 표시 확인. 배웅된 개체가 없는 저장이라 실제 배웅/재초대 클릭 및 모바일 실기기·구버전 실제 저장 이행은 미검증(자동 시나리오 확인). 공개판 미변경.
 
-**연결 문서:** [화면/엽서](design/screens.md#player-choice-farewell-ui) · [은하계 자리](room-furniture-history.md#galaxy-capacity) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [나리](nari-missions.md#farewell-missions) · [저장/QA](save-release-history.md#farewell-migration-qa) · [잔여 결정](open-questions.md#farewell-open-review).
+**연결 문서:** [화면/엽서](design/screens-history.md#player-choice-farewell-ui) · [은하계 자리](room-furniture-history.md#galaxy-capacity) · [재화·탐험](currency-adventure-history.md#farewell-economy) · [나리](nari-missions.md#farewell-missions) · [저장/QA](save-release-history.md#farewell-migration-qa) · [잔여 결정](open-questions.md#farewell-open-review).
 
 ### 2026-12-11 · 배웅 뒤 이어받은 별의 구분 (이전 테스트판 기록)
 

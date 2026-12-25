@@ -10,7 +10,7 @@
 
 ## 역할 토큰 · 5-6 테스트판 기준
 
-[토큰 선언](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/color-tokens.css) · [공통 역할 스타일](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/card-surfaces.css) · [적용 화면](screens.md#shared56).
+[토큰 선언](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/color-tokens.css) · [공통 역할 스타일](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/card-surfaces.css) · [적용 화면](screens-history.md#shared56).
 
 | 역할 | 공통 토큰 |
 | --- | --- |

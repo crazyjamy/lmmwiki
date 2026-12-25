@@ -53,7 +53,7 @@
 
 - Lv.3 이상이며 보관·탐험 중이 아닌 별에게 탐험 재료 한 개를 선물한다. 개체마다 한국 날짜 하루 한 번이고, 50종 모두 선호 재료가 있다. 선물은 재화·성장 보상을 주지 않는다([선물 정책](currency-adventure-history.md#gift-live-test) · [12-11 공개](currency-adventure-history.md#2026-12-11-공개-반영)).
 - 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history.md#economy1010) · [방과 가구](room-furniture-history.md#economy109)).
-- 은하계 Lv.100에서는 성장 지도에서 보유 설치물 탭을 열어 남은 강화를 할 수 있다([6-5 공개](design/screens.md#economy-63)).
+- 은하계 Lv.100에서는 성장 지도에서 보유 설치물 탭을 열어 남은 강화를 할 수 있다([6-5 공개](design/screens-history.md#economy-63)).
 
 ### 검토 중 · 미확정
 
