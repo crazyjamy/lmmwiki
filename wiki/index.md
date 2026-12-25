@@ -231,6 +231,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history.md#public82)
 - 2026-12-25 · [컴포넌트와 패턴](design/components.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/components-history.md)
 - 2026-12-24 · [화면별 기준](design/screens.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/screens-history.md)
 

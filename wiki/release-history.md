@@ -6,6 +6,15 @@
 
 # 배포 이력
 
+<a id="public82"></a>
+
+## 2026-12-25 · 공개 82 · 도안 제작 버튼 색 통일
+
+프로젝트 담당자 승인으로 모은 별의 ‘제작하고 놓기’를 노랑에서 상점과 같은 파랑으로 바꿨다. 자리가 없을 때의 ‘제작 후 보관’도 같다. 제작 조건, 재료 수, 저장은 바뀌지 않는다. [버튼 기준](design/components.md#comp-buttons)
+
+- 테스트판 [bb92494](https://github.com/crazyjamy/dustgame/commit/bb92494)를 git cherry-pick -x로 옮겼다. [기능 7ab4f89](https://github.com/crazyjamy/dustgame/commit/7ab4f896fd88a01c7e32315ea8738d6c65c38fcb) · [배포 a6ed7e6](https://github.com/crazyjamy/dustgame/commit/a6ed7e6e69d39bfac8ee458d29d1f39f24aee0e6) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51714676579) · 빌드 `1.13.81-7ab4f896-public.82` · 화면 진입점 캐시에 `craft82` 추가.
+- [공개 화면 확인](sources.md#public82) · [테스트판 이력 병합 73e9895](https://github.com/crazyjamy/dustgame/commit/73e9895). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public81"></a>
 
 ## 2026-12-24 · 공개 81 · 세 요정의 빛과 상점 모아의 인사

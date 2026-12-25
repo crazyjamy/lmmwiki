@@ -8,7 +8,7 @@
 
 버튼, 카드, 이야기 목록, 팝업을 새로 만들거나 고칠 때 보는 기준이다. 화면마다 무엇을 보여 줄지는 [화면별 기준](screens.md), 색과 간격 값은 [토큰](tokens.md)을 따른다.
 
-- 기준 날짜: 2026-12-25 · [공개 81](../release-history.md#public81)
+- 기준 날짜: 2026-12-25 · [공개 82](../release-history.md#public82). 제작 버튼 색 외에는 공개 81과 같다.
 - 최종 수정일: 2026-12-25
 - 출처: 게임 저장소의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/COMPONENT-GUIDE.md)와 공개판 코드 · [대조 기록](../sources.md#components-guide)
 
@@ -66,7 +66,7 @@
 
 터치에서는 올림 효과를 쓰지 않는다. 동작 줄이기나 시각 효과 끄기에서는 크기를 바꾸지 않는다. [누름 모션](motion.md#shared-card-scale-20261213) · [버튼 색](color.md#flat-action-surfaces)
 
-재료나 재화를 쓰는 제작은 보상이 아니므로 파랑을 쓴다. 2026-12-25 프로젝트 담당자가 모은 별과 상점의 ‘제작하고 놓기’를 모두 파랑으로 정했다. [테스트판](https://github.com/crazyjamy/dustgame/commit/bb92494)에는 적용했고, 공개 81의 모은 별에서는 아직 노랑이다.
+재료나 재화를 쓰는 제작은 보상이 아니므로 파랑을 쓴다. 2026-12-25 프로젝트 담당자가 모은 별과 상점의 ‘제작하고 놓기’를 모두 파랑으로 정했다. [공개 82](../release-history.md#public82)부터 적용했다.
 
 <a id="card-footer-action"></a>
 

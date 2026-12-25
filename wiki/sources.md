@@ -6,6 +6,14 @@
 
 # 자료 목록과 출처
 
+<a id="public82"></a>
+
+## 2026-12-25 · 공개 82 확인
+
+[공개 게임](https://crazyjamy.github.io/dustgame/)의 빌드가 `1.13.81-7ab4f896-public.82`이고 진입 파일 `game-3a260f176aa1ab00.mjs`가 로컬 빌드와 같은 것을 확인했다. [배포 이력](release-history.md#public82). `npm test` 공개 1,219개, 병합한 테스트판 1,233개 통과, 실패와 건너뜀 0개. `npm run test:design:browser` 통과.
+
+도안과 재료를 갖춘 시험 기록을 넣은 Chrome에서 390px 한국어·영어와 1280px 한국어로 모은 별 → 수집, 작은 상점 → 탐험 재료를 열었다. 두 버튼이 같은 파랑이었고, 모은 별에서 제작하면 재료 3개가 차감됐다. 실제 휴대전화에서는 확인하지 않았다.
+
 <a id="components-guide"></a>
 
 ## 2026-12-25 · 컴포넌트 기준의 공개 81 대조
