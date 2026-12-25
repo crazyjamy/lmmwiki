@@ -43,6 +43,14 @@
 - [시안 검사](../raw/2026-12-25-stellar-7-3/verify.cjs) · [결과](../raw/2026-12-25-stellar-7-3/results.txt). Chrome 터치 모사 320×568, 390×844, 430×932이며 마지막은 동작 줄이기다. 5분 경로는 1초 간격으로 계산했다. again은 12초 이후 밤이·솔라, moon은 밤이·달이, all은 모든 공간의 전체 완료 수, ready는 미수령 골드다. [경계 검사](../raw/2026-12-25-stellar-7-3/boundaries.cjs) · [결과](../raw/2026-12-25-stellar-7-3/boundaries.txt)는 두 규모 × 6시점 × 2목적지 × 동행 여부다.
 - 재현하려면 시안 폴더에서 GAME에 playwright-core와 esbuild가 설치된 게임 저장소 절대 경로, PUB에 git archive로 추출한 52efc69의 web 경로를 지정한다. node public.cjs, node verify.cjs, node boundaries.cjs를 실행한다. 실제 사용자 저장과 실서버를 사용하지 않았다. 30초 만족도, 실제 재방문과 장기 애착은 미확인이다.
 
+<a id="open-guide"></a>
+
+## 2026-12-25 · 확인할 사항 정리
+
+- 공개 83([52efc69](https://github.com/crazyjamy/dustgame/tree/52efc69/web)) 코드와 [공개 이력](release-history.md)을 이전 문서의 열린 항목과 대조했다. [해결을 확인한 항목](open-questions.md#oq-done)마다 근거를 적었다.
+- 저장 잠금, 나리, 배웅, 공간, 가구, 손님, 탐험 관련 게임 테스트 550개가 통과했다. 두 탭의 동시 저장이나 저장 실패를 화면에서 다시 재현하지는 않았다.
+- 앱 실행과 실기기 상태는 위키 기록만 확인했다.
+
 <a id="galaxy-guide"></a>
 
 ## 2026-12-25 · 은하계 성장 이야기 정리
@@ -2947,28 +2955,28 @@ full·half·fixed는 각각 만석·절반·지정 마릿수 상한이다. extra
 
 ## 2026-12-12 · 5-2 저장 오류 수정 근거
 
-프로젝트 담당자의 진단 오류 우선 수정 요청 · [기존 진단](open-questions.md#audit52) · [테스트판 변경](https://github.com/crazyjamy/dustgame/commit/d5269b4dbb977e5240d25a03c9e4901404b7a433) · [잠금 구현](https://github.com/crazyjamy/dustgame/blob/d5269b4dbb977e5240d25a03c9e4901404b7a433/web/save-lock.mjs) · [회귀 검사](https://github.com/crazyjamy/dustgame/blob/d5269b4dbb977e5240d25a03c9e4901404b7a433/tests/save-lock.test.mjs) · [검증](log-2026-12-11.md#lock52)
+프로젝트 담당자의 진단 오류 우선 수정 요청 · [기존 진단](open-questions-history.md#audit52) · [테스트판 변경](https://github.com/crazyjamy/dustgame/commit/d5269b4dbb977e5240d25a03c9e4901404b7a433) · [잠금 구현](https://github.com/crazyjamy/dustgame/blob/d5269b4dbb977e5240d25a03c9e4901404b7a433/web/save-lock.mjs) · [회귀 검사](https://github.com/crazyjamy/dustgame/blob/d5269b4dbb977e5240d25a03c9e4901404b7a433/tests/save-lock.test.mjs) · [검증](log-2026-12-11.md#lock52)
 
 
 <a id="audit52"></a>
 
 ## 2026-12-12 · 5-2 점검 근거
 
-프로젝트 담당자의 5-2 진행 요청 · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/9d82af1644a2fcc18d910c8b9b6d079bfff99cf8/wiki) · [저장 정책](save-release-history.md#sync52) · [테스트 대상](https://github.com/crazyjamy/dustgame/tree/2df306bb46552d8b0d48a6998ad2dd26a3e7096f/web) · [이전 저장 생성 코드](https://github.com/crazyjamy/dustgame/blob/0896061273b16f7d0932e0e740e7e4565054dd7f/web/dev-scenes.mjs) · 공개 main b74f0dc는 버전만 확인 · [판정](open-questions.md#audit52) · [검증](log-2026-12-11.md#audit52)
+프로젝트 담당자의 5-2 진행 요청 · [기준 위키](https://github.com/crazyjamy/lmmwiki/tree/9d82af1644a2fcc18d910c8b9b6d079bfff99cf8/wiki) · [저장 정책](save-release-history.md#sync52) · [테스트 대상](https://github.com/crazyjamy/dustgame/tree/2df306bb46552d8b0d48a6998ad2dd26a3e7096f/web) · [이전 저장 생성 코드](https://github.com/crazyjamy/dustgame/blob/0896061273b16f7d0932e0e740e7e4565054dd7f/web/dev-scenes.mjs) · 공개 main b74f0dc는 버전만 확인 · [판정](open-questions-history.md#audit52) · [검증](log-2026-12-11.md#audit52)
 
 
 <a id="sync52"></a>
 
 ## 2026-12-12 · 5-1 후속 근거 (테스트판)
 
-프로젝트 담당자의 오류 3건 수정과 검토 4건 추천안 적용 요청 · [진단](open-questions.md#audit51) · [게임 변경](https://github.com/crazyjamy/dustgame/commit/2df306bb46552d8b0d48a6998ad2dd26a3e7096f) · [검증](log-2026-12-11.md#sync52)
+프로젝트 담당자의 오류 3건 수정과 검토 4건 추천안 적용 요청 · [진단](open-questions-history.md#audit51) · [게임 변경](https://github.com/crazyjamy/dustgame/commit/2df306bb46552d8b0d48a6998ad2dd26a3e7096f) · [검증](log-2026-12-11.md#sync52)
 
 
 <a id="audit51"></a>
 
 ## 2026-12-12 · 5-1 정책 대조 근거
 
-프로젝트 담당자의 5-1 진단 요청. [위키 기준본](https://github.com/crazyjamy/lmmwiki/tree/8aabc0163b6f37c7b3d055c12da585f18820619e/wiki) · [테스트 08960612](https://github.com/crazyjamy/dustgame/tree/0896061273b16f7d0932e0e740e7e4565054dd7f/web) · [공개 b74f0dc](https://github.com/crazyjamy/dustgame/tree/b74f0dcd884de6f6ab00447781eb52596a9c15a0/web) · [재현 조건과 판정](open-questions.md#audit51) · [검증 기록](log-2026-12-11.md#audit51)
+프로젝트 담당자의 5-1 진단 요청. [위키 기준본](https://github.com/crazyjamy/lmmwiki/tree/8aabc0163b6f37c7b3d055c12da585f18820619e/wiki) · [테스트 08960612](https://github.com/crazyjamy/dustgame/tree/0896061273b16f7d0932e0e740e7e4565054dd7f/web) · [공개 b74f0dc](https://github.com/crazyjamy/dustgame/tree/b74f0dcd884de6f6ab00447781eb52596a9c15a0/web) · [재현 조건과 판정](open-questions-history.md#audit51) · [검증 기록](log-2026-12-11.md#audit51)
 
 <a id="style47"></a>
 

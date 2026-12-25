@@ -42,7 +42,7 @@
 - 실패·건너뜀은 모두 0개다.
 - 검토 21건은 두 판에 공통인 `card-surfaces.css`의 화면 전용 선택자다(12-15 이후 기존 항목).
 - 테스트판에만 있는 후보는 주로 `collection-layout.css`와 `galaxy-looks.css`의 `font-weight`·`line-height` 값이며, 모두 기준선에 등록된 예외다.
-- 현재 토큰에는 글자 굵기와 줄 높이 토큰이 없다(기준선 2,223행 중 479행). 이 값들을 토큰으로 바꿀지는 미결정이다. [확인 필요 사항](../open-questions.md#design-type-weight-tokens)
+- 현재 토큰에는 글자 굵기와 줄 높이 토큰이 없다(기준선 2,223행 중 479행). 이 값들을 토큰으로 바꿀지는 미결정이다. [확인 필요 사항](../open-questions-history.md#design-type-weight-tokens)
 
 ## 컴포넌트 상태와 재사용 패턴
 

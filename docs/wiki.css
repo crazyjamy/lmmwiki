@@ -564,6 +564,14 @@ main > section[id^="sky-"] > .history { margin: 0; }
   .wiki-side a { min-height: var(--size-reading-target); }
   main { border-radius: var(--radius-card); }
   th, td { padding: var(--space-related) var(--space-action); }
+  /* 제안 목록은 문장이 길어 좁은 화면에서 한 건씩 펼친다 */
+  [id="기획-제안-목록"] + p + .table-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  [id="기획-제안-목록"] + p + .table-wrap :is(table, tbody) { display: block; }
+  [id="기획-제안-목록"] + p + .table-wrap tbody tr { display: grid; grid-template-columns: 1fr auto; }
+  [id="기획-제안-목록"] + p + .table-wrap td { border: 0; }
+  [id="기획-제안-목록"] + p + .table-wrap td:is(:nth-child(2), :nth-child(3)) { grid-column: 1 / -1; }
+  [id="기획-제안-목록"] + p + .table-wrap td:nth-child(4) { grid-area: 1 / 2; }
+  [id="기획-제안-목록"] + p + .table-wrap tbody tr + tr { border-top: 1px solid var(--color-border-subtle); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
