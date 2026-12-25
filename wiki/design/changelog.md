@@ -10,7 +10,7 @@
 
 ## 2026-12-18 · 글자 굵기 여섯 단계
 
-[공개 51 줄 높이](../release-history.md#line51), [공개 52 카드와 글자 굵기](../release-history.md#weight52), [공개 53 첫 안내](../release-history.md#notice53)의 이력을 확인했다. 테스트판에서는 [글자 굵기 기준](type-spacing-history.md#weight-tokens)에 따라 남은 숫자 굵기를 전환했다. [검증](../sources.md#weight-tokens)
+[공개 51 줄 높이](../release-history.md#line51), [공개 52 카드와 글자 굵기](../release-history.md#weight52), [공개 53 첫 안내](../release-history.md#notice53)의 이력을 확인했다. 테스트판에서는 [글자 굵기 기준](type-spacing-history.md#weight-tokens)에 따라 남은 숫자 굵기를 전환했다. [검증](../sources-2026-12-11.md#weight-tokens)
 
 ## 2026-12-18 · 줄 높이 토큰 도입 (테스트판)
 
@@ -39,7 +39,7 @@
 ## 2026-12-12 · 공통 역할 및 새 화면 적용
 
 - [공통 카드 표면·콘텐츠 역할](components-history.md#shared56)과 [토큰](tokens.md#current-preview), [타이포·간격](type-spacing.md#current-preview)을 현행 기준에서 연결했다.
-- [성장 지도](screens-history.md#map56), [지도 외 화면](screens-history.md#shared56), [공방·추억 앨범·공간·개인 별자리](index.md#current-preview)의 적용 기준을 연결한다.
+- [성장 지도](screens-history.md#map56), [지도 외 화면](screens-history.md#shared56), [공방·추억 앨범·공간·개인 별자리](index-history.md#current-preview)의 적용 기준을 연결한다.
 - [도감·나리·스크롤 모션](motion-history.md#perf510)은 최신 테스트 적용 기준이다. 기존 공개·검토 상태와 구분하며, [현행 기준](../save-release.md#current-preview)을 연결하는 문서 정리이며 실제 게임 변경이 아니다.
 
 ## 2026-12-10 · 스레드 디자인 통합

@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · 공개 84 코드
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 [모션 토큰](https://github.com/crazyjamy/dustgame/blob/52efc69/web/motion-tokens.css) · [등장과 퇴장 처리](https://github.com/crazyjamy/dustgame/blob/52efc69/web/interaction-motion.mjs). [대조 기록](../sources.md#motion-guide)
+- 출처: 공개판 [모션 토큰](https://github.com/crazyjamy/dustgame/blob/52efc69/web/motion-tokens.css) · [등장과 퇴장 처리](https://github.com/crazyjamy/dustgame/blob/52efc69/web/interaction-motion.mjs). [대조 기록](../sources-2026-12-21.md#motion-guide)
 
 <a id="current-preview"></a>
 

@@ -21,19 +21,19 @@
 
 ### 2026-12-24 · 공개 80 요정별 보상일
 
-선택 항목 `fairyVisits`에 요정별로 마지막으로 센 한국 날짜 번호와 누적 일수만 기록한다. 3일을 채우면 갱신을 멈춘다. 보상과 같은 저장에 포함하고 실패하면 함께 되돌린다. 예전 기록은 소급하지 않는다. 항목이 없거나 손상된 요정은 기본 표정으로 시작하며 정상인 다른 요정의 기록은 유지한다. 내보내기 형식과 보상량은 그대로다. [판정 기준](design/fairies-motion-history.md#guide-review-6) · [검증](sources.md#guide-familiar)
+선택 항목 `fairyVisits`에 요정별로 마지막으로 센 한국 날짜 번호와 누적 일수만 기록한다. 3일을 채우면 갱신을 멈춘다. 보상과 같은 저장에 포함하고 실패하면 함께 되돌린다. 예전 기록은 소급하지 않는다. 항목이 없거나 손상된 요정은 기본 표정으로 시작하며 정상인 다른 요정의 기록은 유지한다. 내보내기 형식과 보상량은 그대로다. [판정 기준](design/fairies-motion-history.md#guide-review-6) · [검증](sources-2026-12-21.md#guide-familiar)
 
 <a id="public-integrated-20261212"></a>
 
 ### 2026-12-12 · 5-12 최종 통합 검증 및 공개 배포
 
-공개 [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · 빌드 `1.13.81-1e23873-public.1`. 기존 공개 설정을 유지한 99개 경로의 후보에서 자동 테스트 744개 및 기존 저장 200개 조합, 모바일·PC 합성 저장 플레이, 모듈 캐시 전환, 탐험·손님 보상 및 여러 탭 쓰기 충돌을 검증하고 프로젝트 담당자의 승인 후 공개 배포했다. 실제 공개 로딩의 새 모듈 키와 저장 표시를 확인했다. [상세 검증](log-2026-12-11.md#public-integrated-20261212) · [근거](sources.md#public-integrated-20261212).
+공개 [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · 빌드 `1.13.81-1e23873-public.1`. 기존 공개 설정을 유지한 99개 경로의 후보에서 자동 테스트 744개 및 기존 저장 200개 조합, 모바일·PC 합성 저장 플레이, 모듈 캐시 전환, 탐험·손님 보상 및 여러 탭 쓰기 충돌을 검증하고 프로젝트 담당자의 승인 후 공개 배포했다. 실제 공개 로딩의 새 모듈 키와 저장 표시를 확인했다. [상세 검증](log-2026-12-11.md#public-integrated-20261212) · [근거](sources-2026-12-11.md#public-integrated-20261212).
 
 <a id="perf511"></a>
 
 ### 2026-12-12 · 5-11 반복 플레이와 저장 회귀 (테스트판)
 
-5-10 이후 반복 화면 전환, 팝업 종료, 장시간 반복에 따른 DOM/리스너 보존, 재접속 및 재화 소비, 탐험 귀환 보상 중복을 점검했다. [상세 검증](log-2026-12-11.md#perf511) · [재실행 방법](sources.md#perf511).
+5-10 이후 반복 화면 전환, 팝업 종료, 장시간 반복에 따른 DOM/리스너 보존, 재접속 및 재화 소비, 탐험 귀환 보상 중복을 점검했다. [상세 검증](log-2026-12-11.md#perf511) · [재실행 방법](sources-2026-12-11.md#perf511).
 
 - 화면을 닫은 뒤 모달 내부가 비워지고 게임 영역의 inert가 해제되는지, 도감에서 다른 메뉴로 이동할 때 상단으로 돌아가는지, 스크롤 끝의 카드와 나리의 탭이 계속 동작하는지 확인한다.
 - 성능 비교는 동일한 장면·뷰포트, 워밍업 이후, 같은 화면 복귀 시점과 GC 후의 DOM·JS 이벤트 리스너·힙 수치로 구분한다. 측정 장치나 입력 방식이 다른 값은 직접 비교하지 않는다. 실제 클릭 측정의 추가 대기·계측이 DOM 결과를 왜곡할 수 있으므로 간단한 포인터 클릭 및 DOM 이벤트 실행을 각각 분리한다.
@@ -52,7 +52,7 @@
 
 ### 2026-12-12 · 5-7 성능 및 공개 준비 점검 · 공개 보류
 
-[측정 결과](log-2026-12-11.md#perf57) · [비교 기준](sources.md#perf57) · [배포 절차](save-release.md#development-workflow)
+[측정 결과](log-2026-12-11.md#perf57) · [비교 기준](sources-2026-12-11.md#perf57) · [배포 절차](save-release.md#development-workflow)
 
 공개판과 테스트판의 web 경로 55개에 차이가 있다. 저장 복원은 통과했다. 아래 조치는 로컬에서만 검토했으며 게임 브랜치에는 적용하지 않았다.
 
@@ -68,13 +68,13 @@
 
 골드·바닥 반짝이·생활 수첩 일괄 수령은 저장에 성공한 뒤 지갑과 수령 표시를 갱신한다. 저장 공간이 부족하면 받기 전 상태로 돌아간다. 별의 부탁과 은하계 이야기 보상에도 같은 검사를 적용했다. 보상량·해금 조건·기록 형식은 그대로다.
 
-Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션으로 순서를 정한다. 두 방식 모두 사용할 수 없으면 잠금 없이 덮어쓰지 않는다. 구버전 탭은 이 잠금에 참여하지 않으므로 업데이트 전 열어 둔 탭은 최신판으로 다시 연다. [검증](log-2026-12-11.md#lock52) · [근거](sources.md#lock52)
+Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션으로 순서를 정한다. 두 방식 모두 사용할 수 없으면 잠금 없이 덮어쓰지 않는다. 구버전 탭은 이 잠금에 참여하지 않으므로 업데이트 전 열어 둔 탭은 최신판으로 다시 연다. [검증](log-2026-12-11.md#lock52) · [근거](sources-2026-12-11.md#lock52)
 
 <a id="sync52"></a>
 
 ### 2026-12-12 · 다른 탭의 저장 보호 (테스트판)
 
-일부 진행 항목만 비교하던 방식을 바꿔 마지막 접속 시각만 제외하고 이전에 읽은 저장 전체를 비교한다. 변경을 감지하면 오래된 탭의 쓰기를 멈춘다. ‘최신 기록 불러오기’로 다시 열고 마지막 행동의 반영 여부를 확인한다. 두 탭의 행동을 자동으로 합치거나 결제를 재실행하지 않는다. [근거](sources.md#sync52) · [검증](log-2026-12-11.md#sync52)
+일부 진행 항목만 비교하던 방식을 바꿔 마지막 접속 시각만 제외하고 이전에 읽은 저장 전체를 비교한다. 변경을 감지하면 오래된 탭의 쓰기를 멈춘다. ‘최신 기록 불러오기’로 다시 열고 마지막 행동의 반영 여부를 확인한다. 두 탭의 행동을 자동으로 합치거나 결제를 재실행하지 않는다. [근거](sources-2026-12-11.md#sync52) · [검증](log-2026-12-11.md#sync52)
 
 ### 2026-12-12 · 경제 1~3.5단계 공개판 검증
 
@@ -231,11 +231,11 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-12-04 · 소리·설치물 효과 팝업과 설정 복귀
 
-공개 빌드 **1.13.81-fa0d4e34**에 테스트판 376·377의 설정 팝업을 적용했다. 설정에서 연 하위 화면은 왼쪽 화살표로 직전 화면의 위치를 복원하고, 오른쪽 ×로 게임에 돌아간다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [검증 경로](sources.md#settings-navigation-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47312775517)
+공개 빌드 **1.13.81-fa0d4e34**에 테스트판 376·377의 설정 팝업을 적용했다. 설정에서 연 하위 화면은 왼쪽 화살표로 직전 화면의 위치를 복원하고, 오른쪽 ×로 게임에 돌아간다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [검증 경로](sources-2026-12-01.md#settings-navigation-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47312775517)
 
 ### 2026-12-04 · 처음 안내 다시 보기와 설정 화면
 
-공개 빌드 **1.13.81-24410ed1**. 테스트판 374·375의 UI를 공개 게임에 반영했다. 첫 방문 안내와 설정에서 여는 다시 보기의 진입 경로를 각각 확인했다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [공개판 확인 기록](sources.md#settings-ui-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47308506927)
+공개 빌드 **1.13.81-24410ed1**. 테스트판 374·375의 UI를 공개 게임에 반영했다. 첫 방문 안내와 설정에서 여는 다시 보기의 진입 경로를 각각 확인했다. [공개 게임](https://crazyjamy.github.io/dustgame/) · [공개판 확인 기록](sources-2026-12-01.md#settings-ui-public) · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/47308506927)
 
 ### 2026-12-04 · 별·가구 팝업의 은청색 쉬머
 
@@ -259,7 +259,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 
 ### 2026-12-01 · 엽서 개편 공개 배포
 
-공개 웹 빌드 **1.13.81-5e9dced4**. 프로젝트 담당자의 최종 승인 범위인 엽서 개편을 GitHub Pages에 반영했다. 모바일 검증은 브라우저 에뮬레이션에서 수행했다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46602236101) · [공개판 근거](sources.md#public-postcards)
+공개 웹 빌드 **1.13.81-5e9dced4**. 프로젝트 담당자의 최종 승인 범위인 엽서 개편을 GitHub Pages에 반영했다. 모바일 검증은 브라우저 에뮬레이션에서 수행했다. [배포 실행](https://github.com/crazyjamy/dustgame/actions/runs/46602236101) · [공개판 근거](sources-2026-12-01.md#public-postcards)
 
 <a id="ios-20776f43"></a>
 
@@ -338,7 +338,7 @@ Web Locks를 우선 사용하고 미지원 시 IndexedDB의 쓰기 트랜잭션�
 | 공개 웹 · Chrome 320px | 이전 제목이 같던 솔라와 시리온 엽서를 임시 저장 기록으로 열었다. 모은 별 목록, 엽서 상세, 별의 기록, 생활 수첩에서 새 제목을 한국어·영어로 확인했다. |
 | 로컬 웹 · Chrome 320·390·1080px | 필터와 포커스 복귀, 소개 펼치기, 새 엽서에서 귀환 결과로 이동하기, 수첩에서 제작한 가구의 보관함 반영을 확인했다. |
 
-[모험 엽서 제목 150장](currency-adventure-history.md#postcard-titles) · [공통 컴포넌트](design/components.md#journal-components) · [공개 파일 사본](sources.md#postcard-titles)
+[모험 엽서 제목 150장](currency-adventure-history.md#postcard-titles) · [공통 컴포넌트](design/components.md#journal-components) · [공개 파일 사본](sources-2026-11.md#postcard-titles)
 
 <a id="public-game-design"></a>
 

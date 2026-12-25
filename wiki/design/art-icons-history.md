@@ -26,7 +26,7 @@
 
 ### 2026-12-21 · 작은 별에서도 읽히는 표정 6쌍 (검토안)
 
-[솔라 32종 움직여 보기](bond-study-history.md#solar-demo) · [참고 자료](../sources.md#star-expression-21) · [눈·입·몸의 반응 순서](bond-study-history.md#star-timing-21) · [기존 32종 시트](#emotion-library-32)
+[솔라 32종 움직여 보기](bond-study-history.md#solar-demo) · [참고 자료](../sources-2026-12-21.md#star-expression-21) · [눈·입·몸의 반응 순서](bond-study-history.md#star-timing-21) · [기존 32종 시트](#emotion-library-32)
 
 같은 눈웃음이라도 입을 작게 다물면 고마워 보이고, 입을 활짝 벌리면 신나 보인다. 우선 기존 감정 중 헷갈리기 쉬운 6쌍을 같은 별, 같은 크기로 그려 비교한다. 감정의 이름과 발생 조건은 유지한다.
 
@@ -55,7 +55,7 @@
 | 슬픔 / 울먹임 | 하늘색 `#83B8ED` / 파랑 `#78B3F0` | 25% / 30% |
 | 놀람 / 졸림 | 크림 `#FFFBE5` / 연보라 `#B5A0DD` | 30% / 15% |
 
-[제작 근거](../sources.md#solar-light-source) · 예시에만 적용하며 다른 별의 원화와 게임 색상 기준은 유지한다.
+[제작 근거](../sources-2026-12-21.md#solar-light-source) · 예시에만 적용하며 다른 별의 원화와 게임 색상 기준은 유지한다.
 
 ### 셀레네의 물방울 윤곽 · 3-8단계 검토안
 
@@ -120,13 +120,13 @@
 | 해왕성 | 아래로 휜 감은 눈과 짧은 미소 | 눈을 감은 채 가볍게 웃는다. 놀랄 때는 두 눈을 뜬다. |
 | 셀레네 | 큰 점눈과 동그란 입 | 눈을 뜬 채 둥근 입이 아래로 벌어진다. |
 
-[제작 근거](../sources.md#individual-faces-source) · 얼굴만 볼 때는 몸의 회전과 확대, 초승달 안쪽으로 옮긴 위치를 제거한다. 전체 모습에서는 [3단계의 외형별 조정](#shape-fit)을 적용한다.
+[제작 근거](../sources-2026-12-21.md#individual-faces-source) · 얼굴만 볼 때는 몸의 회전과 확대, 초승달 안쪽으로 옮긴 위치를 제거한다. 전체 모습에서는 [3단계의 외형별 조정](#shape-fit)을 적용한다.
 
 <a id="shape-fit"></a>
 
 ### 외형에 따라 달라지는 얼굴과 움직임 · 2026-12-21 검토안
 
-[여섯 별을 동시에 재생](bond-study-history.md#star-shapes)하면 같은 감정에서도 원래 몸의 특징이 남는지 확인할 수 있다. [공개 원화와 검사 근거](../sources.md#shape-motion-source)
+[여섯 별을 동시에 재생](bond-study-history.md#star-shapes)하면 같은 감정에서도 원래 몸의 특징이 남는지 확인할 수 있다. [공개 원화와 검사 근거](../sources-2026-12-21.md#shape-motion-source)
 
 | 별 | 유지할 특징 | 위키 시안에서 조정한 부분 |
 |---|---|---|
@@ -141,7 +141,7 @@
 
 ### 솔라의 성장 단계별 표정과 몸짓 · 2026-12-21 (위키 검토안)
 
-[성장 단계 비교](bond-study-history.md#solar-growth)에서는 같은 솔라의 원화로 눈과 몸의 움직임이 얼마나 달라지는지 본다. [참고 그림](../sources.md#solar-growth-source)에서 입이 없어도 점눈의 높이와 몸의 기울기로 감정이 읽히는 점을 참고했다.
+[성장 단계 비교](bond-study-history.md#solar-growth)에서는 같은 솔라의 원화로 눈과 몸의 움직임이 얼마나 달라지는지 본다. [참고 그림](../sources-2026-12-21.md#solar-growth-source)에서 입이 없어도 점눈의 높이와 몸의 기울기로 감정이 읽히는 점을 참고했다.
 
 - **Lv.1**은 입과 눈썹을 그리지 않는다. 몸색을 유지하고 점눈의 높이, 감은 선의 방향, 몸이 눌리는 정도로 감정을 표현한다.
 - **Lv.2**는 기존 작은 입의 양 끝을 고정하고 가운데 곡선만 바꾼다. 눈썹과 눈물은 쓰지 않는다. 감정색은 가장 진한 화남에서도 불투명도 14%로 제한한다.
@@ -156,15 +156,15 @@
 
 ### 솔라의 다섯 꼭짓점 · 2026-12-21 (위키 검토안)
 
-[대표 감정 비교 화면](bond-study-history.md#solar-five)의 오른쪽에서는 꼭짓점과 가까운 윤곽의 제어점을 함께 움직인다. 기쁨은 윗부분이 먼저 솟고 아랫부분이 늦게 따라온다. 화남은 양옆이 벌어지고 슬픔은 위쪽이 처진다. 놀람은 위로 길어졌다가 착지하며 짧아진다. 애정은 박동에 맞춰 좌우가 부풀고 아래쪽이 뒤늦게 내려온다. 몸통과 감정색, 반사광, 무늬를 가리는 경계에 같은 윤곽을 쓴다. [제작 근거](../sources.md#solar-five-source)
+[대표 감정 비교 화면](bond-study-history.md#solar-five)의 오른쪽에서는 꼭짓점과 가까운 윤곽의 제어점을 함께 움직인다. 기쁨은 윗부분이 먼저 솟고 아랫부분이 늦게 따라온다. 화남은 양옆이 벌어지고 슬픔은 위쪽이 처진다. 놀람은 위로 길어졌다가 착지하며 짧아진다. 애정은 박동에 맞춰 좌우가 부풀고 아래쪽이 뒤늦게 내려온다. 몸통과 감정색, 반사광, 무늬를 가리는 경계에 같은 윤곽을 쓴다. [제작 근거](../sources-2026-12-21.md#solar-five-source)
 
 ### 솔라 예시의 눈 모양 · 2026-12-21
 
-[솔라 32종 예시](bond-study-history.md#solar-demo) 중 눈을 감는 12종에는 [기본 눈 원화](#star-eye-curves)와 같은 굵기 2.2의 둥근 선을 쓴다. 환희는 고마움보다 눈웃음이 깊고, 잠듦은 졸림보다 아래로 더 휜다. 웃김과 수줍음은 한쪽 눈만 감는다. [요청 근거](../sources.md#solar-demo-source)
+[솔라 32종 예시](bond-study-history.md#solar-demo) 중 눈을 감는 12종에는 [기본 눈 원화](#star-eye-curves)와 같은 굵기 2.2의 둥근 선을 쓴다. 환희는 고마움보다 눈웃음이 깊고, 잠듦은 졸림보다 아래로 더 휜다. 웃김과 수줍음은 한쪽 눈만 감는다. [요청 근거](../sources-2026-12-21.md#solar-demo-source)
 
 ### 솔라 예시의 입 모양 · 2026-12-21
 
-[표정 예시](bond-study-history.md#solar-demo)에서 기본 얼굴은 끝이 둥근 얕은 곡선으로 그린다. 기쁨은 짧고 깊은 U자로, 뿌듯함은 한쪽 입꼬리만 살짝 올려 표현한다. 환희는 윗선을 거의 평평하게 두고 아랫선을 깊게 내린다. 웃김은 한쪽 입꼬리가 먼저 올라가는 듯 기울인다. [수정 근거](../sources.md#solar-demo-source)
+[표정 예시](bond-study-history.md#solar-demo)에서 기본 얼굴은 끝이 둥근 얕은 곡선으로 그린다. 기쁨은 짧고 깊은 U자로, 뿌듯함은 한쪽 입꼬리만 살짝 올려 표현한다. 환희는 윗선을 거의 평평하게 두고 아랫선을 깊게 내린다. 웃김은 한쪽 입꼬리가 먼저 올라가는 듯 기울인다. [수정 근거](../sources-2026-12-21.md#solar-demo-source)
 
 ### 그릴 때 지킬 점
 
@@ -375,7 +375,7 @@
 | 4 · 아기별 | 완성 윤곽을 68% 반영한다. 꼭짓점이 길어지고 굴곡이 깊어진다. |
 | 5 · 별 | 50종 각자의 최종 윤곽과 무늬가 나타난다. 이후 레벨에서도 이 모습을 쓴다. |
 
-도감 상세의 다섯 칸, 은하계 초상, 직접 탐사 캐릭터는 같은 단계별 윤곽을 쓴다. 초승달은 몸이 파이는 만큼 얼굴을 안쪽으로 옮긴다. 미발견 별의 도감 카드·단서·상세 초상은 동일한 단색 SVG 윤곽(`--color-outline`)을 사용한다. 원래 캐릭터 색을 CSS brightness/invert 등으로 변환하지 않으며, 발광·그라디언트·몸체 애니메이션을 사용하지 않는다. 스크롤 전후에도 동일 명도를 유지하고 성장 단계의 잠금 표현은 별도 상태로 둔다. [별 수집과 성장](../dust-growth.md) · [로컬 테스트 자료](../sources.md#local-growth-spacing)
+도감 상세의 다섯 칸, 은하계 초상, 직접 탐사 캐릭터는 같은 단계별 윤곽을 쓴다. 초승달은 몸이 파이는 만큼 얼굴을 안쪽으로 옮긴다. 미발견 별의 도감 카드·단서·상세 초상은 동일한 단색 SVG 윤곽(`--color-outline`)을 사용한다. 원래 캐릭터 색을 CSS brightness/invert 등으로 변환하지 않으며, 발광·그라디언트·몸체 애니메이션을 사용하지 않는다. 스크롤 전후에도 동일 명도를 유지하고 성장 단계의 잠금 표현은 별도 상태로 둔다. [별 수집과 성장](../dust-growth.md) · [로컬 테스트 자료](../sources-2026-11.md#local-growth-spacing)
 
 <a id="game-icon-motion"></a>
 
@@ -402,7 +402,7 @@
 
 2026-11-30 기준. **작은 기록과 설정 → 라이선스와 출처**에서 항목을 펼치면 사용처와 저작권 원문을 읽을 수 있다. 표준 조작에 맞춘 아이콘은 useAnimations 3.1.1, 별 표시 전환의 눈과 빗금 등 선 도형은 Feather Icons에서 왔다. 두 MIT 아이콘을 수정해 배포할 때도 저작권 표시와 허가문을 함께 제공한다. [아이콘 가이드](../../raw/2026-11-30-game-licenses/ICON-GUIDE.md) · [useAnimations 원문](../../raw/2026-11-30-game-licenses/web/assets/useanimations-LICENSE.txt) · [Feather 원문](../../raw/2026-11-30-game-licenses/web/assets/licenses/feather-MIT.txt)
 
-영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. [게임 라이선스 목록](../../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](../sources.md#local-game-licenses) · [공개 게임의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/29bfb30a608881e191452d3c73403fdf06df9932/LICENSES.md) · [공개 검증 기록](../save-release-history.md#public-game-design)
+영문·숫자의 DM Sans와 한글의 Noto Sans KR은 각 글꼴의 SIL OFL 1.1 원문을 제공한다. 같은 메뉴에서 모바일 라이브러리와 빌드 도구의 고지, 장미성운 사진의 촬영자, 천문·디자인 참고 자료를 확인할 수 있다. [게임 라이선스 목록](../../raw/2026-11-30-game-licenses/LICENSES.md) · [확인 자료](../sources-2026-11.md#local-game-licenses) · [공개 게임의 라이선스 목록](https://github.com/crazyjamy/dustgame/blob/29bfb30a608881e191452d3c73403fdf06df9932/LICENSES.md) · [공개 검증 기록](../save-release-history.md#public-game-design)
 
 ### 현재 기준 · 2026-12-24
 

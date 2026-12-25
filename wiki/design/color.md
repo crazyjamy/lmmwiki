@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · 공개 82 코드
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 [색 토큰](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [버튼 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/action-surfaces.css) · [카드 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/card-surfaces.css) · [지평선](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/level-horizon.mjs). [대조 기록](../sources.md#color-guide)
+- 출처: 공개판 [색 토큰](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [버튼 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/action-surfaces.css) · [카드 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/card-surfaces.css) · [지평선](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/level-horizon.mjs). [대조 기록](../sources-2026-12-21.md#color-guide)
 
 <a id="current-preview"></a>
 

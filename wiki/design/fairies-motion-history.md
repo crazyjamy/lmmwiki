@@ -21,7 +21,7 @@
 
 ### 공개 81 · 상점 모아의 인사와 세 요정의 반사광
 
-2026-12-24 · [원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [원화와 색상](fairies-art-history.md#soft-moa) · [공개판 검증](../sources.md#public81)
+2026-12-24 · [원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [원화와 색상](fairies-art-history.md#soft-moa) · [공개판 검증](../sources-2026-12-21.md#public81)
 
 모아를 데려오기 전 상점에 들어가면 손을 흔들며 인사한다. 상점 안에서 탭만 바꿀 때는 인사를 다시 시작하지 않는다.
 
@@ -40,9 +40,9 @@
 
 ## 세 요정 모션 1~12단계 · 공개 전 점검표
 
-기준·수정 2026-12-24 · [1단계 실제 화면](fairies-art-history.md#nari-clap) · [테스트판 검증 기록](../sources.md#guide-review) · [대기 모션 비교](../../docs/design-examples/guide-idle/index.html) · [감정 8종 시안](../../docs/design-examples/guide-gestures/index.html?v=light-1)
+기준·수정 2026-12-24 · [1단계 실제 화면](fairies-art-history.md#nari-clap) · [테스트판 검증 기록](../sources-2026-12-21.md#guide-review) · [대기 모션 비교](../../docs/design-examples/guide-idle/index.html) · [감정 8종 시안](../../docs/design-examples/guide-gestures/index.html?v=light-1)
 
-**현재 위치** · 1~11단계는 [공개 80](../release-history.md#public80)에 적용했다. [12단계 저장 재검사](#guide-save-recheck)와 [공개판 확인](../sources.md#fairies-public80)을 마쳤다. [11단계 팝업 비교](#guide-review-11)에서 첫 인사와 다시 돌아왔을 때의 차이를 본다. [10단계 상황별 감정](#guide-review-10)에서 발견, 탐험, 임무 결과에 맞는 표정을 비교한다. [9단계 별과의 교감](#guide-review-9)에서 별을 가까이 끌 때와 합친 뒤의 반응을 확인한다. [8단계 성격별 몸짓](#guide-review-8)에서 세 요정을 비교할 수 있다. [세 번의 만남 체험](../../docs/design-examples/guide-familiar/index.html)에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. [종합 검사 결과](../sources.md#guide-familiar)와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. [나리 임무 진행 단계](../nari-missions-history.md#nari-phase4)와는 별개다.
+**현재 위치** · 1~11단계는 [공개 80](../release-history.md#public80)에 적용했다. [12단계 저장 재검사](#guide-save-recheck)와 [공개판 확인](../sources-2026-12-21.md#fairies-public80)을 마쳤다. [11단계 팝업 비교](#guide-review-11)에서 첫 인사와 다시 돌아왔을 때의 차이를 본다. [10단계 상황별 감정](#guide-review-10)에서 발견, 탐험, 임무 결과에 맞는 표정을 비교한다. [9단계 별과의 교감](#guide-review-9)에서 별을 가까이 끌 때와 합친 뒤의 반응을 확인한다. [8단계 성격별 몸짓](#guide-review-8)에서 세 요정을 비교할 수 있다. [세 번의 만남 체험](../../docs/design-examples/guide-familiar/index.html)에서 보상을 받은 날에 따라 환영이 바뀌는 모습을 볼 수 있다. [종합 검사 결과](../sources-2026-12-21.md#guide-familiar)와 실기 점검을 바탕으로 공개 범위를 따로 결정한다. [나리 임무 진행 단계](../nari-missions-history.md#nari-phase4)와는 별개다.
 
 | 순서와 상태 | 플레이에서 볼 변화 | 다음 단계로 넘어가기 전에 확인할 일 |
 |---|---|---|
@@ -66,7 +66,7 @@
 
 ### 2. 별을 바라보는 시선
 
-[별을 직접 움직여 보기](../../docs/design-examples/guide-gaze/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-gaze) · [검증 기록](../sources.md#guide-gaze)
+[별을 직접 움직여 보기](../../docs/design-examples/guide-gaze/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-gaze) · [검증 기록](../sources-2026-12-21.md#guide-gaze)
 
 노란 별을 모아 쪽으로 끌고 나리 쪽으로 천천히 옮겨 본다. 가까운 요정 한 명만 바라본다. 둘 사이에서 손이 조금 흔들려도 먼저 바라보던 요정이 시선을 유지한다. 별이 멀어지거나 손을 놓으면 평소의 눈동자 움직임으로 돌아간다.
 
@@ -79,7 +79,7 @@
 
 ### 3. 몸을 따라오는 머리카락과 장식
 
-[이전 동작과 비교하기](../../docs/design-examples/guide-follow/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-follow) · [검증 기록](../sources.md#guide-follow) · [모아 손짓 시안](../../docs/design-examples/moa-gestures/index.html)
+[이전 동작과 비교하기](../../docs/design-examples/guide-follow/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-follow) · [검증 기록](../sources-2026-12-21.md#guide-follow) · [모아 손짓 시안](../../docs/design-examples/moa-gestures/index.html)
 
 노란 별을 요정 옆에서 좌우로 움직인다. **0.5배속**을 켜고 **이전 동작**을 번갈아 눌러 기울어지는 순서를 비교한다. **52px 보기**에서 다시 방향을 바꾸고 별을 놓아 본다.
 
@@ -96,7 +96,7 @@
 
 ### 4. 요정끼리 인사하기
 
-[상대를 골라 인사 보기](../../docs/design-examples/guide-greeting/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-greeting) · [검증 기록](../sources.md#guide-greeting)
+[상대를 골라 인사 보기](../../docs/design-examples/guide-greeting/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-greeting) · [검증 기록](../sources-2026-12-21.md#guide-greeting)
 
 모아가 눈을 반짝이며 손을 흔든다. 약 0.84초 뒤 루미는 눈웃음을 지으며 한 번 끄덕이고, 나리는 살짝 몸을 낮췄다가 통통 튀어 오른다. 한 번에 한 명만 답한다. 두 동작은 시작부터 끝까지 약 2초다.
 
@@ -109,7 +109,7 @@
 
 ### 5. 시간에 따른 대기 표정
 
-[아침·낮·밤 비교하기](../../docs/design-examples/guide-routine/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-routine) · [검증 기록](../sources.md#guide-routine)
+[아침·낮·밤 비교하기](../../docs/design-examples/guide-routine/index.html) · [테스트판 확대 화면](fairies-art-history.md#guide-routine) · [검증 기록](../sources-2026-12-21.md#guide-routine)
 
 기기 현지 시각을 기준으로 평소 혼자 움직이던 차례에 약 3초 동안 한 명이 움직인다. 비교 화면은 세 요정을 나란히 놓고 동시에 재생한다. **0.5배속**으로 손과 표정을 살피고 요정을 눌러 중단해 본다.
 
@@ -127,7 +127,7 @@
 
 ### 6. 친밀도에 따라 달라지는 환영
 
-[기본과 더 반가운 환영 비교하기](../../docs/design-examples/guide-welcome/index.html) · [장면 6종](fairies-art-history.md#guide-welcome) · [저장 검사 결과](../sources.md#guide-welcome)
+[기본과 더 반가운 환영 비교하기](../../docs/design-examples/guide-welcome/index.html) · [장면 6종](fairies-art-history.md#guide-welcome) · [저장 검사 결과](../sources-2026-12-21.md#guide-welcome)
 
 **2026-12-23 · 위키 시안** · 요정과 장면을 고르면 두 표정의 차이가 잘 보이는 순간이 먼저 뜬다. 재생을 누르면 두 동작이 처음부터 함께 시작한다. 0.5배속과 52px 보기를 켜고 시간 막대를 움직여 표정과 손의 위치를 비교한다. 동작 줄이기에서는 정지 표정만 보여 준다.
 
@@ -147,13 +147,13 @@
 
 [세 번의 만남](../../docs/design-examples/guide-familiar/index.html)에서 한 요정을 고른 뒤 같은 날 두 번 받아 본다. 불빛이 하나만 켜진 상태에서 **다음 날 받기**를 두 번 누르고 **다시 만나기**를 선택한다. 다른 두 요정의 기본 반응과 비교한다. 불빛과 날짜 이동은 위키에서만 제공한다.
 
-[게임 화면](fairies-art-history.md#guide-familiar) · [기록과 복원](../save-release-history.md#guide-familiar) · [1~6단계 검사 내역](../sources.md#guide-familiar)
+[게임 화면](fairies-art-history.md#guide-familiar) · [기록과 복원](../save-release-history.md#guide-familiar) · [1~6단계 검사 내역](../sources-2026-12-21.md#guide-familiar)
 
 <a id="guide-review-7"></a>
 
 ### 7. 별처럼 떠다니는 세 요정
 
-2026-12-24 · 테스트판 · [확대와 52px 재생](../../docs/design-examples/guide-drift/index.html) · [게임 화면](fairies-art-history.md#guide-drift) · [검증 기록](../sources.md#guide-drift)
+2026-12-24 · 테스트판 · [확대와 52px 재생](../../docs/design-examples/guide-drift/index.html) · [게임 화면](fairies-art-history.md#guide-drift) · [검증 기록](../sources-2026-12-21.md#guide-drift)
 
 방과 나리 임무 카드에서 발밑 그림자를 뺐다. 몸의 빛과 보상 알림은 유지한다. 좌우와 상하 움직임의 주기를 다르게 설정해 매번 다른 지점에서 방향을 바꾼다. 버튼과 배지는 이동하지 않는다. 동작 줄이기나 효과 간소화에서는 부유를 멈춘다.
 
@@ -169,7 +169,7 @@
 
 ### 8단계 · 성격별 대기와 보상 반응
 
-2026-12-24 · 테스트판 · [루미와 나리 함께 재생](../../docs/design-examples/guide-personality/index.html) · [모아 재생](../../docs/design-examples/moa-crest/index.html) · [게임 화면](fairies-art-history.md#guide-review-8) · [검사 기록](../sources.md#guide-review-8)
+2026-12-24 · 테스트판 · [루미와 나리 함께 재생](../../docs/design-examples/guide-personality/index.html) · [모아 재생](../../docs/design-examples/moa-crest/index.html) · [게임 화면](fairies-art-history.md#guide-review-8) · [검사 기록](../sources-2026-12-21.md#guide-review-8)
 
 | 요정 | 방에서 쉬는 모습 | 보상을 받았을 때 |
 | --- | --- | --- |
@@ -185,7 +185,7 @@
 
 ### 8단계 중 모아 · 방에서 골드를 받을 때
 
-2026-12-24 · 테스트판 · [52px와 확대 동시 재생](../../docs/design-examples/moa-crest/index.html) · [게임 화면](fairies-art-history.md#moa-crest) · [검사 결과](../sources.md#moa-crest)
+2026-12-24 · 테스트판 · [52px와 확대 동시 재생](../../docs/design-examples/moa-crest/index.html) · [게임 화면](fairies-art-history.md#moa-crest) · [검사 결과](../sources-2026-12-21.md#moa-crest)
 
 모아를 보유한 방에서 골드가 쌓일 때까지 기다렸다 모아를 누른다. 두 손으로 가슴의 별을 감싼 뒤 팔을 펴고 금빛으로 웃는다. 2.7초가 지나면 평소 표정으로 돌아온다. 별 하나의 골드만 받을 때는 일괄 수령 동작을 생략한다.
 
@@ -199,7 +199,7 @@
 
 **기본 불꽃과 잔광** · [산책 화면](../../docs/design-examples/moa-search/index.html?v=crown1)에서 **확대**와 **0.5배속**을 켜고 오른쪽 위 반짝이를 누른다. 이마에서 이어지는 S자 불꽃은 쉬는 동안에도 남는다. 비행할 때는 뒤로 휘고 끝에 잔광이 생긴다. 멈추면 잔광과 흩어지는 불씨만 사라진다. 동작 줄이기에서도 기본 불꽃과 작은 빛방울은 남는다. [비행과 정지 비교](fairies-art-history.md#moa-search)
 
-[직접 플레이](../../docs/design-examples/moa-search/index.html) · [표정 비교](fairies-art-history.md#moa-search) · [검사 기록](../sources.md#moa-search)
+[직접 플레이](../../docs/design-examples/moa-search/index.html) · [표정 비교](fairies-art-history.md#moa-search) · [검사 기록](../sources-2026-12-21.md#moa-search)
 
 **확인할 질문** · 모아가 무엇을 발견했는지, 왜 기뻐하는지 작은 크기에서도 몸짓만으로 알 수 있을까?
 
@@ -221,7 +221,7 @@
 
 ### 9단계 · 별과의 교감
 
-2026-12-24 · 테스트판 · [세 요정 비교 재생](../../docs/design-examples/guide-bond/index.html) · [게임 화면](fairies-art-history.md#guide-review-9) · [검증 기록](../sources.md#guide-review-9)
+2026-12-24 · 테스트판 · [세 요정 비교 재생](../../docs/design-examples/guide-bond/index.html) · [게임 화면](fairies-art-history.md#guide-review-9) · [검증 기록](../sources-2026-12-21.md#guide-review-9)
 
 | 요정 | 별을 가까이 끌 때 | 같은 종류의 별을 합친 뒤 |
 | --- | --- | --- |
@@ -239,7 +239,7 @@
 
 ### 10단계 · 상황별 감정
 
-2026-12-24 · 테스트판 · [일곱 장면 재생](../../docs/design-examples/guide-results/index.html) · [게임 화면](fairies-art-history.md#guide-review-10) · [검증 기록](../sources.md#guide-review-10)
+2026-12-24 · 테스트판 · [일곱 장면 재생](../../docs/design-examples/guide-results/index.html) · [게임 화면](fairies-art-history.md#guide-review-10) · [검증 기록](../sources-2026-12-21.md#guide-review-10)
 
 | 방에 돌아오기 전의 결과 | 방에서 보이는 반응 |
 | --- | --- |
@@ -259,7 +259,7 @@
 
 ### 11단계 · 안내와 보상 창의 요정
 
-2026-12-24 · 테스트판 · [인사와 보상 비교 재생](../../docs/design-examples/guide-panels/index.html) · [게임 화면](fairies-art-history.md#guide-review-11) · [검사 기록](../sources.md#guide-review-11)
+2026-12-24 · 테스트판 · [인사와 보상 비교 재생](../../docs/design-examples/guide-panels/index.html) · [게임 화면](fairies-art-history.md#guide-review-11) · [검사 기록](../sources-2026-12-21.md#guide-review-11)
 
 | 확인 경로 | 기대하는 모습 |
 | --- | --- |
@@ -274,13 +274,13 @@
 
 ### 12단계 · 공개 전 검수
 
-2026-12-24 · 테스트판 8fd7f0a · [테마와 은하계 이야기 보상 화면](fairies-art-history.md#guide-review-12) · [검사 방법과 출력](../sources.md#guide-review-12)
+2026-12-24 · 테스트판 8fd7f0a · [테마와 은하계 이야기 보상 화면](fairies-art-history.md#guide-review-12) · [검사 방법과 출력](../sources-2026-12-21.md#guide-review-12)
 
 <a id="guide-save-recheck"></a>
 
 #### 저장 오류 재발과 최종 동작 재검사
 
-**이번 범위 통과** · iPhone 18 Pro에서 저장 오류가 다시 발생하지 않았다. 최초 원인은 미확정이며 게임 코드 수정은 없었다. [검사 출력과 재현 조건](../sources.md#guide-save-recheck)
+**이번 범위 통과** · iPhone 18 Pro에서 저장 오류가 다시 발생하지 않았다. 최초 원인은 미확정이며 게임 코드 수정은 없었다. [검사 출력과 재현 조건](../sources-2026-12-21.md#guide-save-recheck)
 
 | 검사 | 확인 결과 |
 | --- | --- |
@@ -330,9 +330,9 @@
 
 ### 나리의 첫인사 · 2026-12-24
 
-**현재 동작** · [인사와 부유 재생](../../docs/design-examples/nari-intro/index.html?v=drift1). 발밑 그림자를 없애고 상하 4.3초와 좌우 11.6초 주기를 겹쳤다. [이전 그림자 검사 기록](../sources.md#nari-shadow)
+**현재 동작** · [인사와 부유 재생](../../docs/design-examples/nari-intro/index.html?v=drift1). 발밑 그림자를 없애고 상하 4.3초와 좌우 11.6초 주기를 겹쳤다. [이전 그림자 검사 기록](../sources-2026-12-21.md#nari-shadow)
 
-[직접 재생](../../docs/design-examples/nari-intro/index.html) · [게임 화면](fairies-art-history.md#nari-intro) · [검증 기록](../sources.md#nari-intro)
+[직접 재생](../../docs/design-examples/nari-intro/index.html) · [게임 화면](fairies-art-history.md#nari-intro) · [검증 기록](../sources-2026-12-21.md#nari-intro)
 
 방에서 나리를 눌러 **오늘 할 일**을 연다. 첫 임무나 현재 목표 카드의 나리가 눈웃음을 지으며 1.6초 동안 한 손으로 인사한다. 이어 몸이 살짝 떠오르고 호흡과 눈깜박임이 이어진다. 고리 앞뒤는 함께 기울고 작은 별이 고리를 따라 움직인다.
 
@@ -344,7 +344,7 @@
 
 ### 가만히 있을 때의 세 요정 · 테스트판
 
-2026-12-23 · [대기 모션 비교](../../docs/design-examples/guide-idle/index.html) · [테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [검증 기록](../sources.md#guide-idle)
+2026-12-23 · [대기 모션 비교](../../docs/design-examples/guide-idle/index.html) · [테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [검증 기록](../sources-2026-12-21.md#guide-idle)
 
 방을 열면 가슴과 몸이 천천히 오르내리고 시선이 가끔 옆으로 움직인다. 숨을 들이쉬는 시점을 서로 어긋나게 했다. 보상이 준비돼 웃는 얼굴일 때도 움직인다.
 
@@ -360,7 +360,7 @@
 
 ### 루미의 탐험 복귀 환영 · 테스트판
 
-2026-12-23 · [동작별 캡처](fairies-art-history.md#lumi-return) · [검증 기록](../sources.md#lumi-return)
+2026-12-23 · [동작별 캡처](fairies-art-history.md#lumi-return) · [검증 기록](../sources-2026-12-21.md#lumi-return)
 
 탐험 보상이 저장되고 결과 창이 닫힌 뒤 방에서 2.7초간 한 번 재생한다. 살짝 몸을 낮췄다가 날개를 펴고 두 손을 차례로 모은다. 하늘색에 달빛이 번지고 초승달 옆의 별이 올라갔다가 천천히 돌아온다. 날개 끝은 원화 경계 밖까지 보이며 버튼 영역은 유지한다.
 
@@ -370,7 +370,7 @@
 
 ### 모아의 골드 모두 받기 · 테스트판
 
-2026-12-23 · [동작별 캡처](fairies-art-history.md#moa-gold) · [검증 기록](../sources.md#moa-gold)
+2026-12-23 · [동작별 캡처](fairies-art-history.md#moa-gold) · [검증 기록](../sources-2026-12-21.md#moa-gold)
 
 골드 모두 받기가 저장까지 성공하면 기존 뿌듯함 신호에 맞춰 2.7초간 한 번 움직인다. 반응 시작 약 0.22초 뒤부터 몸에 금빛이 번진다. 가슴의 별이 먼저 커지고 이마의 별이 이어서 회전한다. 뒤쪽 빛점은 흐르며 사라졌다가 돌아온다. 획득 숫자는 버튼 왼쪽에 표시하고 지갑으로 날아가는 동전은 누른 자리에서 출발한다.
 

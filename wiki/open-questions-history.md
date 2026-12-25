@@ -30,7 +30,7 @@
 
 | 등록일 | 제안 | 근거 | 상태 |
 | --- | --- | --- | --- |
-| 2026-12-24 | 수집·별자리·나리 임무·모험·엽서를 유지하면서 소수 육성 시안의 교감과 행동을 연결한다. 기존 공간의 화면 밀집과 기기 부하를 따로 측정하고 보유 제한 없이 개선할 수 있는지 검토한다. | [5-11 종합 판단과 6-1 인수인계](stellar-life-backlog.md#thread-5-11) · [5-10 누적 추억과 성장](stellar-life-backlog.md#thread-5-10) · [5-9 별명과 합치기](stellar-life-backlog.md#thread-5-9) · [5-8 별명과 보관](stellar-life-backlog.md#thread-5-8) · [5-7 같은 종 구분](stellar-life-backlog.md#thread-5-7) · [5-6 후반 도감](stellar-life-backlog.md#thread-5-6) · [5-5 도감과 두 번째 밤](stellar-life-backlog.md#thread-5-5) · [5-4 수집 실험](stellar-life-backlog.md#thread-5-4) · [5-3 두 번의 밤](stellar-life-backlog.md#thread-5-3) · [5-2 개발 우선순위](stellar-life-backlog.md#thread-5-2) · [4-11 검증과 개발 범위](stellar-life-backlog.md#thread-4-11) · [4-10 통합 홈](stellar-life-backlog.md#thread-4-10) · [4-9 경제·복귀](stellar-life-backlog.md#thread-4-9) · [4-8 나리의 부탁](stellar-life-backlog.md#thread-4-8) · [4-7 모험 엽서](stellar-life-backlog.md#thread-4-7) · [4-6 함께 읽기](stellar-life-backlog.md#thread-4-6) · [4-5 합치기와 기억](stellar-life-backlog.md#thread-4-5) · [4-4 개성과 기억](stellar-life-backlog.md#thread-4-4) · [4-3 선택과 이사](stellar-life-backlog.md#thread-4-3) · [4-2 공간 실험](stellar-life-backlog.md#thread-4-2) · [4-1 기능별 판정과 검증 기준](stellar-life-backlog.md#thread-4-1) · [3-2~3-8 결과와 담당자 의견](stellar-life-backlog.md#thread-3-8) · [실험 자료](sources.md#stellar-playtest) | 검토 대기 |
+| 2026-12-24 | 수집·별자리·나리 임무·모험·엽서를 유지하면서 소수 육성 시안의 교감과 행동을 연결한다. 기존 공간의 화면 밀집과 기기 부하를 따로 측정하고 보유 제한 없이 개선할 수 있는지 검토한다. | [5-11 종합 판단과 6-1 인수인계](stellar-life-backlog.md#thread-5-11) · [5-10 누적 추억과 성장](stellar-life-backlog.md#thread-5-10) · [5-9 별명과 합치기](stellar-life-backlog.md#thread-5-9) · [5-8 별명과 보관](stellar-life-backlog.md#thread-5-8) · [5-7 같은 종 구분](stellar-life-backlog.md#thread-5-7) · [5-6 후반 도감](stellar-life-backlog.md#thread-5-6) · [5-5 도감과 두 번째 밤](stellar-life-backlog.md#thread-5-5) · [5-4 수집 실험](stellar-life-backlog.md#thread-5-4) · [5-3 두 번의 밤](stellar-life-backlog.md#thread-5-3) · [5-2 개발 우선순위](stellar-life-backlog.md#thread-5-2) · [4-11 검증과 개발 범위](stellar-life-backlog.md#thread-4-11) · [4-10 통합 홈](stellar-life-backlog.md#thread-4-10) · [4-9 경제·복귀](stellar-life-backlog.md#thread-4-9) · [4-8 나리의 부탁](stellar-life-backlog.md#thread-4-8) · [4-7 모험 엽서](stellar-life-backlog.md#thread-4-7) · [4-6 함께 읽기](stellar-life-backlog.md#thread-4-6) · [4-5 합치기와 기억](stellar-life-backlog.md#thread-4-5) · [4-4 개성과 기억](stellar-life-backlog.md#thread-4-4) · [4-3 선택과 이사](stellar-life-backlog.md#thread-4-3) · [4-2 공간 실험](stellar-life-backlog.md#thread-4-2) · [4-1 기능별 판정과 검증 기준](stellar-life-backlog.md#thread-4-1) · [3-2~3-8 결과와 담당자 의견](stellar-life-backlog.md#thread-3-8) · [실험 자료](sources-2026-12-21.md#stellar-playtest) | 검토 대기 |
 
 ## 점검 기록
 
@@ -52,7 +52,7 @@
 
 [최초 점검](../raw/2026-12-18-design-check/design-nightly.log) 당시 숫자로 남은 선언은 줄 높이 323행, 글자 굵기 156행이었다. 이후 공개 51에서 [줄 높이 16단계](design/type-spacing-history.md#line-height-tokens)를 적용했고, 공개 52에서 글자 굵기 500·600·650을 먼저 적용했다.
 
-프로젝트 담당자는 400·700·800을 추가해 [여섯 굵기](design/type-spacing-history.md#weight-tokens)를 사용하고 기존 값을 유지하기로 결정했다. [테스트판 전환과 검증](sources.md#weight-tokens)을 마쳤다. 프로젝트 담당자의 승인으로 [공개 54](release-history.md#weight54)에 반영했다.
+프로젝트 담당자는 400·700·800을 추가해 [여섯 굵기](design/type-spacing-history.md#weight-tokens)를 사용하고 기존 값을 유지하기로 결정했다. [테스트판 전환과 검증](sources-2026-12-11.md#weight-tokens)을 마쳤다. 프로젝트 담당자의 승인으로 [공개 54](release-history.md#weight54)에 반영했다.
 
 <a id="status-20261212"></a>
 
@@ -63,13 +63,13 @@
 - **기획 검토 중:** [소수 배치와 이야기 간격](#growth54), 후반 추가 관측·Lv.100 추가 기념 콘텐츠, 개인 별자리 대체 해금. 테스트에 아직 구현되지 않은 제안을 현행으로 표시하지 않는다.
 - **해결됨(2026-12-13 [공개 반영](nari-missions-history.md#empty-galaxy-nari-20261213), 2026-12-25 공개 82 코드로 재확인) · 구현-정책 차이:** 아래는 당시 기록이다. [나리의 확정 정책](nari-missions-history.md#farewell-missions)은 미완성 종이 남은 빈 은하계에서 무료 관측을 안내하도록 적고 있다. 현재 [nextGoal](https://github.com/crazyjamy/dustgame/blob/1e238731842642cb6f2b16a10de4c277570b7fcd/web/progression.mjs)는 배웅 기록이 하나라도 있고 보유 별이 0이면 성장 완료 종수 확인 전 도감 재초대를 우선한다. 나리의 추천 우선순위와 무료 관측 경로를 후속 QA에서 검증한다. 이번 문서 동기화에서 코드 또는 확정 정책은 변경하지 않는다.
 
-[비교 근거](https://github.com/crazyjamy/lmmwiki/blob/c43b141705054e1f761d69467c70dd862f2f5869/wiki/sources.md#perf510) · [현행 배포](save-release.md#current-preview).
+[비교 근거](https://github.com/crazyjamy/lmmwiki/blob/c43b141705054e1f761d69467c70dd862f2f5869/wiki/sources-2026-12-11.md#perf510) · [현행 배포](save-release.md#current-preview).
 
 <a id="audit55"></a>
 
 ### 2026-12-12 · 5-5 화면·문구 정합성 · 테스트판 반영 완료
 
-[검증 경로](log-2026-12-11.md#audit55) · [코드와 정책](sources.md#audit55)
+[검증 경로](log-2026-12-11.md#audit55) · [코드와 정책](sources-2026-12-11.md#audit55)
 
 - 랜덤 탐험을 고르면 바로 출발한다고 안내하던 문구를 수정했다. 랜덤은 ‘탐험 보내기’, 지정은 ‘탐험 시작’을 눌러 출발한다. 한 마리만 보유한 경우 출발 버튼 위에 귀환 보상 수령까지 골드 생산을 쉰다고 안내한다.
 - 성장과 골드 안내의 조합대 표기를 궤도 실험실(Orbital Lab)로 통일하고 할인 대상이 희귀도 재료임을 명시했다.
@@ -108,7 +108,7 @@
 
 ### 2026-12-12 · 5-2 저장·보상 안정성 점검
 
-[기준 버전](sources.md#audit52) · [재접속 및 복구 검증](log-2026-12-11.md#audit52). 아래 두 건은 당시 테스트판에서 재현한 오류이며 이후 [5-2에서 테스트판 수정](#lock52)했다. 우선순위와 수정 방향은 제안이다.
+[기준 버전](sources-2026-12-11.md#audit52) · [재접속 및 복구 검증](log-2026-12-11.md#audit52). 아래 두 건은 당시 테스트판에서 재현한 오류이며 이후 [5-2에서 테스트판 수정](#lock52)했다. 우선순위와 수정 방향은 제안이다.
 
 #### P0 · 두 탭에서 동시에 받은 서로 다른 보상 중 하나가 사라짐
 
@@ -129,14 +129,14 @@
 
 ### 2026-12-12 · 5-1 후속 결정 (테스트판)
 
-아래 5-1 진단의 오류 3건은 테스트판에서 수정했고 검토 4건은 프로젝트 담당자가 추천안을 채택했다. 당시 재현 기록은 보존한다. 공개판은 기존 동작을 유지한다. [근거](sources.md#sync52) · [검증](log-2026-12-11.md#sync52)
+아래 5-1 진단의 오류 3건은 테스트판에서 수정했고 검토 4건은 프로젝트 담당자가 추천안을 채택했다. 당시 재현 기록은 보존한다. 공개판은 기존 동작을 유지한다. [근거](sources-2026-12-11.md#sync52) · [검증](log-2026-12-11.md#sync52)
 
 
 <a id="audit51"></a>
 
 ### 2026-12-12 · 5-1 정책 대조와 오류 재현
 
-프로젝트 담당자의 5-1 점검 요청에 따라 [기준 버전](sources.md#audit51)에서 확인한 결과다. 아래 우선순위와 수정 방향은 고양이 개발자 제니의 제안이다. 게임 정책과 배포본은 변경하지 않았다.
+프로젝트 담당자의 5-1 점검 요청에 따라 [기준 버전](sources-2026-12-11.md#audit51)에서 확인한 결과다. 아래 우선순위와 수정 방향은 고양이 개발자 제니의 제안이다. 게임 정책과 배포본은 변경하지 않았다.
 
 #### 수정이 필요한 동작
 

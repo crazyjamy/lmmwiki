@@ -8,7 +8,7 @@
 
 - 기준 날짜: 2026-12-25 (한국) · 공개 82
 - 최종 수정일: 2026-12-25
-- 출처: [단계별 결과](ux-roadmap-history.md) · [배포 이력](release-history.md) · [2026-12-25 대조 기록](sources.md#roadmap-guide)
+- 출처: [단계별 결과](ux-roadmap-history.md) · [배포 이력](release-history.md) · [2026-12-25 대조 기록](sources-2026-12-21.md#roadmap-guide)
 
 수집·성장·탐험·제작·꾸미기·이야기를 연결하고 짧은 플레이에서도 다음 발견이나 성장 목표를 알아볼 수 있게 한다. 점검에서 발견한 오류와 누락은 [QA 및 정합성 관리](qa.md)에 별도 번호로 기록한다.
 
@@ -49,7 +49,7 @@
 | --- | --- | --- |
 | [탐험 출발과 귀환, 기록 스크롤, 화면 회전과 안전 영역](log-2026-12-11.md#expedition-physical-28) (2-8, 7-1, 7-2) | 기록 없음 | 기록 없음 |
 | 보관함과 앨범 상세를 닫은 뒤 보던 자리 (7-5~7-8, 9-7) | 기록 없음 | 기록 없음 |
-| 나리 임무, 은하계 확장, 이야기 보상 (로드맵 밖의 개편) | [나리](sources.md#nari-phase6)와 [은하계](design/galaxy-growth-ux.md) 자동 조작 통과, 손가락 조작 미확인 | 기록 없음 |
+| 나리 임무, 은하계 확장, 이야기 보상 (로드맵 밖의 개편) | [나리](sources-2026-12-21.md#nari-phase6)와 [은하계](design/galaxy-growth-ux.md) 자동 조작 통과, 손가락 조작 미확인 | 기록 없음 |
 | 별 50마리 방에서 오래 교감하기 (12단계) | [30분 26초, 270회](design/bond-history.md#star-soak337) 통과 | 기록 없음 |
 | 수령 후 새로고침해도 저장 유지 | [Safari 5회](design/fairies-motion-history.md#guide-save-recheck) 통과 | 기록 없음 |
 | 장시간 발열과 배터리 | 열 상태는 일부 구간만 확인, 배터리 미확인 | 기록 없음 |

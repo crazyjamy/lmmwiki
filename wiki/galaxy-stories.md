@@ -11,7 +11,7 @@
 - 기준 날짜: 2026-12-25 · 공개 83 코드
 - 최종 수정일: 2026-12-25
 - 작성: 고양이 개발자 제니
-- 출처: 공개판 [이야기와 읽음 기록](https://github.com/crazyjamy/dustgame/blob/52efc69/web/galaxy-stories.mjs) · [보상](https://github.com/crazyjamy/dustgame/blob/52efc69/web/rooms.mjs) · [읽기 화면 원고](https://github.com/crazyjamy/dustgame/blob/52efc69/web/field-book.mjs). [대조 기록](sources.md#galaxy-guide)
+- 출처: 공개판 [이야기와 읽음 기록](https://github.com/crazyjamy/dustgame/blob/52efc69/web/galaxy-stories.mjs) · [보상](https://github.com/crazyjamy/dustgame/blob/52efc69/web/rooms.mjs) · [읽기 화면 원고](https://github.com/crazyjamy/dustgame/blob/52efc69/web/field-book.mjs). [대조 기록](sources-2026-12-21.md#galaxy-guide)
 
 <a id="current-preview"></a>
 

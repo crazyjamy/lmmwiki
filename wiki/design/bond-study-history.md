@@ -23,7 +23,7 @@
 
 ### 별의 표정과 생활 모션 통합 설계 · 3-28단계
 
-2026-12-22 · 고양이 개발자 제니 · **적용 전 검토안** · [공개 69](../release-history.md#public69) · [코드 대조와 검사 결과](../sources.md#star-integration-source)
+2026-12-22 · 고양이 개발자 제니 · **적용 전 검토안** · [공개 69](../release-history.md#public69) · [코드 대조와 검사 결과](../sources-2026-12-21.md#star-integration-source)
 
 **첫 적용 후보는 은하계에서 선택한 Lv.5 솔라 한 마리다.** 기존 감정이 시작될 때 같은 얼굴과 몸에 새 표정과 빛을 입힌다. 시선이 먼저 움직이고, 몸이 따라가며, 빛이 한 박자 늦게 잦아드는지 본다. 이 단계에서는 선택창, 손길 횟수, 보상 표시, 감정이 발생하는 시점을 유지한다.
 
@@ -83,7 +83,7 @@
 
 2026-12-22 · 고양이 개발자 제니 · 공개 68의 모바일 배치에서 살펴본 Lv.5 생활 모션
 
-[밀집도별 생활만 열기](../../docs/design-examples/solar/habitat.html) · [여섯 별의 생활](#star-life) · [검사와 측정 근거](../sources.md#star-habitat-source)
+[밀집도별 생활만 열기](../../docs/design-examples/solar/habitat.html) · [여섯 별의 생활](#star-life) · [검사와 측정 근거](../sources-2026-12-21.md#star-habitat-source)
 
 **50마리**를 고르고 **순번제**와 **전체 호흡**을 번갈아 본다. 첫 번째 별을 눌러 가까운 친구가 반응할 때에도 솔라의 얼굴을 따라갈 수 있는지 살핀다. 겹친 별은 번호로 고른 뒤 **교감하기**를 누른다.
 
@@ -111,7 +111,7 @@
 
 2026-12-22 · 고양이 개발자 제니 · 대표 여섯 별의 Lv.5 생활 모션 통합 시안
 
-[여섯 별의 생활만 열기](../../docs/design-examples/solar/life.html) · [자연 행동과 여운](#star-rest) · [주변 별의 공감](#star-neighbor) · [검사 근거](../sources.md#star-life-source)
+[여섯 별의 생활만 열기](../../docs/design-examples/solar/life.html) · [자연 행동과 여운](#star-rest) · [주변 별의 공감](#star-neighbor) · [검사 근거](../sources-2026-12-21.md#star-life-source)
 
 솔라가 두리번거릴 때 **두 마리씩**을 눌러 해왕성이 기지개를 켜는 모습과 비교한다. 별을 하나 누르면 두 번째 손길부터 시작한다. 솔라가 답례한 뒤 루나가 고개를 기울이는 동안 로제타를 눌러, 새 손길에 시선이 자연스럽게 옮겨가는지 살펴본다.
 
@@ -134,7 +134,7 @@
 
 2026-12-22 · 고양이 개발자 제니 · Lv.5 친구의 거리와 성격을 비교하는 시안
 
-[주변 별의 공감만 열기](../../docs/design-examples/solar/neighbor.html) · [자연 행동과 여운](#star-rest) · [두 별의 인사](#star-encounter) · [검사 근거](../sources.md#star-neighbor-source)
+[주변 별의 공감만 열기](../../docs/design-examples/solar/neighbor.html) · [자연 행동과 여운](#star-rest) · [두 별의 인사](#star-encounter) · [검사 근거](../sources-2026-12-21.md#star-neighbor-source)
 
 **가운데 별**을 눌러 두 번째 손길부터 재생한다. 솔라가 답례를 마치고 미소를 띠면 왼쪽의 루나가 살짝 갸웃한다. **오른쪽 가까이**를 선택해 다시 재생하면 움브라가 조금 더 기다렸다가 몸을 오므린다. **둘 다 멀리**에서는 솔라의 미소만 남는다.
 
@@ -159,7 +159,7 @@
 
 2026-12-22 · 고양이 개발자 제니 · 여섯 별의 Lv.5 자연 행동과 감정의 여운
 
-[자연 행동과 여운만 열기](../../docs/design-examples/solar/rest.html) · [기본 행동](#star-idle) · [성장별 답례](#star-age) · [검사 근거](../sources.md#star-rest-source)
+[자연 행동과 여운만 열기](../../docs/design-examples/solar/rest.html) · [기본 행동](#star-idle) · [성장별 답례](#star-age) · [검사 근거](../sources-2026-12-21.md#star-rest-source)
 
 점선 안의 별을 가만히 지켜본다. 솔라는 양옆을 두리번거리고 움브라는 졸다가 꾸벅 고개를 숙인다. 로제타는 살짝 내다보고 루나는 갸웃하며 윙크한다. 해왕성은 한쪽 눈만 뜨고 셀레네는 물방울 끝까지 말랑하게 흔들린다.
 
@@ -182,7 +182,7 @@
 
 2026-12-22 · 고양이 개발자 제니 · 여섯 별의 Lv.1~6 교감 비교 시안
 
-[성장별 답례만 열기](../../docs/design-examples/solar/age.html) · [성장 원화와 색](#star-continuity) · [여섯 별의 답례](#star-reply) · [검사 근거](../sources.md#star-age-source)
+[성장별 답례만 열기](../../docs/design-examples/solar/age.html) · [성장 원화와 색](#star-continuity) · [여섯 별의 답례](#star-reply) · [검사 근거](../sources-2026-12-21.md#star-age-source)
 
 **함께 재생**으로 같은 손길을 받은 여섯 단계의 차이를 살핀다. **대표 자세**는 각 단계의 표정이 잘 보이는 순간에 멈춘다. 솔라는 Lv.3에서 작은 도약을 시작하고, 움브라는 자랄수록 몸을 더 깊이 오므린다.
 
@@ -207,7 +207,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 2026-12-22 · 고양이 개발자 제니 · 두 번째 손길에 대한 성격별 반응 시안
 
-[답례 시안만 열기](../../docs/design-examples/solar/reply.html) · [두 번의 손길](#star-touch) · [성격별 떠오르기](#star-tempo) · [검사 근거](../sources.md#star-reply-source)
+[답례 시안만 열기](../../docs/design-examples/solar/reply.html) · [두 번의 손길](#star-touch) · [성격별 떠오르기](#star-tempo) · [검사 근거](../sources-2026-12-21.md#star-reply-source)
 
 점선 안의 별을 누르고 인사가 끝나면 한 번 더 누른다. **답례만 보기**로 두 번째 손길부터 바로 재생할 수 있다. 기본 위치에서 **성격별**을 누르면 그 별의 대표 자세에 멈춘다. 재생 막대를 움직인 뒤 **3-21 기존**과 **성격별**을 번갈아 눌러 같은 순간의 눈과 몸을 비교한다.
 
@@ -232,7 +232,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 2026-12-22 · 고양이 개발자 제니 · 직접 교감 위키 시안
 
-[직접 교감만 열기](../../docs/design-examples/solar/touch.html) · [6초 자동 재생](#star-focus) · [성격별 이동](#star-tempo) · [검사 근거](../sources.md#star-touch-source)
+[직접 교감만 열기](../../docs/design-examples/solar/touch.html) · [6초 자동 재생](#star-focus) · [성격별 이동](#star-tempo) · [검사 근거](../sources-2026-12-21.md#star-touch-source)
 
 **점선 안의 별을 누른다.** 인사를 마치고 점선이 다시 나타나면 같은 별을 한 번 더 누른다. 별 대신 옆의 버튼이나 키보드로도 교감할 수 있다.
 
@@ -253,7 +253,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 2026-12-22 · 고양이 개발자 제니 · 선택부터 복귀까지 이어 보는 교감 시안
 
-[교감 시안만 열기](../../docs/design-examples/solar/focus.html) · [성격별 떠오르기](#star-tempo) · [검사 근거](../sources.md#star-focus-source)
+[교감 시안만 열기](../../docs/design-examples/solar/focus.html) · [성격별 떠오르기](#star-tempo) · [검사 근거](../sources-2026-12-21.md#star-focus-source)
 
 **추천 설정은 패널 초상 끄기와 약한 배경 흐림이다.** 떠오른 별과 패널에서 같은 얼굴이 두 번 움직이면 표정을 따라가기 어렵다. 패널에는 이름과 레벨을 왼쪽에 모으고 보상과 상세 버튼 위치를 유지했다.
 
@@ -277,7 +277,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 2026-12-22 · 고양이 개발자 제니 · B안의 성격별 이동 비교 시안
 
-[성격별 시안만 열기](../../docs/design-examples/solar/tempo.html) · [공통 B안](#star-lift) · [첫인사와 답인사](#star-encounter) · [검사 근거](../sources.md#star-tempo-source)
+[성격별 시안만 열기](../../docs/design-examples/solar/tempo.html) · [공통 B안](#star-lift) · [첫인사와 답인사](#star-encounter) · [검사 근거](../sources-2026-12-21.md#star-tempo-source)
 
 9마리에서 **공통 B안**과 **성격별**을 차례로 누르면 같은 자리에서 출발한다. 솔라의 짧은 도약과 해왕성의 느린 기울기를 먼저 비교한다. **0.5배속**을 누르면 이동을 다시 재생한다. 감정 버튼에 마우스를 올리거나 누른 뒤 패널을 닫으면 표정과 복귀 동작을 함께 볼 수 있다.
 
@@ -302,7 +302,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 2026-12-22 · 고양이 개발자 제니 · 프로젝트 담당자가 선택한 B안의 위키 시안
 
-[떠오르기 시안만 열기](../../docs/design-examples/solar/lift.html) · [가림 비교](#star-room) · [시안과 검사 근거](../sources.md#star-lift-source)
+[떠오르기 시안만 열기](../../docs/design-examples/solar/lift.html) · [가림 비교](#star-room) · [시안과 검사 근거](../sources-2026-12-21.md#star-lift-source)
 
 **교감 패널 닫기**로 원래 자리를 확인한 뒤 다시 연다. 이동 도중에도 방향을 바꿀 수 있다. 패널을 연 상태에서 **기존 위치**와 **B · 떠오르기**를 번갈아 누르면 같은 표정의 가림 차이가 보인다.
 
@@ -324,7 +324,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 2026-12-22 · 고양이 개발자 제니 · 공개 67의 모바일 화면을 이용한 위키 시안
 
-[비교 화면만 열기](../../docs/design-examples/solar/room.html) · [34px 보정 전후](#star-compact) · [장면 구성과 검사 근거](../sources.md#star-room-source)
+[비교 화면만 열기](../../docs/design-examples/solar/room.html) · [34px 보정 전후](#star-compact) · [장면 구성과 검사 근거](../sources-2026-12-21.md#star-room-source)
 
 **교감 패널**을 껐다 켜며 선택한 별을 찾는다. **버튼 영역**을 켜면 보상과 배치 버튼의 범위를 볼 수 있다. 감정에 마우스를 올리거나 눌러 재생한다. 좁은 화면에서는 기존과 보정을 같은 시점에 번갈아 본다.
 
@@ -348,7 +348,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 2026-12-22 · 고양이 개발자 제니 · 대표 여섯 별 Lv.5 위키 검토용
 
-[비교 화면만 열기](../../docs/design-examples/solar/compact.html) · [종합 검증](#star-audit) · [기존 감정과 빛](#star-reactions) · [검사 근거](../sources.md#star-compact-source)
+[비교 화면만 열기](../../docs/design-examples/solar/compact.html) · [종합 검증](#star-audit) · [기존 감정과 빛](#star-reactions) · [검사 근거](../sources-2026-12-21.md#star-compact-source)
 
 <!-- star-compact -->
 
@@ -370,7 +370,7 @@ Lv.1~5는 답례 2.2초와 복귀 0.8초, Lv.6은 답례 2.75초와 복귀 1초�
 
 **2026-12-22 검토 결과 · 대표 여섯 별의 제한 적용을 검토하되, 34px 표정 보정과 실기기 확인을 먼저 권한다.** 위키의 기능 검사는 통과했다. 가장 큰 위험은 작은 얼굴의 감정 구분과 밀집 화면에서 동시에 움직이는 별의 수다. 게임 적용과 배포는 승인 전이다.
 
-[크기별 비교표 원본](../../docs/design-examples/solar/motion-audit.png) · [밀집 비교](#star-density) · [직접 교감](#star-encounter) · [검사 원문과 재현 방법](../sources.md#star-audit-source)
+[크기별 비교표 원본](../../docs/design-examples/solar/motion-audit.png) · [밀집 비교](#star-density) · [직접 교감](#star-encounter) · [검사 원문과 재현 방법](../sources-2026-12-21.md#star-audit-source)
 
 #### 작은 화면에서 표정이 읽히는가
 
@@ -421,7 +421,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **솔라와 로제타의 ‘인사 재생’을 누르세요.** 솔라가 먼저 다가와 두 번 꾹 눌러 인사하면 로제타는 시선을 피했다가 고개를 내밉니다. ⇄ 버튼으로 역할을 바꾸거나, 인사 도중 한 별을 눌러 손길에 어떻게 반응하는지 확인하세요.
 
-[인사 화면만 열기](../../docs/design-examples/solar/encounter.html) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [생활 모션 충돌 정책](bond-history.md#life-priority) · [제작과 검사 근거](../sources.md#star-encounter-source)
+[인사 화면만 열기](../../docs/design-examples/solar/encounter.html) · [성운 속 두 별](#star-nebula) · [50종 프로필](#star-profiles) · [생활 모션 충돌 정책](bond-history.md#life-priority) · [제작과 검사 근거](../sources-2026-12-21.md#star-encounter-source)
 
 <!-- star-encounter -->
 
@@ -447,7 +447,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **‘금빛’을 눌러 솔라와 움브라를 함께 보세요.** 솔라는 빛을 따라 눈을 감고, 움브라는 몸을 오므리며 반대편으로 움직입니다. ‘그늘’로 바꾸면 움브라가 천천히 몸을 폅니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/nebula.html) · [50종 프로필](#star-profiles) · [고유 재질](#star-materials) · [기본 행동](#star-idle) · [제작과 검사 근거](../sources.md#star-nebula-source)
+[비교 화면만 열기](../../docs/design-examples/solar/nebula.html) · [50종 프로필](#star-profiles) · [고유 재질](#star-materials) · [기본 행동](#star-idle) · [제작과 검사 근거](../sources-2026-12-21.md#star-nebula-source)
 
 <!-- star-nebula -->
 
@@ -476,7 +476,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **‘장난꾸러기’를 고르고 네뷸라와 해왕성을 비교해 보세요.** 같은 성격이어도 네뷸라는 0.88초에 활짝 웃고, 해왕성은 1.57초에 걸쳐 눈을 감습니다. 왼쪽 Lv.2에 마우스를 올리거나 탭하면 눈과 색이 변합니다. 오른쪽 Lv.5는 게임 원화입니다.
 
-[프로필만 열기](../../docs/design-examples/solar/profiles.html) · [성장 연결](#star-continuity) · [눈과 몸 50종](#star-nursery) · [여섯 재질](#star-materials) · [제작과 검사 근거](../sources.md#star-profiles-source)
+[프로필만 열기](../../docs/design-examples/solar/profiles.html) · [성장 연결](#star-continuity) · [눈과 몸 50종](#star-nursery) · [여섯 재질](#star-materials) · [제작과 검사 근거](../sources-2026-12-21.md#star-profiles-source)
 
 <!-- star-profiles -->
 
@@ -501,7 +501,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **‘전체 대표 순간’으로 여섯 별이 웃는 속도를 비교해 보세요.** 별 이름을 누르면 그 별만 다시 재생합니다. ‘한 별 확대’에서는 선택 목록으로 별을 바꾸면서 같은 시각의 눈과 입, 윤곽을 살펴볼 수 있습니다.
 
-[성장 비교만 열기](../../docs/design-examples/solar/continuity.html) · [어린 별의 색](#star-palette) · [성장별 발광](#solar-radiance) · [성체 반응](#star-reactions) · [원화와 제작 근거](../sources.md#star-continuity-source)
+[성장 비교만 열기](../../docs/design-examples/solar/continuity.html) · [어린 별의 색](#star-palette) · [성장별 발광](#solar-radiance) · [성체 반응](#star-reactions) · [원화와 제작 근거](../sources-2026-12-21.md#star-continuity-source)
 
 <!-- star-continuity -->
 
@@ -524,7 +524,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **루나의 윙크와 해왕성의 느린 웃음을 비교해 보세요.** 별에 마우스를 올리거나 탭하면 왼쪽 3-10 기준과 오른쪽 색상 시안이 함께 움직입니다. ‘기쁨 재생’은 여섯 종을 함께 보여주고 ‘웃는 눈’은 표정과 색이 가장 또렷한 순간을 고정합니다.
 
-[색 비교만 열기](../../docs/design-examples/solar/palette.html) · [어린 별 50종](#star-nursery) · [색상 참고 근거](../sources.md#star-palette-source)
+[색 비교만 열기](../../docs/design-examples/solar/palette.html) · [어린 별 50종](#star-nursery) · [색상 참고 근거](../sources-2026-12-21.md#star-palette-source)
 
 <!-- star-palette -->
 
@@ -546,7 +546,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **움브라의 긴 눈과 로제타의 작은 점눈을 번갈아 보세요.** 위쪽에서 이름을 고르면 Lv.1과 Lv.2의 기본 원화와 개선안이 나란히 보입니다. ‘웃어 보기’를 누르면 개선안의 눈이 접힙니다. 아래 목록에서도 별에 마우스를 올리거나 탭할 수 있습니다.
 
-[어린 별만 열기](../../docs/design-examples/solar/nursery.html) · [성장 윤곽](art-icons-history.md#star-growth-shapes) · [솔라 성장과 빛](#solar-radiance) · [제작 근거](../sources.md#star-density-source)
+[어린 별만 열기](../../docs/design-examples/solar/nursery.html) · [성장 윤곽](art-icons-history.md#star-growth-shapes) · [솔라 성장과 빛](#solar-radiance) · [제작 근거](../sources-2026-12-21.md#star-density-source)
 
 <!-- star-nursery -->
 
@@ -562,7 +562,7 @@ Chrome 159, 모바일 390×844 에뮬레이션, DPR 2에서 애정을 3초씩 �
 
 **50마리에서 ‘애정’을 고르고 ‘대표 순간’을 누르세요.** ‘전체 동시’와 ‘선택 중심’을 바꾸면 같은 시각의 눈과 빛을 비교할 수 있습니다. 별을 누르면 점선이 옮겨가며 새로 반응합니다.
 
-[밀집 화면만 열기](../../docs/design-examples/solar/density.html) · [여섯 별의 감정과 빛](#star-reactions) · [측정 근거](../sources.md#star-density-source)
+[밀집 화면만 열기](../../docs/design-examples/solar/density.html) · [여섯 별의 감정과 빛](#star-reactions) · [측정 근거](../sources-2026-12-21.md#star-density-source)
 
 <!-- star-density -->
 
@@ -586,7 +586,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **‘애정’을 0.5배속으로 재생해 보세요.** 빛방울의 작은 빛이 한 번 차오르고, 아기별부터 두 번째 박동이 따라옵니다. 마지막 두 칸에서는 같은 금빛이 얼마나 오래 남는지 살펴보세요.
 
-[비교 화면만 열기](../../docs/design-examples/solar/radiance.html) · [여섯 별의 감정과 빛](#star-reactions) · [성장 정책](../dust-growth.md) · [제작과 검사 근거](../sources.md#solar-radiance-source)
+[비교 화면만 열기](../../docs/design-examples/solar/radiance.html) · [여섯 별의 감정과 빛](#star-reactions) · [성장 정책](../dust-growth.md) · [제작과 검사 근거](../sources-2026-12-21.md#solar-radiance-source)
 
 <!-- solar-radiance -->
 
@@ -609,7 +609,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **‘애정’을 선택하고 0.5배속으로 두 번의 박동을 살펴보세요.** 먼저 반응하는 해왕성과 느긋한 움브라의 빛이 서로 다른 순간에 퍼집니다. ‘대표 순간’에서 멈추고 감정색과 자체 발광을 따로 꺼 보면 원화와 표정이 얼마나 잘 보이는지 비교할 수 있습니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/reactions.html) · [눈 표정](#star-eyes) · [고유 재질](#star-materials) · [캐릭터별 동작](#star-shapes) · [제작과 검사 근거](../sources.md#star-reactions-source)
+[비교 화면만 열기](../../docs/design-examples/solar/reactions.html) · [눈 표정](#star-eyes) · [고유 재질](#star-materials) · [캐릭터별 동작](#star-shapes) · [제작과 검사 근거](../sources-2026-12-21.md#star-reactions-source)
 
 <!-- star-reactions -->
 
@@ -631,7 +631,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **‘행복’과 ‘환희’에 번갈아 마우스를 올려 보세요.** 행복은 둥글게 웃고 환희는 두 눈을 더 힘주어 접습니다. 클릭하거나 탭하면 선택이 고정됩니다. 다른 표정을 잠시 미리 본 뒤 마우스를 버튼 영역 밖으로 옮기면 고정해 둔 표정으로 돌아옵니다.
 
-[눈 표정만 열기](../../docs/design-examples/solar/eyes.html) · [표정별 눈 모양](art-icons-history.md#eye-shapes-12) · [기준 재질](#star-materials) · [제작과 검사 근거](../sources.md#star-eyes-source)
+[눈 표정만 열기](../../docs/design-examples/solar/eyes.html) · [표정별 눈 모양](art-icons-history.md#eye-shapes-12) · [기준 재질](#star-materials) · [제작과 검사 근거](../sources-2026-12-21.md#star-eyes-source)
 
 <!-- star-eyes -->
 
@@ -647,7 +647,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **‘자동 회전’을 누르고 루나와 셀레네를 비교해 보세요.** 루나는 은빛 띠가 표면을 가로지르고, 셀레네는 물방울 가장자리에 얇은 빛이 남습니다. 회전을 멈추고 ‘공통 음영’과 ‘고유 재질’을 바꾸면 같은 각도와 자세에서 빛이 맺히는 모양을 비교할 수 있습니다.
 
-[재질 비교 화면만 열기](../../docs/design-examples/solar/materials.html) · [재질별 원화 기준](art-icons-history.md#star-material-guide) · [솔라의 원근감](#solar-depth) · [제작과 측정 근거](../sources.md#star-material-source)
+[재질 비교 화면만 열기](../../docs/design-examples/solar/materials.html) · [재질별 원화 기준](art-icons-history.md#star-material-guide) · [솔라의 원근감](#solar-depth) · [제작과 측정 근거](../sources-2026-12-21.md#star-material-source)
 
 <!-- star-materials -->
 
@@ -667,7 +667,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **좌우 각도를 바꿔 이마와 오른쪽 아래의 별 무늬를 비교해 보세요.** 정면을 향하는 무늬는 진하고 또렷해지며, 옆으로 돌아가는 무늬는 폭이 좁아지고 옅어집니다. ‘자동 회전’을 켜면 솔라가 떠올랐다 내려올 때 D의 바닥 그림자도 변합니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/depth.html) · [기준이 된 솔라](#star-light) · [성능 측정 범위](../sources.md#solar-depth-source)
+[비교 화면만 열기](../../docs/design-examples/solar/depth.html) · [기준이 된 솔라](#star-light) · [성능 측정 범위](../sources-2026-12-21.md#solar-depth-source)
 
 <!-- solar-depth -->
 
@@ -688,7 +688,7 @@ Chrome 모바일 에뮬레이션 390×844, DPR 2에서 ‘애정’을 조건별
 
 **해왕성을 눌러 한쪽 눈을 뜬 순간에 멈춘 뒤 C와 D를 번갈아 보세요.** 입을 가려도 눈과 기울기만으로 장난스러운 표정이 읽히는지 비교할 수 있습니다. 재생하면 여섯 별이 [3-3의 30초 대기 동작](#star-idle)에 맞춰 서로 다른 방식으로 빛납니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/star-light.html) · [기존 눈과 입](art-icons-history.md#individual-faces) · [솔라 색감 비교](#solar-glow) · [제작 근거](../sources.md#star-light-source)
+[비교 화면만 열기](../../docs/design-examples/solar/star-light.html) · [기존 눈과 입](art-icons-history.md#individual-faces) · [솔라 색감 비교](#solar-glow) · [제작 근거](../sources-2026-12-21.md#star-light-source)
 
 <!-- star-light -->
 
@@ -713,7 +713,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **‘오팔빛’에서 B의 따뜻한 노란색과 C의 밝은 중심을 비교해 보세요.** ‘재생’을 누르면 몸 안쪽의 빛이 먼저 퍼지고 가장자리의 반사광이 0.18초 뒤에 따라옵니다. 배경은 같은 우주로 고정했습니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/glow.html) · [호흡 기준](#star-idle) · [화면별 실측값](#solar-sizes) · [제작 근거](../sources.md#solar-opal-source)
+[비교 화면만 열기](../../docs/design-examples/solar/glow.html) · [호흡 기준](#star-idle) · [화면별 실측값](#solar-sizes) · [제작 근거](../sources-2026-12-21.md#solar-opal-source)
 
 <!-- solar-glow -->
 
@@ -736,7 +736,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **‘재생’을 누르고 여섯 별이 가만히 있을 때도 성격이 느껴지는지 살펴보세요.** 눈이 먼저 움직이는 솔라와 몸을 기울이며 조는 움브라를 비교해 보세요. 별을 누르면 해당 행동이 잘 보이는 순간에 멈춥니다.
 
-[대기 모션만 열기](../../docs/design-examples/solar/idle.html) · [감정별 모션으로 이동](#star-shapes) · [제작 근거](../sources.md#star-idle-source)
+[대기 모션만 열기](../../docs/design-examples/solar/idle.html) · [감정별 모션으로 이동](#star-shapes) · [제작 근거](../sources-2026-12-21.md#star-idle-source)
 
 <!-- star-idle -->
 
@@ -774,7 +774,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 | 해왕성 | 장난꾸러기 | 80ms | 1.25배 | 태연한 얼굴로 높이 튀었다가 두 번 작게 반동을 준다. |
 | 셀레네 | 느긋한 꿈꾸미 | 190ms | 0.8배 | 몸이 부풀었다 가라앉으면 물방울 끝이 뒤늦게 흔들린다. |
 
-다섯 감정에 같은 성격을 반영하되 슬플 때는 몸짓을 줄인다. 놀랄 때는 모두 80ms 뒤에 반응하고 첫 도약까지 최소 1배 속도로 움직인다. 이후 각자의 속도로 돌아온다. 마무리 호흡까지 포함한 비교 시간은 3초다. [요청과 구현 근거](../sources.md#star-rhythm-source)
+다섯 감정에 같은 성격을 반영하되 슬플 때는 몸짓을 줄인다. 놀랄 때는 모두 80ms 뒤에 반응하고 첫 도약까지 최소 1배 속도로 움직인다. 이후 각자의 속도로 돌아온다. 마무리 호흡까지 포함한 비교 시간은 3초다. [요청과 구현 근거](../sources-2026-12-21.md#star-rhythm-source)
 
 #### 고유 얼굴 비교 3-1단계
 
@@ -784,7 +784,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 ‘기존 얼굴’은 3단계 위키 시안입니다. ‘고유 얼굴’은 눈 크기와 간격, 눈꺼풀과 입의 곡선을 별마다 조정한 새 시안입니다. 얼굴을 바꿔도 재생 위치와 몸짓은 유지됩니다. 몸체를 다시 표시하면 감정색도 켜고 끌 수 있습니다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/shapes.html) · [별마다 달라지는 표정](art-icons-history.md#individual-faces) · [제작과 검사 방법](../sources.md#individual-faces-source)
+[비교 화면만 열기](../../docs/design-examples/solar/shapes.html) · [별마다 달라지는 표정](art-icons-history.md#individual-faces) · [제작과 검사 방법](../sources-2026-12-21.md#individual-faces-source)
 
 #### 재생 막대에서 비교할 순간
 
@@ -804,7 +804,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **390×844에서 Lv.1의 기쁨을 재생한 뒤 ‘대표 순간’을 누르세요.** 같은 눈웃음이 교감 패널과 별 상세에서 얼마나 다르게 보이는지 비교할 수 있습니다. 화면 크기와 레벨을 바꿔도 재생 위치를 유지합니다. 비교할 때는 브라우저 배율을 100%로 맞춰 주세요.
 
-[비교 화면만 열기](../../docs/design-examples/solar/size.html) · [성장 단계별 모션](#solar-growth) · [측정 조건과 원본 수치](../sources.md#solar-sizes-source)
+[비교 화면만 열기](../../docs/design-examples/solar/size.html) · [성장 단계별 모션](#solar-growth) · [측정 조건과 원본 수치](../sources-2026-12-21.md#solar-sizes-source)
 
 <!-- solar-sizes -->
 
@@ -835,7 +835,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **기쁨에 마우스를 올리거나 탭해 보세요.** Lv.1의 작은 눈웃음이 Lv.3의 첫 점프, Lv.4의 착지 반동, Lv.5의 큰 도약으로 이어집니다. Lv.6은 낮게 뛰고, 자리를 잡은 뒤 좌우로 천천히 몸을 눌러요.
 
-[성장 단계 비교만 열기](../../docs/design-examples/solar/growth.html) · [성장 단계별 원화](art-icons-history.md#solar-young) · [요청과 제작 근거](../sources.md#solar-growth-source)
+[성장 단계 비교만 열기](../../docs/design-examples/solar/growth.html) · [성장 단계별 원화](art-icons-history.md#solar-young) · [요청과 제작 근거](../sources-2026-12-21.md#solar-growth-source)
 
 <!-- solar-growth -->
 
@@ -861,7 +861,7 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 
 **감정 이름에 마우스를 올리거나 탭하면 왼쪽과 오른쪽이 함께 움직인다.** 왼쪽은 [기존 32종 예시](#solar-demo)에서 가져온 동작을 마친 뒤 마지막 자세를 유지한다. 오른쪽은 1.8초 동안 반응한 뒤 1.2초 동안 한 번 숨을 고른다. 마지막 1.2초에는 몸이 최대 1.6% 길어지고 꼭짓점이 살짝 펴졌다가 제자리로 돌아온다.
 
-[비교 화면만 열기](../../docs/design-examples/solar/compare.html) · [원화와 꼭짓점 변형](art-icons-history.md#solar-tips) · [제작 근거](../sources.md#solar-five-source)
+[비교 화면만 열기](../../docs/design-examples/solar/compare.html) · [원화와 꼭짓점 변형](art-icons-history.md#solar-tips) · [제작 근거](../sources-2026-12-21.md#solar-five-source)
 
 <!-- solar-five -->
 
@@ -903,19 +903,19 @@ A는 기존 원화 색과 3-1의 얼굴이다. B는 고유 발광을 더하고 �
 | 놀람 | 왼쪽 위를 흘긋 보는 눈 | 몸이 튀면서 밝아졌다가 가장 밝을 때의 40%만 남는다 |
 | 슬픔과 울먹임 | 아래로 떨어지는 시선 | 푸른빛이 섞이고 울먹일 때만 눈물이 맺힌다 |
 
-마우스를 떼면 현재 자세에서 복귀한다. 동작 줄이기에서는 이동과 박동을 건너뛰고 마지막 표정과 색을 바로 표시한다. [참고 자료와 제작 범위](../sources.md#solar-light-source)
+마우스를 떼면 현재 자세에서 복귀한다. 동작 줄이기에서는 이동과 박동을 건너뛰고 마지막 표정과 색을 바로 표시한다. [참고 자료와 제작 범위](../sources-2026-12-21.md#solar-light-source)
 
 고마움과 안도를 번갈아 보면 눈을 감는 방향이 다르다. 점눈의 위아래 윤곽이 만나면 양 끝이 둥근 선이 되고, 마우스를 떼면 다시 벌어진다.
 
 기쁨과 환희를 번갈아 보면 [닫힌 미소와 열린 웃음](art-icons-history.md#face-variants-21)의 차이를 볼 수 있다. 닫힌 입은 선 굵기를 일정하게 유지하고, 입이 열릴 때는 위아래 윤곽이 같은 선에서 벌어진다.
 
-2026-12-21 디자인 검토용 예시. [솔라 원화와 표정 자료](../sources.md#solar-demo-source)를 바탕으로 만들었다. ‘환희’는 1,050ms까지 도약과 착지를 보여 준다. 비교를 위해 표정은 마우스를 올린 동안 유지하고, 벗어나는 순간부터 400ms에 걸쳐 복귀한다. 동작 줄이기에서는 표정만 즉시 교체한다. 실제 게임에는 적용하지 않았다.
+2026-12-21 디자인 검토용 예시. [솔라 원화와 표정 자료](../sources-2026-12-21.md#solar-demo-source)를 바탕으로 만들었다. ‘환희’는 1,050ms까지 도약과 착지를 보여 준다. 비교를 위해 표정은 마우스를 올린 동안 유지하고, 벗어나는 순간부터 400ms에 걸쳐 복귀한다. 동작 줄이기에서는 표정만 즉시 교체한다. 실제 게임에는 적용하지 않았다.
 
 <a id="star-timing-21"></a>
 
 ### 2026-12-21 · 시선이 먼저 움직이고 미소가 남는 별 (검토안)
 
-[코드와 요청 근거](../sources.md#star-expression-21) · [표정 6쌍 비교](art-icons-history.md#face-variants-21) · [기존 감정 모션](bond-history.md#star-emotion-motion)
+[코드와 요청 근거](../sources-2026-12-21.md#star-expression-21) · [표정 6쌍 비교](art-icons-history.md#face-variants-21) · [기존 감정 모션](bond-history.md#star-emotion-motion)
 
 **첫 시안은 선호 선물을 받고 뛰는 별 한 마리다.** 선물을 알아보고, 기뻐서 뛰고, 자리에 내려온 뒤에도 잠깐 웃는 세 순간이 읽히게 한다. 다른 별의 고유 동작과 선물별 표정 선택은 유지한다.
 

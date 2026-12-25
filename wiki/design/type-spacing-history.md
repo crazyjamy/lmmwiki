@@ -19,7 +19,7 @@
 
 ### 글자 굵기 토큰 (2026-12-18)
 
-기준일·최종 수정일 2026-12-18 · [테스트판 기준표](../../raw/2026-12-18-font-weight/COLOR-TOKENS.md) · [토큰 정의](../../raw/2026-12-18-font-weight/color-tokens.css) · [검증 결과](../sources.md#weight-tokens)
+기준일·최종 수정일 2026-12-18 · [테스트판 기준표](../../raw/2026-12-18-font-weight/COLOR-TOKENS.md) · [토큰 정의](../../raw/2026-12-18-font-weight/color-tokens.css) · [검증 결과](../sources-2026-12-11.md#weight-tokens)
 
 같은 역할의 컴포넌트가 쓰는 굵기를 유지한다. CSS와 HTML의 스타일에서 숫자를 직접 쓰지 않고 `font-weight: var(--type-weight-title)`처럼 참조한다. 아래 전환 수는 테스트판에서 실제로 불러오는 CSS 기준이다. 분할 전 원본과 HTML 내부 스타일은 제외했다.
 
@@ -125,7 +125,7 @@
 
 ### 처음 안내·설정과 주요 화면의 글자 크기 · 공개 기준
 
-2026-12-04 · 공개 빌드 **1.13.81-24410ed1**. [공개판 검증](../sources.md#settings-ui-public)
+2026-12-04 · 공개 빌드 **1.13.81-24410ed1**. [공개판 검증](../sources-2026-12-01.md#settings-ui-public)
 
 | 역할 | 크기 | 적용 위치 |
 | --- | --- | --- |

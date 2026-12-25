@@ -23,7 +23,7 @@
 
 ### 공개 81 · 세 요정의 색과 상점 모아 · 2026-12-24
 
-[원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [동작 시간표](fairies-motion-history.md#shop-moa-81) · [공개 화면 확인](../sources.md#public81) · [배포 이력](../release-history.md#public81)
+[원화 비교와 모아 인사 재생](../../docs/design-examples/fairies-81/index.html) · [동작 시간표](fairies-motion-history.md#shop-moa-81) · [공개 화면 확인](../sources-2026-12-21.md#public81) · [배포 이력](../release-history.md#public81)
 
 ![위는 공개 80, 아래는 공개 81의 루미·모아·나리](../../raw/2026-12-24-soft-moa/fairy-soft.png)
 
@@ -37,7 +37,7 @@
 
 별 옆에서 요정의 빛이 너무 강해 보이지 않도록 그림자와 볼 색을 연하게 했다.
 
-상점에서 모아는 손을 흔들고 눈웃음을 지은 뒤 쉰다. 가끔 별을 내보이거나 수줍게 끌어안는다. 초상화에 손을 대거나 마우스를 올려도 별을 안는다. 동작 줄이기에서는 눈웃음을 유지한다. [테스트판 확인 기록](../sources.md#soft-moa)
+상점에서 모아는 손을 흔들고 눈웃음을 지은 뒤 쉰다. 가끔 별을 내보이거나 수줍게 끌어안는다. 초상화에 손을 대거나 마우스를 올려도 별을 안는다. 동작 줄이기에서는 눈웃음을 유지한다. [테스트판 확인 기록](../sources-2026-12-21.md#soft-moa)
 
 | 인사 | 눈웃음 | 수줍음 |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### 안내와 보상 창 · 11단계
 
-[인사와 보상 비교 재생](../../docs/design-examples/guide-panels/index.html) · [확인 순서](fairies-motion-history.md#guide-review-11) · [검사 기록](../sources.md#guide-review-11)
+[인사와 보상 비교 재생](../../docs/design-examples/guide-panels/index.html) · [확인 순서](fairies-motion-history.md#guide-review-11) · [검사 기록](../sources-2026-12-21.md#guide-review-11)
 
 테스트판에서 375px 너비로 촬영했다. 표정과 손끝, 글자 사이의 간격을 함께 본다.
 
@@ -83,7 +83,7 @@
 
 ### 상황별 표정 · 10단계
 
-[일곱 장면 확대 및 52px 비교](../../docs/design-examples/guide-results/index.html) · [반응 조건](fairies-motion-history.md#guide-review-10) · [검사 기록](../sources.md#guide-review-10)
+[일곱 장면 확대 및 52px 비교](../../docs/design-examples/guide-results/index.html) · [반응 조건](fairies-motion-history.md#guide-review-10) · [검사 기록](../sources-2026-12-21.md#guide-review-10)
 
 375px 테스트판에서 결과 창을 닫은 뒤의 모습이다. 위쪽 두 장은 같은 발견에서 이어지는 장면이다.
 
@@ -99,7 +99,7 @@
 
 ### 별을 만난 세 요정 · 9단계
 
-[확대와 52px 비교 재생](../../docs/design-examples/guide-bond/index.html) · [확인 순서](fairies-motion-history.md#guide-review-9) · [검사 결과](../sources.md#guide-review-9)
+[확대와 52px 비교 재생](../../docs/design-examples/guide-bond/index.html) · [확인 순서](fairies-motion-history.md#guide-review-9) · [검사 결과](../sources-2026-12-21.md#guide-review-9)
 
 375px 테스트판에서 별을 가까이 끌었다가 조금 물린 장면과 합치기 결과 창을 닫은 뒤의 장면을 담았다. 오른쪽 열은 같은 성장 반응의 서로 다른 순간이다.
 
@@ -113,7 +113,7 @@
 
 ### 루미와 나리 · 8단계 보상 반응
 
-[확대와 52px로 함께 재생](../../docs/design-examples/guide-personality/index.html) · [확인 순서](fairies-motion-history.md#guide-review-8) · [검사 결과](../sources.md#guide-review-8)
+[확대와 52px로 함께 재생](../../docs/design-examples/guide-personality/index.html) · [확인 순서](fairies-motion-history.md#guide-review-8) · [검사 결과](../sources-2026-12-21.md#guide-review-8)
 
 375px 테스트판을 촬영했다. 루미는 귀환 보고서를 닫은 뒤, 나리는 첫 임무 보상을 받고 방으로 돌아온 뒤의 모습이다.
 
@@ -208,7 +208,7 @@
 
 ### 2026-12-23 · 나리의 임무 보상 축하 (요정 모션 1단계, 테스트판)
 
-[6단계 점검표](fairies-motion-history.md#guide-review) · [검증 기록](../sources.md#guide-review)
+[6단계 점검표](fairies-motion-history.md#guide-review) · [검증 기록](../sources-2026-12-21.md#guide-review)
 
 임무 창에서 첫 설치물인 행성 고리를 받고 방으로 돌아왔을 때의 모습이다. 기존 뿌듯한 표정에서 두 손이 맞닿고 고리의 별빛이 따라온다. 두 번째 박수 무렵 한쪽 눈을 감고, 2.7초 뒤 대기 상태로 돌아온다.
 
@@ -258,7 +258,7 @@
 
 ### 2026-12-23 · 방에서 만나는 세 요정 (테스트판 적용 제안)
 
-[방에서 여섯 상황 재생](../../docs/design-examples/guide-room/index.html) · [원화와 감정 비교](#guide-light) · [확인 범위](../sources.md#guide-room)
+[방에서 여섯 상황 재생](../../docs/design-examples/guide-room/index.html) · [원화와 감정 비교](#guide-light) · [확인 범위](../sources-2026-12-21.md#guide-room)
 
 먼저 **골드 수령 → 탐험 복귀 → 임무 보상** 순으로 연결한다. 모아는 방에서 바로 결과를 확인할 수 있다. 루미와 나리는 팝업을 닫고 돌아올 때까지 기다린다. 보상 가능 여부는 기존 배지로 보여 주고, 수령에 성공한 순간에만 담당 요정 한 명이 움직인다.
 
@@ -306,7 +306,7 @@
 | 나리 | 눈꼬리가 살짝 올라간다. 기쁘면 두 눈을 꼭 감고 뿌듯하면 윙크한다. | 짧은 사선 두 줄이 감정에 따라 세 줄로 늘어난다. |
 | 모아 | 동그란 눈에 큰빛과 작은빛이 함께 맺힌다. 웃을 때는 눈이 높게 휜다. | 둥근 홍조 위에 작은 별빛 주근깨가 세 점씩 있다. |
 
-[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html?v=light-1) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg?v=lumi-2) · [루미 표정 8종 확대](../../docs/design-examples/guide-gestures/lumi-poses.png?v=light-1) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources.md#guide-gestures)
+[세 요정의 동작 비교](../../docs/design-examples/guide-gestures/index.html?v=light-1) · [루미 기본 원화](../../docs/design-examples/guide-gestures/lumi.svg?v=lumi-2) · [루미 표정 8종 확대](../../docs/design-examples/guide-gestures/lumi-poses.png?v=light-1) · [나리 기본 원화](../../docs/design-examples/guide-gestures/nari.svg) · [검토 기록](../sources-2026-12-21.md#guide-gestures)
 
 루미는 감정이 날개 끝까지 번지고 나리는 몸을 움직인 뒤 고리가 한 박자 늦게 따라온다. 모아처럼 팔은 짧고 둥글게 이어지며 몸과 손목의 테두리를 없앴다. 달빛과 별빛은 잠깐 떠올랐다가 흐르듯 사라진다.
 
@@ -339,7 +339,7 @@
 
 머리·몸통·다리·꼬리의 외곽선을 빼고 팔과 같은 방식으로 색과 명암으로만 형태를 구분했다. 표정과 손에 든 별빛의 선은 유지했다. 검토 화면의 기본 원화와 움직이는 모아에 모두 적용했다.
 
-[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=light-1) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=faces-1) · [제작 및 검증 기록](../sources.md#moa-gestures)
+[모아 동작 재생하기](../../docs/design-examples/moa-gestures/index.html?v=light-1) · [외곽선 없는 기본 SVG](../../docs/design-examples/moa-gestures/moa-soft.svg?v=faces-1) · [제작 및 검증 기록](../sources-2026-12-21.md#moa-gestures)
 
 [손목 수정 전](../../docs/design-examples/moa-gestures/poses-before.png) → [손과 팔을 이은 모습](../../docs/design-examples/moa-gestures/poses-arm-only.png) → [몸 전체의 윤곽선을 뺀 모습](../../docs/design-examples/moa-gestures/poses-before-flow.png)
 
@@ -374,7 +374,7 @@
 | [루미 · 초승달](../../docs/design-examples/fairies/lumi.svg) | 날갯짓하며 천천히 떠다니다 귀환한 별 쪽으로 기울어 반긴다. | 초승달 안의 별빛이 귀환 알림처럼 보이지 않는지 살핀다. |
 | [나리 · 고리 행성](../../docs/design-examples/fairies/nari.svg) | 고리를 기울이다 보상이 생기면 두 번 끄덕인다. | 수줍거나 놀랄 때 고리가 표정을 가리지 않는지 살핀다. |
 
-먼저 **정지 원화**로 윤곽과 얼굴을 비교하고, **다시 보기**로 기쁨·놀람처럼 한 번만 나오는 동작을 확인한다. 세 요정이 함께 반응하는 것은 비교를 위한 연출이다. 게임의 이벤트 연결과 원화 교체는 검토 후 결정한다. [검토 범위](../sources.md#fairy-review)
+먼저 **정지 원화**로 윤곽과 얼굴을 비교하고, **다시 보기**로 기쁨·놀람처럼 한 번만 나오는 동작을 확인한다. 세 요정이 함께 반응하는 것은 비교를 위한 연출이다. 게임의 이벤트 연결과 원화 교체는 검토 후 결정한다. [검토 범위](../sources-2026-12-21.md#fairy-review)
 
 ## 이후 바뀐 원화와 동작
 
@@ -384,7 +384,7 @@
 
 ### 이전 시안 · 발밑 그림자
 
-2026-12-24 · [그림자 켜기와 끄기](../../docs/design-examples/guide-depth/index.html) · [부유 높이와 주기](fairies-motion-history.md#guide-review-7) · [검사 결과](../sources.md#guide-depth)
+2026-12-24 · [그림자 켜기와 끄기](../../docs/design-examples/guide-depth/index.html) · [부유 높이와 주기](fairies-motion-history.md#guide-review-7) · [검사 결과](../sources-2026-12-21.md#guide-depth)
 
 | 한국어 375px | 영어 1280px |
 | --- | --- |
@@ -404,7 +404,7 @@
 
 **이전 버전의 인사 동작 기록**
 
-2026-12-24 · [확대·반속 재생](../../docs/design-examples/nari-intro/index.html) · [동작 기준](fairies-motion-history.md#nari-intro) · [검증 기록](../sources.md#nari-intro)
+2026-12-24 · [확대·반속 재생](../../docs/design-examples/nari-intro/index.html) · [동작 기준](fairies-motion-history.md#nari-intro) · [검증 기록](../sources-2026-12-21.md#nari-intro)
 
 | 눈웃음과 손짓 | 인사 뒤 대기 | 첫 임무 |
 | --- | --- | --- |
@@ -416,7 +416,7 @@
 
 ### 2026-12-23 · 루미가 탐험에서 돌아온 별을 반길 때 (테스트판 2단계)
 
-[테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [재생 조건](fairies-motion-history.md#lumi-return) · [검증 기록](../sources.md#lumi-return)
+[테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [재생 조건](fairies-motion-history.md#lumi-return) · [검증 기록](../sources-2026-12-21.md#lumi-return)
 
 방 오른쪽 위의 루미를 누르고 탐험 보상을 받은 다음 결과 창을 닫는다. 루미가 두 손을 모으며 날개를 펴고, 몸에 밝은 달빛이 번지며 초승달 옆 별이 떠오른다. 수령 전에 보이던 숫자와 웃는 얼굴은 보상이 준비됐다는 표시다.
 
@@ -428,7 +428,7 @@
 
 ### 2026-12-23 · 모아가 골드를 모두 받았을 때 (테스트판 1단계)
 
-[테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [실제 방 375px](../../raw/2026-12-23-moa-gold/livemoa375.png) · [모션과 재생 조건](fairies-motion-history.md#moa-gold) · [검증 기록](../sources.md#moa-gold)
+[테스트 게임](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) · [실제 방 375px](../../raw/2026-12-23-moa-gold/livemoa375.png) · [모션과 재생 조건](fairies-motion-history.md#moa-gold) · [검증 기록](../sources-2026-12-21.md#moa-gold)
 
 모아가 있는 방에서 동전이 생기면 오른쪽 아래 모아를 누른다. 획득량이 왼쪽에 뜨고 모아가 금빛으로 물들며 가슴을 편다. 볼에 빛점이 보이고 가슴과 이마의 별이 차례로 반짝인다. 아래는 테스트판에서 같은 버튼을 확대한 모습이다.
 
@@ -442,7 +442,7 @@
 
 ### 2026-12-23 · 세 요정의 기본 원화와 성격 (테스트판)
 
-[표정과 모션 직접 비교하기](../../docs/design-examples/fairy-moods/index.html) · [감정 24종 한눈에 보기](../../docs/design-examples/fairy-moods/atlas.png) · [테스트판 검증](../sources.md#fairy-moods)
+[표정과 모션 직접 비교하기](../../docs/design-examples/fairy-moods/index.html) · [감정 24종 한눈에 보기](../../docs/design-examples/fairy-moods/atlas.png) · [테스트판 검증](../sources-2026-12-21.md#fairy-moods)
 
 ![왼쪽부터 별빛을 안은 모아, 초승달 루미, 고리 행성 나리의 기본 원화](../../docs/design-examples/fairy-moods/portraits.svg)
 
@@ -473,7 +473,7 @@
 
 ### 2026-12-23 · 세 요정의 빛과 움직임 (테스트판)
 
-[이전 원화와 새 모션 비교하기](../../docs/design-examples/fairy-motion/index.html) · [게임 화면과 검증 결과](../sources.md#fairy-soft)
+[이전 원화와 새 모션 비교하기](../../docs/design-examples/fairy-motion/index.html) · [게임 화면과 검증 결과](../sources-2026-12-21.md#fairy-soft)
 
 ![위쪽의 작은 그림은 이전 원화, 아래쪽은 새 모아·루미·나리](../../docs/design-examples/fairy-motion/rest.png)
 
@@ -511,13 +511,13 @@
 | [졸림](../../docs/design-examples/assets/moa-comet/sleep.svg) | 골드가 모이는 동안 가끔 눈을 감고 몸을 낮춘다. |
 | [기쁨](../../docs/design-examples/assets/moa-comet/joy.svg) | 골드가 준비되면 두 번 뛰고, 받을 때까지 팔을 벌리며 웃는다. |
 
-작은 화면에서는 눈과 손이 구분되도록 원화의 빛 입자와 반사를 줄였다. 모션 감소 시에도 골드를 받을 수 있는지 표정과 배지로 구분한다. 루미와 나리의 원화는 유지했다. [테스트 화면과 검증 기록](../sources.md#moa-comet)
+작은 화면에서는 눈과 손이 구분되도록 원화의 빛 입자와 반사를 줄였다. 모션 감소 시에도 골드를 받을 수 있는지 표정과 배지로 구분한다. 루미와 나리의 원화는 유지했다. [테스트 화면과 검증 기록](../sources-2026-12-21.md#moa-comet)
 
 <a id="fairy-bell"></a>
 
 ### 2026-12-23 · 불꽃을 단 금빛 종과 요정의 표정 (테스트판)
 
-작은 화면에서 솔라와 구분하도록 모아의 몸을 넓은 밑단과 방울이 있는 금빛 종으로 바꿨다. 꼭대기의 작은 불꽃은 태양에서 태어난 설정을 잇는다. 홈에서 세 요정은 서로 다른 때에 눈을 깜박인다. 골드가 준비되면 모아는 좌우로 흔들리고, 귀환한 별이 있으면 루미는 떠오르고, 임무 보상이 있으면 나리는 두 번 끄덕인다. 받을 것이 있는 동안에는 눈웃음과 볼 홍조가 남는다. 모션 줄이기에서는 표정으로만 알린다. [근거와 화면](../sources.md#fairy-bell)
+작은 화면에서 솔라와 구분하도록 모아의 몸을 넓은 밑단과 방울이 있는 금빛 종으로 바꿨다. 꼭대기의 작은 불꽃은 태양에서 태어난 설정을 잇는다. 홈에서 세 요정은 서로 다른 때에 눈을 깜박인다. 골드가 준비되면 모아는 좌우로 흔들리고, 귀환한 별이 있으면 루미는 떠오르고, 임무 보상이 있으면 나리는 두 번 끄덕인다. 받을 것이 있는 동안에는 눈웃음과 볼 홍조가 남는다. 모션 줄이기에서는 표정으로만 알린다. [근거와 화면](../sources-2026-12-21.md#fairy-bell)
 
 <a id="fairy-originals"></a>
 
@@ -537,7 +537,7 @@
 
 ![공개 72의 불꽃 모아와 테스트판의 금빛 종 모아를 같은 배율로 비교](../../docs/design-examples/assets/fairies/moa-comparison.svg)
 
-[공개 72 원화](../../docs/design-examples/assets/fairies/moa-public72.svg)에서 몸 전체를 이루던 불꽃을 종 꼭대기로 옮겼다. 넓게 퍼지는 밑단과 아래로 드러나는 방울이 솔라와 구별되는 부분이다. [게임 원본과 추출 기준](../sources.md#fairy-originals)
+[공개 72 원화](../../docs/design-examples/assets/fairies/moa-public72.svg)에서 몸 전체를 이루던 불꽃을 종 꼭대기로 옮겼다. 넓게 퍼지는 밑단과 아래로 드러나는 방울이 솔라와 구별되는 부분이다. [게임 원본과 추출 기준](../sources-2026-12-21.md#fairy-originals)
 
 <a id="fairy-portraits"></a>
 

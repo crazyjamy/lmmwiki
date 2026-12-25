@@ -93,7 +93,7 @@
 
 ## 디자인 가이드
 
-- [디자인 가이드](design/index.md) · [컴포넌트 예시](../docs/design-examples/index.html)
+- [디자인 가이드](design/index.md) · [이력](design/index-history.md) · [컴포넌트 예시](../docs/design-examples/index.html)
 
   디자인 문서의 시작점과 직접 눌러 보는 견본
 
@@ -163,7 +163,7 @@
 
   끝난 점검의 결과
 
-- [변경 기록](log.md) · [자료 목록과 출처](sources.md)
+- [변경 기록](log.md) · [자료 목록과 출처](sources.md) · [최근 검증 기록](sources-2026-12-21.md)
 
   날짜별 작업과 근거
 
@@ -174,21 +174,14 @@
 ## 최근 업데이트
 
 - 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.
-
 - 2026-12-25 · [8-2 성장·합치기 경제](stellar-life-backlog.md#thread-8-2)에서 두 친구를 남기거나 합친 뒤의 일주일과 기억을 비교했다. 다음은 8-3이다.
-
 - 2026-12-25 · [8-1 발견 주기](stellar-life-backlog.md#thread-8-1)에서 특정 종의 조합과 무료 만남을 비교했다. 다음은 8-2다.
-
 - 2026-12-25 · [7-6 통합 체험](stellar-life-backlog.md#thread-7-6)에서 재회·이사·가구·도감 단서를 잇고 다음을 8-1로 옮겼다.
-
 - 2026-12-25 · [7-5 다시 만나기](stellar-life-backlog.md#thread-7-5)에서 최근 선택·♡·친구 목록·도감과 부재 상황을 비교했다.
-
 - 2026-12-25 · [7-4 가구와 행동](stellar-life-backlog.md#thread-7-4)에서 포드 거리, 두 움브라의 행동, 친구 놀이와 생산량을 비교했다.
-
 - 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
-
+- 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
+- 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
 - 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history.md#public84)
-- 2026-12-25 · [게임 개요](overview.md)를 처음 읽는 사람에게 맞춰 공개 83 기준으로 다시 정리 · [이전 구성 분리](overview-history.md)
-- 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

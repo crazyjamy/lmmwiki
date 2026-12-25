@@ -189,6 +189,8 @@ def page_sidebar(destination, sections=()):
             current = destination == target
             # 월별 QA 해결 이력은 메뉴에 따로 두지 않고 QA 문서 아래에 속한 것으로 표시한다
             inside = key == 'wiki/qa.md' and re.fullmatch(r'qa-\d{4}-\d\d\.html', destination.name)
+            # 기간별 검증 기록은 자료 목록에 속한 것으로 표시한다
+            inside = inside or (key == 'wiki/sources.md' and destination.name.startswith('sources-'))
             # 접어 두는 이력 문서(bond-history, fairies-art-history 등)도 본 문서에 속한 것으로 표시한다
             inside = inside or (
                 target.parent == destination.parent and destination.stem.startswith(target.stem + '-')
@@ -350,6 +352,9 @@ def render(source):
         )
     if source.parent == Path('wiki/design'):
         for anchor in re.findall(r'id="([^"]+)"', content):
+            # 이력에 같은 제목이 남아 있어도 첫 화면의 제목은 첫 화면으로 보낸다
+            if source.name == 'index.md':
+                DESIGN_ANCHORS[anchor] = destination
             DESIGN_ANCHORS.setdefault(anchor, destination)
     if destination == OUTPUT / 'index.html':
         content = home_layout(link_rows(content))

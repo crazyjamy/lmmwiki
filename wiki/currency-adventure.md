@@ -8,7 +8,7 @@
 
 골드와 반짝이의 획득·사용, 생산과 정산, 탐험과 발견 임무, 선물과 장식 재료를 다룬다. 이 문서에는 현재 공개판 기준만 두고, 바뀐 과정은 [변경 이력](currency-adventure-history.md)에 둔다.
 
-- 기준 날짜: 2026-12-24 · [공개 81](release-history.md#public81). [코드 대조](sources.md#plan-history)
+- 기준 날짜: 2026-12-24 · [공개 81](release-history.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
 - 최종 수정일: 2026-12-24
 - 출처: [재화 코드](../raw/v1.4.1/source/economy.mjs), [골드 누적 코드](../raw/v1.4.1/source/gold-clock.mjs), [하루 반짝이 코드](../raw/v1.4.1/source/daily-sparkles.mjs), [모험 코드](../raw/v1.4.1/source/adventures.mjs), [직접 탐험 코드](../raw/v1.4.1/source/desk-exploration.mjs), [과거 기획](../raw/earlier-plan/README.md)
 - 상태: 버전별 구현은 코드에서 확인했습니다. 배포 상태는 [저장과 배포](save-release.md)를 참고하세요.
@@ -33,7 +33,7 @@
 
 - 별마다 골드를 최대 30분까지 쌓는다. 배치·회수·강화·확장 전에 이미 끝난 생산분을 먼저 확정한다. 우주 전파 수신기는 은하계 전체에서 5분마다 레벨만큼 반짝이를 적립하며 미수령은 30분까지다. 미세중력 온실과 별빛 분광기의 보너스는 별마다 한국 날짜 하루 첫 교감 때만 준다([3.5단계 공개](currency-adventure-history.md#balance35)).
 - 탐험 중에는 생산이 멈춘다. **예정 귀환 시각부터** 다시 생산하지만, 그 별의 골드를 직접 받거나 재파견하려면 먼저 귀환 보상을 받아야 한다. [12월 12일 당시 기준](currency-adventure-history.md#trip-clock)과 달라졌다.
-- 모아를 영입한 은하계는 Lv.99까지 한국 날짜별 첫 골드 수령 시점에 쌓인 생산분의 25%를 추가로 받는다. 나눠 받아도 소수 잔여분을 합산한다. Lv.100에는 적용하지 않는다. [공개 54와 테스트판 대조](sources.md#qa002-gold)
+- 모아를 영입한 은하계는 Lv.99까지 한국 날짜별 첫 골드 수령 시점에 쌓인 생산분의 25%를 추가로 받는다. 나눠 받아도 소수 잔여분을 합산한다. Lv.100에는 적용하지 않는다. [공개 54와 테스트판 대조](sources-2026-12-11.md#qa002-gold)
 - 모아 영입 후 관측 재료 부족분을 하루 처음 유료 일괄 구매할 때 반짝이 최대 20개를 할인한다([공개판 계산](https://github.com/crazyjamy/dustgame/blob/810dd63/web/economy-support.mjs#L6-L12)).
 - 태양 관측기의 추가 반짝이는 한국 날짜 하루 첫 골드 수령 때 배치되어 있어야 받는다([12-11 공개](currency-adventure-history.md#2026-12-11--가구-보상의-일일-제한-및-표시-공개-반영)).
 

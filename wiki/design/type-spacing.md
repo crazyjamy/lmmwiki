@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · 공개 82 코드
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [카드 글자 역할](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/card-surfaces.css). [대조 기록](../sources.md#type-guide)
+- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [카드 글자 역할](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/card-surfaces.css). [대조 기록](../sources-2026-12-21.md#type-guide)
 
 <a id="current-preview"></a>
 

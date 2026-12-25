@@ -10,7 +10,7 @@
 
 - 기준 날짜: 2026-12-25 · [공개 82](release-history.md#public82)
 - 최종 수정일: 2026-12-25
-- 출처: 공개판 코드와 실행 화면 · [대조 기록](sources.md#nari-guide)
+- 출처: 공개판 코드와 실행 화면 · [대조 기록](sources-2026-12-21.md#nari-guide)
 
 <a id="current-preview"></a>
 
