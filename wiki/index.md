@@ -26,7 +26,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-5 함께 노는 사건
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 6-6 감정과 기존 모션
+
+**[6-5 · 밤이가 보낸 빛을 솔라가 돌려준다면](stellar-life-backlog.md#thread-6-5)** · [작은 빛 하나 HTML](../raw/2026-12-25-stellar-6-5/night.html)
 
 **[6-4 · 자리를 바꿔도 같은 친구를 찾을까](stellar-life-backlog.md#thread-6-4)** · [별빛이 건너가는 밤 HTML](../raw/2026-12-25-stellar-6-4/night.html)
 
@@ -238,6 +240,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-25 · [6-5 함께 노는 사건](stellar-life-backlog.md#thread-6-5) · 짧은 인사와 두 별의 빛 놀이
 
 - 2026-12-25 · [6-4 친구 관계](stellar-life-backlog.md#thread-6-4) · 두 번의 인사와 새 친구가 받는 첫 인사
 

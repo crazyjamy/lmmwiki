@@ -1,0 +1,5 @@
+360 640 360 interrupt cases OK
+320 568 360 interrupt cases OK
+430 932 360 interrupt cases OK
+{"pair":["02","12","02","01","12","01"],"repeat":[3,0],"full":106,"ends":[[[5,5],[3,0]],[[5,5],[3,0]],[[4,2],[0,0]]]}
+390 844 360 interrupt cases OK
