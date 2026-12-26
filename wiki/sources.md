@@ -16,6 +16,7 @@
 | --- | --- |
 | 지금 문서의 근거 | [문서별 대조 기록](#source-docs) |
 | 배포, QA, 시안의 검증 결과 | [기간별 검증 기록](#source-periods) |
+| 모아의 SVG와 Blender 비교 | [원본과 측정 기록](sources-2026-12-21.md#moa-blender) |
 | S1~S27로 적힌 자료 | [초기 원본 자료](sources-2026-11.md#source-originals) |
 | ‘확정’, ‘코드 확인’의 뜻 | [상태 표기](#상태-표기) |
 
