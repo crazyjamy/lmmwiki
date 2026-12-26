@@ -1,0 +1,1788 @@
+{
+  "visits": [
+    [
+      {
+        "seconds": 30,
+        "owned": 2,
+        "stored": 0,
+        "known": 1,
+        "target": "움브라"
+      },
+      {
+        "seconds": 300,
+        "owned": 6,
+        "stored": 4,
+        "known": 1,
+        "target": "움브라"
+      }
+    ],
+    [
+      {
+        "seconds": 30,
+        "owned": 21,
+        "stored": 0,
+        "known": 19,
+        "target": "백색왜성"
+      },
+      {
+        "seconds": 300,
+        "owned": 25,
+        "stored": 0,
+        "known": 19,
+        "target": "백색왜성"
+      }
+    ],
+    [
+      {
+        "seconds": 30,
+        "owned": 51,
+        "stored": 1,
+        "known": 49,
+        "target": "프리즘성"
+      },
+      {
+        "seconds": 300,
+        "owned": 55,
+        "stored": 5,
+        "known": 49,
+        "target": "프리즘성"
+      }
+    ]
+  ],
+  "trip": {
+    "sparkles": 8,
+    "leaf": 7,
+    "price": 3
+  },
+  "ready": 29,
+  "affordable": 38,
+  "full": "방과 보관함이 가득 찼어요. 은하계를 업그레이드해 주세요.",
+  "afterClear": "움브라 · 성장 이어가기",
+  "rows": [
+    {
+      "n": 1,
+      "c": 0,
+      "slots": 21,
+      "pool": 50,
+      "hits": 49,
+      "noNew": [
+        {
+          "requested": 1,
+          "tries": 1,
+          "p": 0.020000000000000018,
+          "missTarget": 0.98
+        },
+        {
+          "requested": 5,
+          "tries": 5,
+          "p": 3.200000000000014e-9,
+          "missTarget": 0.9039207967999999
+        },
+        {
+          "requested": 10,
+          "tries": 10,
+          "p": 1.024000000000009e-17,
+          "missTarget": 0.8170728068875467
+        },
+        {
+          "requested": 35,
+          "tries": 21,
+          "p": 2.0971520000000392e-36,
+          "missTarget": 0.6542558123199923
+        },
+        {
+          "requested": 70,
+          "tries": 21,
+          "p": 2.0971520000000392e-36,
+          "missTarget": 0.6542558123199923
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "c": 0,
+      "slots": 470,
+      "pool": 50,
+      "hits": 31,
+      "noNew": [
+        {
+          "requested": 1,
+          "tries": 1,
+          "p": 0.38,
+          "missTarget": 0.98
+        },
+        {
+          "requested": 5,
+          "tries": 5,
+          "p": 0.0079235168,
+          "missTarget": 0.9039207967999999
+        },
+        {
+          "requested": 10,
+          "tries": 10,
+          "p": 0.00006278211847988225,
+          "missTarget": 0.8170728068875467
+        },
+        {
+          "requested": 35,
+          "tries": 35,
+          "p": 1.960766514761617e-15,
+          "missTarget": 0.493074620618078
+        },
+        {
+          "requested": 70,
+          "tries": 70,
+          "p": 3.844605325410418e-30,
+          "missTarget": 0.24312258149766153
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "c": 0,
+      "slots": 440,
+      "pool": 50,
+      "hits": 1,
+      "noNew": [
+        {
+          "requested": 1,
+          "tries": 1,
+          "p": 0.98,
+          "missTarget": 0.98
+        },
+        {
+          "requested": 5,
+          "tries": 5,
+          "p": 0.9039207967999999,
+          "missTarget": 0.9039207967999999
+        },
+        {
+          "requested": 10,
+          "tries": 10,
+          "p": 0.8170728068875467,
+          "missTarget": 0.8170728068875467
+        },
+        {
+          "requested": 35,
+          "tries": 35,
+          "p": 0.493074620618078,
+          "missTarget": 0.493074620618078
+        },
+        {
+          "requested": 70,
+          "tries": 70,
+          "p": 0.24312258149766153,
+          "missTarget": 0.24312258149766153
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "c": 25,
+      "slots": 440,
+      "pool": 25,
+      "hits": 1,
+      "noNew": [
+        {
+          "requested": 1,
+          "tries": 1,
+          "p": 0.96,
+          "missTarget": 0.96
+        },
+        {
+          "requested": 5,
+          "tries": 5,
+          "p": 0.8153726975999999,
+          "missTarget": 0.8153726975999999
+        },
+        {
+          "requested": 10,
+          "tries": 10,
+          "p": 0.6648326359915008,
+          "missTarget": 0.6648326359915008
+        },
+        {
+          "requested": 35,
+          "tries": 35,
+          "p": 0.23960349927139865,
+          "missTarget": 0.23960349927139865
+        },
+        {
+          "requested": 70,
+          "tries": 70,
+          "p": 0.05740983686309913,
+          "missTarget": 0.05740983686309913
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "c": 40,
+      "slots": 440,
+      "pool": 10,
+      "hits": 1,
+      "noNew": [
+        {
+          "requested": 1,
+          "tries": 1,
+          "p": 0.9,
+          "missTarget": 0.9
+        },
+        {
+          "requested": 5,
+          "tries": 5,
+          "p": 0.5904900000000001,
+          "missTarget": 0.5904900000000001
+        },
+        {
+          "requested": 10,
+          "tries": 10,
+          "p": 0.3486784401000001,
+          "missTarget": 0.3486784401000001
+        },
+        {
+          "requested": 35,
+          "tries": 35,
+          "p": 0.025031555049932437,
+          "missTarget": 0.025031555049932437
+        },
+        {
+          "requested": 70,
+          "tries": 70,
+          "p": 0.0006265787482177981,
+          "missTarget": 0.0006265787482177981
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "c": 48,
+      "slots": 440,
+      "pool": 2,
+      "hits": 1,
+      "noNew": [
+        {
+          "requested": 1,
+          "tries": 1,
+          "p": 0.5,
+          "missTarget": 0.5
+        },
+        {
+          "requested": 5,
+          "tries": 5,
+          "p": 0.03125,
+          "missTarget": 0.03125
+        },
+        {
+          "requested": 10,
+          "tries": 10,
+          "p": 0.0009765625,
+          "missTarget": 0.0009765625
+        },
+        {
+          "requested": 35,
+          "tries": 35,
+          "p": 2.9103830456733704e-11,
+          "missTarget": 2.9103830456733704e-11
+        },
+        {
+          "requested": 70,
+          "tries": 70,
+          "p": 8.470329472543003e-22,
+          "missTarget": 8.470329472543003e-22
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "c": 0,
+      "slots": 439,
+      "pool": 50,
+      "hits": 0,
+      "noNew": [
+        {
+          "requested": 1,
+          "tries": 1,
+          "p": 1,
+          "missTarget": null
+        },
+        {
+          "requested": 5,
+          "tries": 5,
+          "p": 1,
+          "missTarget": null
+        },
+        {
+          "requested": 10,
+          "tries": 10,
+          "p": 1,
+          "missTarget": null
+        },
+        {
+          "requested": 35,
+          "tries": 35,
+          "p": 1,
+          "missTarget": null
+        },
+        {
+          "requested": 70,
+          "tries": 70,
+          "p": 1,
+          "missTarget": null
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "name": "솔라",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 3,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "움브라",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 5,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "로제타",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 3,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "네뷸라",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 5,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "리라",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 5,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "시리온",
+      "ready": false,
+      "afford": false,
+      "cost": 9,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 8,
+          "have": 5,
+          "missing": 3
+        }
+      ]
+    },
+    {
+      "name": "아이오",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 3,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "베가",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 3,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "청휘성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 5,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "미라",
+      "ready": false,
+      "afford": false,
+      "cost": 9,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 8,
+          "have": 5,
+          "missing": 3
+        }
+      ]
+    },
+    {
+      "name": "구상성단",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 8,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "장밋빛성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 3,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "루나",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 3,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "적색거성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 5,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "카펠라",
+      "ready": false,
+      "afford": false,
+      "cost": 9,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 8,
+          "have": 5,
+          "missing": 3
+        }
+      ]
+    },
+    {
+      "name": "설원성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 8,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "셀레네",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 3,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "태양핵",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 3,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "해왕성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 3,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "백색왜성",
+      "ready": false,
+      "afford": false,
+      "cost": 9,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 8,
+          "have": 5,
+          "missing": 3
+        }
+      ]
+    },
+    {
+      "name": "타이탄",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "목성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "은하수",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "태양풍",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "황금성",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "중성자별",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "코마",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 5,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "장미성운",
+      "ready": false,
+      "afford": false,
+      "cost": 15,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 8,
+          "have": 3,
+          "missing": 5
+        }
+      ]
+    },
+    {
+      "name": "왜행성",
+      "ready": false,
+      "afford": false,
+      "cost": 15,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 8,
+          "have": 3,
+          "missing": 5
+        }
+      ]
+    },
+    {
+      "name": "유로파",
+      "ready": false,
+      "afford": false,
+      "cost": 15,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 8,
+          "have": 3,
+          "missing": 5
+        }
+      ]
+    },
+    {
+      "name": "헬리아",
+      "ready": false,
+      "afford": false,
+      "cost": 9,
+      "needs": [
+        {
+          "key": "group",
+          "id": "daily",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 8,
+          "have": 5,
+          "missing": 3
+        }
+      ]
+    },
+    {
+      "name": "스텔라",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "트리톤",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "소행성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "아리아",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "나비성운",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "얼음위성",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "전파별",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "moon",
+          "need": 5,
+          "have": 8,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "오로라",
+      "ready": false,
+      "afford": false,
+      "cost": 15,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 8,
+          "have": 3,
+          "missing": 5
+        }
+      ]
+    },
+    {
+      "name": "아이손",
+      "ready": false,
+      "afford": false,
+      "cost": 15,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 8,
+          "have": 3,
+          "missing": 5
+        }
+      ]
+    },
+    {
+      "name": "펄서",
+      "ready": false,
+      "afford": false,
+      "cost": 15,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 8,
+          "have": 3,
+          "missing": 5
+        }
+      ]
+    },
+    {
+      "name": "중력파",
+      "ready": false,
+      "afford": false,
+      "cost": 9,
+      "needs": [
+        {
+          "key": "group",
+          "id": "pop",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "legend",
+          "need": 1,
+          "have": 1,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 8,
+          "have": 5,
+          "missing": 3
+        }
+      ]
+    },
+    {
+      "name": "초신성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "스피카",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "산개성단",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "common",
+          "need": 1,
+          "have": 4,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 3,
+          "have": 3,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "암흑성운",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "dew",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "성간운",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "ember",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "칼리스토",
+      "ready": false,
+      "afford": true,
+      "cost": 6,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "stardust",
+          "need": 5,
+          "have": 3,
+          "missing": 2
+        }
+      ]
+    },
+    {
+      "name": "우주전파",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "leaf",
+          "need": 5,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    },
+    {
+      "name": "프리즘성",
+      "ready": true,
+      "afford": true,
+      "cost": 0,
+      "needs": [
+        {
+          "key": "group",
+          "id": "dream",
+          "need": 1,
+          "have": 3,
+          "missing": 0
+        },
+        {
+          "key": "rarity",
+          "id": "rare",
+          "need": 1,
+          "have": 2,
+          "missing": 0
+        },
+        {
+          "key": "essence",
+          "id": "spark",
+          "need": 5,
+          "have": 5,
+          "missing": 0
+        }
+      ]
+    }
+  ]
+}

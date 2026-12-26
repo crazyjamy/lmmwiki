@@ -1,0 +1,2 @@
+pinned positions checked: 74880
+reduced motion, density changes during play, memory and next scene PASS

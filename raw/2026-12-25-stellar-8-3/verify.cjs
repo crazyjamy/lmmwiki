@@ -1,0 +1,47 @@
+const {chromium}=require(process.env.GAME+'/node_modules/playwright-core'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{
+ for(const [width,height] of [[390,844],[320,568],[430,932]]){
+  const p=await b.newPage({viewport:{width,height},isMobile:true,hasTouch:true,reducedMotion:width===430?'reduce':'no-preference'})
+  const errors=[],overflow=[]
+  p.on('pageerror',e=>{errors.push(e.message);console.error(e.message)})
+  p.setDefaultTimeout(3000)
+  await p.goto(require('url').pathToFileURL(__dirname+'/sky.html').href)
+  const tap=sel=>p.tap(sel),ev=js=>p.evaluate(js),shot=path=>p.screenshot({path:path+'.png'})
+  const check=async id=>{if(await ev('document.body.scrollHeight>innerHeight||document.body.scrollWidth>innerWidth||$("sheet").scrollWidth>$("sheet").clientWidth'))overflow.push(id)}
+  async function go(...ids){for(const id of ids){await tap(id.startsWith('#')||id.startsWith('summary')?id:'[data-act="'+id+'"]');await check(id)}}
+  await shot(width);await go('read','finish','review')
+  if(width===390)await shot('preview')
+  await go('later');assert.ok(await ev('!s.finalObservations.soot'))
+  await go('review','observe')
+  if(width===390)await shot('letter')
+  await go('#back','stay','store');await p.reload()
+  assert.ok(await ev('focusStar().stored'))
+  await go('return','stay','confirm','depart');await p.reload()
+  if(width===390)await shot('away')
+  assert.ok(await ev('s.departedStars[2]&&s.dusts.length===2'))
+  await go('records','summary:has-text("달이와")','visit-3','records','summary:has-text("밤이와")')
+  if(width===390)await shot('link')
+  await go('visit-2')
+  assert.ok(await ev('s.departedStars[2]&&focusId===2'))
+  await go('return','#more','visit-3','pet')
+  assert.ok(await ev('focusStar().carePoints===1'))
+  if(width===390)await shot('friend')
+  await go('#settings','mode-full')
+  if(width===320)await shot('full')
+  await go('space','move-1','return')
+  assert.ok(await ev('s.selectedUid===2&&M.by(s,1).stored'))
+  await go('#settings','mode-solo','review','observe','#back','stay','confirm','depart')
+  await p.reload();assert.ok(await ev('s.dusts.length===0'));await go('return')
+  await go('#settings','mode-book')
+  assert.ok(await ev('pub.remainingSpecies(s).length===50'))
+  await go('#settings','mode-last','review','observe','#back')
+  await p.reload()
+  assert.ok(await ev('pub.remainingSpecies(s).length===0&&s.dusts.length===50'))
+  if(width===390)await shot('all')
+  console.log(width,overflow,errors)
+  assert.deepEqual(errors,[]);assert.deepEqual(overflow,[])
+ }
+ }finally{await b.close()}
+})()

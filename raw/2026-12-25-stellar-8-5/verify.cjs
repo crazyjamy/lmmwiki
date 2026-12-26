@@ -1,0 +1,48 @@
+const {chromium}=require(process.env.GAME+'/node_modules/playwright-core'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{
+ for(const [width,height] of [[390,844],[320,568],[430,932]]){
+ const p=await b.newPage({viewport:{width,height},isMobile:true,hasTouch:true,reducedMotion:width===430?'reduce':'no-preference'})
+ const errors=[],overflow=[]
+ p.on('pageerror',e=>{errors.push(e.message);console.error(e.message)})
+ p.setDefaultTimeout(2000)
+ await p.goto(require('url').pathToFileURL(__dirname+'/sky.html').href)
+ const ev=js=>p.evaluate(js),shot=path=>p.screenshot({path:path+'.png'})
+ async function go(...ids){for(const id of ids){
+  await p.tap(id.startsWith('#')?id:'[data-a="'+id+'"]')
+  if(await ev('document.body.scrollWidth>innerWidth||document.body.scrollHeight>innerHeight||$("sheet").scrollWidth>$("sheet").clientWidth'))overflow.push(id)
+ }}
+ await shot(width)
+ const before=await ev('JSON.stringify(r.s)')
+ await go('#choose','choose-rest','#do','#back','#choose','choose-clue')
+ assert.equal(await ev('JSON.stringify(r.s)'),before)
+ await go('#half')
+ assert.equal(await ev('thanks().length'),2)
+ await go('#config','mode-choice','#do','out','#do','wait','#do','home','#do','buy','#do','mix','#do')
+ assert.ok(await ev('known()&&waiting()===1&&r.s.sparkles===9&&r.s.firstSkyGoal==="Vul"'))
+ await go('#config','mode-choice')
+ await go('#thanks','move','#thanks','window','#thanks')
+ if(width===390)await shot('thanks')
+ await go('thanks-3','#do','buy','#do','mix','#do')
+ assert.ok(await ev('known()&&r.s.sparkles===0&&waiting()===1'))
+ if(width===390)await shot('found')
+ await go('#config','mode-auto');assert.equal(await ev('focus()'),'trip')
+ await go('#do','trip','#long')
+ if(width===390)await shot('long')
+ await go('item','#choose','choose-sky','#do')
+ if(width===390)await shot('sky')
+ await go('#back','#choose','choose-clue','#do','out','#do','wait','#do','home','#do','buy','#do','mix','#do')
+ assert.ok(await ev('known()&&r.s.adventureCount===7&&M.item(r).owned'))
+ await go('#config','mode-late','#half')
+ if(width===320)await shot('late')
+ assert.ok(await ev('waiting()===1&&thanks().length===0'))
+ await go('#choose','choose-rest','#do','#back','#return','trip','#five')
+ await p.reload()
+ assert.ok(await ev('focus()==="rest"&&M.item(r).ready&&r.s.collectionBook.target===M.target.id&&!r.s.firstSkyGoal'))
+ console.log(width,errors,overflow)
+ assert.deepEqual(errors,[]);assert.deepEqual(overflow,[])
+ await p.close()
+ }
+ }finally{await b.close()}
+})()

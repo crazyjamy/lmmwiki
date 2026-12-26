@@ -1,0 +1,3 @@
+visit 1 selected uid 3
+visit 0 selected uid 1
+pair after reload [ 1, 2 ]
