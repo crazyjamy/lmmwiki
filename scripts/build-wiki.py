@@ -43,6 +43,12 @@ EXTRA_NAV = [
     ('AGENTS.md', '운영과 기록', 6, '위키 관리 규칙'),
 ]
 
+# 이름에 history가 없는 지난 기록과, 메뉴에서 대신 표시할 문서
+PAST_RECORDS = {
+    'galaxy-story-review-20261213': 'wiki/galaxy-stories.md',
+    'public-galaxy-20261212': 'wiki/design/screens.md',
+}
+
 
 def split_front_matter(text):
     """맨 위 --- 블록을 읽어 (정보, 본문)으로 나눈다."""
@@ -211,6 +217,8 @@ def page_sidebar(destination, sections=()):
                 target.parent == destination.parent and destination.stem.startswith(target.stem + '-')
                 and destination.stem.endswith('-history')
             )
+            # 메뉴에서 뺀 지난 기록은 관련 문서에 속한 것으로 표시한다
+            inside = inside or PAST_RECORDS.get(destination.stem) == key
             attr = ' aria-current="page"' if current or inside else ''
             parts.append(f'<li><a href="{href}"{attr}>{label}</a>')
             if current and sections and len(sections) <= SIDEBAR_SECTIONS_MAX:

@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-26 · 12월 13일 은하계 문서 두 개를 지난 기록으로 분류
+
+[은하계 디자인 기록](design/public-galaxy-20261212.md)과 [이야기 전수 검토](galaxy-story-review-20261213.md)를 메뉴에서 빼고 관련 문서에서 연결했다. 지금도 맞는 레벨별 수치는 [방과 설치물](room-furniture.md#room-levels)에 옮겼다. 주소와 옛 본문은 그대로다. [대조 기록](sources-2026-12-21.md#old-galaxy-records)
+
 ## 2026-12-26 · 은하계 성장 UX 점검을 결론과 기록으로 분리
 
 [은하계 성장 UX 점검](design/galaxy-growth-ux.md)에는 고친 것, 다시 쓸 기준, 남은 확인만 두고 1~8차 기록은 [이력](design/galaxy-growth-ux-history.md)으로 옮겼다. 옛 주소로 들어오면 옮긴 기록으로 이동한다. [대조 기록](sources-2026-12-21.md#galaxy-ux-guide)

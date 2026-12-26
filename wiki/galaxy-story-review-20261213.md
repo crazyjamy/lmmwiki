@@ -2,9 +2,16 @@
 분류: 게임 기획
 순서: 2.3
 메뉴: 은하계 성장 이야기 전수 검토
+목차: 이력
 ---
 
 # 은하계 Lv.1~100 해금·이야기 전수 검토
+
+**지난 기록이다.** 이야기 100편을 게임에 넣기 전에 원고와 해금 조건을 검토했다. 지금 기준은 [은하계 성장 이야기](galaxy-stories.md)와 [이야기 원고](galaxy-story-texts.md)에 있다.
+
+**지금도 쓸 수 있는 자료** [100레벨 대조표](#review-table)의 테마, 공간, 자리, 보관함, 골드 보너스, 확장 비용, 강화 조건은 [공개 86과 같다](sources-2026-12-21.md#old-galaxy-records). [관측 노트의 근거 자료](#review-science)도 원고를 고칠 때 참고한다.
+
+**이후 바뀐 것** 보완을 권한 21편은 고쳐서 [공개 32](galaxy-stories-history.md#growth-55)에 들어갔다. 표의 원고 평가와 제목은 고치기 전 초안 기준이다.
 
 - 기준 날짜·최종 수정일: 2026-12-13
 - 작성: 고양이 개발자 제니
@@ -51,6 +58,8 @@
 | 90 | 공간 10, 귀환의 은하계, 나만의 별자리 만들기 | 달구름 문패 | 두 범주 구분 |
 | 100 | 공간 11, 귀환의 은하계 테마 유지, 확장 완료 | 귀가의 은하수 특별 장식 | Lv.100 다음 플레이와 새 별 제한 별도 |
 
+<a id="review-science"></a>
+
 ## 과학 내용 및 세계관 검토
 
 기존 관측 노트 10개의 핵심 사실을 NASA·NOAA 및 공식 별자리 자료에 대조했다. 현재 사실관계와 충돌하는 본문은 확인하지 못했다. 새 89편은 창작 서사로 과학적 단정을 추가하지 않는다. 극적 장면과 실제 플레이, 공식 별자리와 상상 그림을 분리한다.
@@ -65,6 +74,8 @@
 | Lv.70 달 뒷면 | [NASA 달](https://science.nasa.gov/moon/facts/) |
 | Lv.80 전파 통신 | [NASA 심우주 통신망](https://www.nasa.gov/communicating-with-missions/dsn/) · [NASA 탐사선 통신](https://science.nasa.gov/resource/how-do-we-communicate-with-faraway-spacecraft/) |
 | Lv.90 은하수 | [NASA 은하수 원반 내부 관측](https://science.nasa.gov/image-article/apod-2009-january-27-the-milky-way-over-mauna-kea/) |
+
+<a id="review-table"></a>
 
 ## 100레벨 전수 대조표
 

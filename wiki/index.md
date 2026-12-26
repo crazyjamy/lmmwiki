@@ -49,7 +49,7 @@
 
   다음 할 일의 추천 순서, 별의 부탁, 보상
 
-- [은하계 성장 이야기](galaxy-stories.md) · [원고 100편](galaxy-story-texts.md) · [이력](galaxy-stories-history.md)
+- [은하계 성장 이야기](galaxy-stories.md) · [원고 100편](galaxy-story-texts.md) · [이력](galaxy-stories-history.md) · [100편 전수 검토](galaxy-story-review-20261213.md)
 
   이야기가 열리는 때와 보상, 원고 고치는 순서
 
@@ -119,7 +119,7 @@
 
   버튼 문구, 도움말, 읽는 순서
 
-- [디자인 변경 기록](design/changelog.md) · [공개 은하계 디자인 12-13 기준](design/public-galaxy-20261212.md)
+- [디자인 변경 기록](design/changelog.md) · [은하계 디자인 12-13 기록](design/public-galaxy-20261212.md)
 
   날짜별 디자인 변경
 
@@ -141,7 +141,7 @@
 
   단계별 개선의 상태와 남은 확인
 
-- [은하계 성장 UX 점검](design/galaxy-growth-ux.md) · [이력](design/galaxy-growth-ux-history.md) · [은하계 이야기 전수 검토](galaxy-story-review-20261213.md)
+- [은하계 성장 UX 점검](design/galaxy-growth-ux.md) · [이력](design/galaxy-growth-ux-history.md)
 
   끝난 점검의 결과
 
@@ -155,6 +155,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
 - 2026-12-26 · [은하계 성장 UX 점검](design/galaxy-growth-ux.md)을 고친 것과 남은 확인 중심으로 다시 정리 · [1~8차 기록 분리](design/galaxy-growth-ux-history.md)
 - 2026-12-26 · ‘방과 가구’ 문서 이름을 [방과 설치물](room-furniture.md)로 바꾸고 공개 86 기준으로 갱신
 - 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
@@ -164,6 +165,5 @@
 - 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
 - 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
 - 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history-2026-12.md#public84)
-- 2026-12-25 · [게임 개요](overview.md)를 처음 읽는 사람에게 맞춰 공개 83 기준으로 다시 정리 · [이전 구성 분리](overview-history.md)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
