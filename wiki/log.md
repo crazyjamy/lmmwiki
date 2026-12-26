@@ -20,7 +20,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-26 · 요정 가이드를 공개 92 모습으로 갱신
 
-[요정 가이드](design/fairies.md)에 남아 있던 공개 81의 그림과 값을 공개 92로 바꾸고 [몸짓 24종](design/fairies.md#gestures) 표를 더했다. [바뀐 원화](design/fairies-art-history.md#art92)를 비교하고, 루미와 나리의 색이 공개 80으로 돌아간 것을 [정할 것](open-questions.md#oq-decide)에 올렸다. [대조 기록](sources-2026-12-21.md#fairy-guide92)
+[요정 가이드](design/fairies.md)에 남아 있던 공개 81의 그림과 값을 공개 92로 바꾸고 [몸짓 24종](design/fairies.md#gestures) 표를 더했다. [바뀐 원화](design/fairies-art-history.md#art92)를 비교하고, 루미와 나리의 색이 공개 80으로 돌아간 것을 확인했다. 프로젝트 담당자는 지금 색을 유지하고 나중에 레벨제를 만들 때 다시 보기로 했다. [보류 결정](design/fairies-art-history.md#art92-color) [대조 기록](sources-2026-12-21.md#fairy-guide92)
 
 ## 2026-12-26 · 별을 적게 키울 때의 이야기 간격 재점검
 
