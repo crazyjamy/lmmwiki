@@ -27,13 +27,13 @@
 
 | 문서 | 대조한 날 |
 | --- | --- |
-| [게임 개요](overview.md) | [12-25](sources-2026-12-21.md#overview-guide) |
+| [게임 개요](overview.md) | [12-26](sources-2026-12-21.md#overview86) |
 | [별 수집과 성장](dust-growth.md), [재화와 모험](currency-adventure.md) | [12-26](sources-2026-12-21.md#growth-economy86) |
 | [저장과 배포](save-release.md) | [12-26](sources-2026-12-21.md#save-release86) |
 | [방과 설치물](room-furniture.md) | [12-26](sources-2026-12-21.md#room-rename) |
 | [나리의 미션](nari-missions.md) | [12-26](sources-2026-12-21.md#nari-sky86) |
 | [작은 쉼터의 기억](shelter-tutorial.md) | [12-26](sources-2026-12-21.md#shelter-guide) |
-| [은하계 성장 이야기](galaxy-stories.md) | [12-25](sources-2026-12-21.md#galaxy-guide) |
+| [은하계 성장 이야기](galaxy-stories.md) | [12-26](sources-2026-12-21.md#overview86) |
 | [별자리 이야기](monthly-constellations.md) | [12-26](sources-2026-12-21.md#nari-sky86) |
 | [디자인 가이드](design/index.md)의 한눈에 보기 | [12-25](sources-2026-12-21.md#design-guide) |
 | [색상과 명도](design/color.md) | [12-25](sources-2026-12-21.md#color-guide) |
@@ -41,14 +41,14 @@
 | [기초 토큰](design/tokens.md) | [12-25](sources-2026-12-21.md#token-guide) |
 | [원화와 아이콘](design/art-icons.md) | [12-25](sources-2026-12-21.md#art-guide) |
 | [모션과 접근성](design/motion.md) | [12-25](sources-2026-12-21.md#motion-guide) |
-| [요정](design/fairies.md) | [12-24](sources-2026-12-21.md#fairy-guide) |
-| [별 교감](design/bond.md) | [12-24](sources-2026-12-21.md#bond-guide) |
-| [컴포넌트와 패턴](design/components.md) | [12-25](sources-2026-12-21.md#components-guide) |
+| [요정](design/fairies.md) | [12-26](sources-2026-12-21.md#design86) |
+| [별 교감](design/bond.md) | [12-26](sources-2026-12-21.md#design86) |
+| [컴포넌트와 패턴](design/components.md) | [12-26](sources-2026-12-21.md#design86) |
 | [화면 원칙과 문구](design/principles.md) | [12-25](sources-2026-12-21.md#copy-guide) |
 | [은하계 성장 UX 점검](design/galaxy-growth-ux.md) | [12-26](sources-2026-12-21.md#galaxy-ux-guide) |
-| [화면별 기준](design/screens.md) | [12-24](sources-2026-12-21.md#screens-guide) |
+| [화면별 기준](design/screens.md) | [12-26](sources-2026-12-21.md#design86) |
 | [주간 UX 로드맵](ux-roadmap.md) | [12-25](sources-2026-12-21.md#roadmap-guide) |
-| [확인이 필요한 사항](open-questions.md) | [12-25](sources-2026-12-21.md#open-guide) |
+| [확인이 필요한 사항](open-questions.md) | [12-26](sources-2026-12-21.md#overview86) |
 
 <a id="source-periods"></a>
 

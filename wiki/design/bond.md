@@ -8,9 +8,9 @@
 
 별을 누르거나 가만히 지켜볼 때 나오는 표정, 몸짓, 빛의 현재 기준.
 
-- 기준 날짜: 2026-12-24 · 공개 81 코드. 교감은 [공개 77](../release-history-2026-12.md#public77)에서 적용
-- 최종 수정일: 2026-12-24
-- 출처: 공개판 [손길의 순서](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-touch.mjs) · [감정 우선순위](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/star-emotion-policy.mjs) · [성장별 표현](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-star-growth.mjs). [대조 기록](../sources-2026-12-21.md#bond-guide)
+- 기준 날짜: 2026-12-26 · [공개 86](../release-history-2026-12.md#public86) 코드. 교감은 [공개 77](../release-history-2026-12.md#public77)에서 적용
+- 최종 수정일: 2026-12-26
+- 출처: 공개판 [손길의 순서](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-touch.mjs) · [감정 우선순위](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-emotion-policy.mjs) · [성장별 표현](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-star-growth.mjs). [대조 기록](../sources-2026-12-21.md#design86)
 
 | 찾는 것 | 이동 |
 | --- | --- |
@@ -157,6 +157,8 @@ Lv.3 이상 별은 가만히 있을 때 성격에 맞는 감정을 차례로 보
 | 동작 | 동작 줄이기 | 효과 끄기 |
 | --- | --- | --- |
 | 두 번의 손길 | 움직임과 추가 빛 없이 인사와 답례를 0.85초씩 보여 준다. | 같다. |
+| 선택한 별 둘레의 빛 | 깜빡이지 않고 켜져 있다. | 같다. |
+| 가만히 있을 때의 숨쉬기 | 멈춘다. | 이어진다. |
 | 자율 감정 | 정지 표정 | 나오지 않는다. |
 | 반짝이를 주운 뒤의 웃음 | 정지 표정 0.7초 | 나오지 않는다. |
 | 반짝이 낙하 | 바로 바닥에 표시 | 바로 바닥에 표시 |
