@@ -50,7 +50,7 @@
 #### 검토 중 · 미확정
 
 - 소수 배치의 이야기 간격 개선안과 Lv.85·95 추가 단서([5-4](dust-growth-history.md#growth54) · [확인할 사항](open-questions.md#oq-decide)).
-- 마지막 관측 한 줄을 나머지 47종으로 넓히는 것([12-07 기록](dust-growth-history.md#mature-home-notes)).
+- 마지막 관측 한 줄을 나머지 47종으로 넓히는 것([12-26 초안](dust-growth-history.md#lumi-lines-47)).
 - 생활 감정에는 강한 분노·슬픔·두려움을 쓰지 않는다([생활 감정 정책](dust-growth-history.md#live-emotion-policy)). 다만 [성장 이야기 지정 감정 250개](dust-growth-history.md#story-emotions-2026)는 12-11 공개부터 Lv.3 이상 첫 읽기 때 재생되며, 슬픔·두려움 장면이 있다. 2026-12-21 프로젝트 담당자가 이야기 연출에는 분노도 허용했다. [테스트판 30f56bd](https://github.com/crazyjamy/dustgame/commit/30f56bd)에서 목성 3화 ‘지워지지 않은 자국’과 성간운 3화 ‘안 열리는 노트’를 짜증(annoyed)에서 화남(angry)으로 바꿨고, [공개 64](release-history-2026-12.md#public64)에 반영했다. 생활·맥락 감정에는 계속 분노를 쓰지 않는다([화면](../raw/2026-12-21-story-angry/cookie-ch3-ko-390-550ms.png))([QA-007 대조](sources-2026-12-21.md#qa007)).
 - 친구 관계·공간별 거리 판정([4-3](dust-growth-history.md#map43) · [4-6](dust-growth-history.md#zone46))은 12-12 테스트판 기록이다. 같은 공간 친구 판정은 공개 63 코드에 있다. 공개 81의 거리 기준은 방 좌표 14 이내다([QA-007 대조](sources-2026-12-21.md#qa007) · [공개 81 대조](sources-2026-12-21.md#plan-history)).
 
@@ -656,6 +656,69 @@ Lv.2 〈얼음의 가는 선〉에서 유로파는 얼음 사진 속 균열을 �
 - 5-4의 소수 배치 개선안 및 Lv.85·95 추가 단서는 검토 중이고 현재 콘텐츠로 확정하지 않았다. [검토](open-questions-history.md#growth54)
 
 [현행 버전과 확인 범위](save-release.md#current-preview).
+
+<a id="lumi-lines-47"></a>
+
+### 2026-12-26 · 루미의 관측 한 줄 47종 초안
+
+고양이 개발자 제니 · **검토 대기, 게임에 없음**. [솔라, 유로파, 리라](#mature-home-notes)의 5화 뒤에만 있는 한 줄을 나머지 47종으로 넓히는 원고다. 공개 90의 성장 이야기 1~5화를 읽고 썼다.
+
+- 5화의 장면을 되풀이하지 않고, 그 뒤에 루미가 찾아가서 본 작은 흔적 하나를 적는다.
+- 루미의 관측 노트이므로 ‘나’로 쓰고 ‘-다’로 맺는다. 새 천문 정보나 보상은 넣지 않는다.
+- 별의 성별을 정하지 않는다. 영어도 he, she를 쓰지 않는다.
+- 이야기의 해금, 읽음, 배웅 조건과 기존 세 별의 문장은 그대로다.
+
+| 별 | 한국어 | 영어 |
+| --- | --- | --- |
+| 움브라 | 그늘이 다 걷힌 저녁에도 움브라는 방석을 접지 않았다. | By evening the shade was gone, but Umbra hadn’t folded up the cushion. |
+| 로제타 | 로제타가 탁자에 둔 사진을 뒤집어 보니 ‘안녕’이 지난번보다 조금 커져 있었다. | I turned over the photograph Rosetta had left on the table. The “hi” on the back was a little bigger than last time. |
+| 네뷸라 | 박자표의 빈칸을 톡 두드려 보았다. 한 박자 뒤, 네뷸라가 빙 돌았다. | I tapped the blank square on the chart. One beat later, Nebula spun around. |
+| 시리온 | 시리온이 돌려 준 지도에서는 길보다 내가 서 있는 자리가 먼저 보였다. | On the map Sirion turned toward me, I found where I was standing before I found the road. |
+| 아이오 | 가장 늦게 돌아온 아이오의 봉투가 오늘도 가장 볼록했다. | Io came back last again today, with the fullest envelope of all. |
+| 베가 | 베가의 창이 손바닥만큼 열려 있었다. 창턱의 쪽지를 읽고 나도 작게 손을 흔들었다. | Vega’s window was open a hand’s width. I read the note on the sill and gave a small wave back. |
+| 청휘성 | 키 재는 종이의 선은 그대로인데, 청휘성의 파란색은 벌써 다음 줄로 넘어갔다. | The height mark hadn’t moved, but Azure Star’s blues had already spilled onto a new row. |
+| 미라 | 미라의 그림은 어제보다 연했다. 토요일 칸에서 내 이름을 찾았다. | Mira’s drawing was paler than yesterday’s. I found my name under Saturday. |
+| 구상성단 | 둥글게 놓인 쿠션을 세어 보았다. 오늘은 구상성단의 것까지 모자라지 않았다. | I counted the cushions in the ring. Today there were enough, even with one for Globular Cluster. |
+| 장밋빛성 | 내 책갈피의 잘린 가장자리를 장밋빛성의 것에 대 보니 꼭 맞았다. | I held my bookmark up to Rose Star’s. The cut edges fit together perfectly. |
+| 루나 | 루나의 달력을 한 장씩 넘겨 보았다. 같은 얼굴은 하나도 없었지만 모두 루나였다. | I looked through Luna’s calendar. No two faces were alike, and every one of them was Luna. |
+| 적색거성 | 적색거성의 탁자에 종이 한 장만큼 빈자리가 있어서, 가져간 그림을 내려놓았다. | There was a space on Red Giant’s table just one sheet wide, so I set down the drawing I’d brought. |
+| 카펠라 | 카펠라가 그린 네잎 표시를 따라갔더니 나도 같은 데서 길을 잃었다. 둘이 한참 웃었다. | I followed Capella’s four-leaf mark and got lost in the very same spot. We laughed about it for a good while. |
+| 설원성 | 설원성이 비워 둔 틈으로 들어갔다. 고리 안쪽은 둘이 앉아도 넉넉했다. | I slipped in through the gap Snowfield Star had left. There was plenty of room for two inside the ring. |
+| 셀레네 | 밝은 길만 보고 걷다가 셀레네가 짚어 준 점을 지나칠 뻔했다. 지도에는 얼음 표식이 하나 더 늘었다. | I kept to the bright path and nearly missed the spot Selene had marked. The map has one more ice symbol now. |
+| 태양핵 | 태양핵이 내어 준 잔은 아직 따뜻했고, 메모 뒤의 농담은 접힌 그대로였다. | The cup Solar Core had set out for me was still warm. The joke behind the note stayed folded. |
+| 해왕성 | 복도 끝에서도 해왕성의 작은 등이 보였다. 오늘은 망설이지 않고 들어갔다. | I could see Neptune’s little lamp from the far end of the hall. Today I went straight in. |
+| 백색왜성 | 백색왜성의 두 액자 가운데 작은 쪽 그림이 또 바뀌어 있었다. | Of White Dwarf’s two frames, the little one had a new picture again. |
+| 타이탄 | 타이탄의 지도를 펴 보니 접힌 선 옆마다 쉬어 간 자리가 하나씩 있었다. | I unfolded Titan’s map and found a resting place beside every crease. |
+| 목성 | 목성의 상자가 조금 열려 있었다. 소용돌이 조각부터 눈에 들어왔다. | Jupiter’s box had been left open a crack. The swirl caught my eye first. |
+| 은하수 | 은하수의 새 지도에서 길이 내 이름 옆으로 한 번 굽었다. 지난번에 같이 쉰 곳이었다. | On Milky Way’s new map, the road bent once beside my name. It was where we’d stopped to rest last time. |
+| 태양풍 | 무엇부터 들려줄지 고르며 돌아왔더니, 태양풍이 벌써 문 앞에 나와 있었다. | I walked home choosing what to tell Solar Wind first. Solar Wind was already at the door. |
+| 황금성 | 황금성의 메모는 지난번보다 한 줄 길었다. 마지막 줄은 아직 쓰는 중이었다. | Golden Star’s note was one line longer than last time. The last line was still being written. |
+| 중성자별 | 상자 든 친구 옆에서 연필통을 안은 중성자별이 똑같은 걸음으로 걷고 있었다. | Neutron Star hugged the pencil case and kept perfect step with the friend carrying the box. |
+| 코마 | 코마의 병 옆에 쌓인 동그라미를 세어 보았다. 하나는 내가 터뜨린 방울만 했다. | I counted the circles beside Coma’s bottle. One was just the size of the bubble I’d popped. |
+| 장미성운 | 장미성운의 꽃갈피를 뒤집어 날짜를 읽었다. 내가 다녀간 계절도 한 장 있었다. | I turned over Rosette Nebula’s bookmarks to read the dates. One was from the season I came to visit. |
+| 왜행성 | 왜행성의 이름에서 시작한 선을 따라갔다. 작은 점 옆에서 왜행성이 손을 흔들었다. | I followed the line from Dwarf Planet’s name. Beside a tiny dot, Dwarf Planet was waving. |
+| 헬리아 | 모임에 조금 일찍 갔더니 천이 세 장 놓여 있었다. 헬리아가 한 장을 내 쪽으로 밀었다. | I got to the gathering early and found three cloths laid out. Helia slid one over to me. |
+| 스텔라 | 스텔라의 편지에는 색이 세 칸 칠해져 있었다. 내가 읽는 사이에 네 번째 칸이 생겼다. | There were three boxes of color in Stella’s letter. While I was reading, a fourth appeared. |
+| 트리톤 | 트리톤과 반대쪽으로 한 바퀴를 돌았다. 도착점의 엽서에서 내가 못 본 무늬를 찾았다. | I went around the opposite way from Triton. On the postcard at the finish, I found a pattern I’d missed. |
+| 소행성 | 소행성의 경사로에서 내 돌은 세 번 멈췄다. 소행성은 세 군데를 모두 지도에 그렸다. | My stone stopped three times on Asteroid’s ramp. Asteroid drew all three places on the map. |
+| 아리아 | 작은 목소리에 돌아보니, 아리아의 지도가 벌써 내 쪽을 보고 있었다. | I turned at the sound of a small voice. Aria’s map was already facing me. |
+| 나비성운 | 나비성운이 건넨 리본을 접었다. 처음 접은 선 옆에 내 선이 하나 생겼다. | I folded the ribbon Butterfly Nebula handed me. Now my crease sits beside the very first one. |
+| 얼음위성 | 얼음위성의 인사는 오늘도 짧았다. 탁자 모서리의 쪽지는 두 줄이었다. | Ice Moon’s hello was short again today. The note on the table corner was two lines long. |
+| 전파별 | 종이의 세 점을 차례로 두드렸다. 전파별이 들은 박자가 손끝에 한참 남았다. | I tapped the three dots in order. The beat Radio Star had heard stayed in my fingertips for a long while. |
+| 오로라 | 내 자리에서는 초록이, 오로라의 자리에서는 분홍이 먼저 보였다. 자리를 바꿔 한 번 더 보았다. | I saw green first from my seat, and Aurora saw pink. We traded places and looked again. |
+| 아이손 | 아이손의 이야기는 지도 한가운데에서 시작해, 찢어진 끝에 이르러서도 한참 이어졌다. | ISON’s story began in the middle of the map and kept going long after we reached the torn edge. |
+| 펄서 | 펄서의 악보에서 빈칸을 만나 숨을 쉬었다. 옆에서도 같은 때에 숨소리가 났다. | I came to the gap in Pulsar’s music and took a breath. Beside me, someone breathed at the same time. |
+| 중력파 | 살금살금 다가갔는데도 컵 속의 물이 떨렸다. 중력파가 벌써 시간을 적고 있었다. | I tiptoed over, but the water in the cup still trembled. Gravitational Wave was already writing down the time. |
+| 초신성 | 초신성의 상자를 열자 맨 위에 빈 종이가 있었다. 오늘 모임은 그 종이로 시작했다. | I opened Supernova’s box and found a blank sheet on top. That was how today’s gathering began. |
+| 스피카 | 스피카의 지도에 있는 벤치에 앉아 보았다. 거기서도 다음 갈림길이 보였다. | I tried the bench on Spica’s map. I could see the next fork from there. |
+| 산개성단 | 산개성단의 화분마다 다른 밤하늘이 꽂혀 있었다. 두 장에서 같은 별을 찾았다. | Each of Open Cluster’s pots held a different night sky. I found the same star in two of them. |
+| 암흑성운 | 암흑성운이 비워 둔 쪽을 이튿날 같이 보았다. 어제는 못 본 윤곽이 하나 있었다. | The next day we looked at the side Dark Nebula had left blank. There was an outline we’d missed the day before. |
+| 성간운 | 성간운의 책은 걸리는 데 없이 펼쳐졌다. 끈을 다음 장으로 옮기고 내 쪽지도 끼워 두었다. | Interstellar Cloud’s book opened without a snag. I moved the string to the next page and tucked in a note of my own. |
+| 칼리스토 | 칼리스토의 모자에서 새 자국을 찾았다. 어디서 생겼는지는 두 번 만에 맞혔다. | I found the fresh dent in Callisto’s cap. It took me two guesses to say where it came from. |
+| 우주전파 | 오래전에 보낸 엽서의 답장이 왔다. 뒷면에는 우주전파가 오늘 창밖에서 본 별이 그려져 있었다. | A reply came to a postcard I’d sent long ago. On the back, Cosmic Radio had drawn the stars outside today. |
+| 프리즘성 | 프리즘성의 종이에 내 색을 놓았다. 빈 줄 하나 사이로 두 색이 다 또렷했다. | I put my color on Prism Star’s paper. With one blank line between them, both stayed clear. |
+
+[화면 확인](sources-2026-12-21.md#lumi-lines-check)
 
 <a id="mature-home-notes"></a>
 
