@@ -10,6 +10,8 @@ main{max-width:1040px;margin:auto;padding:26px 20px}header,footer,.time,.control
 <h1>세 요정의 표정과 몸짓</h1><p>왼쪽은 공개 87의 정지 표정, 오른쪽은 위키의 3.2초 몸짓입니다. 아래 작은 그림은 52px입니다.</p>
 <nav aria-label="몸짓 선택"></nav>
 <div class="cast"></div>
+<div class="controls" id="exchange"><span>인사 길이 검토</span><button data-pair="0" aria-pressed="false">모아 → 루미</button><button data-pair="1" aria-pressed="false">모아 → 나리</button><button data-pair="-1" aria-pressed="true">함께 보기</button></div>
+<p id="timing" style="font-size:13px;margin:8px 0">모두 동시에 시작합니다. 인사 예시를 고르면 0.84초 뒤 상대가 화답합니다.</p>
 <div class="time"><input aria-label="검토안 재생 위치" type="range" min="0" max="3200" step="1"><output></output></div>
 <div class="controls"><button id="pause">재생</button><button id="again">처음부터</button><button id="slow" aria-pressed="false">0.35배속</button><button id="loop" aria-pressed="true">반복</button></div>
 <footer><span>인사는 평온한 기본 원화와 비교합니다. 왼쪽에는 게임의 보상·대기 애니메이션이 포함되지 않습니다.</span><a href="../guide-gestures/index.html?v=light-1">검토안 열기 ↗</a></footer></main>
@@ -29,4 +31,44 @@ function syncPose(){
 }
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',syncPose))
 syncPose()
+let partner=-1
+const baseRun=run,baseDraw=draw
+function pairDraw(time){
+ const t=time/1000,reply=Math.max(0,t-.84)
+ drawMoa(Math.min(3.2,t),0)
+ for(let i=0;i<2;i++)drawCompanions(i===partner?reply:0,0,i===partner?1-.95*pulse(reply,2.98,.085):1,i)
+ $('input').value=time
+ $('output').value=t.toFixed(2)+' / 4.04초'
+}
+function pairTick(now){
+ if(last)ms+=Math.min(80,now-last)*(slow?.35:1)
+ last=now
+ if(ms>=4040){
+  if(loop)ms%=4040
+  else{ms=4040;pairDraw(ms);return run(false)}
+ }
+ pairDraw(ms);frame=requestAnimationFrame(pairTick)
+}
+draw=function(time){if(partner<0)baseDraw(time);else pairDraw(time)}
+run=function(play){
+ if(partner<0)return baseRun(play)
+ cancelAnimationFrame(frame);last=0;paused=!play
+ $('#pause').textContent=paused?'재생':'일시정지'
+ if(play)frame=requestAnimationFrame(pairTick)
+}
+function setPartner(id){
+ partner=id
+ $('input').max=id<0?3200:4040
+ document.querySelectorAll('[data-pair]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.pair===id)))
+ $('#timing').textContent=id<0?'세 요정이 함께 시작합니다.':'시간 배치 예시 · 모아 0~3.20초 · '+['루미','나리'][id]+' 0.84~4.04초 · 실제 게임 적용 전'
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>setPartner(-1),true))
+for(const b of document.querySelectorAll('[data-pair]'))b.onclick=()=>{
+ run(false);setPartner(+b.dataset.pair)
+ if(partner<0){syncPose();return}
+ choose(0);syncPose()
+ document.querySelectorAll('article p').forEach((p,i)=>{if(i>0&&i!==partner+1)p.textContent='대기'})
+ ms=reduced.matches?1560:0;draw(ms);run(!reduced.matches)
+}
+$('#pause').onclick=()=>{if(ms>=+$('input').max)ms=0;run(paused)}
 </script></html>

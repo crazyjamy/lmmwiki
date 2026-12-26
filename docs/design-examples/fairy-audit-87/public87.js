@@ -30,4 +30,3 @@ function showMood(svg,mood,beaming=false){
  face.innerHTML=expression(svg.dataset.fairy,beaming?'beaming':mood);
  svg.dataset.mood=mood;
 }
-

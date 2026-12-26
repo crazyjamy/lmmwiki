@@ -23,7 +23,7 @@
 
 [세 요정의 52px·확대 비교](../../docs/design-examples/fairy-audit-87/index.html) · [원래 몸짓 검토안](../../docs/design-examples/guide-gestures/index.html?v=light-1) · [소스와 검사 범위](../sources-2026-12-21.md#svg-87)
 
-비교 화면에서 **인사**를 누르고 **처음부터**를 누르면 오른쪽 검토안이 재생된다. 왼쪽은 공개판의 정지 표정이다. 실제 방의 인사와 화답은 [기존 재생 예시](../../docs/design-examples/guide-greeting/index.html)에서 확인한다.
+비교 화면에서 **인사**를 누르고 **처음부터**를 누르면 오른쪽 검토안이 재생된다. **모아 → 루미** 또는 **모아 → 나리**를 고르면 각자 3.2초를 쓰는 4.04초 인사를 비교할 수 있다. 왼쪽은 공개판의 정지 표정이다. 실제 방의 인사와 화답은 [기존 재생 예시](../../docs/design-examples/guide-greeting/index.html)에서 확인한다.
 
 ### 원화와 동작의 차이
 
