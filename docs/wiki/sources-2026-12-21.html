@@ -22,6 +22,17 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="stellar-9-5"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--49종에서-50종과-같은-종의-두-친구"><span class="heading-date">2026-12-26</span>49종에서 50종과 같은 종의 두 친구</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청 · 기준일·최종 수정일 2026-12-26 · <a href="stellar-life-backlog.html#thread-9-5">9-5 판단</a> · <a href="log.html#stellar-9-5">변경 기록</a></p>
+<ul>
+<li><strong>비교 기준</strong>　작업 중 게임 원격 main에 <a href="https://github.com/crazyjamy/dustgame/blob/820ffaacd3f482afbd683ce6122fe230d67a1225/web/VERSION.json">공개 87</a>이 추가됐다. <a href="https://github.com/crazyjamy/dustgame/compare/5a01264...820ffaa">86과 87 차이</a>는 별자리 더 보기·도감 간격과 관련 검사·빌드다. 공개 87로 다시 묶은 HTML과 86으로 만든 HTML이 바이트 단위로 같았다. 서비스 배포 확인이나 실제 공개 게임 플레이를 수행한 것은 아니다.</li>
+<li><strong>공개 규칙</strong>　<a href="https://github.com/crazyjamy/dustgame/blob/820ffaacd3f482afbd683ce6122fe230d67a1225/web/collection-book.mjs">도감</a>의 발견 이력과 <a href="https://github.com/crazyjamy/dustgame/blob/820ffaacd3f482afbd683ce6122fe230d67a1225/web/dust-engine.mjs#L38-L43">탄생</a> 직전 보유 목록은 별개다. 마지막 발견은 도감 이력 49→50으로 판정했다. <a href="https://github.com/crazyjamy/dustgame/blob/820ffaacd3f482afbd683ce6122fe230d67a1225/web/star-lifecycle.mjs">성장 완료와 후보</a>는 마지막 관측 기록으로 구분한다. <a href="https://github.com/crazyjamy/dustgame/blob/820ffaacd3f482afbd683ce6122fe230d67a1225/web/dust-engine.mjs#L57-L75">합치기</a> 미리 보기는 상태 사본에 실행한다. <a href="https://github.com/crazyjamy/dustgame/blob/820ffaacd3f482afbd683ce6122fe230d67a1225/web/rooms.mjs">방과 보관</a>은 3레벨 기준 6·70자리다.</li>
+<li><strong>비교 조건</strong>　솔라로 시작해 공개 함수로 프리즘성을 뺀 48종을 고정 순서로 생성했다. 방 레벨, 로제타 #3의 경험치와 인사 등은 예시다. 실제 49종에 도달하는 시간이나 비용을 재현하지 않았다. 기본 장면은 로제타 고정, 자유 만남은 무작위, 만석은 76마리다. 도감은 2열로 유지했다. 여섯 친구 중 한 명을 방에 크게 보여 주며 방 목록에서 나머지를 고른다. 이전 단계의 자율 놀이와 부재 수첩은 범위 밖이다.</li>
+<li><strong>재현</strong>　<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-5/pack.cjs">묶기</a>는 공개 87의 모듈과 7-3 원화·얼굴 모션·배경을 사용한다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-5/stage.tpl">화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-5/life.js">동작</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-5/sky.html">단일 HTML</a>. 시안 폴더에서 GAME 환경 변수에 게임 저장소 절대 경로를 지정하고 <code>node pack.cjs</code>, <code>node verify.cjs</code>를 실행한다.</li>
+<li><strong>로컬 자동 검사</strong>　<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-5/verify.cjs">검사 코드</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-5/results.txt">결과</a>. Chrome 터치 에뮬레이션 390×844 중복·조합 두 경로, 320×568 동작 줄이기와 연속 만남, 430×932 만석, 375×667 무작위 등 다섯 경로 통과. 탄생 중 새로고침, 재료 1·1·5 한 번 차감, 보관 위치, 합치기 취소 전후 게임 상태·인사·기념 기록 일치, 별도 실행 후 로제타 #3 Lv.4, 만석 차감 없음을 확인했다. 검사에서만 두 번째 프리즘성 #52를 추가해 #50을 합친 뒤 기념 기록이 #52로 연결되지 않음을 확인했다. 결과 배열은 발견 종수·보유 수·성장 완료 종수·방 수·보관 수·선택 번호·탄생 후보 종수 순이다. 페이지 오류 0건. 실기기와 사람의 성취감·중복 반응은 미확인이다.</li>
+</ul>
+</details>
 <p><a id="design86"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--화면-컴포넌트-별-교감-요정-문서를-공개-86과-대조"><span class="heading-date">2026-12-26</span>화면, 컴포넌트, 별 교감, 요정 문서를 공개 86과 대조</h3></summary>
 <ul>

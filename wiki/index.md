@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-5 49종에서 50종
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-6 전종 성장 이후
 
-**[새 스레드에서 9-5 이어가기](stellar-life-backlog.md#resume-9-5)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 9-6 이어가기](stellar-life-backlog.md#resume-9-6)** · 다음 비교 조건과 작업 범위
+
+**[9-5 · 49종에서 50종](stellar-life-backlog.md#thread-9-5)** · [마지막 한 칸의 친구 HTML](../raw/2026-12-26-stellar-9-5/sky.html)
 
 **[9-4 · 7일 공백 후 복귀](stellar-life-backlog.md#thread-9-4)** · [일주일 만의 첫빛 성단 HTML](../raw/2026-12-26-stellar-9-4/sky.html)
 
@@ -191,6 +193,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
 - 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
 - 2026-12-26 · [은하계 성장 이야기](galaxy-stories.md), [게임 개요](overview.md), [확인할 사항](open-questions.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#overview86)
 - 2026-12-26 · [9-4 7일 공백 후 복귀](stellar-life-backlog.md#thread-9-4)에서 배치로 쓴 글과 함께한 놀이를 구분했다. 다음은 9-5다.
@@ -200,8 +203,5 @@
 - 2026-12-26 · [저장과 배포](save-release.md)를 지금 절차와 기록 보호 중심으로 다시 정리 · [이전 전문](save-release-history.md#baseline86)
 - 2026-12-26 · [별 수집과 성장](dust-growth.md)과 [재화와 모험](currency-adventure.md)을 공개 86 기준으로 다시 정리 · [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 2026-12-26 · [9-1 첫 5분과 첫 보관](stellar-life-backlog.md#thread-9-1)에서 같은 종 두 친구의 인사와 자리 교대를 확인했다. 다음은 9-2다.
-- 2026-12-26 · [작은 쉼터의 기억](shelter-tutorial.md)을 공개 86 기준으로 다시 정리 · [이력 분리](shelter-tutorial-history.md)
-- 2026-12-26 · 새 디자인 변경은 [전체 변경 기록](log.md) 한 곳에 적기로 통일 · [디자인 변경 기록](design/changelog.md)은 지난 기록으로 분류
-- 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
