@@ -95,7 +95,7 @@
 | --- | --- |
 | Lv.100 이후 남는 골드와 반짝이로 살 수 있는 영구 외형 | [10-7](currency-adventure-history.md#economy107) |
 
-2026-12-26에 [결정된 제안](open-questions-history.md#proposals-decided) 가운데 선물에 필요한 탐험 1회 추천([8-6](ux-roadmap-history.md#ux-8-6))은 채택됐고 게임 반영 전이다. 부족한 골드 표시는 이미 게임에 있다. 반복 탐험의 보상([2-5](currency-adventure-history.md#repeat-economy-25))은 [바꾸지 않기로 했다](open-questions-history.md#decided-1226). 소수의 별과 생활하는 새 방향은 [차기 기획 백로그](stellar-life-backlog.md)에서 따로 검토한다.
+2026-12-26에 [결정된 제안](open-questions-history.md#proposals-decided) 가운데 선물에 필요한 탐험 1회 추천([8-6](ux-roadmap-history.md#ux-8-6))은 채택돼 [테스트판에 적용](sources-2026-12-21.md#trip-rest)했고 공개 전이다. 부족한 골드 표시는 이미 게임에 있다. 반복 탐험의 보상([2-5](currency-adventure-history.md#repeat-economy-25))은 [바꾸지 않기로 했다](open-questions-history.md#decided-1226). 소수의 별과 생활하는 새 방향은 [차기 기획 백로그](stellar-life-backlog.md)에서 따로 검토한다.
 
 ### 지켜볼 화면
 
