@@ -1,0 +1,5 @@
+390 same [2,2,[[1,"crumb",false,false],[2,"soot",false,false],[3,"soot",true,true]]] → [2,3,[[1,"crumb",false,false],[2,"soot",true,true],[3,"soot",false,false]]] OK
+320 new [3,2,[[1,"crumb",false,false],[2,"soot",false,false],[3,"pink",true,true]]] → [3,3,[[1,"crumb",false,false],[2,"soot",true,true],[3,"pink",false,false]]] OK
+430 before [2,2,[[1,"crumb",false,false],[2,"soot",false,false],[3,"soot",true,true]]] → [2,3,[[1,"crumb",false,false],[2,"soot",true,true],[3,"soot",false,false]]] OK
+375 free [3,2,[[1,"crumb",false,false],[2,"puddle",false,false],[3,"puff",true,true]]] → [3,3,[[1,"crumb",false,false],[2,"puddle",true,true],[3,"puff",false,false]]] OK
+page errors 0

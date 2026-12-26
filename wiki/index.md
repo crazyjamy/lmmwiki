@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-1 첫 5분과 첫 보관
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-2 기존 이용자의 30초
 
-**[새 스레드에서 9-1 이어가기](stellar-life-backlog.md#resume-9-1)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 9-2 이어가기](stellar-life-backlog.md#resume-9-2)** · 다음 비교 조건과 작업 범위
+
+**[9-1 · 첫 5분과 첫 보관](stellar-life-backlog.md#thread-9-1)** · [솔라와 첫 인사 HTML](../raw/2026-12-26-stellar-9-1/sky.html)
 
 **[8-8 · 성장과 장기 플레이 종합 검토](stellar-life-backlog.md#thread-8-8)** · [두 장면 이어 보기와 체험 수첩](../raw/2026-12-26-stellar-8-8/review.html)
 
@@ -183,6 +185,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [9-1 첫 5분과 첫 보관](stellar-life-backlog.md#thread-9-1)에서 같은 종 두 친구의 인사와 자리 교대를 확인했다. 다음은 9-2다.
 - 2026-12-26 · [작은 쉼터의 기억](shelter-tutorial.md)을 공개 86 기준으로 다시 정리 · [이력 분리](shelter-tutorial-history.md)
 - 2026-12-26 · 새 디자인 변경은 [전체 변경 기록](log.md) 한 곳에 적기로 통일 · [디자인 변경 기록](design/changelog.md)은 지난 기록으로 분류
 - 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
@@ -193,6 +196,5 @@
 - 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
 - 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
 - 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
-- 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

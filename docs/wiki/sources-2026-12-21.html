@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="stellar-9-1"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--첫-5분과-첫-보관-대조"><span class="heading-date">2026-12-26</span>첫 5분과 첫 보관 대조</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청 · 기준일·최종 수정일 2026-12-26 · <a href="stellar-life-backlog.html#thread-9-1">9-1 판단</a> · <a href="log.html#stellar-9-1">변경 기록</a></p>
+<ul>
+<li><strong>코드 확인</strong>　<a href="release-history-2026-12.html#public86">공개 86</a> <code>5a01264</code> 기준. <a href="https://github.com/crazyjamy/dustgame/blob/5a012642e878767268b0e8f931bd4432b78751a3/web/dust-engine.mjs">시작·탄생·쓰다듬기·교대</a>에서 솔라 #1, 빈 재료로 비용 0·1.4초, 방이 차면 자동 보관, 번호로 교대를 확인했다. <a href="https://github.com/crazyjamy/dustgame/blob/5a012642e878767268b0e8f931bd4432b78751a3/web/dust.mjs#L1614-L1625">결과 화면</a>은 첫 이야기 준비 분기가 먼저다. <a href="room-furniture.html#room-levels">방</a>은 1레벨 2자리와 보관 20자리다. <a href="https://github.com/crazyjamy/dustgame/blob/5a012642e878767268b0e8f931bd4432b78751a3/web/economy.mjs">생산</a>은 보관 중 정지한다. 서비스 플레이 검증은 하지 않았다.</li>
+<li><strong>시안 범위</strong>　<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-stellar-7-3/sky.html">7-3</a>의 배경·50종 SVG·얼굴과 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-stellar-8-1/life.js">8-1</a>의 기쁨 표현을 활용했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/pack.cjs">묶기</a>는 공개 커밋에서 모듈을 임시 추출한다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/stage.tpl">화면</a>과 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/life.js">상호작용</a>, 게임 함수를 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/sky.html">단일 HTML</a>에 넣었다. 시안 전용 로컬 저장을 쓴다. 손 흔들기와 개별 인사 기록은 제안이다. 조합은 단서만 보이며 전체 튜토리얼·확장·합치기·탐험은 범위 밖이다.</li>
+<li><strong>재현</strong>　시안 폴더에서 게임 저장소 절대 경로를 GAME 환경 변수로 지정하고 <code>node pack.cjs</code>, <code>node verify.cjs</code> 순으로 실행한다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/verify.cjs">검사</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/results.txt">결과</a>. 배열은 도감 종수, 방 선택 번호, 친구별 번호·종 ID·보관 여부·생산 정지 여부 순이다.</li>
+<li><strong>로컬 Chrome 터치 에뮬레이션</strong>　<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/320.png">320×568 새 종·동작 줄이기</a>, 375×667 자유 무작위, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/same.png">390×844 같은 종</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-1/430.png">430×932 보관 직전부터 교대</a> 네 경로 통과, 페이지 오류 0건. 보관 중 인사, 취소, 도감 50칸·선택·스크롤 복귀, #2와 #3 교대·새로고침·역교대를 검사했다. 같은 종 경로에서 가상 시간 65초 뒤 골드 수령과 장면별 저장 분리도 확인했다. 사람의 30초 만족도, 5분 도달률, 재탐색 시간, 실기기 성능은 미확인이다.</li>
+</ul>
+</details>
 <p><a id="shelter-guide"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--튜토리얼-규칙-재정리와-공개-86-대조"><span class="heading-date">2026-12-26</span>튜토리얼 규칙 재정리와 공개 86 대조</h3></summary>
 <ul>
