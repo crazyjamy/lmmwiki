@@ -1,0 +1,995 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-label="공개 92의 세 요정 몸짓 여덟 가지 대표 자세"><rect width="1000" height="440" rx="16" fill="#171b22"/><text x="120" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">인사</text><text x="235" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">기쁨</text><text x="350" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">설렘</text><text x="465" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">놀람</text><text x="580" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">수줍음</text><text x="695" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">졸림</text><text x="810" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">심심함</text><text x="925" y="32" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">뿌듯함</text><text x="32" y="112" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">모아</text><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="wave" x="74" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-28" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#996c86"/><stop offset=".44" stop-color="#cb898e" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#f7a989"/><stop offset=".92" stop-color="#ffc66c"/><stop offset="1" stop-color="#ffefac"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-28-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff3ad"/><stop offset=".38" stop-color="#ffc073"/><stop offset=".72" stop-color="#ec9e95" stop-opacity=".62"/><stop offset="1" stop-color="#f4879f" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-28-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff5bd"/><stop offset=".32" stop-color="#ffbd60"/><stop offset=".67" stop-color="#f3827c"/><stop offset="1" stop-color="#ffe59c"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-28-plume" x2=".2" y2="1">
+   <stop stop-color="#fff295"/><stop offset=".22" stop-color="#ffa16a"/><stop offset=".51" stop-color="#cc8e95"/><stop offset=".77" stop-color="#996c86"/><stop offset="1" stop-color="#ffa772"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-28-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#ffeea9"/><stop offset=".29" stop-color="#ffc46a"/>
+   <stop offset=".74" stop-color="#f98872"/><stop offset="1" stop-color="#ffc081"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 -1.2143204619823753) translate(22 43) rotate(-3.1606200495027625) scale(1 1) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-28-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(-21.68160478376391) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-15.318395216236091) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-28)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(-4) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-28-plume)">
+   <path d="M21.000 14.000C24.000 10.000 34.099 13.526 29.011 8.057C26.000 4.000 32.057 2.310 38.209 4.954S49.553 8.213 50.580 2.935C52.605 12.628 41.305 11.135 39.240 14.035S35.124 22.640 29.011 24.057Z"/>
+   <path d="M28.000 17.000C42.126 20.424 41.145 6.660 49.791 10.345Q51.734 12.179 50.734 14.179C46.946 10.050 45.991 18.327 41.145 21.660Q34.148 26.436 30.059 26.209Z"/>
+   <path d="M26.000 13.000Q37.178 12.857 31.039 7.214Q34.099 4.526 42.338 8.145Q34.099 6.526 36.151 10.752Q37.178 14.857 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-28)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-28-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(0.3834001588755457 -0.8916282764547574) translate(30 17) rotate(9.72685392496099) scale(1.172921847554862 1.259382771332293) translate(-30 -17)" opacity="1"/></g>
+<g data-joint="face" transform="translate(-0.65 0)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#431937" transform="translate(6 0) scale(1 1)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g><g transform="scale(1 1)"><g fill="#431937" transform="translate(6 0) scale(1 1)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g></g></g>
+   <g data-joint="fairy-base" style="display: inline;"><path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/></g><g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(0 0) translate(20.5 37.5) rotate(0) scale(0.6699999999999999 0.6699999999999999) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(-3.8907415699843955) scale(1.0830024868263337 1.1245037302395007) translate(-20.5 -37.5)" opacity="1"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-28-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 5.553234185454894 -2.1919999999999997 9.44049811527332 0.3460000000000001 13.883085463637233&#10;  C1.7622247147075376 16.362085463637232 -1.9377752852924626 16.362085463637232 -3.354 13.883085463637233&#10;  C-5.8919999999999995 9.44049811527332 -2.92 5.553234185454894 -2.92 0Z" transform="translate(4.986311136006188 29.214170199417048) rotate(-48.378423871033156)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 4.346208661144916 5.275618531296934 7.388554723946359 3.1246487558314175 10.865521652862292&#10;  C1.5910552007608396 13.34452165286229 -2.1089447992391603 13.34452165286229 -0.5753512441685826 10.865521652862292&#10;  C1.575618531296934 7.388554723946359 -2.92 4.346208661144916 -2.92 0Z" transform="translate(35.071185809054164 29.65913393455852) rotate(37.126307133798385)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-28-jelly)" opacity="0"/>
+  <circle r="1" fill="#fff6ad" opacity="1" transform="translate(52.34393653234795 8.177880307551916) rotate(-28) scale(0.9912941176470589)"/>
+ </g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="joy" x="189" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-29" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#a17787"/><stop offset=".44" stop-color="#daa88f" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#f9bf8c"/><stop offset=".92" stop-color="#ffd477"/><stop offset="1" stop-color="#fff1a5"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-29-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff4a6"/><stop offset=".38" stop-color="#ffd07d"/><stop offset=".72" stop-color="#f1b894" stop-opacity=".62"/><stop offset="1" stop-color="#f7a79c" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-29-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff5b2"/><stop offset=".32" stop-color="#ffcd6f"/><stop offset=".67" stop-color="#f6a383"/><stop offset="1" stop-color="#ffea9a"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-29-plume" x2=".2" y2="1">
+   <stop stop-color="#fff395"/><stop offset=".22" stop-color="#ffba76"/><stop offset=".51" stop-color="#daac95"/><stop offset=".77" stop-color="#a17787"/><stop offset="1" stop-color="#ffbe7c"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-29-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#fff0a3"/><stop offset=".29" stop-color="#ffd276"/>
+   <stop offset=".74" stop-color="#fba87c"/><stop offset="1" stop-color="#ffd087"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 -6.3758170720926834) translate(22 43) rotate(0) scale(0.9725897959183674 1.0548204081632653) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-29-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(9.781249517243165) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-46.78124951724317) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-29)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(2.5915102040816334) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-29-plume)">
+   <path d="M21.000 14.000C24.000 10.000 34.174 13.638 29.022 8.087C26.000 4.000 32.108 2.407 38.297 5.011S49.199 8.326 50.137 3.171C52.066 13.005 41.354 11.086 39.320 14.061S35.207 22.751 29.022 24.087Z"/>
+   <path d="M28.000 17.000C42.053 19.924 41.088 6.126 49.550 11.163Q51.465 13.297 50.465 15.297C46.781 10.139 45.848 18.238 41.088 21.126Q34.143 26.167 30.059 26.159Z"/>
+   <path d="M26.000 13.000Q37.269 12.938 31.077 7.292Q34.174 4.638 42.363 8.059Q34.174 6.638 36.239 10.852Q37.269 14.938 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-29)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-29-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(0.6629477233886717 -1.5417388916015622) translate(30 17) rotate(16.818969726562496) scale(1.2990039062499998 1.4485058593749998) translate(-30 -17)" opacity="1"/></g>
+<g data-joint="face" transform="translate(0 0)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3 0Q6 -6 9 0" stroke="#431937" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3 0Q6 -6 9 0" stroke="#431937" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+   <g data-joint="fairy-base" style="display: inline;"><path d="M18 28Q20 29 22.5 28C22.5 32 18 32 18 28" fill="#6b203e"/>
+  <path d="M19 30.4Q20 29.4 21.6 30.4Q20 32 19 30.4" fill="#fa7085"/></g><g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(0 0) translate(20.5 37.5) rotate(0) scale(1.2491836734693877 1.2491836734693877) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(-6.727587890624999) scale(1.143521875 1.2152828125) translate(-20.5 -37.5)" opacity="1"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-29-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 6.518687921169762 -2.1919999999999997 11.081769465988595 0.3460000000000001 16.296719802924404&#10;  C1.5524740013798228 18.775719802924403 -2.1475259986201776 18.775719802924403 -3.354 16.296719802924404&#10;  C-5.8919999999999995 11.081769465988595 -2.92 6.518687921169762 -2.92 0Z" transform="translate(6.1 25) rotate(-35.26576765934564)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 6.518687921169762 5.8919999999999995 11.081769465988595 3.354 16.296719802924404&#10;  C2.1475259986201776 18.775719802924403 -1.5524740013798228 18.775719802924403 -0.3460000000000001 16.296719802924404&#10;  C2.1919999999999997 11.081769465988595 -2.92 6.518687921169762 -2.92 0Z" transform="translate(37.9 25) rotate(35.265767659345634)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-29-jelly)" opacity="0.2207506448979818" transform="translate(50.30638309629901 -3.228720088427228) rotate(-28) scale(0.4272751019337084)"/>
+  <circle r="1" fill="#fff6ad" opacity="1" transform="translate(53.11479213761169 8.05523408812585) rotate(-28) scale(1.0301176470588236)"/>
+ </g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="eager" x="304" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-30" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#a26c8b"/><stop offset=".44" stop-color="#dc849d" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#fa9a9a"/><stop offset=".92" stop-color="#ffad86"/><stop offset="1" stop-color="#ffc9b1"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-30-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#ffcbb2"/><stop offset=".38" stop-color="#ffa98b"/><stop offset=".72" stop-color="#f293a1" stop-opacity=".62"/><stop offset="1" stop-color="#f783a8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-30-jelly" x2=".8" y2="1">
+   <stop stop-color="#ffccbd"/><stop offset=".32" stop-color="#ffa77f"/><stop offset=".67" stop-color="#f78091"/><stop offset="1" stop-color="#ffc2a7"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-30-plume" x2=".2" y2="1">
+   <stop stop-color="#ffcaa2"/><stop offset=".22" stop-color="#ff9485"/><stop offset=".51" stop-color="#dd88a2"/><stop offset=".77" stop-color="#a26c8b"/><stop offset="1" stop-color="#ff998a"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-30-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#ffc8af"/><stop offset=".29" stop-color="#ffac85"/>
+   <stop offset=".74" stop-color="#fb848a"/><stop offset="1" stop-color="#ffa995"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 -2.0149342170506457) translate(22 43) rotate(0) scale(1 1) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-30-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(-1.2245488520154086) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-35.77545114798459) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-30)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(3) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-30-plume)">
+   <path d="M21.000 14.000C24.000 10.000 34.058 13.354 28.996 8.025C26.000 4.000 32.018 2.185 38.192 4.771S49.657 9.005 50.682 3.854C52.702 13.663 41.325 11.069 39.235 13.877S35.086 22.451 28.996 24.025Z"/>
+   <path d="M28.000 17.000C42.387 21.395 41.374 7.548 50.259 11.009Q52.212 12.649 51.212 14.649C47.358 11.079 46.377 19.405 41.374 22.548Q34.184 26.612 30.053 26.200Z"/>
+   <path d="M26.000 13.000Q37.153 12.663 31.005 7.119Q34.058 4.354 42.371 8.147Q34.058 6.354 36.117 10.554Q37.153 14.663 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-30)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-30-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(0.6871194821956598 -1.597952284175953) translate(30 17) rotate(17.43220673646494) scale(1.3099058975371545 1.4648588463057317) translate(-30 -17)" opacity="1"/></g>
+<g data-joint="face" transform="translate(0 -0.75)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#431937" transform="translate(6 0) scale(1 1.12)"><circle r="3.1"/><path d="M0 -2.4L.5 -.55 2 0 .5 .55 0 2.2 -.5 .55 -2 0 -.5 -.55Z" fill="#fffac2"/></g></g><g transform="scale(1 1)"><g fill="#431937" transform="translate(6 0) scale(1 1.12)"><circle r="3.1"/><path d="M0 -2.4L.5 -.55 2 0 .5 .55 0 2.2 -.5 .55 -2 0 -.5 -.55Z" fill="#fffac2"/></g></g></g></g>
+   <g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><path d="M-2.1 3Q0 4 2.1 3Q0 8 -2.1 3" fill="#431937"/></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(0 0) translate(20.5 37.5) rotate(0) scale(0.6699999999999999 0.6699999999999999) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(-6.972882694585977) scale(1.1487548308178341 1.2231322462267513) translate(-20.5 -37.5)" opacity="1"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-30-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.6574266928806374 -1.0721189124957458 6.217625377897084 0.7626999395364666 9.143566732201593&#10;  C2.3172478211938645 11.622566732201594 -1.3827521788061357 11.622566732201594 -2.9373000604635333 9.143566732201593&#10;  C-4.7721189124957455 6.217625377897084 -2.92 3.6574266928806374 -2.92 0Z" transform="translate(11.5 30.076918916037666) rotate(-26.7622712551767)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 2.910743954477669 4.226293830723176 4.948264722612038 2.734202355617926 7.276859886194172&#10;  C1.1457361315896093 9.755859886194173 -2.554263868410391 9.755859886194173 -0.9657976443820742 7.276859886194172&#10;  C0.5262938307231759 4.948264722612038 -2.92 2.910743954477669 -2.92 0Z" transform="translate(30 31.123081083962337) rotate(14.246702558054675)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-30-jelly)" opacity="0.012740740740740768" transform="translate(44.72205397853342 7.056845796975992) rotate(-28) scale(0.3876789077333334)"/>
+  <circle r="1" fill="#fff6ad" opacity="0.9617341746387134" transform="translate(55.86854040412762 11.086195056355693) rotate(-28) scale(0.9172589839681035)"/>
+ </g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="surprise" x="419" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-31" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#a0768e"/><stop offset=".44" stop-color="#d7a7a8" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#f9bfa5"/><stop offset=".92" stop-color="#ffd58f"/><stop offset="1" stop-color="#fff4bf"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-31-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#fff7c0"/><stop offset=".38" stop-color="#ffd194"/><stop offset=".72" stop-color="#f0b7ae" stop-opacity=".62"/><stop offset="1" stop-color="#f6a5b5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-31-jelly" x2=".8" y2="1">
+   <stop stop-color="#fff8cd"/><stop offset=".32" stop-color="#ffce86"/><stop offset=".67" stop-color="#f6a19b"/><stop offset="1" stop-color="#ffecb4"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-31-plume" x2=".2" y2="1">
+   <stop stop-color="#fff6ae"/><stop offset=".22" stop-color="#ffb98d"/><stop offset=".51" stop-color="#d8aaae"/><stop offset=".77" stop-color="#a0768e"/><stop offset="1" stop-color="#ffbe93"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-31-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#fff3bd"/><stop offset=".29" stop-color="#ffd38d"/>
+   <stop offset=".74" stop-color="#faa693"/><stop offset="1" stop-color="#ffd19f"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 -1.0370125742738172) translate(22 43) rotate(0) scale(1.0027036868456987 0.9945926263086027) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-31-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(-11.304481869954852) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-25.695518130045148) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-31)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(2) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-31-plume)">
+   <path d="M21.000 14.000C24.000 10.000 34.167 13.658 29.019 8.080C26.000 4.000 32.100 2.404 38.311 5.091S49.442 7.696 50.433 2.336C52.421 11.953 41.403 11.182 39.344 14.152S35.203 22.784 29.019 24.080Z"/>
+   <path d="M28.000 17.000C42.128 20.148 41.152 6.368 49.732 10.731Q51.663 12.698 50.663 14.698C46.918 10.085 45.971 18.269 41.152 21.368Q34.157 26.293 30.061 26.183Z"/>
+   <path d="M26.000 13.000Q37.276 13.006 31.070 7.284Q34.167 4.658 42.427 8.143Q34.167 6.658 36.239 10.901Q37.276 15.006 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-31)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-31-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(0.19765405381944445 -0.4596605902777778) translate(30 17) rotate(5.014479166666667) scale(1.0891462962962963 1.1337194444444445) translate(-30 -17)" opacity="1"/></g>
+<g data-joint="face" transform="translate(0 -0.7)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#431937" transform="translate(6 0) scale(1.14 1.35)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g><g transform="scale(1 1)"><g fill="#431937" transform="translate(6 0) scale(1.14 1.35)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g></g></g>
+   <g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><ellipse cy="4" rx="1.4" ry="1.7" fill="#431937"/></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(0 0) translate(20.5 37.5) rotate(0) scale(0.6699999999999999 0.6699999999999999) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(-2.0057916666666666) scale(1.0427902222222223 1.0641853333333333) translate(-20.5 -37.5)" opacity="1"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-31-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.282154055254967 -0.7977946143913806 5.579661893933444 0.8647740969706491 8.205385138137418&#10;  C2.434439843185257 10.684385138137419 -1.2655601568147432 10.684385138137419 -2.835225903029351 8.205385138137418&#10;  C-4.497794614391381 5.579661893933444 -2.92 3.282154055254967 -2.92 0Z" transform="translate(17 30) rotate(6.340191745909909)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.684922359499622 4.792218244794224 6.264368011149357 2.9447788817838974 9.212305898749054&#10;  C1.391217594021618 11.691305898749054 -2.3087824059783824 11.691305898749054 -0.7552211182161028 9.212305898749054&#10;  C1.0922182447942235 6.264368011149357 -2.92 3.684922359499622 -2.92 0Z" transform="translate(23.5 30) rotate(-26.56505117707799)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-31-jelly)" opacity="0.11162988349308534" transform="translate(50.98946941051569 -3.1938491347291507) rotate(-28) scale(0.36021743606237216)"/>
+  <circle r="1" fill="#fff6ad" opacity="1" transform="translate(54.52278977050721 12.366363297149583) rotate(-28) scale(1.0184705882352942)"/>
+ </g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="shy" x="534" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-32" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#a06d87"/><stop offset=".44" stop-color="#d78a93" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#f9a290"/><stop offset=".92" stop-color="#ffb879"/><stop offset="1" stop-color="#ffd8aa"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-32-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#ffdaab"/><stop offset=".38" stop-color="#ffb47f"/><stop offset=".72" stop-color="#f09a98" stop-opacity=".62"/><stop offset="1" stop-color="#f688a0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-32-jelly" x2=".8" y2="1">
+   <stop stop-color="#ffdbb7"/><stop offset=".32" stop-color="#ffb171"/><stop offset=".67" stop-color="#f68486"/><stop offset="1" stop-color="#ffd09e"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-32-plume" x2=".2" y2="1">
+   <stop stop-color="#ffd999"/><stop offset=".22" stop-color="#ff9c78"/><stop offset=".51" stop-color="#d88e99"/><stop offset=".77" stop-color="#a06d87"/><stop offset="1" stop-color="#ffa17e"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-32-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#ffd6a8"/><stop offset=".29" stop-color="#ffb778"/>
+   <stop offset=".74" stop-color="#fa897e"/><stop offset="1" stop-color="#ffb48a"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 0.010519876734430333) translate(22 43) rotate(-3) scale(1 1) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-32-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(-17.089994258863793) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-19.910005741136207) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-32)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(-5) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-32-plume)">
+   <path d="M21.000 14.000C24.000 10.000 33.890 13.092 28.973 7.981C26.000 4.000 31.910 2.008 37.913 4.386S49.411 9.559 50.476 4.633C52.541 14.689 40.992 10.691 38.934 13.481S34.887 22.150 28.973 23.981Z"/>
+   <path d="M28.000 17.000C42.394 22.245 41.349 8.165 50.669 13.805Q52.681 15.571 51.681 17.571C47.595 13.250 46.560 21.316 41.349 23.165Q34.077 26.391 30.005 26.076Z"/>
+   <path d="M26.000 13.000Q36.899 12.298 30.927 6.986Q33.890 4.092 42.030 7.803Q33.890 6.092 35.890 10.220Q36.899 14.298 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-32)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-32-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(0.23949800926267986 -0.5569721145643718) translate(30 17) rotate(6.076059431611329) scale(1.108018834339757 1.1620282515096354) translate(-30 -17)" opacity="1"/></g>
+<g data-joint="face" transform="translate(1 0)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#431937" transform="translate(7.6 0) scale(0.82 0.68)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g><g transform="scale(1 1)"><g fill="#431937" transform="translate(4.4 0) scale(0.82 0.68)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g></g></g>
+   <g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><path d="M-1.7 3q1.7 2 3.4 0" stroke="#431937" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(0 0) translate(20.5 37.5) rotate(0) scale(0.6699999999999999 0.6699999999999999) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(-2.4304237726445312) scale(1.0518490404830834 1.077773560724625) translate(-20.5 -37.5)" opacity="1"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-32-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 4.684101909794426 -1.8226184960597247 7.962973246650524 0.48344428053591626 11.710254774486064&#10;  C2.009011436543707 14.189254774486063 -1.6909885634562931 14.189254774486063 -3.216555719464084 11.710254774486064&#10;  C-5.522618496059724 7.962973246650524 -2.92 4.684101909794426 -2.92 0Z" transform="translate(14 26.6) rotate(-9.16234704572171)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 2.4739651739138493 3.907008542131024 4.2057407956535435 2.615398527304567 6.184912934784623&#10;  C0.9976002754756356 8.663912934784623 -2.7023997245243647 8.663912934784623 -1.0846014726954332 6.184912934784623&#10;  C0.2070085421310237 4.2057407956535435 -2.92 2.4739651739138493 -2.92 0Z" transform="translate(28.7 32) rotate(5.710593137499636)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-32-jelly)" opacity="1" transform="translate(41.73624866750653 -0.9314652320207526) rotate(-28) scale(0.9944000000000001)"/>
+  <circle r="1" fill="#fff6ad" opacity="0.026950418768045603" transform="translate(54.75875063004844 6.665564188233198) rotate(-28) scale(0.30777625587177687)"/>
+ </g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="sleep" x="649" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-33" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#956a8c"/><stop offset=".44" stop-color="#b57da3" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#d696a0"/><stop offset=".92" stop-color="#dcac89"/><stop offset="1" stop-color="#dccbba"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-33-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#dccebb"/><stop offset=".38" stop-color="#dca88f"/><stop offset=".72" stop-color="#ce8ea8" stop-opacity=".62"/><stop offset="1" stop-color="#d47cb0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-33-jelly" x2=".8" y2="1">
+   <stop stop-color="#dccfc7"/><stop offset=".32" stop-color="#dca581"/><stop offset=".67" stop-color="#d37896"/><stop offset="1" stop-color="#dcc3ae"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-33-plume" x2=".2" y2="1">
+   <stop stop-color="#dccda9"/><stop offset=".22" stop-color="#dc9088"/><stop offset=".51" stop-color="#b581a9"/><stop offset=".77" stop-color="#956a8c"/><stop offset="1" stop-color="#dc948e"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-33-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#dccab8"/><stop offset=".29" stop-color="#dcaa88"/>
+   <stop offset=".74" stop-color="#d87d8e"/><stop offset="1" stop-color="#dca89a"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 0.2207225597017426) translate(22 43) rotate(0) scale(1.0275 0.945) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-33-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(-14.066218544576378) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-22.93378145542362) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-33)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(-8) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-33-plume)">
+   <path d="M21.000 14.000C24.000 10.000 34.016 13.164 28.995 8.009C26.000 4.000 31.999 2.081 38.080 4.399S49.346 8.814 50.365 3.769C52.381 13.703 41.150 10.599 39.102 13.466S35.028 22.215 28.995 24.009Z"/>
+   <path d="M28.000 17.000C42.220 21.391 41.209 7.441 50.189 12.324Q52.168 14.138 51.168 16.138C47.227 11.843 46.232 19.990 41.209 22.441Q34.093 26.326 30.025 26.097Z"/>
+   <path d="M26.000 13.000Q37.061 12.334 30.995 7.049Q34.016 4.164 42.175 7.662Q34.016 6.164 36.043 10.272Q37.061 14.334 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-33)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-33-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(-0.32637 0.759) translate(30 17) rotate(-8.280000000000001) scale(0.8528 0.7792) translate(-30 -17)" opacity="0.54"/></g>
+<g data-joint="face" transform="translate(0 0.4)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3.8 0Q6 3.6 8.2 0" stroke="#431937" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3.8 0Q6 3.6 8.2 0" stroke="#431937" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+   <g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><ellipse cy="4" rx="1.1" ry=".85" fill="#431937"/></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(1.8000000000000007 0) translate(20.5 37.5) rotate(0) scale(0.6699999999999999 0.6699999999999999) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(3.312) scale(0.929344 0.8940159999999999) translate(-20.5 -37.5)" opacity="0.7792"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-33-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 4.904840418364227 -1.9839783458242501 8.338228711219186 0.4234034062049301 12.262101045910567&#10;  C1.944324285948517 14.741101045910568 -1.7556757140514831 14.741101045910568 -3.27659659379507 12.262101045910567&#10;  C-5.683978345824251 8.338228711219186 -2.92 4.904840418364227 -2.92 0Z" transform="translate(13.49381723032613 26.129637077255403) rotate(-11.01903485565176)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.67664256 2.6669888000000004 1.1502923520000001 2.6097056000000003 1.6916064&#10;  C2.2444573313814846 5.143124800000001 -2.907062668618516 5.143124800000001 -2.5418144000000003 1.6916064&#10;  C-2.4845312 1.1502923520000001 -2.92 0.67664256 -2.92 0Z" transform="translate(25 39) rotate(-49.68)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-33-jelly)" opacity="0.2592592592592597" transform="translate(40.544486382548804 5.8826769871470574) rotate(-28) scale(0.555786666666667)"/>
+  <circle r="1" fill="#fff6ad" opacity="0.8455842216989886" transform="translate(53.8579857372225 8.287140706932766) rotate(-28) scale(0.831772655683105)"/>
+ </g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="bored" x="764" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-34" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#94708a"/><stop offset=".44" stop-color="#b6949d" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#deb099"/><stop offset=".92" stop-color="#e5ca7f"/><stop offset="1" stop-color="#e5eeb8"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-34-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#e5f2b8"/><stop offset=".38" stop-color="#e5c585"/><stop offset=".72" stop-color="#d4a7a3" stop-opacity=".62"/><stop offset="1" stop-color="#db92ac" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-34-jelly" x2=".8" y2="1">
+   <stop stop-color="#e5f3c7"/><stop offset=".32" stop-color="#e5c275"/><stop offset=".67" stop-color="#da8d8d"/><stop offset="1" stop-color="#e5e5aa"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-34-plume" x2=".2" y2="1">
+   <stop stop-color="#e5f1a3"/><stop offset=".22" stop-color="#e5a97d"/><stop offset=".51" stop-color="#b798a3"/><stop offset=".77" stop-color="#94708a"/><stop offset="1" stop-color="#e5af84"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-34-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#e5edb5"/><stop offset=".29" stop-color="#e5c87d"/>
+   <stop offset=".74" stop-color="#df9384"/><stop offset="1" stop-color="#e5c592"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 -1.2257949631227338) translate(22 43) rotate(0) scale(1 1) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-34-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(-3.869866470572722) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-33.130133529427276) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-34)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(-2.280426025390626) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-34-plume)">
+   <path d="M21.000 14.000C24.000 10.000 34.109 13.519 29.011 8.056C26.000 4.000 32.062 2.306 38.218 4.940S49.341 8.120 50.324 2.844C52.299 12.543 41.293 11.111 39.244 14.018S35.135 22.631 29.011 24.056Z"/>
+   <path d="M28.000 17.000C42.146 20.445 41.169 6.684 49.715 10.265Q51.635 12.076 50.635 14.076C46.924 10.026 45.982 18.316 41.169 21.684Q34.161 26.447 30.060 26.210Z"/>
+   <path d="M26.000 13.000Q37.190 12.846 31.042 7.210Q34.109 4.519 42.313 8.116Q34.109 6.519 36.163 10.742Q37.190 14.846 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-34)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-34-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(0.3184967137005004 -0.740690031861629) translate(30 17) rotate(8.080254893035953) scale(1.1436489758761947 1.215473463814292) translate(-30 -17)" opacity="1"/></g>
+<g data-joint="face" transform="translate(-0.587019230769231 -1.1507396449704133)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#431937" transform="translate(7.6 0) scale(0.82 0.68)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g><g transform="scale(1 1)"><g fill="#431937" transform="translate(4.4 0) scale(0.82 0.68)"><circle r="3.1"/><circle cx="-.85" cy="-1" r="1.12" fill="white"/><circle cx="1.2" cy="1" r=".5" fill="#ffdf94"/></g></g></g></g>
+   <g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.42"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><path d="M-1.2 3.6h2.4" stroke="#431937" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(-3.91346153846154 -18.470630758612813) translate(20.5 37.5) rotate(60.57692307692305) scale(0.7520105034641966 0.7520105034641966) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(-5.252165680473369) scale(1.1120462011834318 1.1680693017751478) translate(-20.5 -37.5)" opacity="1"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-34-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.5750715217900415 0.8739792483221409 2.6776215870430704 1.613780233932066 3.9376788044751034&#10;  C3.228306302171701 6.68760110059136 -0.8760553338227126 6.68760110059136 -2.4905814020623476 3.9376788044751034&#10;  C-3.2303823876722726 2.6776215870430704 -2.92 1.5750715217900415 -2.92 0Z" transform="translate(10.724201202392576 38) rotate(-62.23689647322085)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.6200000000000001 2.66 1.054 2.66 1.55&#10;  C2.66 5.114400000000001 -2.66 5.114400000000001 -2.66 1.55&#10;  C-2.66 1.054 -2.92 0.6200000000000001 -2.92 0Z" transform="translate(26.5 38) rotate(-34)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-34-jelly)" opacity="0"/>
+  <circle r="1" fill="#fff6ad" opacity="1" transform="translate(53.81217696393316 9.644382662683237) rotate(-28) scale(0.9893529411764707)"/>
+ </g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="fairy" data-moa-rig="" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="proud" x="879" y="60" width="92" height="85.42857142857143" overflow="visible"> <defs>
+  <radialGradient id="fairy-fairy-35" cx="54%" cy="47%" r="57%">
+   <stop stop-color="#a06f7e"/><stop offset=".44" stop-color="#d88f72" class="moa-warm" style="--moa-base:#c37b89;--moa-gold:#ca704d"/><stop offset=".76" stop-color="#f9a76f"/><stop offset=".92" stop-color="#ffbd59"/><stop offset="1" stop-color="#ffdc89"/>
+  </radialGradient>
+  <radialGradient id="fairy-fairy-35-glow" cx="45%" cy="87%" r="72%">
+   <stop stop-color="#ffdf89"/><stop offset=".38" stop-color="#ffb95e"/><stop offset=".72" stop-color="#f1a077" stop-opacity=".62"/><stop offset="1" stop-color="#f78e7f" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fairy-fairy-35-jelly" x2=".8" y2="1">
+   <stop stop-color="#ffe096"/><stop offset=".32" stop-color="#ffb650"/><stop offset=".67" stop-color="#f68a65"/><stop offset="1" stop-color="#ffd47d"/>
+  </linearGradient>
+  <linearGradient id="fairy-fairy-35-plume" x2=".2" y2="1">
+   <stop stop-color="#ffde78"/><stop offset=".22" stop-color="#ffa257"/><stop offset=".51" stop-color="#d99378"/><stop offset=".77" stop-color="#a06f7e"/><stop offset="1" stop-color="#ffa65d"/>
+  </linearGradient>
+  <radialGradient id="fairy-fairy-35-arm" cx="34%" cy="16%" r="94%">
+   <stop stop-color="#ffdb87"/><stop offset=".29" stop-color="#ffbc57"/>
+   <stop offset=".74" stop-color="#fa8f5d"/><stop offset="1" stop-color="#ffb969"/>
+  </radialGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g class="fairy-attitude"><g class="moa-rest">
+ <g data-joint="body" transform="translate(0 -2.475699319270195) translate(22 43) rotate(3) scale(0.979 1.042) translate(-22 -43)">
+  <g fill="url(#fairy-fairy-35-jelly)">
+   <g data-joint="footL" transform="translate(20 44) rotate(-13.990033691939365) scale(1 1) translate(-20 -44)"><ellipse cx="20" cy="46" rx="2.8" ry="4.1"/></g>
+   <g data-joint="footR" transform="translate(28 44) rotate(-23.009966308060633) scale(1 1) translate(-28 -44)"><ellipse cx="28" cy="45" rx="2.7" ry="3.9"/></g>
+   <path data-joint="torso" d="M15 39Q15 33 22 32C31 32 36 44 26 46Q15 48 15 39Z" fill="url(#fairy-fairy-35)"/>
+  </g>
+  <g data-joint="head" transform="translate(22 32) rotate(-4.481481481481484) scale(1 1) translate(-22 -32)">
+  <g class="moa-tail"><g class="guide-follow"><g data-joint="moa-tail" fill="url(#fairy-fairy-35-plume)">
+   <path d="M21.000 14.000C24.000 10.000 34.014 13.299 28.991 8.017C26.000 4.000 31.989 2.147 38.125 4.730S49.587 9.412 50.618 4.312C52.643 14.169 41.246 11.093 39.162 13.852S35.035 22.394 28.991 24.017Z"/>
+   <path d="M28.000 17.000C42.366 21.663 41.351 7.767 50.273 11.579Q52.230 13.222 51.230 15.222C47.359 11.579 46.373 19.866 41.351 22.767Q34.159 26.602 30.045 26.183Z"/>
+   <path d="M26.000 13.000Q37.090 12.611 30.984 7.090Q34.014 4.299 42.291 8.204Q34.014 6.299 36.060 10.499Q37.090 14.611 26.000 16.000Z" fill="#ffc976" stroke="none"/>
+  </g></g></g>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-35)"/>
+  <ellipse cx="22" cy="23.5" rx="17.4" ry="14.8" fill="url(#fairy-fairy-35-glow)" stroke="#fff3ae" stroke-opacity=".35" stroke-width=".25"/>
+  <path d="M8 20Q14 10 28 12C20 13 22 18 12 19Q17 16 17 15Z" fill="#ffca69" opacity=".65"/>
+  <ellipse cx="14" cy="13.4" rx="4.2" ry="1.2" transform="rotate(-26 14 13.4)" fill="#fff9d5"/>
+  <ellipse class="fairy-sheen" cx="19" cy="12" rx="3.1" ry=".9" fill="#fff" opacity=".26"/>
+  <g fill="#fffac1"><circle cx="8" cy="19" r=".8"/><circle cx="24" cy="14" r=".56"/><circle cx="34" cy="16" r=".5"/><path class="moa-glint" data-joint="twinkle" d="M30 14L30.6 16.4L33 17L30.6 17.5L30 20L29.4 17.5L27 17L29.4 16.4Z" transform="translate(0.5640181726393044 -1.311670168928615) translate(30 17) rotate(14.309129115584891) scale(1.254384517610398 1.381576776415597) translate(-30 -17)" opacity="1"/></g>
+<g data-joint="face" transform="translate(0 -0.7)">
+   <g transform="translate(20.25 25)"><g class="fairy-eyes" data-joint="fairy-eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3 0Q6 -4 9 0" stroke="#431937" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3 0Q6 -4 9 0" stroke="#431937" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+   <g class="fairy-expression" data-joint="fairy-expression" transform="translate(20.25 25)"><g transform="scale(-1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><g transform="scale(1 1)"><circle cx="10" cy="4" r="2.35" fill="#ff657f" opacity="0.64"/><g fill="#fff2b2"><circle cx="8.8" cy="3.8" r=".55"/><circle cx="11" cy="4.7" r=".58"/><circle cx="11.5" cy="2.85" r=".42"/></g></g><path d="M-2 3Q0 5.6 2 3" stroke="#431937" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></g>
+  <g class="moa-star" data-joint="moa-star" transform="translate(0 0) translate(20.5 37.5) rotate(0) scale(1.16 1.16) translate(-20.5 -37.5) translate(0 0) translate(20.5 37.5) rotate(-5.723651646233956) scale(1.1221045684529911 1.1831568526794867) translate(-20.5 -37.5)" opacity="1"><path d="M20.5 33L22 36L25 37.5L22 39L20.5 42L19 39L16 37.5L19 36Z" fill="#fffce0" stroke="#ffcc55" stroke-width=".45"/></g>
+ <g fill="url(#fairy-fairy-35-arm)" stroke="none">
+  <g class="moa-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.6200000000000001 2.4536000000000002 1.054 2.5832 1.55&#10;  C3.5145432258064515 5.114400000000001 -1.8054567741935486 5.114400000000001 -2.7368 1.55&#10;  C-2.8664 1.054 -2.92 0.6200000000000001 -2.92 0Z" transform="translate(14.7 40) rotate(32)"/></g><g class="moa-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.6217631692419657 2.865388481390816 1.0569973877113417 2.733129449221609 1.5544079231049142&#10;  C1.7872421410062707 5.111777916554175 -3.522265311903073 5.111777916554175 -2.5763780036877346 1.5544079231049142&#10;  C-2.444118971518528 1.0569973877113417 -2.92 0.6217631692419657 -2.92 0Z" transform="translate(30 40) rotate(-31.037761854628865)"/></g>
+ </g></g></g></g></g></g>
+ <g data-joint="drifting-lights" opacity="1">
+  <ellipse rx="1.45" ry="1.05" fill="url(#fairy-fairy-35-jelly)" opacity="0.21599999999999944" transform="translate(43.36434857056886 2.4650314593943716) rotate(-28) scale(0.5262662143999995)"/>
+  <circle r="1" fill="#fff6ad" opacity="0.8634743857245015" transform="translate(55.01061518876382 8.515175381662328) rotate(-28) scale(0.844375489538301)"/>
+ </g></svg><text x="32" y="242" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">루미</text><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="wave" x="74" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-36" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#635da6"/><stop offset=".43" stop-color="#635da6"/><stop offset=".79" stop-color="#89deff" class="lumi-light"/><stop offset="1" stop-color="#f0feff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-36-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f0feff"/><stop offset=".45" stop-color="#89deff" class="lumi-light"/><stop offset="1" stop-color="#89deff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-36-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f7feff"/><stop offset=".4" stop-color="#97e5ff"/><stop offset="1" stop-color="#828fde"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-36-ring" x2="1" y2="0"><stop stop-color="#b8a1ff"/><stop offset=".45" stop-color="#fff1ce"/><stop offset="1" stop-color="#ffc8eb"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -2.023867436637292) translate(23 43) rotate(-4) scale(1 1) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-36-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 1.712897980979891 18.655150323867044 -1.287102019020109 21.655150323867044&#10;    C-4.287102019020111 30.034472155456182 5.090706950109543 38 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 45.1700173679683 18.89996368515719 48.1700173679683 21.89996368515719&#10;    C51.1700173679683 30.151982568875454 41.848409031343515 38 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-36)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(15.282535447045962) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(-14.282535447045962) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(-3) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-36)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-36-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(0.5692911449970224 -1.3239328953419125) translate(37 13.5) rotate(9.72685392496099) scale(1.172921847554862 1.259382771332293) translate(-37 -13.5)" opacity="1"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23.65 25)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1 1)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><circle cx="0.52" cy="-1.16" r=".89" fill="#fff"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1 1)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><circle cx="-0.52" cy="-1.16" r=".89" fill="#fff"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g></g><g data-joint="mouth" display="inline"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/><path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-36-light)" opacity="0"><path d="M8 31 Q4 45 8 43 Q5 36 8 31Z"/><path d="M38 31 Q42 45 38 43 Q41 36 38 31Z"/></g>
+  <g fill="url(#fairy-keeper-36-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.6556374545304129 2.5400738116152954 1.1145836727017018 2.578116789776839 1.639093636326032&#10;  C2.8308773280320514 5.123979077285644 -2.3704442256390115 5.123979077285644 -2.6232047638942237 1.639093636326032&#10;  C-2.6612477420557674 1.1145836727017018 -2.92 0.6556374545304129 -2.92 0Z" transform="translate(19 37) rotate(31.09887450304572)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.3257907287585335 4.529693022722488 5.653844238889507 2.8470950782223214 8.314476821896333&#10;  C1.2793625280548668 10.793476821896334 -2.4206374719451333 10.793476821896334 -0.852904921777679 8.314476821896333&#10;  C0.8296930227224877 5.653844238889507 -2.92 3.3257907287585335 -2.92 0Z" transform="translate(33.06283367774274 30.785316930880747) rotate(26.31616659326219)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="1" transform="translate(44.4375560830163 10.015748031496065) scale(1.05)"/><circle r=".92" opacity="0.04046843613848911" transform="translate(39.512533466532844 15.653543307086615) scale(0.33035132710386683)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="joy" x="189" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-37" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#7f79a5"/><stop offset=".43" stop-color="#7f79a5"/><stop offset=".79" stop-color="#ace5ff" class="lumi-light"/><stop offset="1" stop-color="#f1fdff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-37-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f1fdff"/><stop offset=".45" stop-color="#ace5ff" class="lumi-light"/><stop offset="1" stop-color="#ace5ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-37-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f8fdff"/><stop offset=".4" stop-color="#b6eaff"/><stop offset="1" stop-color="#a7aede"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-37-ring" x2="1" y2="0"><stop stop-color="#cdbaff"/><stop offset=".45" stop-color="#fff3ce"/><stop offset="1" stop-color="#ffd6eb"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -3.7893005623313427) translate(23 43) rotate(0) scale(1 1) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-37-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 -0.1342078491569847 15.12301995176267 -3.1342078491569847 18.12301995176267&#10;    C-6.1342078491569865 28.339049576846083 4.130211918438368 38 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 46.706565704257606 16.017180800188648 49.706565704257606 19.017180800188648&#10;    C52.706565704257606 28.76824678409055 42.647414166213956 38 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-37)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(21.866526135196153) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(-20.866526135196153) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(-4.9486638981523665) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-37)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-37-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(0.9882737011993211 -2.298310933021677) translate(37 13.5) rotate(16.885549711995992) scale(1.3001875504354843 1.4502813256532265) translate(-37 -13.5)" opacity="1"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23 25)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3.7 .25Q6 -4.2 8.3 .25" stroke="#301d4d" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3.7 .25Q6 -4.2 8.3 .25" stroke="#301d4d" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.7"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.7"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g></g><g data-joint="mouth" display="inline"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/><path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-37-light)" opacity="0"><path d="M8 31 Q4 45 8 43 Q5 36 8 31Z"/><path d="M38 31 Q42 45 38 43 Q41 36 38 31Z"/></g>
+  <g fill="url(#fairy-keeper-37-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.4718564886510597 1.0304296399827726 2.5021560307068014 1.697364677879814 3.679641221627649&#10;  C3.2856044893190157 6.483705712672251 -0.899566392837106 6.483705712672251 -2.487806204276308 3.679641221627649&#10;  C-3.1547412421733494 2.5021560307068014 -2.92 1.4718564886510597 -2.92 0Z" transform="translate(20.3 35) rotate(34.87378639017218)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.4441248134482914 3.134639657505555 2.455012182862095 2.4874987321408044 3.610312033620728&#10;  C0.908229061430976 6.429682503584952 -3.2997865653812983 6.429682503584952 -1.7205168946714702 3.610312033620728&#10;  C-1.0733759693067195 2.455012182862095 -2.92 1.4441248134482914 -2.92 0Z" transform="translate(25.74209560351506 35.03080166110858) rotate(-34.58208075961062)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.449377925049107" transform="translate(40.95544612344187 12.666666666666666) scale(0.6370334437868302)"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="eager" x="304" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-38" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#8262aa"/><stop offset=".43" stop-color="#8262aa"/><stop offset=".79" stop-color="#b0bdff" class="lumi-light"/><stop offset="1" stop-color="#f1f1ff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-38-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f1f1ff"/><stop offset=".45" stop-color="#b0bdff" class="lumi-light"/><stop offset="1" stop-color="#b0bdff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-38-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f8f1ff"/><stop offset=".4" stop-color="#bac2ff"/><stop offset="1" stop-color="#ab88de"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-38-ring" x2="1" y2="0"><stop stop-color="#cf94ff"/><stop offset=".45" stop-color="#ffcace"/><stop offset="1" stop-color="#ffafeb"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -2.2929389664149236) translate(23 43) rotate(0) scale(1 1) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-38-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 1.66465961970877 18.5542882957547 -1.33534038029123 21.5542882957547&#10;    C-4.335340380291228 29.986058381962255 5.06562300224856 38 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 45.6899901765609 17.812747812645398 48.6899901765609 20.812747812645398&#10;    C51.6899901765609 29.630118950069793 42.11879489181167 38 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-38)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(9) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(-8) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(6) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-38)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-38-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(1.020268322048101 -2.3727170280188394) translate(37 13.5) rotate(17.43220673646494) scale(1.3099058975371545 1.4648588463057317) translate(-37 -13.5)" opacity="1"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23 24.1)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1.15 1)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><path d="M0 -2.4L.5 -.55 2 0 .5 .55 0 2.2 -.5 .55 -2 0 -.5 -.55Z" fill="#fffac2"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1.15 1)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><path d="M0 -2.4L.5 -.55 2 0 .5 .55 0 2.2 -.5 .55 -2 0 -.5 -.55Z" fill="#fffac2"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.7"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.7"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><path d="M-2.1 3Q0 4 2.1 3Q0 8 -2.1 3" fill="#301d4d"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-38-light)" opacity="0"><path d="M8 31 Q4 45 8 43 Q5 36 8 31Z"/><path d="M38 31 Q42 45 38 43 Q41 36 38 31Z"/></g>
+  <g fill="url(#fairy-keeper-38-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 2.329665136017363 -0.08426325685147074 3.9604307312295175 1.1352685705956294 5.824162840043408&#10;  C2.764374897215018 8.313821331325471 -0.9515332987283591 8.313821331325471 -2.580639625347748 5.824162840043408&#10;  C-3.800171452794848 3.9604307312295175 -2.92 2.329665136017363 -2.92 0Z" transform="translate(23 36) rotate(63.35211868795448)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.7997983918269642 2.719384016253142 1.359657266105839 2.5584470206306986 1.9994959795674103&#10;  C1.728274881261691 5.300019091429391 -3.1978790170397726 5.300019091429391 -2.367706877670765 1.9994959795674103&#10;  C-2.2067698820483215 1.359657266105839 -2.92 0.7997983918269642 -2.92 0Z" transform="translate(32 37) rotate(-1.4479201075484873)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.9958606266758347" transform="translate(46.62524300163228 7.763779527559056) scale(1.046895470006876)"/><circle r=".92" opacity="0.9764354573992801" transform="translate(42.713891670791085 13.401574803149607) scale(1.03232659304946)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="surprise" x="419" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-39" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#7975b3"/><stop offset=".43" stop-color="#7975b3"/><stop offset=".79" stop-color="#a5e7ff" class="lumi-light"/><stop offset="1" stop-color="#f1ffff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-39-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f1ffff"/><stop offset=".45" stop-color="#a5e7ff" class="lumi-light"/><stop offset="1" stop-color="#a5e7ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-39-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f8ffff"/><stop offset=".4" stop-color="#b0ecff"/><stop offset="1" stop-color="#a0abe0"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-39-ring" x2="1" y2="0"><stop stop-color="#c9b9ff"/><stop offset=".45" stop-color="#fff6d6"/><stop offset="1" stop-color="#ffd7eb"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -1.728354290456362) translate(23 43) rotate(0) scale(1 1) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-39-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 -0.11999017656089528 15.212747812645398 -3.1199901765608953 18.212747812645397&#10;    C-6.119990176560897 28.382118950069792 4.1376051081883345 38 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 46.765340380291235 15.954288295754697 49.765340380291235 18.954288295754697&#10;    C52.765340380291235 28.738058381962254 42.67797699775144 38 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-39)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(-2) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(3) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(4) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-39)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-39-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(0.29348632233796296 -0.6825263310185186) translate(37 13.5) rotate(5.014479166666667) scale(1.0891462962962963 1.1337194444444445) translate(-37 -13.5)" opacity="1"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23 25)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1.26 1.13)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><circle cx="0.52" cy="-1.16" r=".89" fill="#fff"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(5.65 0) scale(1.26 1.13)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><circle cx="-0.52" cy="-1.16" r=".89" fill="#fff"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><ellipse cy="4" rx="1.4" ry="1.7" fill="#301d4d"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-39-light)" opacity="0"><path d="M8 31 Q4 45 8 43 Q5 36 8 31Z"/><path d="M38 31 Q42 45 38 43 Q41 36 38 31Z"/></g>
+  <g fill="url(#fairy-keeper-39-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.347817782917155 -0.8457947993124404 5.691290230959164 0.8469135630465339 8.369544457292887&#10;  C2.413689408680923 10.848544457292888 -1.286310591319077 10.848544457292888 -2.8530864369534665 8.369544457292887&#10;  C-4.545794799312441 5.691290230959164 -2.92 3.347817782917155 -2.92 0Z" transform="translate(10 33) rotate(-49.39870535499554)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.6197979746446665 4.744612319465251 6.153656556895933 2.9270650491033496 9.049494936611666&#10;  C1.371142690042188 11.528494936611665 -2.3288573099578125 11.528494936611665 -0.7729349508966508 9.049494936611666&#10;  C1.044612319465251 6.153656556895933 -2.92 3.6197979746446665 -2.92 0Z" transform="translate(36 32) rotate(45)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="1" transform="translate(45.960476944035875 8.543307086614174) scale(1.05)"/><circle r=".92" opacity="0.698938799990001" transform="translate(41.646393886106665 14.181102362204724) scale(0.8242040999925007)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="shy" x="534" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-40" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#7963a5"/><stop offset=".43" stop-color="#7963a5"/><stop offset=".79" stop-color="#a5caff" class="lumi-light"/><stop offset="1" stop-color="#f1f6ff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-40-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f1f6ff"/><stop offset=".45" stop-color="#a5caff" class="lumi-light"/><stop offset="1" stop-color="#a5caff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-40-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f8f6ff"/><stop offset=".4" stop-color="#b0d0ff"/><stop offset="1" stop-color="#a08ede"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-40-ring" x2="1" y2="0"><stop stop-color="#c99cff"/><stop offset=".45" stop-color="#ffd9ce"/><stop offset="1" stop-color="#ffbaeb"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -2.3158002054426157) translate(23 43) rotate(0) scale(1.019 0.95) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-40-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 4.631056694866242 29.437663998356687 1.631056694866242 32.43766399835668&#10;    C-1.368943305133758 35.21007871921121 6.608149481330446 41 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 42.441807044540504 29.285312543233495 45.441807044540504 32.285312543233495&#10;    C48.441807044540504 35.136950020752074 40.42973966316106 41 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-40)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(9) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(-8) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(-7) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-40)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-40-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(0.35561825617791865 -0.8270192004137643) translate(37 13.5) rotate(6.076059431611329) scale(1.108018834339757 1.1620282515096354) translate(-37 -13.5)" opacity="1"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23 26)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3.9 -.35Q6 2.9 8.1 -.35" stroke="#301d4d" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3.9 -.35Q6 2.9 8.1 -.35" stroke="#301d4d" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.9"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.9"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><path d="M-2 3Q0 5.6 2 3" stroke="#301d4d" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-40-light)" opacity="0.92"><path d="M11 31 Q7 45 24 43 Q21 36 11 31Z"/><path d="M35 31 Q39 45 22 43 Q25 36 35 31Z"/></g>
+  <g fill="url(#fairy-keeper-40-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.3318165199619358 1.2513236542114041 2.264088083935291 1.8174012589251465 3.3295412999048395&#10;  C3.3501151646843432 6.214366536681671 -0.9555941439377929 6.214366536681671 -2.4883080496969896 3.3295412999048395&#10;  C-3.0543856544107317 2.264088083935291 -2.92 1.3318165199619358 -2.92 0Z" transform="translate(19 34.5) rotate(26.21988195544656)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.3318165199619358 3.0543856544107317 2.264088083935291 2.4883080496969896 3.3295412999048395&#10;  C0.9555941439377929 6.214366536681671 -3.3501151646843432 6.214366536681671 -1.8174012589251465 3.3295412999048395&#10;  C-1.2513236542114041 2.264088083935291 -2.92 1.3318165199619358 -2.92 0Z" transform="translate(27 34.5) rotate(-26.21988195544656)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.6" transform="translate(44.03083298379237 10.36220472440945) scale(0.75)"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="sleep" x="649" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-41" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#645baf"/><stop offset=".43" stop-color="#645baf"/><stop offset=".79" stop-color="#83bef1" class="lumi-light"/><stop offset="1" stop-color="#e6f2fb"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-41-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#e6f2fb"/><stop offset=".45" stop-color="#83bef1" class="lumi-light"/><stop offset="1" stop-color="#83bef1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-41-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#edf2fb"/><stop offset=".4" stop-color="#8ec3f1"/><stop offset="1" stop-color="#7d82db"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-41-ring" x2="1" y2="0"><stop stop-color="#a690f1"/><stop offset=".45" stop-color="#dccdd0"/><stop offset="1" stop-color="#dcaee4"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -0.46546240049709553) translate(23 43) rotate(-5) scale(1.019 0.95) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-41-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 3.5225187732694447 24.42981198047248 0.5225187732694447 27.42981198047248&#10;    C-2.4774812267305553 32.80630975062679 6.031709762100111 39.35 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 43.78761928753826 23.781341489692736 46.78761928753826 26.781341489692736&#10;    C49.78761928753826 32.49504391505251 41.129562029519896 39.35 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-41)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(-1) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(2) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(-17) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-41)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-41-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(-0.4846100000000001 1.1270000000000002) translate(37 13.5) rotate(-8.280000000000001) scale(0.8528 0.7792) translate(-37 -13.5)" opacity="0.54"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23 25)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3.8 0Q6 1.8 8.3 0" stroke="#301d4d" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3.8 0Q6 1.8 8.3 0" stroke="#301d4d" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><ellipse cy="4" rx="1.1" ry=".85" fill="#301d4d"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-41-light)" opacity="0.41400000000000003"><path d="M9.35 31 Q5.35 45 15.2 43 Q12.2 36 9.35 31Z"/><path d="M36.65 31 Q40.65 45 30.799999999999997 43 Q33.8 36 36.65 31Z"/></g>
+  <g fill="url(#fairy-keeper-41-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 2.7063092423455637 -0.37685205615460715 4.600725711987458 1.0214038860820067 6.765773105863909&#10;  C2.622420330621959 9.24477310586391 -1.0775796693780408 9.24477310586391 -2.6785961139179935 6.765773105863909&#10;  C-4.076852056154607 4.600725711987458 -2.92 2.7063092423455637 -2.92 0Z" transform="translate(14 32) rotate(-23.198590513648185)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.9188261293459727 4.963201900551907 6.662004419888154 3.008400707182105 9.797065323364931&#10;  C1.4626724717307347 12.276065323364932 -2.2373275282692653 12.276065323364932 -0.6915992928178956 9.797065323364931&#10;  C1.263201900551906 6.662004419888154 -2.92 3.9188261293459727 -2.92 0Z" transform="translate(19.6 34) rotate(-61.990823291986175)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.28" transform="translate(43.70156899898983 10.63265306122449) scale(0.51)"/><circle r=".92" opacity="0.08012259126809523" transform="translate(40.48742252020084 14.989795918367347) scale(0.36009194345107143)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="bored" x="764" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-42" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#5d68ae"/><stop offset=".43" stop-color="#5d68ae"/><stop offset=".79" stop-color="#7cdfff" class="lumi-light"/><stop offset="1" stop-color="#e8fdff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-42-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#e8fdff"/><stop offset=".45" stop-color="#7cdfff" class="lumi-light"/><stop offset="1" stop-color="#7cdfff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-42-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#effdff"/><stop offset=".4" stop-color="#89e5ff"/><stop offset="1" stop-color="#769ade"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-42-ring" x2="1" y2="0"><stop stop-color="#a5aaff"/><stop offset=".45" stop-color="#e3f0d2"/><stop offset="1" stop-color="#e3cceb"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -2.0429916052045565) translate(23 43) rotate(3.8650522668136866) scale(0.9829 1.045) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-42-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 0.3015296057421928 16.09410735746095 -2.698470394257807 19.09410735746095&#10;    C-5.698470394257807 28.805171531581255 4.35679539498594 38 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 46.60062273560418 16.29869791646398 49.60062273560418 19.29869791646398&#10;    C52.60062273560418 28.90337499990271 42.592323822514174 38 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-42)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(26) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(-25) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(0) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-42)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-42-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(0.6939577605826127 -1.6138552571688667) translate(37 13.5) rotate(11.856895766954938) scale(1.210789258079199 1.3161838871187985) translate(-37 -13.5)" opacity="1"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23 23.75)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(4.95 -0.45) scale(0.92 0.76)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><circle cx="0.52" cy="-1.16" r=".89" fill="#fff"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(6.3500000000000005 -0.45) scale(0.92 0.76)"><ellipse rx="2.08" ry="3.15"/><ellipse cy="1.63" rx="1.28" ry=".83" fill="#7773c9" opacity=".72"/><circle cx="-0.52" cy="-1.16" r=".89" fill="#fff"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.54"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><path d="M-1.2 3.6h2.4" stroke="#301d4d" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-42-light)" opacity="0"><path d="M8 31 Q4 45 8 43 Q5 36 8 31Z"/><path d="M38 31 Q42 45 38 43 Q41 36 38 31Z"/></g>
+  <g fill="url(#fairy-keeper-42-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 4.87536192416212 -1.9624295665625096 8.288115271075604 0.4314215566279036 12.188404810405299&#10;  C1.952938581081661 14.667404810405298 -1.747061418918339 14.667404810405298 -3.2685784433720966 12.188404810405299&#10;  C-5.66242956656251 8.288115271075604 -2.92 4.87536192416212 -2.92 0Z" transform="translate(10 28) rotate(-32.47119229084849)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 5.216977595779923 5.8919999999999995 8.868861912825869 3.354 13.042443989449806&#10;  C1.8464935260673165 15.521443989449807 -1.8535064739326836 15.521443989449807 -0.3460000000000001 13.042443989449806&#10;  C2.1919999999999997 8.868861912825869 -2.92 5.216977595779923 -2.92 0Z" transform="translate(36 27) rotate(30.256437163529263)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.6989387999900007" transform="translate(41.646393886106665 12.181102362204726) scale(0.8242040999925007)"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="keeper" data-companion="lumi" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="proud" x="879" y="190" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-keeper-43" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#7a67a5"/><stop offset=".43" stop-color="#7a67a5"/><stop offset=".79" stop-color="#a7cfff" class="lumi-light"/><stop offset="1" stop-color="#f1f7ff"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-43-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f1f7ff"/><stop offset=".45" stop-color="#a7cfff" class="lumi-light"/><stop offset="1" stop-color="#a7cfff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-keeper-43-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f8f7ff"/><stop offset=".4" stop-color="#b2d4ff"/><stop offset="1" stop-color="#a194de"/>
+  </radialGradient>
+  <linearGradient id="fairy-keeper-43-ring" x2="1" y2="0"><stop stop-color="#caa2ff"/><stop offset=".45" stop-color="#ffddce"/><stop offset="1" stop-color="#ffbfeb"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -0.9662689454503246) translate(23 43) rotate(0) scale(1.0246707552 0.93507696) translate(-23 -43)"><g class="fairy-attitude">
+  <g class="lumi-wings" fill="url(#fairy-keeper-43-light)" opacity=".84"><g class="guide-follow"><path data-joint="wingL" d="M12 34 C15 28 1.4721299178900065 18.15172619195183 -1.5278700821099935 21.15172619195183&#10;    C-4.527870082109992 29.79282857213688 4.965507557302803 38 12 34Z"/><path data-joint="wingR" d="M35 34 C32 28 45.965470935880944 17.236742588612564 48.965470935880944 20.236742588612564&#10;    C51.965470935880944 29.353636442534032 42.26204488665809 38 35 34Z"/></g></g>
+  <g fill="url(#fairy-keeper-43)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="20" cy="46" rx="2.7" ry="4" transform="translate(20 44) rotate(9) scale(1 1) translate(-20 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="27" cy="45" rx="2.65" ry="3.8" transform="translate(27 44) rotate(-8) scale(1 1) translate(-27 -44)"/></g>
+   <ellipse class="guide-torso" cx="23" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(23 32) rotate(-4) scale(1 1) translate(-23 -32)">
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-43)" stroke="#efffff" stroke-width=".25"/>
+  <path d="M31 4C18 1 6 10 6 22C6 34 18 41 30 37C37 35 42 29 42 22C33 26 23 14 31 4Z" fill="url(#fairy-keeper-43-light)"/>
+  <g transform="translate(15 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="11" cy="15" r=".75"/><circle cx="24" cy="9" r=".5"/>
+  <g class="lumi-star"><path data-joint="lumi-star" d="M37 7L38.5 12L43 13.5L38.5 15L37 20L35.5 15L31 13.5L35.5 12Z" transform="translate(0.8374815290704825 -1.9476314629546103) translate(37 13.5) rotate(14.309129115584891) scale(1.254384517610398 1.381576776415597) translate(-37 -13.5)" opacity="1"/></g><circle class="lumi-dust" cx="44" cy="7" r=".9"/></g>
+  <g data-joint="face" transform="translate(23 25)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3.5 .25Q6 -2.8 8.5 .25" stroke="#301d4d" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3.5 .25Q6 -2.8 8.5 .25" stroke="#301d4d" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><g fill="#ff87ac" opacity="0.7"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><g transform="scale(1 1)"><g fill="#ff87ac" opacity="0.7"><ellipse cx="9.65" cy="3.7" rx="3.05" ry="1.45" opacity=".55"/><ellipse cx="9.65" cy="3.7" rx="2.45" ry="1.05" opacity=".65"/></g></g><path d="M-2 3Q0 5.6 2 3" stroke="#301d4d" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="veil" fill="url(#fairy-keeper-43-light)" opacity="0"><path d="M8 31 Q4 45 8 43 Q5 36 8 31Z"/><path d="M38 31 Q42 45 38 43 Q41 36 38 31Z"/></g>
+  <g fill="url(#fairy-keeper-43-hands)"><g class="lumi-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.1406144704171877 1.5700982781126362 1.939044599709219 1.994917556502602 2.851536176042969&#10;  C3.396497750396237 5.8620636768927845 -1.0968268777378156 5.8620636768927845 -2.4984070716314504 2.851536176042969&#10;  C-2.9232263500214164 1.939044599709219 -2.92 1.1406144704171877 -2.92 0Z" transform="translate(20.4 36) rotate(43.397034044709585)"/></g><g class="lumi-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.1406144704171877 2.9232263500214164 1.939044599709219 2.4984070716314504 2.851536176042969&#10;  C1.0968268777378156 5.8620636768927845 -3.396497750396237 5.8620636768927845 -1.994917556502602 2.851536176042969&#10;  C-1.5700982781126362 1.939044599709219 -2.92 1.1406144704171877 -2.92 0Z" transform="translate(25.6 36) rotate(-43.397034044709585)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.7796356881299844" transform="translate(41.88851888120319 12.007874015748031) scale(0.8847267660974882)"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg><text x="32" y="372" text-anchor="middle" fill="#dfe6ef" font-size="15" font-family="sans-serif">나리</text><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="wave" x="74" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-44" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#744aa0"/><stop offset=".43" stop-color="#744aa0"/><stop offset=".79" stop-color="#e7adf2"/><stop offset="1" stop-color="#fff1fc"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-44-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#fff1fc"/><stop offset=".45" stop-color="#e7adf2"/><stop offset="1" stop-color="#e7adf2" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-44-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#fff5fc"/><stop offset=".4" stop-color="#f5bef2"/><stop offset="1" stop-color="#ad81d6"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-44-ring" x2="1" y2="0"><stop stop-color="#b7a0f5"/><stop offset=".45" stop-color="#fff1ca"/><stop offset="1" stop-color="#ffc8e3"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 2.1856795380176246) translate(28 43) rotate(0) scale(1.0399 0.895) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 1.46355) translate(28 22) rotate(11.12743878452057) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-44-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-44)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(9) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-8) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(3) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-44)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-44-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" transform="translate(0.08549031331840688 -0.19881468213582995) translate(35 11) rotate(1.9881468213582993) scale(1.0353448323797032 1.0530172485695548) translate(-35 -11)" opacity="1"/></g>
+  <g data-joint="face" transform="translate(28 20.35)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1 1)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><circle cx="-.25" cy="-.65" r=".97" fill="white"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1 1)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><circle cx="-.25" cy="-.65" r=".97" fill="white"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g></g><g data-joint="mouth" display="inline"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/><path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 1.46355) translate(28 22) rotate(11.12743878452057) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-44-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(-1.6981411149971564 0.6202786895473729) translate(0.051468715652350915 -0.11969468756360678) translate(43 29) rotate(-4.488550783635254) scale(1.0957557500508854 1.1436336250763282) translate(-43 -29)" opacity="1"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-44-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.7019630721183613 2.422378994418282 1.1933372226012142 2.501911680248621 1.7549076802959032&#10;  C2.985664169702499 5.170624175688407 -2.1124201517788492 5.170624175688407 -2.596172641232727 1.7549076802959032&#10;  C-2.675705327063066 1.1933372226012142 -2.92 0.7019630721183613 -2.92 0Z" transform="translate(25 38) rotate(37.41981801085583)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.7019630721183613 2.675705327063066 1.1933372226012142 2.596172641232727 1.7549076802959032&#10;  C2.1124201517788492 5.170624175688407 -2.985664169702499 5.170624175688407 -2.501911680248621 1.7549076802959032&#10;  C-2.422378994418282 1.1933372226012142 -2.92 0.7019630721183613 -2.92 0Z" transform="translate(31 38) rotate(-37.41981801085583)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="1" transform="translate(50.9887371853785 18.653543307086615) scale(1.05)"/><circle r=".92" opacity="0.04046843613848911" transform="translate(8.613450785435656 30.62204724409449) scale(0.33035132710386683)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="joy" x="189" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-45" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#8d689e"/><stop offset=".43" stop-color="#8d689e"/><stop offset=".79" stop-color="#eec3d7"/><stop offset="1" stop-color="#fff2f3"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-45-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#fff2f3"/><stop offset=".45" stop-color="#eec3d7"/><stop offset="1" stop-color="#eec3d7" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-45-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#fff6f3"/><stop offset=".4" stop-color="#f8cfd7"/><stop offset="1" stop-color="#c5a3c3"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-45-ring" x2="1" y2="0"><stop stop-color="#ccbad9"/><stop offset=".45" stop-color="#fff3ba"/><stop offset="1" stop-color="#ffd5cc"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -2.4535803373988054) translate(28 43) rotate(0) scale(1 1) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 0) translate(28 22) rotate(6.958898414348198) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-45-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-45)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(22) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-21) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(3.958931118521893) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-45)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-45-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" transform="translate(0.33282 -0.774) translate(35 11) rotate(7.74) scale(1.1376 1.2064) translate(-35 -11)" opacity="1"/></g>
+  <g data-joint="face" transform="translate(28 19)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M8.6 -2.3L3.8 0 8.6 1.7" stroke="#301d4d" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M8.6 -2.3L3.8 0 8.6 1.7" stroke="#301d4d" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g></g><g data-joint="mouth" display="inline"><path d="M-2.3 3Q0 4 2.3 3C2.3 7 -2.3 7 -2.3 3" fill="#502148"/><path d="M-1.4 5.3Q0 4.3 1.4 5.3Q0 6.5 -1.4 5.3" fill="#ff799c"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 0) translate(28 22) rotate(6.958898414348198) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-45-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(-2.172581795004632 0.7249771228374691) translate(0.16071459960937498 -0.37375488281249997) translate(43 29) rotate(-14.015808105468748) scale(1.2990039062499998 1.4485058593749998) translate(-43 -29)" opacity="1"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-45-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.4204212290378462 1.1103929616851018 2.4147160893643385 1.7405442367626562 3.5510530725946152&#10;  C3.3114159660469475 6.383769140140381 -0.916518463125837 6.383769140140381 -2.4873901924101283 3.5510530725946152&#10;  C-3.117541467487683 2.4147160893643385 -2.92 1.4204212290378462 -2.92 0Z" transform="translate(25.15 35) rotate(34.237971054157406)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.4204212290378462 3.117541467487683 2.4147160893643385 2.4873901924101283 3.5510530725946152&#10;  C0.916518463125837 6.383769140140381 -3.3114159660469475 6.383769140140381 -1.7405442367626562 3.5510530725946152&#10;  C-1.1103929616851018 2.4147160893643385 -2.92 1.4204212290378462 -2.92 0Z" transform="translate(30.85 35) rotate(-34.237971054157406)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="eager" x="304" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-46" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#9153a6"/><stop offset=".43" stop-color="#9153a6"/><stop offset=".79" stop-color="#ef9ddf"/><stop offset="1" stop-color="#ffe6f6"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-46-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#ffe6f6"/><stop offset=".45" stop-color="#ef9ddf"/><stop offset="1" stop-color="#ef9ddf" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-46-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#ffe9f6"/><stop offset=".4" stop-color="#f9a8df"/><stop offset="1" stop-color="#c980cd"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-46-ring" x2="1" y2="0"><stop stop-color="#cf94e1"/><stop offset=".45" stop-color="#ffcac5"/><stop offset="1" stop-color="#ffafd6"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -1.020136841203211) translate(28 43) rotate(0) scale(0.9966924245007074 1.00870414605077) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 0) translate(28 22) rotate(-0.6843371708197166) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-46-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-46)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(18) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-17) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(0) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-46)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-46-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" transform="translate(0.4867391922791672 -1.1319516099515516) translate(35 11) rotate(11.319516099515516) scale(1.2012358417691646 1.301853762653747) translate(-35 -11)" opacity="1"/></g>
+  <g data-joint="face" transform="translate(28 18.4)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1 1.12)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><path d="M0 -2.4L.5 -.55 2 0 .5 .55 0 2.2 -.5 .55 -2 0 -.5 -.55Z" fill="#fffac2"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1 1.12)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><path d="M0 -2.4L.5 -.55 2 0 .5 .55 0 2.2 -.5 .55 -2 0 -.5 -.55Z" fill="#fffac2"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g><path d="M-2.1 3Q0 4 2.1 3Q0 8 -2.1 3" fill="#301d4d"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 0) translate(28 22) rotate(-0.6843371708197166) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-46-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(-0.6446240699379331 0.3683406799017277) translate(0.16657441992622057 -0.3873823719214432) translate(43 29) rotate(-14.52683894705412) scale(1.3099058975371545 1.4648588463057317) translate(-43 -29)" opacity="1"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-46-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.5019482524161836 0.9842663690950213 2.553312029107512 1.672577799970571 3.7548706310404585&#10;  C3.269579791590842 6.5426951451481274 -0.8913523190176189 6.5426951451481274 -2.48835431063789 3.7548706310404585&#10;  C-3.17666574151344 2.553312029107512 -2.92 1.5019482524161836 -2.92 0Z" transform="translate(25.2 34.85078606770109) rotate(34.897528843088864)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 1.5019482524161836 3.17666574151344 2.553312029107512 2.48835431063789 3.7548706310404585&#10;  C0.8913523190176189 6.5426951451481274 -3.269579791590842 6.5426951451481274 -1.672577799970571 3.7548706310404585&#10;  C-0.9842663690950213 2.553312029107512 -2.92 1.5019482524161836 -2.92 0Z" transform="translate(30.8 34.85078606770109) rotate(-34.897528843088864)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.9958606266758347" transform="translate(52.357526466199204 16.19685039370079) scale(1.046895470006876)"/><circle r=".92" opacity="0.9764354573992801" transform="translate(6.230990218972696 28.165354330708663) scale(1.03232659304946)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="surprise" x="419" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-47" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#8966ae"/><stop offset=".43" stop-color="#8966ae"/><stop offset=".79" stop-color="#edc3f4"/><stop offset="1" stop-color="#fff3fc"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-47-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#fff3fc"/><stop offset=".45" stop-color="#edc3f4"/><stop offset="1" stop-color="#edc3f4" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-47-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#fff7fc"/><stop offset=".4" stop-color="#f8cff4"/><stop offset="1" stop-color="#c2a1df"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-47-ring" x2="1" y2="0"><stop stop-color="#c9b9f6"/><stop offset=".45" stop-color="#fff6d6"/><stop offset="1" stop-color="#ffd7e9"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -1.0370125742738172) translate(28 43) rotate(0) scale(1 1) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 1.2) translate(28 22) rotate(23.674040735830587) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-47-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-47)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(9) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-8) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(-4) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-47)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-47-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" transform="translate(0.11627128333333336 -0.2703983333333334) translate(35 11) rotate(2.703983333333334) scale(1.0480708148148148 1.0721062222222222) translate(-35 -11)" opacity="1"/></g>
+  <g data-joint="face" transform="translate(28 19.8)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1.14 1.35)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><circle cx="-.25" cy="-.65" r=".97" fill="white"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1.14 1.35)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><circle cx="-.25" cy="-.65" r=".97" fill="white"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g><ellipse cy="4" rx="1.4" ry="1.7" fill="#301d4d"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 1.2) translate(28 22) rotate(23.674040735830587) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-47-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(-2.0687125397707007 0.7025010145322774) translate(0.04791613425925926 -0.11143287037037038) translate(43 29) rotate(-4.178732638888889) scale(1.0891462962962963 1.1337194444444445) translate(-43 -29)" opacity="1"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-47-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.6737762767747784 -1.0840704583223628 6.245419670517124 0.7582528527172603 9.184440691936945&#10;  C2.3122123020650838 11.663440691936945 -1.3877876979349164 11.663440691936945 -2.94174714728274 9.184440691936945&#10;  C-4.784070458322363 6.245419670517124 -2.92 3.6737762767747784 -2.92 0Z" transform="translate(17 30.3) rotate(-29.886526940424034)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 2.7840998703626627 4.133717005235106 4.732969779616527 2.699755164738644 6.960249675906656&#10;  C1.1037315089279085 9.439249675906655 -2.5962684910720917 9.439249675906655 -1.000244835261356 6.960249675906656&#10;  C0.43371700523510626 4.732969779616527 -2.92 2.7840998703626627 -2.92 0Z" transform="translate(39 33) rotate(39.80557109226519)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="1" transform="translate(51.976224975531935 17.04724409448819) scale(1.05)"/><circle r=".92" opacity="0.698938799990001" transform="translate(7.015023436727976 29.015748031496063) scale(0.8242040999925007)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="shy" x="534" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-48" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#8953a0"/><stop offset=".43" stop-color="#8953a0"/><stop offset=".79" stop-color="#eda6df"/><stop offset="1" stop-color="#ffeaf6"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-48-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#ffeaf6"/><stop offset=".45" stop-color="#eda6df"/><stop offset="1" stop-color="#eda6df" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-48-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#ffeef6"/><stop offset=".4" stop-color="#f8b3df"/><stop offset="1" stop-color="#c284ca"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-48-ring" x2="1" y2="0"><stop stop-color="#c99ce1"/><stop offset=".45" stop-color="#ffd9c0"/><stop offset="1" stop-color="#ffbad4"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -1.3894801232655696) translate(28 43) rotate(0) scale(1 1) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 -3.8) translate(28 22) rotate(3.8533372435074478) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-48-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-48)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(9) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-8) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(-6) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-48)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-48-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" transform="translate(0.17644286523774652 -0.4103322447389454) translate(35 11) rotate(4.103322447389454) scale(1.072947954620257 1.1094219319303855) translate(-35 -11)" opacity="1"/></g>
+  <g data-joint="face" transform="translate(28 19.8)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M8 -1.9L3.7 .1 8 1.4" stroke="#301d4d" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M8 -1.9L3.7 .1 8 1.4" stroke="#301d4d" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g><path d="M-2 3Q0 5.6 2 3" stroke="#301d4d" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 -3.8) translate(28 22) rotate(3.8533372435074478) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-48-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(1.585749330976995 -0.2658545962202794) translate(0.058060123457619364 -0.1350235429246962) translate(43 29) rotate(-5.063382859676108) scale(1.108018834339757 1.1620282515096354) translate(-43 -29)" opacity="1"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-48-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.8887130633957455 2.028685524125024 1.5108122077727675 2.2604789366762383 2.2217826584893636&#10;  C3.308027521433004 5.434885573083598 -1.4876484704986894 5.434885573083598 -2.535197055255455 2.2217826584893636&#10;  C-2.7669904678066692 1.5108122077727675 -2.92 0.8887130633957455 -2.92 0Z" transform="translate(23.00469024228738 35.23089700540388) rotate(29.179154728076007)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.627904291404708 2.657870086022241 1.0674372953880038 2.6477547088480047 1.56976072851177&#10;  C2.5764699197850285 5.109719679604554 -2.7070509027415155 5.109719679604554 -2.6357661136785393 1.56976072851177&#10;  C-2.625650736504303 1.0674372953880038 -2.92 0.627904291404708 -2.92 0Z" transform="translate(32.99530975771262 36.76910299459612) rotate(-35.73529049221688)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.6" transform="translate(50.707998338123076 19.031496062992126) scale(0.75)"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="sleep" x="649" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-49" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#734cab"/><stop offset=".43" stop-color="#734cab"/><stop offset=".79" stop-color="#cb9aef"/><stop offset="1" stop-color="#f5e7fb"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-49-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f5e7fb"/><stop offset=".45" stop-color="#cb9aef"/><stop offset="1" stop-color="#cb9aef" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-49-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f5eafb"/><stop offset=".4" stop-color="#d5a6ef"/><stop offset="1" stop-color="#9f78da"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-49-ring" x2="1" y2="0"><stop stop-color="#a690f1"/><stop offset=".45" stop-color="#dccdd0"/><stop offset="1" stop-color="#dcaee4"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 0.12072255970174273) translate(28 43) rotate(0) scale(1.0209 0.945) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 1.7) translate(28 22) rotate(7.975168624624258) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-49-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-49)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(9) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-8) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(6) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-49)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-49-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" transform="translate(-0.30619440000000003 0.71208) translate(35 11) rotate(-7.1208) scale(0.873408 0.8101119999999999) translate(-35 -11)" opacity="0.6044"/></g>
+  <g data-joint="face" transform="translate(28 19)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><path d="M3.7 .2Q6 1.5 9 -.6" stroke="#301d4d" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="scale(1 1)"><path d="M3.7 .2Q6 1.5 9 -.6" stroke="#301d4d" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g><ellipse cy="4" rx="1.1" ry=".85" fill="#301d4d"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 1.7) translate(28 22) rotate(7.975168624624258) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-49-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(-0.26332522635288313 0.27013218541461725) translate(-0.07912000000000001 0.18400000000000002) translate(43 29) rotate(6.9) scale(0.8528 0.7792) translate(-43 -29)" opacity="0.54"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-49-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.6200000000000001 2.66 1.054 2.66 1.55&#10;  C2.66 5.114400000000001 -2.66 5.114400000000001 -2.66 1.55&#10;  C-2.66 1.054 -2.92 0.6200000000000001 -2.92 0Z" transform="translate(22 39) rotate(30)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 4.7864022471905185 5.597400042696268 8.136883820223881 3.244381411235821 11.966005617976295&#10;  C1.721020835237864 14.445005617976296 -1.9789791647621362 14.445005617976296 -0.45561858876417927 11.966005617976295&#10;  C1.8974000426962685 8.136883820223881 -2.92 4.7864022471905185 -2.92 0Z" transform="translate(29.5 27) rotate(-20.556045219583464)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.28" transform="translate(50.47707920307147 19.3265306122449) scale(0.51)"/><circle r=".92" opacity="0.08012259126809523" transform="translate(7.879924418574671 29.897959183673468) scale(0.36009194345107143)"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="bored" x="764" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-50" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#6e53a7"/><stop offset=".43" stop-color="#6e53a7"/><stop offset=".79" stop-color="#d2b3f6"/><stop offset="1" stop-color="#f8f1fd"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-50-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#f8f1fd"/><stop offset=".45" stop-color="#d2b3f6"/><stop offset="1" stop-color="#d2b3f6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-50-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#f8f5fd"/><stop offset=".4" stop-color="#dec2f6"/><stop offset="1" stop-color="#9d8bdc"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-50-ring" x2="1" y2="0"><stop stop-color="#a6a8f8"/><stop offset=".45" stop-color="#e7f0d1"/><stop offset="1" stop-color="#e7cbe8"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -1.2257949631227338) translate(28 43) rotate(0) scale(1 1) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 0) translate(28 22) rotate(10.719236224668375) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-50-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-50)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(9) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-8) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(3.0920418134509493) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-50)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-50-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" opacity="1"/></g>
+  <g data-joint="face" transform="translate(28.85031149869901 19.8)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(4.6 0) scale(0.82 0.68)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><circle cx="-.25" cy="-.65" r=".97" fill="white"/></g></g><g transform="scale(1 1)"><g fill="#301d4d" transform="translate(7.4 0) scale(0.82 0.68)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><circle cx="-.25" cy="-.65" r=".97" fill="white"/></g></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2" stroke="#f04377" opacity="0.76" stroke-width="1.32" stroke-linecap="round"/></g><path d="M-1.2 3.6h2.4" stroke="#301d4d" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 0) translate(28 22) rotate(10.719236224668375) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-50-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(-17.88539941143656 1.939855219333701)" opacity="1"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-50-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 0.6200000000000001 2.66 1.054 2.66 1.55&#10;  C2.66 5.114400000000001 -2.66 5.114400000000001 -2.66 1.55&#10;  C-2.66 1.054 -2.92 0.6200000000000001 -2.92 0Z" transform="translate(23 39) rotate(39)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.902720558277892 4.951428728101138 6.634624949072417 3.0040199918515866 9.75680139569473&#10;  C1.4577825066558523 12.235801395694729 -2.242217493344148 12.235801395694729 -0.6959800081484135 9.75680139569473&#10;  C1.2514287281011387 6.634624949072417 -2.92 3.902720558277892 -2.92 0Z" transform="translate(41.546020906725474 31.546020906725474) rotate(45.35156941758076)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.6989387999900007" transform="translate(48.98497656327202 21.015748031496063) scale(0.8242040999925007)"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg><svg xmlns="http://www.w3.org/2000/svg" data-fairy="nari" data-companion="nari" viewBox="0 0 56 52" fill="none" stroke="none" data-gesture="proud" x="879" y="320" width="92" height="85.42857142857143" overflow="visible">
+ <defs>
+  <radialGradient id="fairy-nari-51" cx="54%" cy="43%" r="59%">
+   <stop stop-color="#8a578c"/><stop offset=".43" stop-color="#8a578c"/><stop offset=".79" stop-color="#edabbd"/><stop offset="1" stop-color="#ffecec"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-51-light" cx="45%" cy="76%" r="66%">
+   <stop stop-color="#ffecec"/><stop offset=".45" stop-color="#edabbd"/><stop offset="1" stop-color="#edabbd" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fairy-nari-51-hands" cx="33%" cy="18%" r="90%">
+   <stop stop-color="#ffefec"/><stop offset=".4" stop-color="#f8b8bd"/><stop offset="1" stop-color="#c38aa8"/>
+  </radialGradient>
+  <linearGradient id="fairy-nari-51-ring" x2="1" y2="0"><stop stop-color="#caa2bf"/><stop offset=".45" stop-color="#ffdd9f"/><stop offset="1" stop-color="#ffbfb2"/></linearGradient>
+ </defs>
+ <g class="guide-lift"><g class="fairy-pose"><g data-joint="torso" transform="translate(0 -2.575699319270195) translate(28 43) rotate(0) scale(0.9829 1.045) translate(-28 -43)"><g class="fairy-attitude">
+  <g data-joint="back" transform="translate(0 0) translate(28 22) rotate(8.025965319059605) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 1 53 22" fill="none" stroke="url(#fairy-nari-51-ring)" stroke-width="3.1"/>
+  
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-51)">
+   <g class="guide-foot-left"><ellipse data-joint="footL" cx="25" cy="46" rx="2.7" ry="4" transform="translate(25 44) rotate(17) scale(1 1) translate(-25 -44)"/></g><g class="guide-foot-right"><ellipse data-joint="footR" cx="32" cy="45" rx="2.65" ry="3.8" transform="translate(32 44) rotate(-16) scale(1 1) translate(-32 -44)"/></g>
+   <ellipse class="guide-torso" cx="28" cy="40" rx="8" ry="6.6"/>
+  </g>
+  <g class="guide-head"><g data-joint="head" transform="translate(28 32) rotate(-5) scale(1 1) translate(-28 -32)">
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-51)" stroke="#fff2ff" stroke-width=".25"/>
+  <path d="M10 21a18 17 0 1 0 36 0a18 17 0 1 0 -36 0Z" fill="url(#fairy-nari-51-light)"/>
+  <g transform="translate(20 10) rotate(-30)"><ellipse class="fairy-sheen" rx="3.1" ry=".9" fill="#fff" opacity=".26"/></g>
+  <g fill="#fffbd5" opacity=".74"><circle cx="16" cy="15" r=".75"/><circle cx="29" cy="9" r=".5"/>
+  <path data-joint="twinkle" d="M35 7L36 10L39 11L36 12L35 15L34 12L31 11L34 10Z" transform="translate(0.4103624611915205 -0.9543313050965593) translate(35 11) rotate(9.543313050965592) scale(1.1696588986838328 1.2544883480257492) translate(-35 -11)" opacity="1"/></g>
+  <g data-joint="face" transform="translate(28 19)">
+   
+   
+   <g data-joint="gestureFace"><g data-joint="eyes" transform="scale(1 1)"><g transform="scale(-1 1)"><g fill="#301d4d" transform="translate(6 0) scale(1 1)"><path d="M-2.75 0C-2.6 -2.9 .9 -2.35 3.15 -2.95C3.35 .3 2.05 2.85 -.45 2.7Q-2.85 2.5 -2.75 0Z"/><circle cx="-.25" cy="-.65" r=".97" fill="white"/></g></g><g transform="scale(1 1)"><path d="M8 -2L3.5 0 8.6 1" stroke="#301d4d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g><g data-joint="details"><g transform="scale(-1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g><g transform="scale(1 1)"><path d="M7.4 4.8l1.4 -2.2M10.2 4.8l1.4 -2.2M13 4.8l1.4 -2.2" stroke="#f04377" opacity="0.95" stroke-width="1.32" stroke-linecap="round"/></g><path d="M-2.7 3Q0 6.2 2.7 2.5" stroke="#301d4d" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  </g>
+  
+  </g></g>
+  <g data-joint="front" transform="translate(0 0) translate(28 22) rotate(8.025965319059605) scale(1 1) translate(-28 -22)"><g class="nari-ring"><g class="guide-follow"><g transform="rotate(-14 28 22)">
+  <path d="M3 22A25 9 0 0 0 53 22" fill="none" stroke="url(#fairy-nari-51-ring)" stroke-width="3.1"/>
+  <circle cx="13" cy="29.2" r="1.5" fill="#ffd881"/><g class="nari-gem"><path data-joint="gem" fill="#fff6c8" d="M43 25L44 28L47 29L44 30L43 33L42 30L39 29L42 28Z" transform="translate(-0.31170200959914496 0.28280891675843023) translate(0.13673167821558896 -0.3179806470129976) translate(43 29) rotate(-11.92427426298741) scale(1.254384517610398 1.381576776415597) translate(-43 -29)" opacity="1"/></g>
+ </g></g></g></g>
+  <g fill="url(#fairy-nari-51-hands)"><g class="nari-left"><path data-joint="armL" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.560564061773629 -1.001312329156523 6.05295890501517 0.7890465751975728 8.901410154434073&#10;  C2.347191452979573 11.380410154434074 -1.3528085470204272 11.380410154434074 -2.910953424802427 8.901410154434073&#10;  C-4.701312329156523 6.05295890501517 -2.92 3.560564061773629 -2.92 0Z" transform="translate(31.7 38) rotate(84.11401216697173)"/></g><g class="nari-right"><path data-joint="armR" d="M-2.92 0&#10;  C-2.92 -5.06 2.92 -5.06 2.92 0&#10;  C2.92 3.72132983147146 4.818832106805637 6.326260713501482 2.9546817141602375 9.30332457867865&#10;  C1.4024043588026178 11.78232457867865 -2.2975956411973826 11.78232457867865 -0.7453182858397629 9.30332457867865&#10;  C1.118832106805637 6.326260713501482 -2.92 3.72132983147146 -2.92 0Z" transform="translate(24.3 36) rotate(-72.81429385577523)"/></g></g>
+  <g data-joint="glints" fill="#fff4c1"><circle r="1.3" opacity="0.7796356881299844" transform="translate(49.16410943238429 20.826771653543307) scale(0.8847267660974882)"/><circle r=".92" opacity="0"/></g>
+ </g></g></g></g></svg></svg>

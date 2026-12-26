@@ -43,7 +43,7 @@
 | [기초 토큰](design/tokens.md) | [12-26](sources-2026-12-21.md#base87) |
 | [원화와 아이콘](design/art-icons.md) | [12-26](sources-2026-12-21.md#base87) |
 | [모션과 접근성](design/motion.md) | [12-26](sources-2026-12-21.md#base87) |
-| [요정](design/fairies.md) | [12-26](sources-2026-12-21.md#public92) |
+| [요정](design/fairies.md) | [12-26](sources-2026-12-21.md#fairy-guide92) |
 | [별 교감](design/bond.md) | [12-26](sources-2026-12-21.md#design86) |
 | [컴포넌트와 패턴](design/components.md) | [12-26](sources-2026-12-21.md#design86) |
 | [화면 원칙과 문구](design/principles.md) | [12-26](sources-2026-12-21.md#base87) |

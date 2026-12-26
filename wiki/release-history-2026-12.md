@@ -15,6 +15,15 @@
 
 ## 12월 21일부터
 
+<a id="public93"></a>
+
+### 2026-12-26 · 공개 93 · 한 번 더 만나기 안내
+
+프로젝트 담당자가 테스트판을 써 본 뒤 공개를 승인했다. 나리의 ‘지금 할 일’과 별 단서에 [이미 만난 별을 한 번 더 만나는 안내](dust-growth-history.md#story-gap-1226)가 나온다. 보상, 성장 속도, 재료값, 이야기, 저장은 바뀌지 않는다.
+
+- 테스트 [c9a1433](https://github.com/crazyjamy/dustgame/commit/c9a1433285cc8aa4631aa6ca22798e7cca265a1a)과 [6765e3f](https://github.com/crazyjamy/dustgame/commit/6765e3f715da385d605fdebf891e522c972d612a)를 git cherry-pick -x로 옮겼다. 캐시 표기가 달라 생긴 충돌은 공개판 쪽을 유지했다. 표기를 뺀 `repeat-star.mjs`와 `nari-growth.mjs`는 테스트판과 같다. [기능 ed73651](https://github.com/crazyjamy/dustgame/commit/ed73651f439d54397e3c0eafbef19daf3772d1e1) · [배포 897a7c4](https://github.com/crazyjamy/dustgame/commit/897a7c49310eed6d0098ec14d476310579c6646e) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51923910276) · 빌드 `1.13.81-ed73651f-public.93` · 화면 진입점 캐시에 `repeat93` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public93) · [테스트판 이력 병합 d85372d](https://github.com/crazyjamy/dustgame/commit/d85372d107692aebabdea2a19a46da497c92f602). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public92"></a>
 
 ### 2026-12-26 · 공개 92 · 세 요정의 몸짓 24종
