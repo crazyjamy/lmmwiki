@@ -19,6 +19,7 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [모아 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3) · [실제 방 비교](../docs/design-examples/moa-room-87/index.html) · [기존 모아가 나타나는 조건](design/fairies-motion-history.md#moa-switch)
 - 2026-12-26 · [글자 굵기](design/type-spacing.md#type-weight) 700으로 통일([공개 88](release-history-2026-12.md#public88)), [복사 방지](design/principles.md#copy-guard) 확정 · [검사](sources-2026-12-21.md#weight-copy)
 - 2026-12-26 · [SVG 몸짓 개선 2단계](design/fairies-motion-history.md#moa-svg-stage2)에서 모아의 8종을 테스트판에 적용했다.
 - 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.

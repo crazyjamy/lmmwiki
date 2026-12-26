@@ -1,0 +1,4 @@
+375 ko animated 52 8 poses PASS
+320 ko static 52 8 poses PASS
+1280 en animated 72 8 poses PASS
+status=0

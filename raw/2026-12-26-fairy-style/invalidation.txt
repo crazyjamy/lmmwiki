@@ -1,0 +1,10 @@
+Chrome StyleInvalidatorInvalidationTracking BODY Invalidation set invalidates subtree
+.collection-clue .collection-target:not(:has(> .dust-art)) > *
+.app-shell > #main:has(.collection-clue, .collection-target-summary) > :first-child
+7892 ms Related style rule drawCompanion
+8066 ms Related style rule drawCompanion
+10681 ms Related style rule drawCompanion
+11473 ms Related style rule showMood
+11775 ms Related style rule make
+trace max elements 2613 max microseconds 53881 over 1000 elements 6
+t4 max elements 425 max microseconds 10190 over 1000 elements 0

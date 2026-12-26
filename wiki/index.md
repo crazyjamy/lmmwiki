@@ -197,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
 - 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)
 - 2026-12-26 · [위키 비교 화면 모아 입과 볼 복구](design/fairies-motion-history.md#moa-mouth) · [표시 검사](sources-2026-12-21.md#moa-mouth)
 - 2026-12-26 · [5-1단계 요정 몸짓 24종](design/fairies-motion-history.md#fairy-cycle) · [테스트판 검증](sources-2026-12-21.md#fairy-cycle)
@@ -206,6 +207,5 @@
 - 2026-12-26 · [4단계 루미·나리 몸짓 16종](design/fairies-motion-history.md#companions-4) · [세 요정 함께 재생](../docs/design-examples/fairy-gestures-stage4/index.html)
 - 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)
 - 2026-12-26 · [확인할 사항](open-questions.md)의 제안 세 개와 기준 네 개 결정 · [결과](open-questions-history.md#proposals-decided) · [탐험 출발 안내](release-history-2026-12.md#public89)는 공개 89에 반영
-- 2026-12-26 · [모아 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3) · [실제 방 비교](../docs/design-examples/moa-room-87/index.html) · [기존 모아가 나타나는 조건](design/fairies-motion-history.md#moa-switch)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

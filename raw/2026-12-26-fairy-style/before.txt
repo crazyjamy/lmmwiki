@@ -1,0 +1,7 @@
+{"width":375,"locale":"ko","cpu":"4","mode":"motion","seconds":"60","stars":"50","chrome":"159.0.8154.113","bundle":"game-afafa8477c89bc83.mjs"}
+{"elapsed":0,"gc":true,"heapMiB":8.57,"documents":3,"nodes":3933,"jsEventListeners":161,"live":2576}
+{"elapsed":30,"gc":false,"heapMiB":10.01,"documents":3,"nodes":4014,"jsEventListeners":161,"live":2612}
+{"rest":{"samples":1894,"seconds":32,"callbacksPerSec":59.19,"p50":16.7,"p95":16.8,"p99":16.8,"max":50,"over50":0},"moving":{"samples":1609,"seconds":27.9,"callbacksPerSec":57.67,"p50":16.7,"p95":16.8,"p99":50,"max":83.3,"over50":7},"counts":{"keeper-eager":1,"fairy-bored":1,"keeper-wave":1,"nari-shy":1,"fairy-shy":1,"keeper-bored":1,"nari-surprise":1,"fairy-joy":1},"changes":16,"hidden":0,"updates":770,"longTasks":[64,51,62,54,52,52,65,57,54,56,58,88,53,55,97,62,52,51,50,61,52,51,52,53,62,51,50,53,56,52,63,51,53,56,67,54,71,57,53,52],"connected":true}
+{"elapsed":60,"gc":false,"heapMiB":9.64,"documents":3,"nodes":4018,"jsEventListeners":161,"live":2606}
+{"elapsed":60,"gc":true,"heapMiB":9.36,"documents":3,"nodes":3962,"jsEventListeners":161,"live":2606}
+PASS

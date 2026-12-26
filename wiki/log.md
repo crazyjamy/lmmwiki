@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="fairy-style"></a>
+
+## 2026-12-26 · 요정 표정 전환 시 방 전체의 스타일 재계산 완화
+
+[별 50개 방의 고부하 비교](design/fairies-motion-history.md#fairy-style)와 [테스트판 검증 기록](sources-2026-12-21.md#fairy-style)을 추가했다. 공개판은 유지했다.
+
 ## 2026-12-26 · 루미의 관측 한 줄 50종
 
 47종 초안을 동화책 말투로 다시 다듬고 솔라, 유로파, 리라의 문장도 맞춰 [50종 원고](dust-growth-history.md#lumi-lines-47)로 정리했다. 테스트판을 거쳐 [공개 91](release-history-2026-12.md#public91)에 반영했다. [확인](sources-2026-12-21.md#lumi-lines-check)

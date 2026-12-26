@@ -1,0 +1,21 @@
+trip 320 PASS
+trip 390 PASS
+trip 375 PASS
+trip 1280 PASS
+wish 390 PASS
+wish 375 PASS
+wish 320 PASS
+wish 1280 PASS
+intro 390 PASS
+intro 375 PASS
+intro 320 PASS
+intro 1280 PASS
+discovery 320 PASS
+discovery 390 PASS
+discovery 1280 PASS
+discovery 375 PASS
+repeat 320 PASS
+repeat 375 PASS
+failed 320 PASS
+failed 375 PASS
+status=0

@@ -1,0 +1,7 @@
+lumi 320 ko static 52 8 poses PASS
+lumi 1280 en motion 71 8 poses PASS
+lumi 375 ko motion 52 8 poses PASS
+nari 320 ko static 52 8 poses PASS
+nari 1280 en motion 71 8 poses PASS
+nari 375 ko motion 52 8 poses PASS
+status=0

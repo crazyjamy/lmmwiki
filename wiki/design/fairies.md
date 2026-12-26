@@ -156,6 +156,7 @@
 ## 아직 정하지 않았거나 확인할 것
 
 - [모아의 별빛 산책](fairies-motion-history.md#moa-search)에 나오는 장거리 이동, 자동 수집과 레벨은 게임에 없는 시안이다. 비용과 획득량은 미정이다.
+- [6-1단계 고부하 지연 완화](fairies-motion-history.md#fairy-style) · 테스트판에서 요정 표정이 바뀔 때 방 전체의 스타일을 다시 계산하던 문제를 줄였다.
 - [6단계 반복 성능](fairies-motion-history.md#fairy-performance) · Chrome과 Safari 시뮬레이터에서 확인했다. 실제 휴대폰 측정은 남아 있다.
 - [5-1단계 24종 연결](fairies-motion-history.md#fairy-cycle) · [테스트판 일반 방에서 찍은 24종과 재생](../../docs/design-examples/fairy-cycle/index.html)
 - [5단계 교감과 보상](fairies-motion-history.md#fairy-events-5) · 별을 쓰다듬거나 선물하면 한 명이 반응한다. 친해진 요정은 보상 동작을 마치고 3.2초 더 움직인다.

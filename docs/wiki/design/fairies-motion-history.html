@@ -22,6 +22,46 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-24에 <a href="motion.html">모션과 접근성</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <p>제목을 누르면 본문이 열린다. 장면별 화면은 <a href="fairies-art-history.html">요정 원화 이력</a>에 있다.</p>
+<p><a id="fairy-style"></a></p>
+<h2 id="2026-12-26--6-1단계--별-50개-방에서-표정을-바꿀-때의-지연-완화"><span class="heading-date">2026-12-26</span>6-1단계 · 별 50개 방에서 표정을 바꿀 때의 지연 완화</h2>
+<p><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="../sources-2026-12-21.html#fairy-style">검사 결과와 원본</a> · <a href="../../design-examples/fairy-cycle/index.html">세 요정 몸짓 24종</a></p>
+<p>Chrome에서 요정 SVG의 눈과 입을 교체할 때 도감의 옛 배치 규칙 두 개 때문에 방 전체의 스타일을 다시 계산했다. 현재 도감에서 쓰지 않는 두 규칙을 삭제했다. 알림이 나리를 가리지 않게 하는 규칙과 보상 카드의 동작은 유지했다. <strong>세 요정의 몸짓 24종, 3.2초 재생 시간, 인사 간격과 저장 동작은 그대로다.</strong></p>
+<p>별 50개, 375px 한국어, Chrome CPU 4배 감속으로 각각 60초씩 실행했다. 아래는 몸짓 재생 중 화면 갱신 콜백의 간격이다. 숫자가 작을수록 대기 시간이 짧다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>환경</th>
+<th style="text-align: right;">p95(ms)</th>
+<th style="text-align: right;">p99(ms)</th>
+<th style="text-align: right;">최장(ms)</th>
+<th style="text-align: right;">50.1ms 초과 횟수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수정 전 로컬</td>
+<td style="text-align: right;">16.8</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">83.3</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>수정 후 로컬</td>
+<td style="text-align: right;">16.7</td>
+<td style="text-align: right;">16.8</td>
+<td style="text-align: right;">33.4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>배포 후 테스트판</td>
+<td style="text-align: right;">16.8</td>
+<td style="text-align: right;">16.8</td>
+<td style="text-align: right;">16.8</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>평소 간격보다 드물게 발생하던 긴 지연에서 차이가 컸다. 별도 15초 추적에서 한 번에 스타일을 다시 계산한 최대 요소 수가 2,613개에서 425개로 줄었다. 시간·기기별 편차가 있으므로 <a href="#fairy-performance">6단계</a>의 다른 실행 기록과 구분한다. 실제 휴대폰의 장시간 발열과 배터리는 미확인이다. 공개 91은 변경하지 않았다.</p>
 <p><a id="fairy-performance"></a></p>
 <h2 id="2026-12-26--6단계--요정-몸짓-반복-성능과-앱-복귀"><span class="heading-date">2026-12-26</span>6단계 · 요정 몸짓 반복 성능과 앱 복귀</h2>
 <p><a href="../sources-2026-12-21.html#fairy-performance">측정 방법과 원본</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="../../design-examples/fairy-cycle/index.html">몸짓 24종</a></p>
@@ -1058,7 +1098,7 @@
 <p>방을 다시 그리면 경과 시간만큼 이어 재생한다. 동작 줄이기와 간소화 설정에서는 금빛과 뿌듯한 자세만 표시한다. 개별 수령과 저장 실패에는 이 동작을 시작하지 않는다.</p>
 </details>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-26</li><li><a href="#2026-12-26--6단계--요정-몸짓-반복-성능과-앱-복귀">6단계 · 요정 몸짓 반복 성능과 앱 복귀</a></li><li><a href="#2026-12-26--함께-재생-화면에서-모아의-입과-볼-복구">함께 재생 화면에서 모아의 입과 볼 복구</a></li><li><a href="#2026-12-26--5-1단계--일반-방에서-세-요정의-24종-모두-보기">5-1단계 · 일반 방에서 세 요정의 24종 모두 보기</a></li><li><a href="#2026-12-26--5단계--별과-교감할-때와-보상을-받을-때">5단계 · 별과 교감할 때와 보상을 받을 때</a></li><li><a href="#2026-12-26--4단계--루미와-나리의-몸짓-16종">4단계 · 루미와 나리의 몸짓 16종</a></li><li><a href="#2026-12-26--3-1단계--모아의-기본-원화를-하나로-통일">3-1단계 · 모아의 기본 원화를 하나로 통일</a></li><li><a href="#2026-12-26--모아-그림이-바뀌는-조건과-검토안-단독-적용-검토">모아 그림이 바뀌는 조건과 검토안 단독 적용 검토</a></li><li><a href="#2026-12-26--svg-몸짓-개선-3단계--실제-방에서-나란히-보기">SVG 몸짓 개선 3단계 · 실제 방에서 나란히 보기</a></li><li><a href="#2026-12-26--svg-몸짓-개선-2단계--방-안의-모아">SVG 몸짓 개선 2단계 · 방 안의 모아</a></li><li><a href="#2026-12-26--svg-몸짓-개선-1단계--공개-87과-검토안-대조">SVG 몸짓 개선 1단계 · 공개 87과 검토안 대조</a></li><li><a href="#공개-81">공개 81</a></li><li><a href="#세-요정-모션-112단계--공개-전-점검표">세 요정 모션 1~12단계 · 공개 전 점검표</a></li><li><a href="#단계별-검토-전후의-개별-동작">단계별 검토 전후의 개별 동작</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li class="nav-date">2026-12-26</li><li><a href="#2026-12-26--6-1단계--별-50개-방에서-표정을-바꿀-때의-지연-완화">6-1단계 · 별 50개 방에서 표정을 바꿀 때의 지연 완화</a></li><li><a href="#2026-12-26--6단계--요정-몸짓-반복-성능과-앱-복귀">6단계 · 요정 몸짓 반복 성능과 앱 복귀</a></li><li><a href="#2026-12-26--함께-재생-화면에서-모아의-입과-볼-복구">함께 재생 화면에서 모아의 입과 볼 복구</a></li><li><a href="#2026-12-26--5-1단계--일반-방에서-세-요정의-24종-모두-보기">5-1단계 · 일반 방에서 세 요정의 24종 모두 보기</a></li><li><a href="#2026-12-26--5단계--별과-교감할-때와-보상을-받을-때">5단계 · 별과 교감할 때와 보상을 받을 때</a></li><li><a href="#2026-12-26--4단계--루미와-나리의-몸짓-16종">4단계 · 루미와 나리의 몸짓 16종</a></li><li><a href="#2026-12-26--3-1단계--모아의-기본-원화를-하나로-통일">3-1단계 · 모아의 기본 원화를 하나로 통일</a></li><li><a href="#2026-12-26--모아-그림이-바뀌는-조건과-검토안-단독-적용-검토">모아 그림이 바뀌는 조건과 검토안 단독 적용 검토</a></li><li><a href="#2026-12-26--svg-몸짓-개선-3단계--실제-방에서-나란히-보기">SVG 몸짓 개선 3단계 · 실제 방에서 나란히 보기</a></li><li><a href="#2026-12-26--svg-몸짓-개선-2단계--방-안의-모아">SVG 몸짓 개선 2단계 · 방 안의 모아</a></li><li><a href="#2026-12-26--svg-몸짓-개선-1단계--공개-87과-검토안-대조">SVG 몸짓 개선 1단계 · 공개 87과 검토안 대조</a></li><li><a href="#공개-81">공개 81</a></li><li><a href="#세-요정-모션-112단계--공개-전-점검표">세 요정 모션 1~12단계 · 공개 전 점검표</a></li><li><a href="#단계별-검토-전후의-개별-동작">단계별 검토 전후의 개별 동작</a></li></ul></aside>
 </div>
 <script src="../../wiki.js" defer></script>
 </body></html>
