@@ -8,21 +8,21 @@
 
 나리는 지금 할 일 하나를 골라 주고, 받을 보상과 별의 부탁을 모아 보여 준다. 이 문서는 무엇을 언제 추천하고 보상을 어떻게 주는지 정한다. 카드 배치와 간격은 [화면별 기준](design/screens.md#screen-nari)을 따른다.
 
-- 기준 날짜: 2026-12-25 · [공개 82](release-history-2026-12.md#public82)
+- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
 - 최종 수정일: 2026-12-26
-- 출처: 공개판 코드와 실행 화면 · [대조 기록](sources-2026-12-21.md#nari-guide)
+- 출처: 공개판 코드와 실행 화면 · [대조 기록](sources-2026-12-21.md#nari-sky86)
 
 <a id="current-preview"></a>
 
 | 알고 싶은 것 | 이동 | 게임 코드 |
 | --- | --- | --- |
-| 나리를 누르면 보이는 것 | [화면 구성](#nari-screen) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust.mjs) |
-| 처음 시작한 사람의 안내 | [첫 이야기와 첫 탐험](#nari-first) | [nari-journey.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/nari-journey.mjs) |
-| 다음 할 일을 고르는 순서 | [첫 귀환 뒤의 추천](#nari-order) | [nari-growth.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/nari-growth.mjs) |
-| 은하계에 별이 없을 때 | [빈 은하계](#nari-empty) | [progression.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/progression.mjs) |
-| 매일 받는 반짝이 | [별의 부탁](#nari-wishes) | [dust-life.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust-life.mjs) |
-| 설치물 20종의 조건 | [획득 조건표](#nari-furniture) | [furniture-quests.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/furniture-quests.mjs) |
-| 은하계 이야기와 쉼터의 기억 | [한 번 받는 보상](#nari-stories) | [rooms.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/rooms.mjs) · [room-memory.mjs](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/room-memory.mjs) |
+| 나리를 누르면 보이는 것 | [화면 구성](#nari-screen) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs) |
+| 처음 시작한 사람의 안내 | [첫 이야기와 첫 탐험](#nari-first) | [nari-journey.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-journey.mjs) |
+| 다음 할 일을 고르는 순서 | [첫 귀환 뒤의 추천](#nari-order) | [nari-growth.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-growth.mjs) |
+| 은하계에 별이 없을 때 | [빈 은하계](#nari-empty) | [progression.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/progression.mjs) |
+| 매일 받는 반짝이 | [별의 부탁](#nari-wishes) | [dust-life.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-life.mjs) |
+| 설치물 20종의 조건 | [획득 조건표](#nari-furniture) | [furniture-quests.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/furniture-quests.mjs) |
+| 은하계 이야기와 쉼터의 기억 | [한 번 받는 보상](#nari-stories) | [rooms.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/rooms.mjs) · [room-memory.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-memory.mjs) |
 | 바뀐 과정 | [변경 이력](nari-missions-history.md) | [옛 기준과 달라진 점](#nari-changes) |
 
 <a id="nari-rules"></a>
@@ -57,7 +57,7 @@
 
 | 화면 | 역할 | 여는 곳 |
 | --- | --- | --- |
-| 별 단서 | 다음 별의 조합 단서와 재료, 이어진 테마. 조건이 맞으면 보관한 두 별도 추천한다. | 나리의 ‘별 단서 보기’ |
+| 별 단서 | 다음 별의 조합 단서와 재료, 이어진 테마. 조건이 맞으면 보관한 두 별도 추천한다. | 나리의 ‘별 단서 보기’, 별 도감의 ‘다음에 만날 별과 성장 단서’ |
 | 은하계 성장 | 현재 레벨과 자리, 다음 확장 비용, 은하계 이야기 | 나리의 확장 추천, 설치물 조건의 ‘은하계 성장 보기’ |
 | 설치물 획득 조건 | 20종 목록 | 보관함 › 보유 설치물 |
 | 획득 퀘스트 | 설치물 하나의 조건과 다음 행동 | 상점의 설치물, 좋아하는 설치물을 바라는 부탁, 별 상세 |
@@ -179,7 +179,7 @@
 | 70 | 쌍성 관측기 | 없음 |
 | 80 | 혜성 얼음 시료 | 귀환 보상 10회 또는 기존 외곽 관측소 1회 완주 |
 
-발견은 도감의 종수, 귀환은 보상을 실제로 받은 횟수다. 배치와 강화는 [방과 설치물](room-furniture.md)를 따른다.
+발견은 도감의 종수, 귀환은 보상을 실제로 받은 횟수다. 배치와 강화는 [방과 설치물](room-furniture.md)을 따른다.
 
 <a id="nari-stories"></a>
 
@@ -187,18 +187,11 @@
 
 **은하계 이야기 보상** · Lv.10부터 Lv.100까지 10레벨마다 한 번씩 받는다. 레벨 도달 → 이야기 읽기 → 보상 받기 순서다. 같은 레벨에 열리는 설치물과는 별개다. [보상 목록](galaxy-stories.md#gal-reward)
 
-**작은 쉼터의 기억** · 은하계 레벨이 아니라 초반 행동으로 여는 튜토리얼이다. 조각 세 개는 순서와 상관없이 모이고, 이야기 다섯 편은 순서대로 읽는다.
+**작은 쉼터의 기억** · 은하계 레벨이 아니라 초반 행동으로 여는 튜토리얼이다. 여는 조건, 보상, 원고는 [작은 쉼터의 기억](shelter-tutorial.md)을 따른다.
 
-| 조각 | 조건 |
-| --- | --- |
-| 첫째 | 별 한 마리 Lv.2 |
-| 둘째 | 나리에게 받은 설치물 하나 Lv.2(은하계 Lv.3부터 강화 가능) |
-| 셋째 | 탐험 귀환 보상 한 번 |
-
-- 첫 편은 처음부터 읽을 수 있다. 마지막 편은 조각 세 개를 모으고 앞의 네 편을 읽어야 열린다.
-- 마지막 편을 읽으면 귀가의 별모빌이 은하계에 걸린다. 생산 효과가 없는 기념 장식이다.
-- 별모빌을 걸어 둔 채 별이 돌아오면 첫 귀환 엽서 〈불을 켜 둔 자리〉를 한 번 받는다. [모은 별 › 추억 앨범](design/screens.md#screen-collection)의 모험 엽서에서 다시 읽는다.
-- 다 읽은 뒤에는 나리 화면에서 사라진다. 보관함의 별모빌에서 다시 읽는다. [튜토리얼 정책과 원문](shelter-tutorial.md)
+- 나리에서는 ‘쉼터의 기억 조각’ 행에서 세 조건과 다음 이야기를 보여 준다.
+- 다 읽으면 나리에서 사라진다. 보관함의 귀가의 별모빌에서 다시 읽는다.
+- 첫 귀환 엽서 〈불을 켜 둔 자리〉는 [모은 별 › 추억 앨범](design/screens.md#screen-collection)의 모험 엽서 맨 위에 있다.
 
 <a id="nari-changes"></a>
 

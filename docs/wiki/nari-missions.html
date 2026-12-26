@@ -17,9 +17,9 @@
 <main><h1 id="별빛-임무지기-나리">별빛 임무지기 나리</h1>
 <p>나리는 지금 할 일 하나를 골라 주고, 받을 보상과 별의 부탁을 모아 보여 준다. 이 문서는 무엇을 언제 추천하고 보상을 어떻게 주는지 정한다. 카드 배치와 간격은 <a href="design/screens.html#screen-nari">화면별 기준</a>을 따른다.</p>
 <ul>
-<li>기준 날짜: 2026-12-25 · <a href="release-history-2026-12.html#public82">공개 82</a></li>
+<li>기준 날짜: 2026-12-26 · <a href="release-history-2026-12.html#public86">공개 86</a></li>
 <li>최종 수정일: 2026-12-26</li>
-<li>출처: 공개판 코드와 실행 화면 · <a href="sources-2026-12-21.html#nari-guide">대조 기록</a></li>
+<li>출처: 공개판 코드와 실행 화면 · <a href="sources-2026-12-21.html#nari-sky86">대조 기록</a></li>
 </ul>
 <p><a id="current-preview"></a></p>
 <div class="table-wrap"><table>
@@ -34,37 +34,37 @@
 <tr>
 <td>나리를 누르면 보이는 것</td>
 <td><a href="#nari-screen">화면 구성</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust.mjs">dust.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs">dust.mjs</a></td>
 </tr>
 <tr>
 <td>처음 시작한 사람의 안내</td>
 <td><a href="#nari-first">첫 이야기와 첫 탐험</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/nari-journey.mjs">nari-journey.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-journey.mjs">nari-journey.mjs</a></td>
 </tr>
 <tr>
 <td>다음 할 일을 고르는 순서</td>
 <td><a href="#nari-order">첫 귀환 뒤의 추천</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/nari-growth.mjs">nari-growth.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-growth.mjs">nari-growth.mjs</a></td>
 </tr>
 <tr>
 <td>은하계에 별이 없을 때</td>
 <td><a href="#nari-empty">빈 은하계</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/progression.mjs">progression.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/progression.mjs">progression.mjs</a></td>
 </tr>
 <tr>
 <td>매일 받는 반짝이</td>
 <td><a href="#nari-wishes">별의 부탁</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/dust-life.mjs">dust-life.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-life.mjs">dust-life.mjs</a></td>
 </tr>
 <tr>
 <td>설치물 20종의 조건</td>
 <td><a href="#nari-furniture">획득 조건표</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/furniture-quests.mjs">furniture-quests.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/furniture-quests.mjs">furniture-quests.mjs</a></td>
 </tr>
 <tr>
 <td>은하계 이야기와 쉼터의 기억</td>
 <td><a href="#nari-stories">한 번 받는 보상</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/rooms.mjs">rooms.mjs</a> · <a href="https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/room-memory.mjs">room-memory.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/rooms.mjs">rooms.mjs</a> · <a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-memory.mjs">room-memory.mjs</a></td>
 </tr>
 <tr>
 <td>바뀐 과정</td>
@@ -135,7 +135,7 @@
 <tr>
 <td>별 단서</td>
 <td>다음 별의 조합 단서와 재료, 이어진 테마. 조건이 맞으면 보관한 두 별도 추천한다.</td>
-<td>나리의 ‘별 단서 보기’</td>
+<td>나리의 ‘별 단서 보기’, 별 도감의 ‘다음에 만날 별과 성장 단서’</td>
 </tr>
 <tr>
 <td>은하계 성장</td>
@@ -481,38 +481,15 @@
 </tr>
 </tbody>
 </table></div>
-<p>발견은 도감의 종수, 귀환은 보상을 실제로 받은 횟수다. 배치와 강화는 <a href="room-furniture.html">방과 설치물</a>를 따른다.</p>
+<p>발견은 도감의 종수, 귀환은 보상을 실제로 받은 횟수다. 배치와 강화는 <a href="room-furniture.html">방과 설치물</a>을 따른다.</p>
 <p><a id="nari-stories"></a></p>
 <h2 id="은하계-이야기와-쉼터의-기억">은하계 이야기와 쉼터의 기억</h2>
 <p><strong>은하계 이야기 보상</strong> · Lv.10부터 Lv.100까지 10레벨마다 한 번씩 받는다. 레벨 도달 → 이야기 읽기 → 보상 받기 순서다. 같은 레벨에 열리는 설치물과는 별개다. <a href="galaxy-stories.html#gal-reward">보상 목록</a></p>
-<p><strong>작은 쉼터의 기억</strong> · 은하계 레벨이 아니라 초반 행동으로 여는 튜토리얼이다. 조각 세 개는 순서와 상관없이 모이고, 이야기 다섯 편은 순서대로 읽는다.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>조각</th>
-<th>조건</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>첫째</td>
-<td>별 한 마리 Lv.2</td>
-</tr>
-<tr>
-<td>둘째</td>
-<td>나리에게 받은 설치물 하나 Lv.2(은하계 Lv.3부터 강화 가능)</td>
-</tr>
-<tr>
-<td>셋째</td>
-<td>탐험 귀환 보상 한 번</td>
-</tr>
-</tbody>
-</table></div>
+<p><strong>작은 쉼터의 기억</strong> · 은하계 레벨이 아니라 초반 행동으로 여는 튜토리얼이다. 여는 조건, 보상, 원고는 <a href="shelter-tutorial.html">작은 쉼터의 기억</a>을 따른다.</p>
 <ul>
-<li>첫 편은 처음부터 읽을 수 있다. 마지막 편은 조각 세 개를 모으고 앞의 네 편을 읽어야 열린다.</li>
-<li>마지막 편을 읽으면 귀가의 별모빌이 은하계에 걸린다. 생산 효과가 없는 기념 장식이다.</li>
-<li>별모빌을 걸어 둔 채 별이 돌아오면 첫 귀환 엽서 〈불을 켜 둔 자리〉를 한 번 받는다. <a href="design/screens.html#screen-collection">모은 별 › 추억 앨범</a>의 모험 엽서에서 다시 읽는다.</li>
-<li>다 읽은 뒤에는 나리 화면에서 사라진다. 보관함의 별모빌에서 다시 읽는다. <a href="shelter-tutorial.html">튜토리얼 정책과 원문</a></li>
+<li>나리에서는 ‘쉼터의 기억 조각’ 행에서 세 조건과 다음 이야기를 보여 준다.</li>
+<li>다 읽으면 나리에서 사라진다. 보관함의 귀가의 별모빌에서 다시 읽는다.</li>
+<li>첫 귀환 엽서 〈불을 켜 둔 자리〉는 <a href="design/screens.html#screen-collection">모은 별 › 추억 앨범</a>의 모험 엽서 맨 위에 있다.</li>
 </ul>
 <p><a id="nari-changes"></a></p>
 <h2 id="옛-기준과-달라진-점">옛 기준과 달라진 점</h2>
