@@ -154,7 +154,7 @@
 
 - 비치는 하단 메뉴, 토스트와 공방 배경 위의 글자 대비는 실기기에서 잰 기록이 없다. [실기기 점검표](../ux-roadmap.md#roadmap-device)의 11번이다.
 - 레벨을 실제로 올려 지평선 10종이 차례로 열리는 과정은 실기기에서 확인하지 않았다.
-- 날씨, 시간대에 따른 하늘 변화는 [후보로만 남아 있다](color-history.md#sky-horizon). 넣을지 정하지 않았다.
+- 날씨, 시간대에 따른 하늘 변화는 [후보](color-history.md#sky-horizon)였고 2026-12-26에 [보류했다](../open-questions-history.md#decided-1226).
 
 <a id="color-changes"></a>
 
