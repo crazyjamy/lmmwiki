@@ -15,6 +15,15 @@
 
 ## 12월 21일부터
 
+<a id="public89"></a>
+
+### 2026-12-26 · 공개 89 · 탐험 출발 안내
+
+프로젝트 담당자 승인으로 [탐험 1회 추천](open-questions-history.md#proposals-decided)을 공개판에 올렸다. 발견을 마친 목적지를 직접 고르면 오늘 선물에 필요한 탐험은 한 번이고, 다 전했으면 쉬어도 된다고 알린다. 랜덤 탐험, 귀환 화면 문구, 보상, 저장은 바뀌지 않는다. [바뀐 문구](sources-2026-12-21.md#trip-rest)
+
+- [테스트 f004b6f](https://github.com/crazyjamy/dustgame/commit/f004b6f8e5348b80afdd8f1abd64f982a6309838)만 옮겼다. 공개판에 DEV 선물 장면이 없어 회귀 테스트는 상태를 직접 만들게 고쳤다. 테스트판의 모아 원화 변경은 넣지 않았다. [기능 0abece6](https://github.com/crazyjamy/dustgame/commit/0abece6599ceb4de932d6227df3346916078360a) · [배포 a3323f9](https://github.com/crazyjamy/dustgame/commit/a3323f947b069720eb6a5b85c4ec7cd998b3c048) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51904509427) · 빌드 `1.13.81-0abece65-public.89` · 화면 진입점 캐시에 `rest89` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public89) · [테스트판 이력 병합 3d20e68](https://github.com/crazyjamy/dustgame/commit/3d20e6848754bb0625cdfc36b9eb41afa5ab2c57). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public88"></a>
 
 ### 2026-12-26 · 공개 88 · 글자 굵기 통일

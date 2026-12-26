@@ -24,13 +24,13 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 [테스트판 모아](design/fairies-motion-history.md#moa-single)가 보상과 별 끌기 중에도 새 모습을 유지한다. [전후 비교](../docs/design-examples/moa-room-87/index.html#single)와 [일반·DEV 검사](sources-2026-12-21.md#moa-single)를 추가했다.
 
-## 2026-12-26 · 탐험 출발 안내 테스트판 적용
+## 2026-12-26 · 탐험 출발 안내 공개 89 반영
 
-채택한 [탐험 1회 추천](open-questions-history.md#proposals-decided)을 테스트판에 넣었다. 발견을 마친 목적지의 출발 화면에서 오늘 선물에 필요한 탐험은 한 번이고, 다 전했으면 쉬어도 된다고 알린다. 공개판에는 아직 없다. [문구와 검사](sources-2026-12-21.md#trip-rest)
+채택한 [탐험 1회 추천](open-questions-history.md#proposals-decided)을 테스트판과 [공개 89](release-history-2026-12.md#public89)에 넣었다. 발견을 마친 목적지의 출발 화면에서 오늘 선물에 필요한 탐험은 한 번이고, 다 전했으면 쉬어도 된다고 알린다. [문구와 검사](sources-2026-12-21.md#trip-rest)
 
 ## 2026-12-26 · 미뤄 둔 제안과 기준 결정
 
-프로젝트 담당자가 추천안대로 정했다. 연속 누르기 보호와 부족한 골드 표시는 [이미 게임에 있어](sources-2026-12-21.md#decide1226) 닫았다. 선물에 필요한 탐험 1회 추천은 채택했고 게임 반영 전이다. 나만의 별자리 조건과 반복 탐험 보상은 유지하고, 눈·입·재질과 날씨별 하늘은 보류한다. [결정된 제안](open-questions-history.md#proposals-decided) · [정한 기준](open-questions-history.md#decided-1226)
+프로젝트 담당자가 추천안대로 정했다. 연속 누르기 보호와 부족한 골드 표시는 [이미 게임에 있어](sources-2026-12-21.md#decide1226) 닫았다. 선물에 필요한 탐험 1회 추천은 채택했다. 나만의 별자리 조건과 반복 탐험 보상은 유지하고, 눈·입·재질과 날씨별 하늘은 보류한다. [결정된 제안](open-questions-history.md#proposals-decided) · [정한 기준](open-questions-history.md#decided-1226)
 
 <a id="moa-switch"></a>
 
