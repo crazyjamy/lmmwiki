@@ -41,7 +41,7 @@
 | 2026-12-26 | 발견을 마친 목적지의 반복 보상은 바꾸지 않는다. | 프로젝트 담당자 결정. 지금의 골드와 재료를 유지한다. [2-5 실험](currency-adventure-history.md#repeat-economy-25) |
 | 2026-12-26 | 별마다 다른 눈과 입, 고유 재질은 보류한다. | 프로젝트 담당자 결정. 여섯 별의 시안은 남겨 둔다. [정할 것](open-questions.md#oq-decide) |
 | 2026-12-26 | 날씨와 시간대에 따른 하늘 변화는 보류한다. | 프로젝트 담당자 결정. [정할 것](open-questions.md#oq-decide) |
-| 2026-12-26 | 이미 만난 별을 한 번 더 만나도록 나리가 안내한다. | 프로젝트 담당자 결정. 테스트판에 반영했다. 공개판은 따로 정한다. [이유와 조건](dust-growth-history.md#story-gap-1226) |
+| 2026-12-26 | 이미 만난 별을 한 번 더 만나도록 나리가 안내한다. | 프로젝트 담당자 결정. [공개 93](release-history-2026-12.md#public93)에 반영했다. [이유와 조건](dust-growth-history.md#story-gap-1226) |
 | 2026-12-26 | 루미의 관측 한 줄을 50종으로 넓힌다. | 프로젝트 담당자 결정. 동화책 말투로 다듬어 [공개 91](release-history-2026-12.md#public91)에 반영했다. [원고](dust-growth-history.md#lumi-lines-47) |
 
 <a id="proposal-refs"></a>

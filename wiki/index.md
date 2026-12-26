@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-26 · 공개 92
+- 기준 날짜: 2026-12-26 · 공개 93
 - 최종 수정일: 2026-12-26
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -198,7 +198,7 @@
 ## 최근 업데이트
 
 - 2026-12-26 · [요정 가이드](design/fairies.md)를 공개 92 모습으로 갱신 · [바뀐 원화](design/fairies-art-history.md#art92) · [대조 기록](sources-2026-12-21.md#fairy-guide92)
-- 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 테스트판에 추가 · [확인](sources-2026-12-21.md#repeat-star)
+- 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 [공개 93](release-history-2026-12.md#public93)에 추가 · [확인](sources-2026-12-21.md#public93)
 - 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
 - 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
 - 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)
