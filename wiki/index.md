@@ -197,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [SVG 몸짓 개선 2단계](design/fairies-motion-history.md#moa-svg-stage2)에서 모아의 8종을 테스트판에 적용했다.
 - 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.
 - 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
 - 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
@@ -206,6 +207,5 @@
 - 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
 - 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
 - 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
-- 2026-12-26 · [은하계 성장 이야기](galaxy-stories.md), [게임 개요](overview.md), [확인할 사항](open-questions.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#overview86)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

@@ -22,6 +22,17 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="moa-svg-stage2"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--모아-svg-몸짓-8종-테스트판"><span class="heading-date">2026-12-26</span>모아 SVG 몸짓 8종 테스트판</h3></summary>
+<ul>
+<li><a href="design/fairies-motion-history.html#moa-svg-stage2">적용 범위와 재생 순서</a> · 375px 한국어 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-svg-stage2/room.png">일반 인사와 화답</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-svg-stage2/wave.png">DEV 인사</a></li>
+<li>게임 <code>codex/vercel-preview</code> <a href="https://github.com/crazyjamy/dustgame/commit/afb61f079ba9f6c802dd4f9d453a8c093d1ab6e6">afb61f079ba9f6c802dd4f9d453a8c093d1ab6e6</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/ArN45Jzm2xSfEyMWupPdC6nEWzqG">Vercel 성공</a>. <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">배포 주소</a>의 game-f9805f21302925cc.mjs, dust-growth.css, monthly-sky.css가 로컬 빌드와 일치했다. 공개 87 유지.</li>
+<li>구현은 web/moa-gestures.mjs의 자세와 시간 곡선, web/fairy-moods.mjs의 사건별 재생, web/dev-scenes.mjs와 web/dust.mjs의 연습 장면이다. <code>npm test</code> 1,247개 통과, 실패·건너뜀 0개. <code>npm run test:design:browser</code> 한국어·영어 10개 통과.</li>
+<li>배포판 Chrome에서 새 기록으로 시작해 첫 안내를 확인했다. 별도 30레벨 기록으로 시작한 일반 방에서 모아 인사와 루미 화답 후 대기 복귀를 확인했다. scripts/check-moa-gestures.mjs로 DEV 375px 한국어와 1280px 영어에서 8종 움직임, 320px 한국어 동작 줄이기에서 8종 정지 자세를 확인했다. 모아 크기는 각각 52·72·52px이고 재생 전후 일반 저장값이 같았다.</li>
+<li>배포판 scripts/check-moa-crest.mjs 5개 조건에서 골드 개별·일괄 수령과 새로고침 후 잔액 유지, check-fairy-growth.mjs 4개와 check-fairy-encounter.mjs 4개 조건에서 성장과 만남을 확인했다.</li>
+<li>초기 로컬 병렬 검사에서 스타일이 늦게 로드돼 서버 대기열과 크기 확인 절차를 조정했다. 기존 검사에서 숨은 그림을 참조하던 부분을 고친 뒤 발 위치 오차를 발견해 회전 적용 위치를 수정했다. 재검사 통과. 실제 휴대폰, 장시간 반복 성능, 전용 반응과의 시각적 연결은 미확인이다.</li>
+</ul>
+</details>
 <p><a id="stellar-10-1"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--9단계-여섯-장면의-기능별-검토"><span class="heading-date">2026-12-26</span>9단계 여섯 장면의 기능별 검토</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청 · 기준일·최종 수정일 2026-12-26 · <a href="stellar-life-backlog.html#thread-10-1">10-1 판단과 사람 검증 순서</a> · <a href="log.html#stellar-10-1">변경 기록</a></p>

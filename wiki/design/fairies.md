@@ -156,6 +156,7 @@
 ## 아직 정하지 않았거나 확인할 것
 
 - [모아의 별빛 산책](fairies-motion-history.md#moa-search)에 나오는 장거리 이동, 자동 수집과 레벨은 게임에 없는 시안이다. 비용과 획득량은 미정이다.
+- [SVG 몸짓 개선 2단계](fairies-motion-history.md#moa-svg-stage2)에서 테스트판의 방에 모아 8종을 옮겼다.
 - [SVG 몸짓 개선 1단계](fairies-motion-history.md#svg-87)에서 공개 87과 검토안을 대조했다. 동작 전체를 유지하는 방향으로 검토 중이다.
 - [모아](fairies-art-history.md#moa-gestures)와 [루미·나리](fairies-art-history.md#guide-gestures)의 손짓 8종은 검토안이다. 위 표에 있는 동작만 게임에서 쓴다.
 - 실제 휴대폰의 장시간 발열과 배터리, 실제 사흘 동안의 친밀도 변화는 확인하지 않았다. [공개 80](../sources-2026-12-21.md#fairies-public80)과 [공개 81](../sources-2026-12-21.md#public81)의 검사 범위
