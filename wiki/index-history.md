@@ -19,6 +19,8 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
+- 2026-12-26 · [8-8 종합 검토](stellar-life-backlog.md#thread-8-8)에서 귀환 뒤 이름 회상과 통합 체험 범위를 정리했다. 다음은 9-1이다.
 - 2026-12-26 · [은하계 성장 UX 점검](design/galaxy-growth-ux.md)을 고친 것과 남은 확인 중심으로 다시 정리 · [1~8차 기록 분리](design/galaxy-growth-ux-history.md)
 - 2026-12-26 · [8-7 장기 비교](stellar-life-backlog.md#thread-8-7)에서 방문 시간, 탄생 횟수와 쉬었다 돌아온 날을 비교했다. 다음은 8-8이다.
 - 2026-12-26 · ‘방과 가구’ 문서 이름을 [방과 설치물](room-furniture.md)로 바꾸고 공개 86 기준으로 갱신

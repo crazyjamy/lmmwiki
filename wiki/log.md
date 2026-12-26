@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-26 · 모아의 Blender 재질 연구와 적용 보류
+
+[요정 원화 이력](design/fairies-art-history.md#moa-blender)에 비교 시안과 [측정 근거](sources-2026-12-21.md#moa-blender)를 보존했다. [차기 기획 백로그](stellar-life-backlog.md#moa-blender)에 재검토 조건을 남겼다. 게임 수정·배포는 없었다.
+
 ## 2026-12-26 · 디자인 기초와 문구 문서를 공개 87과 대조
 
 [디자인 가이드](design/index.md), [기초 토큰](design/tokens.md), [색상과 명도](design/color.md), [글자와 여백](design/type-spacing.md), [모션과 접근성](design/motion.md), [원화와 아이콘](design/art-icons.md), [화면 원칙과 문구](design/principles.md)의 기준을 공개 87로 맞췄다. 값은 바뀌지 않았다. [대조 기록](sources-2026-12-21.md#base87)
