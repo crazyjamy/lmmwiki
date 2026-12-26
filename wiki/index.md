@@ -200,6 +200,7 @@
 ## 최근 업데이트
 
 - 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
+- 2026-12-26 · [별을 적게 키울 때의 이야기 간격 재점검](dust-growth-history.md#story-gap-1226), 추천안 검토 대기
 - 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
 - 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
 - 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)

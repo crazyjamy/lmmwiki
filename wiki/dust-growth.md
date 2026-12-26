@@ -101,7 +101,7 @@ Lv.2부터 Lv.6까지 레벨마다 성장 이야기가 한 편씩, 모두 다섯
 
 ## 검토 중 · 미확정
 
-- 별이 적을 때 이야기 간격을 넓히는 안과 은하계 Lv.85·95의 추가 단서([5-4](dust-growth-history.md#growth54) · [확인할 사항](open-questions.md#oq-decide)).
+- 이미 만난 별을 다시 만나도록 나리가 안내하는 안([재점검](dust-growth-history.md#story-gap-1226) · [확인할 사항](open-questions.md#oq-decide)).
 
 ## 이 문서를 고칠 때
 
