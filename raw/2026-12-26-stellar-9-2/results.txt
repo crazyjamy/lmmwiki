@@ -1,0 +1,5 @@
+390 quiet {"selected":3,"gold":60,"stock":0,"history":0,"cards":0,"pending":0,"uid":0} → {"selected":2,"gold":60,"stock":0,"history":0,"cards":0,"pending":0,"uid":0} OK
+320 ready {"selected":3,"gold":60,"stock":0,"history":0,"cards":0,"pending":1,"uid":0} → {"selected":1,"gold":65,"stock":1,"history":1,"cards":0,"pending":0,"uid":1} OK
+375 paid {"selected":3,"gold":65,"stock":1,"history":1,"cards":0,"pending":0,"uid":1} → {"selected":1,"gold":65,"stock":1,"history":1,"cards":0,"pending":0,"uid":1} OK
+430 letter {"selected":1,"gold":60,"stock":0,"history":0,"cards":0,"pending":1,"uid":0} → {"selected":3,"gold":65,"stock":1,"history":1,"cards":1,"pending":0,"uid":3} OK
+page errors 0

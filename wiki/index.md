@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-2 기존 이용자의 30초
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-3 하루 5분
 
-**[새 스레드에서 9-2 이어가기](stellar-life-backlog.md#resume-9-2)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 9-3 이어가기](stellar-life-backlog.md#resume-9-3)** · 다음 비교 조건과 작업 범위
+
+**[9-2 · 기존 이용자의 30초](stellar-life-backlog.md#thread-9-2)** · [다시 만난 우리 HTML](../raw/2026-12-26-stellar-9-2/sky.html)
 
 **[9-1 · 첫 5분과 첫 보관](stellar-life-backlog.md#thread-9-1)** · [솔라와 첫 인사 HTML](../raw/2026-12-26-stellar-9-1/sky.html)
 
@@ -185,6 +187,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [9-2 기존 이용자의 30초](stellar-life-backlog.md#thread-9-2)에서 마지막 선택과 귀환한 별을 구분했다. 다음은 9-3이다.
 - 2026-12-26 · [별 수집과 성장](dust-growth.md)과 [재화와 모험](currency-adventure.md)을 공개 86 기준으로 다시 정리 · [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 2026-12-26 · [9-1 첫 5분과 첫 보관](stellar-life-backlog.md#thread-9-1)에서 같은 종 두 친구의 인사와 자리 교대를 확인했다. 다음은 9-2다.
 - 2026-12-26 · [작은 쉼터의 기억](shelter-tutorial.md)을 공개 86 기준으로 다시 정리 · [이력 분리](shelter-tutorial-history.md)
@@ -194,8 +197,5 @@
 - 2026-12-26 · [은하계 성장 UX 점검](design/galaxy-growth-ux.md)을 고친 것과 남은 확인 중심으로 다시 정리 · [1~8차 기록 분리](design/galaxy-growth-ux-history.md)
 - 2026-12-26 · [8-7 장기 비교](stellar-life-backlog.md#thread-8-7)에서 방문 시간, 탄생 횟수와 쉬었다 돌아온 날을 비교했다. 다음은 8-8이다.
 - 2026-12-26 · ‘방과 가구’ 문서 이름을 [방과 설치물](room-furniture.md)로 바꾸고 공개 86 기준으로 갱신
-- 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
-- 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
-- 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

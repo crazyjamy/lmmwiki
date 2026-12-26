@@ -19,6 +19,9 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
+- 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
+- 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
 - 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
 - 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
 - 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.

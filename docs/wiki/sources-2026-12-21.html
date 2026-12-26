@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="stellar-9-2"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--30초-방문과-귀환-수령-대조"><span class="heading-date">2026-12-26</span>30초 방문과 귀환 수령 대조</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청 · 기준일·최종 수정일 2026-12-26 · <a href="stellar-life-backlog.html#thread-9-2">검토</a> · <a href="log.html#stellar-9-2">변경 기록</a></p>
+<ul>
+<li><strong>공개 86 코드</strong>　<a href="currency-adventure.html">재화와 모험</a> 및 <a href="https://github.com/crazyjamy/dustgame/blob/5a012642e878767268b0e8f931bd4432b78751a3/web/economy.mjs#L46-L58">생산</a>을 대조했다. 귀환 예정 시각부터 생산이 재개되고 수령 전에는 그 별의 골드 수령·쓰다듬기·교대가 잠긴다. <a href="https://github.com/crazyjamy/dustgame/blob/5a012642e878767268b0e8f931bd4432b78751a3/web/star-trips.mjs#L88-L114">랜덤 탐험 수령</a>은 선택 번호를 직접 바꾸지 않는다. <a href="https://github.com/crazyjamy/dustgame/blob/5a012642e878767268b0e8f931bd4432b78751a3/web/adventures.mjs">구형 모험</a>의 수령은 귀환한 번호로 바꾼다. <a href="https://github.com/crazyjamy/dustgame/blob/5a012642e878767268b0e8f931bd4432b78751a3/web/expedition-history.mjs">공개 수령 기록</a>은 종과 이름을 남기며 개체 번호는 없다.</li>
+<li><strong>실험 조건</strong>　<a href="stellar-life-backlog.html#thread-9-1">9-1</a>의 교대 상태와 인사를 예시로 재구성했다. 기존 저장을 읽지 않는다. 2분 전 솔라부터 시작해 두 움브라를 만나고 교대한다. 귀환 장면은 시작 12초 뒤 작은 소행성으로 보낸 랜덤 탐험을 고정 난수로 재현한다. 엽서 유무도 고정했다. 수령 시 해당 번호를 별도 기록한다. 구형 모험, 재파견, 실제 서비스 저장 호환성은 범위 밖이다.</li>
+<li><strong>재현</strong>　<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-2/pack.cjs">묶기</a>에서 공개 커밋 <code>5a01264</code>와 7-3의 원화·배경·감정 모션을 사용했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-2/stage.tpl">화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-2/life.js">동작</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-2/sky.html">단일 HTML</a>. 시안 폴더에서 환경 변수 GAME에 게임 저장소 절대 경로를 지정하고 <code>node pack.cjs</code>, <code>node verify.cjs</code>를 실행한다.</li>
+<li><strong>자동 검사</strong>　<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-2/verify.cjs">검사 코드</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-9-2/results.txt">결과</a>. 로컬 Chrome 터치 에뮬레이션 390×844 조용한 방, 320×568 귀환 한 건·동작 줄이기, 375×667 이미 수령, 430×932 엽서 동반 모두 통과했다. 가상 시간 30초 무입력 후 자동 이동·수령이 없었다. 귀환 보상은 골드 5와 소행성 암석 조각 1개가 한 번만 반영됐다. 저장 실패 모의 후 재시도, 중복 호출, 새로고침, 지난 귀환 열람, 명시적 선택 변경과 장면 분리를 검사했다. 결과의 마지막 선택은 직접 친구를 바꾸거나 교대한 뒤의 값이다. 페이지 오류 0건. 실기기, 사람의 행동 시간과 만족도, 여러 창의 동시 저장은 미확인이다.</li>
+</ul>
+</details>
 <p><a id="growth-economy86"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--별-성장과-재화-문서를-공개-86과-대조"><span class="heading-date">2026-12-26</span>별 성장과 재화 문서를 공개 86과 대조</h3></summary>
 <ul>

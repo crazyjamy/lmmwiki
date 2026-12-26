@@ -54,6 +54,7 @@
 
 ## 기간별 검증 기록
 
+- [차기 기획 9-2 기존 이용자의 30초](sources-2026-12-21.md#stellar-9-2) · [9-3 인계](stellar-life-backlog.md#resume-9-3)
 - [차기 기획 9-1 첫 5분과 첫 보관](sources-2026-12-21.md#stellar-9-1) · [9-2 인계](stellar-life-backlog.md#resume-9-2)
 - [차기 기획 8단계 종합 검토와 체험 수첩](sources-2026-12-21.md#stellar-8-8) · [9단계 검토 순서](stellar-life-backlog.md#thread-8-8)
 - [2026-12-21부터](sources-2026-12-21.md)
