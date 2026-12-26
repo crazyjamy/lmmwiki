@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 8-8 종합 검토
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-1 첫 5분과 첫 보관
 
-**[새 스레드에서 8-8 이어가기](stellar-life-backlog.md#resume-8-8)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 9-1 이어가기](stellar-life-backlog.md#resume-9-1)** · 다음 비교 조건과 작업 범위
+
+**[8-8 · 성장과 장기 플레이 종합 검토](stellar-life-backlog.md#thread-8-8)** · [두 장면 이어 보기와 체험 수첩](../raw/2026-12-26-stellar-8-8/review.html)
 
 **[8-7 · 서른 밤의 은하계](stellar-life-backlog.md#thread-8-7)** · [하루·일주일·한 달 비교 HTML](../raw/2026-12-26-stellar-8-7/sky.html)
 
@@ -181,6 +183,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [8-8 종합 검토](stellar-life-backlog.md#thread-8-8)에서 귀환 뒤 이름 회상과 통합 체험 범위를 정리했다. 다음은 9-1이다.
 - 2026-12-26 · [은하계 성장 UX 점검](design/galaxy-growth-ux.md)을 고친 것과 남은 확인 중심으로 다시 정리 · [1~8차 기록 분리](design/galaxy-growth-ux-history.md)
 - 2026-12-26 · [8-7 장기 비교](stellar-life-backlog.md#thread-8-7)에서 방문 시간, 탄생 횟수와 쉬었다 돌아온 날을 비교했다. 다음은 8-8이다.
 - 2026-12-26 · ‘방과 가구’ 문서 이름을 [방과 설치물](room-furniture.md)로 바꾸고 공개 86 기준으로 갱신
@@ -190,7 +193,5 @@
 - 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
 - 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
 - 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.
-- 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
-- 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

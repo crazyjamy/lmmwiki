@@ -1,0 +1,50 @@
+const {chromium}=require(process.env.GAME+'/node_modules/playwright-core'),assert=require('node:assert/strict'),fs=require('fs')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{
+ for(const [width,height] of [[390,844],[320,568],[430,932]]){
+ const p=await b.newPage({viewport:{width,height},isMobile:true,hasTouch:true,reducedMotion:width===430?'reduce':'no-preference'})
+ const errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ p.setDefaultTimeout(4000)
+ await p.goto(require('url').pathToFileURL(__dirname+'/review.html').href)
+ const tap=id=>p.tap('#'+id),inside=id=>p.frameLocator('iframe').locator(id).tap()
+ assert.ok(await p.evaluate(()=>document.body.scrollWidth<=innerWidth))
+ await p.screenshot({path:width+'.png'})
+ const old=await p.evaluate(()=>JSON.stringify(localStorage))
+ await tap('pair')
+ await inside('[data-act=receive]')
+ await inside('[data-act=echo]')
+ await tap('back')
+ await inside('#options')
+ await inside('#n49')
+ await tap('back')
+ await p.fill('#answer','친구 기억')
+ assert.equal(await p.isVisible('#actual'),false)
+ await tap('reveal')
+ assert.match(await p.innerText('#actual'),/달이의 귀환[\s\S]*친구 · 밤이/)
+ if(width===390)await p.screenshot({path:'recall.png'})
+ await tap('close')
+ const selectors=['#options','[data-hi="2"]','[data-act=read]','#read','#choose','[data-act=receive]','#hero']
+ for(let i=1;i<=7;i++){
+  await tap('s'+i+' .launch')
+  await inside(selectors[i-1])
+  await tap('back')
+ }
+ await p.fill('#s7 textarea','온실')
+ const wait=p.waitForEvent('download')
+ await tap('download')
+ const data=fs.readFileSync(await (await wait).path(),'utf8')
+ assert.ok(data.includes('온실')&&data.includes('친구 기억')&&data.includes('달이의 귀환'))
+ assert.equal(await p.evaluate(()=>JSON.stringify(localStorage)),old)
+ p.once('dialog',d=>d.accept())
+ await tap('clear')
+ await tap('pair');await p.frameLocator('iframe').locator('[data-act=receive]').waitFor();await tap('back')
+ await p.frameLocator('iframe').locator('#options').waitFor();await tap('back');await tap('reveal')
+ assert.match(await p.innerText('#actual'),/받기 전에/)
+ assert.deepEqual(errors,[])
+ console.log(width,height,'7 scenes, recall, export, isolation, skip OK')
+ await p.close()
+ }
+ }finally{await b.close()}
+})()
