@@ -18,11 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
-<<<<<<< HEAD
 ## 2026-12-26 · 루미의 관측 한 줄 50종
 
 47종 초안을 동화책 말투로 다시 다듬고 솔라, 유로파, 리라의 문장도 맞춰 [50종 원고](dust-growth-history.md#lumi-lines-47)로 정리했다. 테스트판을 거쳐 [공개 91](release-history-2026-12.md#public91)에 반영했다. [확인](sources-2026-12-21.md#lumi-lines-check)
-=======
+
 <a id="fairy-performance"></a>
 
 ## 2026-12-26 · 6단계 요정 반복 성능과 복귀
@@ -34,7 +33,6 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 ## 2026-12-26 · 모아의 입과 볼 복구
 
 [위키 비교 화면의 6종 표정 누락](design/fairies-motion-history.md#moa-mouth)을 수정하고 게임과 비교했다.
->>>>>>> origin/main
 
 <a id="fairy-cycle"></a>
 
