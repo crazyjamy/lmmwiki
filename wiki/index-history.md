@@ -19,6 +19,7 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [5단계 요정 교감과 보상](design/fairies-motion-history.md#fairy-events-5) · [테스트판 검증](sources-2026-12-21.md#fairy-events-5)
 - 2026-12-26 · 마지막 관측 엽서 50종의 한국어와 영어 [감수 결과](sources-2026-12-21.md#farewell-copy89) · [공개 90](release-history-2026-12.md#public90) 반영
 - 2026-12-26 · [4단계 루미·나리 몸짓 16종](design/fairies-motion-history.md#companions-4) · [세 요정 함께 재생](../docs/design-examples/fairy-gestures-stage4/index.html)
 - 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)

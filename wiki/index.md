@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음은 기획 승인 검토
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음은 첫 보관과 재회 체험
 
-**[새 스레드에서 기획 승인 검토 이어가기](stellar-life-backlog.md#resume-approval)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 첫 보관과 재회 체험 이어가기](stellar-life-backlog.md#resume-review-play)** · 다음 비교 조건과 작업 범위
+
+**[첫 기획 승인 검토안](stellar-life-backlog.md#approval-review)** · [방금 만난 친구 다시 찾기 A·B 시안](../raw/2026-12-26-stellar-approval/sky.html)
 
 **[10-3 · 구현 순서·성능·회귀 계획](stellar-life-backlog.md#thread-10-3)** · [보관 250마리까지의 측정과 재검사](sources-2026-12-21.md#stellar-10-3)
 
@@ -201,6 +203,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [첫 승인 검토안](stellar-life-backlog.md#approval-review)에서 보관함 위치 안내와 첫 이야기 보조 버튼을 따로 평가했다. 채택 미정.
 - 2026-12-26 · [10-3 구현 순서와 회귀 계획](stellar-life-backlog.md#thread-10-3)에서 목록 복귀 위치를 첫 검증 범위에 넣었다. 다음은 기획 승인 검토다.
 - 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
 - 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 테스트판에 추가 · [확인](sources-2026-12-21.md#repeat-star)
@@ -210,6 +213,5 @@
 - 2026-12-26 · [위키 비교 화면 모아 입과 볼 복구](design/fairies-motion-history.md#moa-mouth) · [표시 검사](sources-2026-12-21.md#moa-mouth)
 - 2026-12-26 · [5-1단계 요정 몸짓 24종](design/fairies-motion-history.md#fairy-cycle) · [테스트판 검증](sources-2026-12-21.md#fairy-cycle)
 - 2026-12-26 · [루미의 관측 한 줄 50종](dust-growth-history.md#lumi-lines-47) · [공개 91](release-history-2026-12.md#public91) 반영 · [확인](sources-2026-12-21.md#lumi-lines-check)
-- 2026-12-26 · [5단계 요정 교감과 보상](design/fairies-motion-history.md#fairy-events-5) · [테스트판 검증](sources-2026-12-21.md#fairy-events-5)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

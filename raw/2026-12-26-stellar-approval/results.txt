@@ -1,0 +1,11 @@
+PASS 320 568 reduce b-first
+PASS 320 568 reduce a-first
+PASS 320 568 reduce a-many
+PASS 320 568 reduce b-many
+PASS 320 568 reduce b-friends
+PASS 390 844 no-preference b-first
+PASS 390 844 no-preference a-first
+PASS 390 844 no-preference a-many
+PASS 390 844 no-preference b-many
+PASS 390 844 no-preference b-friends
+PASS no page errors or external HTTP requests
