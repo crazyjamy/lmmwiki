@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 10-3 구현 순서·성능·회귀 계획
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음은 기획 승인 검토
 
-**[새 스레드에서 10-3 이어가기](stellar-life-backlog.md#resume-10-3)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 기획 승인 검토 이어가기](stellar-life-backlog.md#resume-approval)** · 다음 비교 조건과 작업 범위
+
+**[10-3 · 구현 순서·성능·회귀 계획](stellar-life-backlog.md#thread-10-3)** · [보관 250마리까지의 측정과 재검사](sources-2026-12-21.md#stellar-10-3)
 
 **[10-2 · 기존 저장 호환성과 예외 처리](stellar-life-backlog.md#thread-10-2)** · [예시 저장 14개 검사](sources-2026-12-21.md#stellar-10-2)
 
@@ -199,6 +201,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [10-3 구현 순서와 회귀 계획](stellar-life-backlog.md#thread-10-3)에서 목록 복귀 위치를 첫 검증 범위에 넣었다. 다음은 기획 승인 검토다.
 - 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
 - 2026-12-26 · [별을 적게 키울 때의 이야기 간격 재점검](dust-growth-history.md#story-gap-1226), 추천안 검토 대기
 - 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
@@ -208,8 +211,5 @@
 - 2026-12-26 · [5-1단계 요정 몸짓 24종](design/fairies-motion-history.md#fairy-cycle) · [테스트판 검증](sources-2026-12-21.md#fairy-cycle)
 - 2026-12-26 · [루미의 관측 한 줄 50종](dust-growth-history.md#lumi-lines-47) · [공개 91](release-history-2026-12.md#public91) 반영 · [확인](sources-2026-12-21.md#lumi-lines-check)
 - 2026-12-26 · [5단계 요정 교감과 보상](design/fairies-motion-history.md#fairy-events-5) · [테스트판 검증](sources-2026-12-21.md#fairy-events-5)
-- 2026-12-26 · 마지막 관측 엽서 50종의 한국어와 영어 [감수 결과](sources-2026-12-21.md#farewell-copy89) · [공개 90](release-history-2026-12.md#public90) 반영
-- 2026-12-26 · [4단계 루미·나리 몸짓 16종](design/fairies-motion-history.md#companions-4) · [세 요정 함께 재생](../docs/design-examples/fairy-gestures-stage4/index.html)
-- 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

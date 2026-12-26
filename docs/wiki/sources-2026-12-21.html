@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="stellar-10-3"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--10-3-저장-재검사와-보관-목록-측정"><span class="heading-date">2026-12-26</span>10-3 저장 재검사와 보관 목록 측정</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청 · 기준일·최종 수정일 2026-12-26 · <a href="stellar-life-backlog.html#thread-10-3">판단과 검증 계획</a> · <a href="log.html#stellar-10-3">변경 기록</a></p>
+<ul>
+<li><a href="release-history-2026-12.html#public92">공개 92</a>와 <a href="https://github.com/crazyjamy/dustgame/commit/dbe9aa2b45fce55a7f8f383cbed62800692ee955">테스트판 dbe9aa2</a> 기준이다. 공개 87 이후 <a href="https://github.com/crazyjamy/dustgame/compare/820ffaa...964c233">변경 파일</a>과 공개 92의 <a href="https://github.com/crazyjamy/dustgame/blob/964c2337a6b29923e8e14574e21d2d8770ecc667/web/dust.mjs#L553">보관함</a>, <a href="https://github.com/crazyjamy/dustgame/blob/964c2337a6b29923e8e14574e21d2d8770ecc667/web/dust.mjs#L563">이웃 위치 기록</a>, <a href="https://github.com/crazyjamy/dustgame/blob/964c2337a6b29923e8e14574e21d2d8770ecc667/web/dust.mjs#L1047">목록 복귀</a>, <a href="https://github.com/crazyjamy/dustgame/blob/964c2337a6b29923e8e14574e21d2d8770ecc667/web/rooms.mjs">방·보관 용량</a>을 대조했다. Lv.100 보관 한도는 250 + (100 − 6) × 10 = 1,190이다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-10-3/recheck.cjs">재검사 코드</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-10-3/recheck.txt">결과</a>. 이 폴더에서 node recheck.cjs를 실행한다. 인접 dustgame 저장소와 그 안의 playwright-core, 설치된 Chrome을 사용한다. 10-2 검사기의 복사본에서 게임 커밋만 바꿔 14개씩 통과했다. 9-1~9-6의 기존 HTML·검사기도 임시 폴더에 복사하여 실행했다. 기존 시안은 제작 당시 모듈을 포함하며 공개 92로 교체하지 않았다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-10-3/measure.cjs">목록 측정 코드</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-10-3/timings.json">원시값</a>. node measure.cjs로 재현한다. macOS arm64, Chrome 159.0.8154.113, 터치 화면 모사. 9-5 기본·만석과 9-6 기본을 사용했다. 250마리 장면은 9-5 안에서 6레벨 방에 12마리, 보관함에 250마리를 생성한 뒤 복원한 합성 예시다. 실제 이용자 파일과 기존 시안은 수정하지 않았다.</li>
+<li>화면별 예열 3회 뒤 20회씩 총 160회. sync는 프로그램으로 클릭한 직전부터 목록 높이 조회까지, frames는 같은 시작점부터 두 번째 화면 갱신 콜백까지의 시간이다. 정렬한 20개 중 10번째와 19번째를 기록했다. 실제 화면 표시 완료나 터치 지연을 직접 측정하지 않았다. 각 조합에서 별도로 한 번씩 맨 아래 행을 눌러 상세 번호와 목록 복귀 위치를 확인했다. 8회 모두 맨 위로 돌아갔다. 실제 기기·최대 용량·장시간 발열·사람 만족도는 미확인이다.</li>
+</ul>
+</details>
 <p><a id="stellar-10-2"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--기존-저장과-개별-친구의-연결-조건"><span class="heading-date">2026-12-26</span>기존 저장과 개별 친구의 연결 조건</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청 · 기준일·최종 수정일 2026-12-26 · <a href="stellar-life-backlog.html#thread-10-2">10-2 판단</a> · <a href="log.html#stellar-10-2">변경 기록</a></p>

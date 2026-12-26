@@ -56,6 +56,7 @@
 
 ## 기간별 검증 기록
 
+- [차기 기획 10-3 성능과 회귀 계획](sources-2026-12-21.md#stellar-10-3) · [기획 승인 검토 인계](stellar-life-backlog.md#resume-approval)
 - [차기 기획 10-2 기존 저장 호환성](sources-2026-12-21.md#stellar-10-2) · [10-3 인계](stellar-life-backlog.md#resume-10-3)
 - [차기 기획 10-1 기능별 판단](sources-2026-12-21.md#stellar-10-1) · [10-2 인계](stellar-life-backlog.md#resume-10-2)
 - [차기 기획 9-6 전종 성장 이후](sources-2026-12-21.md#stellar-9-6) · [10-1 인계](stellar-life-backlog.md#resume-10-1)
