@@ -10,7 +10,7 @@
 [전체 목차](index.md)에 있던 날짜별 소식과 이전 기획 시안 목록이다. 새 소식은 전체 목차에서, 자세한 작업 내용은 [변경 기록](log.md)에서 본다. 제목을 누르면 본문이 열린다. 문구와 상태 표기는 기록 당시 그대로다.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-25
+- 최종 수정일: 2026-12-26
 - 출처: 각 항목의 근거 링크. 2026-12-25에 [전체 목차](index.md)에서 본문을 바꾸지 않고 옮겼다.
 
 <a id="recent-updates"></a>
@@ -19,6 +19,7 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
 - 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
 - 2026-12-25 · [별자리 이야기](monthly-constellations.md)를 공개 83 기준으로 다시 정리 · [원고 88종](constellation-stories.md)과 [이력](monthly-constellations-history.md) 분리
 - 2026-12-25 · [배포 기준 동기화](sources-2026-12-21.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영

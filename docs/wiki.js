@@ -22,6 +22,7 @@
     'tokens.html': [[/./, 'tokens-history.html']],
     'color.html': [[/./, 'color-history.html']],
     'art-icons.html': [[fairy, 'fairies-art-history.html'], [/./, 'art-icons-history.html']],
+    'galaxy-growth-ux.html': [[/./, 'galaxy-growth-ux-history.html']],
     'motion.html': [[fairy, 'fairies-motion-history.html'], [bond, 'bond-history.html'], [/^(star|solar)-/, 'bond-study-history.html'], [/./, 'motion-history.html']],
   };
   const home = [[/./, 'wiki/index-history.html']];
