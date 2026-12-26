@@ -1,0 +1,7 @@
+PASS interrupt, completed play, reading, sender, unchanged game state, reload, twins, care, story, swap
+PASS 390 844 full
+PASS 320 568 last
+PASS 430 932 discovery
+PASS 360 740 away
+PASS 375 667 blank
+PASS no page errors or external requests

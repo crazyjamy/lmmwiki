@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 9-6 전종 성장 이후
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 10-1 기능별 판단과 체험 검증 우선순위
 
-**[새 스레드에서 9-6 이어가기](stellar-life-backlog.md#resume-9-6)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 10-1 이어가기](stellar-life-backlog.md#resume-10-1)** · 다음 비교 조건과 작업 범위
+
+**[9-6 · 전종 성장 이후](stellar-life-backlog.md#thread-9-6)** · [두 로제타의 밤 HTML](../raw/2026-12-26-stellar-9-6/sky.html)
 
 **[9-5 · 49종에서 50종](stellar-life-backlog.md#thread-9-5)** · [마지막 한 칸의 친구 HTML](../raw/2026-12-26-stellar-9-5/sky.html)
 
@@ -193,6 +195,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
 - 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
 - 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
 - 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
@@ -202,9 +205,5 @@
 - 2026-12-26 · [9-4 7일 공백 후 복귀](stellar-life-backlog.md#thread-9-4)에서 배치로 쓴 글과 함께한 놀이를 구분했다. 다음은 9-5다.
 - 2026-12-26 · [9-3 하루 5분](stellar-life-backlog.md#thread-9-3)에서 도감 단서와 두 친구의 놀이를 연결했다. 다음은 9-4다.
 - 2026-12-26 · [나리의 별빛 임무](nari-missions.md)와 [별자리 이야기](monthly-constellations.md)를 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#nari-sky86)
-- 2026-12-26 · [9-2 기존 이용자의 30초](stellar-life-backlog.md#thread-9-2)에서 마지막 선택과 귀환한 별을 구분했다. 다음은 9-3이다.
-- 2026-12-26 · [저장과 배포](save-release.md)를 지금 절차와 기록 보호 중심으로 다시 정리 · [이전 전문](save-release-history.md#baseline86)
-- 2026-12-26 · [별 수집과 성장](dust-growth.md)과 [재화와 모험](currency-adventure.md)을 공개 86 기준으로 다시 정리 · [대조 기록](sources-2026-12-21.md#growth-economy86)
-- 2026-12-26 · [9-1 첫 5분과 첫 보관](stellar-life-backlog.md#thread-9-1)에서 같은 종 두 친구의 인사와 자리 교대를 확인했다. 다음은 9-2다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
