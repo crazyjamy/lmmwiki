@@ -1,0 +1,10 @@
+실시간 자동 관찰 [ 'rainbow', 'rainbow', 3169, 3 ] [
+  [ 0, '방문 시작' ],
+  [ 0, 'home → book' ],
+  [ 0, 'book → pick rainbow' ],
+  [ 0, 'book → pin' ],
+  [ 18, '시작 솔라 #1 · 로제타 #3 play' ],
+  [ 18, 'book → home' ],
+  [ 30, '완료 솔라 #1 · 로제타 #3 play 먼저 #1' ],
+  [ 30, 'home → goal' ]
+]

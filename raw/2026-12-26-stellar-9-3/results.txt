@@ -1,0 +1,9 @@
+default 300초 이상 완료 3
+390 default [ 'rainbow', 'rainbow', 3, 3169 ] 복귀, 조합 및 무료 만남 OK
+hint 300초 이상 완료 3
+320 hint [ 'rainbow', 'rainbow', 3, 3414 ] 복귀, 조합 및 무료 만남 OK
+375 quiet [ 'rainbow', 'rainbow', 3, 3346 ] 복귀, 조합 및 무료 만남 OK
+nap 300초 이상 완료 3
+430 nap [ 'rainbow', 'rainbow', 3, 3081 ] 복귀, 조합 및 무료 만남 OK
+ready 귀환, 중단 뒤 교대와 새 놀이 OK
+page errors 0
