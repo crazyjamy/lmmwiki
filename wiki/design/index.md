@@ -8,9 +8,9 @@
 
 「별이 머무는 곳」의 화면을 만들거나 고칠 때 맞는 문서를 찾는 곳이다.
 
-- 기준 날짜: 2026-12-25 · 공개 84 코드
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
 - 최종 수정일: 2026-12-26
-- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/color-tokens.css)과 아래 문서. [대조 기록](../sources-2026-12-21.md#design-guide)
+- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/color-tokens.css)과 아래 문서. [대조 기록](../sources-2026-12-21.md#base87)
 
 | 하려는 일 | 먼저 볼 문서 |
 | --- | --- |

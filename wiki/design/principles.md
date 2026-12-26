@@ -8,9 +8,9 @@
 
 버튼 이름, 안내 문장, 보상 표시를 쓸 때 보는 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 84 코드와 화면, 문구 수정은 공개 86
-- 최종 수정일: 2026-12-25
-- 출처: 공개판 [화면 문구](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/dust.mjs) · [노트](https://github.com/crazyjamy/dustgame/blob/f3062e3/web/story-text.mjs). [대조 기록](../sources-2026-12-21.md#copy-guide)
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
+- 최종 수정일: 2026-12-26
+- 출처: 공개판 [화면 문구](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) · [노트](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-text.mjs). [대조 기록](../sources-2026-12-21.md#base87)
 
 | 찾는 것 | 이동 |
 | --- | --- |

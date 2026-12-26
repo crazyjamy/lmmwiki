@@ -8,9 +8,9 @@
 
 화면에서 어떤 색을 쓰고 면을 얼마나 밝게 둘지 고르는 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 82 코드
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
 - 최종 수정일: 2026-12-26
-- 출처: 공개판 [색 토큰](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [버튼 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/action-surfaces.css) · [카드 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/card-surfaces.css) · [지평선](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/level-horizon.mjs). [대조 기록](../sources-2026-12-21.md#color-guide)
+- 출처: 공개판 [색 토큰](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/color-tokens.css) · [버튼 면](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/action-surfaces.css) · [카드 면](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css) · [지평선](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/level-horizon.mjs). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
 

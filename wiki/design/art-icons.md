@@ -8,9 +8,9 @@
 
 별, 설치물, 재료, 골드, 조작 아이콘을 그리고 고르는 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 82 코드
-- 최종 수정일: 2026-12-25
-- 출처: 공개판 [별 원화](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-art.mjs) · [눈](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/star-eyes.mjs) · [재료와 골드](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/icons.mjs) · [설치물](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/space-items.mjs) · [조작 아이콘](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/ui-icons.mjs). [대조 기록](../sources-2026-12-21.md#art-guide)
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
+- 최종 수정일: 2026-12-26
+- 출처: 공개판 [별 원화](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/star-art.mjs) · [눈](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/star-eyes.mjs) · [재료와 골드](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/icons.mjs) · [설치물](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/space-items.mjs) · [조작 아이콘](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/ui-icons.mjs). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
 
@@ -25,7 +25,7 @@
 | 외부 자료의 사용 조건 | [이용 조건](#art-terms) |
 | 표정과 재질 시안, 이전 기준 | [달라진 점](#art-changes) · [원화 이력](art-icons-history.md) |
 
-이 문서의 그림표는 공개 82 코드의 원화를 그대로 그린 것이다.
+이 문서의 그림표는 공개 82 코드로 그렸다. 공개 87까지 원화는 바뀌지 않았다.
 
 <a id="art-star"></a>
 
@@ -120,7 +120,7 @@
 
 ![조작 아이콘 39개의 모양, 뜻, 코드 이름](assets/art-82/icons.png)
 
-`menu4`, `send`, `moon`, `upgrade`도 코드에 있지만 공개 82 화면에서 부르는 곳을 찾지 못했다.
+`menu4`, `send`, `moon`, `upgrade`도 코드에 있지만 공개 87 화면에서 부르는 곳을 찾지 못했다.
 
 | 규격 | 기준 |
 | --- | --- |
@@ -177,7 +177,7 @@
 | 별의 성장 윤곽 (Material Shapes 참고) | 원본 구현은 Apache License 2.0 |
 | 글꼴 (Noto Sans KR, 이야기 본문 Noto Serif KR) | SIL OFL 1.1. 원문을 함께 제공한다. |
 
-게임에서는 **작은 기록과 설정 → 라이선스와 출처**에서 원문을 볼 수 있다. 외부 자료를 추가하면 `web/licenses.mjs`, `LICENSES.md`, `web/assets/`의 원문을 함께 고친다. [공개판 전체 목록](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/LICENSES.md) · [자체 제작물 이용 조건](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/LICENSE)
+게임에서는 **작은 기록과 설정 → 라이선스와 출처**에서 원문을 볼 수 있다. 외부 자료를 추가하면 `web/licenses.mjs`, `LICENSES.md`, `web/assets/`의 원문을 함께 고친다. [공개판 전체 목록](https://github.com/crazyjamy/dustgame/blob/820ffaa/LICENSES.md) · [자체 제작물 이용 조건](https://github.com/crazyjamy/dustgame/blob/820ffaa/LICENSE)
 
 <a id="art-open"></a>
 

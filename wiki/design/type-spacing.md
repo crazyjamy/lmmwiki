@@ -8,9 +8,9 @@
 
 무엇을 먼저 읽게 할지, 글자와 간격을 어떻게 고를지 정한 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 82 코드
-- 최종 수정일: 2026-12-25
-- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [카드 글자 역할](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/card-surfaces.css). [대조 기록](../sources-2026-12-21.md#type-guide)
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
+- 최종 수정일: 2026-12-26
+- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/color-tokens.css) · [카드 글자 역할](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
 
@@ -136,7 +136,6 @@
 ## 확인할 것
 
 - 굵기 650을 실제로 구분할지 정하지 않았다. 지금 모습을 유지하면 게임을 고칠 필요는 없다.
-- [QA-032와 QA-033](../qa.md#issues)이 이 기준에 어긋난 버튼 글자와 카드 여백을 다룬다. 진행 상태는 QA 문서에서 확인한다.
 - 휴대폰에서 글자를 크게 설정했을 때의 줄바꿈은 이번 정리에서 확인하지 않았다.
 
 <a id="type-changes"></a>

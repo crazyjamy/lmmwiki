@@ -8,9 +8,9 @@
 
 화면이 언제, 얼마나 움직이고 언제 멈춰야 하는지 정한 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 84 코드
-- 최종 수정일: 2026-12-25
-- 출처: 공개판 [모션 토큰](https://github.com/crazyjamy/dustgame/blob/52efc69/web/motion-tokens.css) · [등장과 퇴장 처리](https://github.com/crazyjamy/dustgame/blob/52efc69/web/interaction-motion.mjs). [대조 기록](../sources-2026-12-21.md#motion-guide)
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
+- 최종 수정일: 2026-12-26
+- 출처: 공개판 [모션 토큰](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/motion-tokens.css) · [등장과 퇴장 처리](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/interaction-motion.mjs). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
 
