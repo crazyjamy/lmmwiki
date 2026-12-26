@@ -22,6 +22,14 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="moa-switch"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--기존-모아-표시-경로-재현"><span class="heading-date">2026-12-26</span>기존 모아 표시 경로 재현</h3></summary>
+<p><a href="design/fairies-motion-history.html#moa-switch">관찰 결과와 제안</a> · <a href="https://github.com/crazyjamy/dustgame/blob/2bd4f2432c8c586927e03e89637647adffb87caf/web/dust.mjs#L940">방 생성</a> · <a href="https://github.com/crazyjamy/dustgame/blob/2bd4f2432c8c586927e03e89637647adffb87caf/web/fairy-moods.mjs#L233">동작 선택</a> · <a href="https://github.com/crazyjamy/dustgame/blob/2bd4f2432c8c586927e03e89637647adffb87caf/web/moa-gestures.mjs#L339">기존 그림 전환</a></p>
+<ul>
+<li>Chrome 375px 한국어 테스트판에서 화면 갱신마다 기존 그림과 새 그림의 표시 너비 및 가시성을 확인했다. 원본 key의 첫 두 참거짓 값이 각각 기존·새 그림 표시 여부다. 마지막 값은 빈 문자열도 거짓으로 기록하므로 시선 판정에 쓰지 않았다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-switch/audit3.txt">DEV 8종</a> 단독 재생에서 기존 그림 노출은 없었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-switch/auditNormal.txt">일반 방</a>에서 별 끌기와 골드 수령 때 기존 그림만 표시됐다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-switch/auditRedraw.txt">DEV 재생 약 1초 후 홈 다시 누르기</a>에서 기쁨 166ms, 수줍음 200ms, 인사 267ms 동안 기존 그림이 나타났다. 한 번씩 측정한 값이다. 단말별 시간과 나머지 반응의 실제 전환은 미확인이다.</li>
+</ul>
+</details>
 <p><a id="moa-svg-stage3"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--모아-52px-실제-방-비교"><span class="heading-date">2026-12-26</span>모아 52px 실제 방 비교</h3></summary>
 <ul>

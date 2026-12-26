@@ -1,0 +1,21 @@
+joy [ [ 'fairy-pose', 44.90142822265625 ] ]
+[
+  { t: 871, key: '- false true  false', count: 10 },
+  { t: 1038, key: 'joy false true joy false', count: 64 },
+  { t: 2105, key: '- true false  false', count: 10 },
+  { t: 2271, key: 'joy false true joy false', count: 29 }
+]
+shy [ [ 'fairy-pose', 44.90142822265625 ] ]
+[
+  { t: 2755, key: 'joy false true joy false', count: 3 },
+  { t: 2805, key: 'shy false true shy false', count: 64 },
+  { t: 3871, key: '- true false  false', count: 12 },
+  { t: 4071, key: 'shy false true shy false', count: 27 }
+]
+wave [ [ 'fairy-pose', 44.90142822265625 ] ]
+[
+  { t: 4521, key: 'shy false true shy false', count: 2 },
+  { t: 4555, key: 'wave false true calm false', count: 63 },
+  { t: 5604, key: '- true false  false', count: 16 },
+  { t: 5871, key: 'wave false true calm false', count: 23 }
+]

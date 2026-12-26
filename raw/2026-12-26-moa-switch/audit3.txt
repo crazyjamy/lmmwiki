@@ -1,0 +1,48 @@
+wave [ [ 'fairy-pose', 0 ], [ null, 53.013397216796875 ] ]
+[
+  { t: 1236, key: '- false true  false', count: 10 },
+  { t: 1403, key: 'wave false true calm false', count: 194 },
+  { t: 4636, key: '- false true calm false', count: 23 }
+]
+joy [ [ 'fairy-pose', 0 ], [ null, 54.7476806640625 ] ]
+[
+  { t: 5019, key: '- false true calm false', count: 2 },
+  { t: 5053, key: 'joy false true joy false', count: 209 },
+  { t: 8536, key: '- false true calm false', count: 8 }
+]
+eager [ [ 'fairy-pose', 0 ], [ null, 54.646087646484375 ] ]
+[
+  { t: 8669, key: '- false true calm false', count: 2 },
+  { t: 8703, key: 'eager false true eager false', count: 206 },
+  { t: 12136, key: '- false true calm false', count: 11 }
+]
+surprise [ [ 'fairy-pose', 0 ], [ null, 56.04595947265625 ] ]
+[
+  { t: 12319, key: '- false true calm false', count: 3 },
+  { t: 12369, key: 'surprise false true surprise false', count: 202 },
+  { t: 15736, key: '- false true calm false', count: 15 }
+]
+shy [ [ 'fairy-pose', 0 ], [ null, 51.378326416015625 ] ]
+[
+  { t: 15986, key: '- false true calm false', count: 2 },
+  { t: 16019, key: 'shy false true shy false', count: 199 },
+  { t: 19336, key: '- false true calm false', count: 18 }
+]
+sleep [ [ 'fairy-pose', 0 ], [ null, 52.53631591796875 ] ]
+[
+  { t: 19635, key: '- false true calm false', count: 2 },
+  { t: 19669, key: 'sleep false true sleep false', count: 196 },
+  { t: 22935, key: '- false true joy false', count: 21 }
+]
+bored [ [ 'fairy-pose', 0 ], [ null, 54.151824951171875 ] ]
+[
+  { t: 23285, key: '- false true joy false', count: 2 },
+  { t: 23319, key: 'bored false true bored false', count: 193 },
+  { t: 26535, key: '- false true joy false', count: 24 }
+]
+proud [ [ 'fairy-pose', 0 ], [ null, 54.125946044921875 ] ]
+[
+  { t: 26935, key: '- false true joy false', count: 2 },
+  { t: 26969, key: 'proud false true proud false', count: 208 },
+  { t: 30435, key: '- false true joy false', count: 9 }
+]
