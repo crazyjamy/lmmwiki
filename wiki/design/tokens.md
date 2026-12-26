@@ -8,9 +8,9 @@
 
 여백, 크기, 모서리, 글자, 깊이에 어떤 토큰을 쓸지 고르는 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 82 코드
-- 최종 수정일: 2026-12-25
-- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [모션 토큰](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/motion-tokens.css). [대조 기록](../sources-2026-12-21.md#token-guide)
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
+- 최종 수정일: 2026-12-26
+- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/color-tokens.css) · [모션 토큰](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/motion-tokens.css). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
 

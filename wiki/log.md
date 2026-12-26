@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-26 · 디자인 기초와 문구 문서를 공개 87과 대조
+
+[디자인 가이드](design/index.md), [기초 토큰](design/tokens.md), [색상과 명도](design/color.md), [글자와 여백](design/type-spacing.md), [모션과 접근성](design/motion.md), [원화와 아이콘](design/art-icons.md), [화면 원칙과 문구](design/principles.md)의 기준을 공개 87로 맞췄다. 값은 바뀌지 않았다. [대조 기록](sources-2026-12-21.md#base87)
+
 ## 2026-12-26 · 공개 87 · QA-035·QA-036 해결
 
 별자리 전체 일정의 ‘더 보기’ 버튼 크기와 별 도감의 구역 간격을 고쳐 테스트판과 공개판에 함께 반영했다. [배포](release-history-2026-12.md#public87) · [검증](sources-2026-12-21.md#public87)
