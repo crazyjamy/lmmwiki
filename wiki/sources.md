@@ -29,7 +29,7 @@
 | --- | --- |
 | [게임 개요](overview.md) | [12-25](sources-2026-12-21.md#overview-guide) |
 | [별 수집과 성장](dust-growth.md), [재화와 모험](currency-adventure.md) | [12-26](sources-2026-12-21.md#growth-economy86) |
-| [저장과 배포](save-release.md) | [12-24](sources-2026-12-21.md#plan-history) |
+| [저장과 배포](save-release.md) | [12-26](sources-2026-12-21.md#save-release86) |
 | [방과 설치물](room-furniture.md) | [12-26](sources-2026-12-21.md#room-rename) |
 | [나리의 미션](nari-missions.md) | [12-25](sources-2026-12-21.md#nari-guide) |
 | [작은 쉼터의 기억](shelter-tutorial.md) | [12-26](sources-2026-12-21.md#shelter-guide) |
