@@ -19,6 +19,8 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
+- 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
 - 2026-12-26 · [은하계 성장 이야기](galaxy-stories.md), [게임 개요](overview.md), [확인할 사항](open-questions.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#overview86)
 - 2026-12-26 · [9-4 7일 공백 후 복귀](stellar-life-backlog.md#thread-9-4)에서 배치로 쓴 글과 함께한 놀이를 구분했다. 다음은 9-5다.
 - 2026-12-26 · [9-3 하루 5분](stellar-life-backlog.md#thread-9-3)에서 도감 단서와 두 친구의 놀이를 연결했다. 다음은 9-4다.

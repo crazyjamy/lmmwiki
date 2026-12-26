@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="moa-svg-stage3"></a>
+
+## 2026-12-26 · 모아의 실제 방 비교
+
+[SVG 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3)에 [비교 재생](../docs/design-examples/moa-room-87/index.html)과 [검사 기록](sources-2026-12-21.md#moa-svg-stage3)을 추가했다. 공개 87과 테스트판의 인사, 골드 수령과 별 끌기를 비교했다.
+
 ## 2026-12-26 · 글자 굵기 통일과 복사 방지 확정
 
 프로젝트 담당자가 [정할 것](open-questions.md#oq-decide) 두 가지를 정했다. [글자 굵기](design/type-spacing.md#type-weight)는 650을 없애고 700으로 통일해 테스트판과 [공개 88](release-history-2026-12.md#public88)에 반영했다. [복사 방지](design/principles.md#copy-guard)는 공개판의 지금 동작을 확정했다. 위젯은 계속 보류한다. [검사](sources-2026-12-21.md#weight-copy)

@@ -197,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [모아 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3) · [실제 방의 인사와 보상 나란히 보기](../docs/design-examples/moa-room-87/index.html)
 - 2026-12-26 · [글자 굵기](design/type-spacing.md#type-weight) 700으로 통일([공개 88](release-history-2026-12.md#public88)), [복사 방지](design/principles.md#copy-guard) 확정 · [검사](sources-2026-12-21.md#weight-copy)
 - 2026-12-26 · [SVG 몸짓 개선 2단계](design/fairies-motion-history.md#moa-svg-stage2)에서 모아의 8종을 테스트판에 적용했다.
 - 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.
@@ -206,7 +207,5 @@
 - 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
 - 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
 - 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
-- 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
-- 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
