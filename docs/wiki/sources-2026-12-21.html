@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="weight-copy"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--글자-굵기-통일과-복사-방지-확인"><span class="heading-date">2026-12-26</span>글자 굵기 통일과 복사 방지 확인</h3></summary>
+<ul>
+<li>프로젝트 담당자가 글자 굵기는 하나로 통일하고, 글자와 이미지 복사는 막고, 위젯은 추후에 하기로 정했다.</li>
+<li><strong>굵기</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/fc43a75d0738f9d5a16af8f3d55e9feb251ba8e9">fc43a75</a>. 전체 테스트 1,248개와 디자인 브라우저 검사를 통과했고 Vercel 배포가 성공했다. 한국어 320·390·1280px과 영어 390px의 여덟 화면씩 32장을 수정 전후로 비교했다. 글자 칸 크기는 모두 같았다. 29장은 픽셀까지 같았고 3장은 색상값이 최대 1 달랐다. 눈에 보이지 않는 차이다.</li>
+<li><strong>복사</strong> 공개 87과 테스트판의 로컬 빌드를 PC Chrome 390px로 열었다. 홈, 모은 별, 보관함, 작은 상점, 별명 창에서 보이는 모든 요소의 복사, 잘라내기, 우클릭, 끌기, 선택이 막혔다. 단축키로 전체 선택하고 복사해도 클립보드가 바뀌지 않았다.</li>
+<li>별명 칸에서는 복사, 붙여넣기, 우클릭이 됐다. 배치하기를 켜면 설치물도 그대로 옮겨졌다.</li>
+<li>기존 동작이 빠지지 않게 회귀 테스트(<code>tests/copy-guard.test.mjs</code>)를 테스트판에 추가했다. iPhone과 Android는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
 <p><a id="moa-svg-stage2"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--모아-svg-몸짓-8종-테스트판"><span class="heading-date">2026-12-26</span>모아 SVG 몸짓 8종 테스트판</h3></summary>
 <ul>
