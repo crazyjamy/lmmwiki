@@ -8,7 +8,7 @@
 
 은하계 크기와 확장, 가구 자리·수령·강화, 장식, 공간을 다룬다. 이 문서에는 현재 공개판 기준만 두고, 바뀐 과정은 [변경 이력](room-furniture-history.md)에 둔다.
 
-- 기준 날짜: 2026-12-24 · [공개 81](release-history.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
+- 기준 날짜: 2026-12-24 · [공개 81](release-history-2026-12.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
 - 최종 수정일: 2026-12-24
 - 출처: [방 코드](../raw/v1.4.1/source/rooms.mjs), [재화 코드](../raw/v1.4.1/source/economy.mjs), [가구 코드](../raw/v1.4.1/source/furniture.mjs), [추가 가구 데이터](../raw/v1.4.1/source/furniture-extra.mjs), [변경 요청 맥락](../raw/2026-11-18-context-excerpt.md)
 - 상태: v1.4.1 구현은 코드 확인. v1.9.4 배포본에서 확장 구현을 확인했습니다. 아래 10종 표는 v1.4.1 이력입니다.
@@ -23,15 +23,15 @@
 
 - 은하계는 Lv.1~100이고 별 자리는 레벨 × 2(2~200)다. 탐험 중인 별도 돌아올 자리 하나를 쓴다. Lv.25의 50자리는 50종 성장 완료 조건이 아니다([이전 기준](room-furniture-history.md#room-baseline-20261212) · [자리 세는 법](room-furniture-history.md#galaxy-capacity)).
 - 확장마다 골드와 반짝이 중 하나를 골라 결제한다. 도달 레벨 Lv.5~24의 골드 가격을 낮췄다([12-12 3단계 공개](room-furniture-history.md#galaxy-prices) · [재화별 선택](currency-adventure-history.md#galaxy-wallets)).
-- 나리, 상점, 설정에서 같은 확장 카드를 쓴다. 도달한 레벨과 실제 증가량, 새 이야기를 다음 결제보다 먼저 보여 준다([공개 73](release-history.md#public73)).
-- 은하계 레벨에 따라 지평선이 달라진다([공개 70](release-history.md#public70) · [화면 기준](design/color.md#color-sky)).
+- 나리, 상점, 설정에서 같은 확장 카드를 쓴다. 도달한 레벨과 실제 증가량, 새 이야기를 다음 결제보다 먼저 보여 준다([공개 73](release-history-2026-12.md#public73)).
+- 은하계 레벨에 따라 지평선이 달라진다([공개 70](release-history-2026-12.md#public70) · [화면 기준](design/color.md#color-sky)).
 - Lv.6에 도달한 별은 홈에서 75% 크기로 보인다([12-07 공개 반영](room-furniture-history.md#home-star-size)).
 
 ### 가구 자리와 수령
 
 - 일반 가구 20종과 제작 가구 3종이 가구 자리를 함께 쓴다. 자리는 Lv.1의 2개에서 Lv.100의 23개까지 늘고, 별 자리·테마 장식·귀가의 별모빌·가구에 붙이는 장식은 자리를 쓰지 않는다([12-12 2단계 공개](room-furniture-history.md#furniture-slots)).
 - 빈자리가 있으면 나리 임무 수령과 도안 제작 때 자동으로 놓이고, 가득 차면 보관된다. 보관 중에는 효과가 쉰다([12-12 2단계 공개](room-furniture-history.md#furniture-slots)).
-- 태양풍 감지기의 기본 자리는 새 별 만나기 위 하늘이다. 직접 옮긴 자리는 유지한다([공개 59](release-history.md#public59)).
+- 태양풍 감지기의 기본 자리는 새 별 만나기 위 하늘이다. 직접 옮긴 자리는 유지한다([공개 59](release-history-2026-12.md#public59)).
 - 작은 상점의 제작 버튼은 빈자리에 따라 ‘제작하고 놓기’ 또는 ‘제작 후 보관’이다. 보관함 → 보유 설치물에서 보관과 다시 놓기를 한다([5-1 공개판](room-furniture-history.md#shelf-51)).
 - 가구마다 해금에 필요한 은하계 최소 레벨과 임무가 있다([12-12 3.5단계 공개](room-furniture-history.md#balance35) · [나리의 미션](nari-missions.md#current-preview)).
 
@@ -43,7 +43,7 @@
 ### 장식
 
 - 설치물 Lv.2부터 장식을 만든다. 최초 제작에만 재료와 골드가 들고, 보유 장식으로 바꾸는 것은 무료다. 장식은 외형만 바꾸고 효과에 영향을 주지 않는다([5-3 공개판](room-furniture-history.md#ornaments-53) · [12-11 골드 소비처 공개](room-furniture-history.md#2026-12-11--골드-소비처-개선-공개-반영)).
-- 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history.md#economy1010) · [10-9 검증](room-furniture-history.md#economy109)).
+- 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history-2026-12.md#economy1010) · [10-9 검증](room-furniture-history.md#economy109)).
 
 ### 공간과 장기 콘텐츠
 

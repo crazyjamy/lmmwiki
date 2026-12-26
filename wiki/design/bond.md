@@ -8,7 +8,7 @@
 
 별을 누르거나 가만히 지켜볼 때 나오는 표정, 몸짓, 빛의 현재 기준.
 
-- 기준 날짜: 2026-12-24 · 공개 81 코드. 교감은 [공개 77](../release-history.md#public77)에서 적용
+- 기준 날짜: 2026-12-24 · 공개 81 코드. 교감은 [공개 77](../release-history-2026-12.md#public77)에서 적용
 - 최종 수정일: 2026-12-24
 - 출처: 공개판 [손길의 순서](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-touch.mjs) · [감정 우선순위](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/star-emotion-policy.mjs) · [성장별 표현](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/room-star-growth.mjs). [대조 기록](../sources-2026-12-21.md#bond-guide)
 

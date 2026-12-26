@@ -6,708 +6,149 @@
 
 # 배포 이력
 
-<a id="public86"></a>
+공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-## 2026-12-25 · 공개 86 · ‘설치물’ 용어 통일
+- 기준 날짜: 2026-12-25 · 공개 86
+- 최종 수정일: 2026-12-25
+- 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
-프로젝트 담당자 승인으로 게임 안의 ‘가구’를 모두 ‘설치물’로 바꿨다. 자리 수, 성장표, 공간 옮기기, 보관함과 상점, 안내 문장, 은하계 성장 이야기 10편이 해당한다. 영어 문구, 동작, 저장은 바뀌지 않는다. [부르는 말](design/principles.md#copy-left)
+| 찾는 것 | 이동 |
+| --- | --- |
+| 지금 공개된 판 | [현행 기준](save-release.md#current-preview) |
+| 공개 번호로 찾기 | [12월 21일부터](#rel-late) · [12월 18~20일](#rel-mid) · [12월 12~17일](#rel-early) |
+| 공개 번호를 쓰기 전 | [12월 초 이전](#rel-before) |
+| 커밋, 빌드, 검사 결과 | [12월 배포 기록](release-history-2026-12.md) · [11월 배포 기록](release-history-2026-11.md) |
+| 배포한 뒤 기록하기 | [적는 방법](#rel-write) |
+| 공개해도 되는지 판단하기 | [테스트와 공개 절차](save-release.md#development-workflow) |
 
-- [테스트 078e9d7](https://github.com/crazyjamy/dustgame/commit/078e9d72f6ba9054315d1bbe1b46dc50f37441c5)를 git cherry-pick -x로 옮겼다. 테스트판에만 있는 은하계 비교 도구는 넣지 않았다. [기능 4e80b1a](https://github.com/crazyjamy/dustgame/commit/4e80b1a2196eba9ecc1984dd1f32df1e43c8aa65) · [배포 5a01264](https://github.com/crazyjamy/dustgame/commit/5a012642e878767268b0e8f931bd4432b78751a3) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51803040222) · 빌드 `1.13.81-4e80b1a2-public.86` · 화면 진입점 캐시에 `term86` 추가.
-- [공개 화면 확인](sources-2026-12-21.md#public86) · [테스트판 이력 병합 1287cdb](https://github.com/crazyjamy/dustgame/commit/1287cdbae080f94a0dabb76e4593679a7cfea955). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+아래는 웹 게임의 배포다. iOS 앱은 웹 배포와 따로 설치한다. 테스트판에만 있는 변경은 넣지 않는다.
 
-<a id="public85"></a>
+<a id="rel-late"></a>
 
-## 2026-12-25 · 공개 85 · 엽서 위치 안내와 맞춤법 수정
+## 12월 21일부터
 
-프로젝트 담당자 승인으로 ‘자세한 게임 설명’의 엽서 위치를 ‘모은 별의 추억 앨범’(영어 Collection → Memories)으로 고치고, ‘설치물예요’와 ‘별예요’를 ‘이에요’로 바로잡았다. 화면 모양, 동작, 저장은 바뀌지 않는다. [문구 기준](design/principles.md#copy-left)
-
-- [테스트 c7cabc0](https://github.com/crazyjamy/dustgame/commit/c7cabc0c81de73b27fc38c44e11783c30ff6f7da)를 git cherry-pick -x로 옮겼다. [기능 628477d](https://github.com/crazyjamy/dustgame/commit/628477d9bd7e6dbbd5eb0cf78cc9bb9d63c42aee) · [배포 1b24e60](https://github.com/crazyjamy/dustgame/commit/1b24e60784bd527a7c58882c190ec4c6fe036173) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51802018040) · 빌드 `1.13.81-628477d9-public.85` · 화면 진입점 캐시에 `copy85` 추가.
-- [공개 화면 확인](sources-2026-12-21.md#public85) · [테스트판 이력 병합 6737e20](https://github.com/crazyjamy/dustgame/commit/6737e201b07a6bf9cf1cbbe832d1703fb21c6e3d). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
-
-<a id="public84"></a>
-
-## 2026-12-25 · 공개 84 · 반짝이 장식 효과 끄기
-
-프로젝트 담당자 승인으로 ‘반짝이 장식 효과’를 끄면 배경, 별을 만나는 자리, 선택한 별의 반짝임도 멈추게 했다. 별과 떠다니는 골드의 느린 움직임, 선택 표시의 빛은 유지한다. 효과를 켠 화면과 움직임 줄이기, 저장은 바뀌지 않는다. [설정별 동작](design/motion.md#move-reduce)
-
-- 테스트판 [3358492](https://github.com/crazyjamy/dustgame/commit/3358492)를 git cherry-pick -x로 옮겼다. [기능 70bda5e](https://github.com/crazyjamy/dustgame/commit/70bda5ed043565cfe7d265842e0e7dea36a8c7da) · [배포 f3062e3](https://github.com/crazyjamy/dustgame/commit/f3062e331320c3a55914062c6da923f0861bc020) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51759933017) · 빌드 `1.13.81-70bda5ed-public.84` · `dust.css`와 `dust-growth.css` 캐시에 `effects84` 추가.
-- [공개 화면 확인](sources-2026-12-21.md#public84) · [테스트판 이력 병합 bf20ee7](https://github.com/crazyjamy/dustgame/commit/bf20ee7). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
-
-<a id="public83"></a>
-
-## 2026-12-25 · 공개 83 · 큰 행동 버튼과 보관함 카드 여백 (QA-032·QA-033)
-
-프로젝트 담당자 승인으로 [QA-032](qa-2026-12.md#closed-qa-032-2026-12-25)와 [QA-033](qa-2026-12.md#closed-qa-033-2026-12-25) 수정을 공개했다. 역할 없이 기본 크기로 그려지던 전체 폭 버튼 일곱 곳(도감 성장 단서, 두 별 꺼내기·합치기, 재료 조합하러 가기, 한 종 먼저 완성하기, 모은 별·상점 도안 제작)을 큰 행동(48px·14px)으로 맞추고, 보관함 두 별 카드에 안쪽 여백과 다음 카드 간격을 넣었다. 버튼 색, 문구, 동작, 저장은 바뀌지 않는다. [버튼 기준](design/components.md#comp-buttons)
-
-- 테스트판 [b5e62c0](https://github.com/crazyjamy/dustgame/commit/b5e62c0)를 git cherry-pick -x로 옮겼다. [기능 90f2e77](https://github.com/crazyjamy/dustgame/commit/90f2e77b4c09bdeff5fe3374b442ae4663c03a00) · [배포 52efc69](https://github.com/crazyjamy/dustgame/commit/52efc6941d8eb20bb1db9eca8461cb8c402a49b2) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51727320972) · 빌드 `1.13.81-90f2e77b-public.83` · 화면 진입점 캐시에 `action83`, `card-surfaces.css`·`journal-components.css` 캐시에 `qa033p83`·`qa032p83` 추가.
-- [공개 화면 확인](sources-2026-12-21.md#public83) · [테스트판 이력 병합 4e29da8](https://github.com/crazyjamy/dustgame/commit/4e29da8). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
-
-<a id="public82"></a>
-
-## 2026-12-25 · 공개 82 · 도안 제작 버튼 색 통일
-
-프로젝트 담당자 승인으로 모은 별의 ‘제작하고 놓기’를 노랑에서 상점과 같은 파랑으로 바꿨다. 자리가 없을 때의 ‘제작 후 보관’도 같다. 제작 조건, 재료 수, 저장은 바뀌지 않는다. [버튼 기준](design/components.md#comp-buttons)
-
-- 테스트판 [bb92494](https://github.com/crazyjamy/dustgame/commit/bb92494)를 git cherry-pick -x로 옮겼다. [기능 7ab4f89](https://github.com/crazyjamy/dustgame/commit/7ab4f896fd88a01c7e32315ea8738d6c65c38fcb) · [배포 a6ed7e6](https://github.com/crazyjamy/dustgame/commit/a6ed7e6e69d39bfac8ee458d29d1f39f24aee0e6) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51714676579) · 빌드 `1.13.81-7ab4f896-public.82` · 화면 진입점 캐시에 `craft82` 추가.
-- [공개 화면 확인](sources-2026-12-21.md#public82) · [테스트판 이력 병합 73e9895](https://github.com/crazyjamy/dustgame/commit/73e9895). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
-
-<a id="public81"></a>
-
-## 2026-12-24 · 공개 81 · 세 요정의 빛과 상점 모아의 인사
-
-프로젝트 담당자 승인으로 [테스트판에서 확인한 두 변경](sources-2026-12-21.md#soft-moa)을 공개 80에 순서대로 반영했다. [세 요정의 색과 반사광](https://github.com/crazyjamy/dustgame/commit/9ad76b5)을 부드럽게 다듬고 [상점 모아의 인사와 표정](https://github.com/crazyjamy/dustgame/commit/2c179726fd060d3f94035c3c3fb60af76c2148a9)을 연결했다.
-
-[공개 배포 a3b44a6](https://github.com/crazyjamy/dustgame/commit/a3b44a6b034ef46d1df93c27b0558990028a19d8) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51584438896) · [공개 화면 확인](sources-2026-12-21.md#public81) · [테스트판 이력 병합 fd9e425](https://github.com/crazyjamy/dustgame/commit/fd9e4254ef93a9b6e7e5d4cee6b59bc81d853065). 테스트판 파일은 그대로 유지했고 Vercel 성공을 확인했다.
-
-<a id="public80"></a>
-
-## 2026-12-24 · 공개 80 · 모아와 루미, 나리의 표정과 움직임
-
-프로젝트 담당자 승인으로 [공개 게임](https://crazyjamy.github.io/dustgame/)에 세 요정의 모습과 행동을 반영했다. 모아의 불꽃과 손짓, 루미의 날개, 나리의 고리가 몸을 따라 움직인다. 별을 가까이 끌면 한 요정이 반응한다. 새 별 발견, 합치기, 탐험 귀환과 임무 보상에 맞춰 표정이 달라진다. [모션 검토](design/fairies-motion-history.md#guide-review) · [공개판 화면](design/fairies-art-history.md#fairies-public80)
-
-- 공개 79에서 출발해 [테스트판 8fd7f0a](https://github.com/crazyjamy/dustgame/commit/8fd7f0af0ed0b9e9a26a4be17f8ba4d5ae3ecc62)까지의 요정 관련 커밋 25개만 `git cherry-pick -x`로 옮겼다. 공개판의 모듈 경로, 나리 임무 진행 경로와 새 별 대사 표시를 유지했다. 모아의 레벨별 자동 수집은 포함하지 않았다.
-- [기능 최종 2c77a6c](https://github.com/crazyjamy/dustgame/commit/2c77a6c162cd401e56c61a01a83ffdaa3626c07c) · [배포 fe2e15c](https://github.com/crazyjamy/dustgame/commit/fe2e15cf19981d2645de4464added6613e2cec05) · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51577732290) · 빌드 `1.13.81-2c77a6c1-public.80` · 진입점과 CSS 3종 캐시 갱신.
-- [공개 주소 검사](sources-2026-12-21.md#fairies-public80)에서 이전 기록을 이어서 사용하고 수령·복원·중복 방지를 확인했다. 공개판 이력을 [테스트판에 병합](https://github.com/crazyjamy/dustgame/commit/477ad9ab2230dfc924069f716b7dd2082e6f44f8)했다. 병합 전후 파일은 동일하고 Vercel 배포도 성공했다.
-
-<a id="public79"></a>
-
-## 2026-12-24 · 공개 79 · 별 말풍선의 창가 가림 수정
-
-프로젝트 담당자 승인으로 [QA-015 재발](qa-2026-12.md#closed-qa-015-2026-12-24) 수정을 [공개 게임](https://crazyjamy.github.io/dustgame/)에 적용했다. 동작 줄이기를 끈 화면에서 떠다니는 별의 말풍선이 ‘별빛 창가’와 화면 가장자리를 넘지 않는다. 요정 모션 등 테스트판 작업은 포함하지 않았다.
-
-- 테스트판 0a32b43, 2aeb345, b37d55b를 git cherry-pick -x로 옮겼다. [기능 최종](https://github.com/crazyjamy/dustgame/commit/3272f7d6f4e8b998586f86e742ca4059d1513028) · [배포 값](https://github.com/crazyjamy/dustgame/commit/6f932f6) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51556301949)
-- 1.13.81-3272f7d6-public.79 · 화면 진입점 캐시 문자열에 `qa015m79` 추가. npm test 1,184건 통과, 실패·건너뜀 0건. npm run test:design:browser 통과. 공개 주소의 game-4020433aaa2ae699.mjs가 로컬 빌드와 일치했다.
-- [실제 공개판 검사](sources-2026-12-21.md#qa015-public79) · [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/b330b1e) 전후 파일 동일. npm test 1,222건 통과. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/3UPySdSDjFSHBrgHxQV8au1xAUBZ).
-
-<a id="public78"></a>
-
-## 2026-12-23 · 공개 78 · 나리의 다음 행동과 임무 보상
-
-담당자 승인으로 [나리 6단계](nari-missions-history.md#nari-phase6)까지의 임무 개편을 [공개 게임](https://crazyjamy.github.io/dustgame/)에 적용했다. 첫 행동 하나, 진행과 완료 상태, 성장과 보상 미리보기, 저장 후 획득 연출, 목록 스크롤, 복귀 알림 가림 수정이 포함된다. 별도 요정 모션 작업은 테스트판에 유지했다.
-
-- 테스트판 2c96507, af159ad, 00269ab, aa8c1b2, 16508f3, 016e73c, ba9e6df, 9e67ff6을 git cherry-pick -x로 옮겼다. [기능 최종](https://github.com/crazyjamy/dustgame/commit/d388bb202162c87b6ef9a719efecab19dc91e247) · [배포 값](https://github.com/crazyjamy/dustgame/commit/28719087578e2bf7f530f52f62790e8462a4837b) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51286773975)
-- 1.13.81-d388bb20-public.78 · npm run build:web 성공. 공개 주소의 game-6c5d9919b0b412ff.mjs와 nari78 스타일 5개가 로컬 빌드와 일치했다. 첫 npm test에서 스타일 버전 검사 1건이 실패해 새 키를 등록한 뒤 1,183건 통과, 실패·건너뜀 0건. npm run test:design:browser 10건 통과. 로컬 빌드에서 DEV 밀집 방 → 나리 → 연습 종료 후 일반 기록의 골드 12,345 유지.
-- [실제 공개판 검사](sources-2026-12-21.md#nari-public78) · [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/494c8a40a096f0bb7d57a03a1b9610e3b01d23a9) 전후 파일 동일. npm test 1,210건 통과, 실패·건너뜀 0건. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/Le8JoV4JqihQmbAcc1nSb31G8iSR).
-
-<a id="public77"></a>
-
-## 2026-12-23 · 공개 77 · 별 50종의 교감과 보상 배치
-
-프로젝트 담당자가 [3-56에서 검증한 범위](design/bond-history.md#room356)를 승인했다. 별 성장에 따른 표정·빛, 직접 교감과 친구 반응, 선택 창 집중 효과, 골드 위치와 하루 반짝이의 낙하·수령 답례를 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다.
-
-- 1.13.81-92fca33b-public.77 · [기능 최종 커밋](https://github.com/crazyjamy/dustgame/commit/92fca33b4a47b16907e94c6247b51a6524a53bf6) · [배포 값](https://github.com/crazyjamy/dustgame/commit/8baac2fe094bb93ebc5fb68f5610fed2b148a004) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51283690015)
-- 공개 74의 골드 동기화는 유지했다. 나머지 18건은 git cherry-pick -x로 옮겨 공개 75·76과 중복되는 부분을 정리했다. 배포 값을 갱신하기 전 28개 파일의 차이가 3-56 검증본과 일치했다. npm test 1,160건 통과. [실서버 검증](sources-2026-12-21.md#room357)
-- [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/b8d1d693aefe22003855a5adab80b1a111145cc9) · 기존 테스트판과 파일 차이 없음. npm test 1,206건 통과. 나리·요정의 별도 작업과 테스트판 전용 값을 유지했다.
-
-<a id="public76"></a>
-
-## 2026-12-23 · 공개 76 · 선택 창이 가리는 별 옮기기
-
-프로젝트 담당자가 [QA-028](qa.md#issues) 중 창 가림만 공개판용으로 이식하도록 승인했다. 테스트판 [3-40](design/bond-history.md#dock340)의 자리 찾기를 공개판 구조에 맞게 옮겼다. 선택 창과 겹치거나 12px 안에 있는 선택한 별을 창이 열린 동안 창 위 빈자리에 표시한다. 별의 골드 자리도 함께 옮기고, 말풍선은 옮긴 별 기준으로 맞춘다. 창을 닫거나 다른 화면으로 가면 해제하며 저장 위치와 보상은 바꾸지 않는다. 길게 눌러 옮길 때는 보이는 자리에서 시작한다. 직접 교감, 밀집 공간 수령, 보상 재배치는 제외했다.
-
-- [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-e401187c-public.76 · [기능 커밋 e401187](https://github.com/crazyjamy/dustgame/commit/e401187) · [빌드 값 d4bb162](https://github.com/crazyjamy/dustgame/commit/d4bb162) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51276205039) · [실서버 확인](sources-2026-12-21.md#public76)
-- npm test 1,136건 통과. [테스트판 병합 d9010b5](https://github.com/crazyjamy/dustgame/commit/d9010b5)는 테스트판의 3-40 원본 구현을 유지해 파일 변화가 없고 1,182건 통과.
-
-<a id="public75"></a>
-
-## 2026-12-23 · 공개 75 · 모바일 별 선택 버튼 글자 숨김
-
-프로젝트 담당자가 [QA-026](qa.md#issues) 수정 중 공개판에 적용할 수 있는 부분만 승인했다. 640px 이하 별 선택 창의 상세·보관·합치기는 아이콘만 표시하고 접근성 이름과 44px 터치 영역을 유지한다. ‘한 번 더 톡’ 위치 수정은 공개판에 없는 직접 교감 기능에 속해 제외했다. 320px 말풍선 가림은 [QA-028](qa.md#issues)의 3-40과 같은 원인이라 남아 있다.
-
-- [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-274d57de-public.75 · [반영 커밋 274d57d](https://github.com/crazyjamy/dustgame/commit/274d57d) · [빌드 값 5c1dc43](https://github.com/crazyjamy/dustgame/commit/5c1dc43) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51272264698) · [실서버 확인](sources-2026-12-21.md#public75)
-- npm test 1,133건 통과. [테스트판 병합 97fff08](https://github.com/crazyjamy/dustgame/commit/97fff08)은 파일 차이 없이 테스트판 값을 유지했고 1,177건 통과.
-
-<a id="public74"></a>
-
-## 2026-12-23 · 공개 74 · 개별 골드와 팝업 닫기 정렬
-
-프로젝트 담당자가 별 교감과 분리 가능한 수정만 승인했다. [골드 동기화](qa-2026-12.md#closed-qa-027-2026-12-23)와 [팝업 정렬](qa-2026-12.md#closed-qa-029-2026-12-23)을 공개했다. 별 교감과 보상 재배치, 요정 변경, DEV 도구는 제외했다. [QA-026·028](qa.md#issues)은 남아 있다.
-
-- [공개 게임](https://crazyjamy.github.io/dustgame/) · 1.13.81-5c968835-public.74 · [빌드 및 캐시 b645969](https://github.com/crazyjamy/dustgame/commit/b645969) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51266362836) · [실서버 검사](sources-2026-12-21.md#public74)
-- [테스트판 병합 02168cf](https://github.com/crazyjamy/dustgame/commit/02168cf). 병합 직전 d8fa092와 파일 차이 없음. Vercel 성공.
-
-<a id="public73"></a>
-
-## 2026-12-23 · 공개 73 · 은하계 성장과 이야기
-
-[공개 게임](https://crazyjamy.github.io/dustgame/) · [공개 73 배포 커밋](https://github.com/crazyjamy/dustgame/commit/23346383243fba519d09f9932948647adff50295) · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51252859608)
-
-프로젝트 담당자 승인으로 [은하계 성장 UX 1~8차](design/galaxy-growth-ux.md) 중 실제 기능을 변경한 3~8차 커밋 9개만 공개했다. 공개 72의 공통 뒤로가기와 닫기를 유지했다. 별 교감과 요정 원화 변경은 포함하지 않았다.
-
-- 나리, 상점, 설정에서 같은 확장 카드를 사용한다. 도달한 레벨, 실제 증가량과 새 이야기를 다음 결제보다 먼저 보여준다. 성장 단계와 비용은 나리에서 바로 펼친다.
-- 상점에서 반짝이만 충분하면 반짝이 가격을 먼저 표시한다. 이야기와 보상 바로가기를 정리하고 읽던 회차로 돌아간다. 첫 이야기와 보상 버튼에 공통 최소 높이 44px를 적용했다.
-- 빌드 1.13.81-4283e0b6-public.73 · [기능 커밋](https://github.com/crazyjamy/dustgame/commit/4283e0b66c828299a84c7de4b00a30d40d53fa44) · [배포 검증](sources-2026-12-21.md#public73)
-- [테스트판 병합](https://github.com/crazyjamy/dustgame/commit/0b5cbeec2bdb18ea0e92ba291e3f9698db0d6c5d) 후 기존 테스트판과 파일 차이가 없었다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/FW3MsC6BHRQTuMVaHVDKSgFXCgtV). 이번 배포는 웹에 한정했다.
-
-<a id="public72"></a>
-
-## 2026-12-23 · 공개 72 · 팝업의 뒤로가기와 닫기 통일
-
-프로젝트 담당자 승인. 테스트판 [b8e22e7](https://github.com/crazyjamy/dustgame/commit/b8e22e7)을 `cherry-pick -x`했다. 공개판 커밋은 [000fbc0](https://github.com/crazyjamy/dustgame/commit/000fbc0)이고, 빌드와 캐시 값은 별도 커밋 [9c8588d](https://github.com/crazyjamy/dustgame/commit/9c8588d)에 넣었다. 테스트판에만 있는 다른 변경은 제외했다.
-
-- 바뀐 점([현재 기준](design/components.md#dialog-navigation)):
-  - 다른 팝업에서 연 화면은 모두 ←와 ×를 함께 보여준다.
-  - ←, 브라우저 뒤로가기, Esc는 한 단계 전으로 돌아간다. 첫 팝업에서 브라우저 뒤로가기를 눌러도 게임을 벗어나지 않는다.
-  - 헤더의 ←와 겹치는 본문 복귀 버튼을 없앴다. 전체 성장 지도의 ‘별빛 임무로 돌아가기’도 포함한다.
-  - ←와 ×를 배경 없는 같은 크기로 맞췄다.
-- 빌드: 1.13.81-000fbc06-public.72 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51228275598) · [검증 자료](sources-2026-12-21.md#public72)
-- 공개판 `npm test`: 1128/1128 · 디자인 브라우저 검사 10환경 통과
-- iOS 앱: 담당자 작업 폴더를 공개 72로 맞추고 `npm run ios:sync` 후 시뮬레이터(iPhone 18 Pro)에 Debug 빌드 설치. 실기기와 TestFlight에는 설치하지 않았다.
-
-테스트판은 [47967d4](https://github.com/crazyjamy/dustgame/commit/47967d4)로 공개 72를 병합하고 테스트판 파일을 그대로 유지했다(병합 전후 파일 차이 0, `npm test` 1164/1164). [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/5PFAXtJnBMu6ZfqgCy7uutao3eqX)
-
-<a id="public71"></a>
-
-## 2026-12-22 · 공개 71 · 앱 상태 표시줄 아래 상점 탭 고정
-
-프로젝트 담당자가 실기기 iOS 앱에서 상점 분류 탭이 위에 고정될 때 시간·LTE 표시와 겹치고, 탭 위로 목록 글자가 비치는 화면을 보고했다. 앱은 `viewport-fit=cover`로 상태 표시줄 영역까지 그리는데, 탭이 `top: 0`에 고정되어 있었다. 담당자가 시뮬레이터에서 수정본을 확인한 뒤 공개를 승인했다.
-
-테스트판 [065478c](https://github.com/crazyjamy/dustgame/commit/065478c)·[45a82d2](https://github.com/crazyjamy/dustgame/commit/45a82d2)를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [570c6e7](https://github.com/crazyjamy/dustgame/commit/570c6e7)·[7c45bba](https://github.com/crazyjamy/dustgame/commit/7c45bba)이고, 빌드 값은 별도 커밋 [c3976f1](https://github.com/crazyjamy/dustgame/commit/c3976f1)에 넣었다.
-
-- 바뀐 점:
-  - 상점 분류 탭을 `top: env(safe-area-inset-top, 0px)`에 고정한다. 웹 브라우저에서는 이 값이 0px이라 위치가 이전과 같다.
-  - 고정된 동안 상태 표시줄 뒤 영역을 탭과 같은 색으로 불투명하게 덮는다. 탭 줄은 가로 스크롤 영역이라 `::before`가 잘려서 위쪽 `box-shadow`를 쓴다.
-  - 고정 여부는 계산된 `top` 값과 비교해 판단한다.
-  - 디자인 가이드(`COMPONENT-GUIDE.md`)에 상태 표시줄 영역 고정 기준을 추가했다.
-- 빌드: 1.13.81-7c45bbae-public.71 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51016291099) · [검증 자료](sources-2026-12-21.md#public71)
-- 공개판 `npm test`: 1124/1124 · `build:web` 진입 파일 `game-6b8e7d7a1d219558.mjs` · 디자인 브라우저 검사 10환경 통과
-- iOS 앱: 담당자 작업 폴더를 공개 71로 맞추고 `npm run ios:sync` 후 시뮬레이터(iPhone 18 Pro)에 Debug 빌드 설치. 실기기·TestFlight는 담당자가 Xcode로 진행한다.
-
-테스트판은 [d1a2f3f](https://github.com/crazyjamy/dustgame/commit/d1a2f3f)로 공개 71을 병합하고 테스트판 전용 빌드·캐시 값을 유지했다(병합 전후 파일 차이 0, `npm test` 1146/1146). [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/EjL6oohqN68pS7NMQgSUzvnuTayj)
-
-<a id="public70"></a>
-
-## 2026-12-22 · 공개 70 · 은하계 지평선과 작은 상점
-
-[공개 게임](https://crazyjamy.github.io/dustgame/) · [프로젝트 담당자 승인](../raw/2026-12-22-public70/request.md) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51009898620) · [검증 자료](sources-2026-12-21.md#public70)
-
-- [은하계 홈과 공방](design/color-history.md#sky-live)에 레벨별 지평선을 적용했다. 공방 입구에는 현재 공간의 배경 위로 공통 테두리를 표시한다.
-- [작은 상점](design/components.md#shop-tab-states)의 분류 탭은 고정됐을 때만 배경을 표시한다. 480px 이하에서는 아이콘을 이름 위에 놓는다. 설치물 이야기와 획득 퀘스트 버튼은 8px 띄웠다.
-- 테스트판 9082f1c, 9ed0a60, f91a89a, 8e5ebf7, d2603fe, fb2faff를 [공개판에 순서대로 반영](https://github.com/crazyjamy/dustgame/compare/44b5d9c...09ca687)했다. 공개 빌드는 `1.13.81-c7a2bcf1-public.70`이다. 별도 작업 중인 캐릭터 표정 변경은 제외했다.
-- [공개판 09ca687](https://github.com/crazyjamy/dustgame/commit/09ca68737cd6e17b2b40430d8f920e8f35e328f7)을 [테스트판 0067849](https://github.com/crazyjamy/dustgame/commit/0067849719309c07442b2724536ab2c8b1922eef)에 병합했다. 테스트판 파일은 fb2faff와 같고 Vercel 배포에 성공했다.
-
-### 지평선·별빛 공방 배경·상점 탭 실서버 대조
-
-테스트판 [b10d012](https://github.com/crazyjamy/dustgame/commit/b10d012)·[9082f1c](https://github.com/crazyjamy/dustgame/commit/9082f1c)·[9ed0a60](https://github.com/crazyjamy/dustgame/commit/9ed0a60)·[f91a89a](https://github.com/crazyjamy/dustgame/commit/f91a89a)·[8e5ebf7](https://github.com/crazyjamy/dustgame/commit/8e5ebf7)·[d2603fe](https://github.com/crazyjamy/dustgame/commit/d2603fe)·[fb2faff](https://github.com/crazyjamy/dustgame/commit/fb2faff)를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [44b5d9c](https://github.com/crazyjamy/dustgame/commit/44b5d9c)·[09c5c42](https://github.com/crazyjamy/dustgame/commit/09c5c42)·[e51db3a](https://github.com/crazyjamy/dustgame/commit/e51db3a)·[0d87093](https://github.com/crazyjamy/dustgame/commit/0d87093)·[ad0e3de](https://github.com/crazyjamy/dustgame/commit/ad0e3de)·[6cd2d7c](https://github.com/crazyjamy/dustgame/commit/6cd2d7c)·[c7a2bcf](https://github.com/crazyjamy/dustgame/commit/c7a2bcf)이고, 빌드 값은 별도 커밋 [09ca687](https://github.com/crazyjamy/dustgame/commit/09ca687)에 넣었다. 배포 세션의 커밋에는 승인 기록이 없어, 이 항목은 design 세션이 커밋과 실서버를 대조해 나중에 채웠다.
-
-- 바뀐 점:
-  - 은하계 홈에 57% 높이의 지평선과 레벨별 대기를 그린다. 별빛 공방에서 배경을 고르면 은은한 레벨 빛이 든다.
-  - 상점 별빛 공방에 현재 테마와 지평선을 보여 주고, 설치물 이야기 버튼을 따로 분리했다. 공방의 공통 카드 테두리는 지평선 위에 보인다.
-  - 상점 분류 탭은 배경을 투명하게 했고, 위에 고정됐을 때만 아래 목록 글자를 가린다.
-  - [QA-025](qa-2026-12.md#closed-qa-025-2026-12-22): 480px 이하 상점 분류 탭에서 아이콘을 이름 위로 올렸다.
-  - 상점 탭과 버튼 기준을 디자인 가이드에 추가하고, 탭 고정 전후 배경을 브라우저에서 검사한다.
-  - iOS 앱 탭 바 이름은 화면 메뉴 이름에서 읽는다(웹 화면 변화 없음).
-- 빌드: 1.13.81-c7a2bcf1-public.70 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51009898620) · [검증 자료](sources-2026-12-21.md#public70)
-- 공개판 `npm test`: 1124/1124
-- 공개 70 커밋으로 새로 빌드한 결과와 실서버 파일 8개(`game-2429339c5312e1c5.mjs`, `index.html`, `level-horizon.mjs`, `galaxy-looks.css`, `galaxy-theme.css`, `galaxy-theme-3.css`, `shop-compact.css`, `VERSION.json`)가 바이트 단위로 같다.
-
-테스트판은 [0067849](https://github.com/crazyjamy/dustgame/commit/0067849)로 공개 70을 병합하고 테스트판 전용 빌드·캐시 값을 유지했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/EgQj5UieTBkwdg8MD4qCBVAYXfW2)
-
-<a id="public69"></a>
-
-## 2026-12-22 · 공개 69 · 첫 화면·정보량 정리(UX 14단계)
-
-프로젝트 담당자 승인(14단계 전체 공개). 테스트판 [482bb64](https://github.com/crazyjamy/dustgame/commit/482bb64)·[16f6798](https://github.com/crazyjamy/dustgame/commit/16f6798)·[faa6c90](https://github.com/crazyjamy/dustgame/commit/faa6c90)·[1554e12](https://github.com/crazyjamy/dustgame/commit/1554e12)·[741a7b0](https://github.com/crazyjamy/dustgame/commit/741a7b0)·[1abb429](https://github.com/crazyjamy/dustgame/commit/1abb429)를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [1f3bc0a](https://github.com/crazyjamy/dustgame/commit/1f3bc0a)·[f40ebab](https://github.com/crazyjamy/dustgame/commit/f40ebab)·[2d76b5f](https://github.com/crazyjamy/dustgame/commit/2d76b5f)·[f21338d](https://github.com/crazyjamy/dustgame/commit/f21338d)·[a58e68e](https://github.com/crazyjamy/dustgame/commit/a58e68e)·[20776f4](https://github.com/crazyjamy/dustgame/commit/20776f4)다. 충돌은 두 곳이었다. `dust.mjs`·`ux14-display.test.mjs`는 공개 68이 먼저 반영한 QA-023·024 부분이라 14-1의 나머지(기록 요약·상점 재화 카드)만 더했다. `index.html`은 공개판 캐시 문자열을 유지하고 `shop-compact.css`·`wayfinding.css` 링크를 추가했으며, `collection-layout.css`는 `-ux14-4`로 올렸다. 빌드 값은 [1f6dc73](https://github.com/crazyjamy/dustgame/commit/1f6dc73)에서 갱신했다.
-
-- 바뀐 점([14단계](ux-roadmap-history.md#ux14)):
-  - 별 기록 요약에서 0인 항목을 숨기고, 상점 맨 위 보유 재화 카드를 없앴다.
-  - 1분 넘게 비운 뒤 열어도 생활 수첩이 자동으로 열리지 않는다. 토스트와 수첩 아이콘 점으로 알린다.
-  - 작은 상점: 은하계 확장 카드를 한 줄로 접고, 분류 탭을 고정했으며, 미획득 설치물을 한 줄 목록으로 바꿨다.
-  - 별 도감: 전체 보기는 그대로 두고 미발견 별을 번호·실루엣 작은 칸으로 모았다.
-  - 별 선택 창 아이콘에 이름을 붙였다. 받을 테마 보상이 있으면 ‘모은 별’ 메뉴에 점이 뜬다. 별 상세의 획득 퀘스트 링크는 한 줄로 합쳤다. 모바일 하단 메뉴는 아이콘만 쓴다.
-- 빌드: 1.13.81-20776f43-public.69 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50990768800) · [검증 자료](sources-2026-12-21.md#public69)
-- 공개판 `npm test`: 1121/1121 · 테스트판 `npm test`: 1135/1135 · 테스트판 Vercel success
-- 실서버 `dust.mjs`·`wayfinding.css`·`shop-compact.css`·`collection-layout.css`가 커밋과 바이트 단위로 같다. 게임 파일은 `game-da461eae1121930e.mjs`다.
-
-테스트판은 [9479c26](https://github.com/crazyjamy/dustgame/commit/9479c26)으로 공개 69를 병합했다. 1abb429와 파일 차이가 없으며 테스트판 전용 빌드 값을 유지했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/AQS9wmCbo7uEWReiweibmbRJE6ch)
-
-<a id="public68"></a>
-
-## 2026-12-22 · 공개 68 · QA-023·024 해결
-
-프로젝트 담당자가 승인한 두 수정만 테스트판 [482bb64](https://github.com/crazyjamy/dustgame/commit/482bb64)에서 [92a2cdb4](https://github.com/crazyjamy/dustgame/commit/92a2cdb4)로 옮겼다. 별 기록 요약 변경과 상점 재화 카드 제거는 제외했다. [빌드 값 43ba8a4](https://github.com/crazyjamy/dustgame/commit/43ba8a4) · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/50987895549) · [검증 자료](sources-2026-12-21.md#public68)
-
-테스트판은 [7d45e96](https://github.com/crazyjamy/dustgame/commit/7d45e96)으로 공개 68을 병합했다. 741a7b0과 파일 차이가 없으며 테스트판 전용 빌드 값을 유지했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/8kbNB1ac765fvNcrqYpymbRLG8sc)
-
-<a id="public67"></a>
-
-## 2026-12-22 · 공개 67 · 밀집 공간 직접 수령과 보관함 별 찾기
-
-프로젝트 담당자 승인. 테스트판 [cf41be6](https://github.com/crazyjamy/dustgame/commit/cf41be6)(별 목록 즐겨찾기 실험), [4728f80](https://github.com/crazyjamy/dustgame/commit/4728f80)(즐겨찾기와 하단 목록 제거, 보관함 별 찾기, 밀집 공간 직접 수령), [cc64abe](https://github.com/crazyjamy/dustgame/commit/cc64abe)([QA-022](qa-2026-12.md#closed-qa-022-2026-12-22))를 차례로 `cherry-pick -x`했다. 공개판 커밋은 [0d86677](https://github.com/crazyjamy/dustgame/commit/0d86677)·[4c64fd7](https://github.com/crazyjamy/dustgame/commit/4c64fd7)·[f243c2a](https://github.com/crazyjamy/dustgame/commit/f243c2a)다. 첫 커밋의 즐겨찾기는 둘째 커밋에서 제거돼 공개판에 남지 않는다. 충돌은 모듈 캐시 문자열과 DEV 장면 목록뿐이었다. 공개판 문자열을 유지하고 `denseRewards` 장면만 추가했다. `live-star-motion.css` 캐시 문자열은 `-pickups67-qa022`로 올렸다. 빌드 값은 [4959058](https://github.com/crazyjamy/dustgame/commit/4959058)에서 갱신했다.
-
-- 바뀐 점:
-  - 은하계 아래 ‘별과 보상’ 목록 버튼이 없어졌다.
-  - 보관함 → 쉬고 있는 별 → ‘은하계 별 찾기’에서 모든 공간의 별을 이름으로 찾고, 고르면 은하계에서 그 별을 선택한다.
-  - 밀집 공간에서는 골드와 반짝이를 48px 공유 버튼으로 한 번에 한 건씩 받는다. 선택한 별을 먼저 받는다.
-  - [모아의 일괄 수령](currency-adventure.md#moa-price)은 그대로다.
-- 빌드: 1.13.81-f243c2a7-public.67 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50975249782)
-- 공개판 `npm test`: 1111/1111 · 테스트판 `npm test`: 1125/1125 · 테스트판 Vercel success
-- 실서버 `dust.mjs`·`star-directory.mjs`·`live-star-motion.css`·`dev-trip-scenes.mjs`가 커밋과 바이트 단위로 같다. 게임 파일은 `game-27bd9533c1d9589f.mjs`다.
-- 실서버 검증(한영 × 320·375·390·430·1280·1920):
-  - 일반 경로 96화면이 공개 66과 측정값 차이 0이다.
-  - 변경 화면 108단계에서 잘림·겹침·넘침이 0이다. 보관함 별 찾기, 결과 없음, 별 선택 후 은하계, 50마리·12자 별명 목록을 확인했다.
-  - 태양풍 감지기 누름 면적이 정상이다.
-  - 50마리 저장에서 골드 60→91, 반짝이 6→7을 받았다. 새로고침 뒤 유지됐고, 같은 별은 다시 받을 수 없었다(4개 환경). [측정](sources-2026-12-21.md#public67)
-- 미확인: 실기기 터치와 반복 수령 피로도, 1280 무간격 자동 탭 누락(12-21 테스트판 기록) 재현.
-- 테스트판 병합: [db025d5](https://github.com/crazyjamy/dustgame/commit/db025d5). 트리는 병합 전 테스트판과 같다.
-
-<a id="public66"></a>
-
-## 2026-12-21 · 공개 66 · iOS 앱 토스트 위치
-
-프로젝트 담당자 승인. 테스트판 [cd1da85](https://github.com/crazyjamy/dustgame/commit/cd1da85)를 `cherry-pick -x`로 [51c81cc](https://github.com/crazyjamy/dustgame/commit/51c81cc)에 옮겼다. 모바일 토스트 높이가 웹 하단 메뉴 기준(72px + 안전영역)으로 고정돼 iOS 앱의 네이티브 탭 바와 23px 떠 있었다. 하단 메뉴 위치 변수(`--floating-nav-bottom`·`--floating-nav-height`)를 따라 메뉴 윗면 8px 위에 뜨도록 바꿨다. 웹은 계산값이 같아(72px + 안전영역) 위치가 바뀌지 않는다. CSS 캐시 버전 문자열은 올리지 않았다. 빌드 값은 [86e5909](https://github.com/crazyjamy/dustgame/commit/86e5909)에서 갱신했다.
-
-- 빌드: 1.13.81-51c81cc7-public.66 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50764243554)
-- 테스트판 `npm test`: 1117/1117 · 공개판 `npm test`: 1103/1103 · 테스트판 Vercel success
-- 실서버 게임 파일 `game-597d5b584f91ec58.mjs`가 로컬 빌드와 바이트 단위로 같고, 실서버 `galaxy-theme-1.css`에 새 위치 규칙이 있다.
-- 위치 측정: 402×874 브라우저에서 토스트 아랫면과 메뉴 윗면 간격이 웹 8px(수정 전·후 같음), iOS 탭 바 값 적용 시 8px이다. 아이폰 안전영역(34px)을 넣어 계산하면 iOS 앱 간격은 23px에서 8px로 줄어든다.
-- 미확인: iOS 시뮬레이터·실기기에서 토스트가 실제로 뜬 화면은 보지 못했다. 명령줄로는 토스트를 띄울 조작을 할 수 없었다. iOS 앱은 공개 66으로 동기화해 Xcode 빌드 성공만 확인했다.
-- 같은 날 `main`에 들어간 iOS 전용 변경: 앱 아이콘을 Capacitor 기본 아이콘에서 노란 별 캐릭터 얼굴(파비콘 그라데이션 배경 + 눈 두 개)로 바꿨다. 테스트판 [539af7e](https://github.com/crazyjamy/dustgame/commit/539af7e) → `main` [3f186d1](https://github.com/crazyjamy/dustgame/commit/3f186d1), 원본 `mobile/app-icon.svg`. 웹 배포는 없고 Android 아이콘은 그대로다. 시뮬레이터 홈 화면에서만 확인했다.
-- 테스트판 병합: [3eb91df](https://github.com/crazyjamy/dustgame/commit/3eb91df). 트리는 병합 전 테스트판과 같다.
-
-<a id="public65"></a>
-
-## 2026-12-21 · 공개 65 · 루미 탭 키보드 전환 · 영어 완성 엽서 버튼
-
-프로젝트 담당자 승인. 테스트판 [57baeac](https://github.com/crazyjamy/dustgame/commit/57baeac)를 `cherry-pick -x`로 [e9ff320](https://github.com/crazyjamy/dustgame/commit/e9ff320)에 옮겼다. 루미의 탐험 수첩 탭이 방향키·Home·End 공통 처리를 따르고([QA-019](qa-2026-12.md#closed-qa-019-2026-12-21)), 영어 완성 엽서의 돌아가기 버튼이 ‘Back to starlit window’로 나온다([QA-020](qa-2026-12.md#closed-qa-020-2026-12-21)). 빌드 값은 [9767719](https://github.com/crazyjamy/dustgame/commit/9767719)에서 갱신했다.
-
-- 빌드: 1.13.81-e9ff320e-public.65 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50762460106)
-- 공개판 `npm test`: 1103/1103 · 디자인 브라우저 검사 10/10
-- 실서버 게임 파일 `game-597d5b584f91ec58.mjs`가 로컬 빌드와 바이트 단위로 같다.
-- 실서버 확인: 루미 탭은 PC 1280·1920 × 한영 × 움직임 줄이기 켬·끔 8개 환경에서 End·Home·←·→ 전환과 포커스가 맞았다. 첫 환경은 처음 로딩이 늦어 문 버튼 대기 시간을 넘겼고, 6초 대기로 다시 실행해 통과했다. [한국어 1920 End](../raw/2026-12-21-public65/qa019-ko-1920-end.png) · 완성 엽서는 390×844 영어 [‘Back to starlit window’](../raw/2026-12-21-public65/qa020-en-390.png), 한국어 ‘별빛 창가로’, 페이지 오류 0건.
-- 테스트판 병합: [f0318ba](https://github.com/crazyjamy/dustgame/commit/f0318ba). 트리는 병합 전 테스트판과 같다.
-
-<a id="public64"></a>
-
-## 2026-12-21 · 공개 64 · 성장 이야기 분노 연출
-
-프로젝트 담당자 승인. 테스트판 [30f56bd](https://github.com/crazyjamy/dustgame/commit/30f56bd)를 `cherry-pick -x`로 [e5ba3c7](https://github.com/crazyjamy/dustgame/commit/e5ba3c7)에 옮겼다. 목성 3화 ‘지워지지 않은 자국’과 성간운 3화 ‘안 열리는 노트’를 처음 읽을 때 짜증 대신 화난 표정이 나온다. 생활·맥락 감정에는 분노를 쓰지 않는다([별 성장](dust-growth.md#current-preview)). 빌드 값은 [52bd0bb](https://github.com/crazyjamy/dustgame/commit/52bd0bb)에서 갱신했다.
-
-- 빌드: 1.13.81-e5ba3c75-public.64 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50740796712)
-- 공개판 `npm test`: 1101/1101 · 디자인 브라우저 검사 10/10
-- 실서버 게임 파일 `game-7af969a4162e4c9c.mjs`가 로컬 빌드와 바이트 단위로 같다.
-- 실서버 확인: 목성·성간운 × 한영 × 390·1280 4화면에서 3화 첫 읽기에 화난 표정이 나오고 읽음 기록이 저장됐다. [목성 390](../raw/2026-12-21-public64/cookie-ch3-ko-390-550ms.png) · [성간운 1280](../raw/2026-12-21-public64/ribbon-ch3-en-1280-550ms.png)
-- 테스트판 병합: [f64914f](https://github.com/crazyjamy/dustgame/commit/f64914f). 트리는 병합 전 테스트판과 같다.
-
-<a id="public63"></a>
-
-## 2026-12-21 · 공개 63 · 이야기 이름·튜토리얼 무료 관측 안내 · 모은 별 네 탭 글자와 간격
-
-프로젝트 담당자 승인. [QA-005 분류](sources-2026-12-21.md#qa005)에서 ‘승인 대기’로 남은 두 묶음을 공개했다. 원래 커밋은 다른 변경과 섞여 있어 남은 부분만 골라 [46f0ca0](https://github.com/crazyjamy/dustgame/commit/46f0ca0) 한 커밋으로 옮겼다.
-
-- 테스트판 [efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff2)(12-13)의 남은 부분: 나리 목표의 ‘별의 첫 성장 이야기가 열렸어요’, ‘은하계 성장 이야기 · …’ 이름 분리와 영어 번역. 첫 무료 관측 전에는 튜토리얼 기억 목록의 버튼이 ‘무료로 별 만나기’로 바뀌어 새 별 만나기 화면으로 간다. 나리의 은하계 이야기 보상 문구는 번역 처리한다([튜토리얼](shelter-tutorial.md) · [나리 임무](nari-missions.md)).
-- 테스트판 [1cbcdb2](https://github.com/crazyjamy/dustgame/commit/1cbcdb2)(12-17)의 남은 부분: 모은 별 네 탭의 구역 제목·수량·간격 공통 역할, 별자리 빈 목록 안내 축약([화면 기준](design/screens-history.md#collection-spacing)). `collection-layout.css`는 테스트판 파일을 그대로 썼다.
-- 넣지 않은 것: DEV 도구, 별 대사 표기 방식(공개판은 다른 방식으로 이미 적용).
-
-처음 push는 다른 세션의 [공개 62](#public62)가 먼저 올라가 거절됐다. 공개 62 위로 다시 쌓고 번호를 63으로 바꿨다. 이때 빠진 CSS 캐시 키(`…-tabs63`)를 다시 넣었다. 빌드 값은 [6630268](https://github.com/crazyjamy/dustgame/commit/6630268)에서 갱신했다.
-
-- 빌드: 1.13.81-46f0ca0a-public.63 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50732745683)
-- 공개판 `npm test`: 1101/1101 · 디자인 브라우저 검사 10/10
-- 실서버 게임 파일 `game-43cc8980a34cd620.mjs`가 push 전에 로컬에서 검사한 빌드와 바이트 단위로 같다.
-- 실서버 확인: 모은 별 네 탭 × 한영 × 320·390·1280 = 24화면이 테스트판과 제목 역할·글자 크기·굵기·간격·수량 색·안내 문구·패널 높이까지 같다. 튜토리얼 ‘무료로 별 만나기’ 흐름 한영 통과. [측정](sources-2026-12-21.md#public63)
-- 테스트판 병합: [c4cc9de](https://github.com/crazyjamy/dustgame/commit/c4cc9de). 트리는 테스트판과 같다. `npm test` 1115/1115
-
-<a id="public62"></a>
-
-## 2026-12-21 · 공개 62 · 선택한 별 이름 (QA-016) · 별빛 창가 옆 말풍선 (QA-015 재개분)
-
-프로젝트 담당자 승인. 테스트판 [044f621](https://github.com/crazyjamy/dustgame/commit/044f621)을 공개 61 [ec3c790](https://github.com/crazyjamy/dustgame/commit/ec3c790) 위에 `cherry-pick -x`로 옮겼다([5f743b7](https://github.com/crazyjamy/dustgame/commit/5f743b7)).
-
-- [QA-016](qa-2026-12.md): 별 선택 카드와 별 상세에서 ‘성장 완료’ 배지가 줄의 절반까지만 쓰게 해 이름이 사라지지 않는다.
-- [QA-015](qa-2026-12.md): 창가 바로 옆의 말풍선은 방 가장자리 쪽으로 밀어 창가 앞에서 끝낸다.
-
-`index.html` 충돌은 공개판 캐시 문자열을 유지했다. 빌드 값과 `star-detail.css` 캐시 키(`…-qa016-name`)는 공개 전용 커밋 [eb80116](https://github.com/crazyjamy/dustgame/commit/eb80116)에서 갱신했다.
-
-- 빌드: 1.13.81-5f743b76-public.62 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50732301455)
-- 공개판 `npm test`: 1099/1099 · 디자인 브라우저 검사 10/10
-- 공개 후보 로컬(DEV 포함 408화면): 공개 61 트리 대비 새 측정값 0. 기본 이름 잘림 0, 말풍선 444개 겹침 0
-- 실서버: 일반 96화면(공개 60 측정 대비 새 값 0). 기본 이름 잘림 0. 실서버 번들에 말풍선 처리가 포함된 것을 확인했다. [측정](sources-2026-12-21.md#public62)
-- 테스트판 병합: [f0bb89f](https://github.com/crazyjamy/dustgame/commit/f0bb89f). 배포 값은 테스트판 값을 유지했다. 내용 차이 없음. `npm test` 1115/1115
-
-<a id="public61"></a>
-
-## 2026-12-21 · 공개 61 · 작은 쉼터의 기억을 나리 오늘 탭으로 (QA-003) · DEV 원고 미리보기 문구 (QA-004)
-
-프로젝트 담당자 승인. 테스트판 커밋 둘을 공개 60 위([1d59cc4](https://github.com/crazyjamy/dustgame/commit/1d59cc4))에 `cherry-pick -x`로 옮겼다.
-
-- [58424fc](https://github.com/crazyjamy/dustgame/commit/58424fc) → [fe38721](https://github.com/crazyjamy/dustgame/commit/fe38721): 진행 중인 [작은 쉼터의 기억](shelter-tutorial.md#shelter-today-public61)을 나리 성장 탭에서 오늘 탭 튜토리얼 카드로 옮겼다. 완료 후에는 보관함의 귀가의 별모빌 카드에서 다시 읽는다. 오늘 추천과 같은 행동은 한 번만 보여 준다. 테스트판 후속 [efc9ff2](https://github.com/crazyjamy/dustgame/commit/efc9ff2)의 ‘새 별 만나기(birth)’ 추천 중복 제외와 해당 테스트도 함께 넣었다. DEV 장면 ‘튜토리얼 · 처음’, ‘튜토리얼 · 마지막 기억 직전’이 따라왔지만 DEV 모드는 공개 주소에서 켜지지 않는다.
-- [9664fa3](https://github.com/crazyjamy/dustgame/commit/9664fa3) → [e55b7b8](https://github.com/crazyjamy/dustgame/commit/e55b7b8): DEV 원고 미리보기의 ‘월간’ 문구를 ‘별자리’로 바꿨다([QA-004](qa-2026-12.md)).
-
-충돌은 공개판 코드(은하계 이야기 읽기, DEV 장면 목록, 시작 화면, 캐시 문자열)를 유지하고 튜토리얼 이동분만 얹었다. 자동 병합된 `galaxy-looks.css`는 테스트판 병합 때 같은 규칙이 두 번 들어가 테스트판 파일로 되돌렸다. 빌드 값은 공개 전용 커밋 [ec3c790](https://github.com/crazyjamy/dustgame/commit/ec3c790)에서 갱신했다(`galaxy-looks.css` 캐시 키 `…-shelter61` 포함).
-
-- 빌드: 1.13.81-e55b7b84-public.61 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50729027582)
-- 공개판 `npm test`: 1097/1097 · 디자인 브라우저 검사 10/10
-- 실서버 게임 파일 `game-483393bb8b8a844b.mjs`가 push 전에 로컬에서 검사한 빌드와 바이트 단위로 같다. 옛 문구(‘월간 원고’, monthly story) 0건.
-- 실서버 확인: 공개 코드로 만든 신규·진행 중(마지막 기억 직전)·완료 저장 3종 × 한영 × 390·1280 = 12조합 모두 통과. [측정](sources-2026-12-21.md#public61)
-- 테스트판 병합: [17ae8e4](https://github.com/crazyjamy/dustgame/commit/17ae8e4). 트리는 테스트판과 같다. `npm test` 1113/1113
-
-<a id="public60"></a>
-
-## 2026-12-21 · 공개 60 · 성숙한 별 기본 성장 날 대사와 별빛 창가 말풍선 (QA-015)
-
-프로젝트 담당자 승인. 테스트판 커밋 셋을 공개 59 [114ae1a](https://github.com/crazyjamy/dustgame/commit/114ae1a) 위에 `cherry-pick -x`로 옮겼다.
-
-- [bb24200](https://github.com/crazyjamy/dustgame/commit/bb24200) → [191c5a4](https://github.com/crazyjamy/dustgame/commit/191c5a4): 선택한 Lv.5 이상 별이 기본 성장 날에도 성장 원본 대사를 한다([기획](dust-growth-history.md#mature-base-voice)).
-- [c435b30](https://github.com/crazyjamy/dustgame/commit/c435b30) → [e2920c0](https://github.com/crazyjamy/dustgame/commit/e2920c0): 말풍선이 별빛 창가와 겹치면 폭을 줄인다([QA-015](qa-2026-12.md#closed-qa-015-2026-12-21)).
-- [8110d9e](https://github.com/crazyjamy/dustgame/commit/8110d9e) → [c5befc2](https://github.com/crazyjamy/dustgame/commit/c5befc2): 디자인 브라우저 검사의 날짜 고정(검사 스크립트만).
-
-`dust.mjs` 가져오기 줄 충돌은 공개판 캐시 문자열을 유지하고 `matureRestVoice`만 추가했다. 처음 충돌을 정리할 때 파일 앞부분이 지워져 게임이 로딩 화면에서 멈추는 것을 push 전에 발견했다. 브랜치를 다시 만들어 공개판 파일에 변경분만 얹었다. 빌드 값은 공개 전용 커밋 [fff2441](https://github.com/crazyjamy/dustgame/commit/fff2441)에서 갱신했다.
-
-- 빌드: 1.13.81-c5befc2e-public.60 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50701086449)
-- 공개판 `npm test`: 1091/1091(실패·건너뜀 0)
-- 공개판 디자인 브라우저 검사: 처음에는 8/10이었다. 320 한영에서 ‘확인한 안내가 다시 표시됨’으로 실패했고, 공개 59 원본에서도 같았다. 테스트판 [a6e09dd](https://github.com/crazyjamy/dustgame/commit/a6e09dd)(12-18, 검사 스크립트만)가 공개판에 없었던 것이 원인이다. 이 커밋은 Lv.6 첫 안내를 확인한 뒤 비동기 저장이 끝나기를 기다렸다가 새로고침한다. 공개판에 [1d59cc4](https://github.com/crazyjamy/dustgame/commit/1d59cc4)로 옮겨 10/10이 됐다(오늘과 +1~3일 모두). 게임 코드는 바뀌지 않아 Pages 재배포는 없다.
-- 테스트판 병합: [8958747](https://github.com/crazyjamy/dustgame/commit/8958747). 트리는 테스트판과 같다. `npm test` 1112/1112
-
-[공개판 검증](sources-2026-12-21.md#public60)
-
-<a id="public59"></a>
-
-## 2026-12-20 · 공개 59 · 태양풍 감지기 기본 자리 이동(QA-014)
-
-프로젝트 담당자 승인. 테스트판 [efd0a9c](https://github.com/crazyjamy/dustgame/commit/efd0a9c)를 공개 58 [8e87fe2](https://github.com/crazyjamy/dustgame/commit/8e87fe2) 위에 `cherry-pick -x`로 옮겼다([7a91bc2](https://github.com/crazyjamy/dustgame/commit/7a91bc2)). 충돌은 없었다. 빌드 값은 공개 전용 커밋 [114ae1a](https://github.com/crazyjamy/dustgame/commit/114ae1a)에서 갱신했다.
-
-- 변경: 태양풍 감지기 기본 자리를 (45, 18)에서 새 별 만나기 위 하늘 (44, −24)로 옮겼다. 직접 옮긴 위치는 유지된다.
-- 빌드: 1.13.81-7a91bc2b-public.59 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50592373503)
-- 공개판 `npm test`: 1089/1089(실패·건너뜀 0)
-- 테스트판 병합: [74a6107](https://github.com/crazyjamy/dustgame/commit/74a6107). `VERSION.json`은 테스트 값을 유지했고, 트리는 테스트판과 같다. `npm test` 1110/1110
-
-[공개판 검증](sources-2026-12-11.md#public59)
-
-<a id="public58"></a>
-
-## 2026-12-20 · 공개 58 · iOS 탭 바 62pt와 노트북 하단 여백
-
-프로젝트 담당자 승인. 12-18에 로컬 main에만 커밋하고 올리지 못한 [3d1d231](https://github.com/crazyjamy/dustgame/commit/3d1d231)을 대신해, 테스트판 원본 [083e7e6](https://github.com/crazyjamy/dustgame/commit/083e7e6)(12-14)을 공개 57 [bcb643e](https://github.com/crazyjamy/dustgame/commit/bcb643e)에 `cherry-pick -x`로 옮겼다([34712df](https://github.com/crazyjamy/dustgame/commit/34712df)).
-
-- iOS 앱 탭 바: 너비 272pt, 높이 62pt, 화면 끝에서 21pt 위
-- 웹 레이아웃 변수(`--floating-nav-height`·`--floating-nav-bottom`)를 탭 바와 맞춤
-- 나리·루미 노트북: 하단 안전 영역 여백을 탭 패널 안으로 옮김
-
-충돌은 두 곳에서 났다. `index.html`의 캐시 값은 공개판 값을 유지했다. `mobile-dialog` 회귀 테스트는 양쪽 검사를 모두 남겼다. 공개판 디자인 기준선에 노트북 여백 행을 [8f107d5](https://github.com/crazyjamy/dustgame/commit/8f107d5)로 추가했다(3d1d231과 같은 변경). 빌드 값과 스타일 캐시는 공개 전용 커밋 [8e87fe2](https://github.com/crazyjamy/dustgame/commit/8e87fe2)에서 갱신했다.
-
-- 빌드: 1.13.81-8f107d53-public.58 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50589758383)
-- 공개판 `npm test`: 1088/1088(실패·건너뜀 0)
-- 테스트판 병합: [3aa5a00](https://github.com/crazyjamy/dustgame/commit/3aa5a00). 트리가 테스트판과 같아 변경이 없다. `npm test` 1107/1107
-- iOS 앱: 웹 배포와 별개다. 앱 빌드와 실기기 확인은 하지 않았다.
-
-[공개판 검증](sources-2026-12-11.md#public58)
-
-<a id="public57"></a>
-
-## 2026-12-20 · 공개 57 · 영어 강조 옆 공백
-
-프로젝트 담당자 승인. 테스트판에서 검증한 [5008630](https://github.com/crazyjamy/dustgame/commit/5008630)을 공개 56 위에 `cherry-pick -x`로 옮겼다([0246314](https://github.com/crazyjamy/dustgame/commit/0246314)). 빌드 값은 공개 전용 커밋 [bcb643e](https://github.com/crazyjamy/dustgame/commit/bcb643e)에서 1.13.81-02463142-public.57로 갱신했다. 바뀐 스타일이 없어 스타일 캐시는 그대로 두었다. 공개판 `npm test` 1086/1086, `build:web` 성공, GitHub Pages 배포 success. 직후 main을 `codex/vercel-preview`에 병합했다([83bcae3](https://github.com/crazyjamy/dustgame/commit/83bcae3), 테스트판 빌드 값 유지). [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [공개판 검증](sources-2026-12-11.md#qa-public57-1220)
-
-<a id="public56"></a>
-
-## 2026-12-20 · 공개 56 · 도감 단서 줄바꿈과 주 버튼 48px
-
-프로젝트 담당자 승인. 공개 55 [c9c0cf7](https://github.com/crazyjamy/dustgame/commit/c9c0cf7)에 테스트판에서 검증한 [QA-012 2a1296d](https://github.com/crazyjamy/dustgame/commit/2a1296d)·[테스트 조정 de6e7c5](https://github.com/crazyjamy/dustgame/commit/de6e7c5)·[QA-013 1b8ab7a](https://github.com/crazyjamy/dustgame/commit/1b8ab7a)를 `cherry-pick -x`로 옮겼다([ddc9c24](https://github.com/crazyjamy/dustgame/commit/ddc9c24) · [05cd7ea](https://github.com/crazyjamy/dustgame/commit/05cd7ea) · [d7d6ae7](https://github.com/crazyjamy/dustgame/commit/d7d6ae7)). QA-012는 공개판의 도감 스타일 구성이 테스트판과 달라 충돌했다. 공개판 파일을 유지하고 미발견 카드 단서의 줄바꿈 규칙만 추가했다. 테스트판 전용 도감 레이아웃은 옮기지 않았다. 빌드 값과 스타일 캐시는 공개 전용 커밋 [a17fe84](https://github.com/crazyjamy/dustgame/commit/a17fe84)에서 갱신했다. 1.13.81-d7d6ae7d-public.56 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50570385806). 공개판 `npm test` 1085/1085(실패·건너뜀 0). main을 테스트판에 병합했다([07e5bc9](https://github.com/crazyjamy/dustgame/commit/07e5bc9), 충돌한 배포 값은 테스트판 값 유지, 병합 후 `npm test` 1107/1107). [공개판 검증](sources-2026-12-11.md#public56)
-
-<a id="public55"></a>
-
-## 2026-12-20 · 공개 55 · 영어 말풍선·보관함 탭·골드 안내 번역
-
-프로젝트 담당자 승인. 테스트판에서 검증한 [811ac89](https://github.com/crazyjamy/dustgame/commit/811ac89)(따옴표 말풍선)·[28334b1](https://github.com/crazyjamy/dustgame/commit/28334b1)(보관함 탭·성장 목표·골드 안내 영어 문장)을 `cherry-pick -x`로 옮겼다([d381ec2](https://github.com/crazyjamy/dustgame/commit/d381ec2) · [3227a24](https://github.com/crazyjamy/dustgame/commit/3227a24)). 빌드 값은 공개 전용 커밋 [c9c0cf7](https://github.com/crazyjamy/dustgame/commit/c9c0cf7)에서 1.13.81-3227a24a-public.55로 갱신했다. 바뀐 스타일이 없어 스타일 캐시는 그대로 두었다. 공개판 `npm test` 1083/1083, `build:web` 성공, GitHub Pages 배포 success. 직후 main을 `codex/vercel-preview`에 병합했다([50ff7f8](https://github.com/crazyjamy/dustgame/commit/50ff7f8), 테스트판 빌드 값 유지). [QA-008](qa-2026-12.md#closed-qa-008-2026-12-20) · [QA-010](qa-2026-12.md#closed-qa-010-2026-12-20) · [QA-011](qa-2026-12.md#closed-qa-011-2026-12-20) · [공개판 검증](sources-2026-12-11.md#qa-public55-1220)
-
-<a id="weight54"></a>
-
-## 2026-12-18 · 공개 54 · 글자 굵기 여섯 단계
-
-[테스트판 변경 1780ed2](https://github.com/crazyjamy/dustgame/commit/1780ed2)을 [933093c](https://github.com/crazyjamy/dustgame/commit/933093c)로 옮기고 [810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63)에서 빌드 값과 스타일 캐시를 갱신했다. [공개 53](#notice53)의 화면 구성과 줄 높이를 유지했다. [공개판 검증](sources-2026-12-11.md#weight54) 후속 기록과 [글자 굵기 기준](design/type-spacing-history.md#weight-tokens)을 참고한다.
-
-<a id="notice53"></a>
-
-## 2026-12-18 · 공개 53 · Lv.6 첫 안내 가림 개선
-
-공개 52 [ec99222](https://github.com/crazyjamy/dustgame/commit/ec99222)에 [테스트 변경 707fcbd](https://github.com/crazyjamy/dustgame/commit/707fcbd)만 [491ec20](https://github.com/crazyjamy/dustgame/commit/491ec20)으로 옮겼다. 공개판의 기존 카드와 글자 굵기 설정을 유지했다. [배포 커밋 7298f15](https://github.com/crazyjamy/dustgame/commit/7298f1536c3a498f07bd527b543d4c235e6ca54c) · 1.13.81-491ec203-public.53 · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50261376633).
-
-[테스트판 병합 d1ec888](https://github.com/crazyjamy/dustgame/commit/d1ec888)과 [저장 완료 확인 검사 a6e09dd](https://github.com/crazyjamy/dustgame/commit/a6e09dd)를 확인했다. [공개 주소 검증](sources-2026-12-11.md#notice53)
-
-<a id="weight52"></a>
-
-## 2026-12-18 · 공개 52 · 공통 카드와 글자 굵기
-
-[카드 목록과 강조 역할](https://github.com/crazyjamy/dustgame/commit/0f6344a)에 500·600·650 토큰을 연결하고 [공개판 첫인사와 엽서 설명](https://github.com/crazyjamy/dustgame/commit/0a11828)에 500을 적용했다. [ec99222](https://github.com/crazyjamy/dustgame/commit/ec99222) · 1.13.81-0a118288-public.52 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50261035901). [공개 53](#notice53)이 이 기준을 이어받았다. [후속 전환은 테스트판에서 검증](sources-2026-12-11.md#weight-tokens)했다.
-
-<a id="line51"></a>
-
-## 2026-12-18 · 공개 51 · 줄 높이
-
-[줄 높이 16단계](design/type-spacing-history.md#line-height-tokens)를 [b6664e2](https://github.com/crazyjamy/dustgame/commit/b6664e2)로 적용했다. [09a0429](https://github.com/crazyjamy/dustgame/commit/09a0429) · 1.13.81-b6664e25-public.51 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50260791724).
-
-<a id="bond50"></a>
-
-## 2026-12-18 · 공개 50 · 별 50종 일상 교감과 친구 대화
-
-[공개 49](#economy1010)에 승인된 [bbb4c60](https://github.com/crazyjamy/dustgame/commit/bbb4c60)만 [ec67837](https://github.com/crazyjamy/dustgame/commit/ec67837)로 옮겼다. 장면 목록과 도구 모음 충돌은 공개판의 기존 범위를 유지하고 11단계 변경만 반영했다. [배포 커밋 d49ce56](https://github.com/crazyjamy/dustgame/commit/d49ce56940a16808a7e78fa52cf350b234a9304e) · 1.13.81-ec678374-public.50 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50259114928).
-
-[테스트판 병합 92632fa](https://github.com/crazyjamy/dustgame/commit/92632fa) 전후 파일 차이 없음. Vercel 성공. [검사 결과](sources-2026-12-11.md#bond50)
-
-<a id="economy1010"></a>
-
-## 2026-12-18 · 공개 49 · 선물과 장식 제작 선택
-
-공개 48 [ad51fff](https://github.com/crazyjamy/dustgame/commit/ad51fff)에서 [테스트 변경 a0f0a49](https://github.com/crazyjamy/dustgame/commit/a0f0a49)만 [76f6465](https://github.com/crazyjamy/dustgame/commit/76f6465)로 옮겼다. [배포 커밋 7fb3172](https://github.com/crazyjamy/dustgame/commit/7fb3172) · 1.13.81-76f6465b-public.49 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50255635344).
-
-[테스트판 병합 9f613df](https://github.com/crazyjamy/dustgame/commit/9f613df)에서 테스트판 버전과 캐시 값을 유지했다. 병합 전후 파일 차이는 없고 Vercel 배포는 성공했다. [한영 검증](sources-2026-12-11.md#economy1010)
-
-<a id="public48"></a>
-
-## 2026-12-18 · 공개 48 · 10-8 경제 변경
-
-[009629f](https://github.com/crazyjamy/dustgame/commit/009629f)(모아 첫 수령 25%·관측 할인 20, 예정 귀환 시각부터 생산 재개)와 [720ca05](https://github.com/crazyjamy/dustgame/commit/720ca05)(먼 하늘 원정 1.5배·최소 90초, 귀환 시각 밀리초 정규화)가 main에 들어갔다. [배포 커밋 ad51fff](https://github.com/crazyjamy/dustgame/commit/ad51fff) · 1.13.81-720ca051-public.48 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/50253776222). 배포 당시 승인과 이 절이 모두 없었다. 2026-12-21 [QA-007 대조](sources-2026-12-21.md#qa007)에서 커밋과 실행 기록으로 확인해 이 절을 추가했다. 같은 날 프로젝트 담당자가 사후 승인했다([QA-018](qa-2026-12.md)).
-
-<a id="growth98"></a>
-
-## 2026-12-18 · 공개 47 · 보관한 두 별로 첫 이야기 열기
-
-프로젝트 담당자가 9-6~9-7 범위의 공개 배포를 승인했다. [공개 46](https://github.com/crazyjamy/dustgame/commit/31789a7c623a44fee90b96863ab39286d0dbc5a3)에서 확인된 세 변경만 순서대로 옮겼다.
-
-| 변경 | 테스트판 | 공개판 |
-|---|---|---|
-| 나리 추천, 합치기와 재보관 | [60b354e](https://github.com/crazyjamy/dustgame/commit/60b354ebf2b23313221602699a13df21f02441e8) | [6f5f016](https://github.com/crazyjamy/dustgame/commit/6f5f016d6306519bec123f84020343e417fb65eb) |
-| 별 번호 통일 | [29229ef](https://github.com/crazyjamy/dustgame/commit/29229ef4d3a9eb8c6492d401677fa30de00e82af) | [106d634](https://github.com/crazyjamy/dustgame/commit/106d6340bb82db560ff40a42631ab62f1af18ba2) |
-| 긴 보관 목록 위치 복원 | [1507767](https://github.com/crazyjamy/dustgame/commit/1507767e979050afd4a540ead726352311a8172d) | [eeacdee](https://github.com/crazyjamy/dustgame/commit/eeacdeeecbaa916d65bc8e3ad7f8008db102906e) |
-
-- 공개판 검증용 기본 별의 경험치는 8, 테스트판은 6이다. 첫 회귀 검사에서 6으로 고정한 비교 1건이 실패해 [합치기 전 경험치와 직접 비교](https://github.com/crazyjamy/dustgame/commit/523ee6b38edd4fb1b9dbbd87f67dc7480b165f2f)하도록 수정했다. 실제 경험치와 성장 규칙은 변경하지 않았다.
-- [공개 배포 커밋 da06a96](https://github.com/crazyjamy/dustgame/commit/da06a9676ac9e71f08af586e8e09e4ca65481c60)에 공개 전용 버전과 캐시 값을 분리했다. 최종 공개 코드에서 npm test 1,070건 통과, 실패·건너뜀 각 0건. npm run build:web 성공. GitHub Pages 실행 50208423570의 build와 deploy 작업 모두 성공했다.
-- [공개 게임](https://crazyjamy.github.io/dustgame/)의 HTML, [VERSION.json](https://crazyjamy.github.io/dustgame/VERSION.json), 게임 파일이 로컬 빌드와 바이트 단위로 일치했다. 빌드 1.13.81-523ee6b3-public.47, 게임 파일 game-b4a8fdce34b0afec.mjs.
-- [테스트판 동기화 64c76e8](https://github.com/crazyjamy/dustgame/commit/64c76e820848e2d8bf28f03687b80ab7f3511bd4)에서 테스트판 전용 값은 유지했다. npm test 1,091건 통과, 실패·건너뜀 각 0건, Vercel success 확인. [공개 모바일 검증 결과](log-2026-12-11.md#growth98)
-
-2026-12-17 · 서울 별자리 지정 원정과 진행 중 안내 공개. [공개 커밋 9666570](https://github.com/crazyjamy/dustgame/commit/9666570e91d1427558077be64d76218cb58531a5) · [공개판 검증 기록](log-2026-12-11.md#seoul-expedition-public43)
-
-
-2026-12-17 · 공방 입구·추억 앨범·조합 수첩·Lv.80 출처 · [공개 커밋 fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0ffa3a21828f140378cb0f7e9381667651) · `1.13.81-c589fd6c-public.42` · [공개 배포·검증](log-2026-12-11.md#album-studio-public42)
-
-
-2026-12-17 · [별자리 목록 공개 검증](log-2026-12-11.md#sky-public40) · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2db02455d4160fe7bc8c96911c124f716a6) · `1.13.81-686d70fd-public.40` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49978750943)
-
-[2026-12-16 · 7단계 생활 관찰 및 장시간 안정성 공개 배포](log-2026-12-11.md#bond-public38) · [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e570d82d47a33cd0069610dd4639b0d461) · `1.13.81-cf011fb6-public.38` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49802360570). 자동 테스트 1043/1043, 웹 빌드 및 실제 공개 번들 확인. [테스트판 50마리 10분 검증](log-2026-12-11.md#bond-long-stage7), 공개 후보 50마리 390px 격리 보상/30초 반복 검증 및 재접속 통과. 실기기 30분·발열 미확인.
-
-[2026-12-16 · 6단계 교감 최종 통합 및 밀집 그림자 최적화 공개 배포](log-2026-12-11.md#bond-public37) · [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d300030187b98203f6f8f3b5e6696c0c996b) · `1.13.81-7fb51b00-public.37` · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49789128945). 자동 테스트 1036/1036, 웹 빌드 성공·실제 공개 스타일 키 및 기존 저장 확인. 모바일 실기기/밀집 장시간 성능 미확인.
-
-[2026-12-16 · 별 50종 교감 확장 1~5단계 공개 배포](log-2026-12-11.md#bond-public36) · `1.13.81-3e72aff1-public.36` · [66c0794](https://github.com/crazyjamy/dustgame/commit/66c07944d1602f7b97c8bb0404d430336fd4c3d4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49770034302). 자동 테스트 985/985, 웹 빌드 및 실제 공개 신규 번들, 솔라 Lv.2 성장·기존 기록·새로고침 유지 확인. 모바일 실기기·밀집 장시간 렌더링 미확인.
-
-[별 도감 카드 영어 마릿수 공개 배포](log-2026-12-11.md#units-public27) · 1.13.81-ed64b4f3-public.27
-
-[2026-12-15 · 공개판 1.13.81-cc91aa70-public.26 · 은하계 홈](log-2026-12-11.md#home-public26)
-
-[별 도감 상단·조합 수첩 공개판 한영 확인](log-2026-12-11.md#catalog-public25) · 1.13.81-f25fe8e8-public.25
-
-[2026-12-15 · 공개판 1.13.81-d5540918-public.24 · 복귀 생활 수첩](log-2026-12-11.md#journal-public24)
-
-[명조 적용 범위 공개 배포와 한영 모바일 확인](log-2026-12-11.md#scope-public23) · 1.13.81-98f2f6ce-public.23
-
-[한영 이야기 서체 공개 배포](log-2026-12-11.md#public-fonts21) · 1.13.81-4e905363-public.21
-
-[2026-12-15 · 공개판 1.13.81-f11fb249-public.22 · 로딩 화면과 재시도](log-2026-12-11.md#startup-public22)
-
-[2026-12-15 · 공개판 1.13.81-317dd4df-public.20 · 웹 첫 접속](log-2026-12-11.md#webboot20)
-
-[2026-12-15 · 공개판 1.13.81-0e9bf416-public.19 · 이야기 읽기와 목록 검증](log-2026-12-11.md#public-story19)
-
-<a id="public-integrated-20261212"></a>
-
-## 2026-12-13 · 현행 웹 채널 및 공개 이력
-
-| 공개 시점 | 확인한 공개 변경 | 근거 |
+| 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
-| 2026-12-13 | 최신 공개: 전체 은하계 성장 지도 중복 정보 정리 및 펼침 비용표, 기존 성장/저장 정책 유지 | [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe52623dfd6374b97f7e4d39af6bbfaa4b05ad) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49076642997) · [검증](log-2026-12-11.md#growth-map-focus-public-20261213) |
-| 2026-12-13 | 이전 공개: 빈 은하계 나리 추천 정합성(미완성 종 무료 관측, 50종 완료 재초대), 기존 기록 보존 | [d0c2b71](https://github.com/crazyjamy/dustgame/commit/d0c2b719151e3f05eb8dd1166c2b8a8f377275bd) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49075098871) · [검증](log-2026-12-11.md#empty-galaxy-nari-20261213) |
-| 2026-12-13 | 함께한 별의 추억·성장 완료 별 상세 UI, 이전 공통 카드·스토리 상호작용 개선 포함 | [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a095399594e71ba35c7bd67d25835b7668f907) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/49064736745) · [검증](log-2026-12-11.md#farewell-memories-public-20261213) |
-| 2026-12-12 | 5-12 통합 공개: 은하계 공간·꾸미기, 손님·개인 별자리·추억 앨범, 모아 80개, 저장·보상 보호, 공통 UI 및 모션 | [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413be229ecfb7e0f264bf6eb9913c749cec4) · [Pages 배포 성공](https://github.com/crazyjamy/dustgame/actions/runs/48970925406) · [검증](log-2026-12-11.md#public-integrated-20261212) |
+| [86](release-history-2026-12.md#public86) | ‘설치물’ 용어 통일 | 12-25 · [5a01264](https://github.com/crazyjamy/dustgame/commit/5a01264) |
+| [85](release-history-2026-12.md#public85) | 엽서 위치 안내와 맞춤법 | 12-25 · [1b24e60](https://github.com/crazyjamy/dustgame/commit/1b24e60) |
+| [84](release-history-2026-12.md#public84) | 반짝이 장식 효과 끄기 | 12-25 · [f3062e3](https://github.com/crazyjamy/dustgame/commit/f3062e3) |
+| [83](release-history-2026-12.md#public83) | 큰 행동 버튼과 보관함 카드 여백 | 12-25 · [52efc69](https://github.com/crazyjamy/dustgame/commit/52efc69) |
+| [82](release-history-2026-12.md#public82) | 도안 제작 버튼을 파랑으로 | 12-25 · [a6ed7e6](https://github.com/crazyjamy/dustgame/commit/a6ed7e6) |
+| [81](release-history-2026-12.md#public81) | 세 요정의 빛, 상점 모아의 인사 | 12-24 · [a3b44a6](https://github.com/crazyjamy/dustgame/commit/a3b44a6) |
+| [80](release-history-2026-12.md#public80) | 모아, 루미, 나리의 표정과 움직임 | 12-24 · [fe2e15c](https://github.com/crazyjamy/dustgame/commit/fe2e15c) |
+| [79](release-history-2026-12.md#public79) | 별 말풍선이 창가에 가리는 문제 | 12-24 · [6f932f6](https://github.com/crazyjamy/dustgame/commit/6f932f6) |
+| [78](release-history-2026-12.md#public78) | 나리의 다음 행동과 임무 보상 | 12-23 · [2871908](https://github.com/crazyjamy/dustgame/commit/2871908) |
+| [77](release-history-2026-12.md#public77) | 별 50종의 직접 교감과 보상 위치 | 12-23 · [8baac2f](https://github.com/crazyjamy/dustgame/commit/8baac2f) |
+| [76](release-history-2026-12.md#public76) | 선택 창이 가리는 별 옮기기 | 12-23 · [d4bb162](https://github.com/crazyjamy/dustgame/commit/d4bb162) |
+| [75](release-history-2026-12.md#public75) | 모바일 별 선택 버튼을 아이콘으로 | 12-23 · [5c1dc43](https://github.com/crazyjamy/dustgame/commit/5c1dc43) |
+| [74](release-history-2026-12.md#public74) | 골드 표시 맞춤, 팝업 닫기 정렬 | 12-23 · [b645969](https://github.com/crazyjamy/dustgame/commit/b645969) |
+| [73](release-history-2026-12.md#public73) | 은하계 성장 카드와 이야기 이동 | 12-23 · [2334638](https://github.com/crazyjamy/dustgame/commit/2334638) |
+| [72](release-history-2026-12.md#public72) | 팝업의 뒤로가기와 닫기 통일 | 12-23 · [9c8588d](https://github.com/crazyjamy/dustgame/commit/9c8588d) |
+| [71](release-history-2026-12.md#public71) | 앱 상단의 상점 탭 고정 | 12-22 · [c3976f1](https://github.com/crazyjamy/dustgame/commit/c3976f1) |
+| [70](release-history-2026-12.md#public70) | 은하계 지평선과 작은 상점 | 12-22 · [09ca687](https://github.com/crazyjamy/dustgame/commit/09ca687) |
+| [69](release-history-2026-12.md#public69) | 첫 화면과 정보량 정리(UX 14단계) | 12-22 · [1f6dc73](https://github.com/crazyjamy/dustgame/commit/1f6dc73) |
+| [68](release-history-2026-12.md#public68) | 재화 자릿수 표시, 수첩을 닫을 때 설정 안내가 뜨는 문제 | 12-22 · [43ba8a4](https://github.com/crazyjamy/dustgame/commit/43ba8a4) |
+| [67](release-history-2026-12.md#public67) | 별이 많은 공간의 직접 수령, 보관함에서 별 찾기 | 12-22 · [4959058](https://github.com/crazyjamy/dustgame/commit/4959058) |
+| [66](release-history-2026-12.md#public66) | iOS 앱 토스트 위치 | 12-21 · [86e5909](https://github.com/crazyjamy/dustgame/commit/86e5909) |
+| [65](release-history-2026-12.md#public65) | 루미 탭 키보드 조작, 영어 엽서 버튼 | 12-21 · [9767719](https://github.com/crazyjamy/dustgame/commit/9767719) |
+| [64](release-history-2026-12.md#public64) | 목성과 성간운 3화의 화난 표정 | 12-21 · [52bd0bb](https://github.com/crazyjamy/dustgame/commit/52bd0bb) |
+| [63](release-history-2026-12.md#public63) | 이야기 이름, 무료 관측 안내, 모은 별 네 탭 | 12-21 · [6630268](https://github.com/crazyjamy/dustgame/commit/6630268) |
+| [62](release-history-2026-12.md#public62) | 선택한 별 이름 잘림, 창가 옆 말풍선 | 12-21 · [eb80116](https://github.com/crazyjamy/dustgame/commit/eb80116) |
+| [61](release-history-2026-12.md#public61) | 작은 쉼터의 기억을 나리의 오늘 탭으로 | 12-21 · [ec3c790](https://github.com/crazyjamy/dustgame/commit/ec3c790) |
+| [60](release-history-2026-12.md#public60) | 다 자란 별의 대사, 창가 말풍선 폭 | 12-21 · [fff2441](https://github.com/crazyjamy/dustgame/commit/fff2441) |
 
-2026-12-13 당시 공개 빌드는 **1.13.81-262babc-public.9**였다. 직전 나리 공개 빌드 1.13.81-e624eea-public.8은 이력으로 남긴다. 성장 지도 공개 후보는 766/766 통과하고 실제 공개 게임의 새 화면을 확인했다. 5-12 공개 시점 빌드는 1.13.81-1e23873-public.1이며, 당시 정확한 후보의 npm test 744/744 및 저장·보상·모바일/PC 검증 결과는 위 기록에 남긴다. 12월 13일 나리 추천 변경은 [실화면 검증 후 공개](log-2026-12-11.md#empty-galaxy-nari-20261213)했으며, 실제 웹 모듈 키는 `public-511-1-nari-empty-20261213`이다. 별도 테스트 전용 은하계 장면 및 검증 도구는 공개하지 않았다.
+<a id="rel-mid"></a>
 
-## 2026-12-12 · 통합 전 채널별 이력 (과거)
+## 12월 18~20일
 
-| 구분 | 확인된 변경 | 근거 |
+| 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
-| 공개 경제 1~3.5단계 | 확장·가구 해금/강화·생산 정산·교감 재설계 | [b74f0dc](https://github.com/crazyjamy/dustgame/commit/b74f0dcd884de6f6ab00447781eb52596a9c15a0) · [기록](log-2026-12-11.md#public35) |
-| 테스트 4-1~4-8 | 성장 지도, 별빛 공방, 친구, 추억 앨범, 손님, 공유 자리의 공간, 공간별 꾸미기, 나만의 별자리 | [4-1](log-2026-12-11.md#studio41) · [4-8](log-2026-12-11.md#sky48) |
-| 테스트 5-1~5-6 | 공간·저장·보상 정확성, 모아 80개, 한영 문구, 공통 토큰 및 컴포넌트 적용 | [5-1](log-2026-12-11.md#sync52) · [5-6](log-2026-12-11.md#shared56) |
-| 테스트 5-7~5-11 | 호환·성능 검토, 캐시 정리, 모바일 스크롤/도감·나리 전환 최적화, 같은 커밋 반복·저장 QA | [1e23873](https://github.com/crazyjamy/dustgame/commit/1e238731842642cb6f2b16a10de4c277570b7fcd) · [5-10 기록](log-2026-12-11.md#perf510) · [5-11 기록](log-2026-12-11.md#perf511) |
+| [59](release-history-2026-12.md#public59) | 태양풍 감지기의 처음 자리 | 12-20 · [114ae1a](https://github.com/crazyjamy/dustgame/commit/114ae1a) |
+| [58](release-history-2026-12.md#public58) | iOS 탭 바 높이, 노트북 화면 아래 여백 | 12-20 · [8e87fe2](https://github.com/crazyjamy/dustgame/commit/8e87fe2) |
+| [57](release-history-2026-12.md#public57) | 영어 강조 옆 띄어쓰기 | 12-20 · [bcb643e](https://github.com/crazyjamy/dustgame/commit/bcb643e) |
+| [56](release-history-2026-12.md#public56) | 도감 단서 줄바꿈, 주 버튼 48px | 12-20 · [a17fe84](https://github.com/crazyjamy/dustgame/commit/a17fe84) |
+| [55](release-history-2026-12.md#public55) | 영어 말풍선, 보관함 탭, 골드 안내 | 12-20 · [c9c0cf7](https://github.com/crazyjamy/dustgame/commit/c9c0cf7) |
+| [54](release-history-2026-12.md#weight54) | 글자 굵기 여섯 단계 | 12-18 · [810dd63](https://github.com/crazyjamy/dustgame/commit/810dd63) |
+| [53](release-history-2026-12.md#notice53) | Lv.6 첫 안내 가림 | 12-18 · [7298f15](https://github.com/crazyjamy/dustgame/commit/7298f15) |
+| [52](release-history-2026-12.md#weight52) | 공통 카드와 글자 굵기 | 12-18 · [ec99222](https://github.com/crazyjamy/dustgame/commit/ec99222) |
+| [51](release-history-2026-12.md#line51) | 줄 높이 통일 | 12-18 · [09a0429](https://github.com/crazyjamy/dustgame/commit/09a0429) |
+| [50](release-history-2026-12.md#bond50) | 별 50종 일상 교감과 친구 대화 | 12-18 · [d49ce56](https://github.com/crazyjamy/dustgame/commit/d49ce56) |
+| [49](release-history-2026-12.md#economy1010) | 선물과 장식 제작 고르기 | 12-18 · [7fb3172](https://github.com/crazyjamy/dustgame/commit/7fb3172) |
+| [48](release-history-2026-12.md#public48) | 모아 첫 수령, 관측 할인, 먼 하늘 원정 보상 | 12-18 · [ad51fff](https://github.com/crazyjamy/dustgame/commit/ad51fff) |
+| [47](release-history-2026-12.md#growth98) | 보관한 두 별로 첫 이야기 열기 | 12-18 · [da06a96](https://github.com/crazyjamy/dustgame/commit/da06a96) |
+| [46](log-2026-12-11.md#sky-goal-public46) | 별자리 첫 목표, 귀환 결과로 돌아가기 | 12-18 · [31789a7](https://github.com/crazyjamy/dustgame/commit/31789a7) |
 
-과거 사이트 번호·ZIP 및 11월 이력은 아래에 보존한다.
+<a id="rel-early"></a>
 
-- 과거 이력 기준: 2026-12-12 · 통합 전 테스트 1e23873 / 공개 b74f0dc
-- 최종 수정일: 2026-12-13
-- 출처: [자료 목록 S5~S23](sources.md), [v1.9.4 릴리스 노트 발췌](../raw/v1.9.4/release-notes-excerpt.md)
+## 12월 12~17일
 
-현재 테스트와 공개의 앱 기본 버전은 1.13.81이지만 실제 웹 커밋과 구현 범위는 다릅니다. [현행 배포 기준](save-release.md#current-preview).
+상세 기록은 당시의 변경 기록에 있다.
 
-## 2026-11-27 · 공개 은하계 반복 배경
+| 공개 | 바뀐 것 | 배포 |
+| --- | --- | --- |
+| [45](log-2026-12-11.md#theme-members-en-public45) | 영어 테마 수집의 칸 배치 | 12-17 · [3285095](https://github.com/crazyjamy/dustgame/commit/3285095) |
+| [44](log-2026-12-11.md#theme-next-public44) | 테마 수집의 영어 줄바꿈 | 12-17 · [e259e8c](https://github.com/crazyjamy/dustgame/commit/e259e8c) |
+| [43](log-2026-12-11.md#seoul-expedition-public43) | 서울에서 보이는 별자리 지정 원정 | 12-17 · [9666570](https://github.com/crazyjamy/dustgame/commit/9666570) |
+| [42](log-2026-12-11.md#album-studio-public42) | 별빛 공방 입구, 추억 앨범, 조합 수첩 | 12-17 · [fedeee0](https://github.com/crazyjamy/dustgame/commit/fedeee0) |
+| [41](log-2026-12-11.md#story-target-public41) | 이야기 이동 버튼의 누름 범위 | 12-17 · [af7247f](https://github.com/crazyjamy/dustgame/commit/af7247f) |
+| [40](log-2026-12-11.md#sky-public40) | 별자리 수집 목록 간격 | 12-17 · [09daf2d](https://github.com/crazyjamy/dustgame/commit/09daf2d) |
+| [39](log-2026-12-11.md#nari-expansion-receipt-public39) | 은하계 확장 완료 문구 정렬 | 12-17 · [63ca3d8](https://github.com/crazyjamy/dustgame/commit/63ca3d8) |
+| [38](log-2026-12-11.md#bond-public38) | 교감 7단계, 오래 켜 둘 때의 안정성 | 12-16 · [1b7317e](https://github.com/crazyjamy/dustgame/commit/1b7317e) |
+| [37](log-2026-12-11.md#bond-public37) | 교감 6단계, 별이 많은 방의 그림자 | 12-16 · [6c51d30](https://github.com/crazyjamy/dustgame/commit/6c51d30) |
+| [36](log-2026-12-11.md#bond-public36) | 별 50종 교감 1~5단계 | 12-16 · [66c0794](https://github.com/crazyjamy/dustgame/commit/66c0794) |
+| [35](log-2026-12-11.md#mobile-75-78-public) | 추억 앨범 복귀와 나리 성장 이야기 이동 | 12-16 · [210be98](https://github.com/crazyjamy/dustgame/commit/210be98) |
+| [34](log-2026-12-11.md#mobile-74-public) | 나리 설치물 조건 목록의 스크롤과 복귀 | 12-16 · [d7064c9](https://github.com/crazyjamy/dustgame/commit/d7064c9) |
+| [33](log-2026-12-11.md#mobile-73-public) | 후일담의 겹치는 목록 버튼 제거 | 12-16 · [fa440ca](https://github.com/crazyjamy/dustgame/commit/fa440ca) |
+| [32](log-2026-12-11.md#public-stage5) | 설치물 강화와 장식, 은하계 성장 이야기 100편 | 12-15 · [fbba7c1](https://github.com/crazyjamy/dustgame/commit/fbba7c1) |
+| [31](log-2026-12-11.md#reading-public31) | 추억 카드, 이야기 가독성, 선물과 보관 상세 | 12-15 · [18a3cc4](https://github.com/crazyjamy/dustgame/commit/18a3cc4) |
+| [30](log-2026-12-11.md#journal-public30) | 예전 저장에 남은 겹친 일상도 한 번만 표시 | 12-15 · [0009bd2](https://github.com/crazyjamy/dustgame/commit/0009bd2) |
+| [29](log-2026-12-11.md#journal-public30) | 생활 수첩에서 겹치는 일상을 한 번만 표시 | 12-15 · [743480a](https://github.com/crazyjamy/dustgame/commit/743480a) |
+| [28](log-2026-12-11.md#2026-12-15--4-24-3-선호-선물-ux-공개-배포) | 별이 좋아하는 선물 재료 표시 | 12-15 · [13559fd](https://github.com/crazyjamy/dustgame/commit/13559fd) |
+| [27](log-2026-12-11.md#units-public27) | 별 카드의 영어 마릿수 | 12-15 · [fbe62ad](https://github.com/crazyjamy/dustgame/commit/fbe62ad) |
+| [26](log-2026-12-11.md#home-public26) | 은하계 홈 위쪽 버튼과 설치물 누름 범위 | 12-15 · [691fd4d](https://github.com/crazyjamy/dustgame/commit/691fd4d) |
+| [25](log-2026-12-11.md#catalog-public25) | 별 도감 윗부분과 조합 수첩 | 12-15 · [5b63e50](https://github.com/crazyjamy/dustgame/commit/5b63e50) |
+| [24](log-2026-12-11.md#journal-public24) | 복귀 때의 생활 수첩 | 12-15 · [10c1af8](https://github.com/crazyjamy/dustgame/commit/10c1af8) |
+| [23](log-2026-12-11.md#scope-public23) | 명조 서체를 이야기와 엽서 본문에만 사용 | 12-15 · [54ade12](https://github.com/crazyjamy/dustgame/commit/54ade12) |
+| [22](log-2026-12-11.md#startup-public22) | 로딩 화면과 재시도 버튼 | 12-15 · [e930603](https://github.com/crazyjamy/dustgame/commit/e930603) |
+| [21](log-2026-12-11.md#public-fonts21) | 이야기용 한영 서체 | 12-15 · [1d82504](https://github.com/crazyjamy/dustgame/commit/1d82504) |
+| [20](log-2026-12-11.md#webboot20) | 웹 첫 접속 속도, 늦어질 때 다시 시도 | 12-15 · [18e15ca](https://github.com/crazyjamy/dustgame/commit/18e15ca) |
+| [19](log-2026-12-11.md#public-story19) | 이야기 읽기 버튼과 목록 간격 | 12-15 · [26d38f2](https://github.com/crazyjamy/dustgame/commit/26d38f2) |
+| [18](log-2026-12-11.md#2026-12-15--3-5-보관-중인-별의-성장-안내-공개-배포) | 보관 중인 별도 성장 목표로 안내 | 12-15 · [21d1a05](https://github.com/crazyjamy/dustgame/commit/21d1a05) |
+| [17](log-2026-12-11.md#2026-12-15--3-2-성장-목표-공개-배포) | 별을 모두 발견한 뒤의 성장 목표 | 12-15 · [410dbb3](https://github.com/crazyjamy/dustgame/commit/410dbb3) |
+| [16](log-2026-12-11.md#2026-12-15--2-62-7-공개-배포) | 발견을 마친 뒤 재료를 쓸 곳 안내 | 12-15 · [8b794b0](https://github.com/crazyjamy/dustgame/commit/8b794b0) |
+| [15](log-2026-12-11.md#expedition-discoveries-public-25) | 목적지별 발견 임무와 도안 단서 | 12-15 · [dd2dc04](https://github.com/crazyjamy/dustgame/commit/dd2dc04) |
+| [14](log-2026-12-11.md#expedition-departure-public-22) | 지정 탐험 출발 전 시간과 보상 표시 | 12-14 · [585f255](https://github.com/crazyjamy/dustgame/commit/585f255) |
+| [13](log-2026-12-11.md#expedition-return-public-20261214) | 탐험 귀환과 모은 별 연결 | 12-14 · [91f09a2](https://github.com/crazyjamy/dustgame/commit/91f09a2) |
+| [12](log-2026-12-11.md#2026-12-13--보조-버튼-고정-면과-레이블-호버-공개판) | 보조 버튼 배경 고정 | 12-13 · [4f1b0dc](https://github.com/crazyjamy/dustgame/commit/4f1b0dc) |
+| [11](log-2026-12-11.md#2026-12-13--모아-영입-후-상점-비노출-공개-배포) | 모아를 데려온 뒤 상점의 초대 카드 숨김 | 12-13 · [9f6af66](https://github.com/crazyjamy/dustgame/commit/9f6af66) |
+| [10](log-2026-12-11.md#2026-12-13--나리-별-단서와-배웅-번호-친구-이야기-카드-공개-배포) | 나리의 별 단서, 배웅 번호, 친구 이야기 카드 | 12-13 · [231f6b8](https://github.com/crazyjamy/dustgame/commit/231f6b8) |
+| [9](log-2026-12-11.md#growth-map-focus-public-20261213) | 성장 지도를 다음 목표 중심으로 정리 | 12-13 · [23fe526](https://github.com/crazyjamy/dustgame/commit/23fe526) |
+| [8](log-2026-12-11.md#farewell-memories-public-20261213) | 함께한 별의 추억과 성장 완료 별 상세 | 12-13 · [f2a0953](https://github.com/crazyjamy/dustgame/commit/f2a0953) |
+| [7](log-2026-12-11.md#shared-card-scale-public-20261213) | 이야기와 카드의 눌림 크기 통일 | 12-13 · [b10d808](https://github.com/crazyjamy/dustgame/commit/b10d808) |
+| [6](log-2026-12-11.md#shared-card-feedback-public-20261213) | 공통 카드의 누름 반응 | 12-13 · [4922dc6](https://github.com/crazyjamy/dustgame/commit/4922dc6) |
+| [5](log-2026-12-11.md#story-touch-public-20261213) | 모바일 이야기 목록의 눌림과 스크롤 수정 | 12-13 · [902b9f6](https://github.com/crazyjamy/dustgame/commit/902b9f6) |
+| [4](log-2026-12-11.md#story-hover-public-20261213) | 이야기 목록을 누를 때의 반응 통일 | 12-13 · [5f44247](https://github.com/crazyjamy/dustgame/commit/5f44247) |
+| [3](log-2026-12-11.md#map-reading-public-20261212) | 성장 지도 윗부분 읽기 순서, 별빛 임무로 가는 길 | 12-12 · [4b4c018](https://github.com/crazyjamy/dustgame/commit/4b4c018) |
+| [2](log-2026-12-11.md#map-layout-public-20261212) | 은하계 성장 지도 배치 정리 | 12-12 · [cc21d56](https://github.com/crazyjamy/dustgame/commit/cc21d56) |
+| [1](log-2026-12-11.md#public-integrated-20261212) | 5-12 통합 공개. 공간 나누기와 꾸미기, 손님, 추억 앨범, 저장 보호 | 12-12 · [2c63413](https://github.com/crazyjamy/dustgame/commit/2c63413) |
 
-빌드 **1.13.81-bd316faf**에서 반복 배경의 장식 연결선 4개를 제거했습니다. 별빛 점과 오늘의 별자리, 달력 진입은 유지했습니다. [공개 배포 및 검증 기록](save-release-history.md#public-background-lines)
+<a id="rel-before"></a>
 
-## 2026-11-25 · 랜덤 탐험과 제작 가구
+## 공개 번호를 쓰기 전
 
-빌드 **1.13.81-1974fe9c**에서 랜덤 탐험 3곳과 임무 6개, 도안 제작, 보유 가구 강화, 별 숨기기와 발견 아이콘을 반영했습니다. 앱 버전은 1.13.81이며 빌드 식별자로 11월 24일 배포본과 구분합니다.
-
-근거 · [빌드 기록](../raw/build-1974fe9c/VERSION.json) · [아이콘 가이드](../raw/build-1974fe9c/ICON-GUIDE.md)
-
-## v1.13.76~81 · 2026-11-24
-
-| 버전 | 변경 내용 |
+| 기간 | 기록 |
 | --- | --- |
-| v1.13.76~78 | 우주먼지는 동그란 몸과 눈으로 시작. 성장하면서 입·고유 모양·표정이 나타나며 Lv.5에서 기존 크기에 도달 |
-| v1.13.79~80 | 별 카드 상단에 골드·상세·보관·합치기 배치. 다음 단서를 남기고 카드 여백 조정 |
-| v1.13.81 | 우주먼지·빛방울·별싹·아기별·별 이름 적용과 도감의 다섯 단계 미리보기 |
+| 12월 4~12일 | [12-11부터의 변경 기록](log-2026-12-11.md) · [12-10까지의 변경 기록](log-2026-12-01.md) |
+| 11월 25~27일 | [랜덤 탐험, 제작 도안, 배경](release-history-2026-11.md) |
+| 11월 24일까지 | [v1.13.28~81과 옛 사이트 배포 1~90번](release-history-2026-11.md) |
 
-[S26 버전 파일](../raw/v1.13.81/VERSION.json) · [디자인 가이드](design/index.md)
+<a id="rel-write"></a>
 
-## v1.13.64~75 · 2026-11-24
+## 새 배포를 적는 방법
 
-| 버전 | 변경 내용 |
-| --- | --- |
-| v1.13.64~65 | 별 50종의 첫인사·성장 이야기·후일담을 개정하고, 탄생 팝업의 별 그림은 최대 144px로 조정 |
-| v1.13.66~68 | 이야기 빛 효과를 문장당 2초로 조정. 빈자리가 있으면 새 별 버튼을 강조하고, 합치기 확인·완료 팝업을 정리 |
-| v1.13.69~70 | 설치물 효과 안내를 설정으로 이동. 설정의 생활 수첩 중복 항목을 제거하고, 도감 필터와 토스트 아이콘을 정리 |
-| v1.13.71~72 | 별의 손발 그림을 제거. 모아에 수령 가능 상태의 금빛 효과를 적용하고, 별 위 골드는 3초마다 회전. 표와 골드 누적 안내의 정보 표면을 밝힘 |
-| v1.13.73~75 | 별 상세 카드 바깥 탭 닫기, 우측 합치기, Lv.5부터 별명 수정. 다음 단서와 공통 이야기의 글자를 고정하고 빛만 이동하도록 조정 |
+1. 위 목록 맨 위에 한 줄을 더한다. 바뀐 것은 플레이어가 알아볼 말로 짧게 쓴다.
+2. [이번 달 배포 기록](release-history-2026-12.md)의 첫 묶음 맨 위에 `<a id="public번호"></a>`와 `### YYYY-MM-DD · 공개 번호 · 제목`을 넣는다. 승인, 옮긴 커밋, 배포 커밋, Pages 결과, 빌드, 테스트판 병합을 적는다.
+3. [현행 기준](save-release.md#current-preview)과 저장소 첫 화면의 공개 번호를 바꾼다.
+4. 달이 바뀌면 `release-history-YYYY-MM.md`를 새로 만든다.
 
-[S25 버전 파일](../raw/v1.13.75/VERSION.json) · [디자인 가이드](design/index.md)
-
-## v1.13.36~63 · 변경 이력
-
-| 버전 | 변경 내용 |
-| --- | --- |
-| v1.13.36~40 | 별 돌보기에서 ‘함께 쓴 이야기’ 단서를 열 수 있게 하고, 관측 노트·첫 읽기 쉬머·별빛 임무 보상 표시를 다듬음 |
-| v1.13.41~45 | 은하계가 꽉 찼을 때 탄생 위치를 안내하고, 첫날 안내 3장과 요정 표시·모바일 조작을 개선 |
-| v1.13.46~50 | 고정 하단 메뉴의 선택 배경 이동, 발견·미발견·포근 도감 필터, 조합법 카드, 골드 수령 표시 개선 |
-| v1.13.52~53 | 상점과 도감 필터 정리, 로제타·아이오·베가의 고유 쓰다듬기 반응, 탐험·탐사 정수 보상 및 채집 바구니 보너스 조정 |
-| v1.13.54~57 | 누른 반짝이만 반응, 수령 숫자는 제자리, 아이콘은 잔액 쪽으로 이동. 탭·필터 배경과 체크 제거, 호버와 모아 버튼 대비 개선 |
-| v1.13.58~60 | 별자리 SVG 배경, 주요 버튼의 짧은 글래스 반사, 기존 색을 사용한 하단 메뉴 물방울 전환 |
-| v1.13.61~62 | 엽서 그림과 굴절 연출을 비공개 테스트에 적용했다가 사용자 요청에 따라 철회 |
-| v1.13.63 | 솔라와 새 별의 성격에 맞는 첫 인사, 첫 이야기 준비 화면의 자리 선택과 합치기·조합 연결 |
-
-## v1.13.28~35 · 이번 반영 내용
-
-| 버전 | 변경 내용 |
-| --- | --- |
-| v1.13.28 | 솔라의 편지와 기다림을 잇는 다섯 이야기, 고리 후일담 |
-| v1.13.29~30 | PC·모바일 고정 플로팅 메뉴, 문장별 첫 읽기 쉬머, 팝업 내부 스크롤과 간격 |
-| v1.13.31 | 50종 모두 고유한 질문과 다섯 이야기의 연결, 팝업 헤더 잘림 수정 |
-| v1.13.32 | 본문의 행동·대화 안에 관측 경험 추가, 접힌 루미의 관측 노트, 밑줄형 탭과 작은 필터 |
-| v1.13.33 | 설치물·항로·친구·완결 후일담, 읽은 뒤의 대사·여행 표식·완결 표정 |
-| v1.13.34 | 별 상세의 함께 쓴 이야기, 개인 기록 선택과 이전·다음 기록 읽기, 선택 카드 단서 하나 |
-| v1.13.35 | 별이 머무는 곳으로 이름 변경, 영어 부제 제거, 수집 단서·재료 현황·버튼 위계 정리 |
-
-## 이전에 확인한 사이트 배포 1~90번
-
-아래는 기존에 확인한 성공 배포 90건의 이력입니다. 이후 배포의 전체 건수를 추정하지 않습니다.
-
-시각은 사이트에 기록된 배포 상태 갱신 시각을 한국 시간으로 변환했습니다. 앱 버전은 배포에 사용된 커밋의 버전 상수에서 확인했습니다. 초기 기록 중 해당 파일이 없던 경우는 ‘미확인’으로 표시했습니다. 동일 버전 표기는 같은 앱 버전의 재배포입니다.
-
-| 사이트 버전 번호 | 상태 갱신 시각 (KST) | 앱 버전 | 주요 변경 |
-| ---: | --- | --- | --- |
-| 90 | 2026-11-23 09:46 | v1.13.27 | 별 골드 생산량 조정. 시작 은하계 Lv.1 솔라 기준 20초마다 1골드, 30분 최대 90골드 |
-| 89 | 2026-11-20 14:25 | v1.13.26 | 같은 종류의 별은 레벨이 달라도 합칠 수 있음. 높은 쪽에서 한 레벨 성장 |
-| 88 | 2026-11-20 14:14 | v1.13.25 | 설치물 20종은 별빛 임무 보상으로 획득. 골드로 강화 |
-| 87 | 2026-11-20 10:35 | v1.13.24 | 상단 터치 영역 최소 44×44px, 귀환 예약 자리 포함, 도감 종수와 보유 마릿수 분리, 팝업 포커스 복원 |
-| 86 | 2026-11-20 10:28 | v1.13.23 | 별빛 임무 버튼을 홈 오른쪽 아래로 이동, 중복 행성 레벨 버튼 제거 |
-| 85 | 2026-11-20 10:23 | v1.13.22 | 작은 쉼터의 기억과 은하계 성장 지도를 별빛 임무에 통합, 도감 필터에 수치 표시 |
-| 84 | 2026-11-20 10:14 | v1.13.21 | 공용 SVG 아이콘과 디자인 가이드, 생활 수첩·이야기·보관 아이콘 정리 |
-| 83 | 2026-11-20 10:05 | v1.13.20 | 별 취향과 설치물 관련 행동을 상세보기로 이동, 보관 버튼에 공용 상자 아이콘 적용 |
-| 82 | 2026-11-20 09:52 | v1.13.19 | 별의 오늘의 부탁과 다음 수집 단서를 별빛 임무에 모음 |
-| 81 | 2026-11-20 09:45 | v1.13.18 | 오늘의 부탁과 작은 쉼터의 기억 화면 정리, 상점 안내 중복 제거, 첫 이야기 임무에서 보관·탐험 중인 합치기 짝 안내 |
-| 80 | 2026-11-19 22:09 | v1.13.17 | 팝업 Scroll Area, 탐험 목적지 Radio Group, Toast, Tooltip |
-| 79 | 2026-11-19 21:59 | v1.13.16 | 설정 Switch, 조합·탐사 Select |
-| 78 | 2026-11-19 21:51 | v1.13.15 | 쉬머를 1.6초로 조정, 이야기 버튼 높이 44px로 통일 |
-| 77 | 2026-11-19 21:45 | v1.13.14 | 이야기 첫 읽기 쉬머, 세로 목차와 접이식 관측 노트 |
-| 76 | 2026-11-19 21:38 | v1.13.13 | PC 팝업 640px 통일, 작은 쉼터의 기억 정리 |
-| 75 | 2026-11-19 21:16 | v1.13.12 | 별 탄생 버튼을 내려 행성과 간격 확보 |
-| 74 | 2026-11-19 20:36 | v1.13.11 | 별과 장비의 배치 범위를 지평선 위까지 확대 |
-| 73 | 2026-11-19 20:32 | v1.13.10 | 중복 탐험 안내와 버튼 정리, 별 탄생 버튼 중앙 배치 |
-| 72 | 2026-11-19 20:29 | v1.13.9 | 파란색 반짝이와 루미 |
-| 71 | 2026-11-19 20:24 | v1.13.8 | 행성 지평선과 블루 메인 컬러 |
-| 70 | 2026-11-19 20:18 | v1.13.7 | 팝업 스크롤·도감 숫자·하단 탭 정리 |
-| 69 | 2026-11-19 20:02 | v1.13.6 | 팝업 스크롤과 도감 숫자 정리 |
-| 68 | 2026-11-19 17:06 | v1.13.5 | 행성 그라데이션 정리 |
-| 67 | 2026-11-19 17:04 | v1.13.4 | 행성 윤곽과 배경 톤 |
-| 66 | 2026-11-19 16:54 | v1.13.3 | 행성 SVG 조정 |
-| 65 | 2026-11-19 16:34 | v1.13.3 | 블루 톤과 SVG 우주 배경 |
-| 64 | 2026-11-19 16:08 | v1.13.2 | 탭 전환 배경과 공통 상단 메뉴 |
-| 63 | 2026-11-19 15:53 | v1.13.1 | 별 아트와 상단 골드 표시 |
-| 62 | 2026-11-19 15:44 | v1.13.0 | SVG 행성 지평선과 배치 영역 |
-| 61 | 2026-11-19 15:38 | v1.12.3 | 팝업과 가독성 개선 |
-| 60 | 2026-11-19 15:19 | v1.12.2 | 글래스 색상과 표면 톤 |
-| 59 | 2026-11-19 14:58 | v1.12.1 | 별 아트와 반투명 UI |
-| 58 | 2026-11-19 14:47 | v1.12.0 | 글래스 디자인 토큰 |
-| 57 | 2026-11-19 13:48 | v1.11.0 | 외곽 관측소와 루미 파견 분리 |
-| 56 | 2026-11-19 13:32 | v1.10.0 | 별 수집과 이야기·경제 개선 |
-| 55 | 2026-11-19 12:57 | v1.9.4 | 이야기 팝업 정리 |
-| 54 | 2026-11-19 11:59 | v1.9.3 | 별 실루엣과 반투명 UI |
-| 53 | 2026-11-19 11:49 | v1.9.2 | 은하계 가독성 |
-| 52 | 2026-11-19 11:37 | v1.9.1 | 은하계 화면 정리 |
-| 51 | 2026-11-19 11:21 | v1.9.0 | 은하계 UI 색상 토큰 |
-| 50 | 2026-11-19 07:46 | v1.8.9 | 실제 하늘을 담은 이야기 |
-| 49 | 2026-11-18 23:37 | v1.8.8 | 태그와 테두리 색상 |
-| 48 | 2026-11-18 23:27 | v1.8.7 | 외곽 관측소와 별빛 임무 |
-| 47 | 2026-11-18 23:11 | v1.8.6 | 작은 화면과 겹침 정리 |
-| 46 | 2026-11-18 22:56 | v1.8.5 | 별 상세와 조작 상태의 색상 |
-| 45 | 2026-11-18 22:46 | v1.8.4 | 별 이름과 은하계 색상 |
-| 44 | 2026-11-18 22:35 | v1.8.3 | 팝업과 퀘스트 대비 |
-| 43 | 2026-11-18 22:26 | v1.8.2 | 우주 아이템과 화면 대비 |
-| 42 | 2026-11-18 22:17 | v1.8.1 | 은하계 디자인 |
-| 41 | 2026-11-18 22:10 | v1.8.0 | 별의 은하계 |
-| 40 | 2026-11-18 20:57 | v1.7.3 | 새로고침과 PC 팝업 |
-| 39 | 2026-11-18 20:21 | v1.7.2 | 화면 끝까지 이어지는 방 |
-| 38 | 2026-11-18 18:44 | v1.7.1 | 스크롤 없는 방 |
-| 37 | 2026-11-18 18:37 | v1.7.0 | 방 전체 화면과 퀘스트 요정 |
-| 36 | 2026-11-18 18:22 | v1.6.0 | 넓어진 먼지의 방 |
-| 35 | 2026-11-18 18:12 | v1.5.3 | 상단 메뉴 순서 |
-| 34 | 2026-11-18 18:02 | v1.5.2 | 모바일 메뉴 위치 |
-| 33 | 2026-11-18 17:50 | v1.5.1 | 조작 수정 |
-| 32 | 2026-11-18 16:59 | v1.5.0 | 가구 20종·최대 Lv.10, 반짝이 효과 확장 |
-| 31 | 2026-11-18 16:57 | v1.5.0 | 가구 20종·최대 Lv.10, 반짝이 효과 확장 |
-| 30 | 2026-11-18 16:07 | v1.4.1 | 하루 바닥 반짝이 |
-| 29 | 2026-11-18 15:14 | v1.4.0 | 미기록 |
-| 28 | 2026-11-18 10:49 | v1.3.2 | 미기록 |
-| 27 | 2026-11-18 10:31 | v1.3.1 | 미기록 |
-| 26 | 2026-11-18 10:14 | v1.3.0 | 미기록 |
-| 25 | 2026-11-18 09:48 | v1.2.0 | 미기록 |
-| 24 | 2026-11-17 20:36 | v1.1.0 | 미기록 |
-| 23 | 2026-11-17 20:09 | v1.0.0 | 미기록 |
-| 22 | 2026-11-17 19:52 | 미확인 | 미기록 |
-| 21 | 2026-11-17 18:54 | 미확인 | 미기록 |
-| 20 | 2026-11-17 18:42 | 미확인 | 미기록 |
-| 19 | 2026-11-17 18:33 | 미확인 | 미기록 |
-| 18 | 2026-11-17 18:01 | 미확인 | 미기록 |
-| 17 | 2026-11-17 17:24 | 미확인 | 미기록 |
-| 16 | 2026-11-17 17:08 | 미확인 | 미기록 |
-| 15 | 2026-11-17 15:58 | 미확인 | 미기록 |
-| 14 | 2026-11-17 15:44 | 미확인 | 미기록 |
-| 13 | 2026-11-17 15:10 | 미확인 | 미기록 |
-| 12 | 2026-11-17 14:49 | 미확인 | 미기록 |
-| 11 | 2026-11-17 14:34 | 미확인 | 미기록 |
-| 10 | 2026-11-17 14:18 | 미확인 | 미기록 |
-| 9 | 2026-11-17 14:01 | 미확인 | 미기록 |
-| 8 | 2026-11-17 13:36 | 미확인 | 미기록 |
-| 7 | 2026-11-17 13:23 | 미확인 | 미기록 |
-| 6 | 2026-11-17 12:08 | 미확인 | 미기록 |
-| 5 | 2026-11-17 11:53 | 미확인 | 미기록 |
-| 4 | 2026-11-17 11:38 | 미확인 | 미기록 |
-| 3 | 2026-11-17 11:31 | 미확인 | 미기록 |
-| 2 | 2026-11-17 11:24 | 미확인 | 미기록 |
-| 1 | 2026-11-17 10:55 | 미확인 | 미기록 |
-
-## 주요 배포의 상세 변경
-
-- **v1.5.0–v1.7.3** · 가구 20종·10단계, 탐험 조작, 전체 화면 방과 퀘스트 요정, PC 팝업 개선
-- **v1.8.0–v1.8.8** · 별과 은하계 테마, 외곽 관측소, 별빛 임무, 카드와 팝업 가독성 개선
-- **v1.8.9** · 별 50종의 천문 이야기 250편과 은하계 이야기 개편
-- **v1.9.0–v1.9.2** · 색상·글자 크기 토큰, 상단 메뉴와 배경 연결, 행성 고리와 골드 표시 정리
-- **v1.9.3** · 별 실루엣과 무늬, 반투명 메뉴, 도감 구분선 정리
-- **v1.9.4** · 기억·별 이야기·별 상세 팝업의 겹치는 배경과 구분선 제거
-
-- **v1.10.0–v1.11.0** · 실제 천문 이야기와 임무를 보강하고, 직접 조작하는 탐사와 최대 세 마리를 보내는 루미의 파견을 분리했습니다.
-- **v1.12.0–v1.13.12** · 글래스 UI와 블루 색상 토큰, 공통 배경과 탐색 메뉴, SVG 행성 윤곽을 적용했습니다. 별과 장비를 지평선 위에도 놓을 수 있으며, v1.13.12에서 중앙의 별 탄생 버튼을 조금 더 내렸습니다.
-
-- **v1.13.13–v1.13.17** · PC 팝업을 640px 기준으로 통일하고, 처음 읽는 이야기의 쉬머를 1.6초로 조정했습니다. 설정 Switch, 조합·탐사 Select, 팝업 Scroll Area, 루미의 목적지 Radio Group, Toast, Tooltip을 디자인 가이드에 추가했습니다.
-
-[v1.5.1~v1.9.4 릴리스 노트 원문](../raw/v1.9.4/release-notes-excerpt.md)
-
-관련 문서 · [저장과 배포](save-release.md), [목차](index.md), [변경 기록](log.md)
-
+상세 기록에 있는 공개 번호가 이 목록에 없으면 위키 빌드가 실패한다.

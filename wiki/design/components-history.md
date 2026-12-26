@@ -533,7 +533,7 @@
 
 ### 팝업 헤더의 ←와 × · 공개 기준
 
-2026-12-23 프로젝트 담당자 요청. 테스트판 [b8e22e7](https://github.com/crazyjamy/dustgame/commit/b8e22e7a477a56b3f1580e6f8d5044efe06fc138)에 적용한 뒤 담당자 승인을 받아 [공개 72](../release-history.md#public72)로 배포했다. 아래 문서의 날짜별 기록과 다르면 이 기준을 따른다.
+2026-12-23 프로젝트 담당자 요청. 테스트판 [b8e22e7](https://github.com/crazyjamy/dustgame/commit/b8e22e7a477a56b3f1580e6f8d5044efe06fc138)에 적용한 뒤 담당자 승인을 받아 [공개 72](../release-history-2026-12.md#public72)로 배포했다. 아래 문서의 날짜별 기록과 다르면 이 기준을 따른다.
 
 | 조작 | 동작 |
 | --- | --- |

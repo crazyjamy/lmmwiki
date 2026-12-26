@@ -21,7 +21,7 @@
 
 | 등록일 | 제안 | 근거 | 상태 |
 | --- | --- | --- | --- |
-| 2026-12-22 | 재방문 시 ‘은하계 생활 수첩(자리를 비운 동안)’을 전체 화면으로 먼저 열지 않고, 홈의 짧은 토스트와 수첩 아이콘 표시로 알린 뒤 눌렀을 때만 연다. | [14단계 · 화면 정보량 검토](ux-roadmap-history.md#ux14) · [진입 캡처](../raw/2026-12-22-ux14-review/return-journal-390.jpg) · [14-0 재방문 확인](ux-roadmap-history.md#ux14-0): 1분 넘게 비운 뒤 다시 열 때마다 열림 | 채택 · 2026-12-22 프로젝트 담당자 결정, [14-2](ux-roadmap-history.md#ux14-2) 테스트판 적용 후 [공개 69](release-history.md#public69) 반영 |
+| 2026-12-22 | 재방문 시 ‘은하계 생활 수첩(자리를 비운 동안)’을 전체 화면으로 먼저 열지 않고, 홈의 짧은 토스트와 수첩 아이콘 표시로 알린 뒤 눌렀을 때만 연다. | [14단계 · 화면 정보량 검토](ux-roadmap-history.md#ux14) · [진입 캡처](../raw/2026-12-22-ux14-review/return-journal-390.jpg) · [14-0 재방문 확인](ux-roadmap-history.md#ux14-0): 1분 넘게 비운 뒤 다시 열 때마다 열림 | 채택 · 2026-12-22 프로젝트 담당자 결정, [14-2](ux-roadmap-history.md#ux14-2) 테스트판 적용 후 [공개 69](release-history-2026-12.md#public69) 반영 |
 | 2026-12-22 | 모은 별 → 별 도감의 기본 필터를 ‘전체’에서 ‘발견’으로 바꾸고, 미발견 칸은 작은 실루엣으로 줄여 힌트를 눌렀을 때만 보여 준다. | [14단계 · 화면 정보량 검토](ux-roadmap-history.md#ux14) · [도감 캡처](../raw/2026-12-22-ux14-review/collection-top-390.jpg) | 폐기 · 2026-12-22 프로젝트 담당자가 B안 선택: 기본 필터 ‘전체’ 유지, 미발견 칸만 축소([14-4](ux-roadmap-history.md#ux14-4)) |
 
 <a id="proposal-refs"></a>
@@ -52,7 +52,7 @@
 
 [최초 점검](../raw/2026-12-18-design-check/design-nightly.log) 당시 숫자로 남은 선언은 줄 높이 323행, 글자 굵기 156행이었다. 이후 공개 51에서 [줄 높이 16단계](design/type-spacing-history.md#line-height-tokens)를 적용했고, 공개 52에서 글자 굵기 500·600·650을 먼저 적용했다.
 
-프로젝트 담당자는 400·700·800을 추가해 [여섯 굵기](design/type-spacing-history.md#weight-tokens)를 사용하고 기존 값을 유지하기로 결정했다. [테스트판 전환과 검증](sources-2026-12-11.md#weight-tokens)을 마쳤다. 프로젝트 담당자의 승인으로 [공개 54](release-history.md#weight54)에 반영했다.
+프로젝트 담당자는 400·700·800을 추가해 [여섯 굵기](design/type-spacing-history.md#weight-tokens)를 사용하고 기존 값을 유지하기로 결정했다. [테스트판 전환과 검증](sources-2026-12-11.md#weight-tokens)을 마쳤다. 프로젝트 담당자의 승인으로 [공개 54](release-history-2026-12.md#weight54)에 반영했다.
 
 <a id="status-20261212"></a>
 

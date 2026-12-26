@@ -149,7 +149,7 @@
 
 ## 운영과 기록
 
-- [저장과 배포](save-release.md) · [이력](save-release-history.md) · [배포 이력](release-history.md)
+- [저장과 배포](save-release.md) · [이력](save-release-history.md) · [배포 이력](release-history.md) · [12월 상세](release-history-2026-12.md) · [11월 상세](release-history-2026-11.md)
 
   지금 공개된 버전, 테스트와 공개 절차, 저장 방식
 
@@ -179,10 +179,11 @@
 
 ## 최근 업데이트
 
+- 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
 - 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
-- 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history.md#public86)
+- 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
 - 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
-- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
+- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
 - 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.
 - 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
 - 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.

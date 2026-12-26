@@ -62,6 +62,7 @@
 <li><p>컴포넌트 예시의 원본은 <code>docs/design-examples/index.html</code>이다. 빌드가 이 파일로 위키 화면 틀 안의 <code>docs/wiki/design/examples.html</code>을 만들고, 위키 문서의 예시 링크도 그 페이지로 바꾼다. 예시를 고칠 때는 원본을 고친 뒤 다시 빌드한다.</p></li>
 <li><p>새 원본 폴더 이름은 <code>raw/YYYY-MM-DD-주제</code> 형식으로 만든다. 기존 폴더 이름은 바꾸지 않는다.</p></li>
 <li><p>검증 기록은 <code>wiki/sources.md</code>가 아니라 지금 열흘 기간의 <code>wiki/sources-YYYY-MM-DD.md</code>(기간 시작일)에서 해당 날짜 묶음 맨 위에 <code>### YYYY-MM-DD · 제목</code> 형식으로 추가한다. 기간이 바뀌면 새 파일을 만들고 <code>wiki/sources.md</code>의 기간 목록에 더한다. 기준 문서를 코드와 전체 대조했으면 같은 문서의 ‘문서별 대조 기록’ 링크도 바꾼다.</p></li>
+<li><p>공개 배포는 <code>wiki/release-history.md</code> 목록에 한 줄, 자세한 기록은 이번 달의 <code>wiki/release-history-YYYY-MM.md</code> 맨 위에 적는다. 형식은 같은 문서의 ‘새 배포를 적는 방법’을 따른다. 목록에 번호가 빠지면 빌드가 실패한다.</p></li>
 <li><p>변경 기록은 <code>wiki/log.md</code> 맨 위에 추가하고, 이 문서에는 현재 열흘 기간(1~10일, 11~20일, 21일~말일)만 둔다. 기간이 바뀌면 지난 기간의 기록을 <code>wiki/log-YYYY-MM-DD.md</code>(기간 시작일, 11월은 <code>log-2026-11.md</code>)로 그대로 옮기고, 정보 블록의 순서·메뉴와 <code>log.md</code>의 기간 목록을 함께 고친다. 다른 문서의 <code>log.md#…</code> 링크는 옮긴 문서로 바꾸고 빌드 링크 검사로 확인한다. 2026-12-18 프로젝트 담당자 요청.</p></li>
 </ul>
 <h2 id="qa-해결-이력">QA 해결 이력</h2>

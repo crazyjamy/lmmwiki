@@ -8,7 +8,7 @@
 
 별을 모으고 합쳐 키우는 규칙, 성장 이야기와 성장 완료, 교감과 기록을 다룬다. 이 문서에는 현재 공개판 기준만 두고, 바뀐 과정은 [변경 이력](dust-growth-history.md)에 둔다.
 
-- 기준 날짜: 2026-12-24 · [공개 81](release-history.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
+- 기준 날짜: 2026-12-24 · [공개 81](release-history-2026-12.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
 - 최종 수정일: 2026-12-24
 - 출처: [S1 기존 기획](../raw/earlier-plan/README.md), [S2-R 버전 설명](../raw/v1.4.1/source/README.md), [먼지 데이터](../raw/v1.4.1/source/dust-data.mjs), [성장 코드](../raw/v1.4.1/source/dust-engine.mjs)
 - 상태: 코드 확인. 실제 플레이 검증·최종 기획 승인은 별도입니다.
@@ -35,8 +35,8 @@
 
 - Lv.3 이상의 보이는 별이 성격별 표정 풀에서 감정을 하나씩 표현한다. 감정은 저장하지 않으며 성장·보상·재화에 영향을 주지 않는다([생활 감정 정책](dust-growth-history.md#live-emotion-policy) · [12-11 공개](log-2026-12-11.md#public-launch-20261211)).
 - 별 50종마다 성장 단계별 교감 표현이 있다([공개 36~38](dust-growth-history.md#bond-public36)). 나흘 주기로 일상 몸짓과 대사가 바뀌고, Lv.1~2는 몸짓으로, Lv.3부터는 말로 반응한다. 후일담의 친구가 가까이 있으면 친구 이름을 부른다([공개 50](dust-growth-history.md#bond50)).
-- 은하계에서 별을 누르면 인사하고, ‘한 번 더 톡’을 누르면 답례한다. 가까운 친구 한 마리가 함께 반응할 수 있다([공개 77](release-history.md#public77) · [별 교감 가이드](design/bond.md)).
-- 선택한 Lv.5 이상 별은 일상이나 기억을 말하지 않는 날에도 성장 대사를 한다([공개 60](release-history.md#public60)).
+- 은하계에서 별을 누르면 인사하고, ‘한 번 더 톡’을 누르면 답례한다. 가까운 친구 한 마리가 함께 반응할 수 있다([공개 77](release-history-2026-12.md#public77) · [별 교감 가이드](design/bond.md)).
+- 선택한 Lv.5 이상 별은 일상이나 기억을 말하지 않는 날에도 성장 대사를 한다([공개 60](release-history-2026-12.md#public60)).
 - 좋아하는 선물을 기억하고 별 상세에 발견한 선호 재료명을 보여 준다([공개 28](dust-growth-history.md#bond-ux-45-public)).
 
 ### 기록
@@ -47,5 +47,5 @@
 
 - 소수 배치의 이야기 간격 개선안과 Lv.85·95 추가 단서([5-4](dust-growth-history.md#growth54) · [확인할 사항](open-questions.md#oq-decide)).
 - 마지막 관측 한 줄을 나머지 47종으로 넓히는 것([12-07 기록](dust-growth-history.md#mature-home-notes)).
-- 생활 감정에는 강한 분노·슬픔·두려움을 쓰지 않는다([생활 감정 정책](dust-growth-history.md#live-emotion-policy)). 다만 [성장 이야기 지정 감정 250개](dust-growth-history.md#story-emotions-2026)는 12-11 공개부터 Lv.3 이상 첫 읽기 때 재생되며, 슬픔·두려움 장면이 있다. 2026-12-21 프로젝트 담당자가 이야기 연출에는 분노도 허용했다. [테스트판 30f56bd](https://github.com/crazyjamy/dustgame/commit/30f56bd)에서 목성 3화 ‘지워지지 않은 자국’과 성간운 3화 ‘안 열리는 노트’를 짜증(annoyed)에서 화남(angry)으로 바꿨고, [공개 64](release-history.md#public64)에 반영했다. 생활·맥락 감정에는 계속 분노를 쓰지 않는다([화면](../raw/2026-12-21-story-angry/cookie-ch3-ko-390-550ms.png))([QA-007 대조](sources-2026-12-21.md#qa007)).
+- 생활 감정에는 강한 분노·슬픔·두려움을 쓰지 않는다([생활 감정 정책](dust-growth-history.md#live-emotion-policy)). 다만 [성장 이야기 지정 감정 250개](dust-growth-history.md#story-emotions-2026)는 12-11 공개부터 Lv.3 이상 첫 읽기 때 재생되며, 슬픔·두려움 장면이 있다. 2026-12-21 프로젝트 담당자가 이야기 연출에는 분노도 허용했다. [테스트판 30f56bd](https://github.com/crazyjamy/dustgame/commit/30f56bd)에서 목성 3화 ‘지워지지 않은 자국’과 성간운 3화 ‘안 열리는 노트’를 짜증(annoyed)에서 화남(angry)으로 바꿨고, [공개 64](release-history-2026-12.md#public64)에 반영했다. 생활·맥락 감정에는 계속 분노를 쓰지 않는다([화면](../raw/2026-12-21-story-angry/cookie-ch3-ko-390-550ms.png))([QA-007 대조](sources-2026-12-21.md#qa007)).
 - 친구 관계·공간별 거리 판정([4-3](dust-growth-history.md#map43) · [4-6](dust-growth-history.md#zone46))은 12-12 테스트판 기록이다. 같은 공간 친구 판정은 공개 63 코드에 있다. 공개 81의 거리 기준은 방 좌표 14 이내다([QA-007 대조](sources-2026-12-21.md#qa007) · [공개 81 대조](sources-2026-12-21.md#plan-history)).

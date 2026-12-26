@@ -8,7 +8,7 @@
 
 골드와 반짝이의 획득·사용, 생산과 정산, 탐험과 발견 임무, 선물과 장식 재료를 다룬다. 이 문서에는 현재 공개판 기준만 두고, 바뀐 과정은 [변경 이력](currency-adventure-history.md)에 둔다.
 
-- 기준 날짜: 2026-12-24 · [공개 81](release-history.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
+- 기준 날짜: 2026-12-24 · [공개 81](release-history-2026-12.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
 - 최종 수정일: 2026-12-24
 - 출처: [재화 코드](../raw/v1.4.1/source/economy.mjs), [골드 누적 코드](../raw/v1.4.1/source/gold-clock.mjs), [하루 반짝이 코드](../raw/v1.4.1/source/daily-sparkles.mjs), [모험 코드](../raw/v1.4.1/source/adventures.mjs), [직접 탐험 코드](../raw/v1.4.1/source/desk-exploration.mjs), [과거 기획](../raw/earlier-plan/README.md)
 - 상태: 버전별 구현은 코드에서 확인했습니다. 배포 상태는 [저장과 배포](save-release.md)를 참고하세요.
@@ -23,7 +23,7 @@
 
 - 골드는 은하계를 키우는 재화다. 설치물 강화, 장식 최초 제작(지정 재료와 함께, 보유 장식 재장착은 무료), 소행성 암석 조각 구매(6골드), 별빛 공방 소장품 구매에 쓴다([결제 기준표](currency-adventure-history.md#currency-roles) · [12-11 공개](currency-adventure-history.md#2026-12-11--골드-소비처-개선-공개-반영)).
 - 반짝이는 별을 만나는 재화다. 별 조합 재료, 감람석 결정(2개)·달 현무암(3개) 구매, 모아 영입에 쓴다([결제 기준표](currency-adventure-history.md#currency-roles)).
-- 골드는 별 가까이에, 하루 반짝이는 별이 흘린 바닥에 놓인다. 별이 많은 공간에서도 방에서 바로 받는다([공개 67](release-history.md#public67) · [공개 77](release-history.md#public77) · [자리와 수령 기준](design/bond.md#bond-pickup)).
+- 골드는 별 가까이에, 하루 반짝이는 별이 흘린 바닥에 놓인다. 별이 많은 공간에서도 방에서 바로 받는다([공개 67](release-history-2026-12.md#public67) · [공개 77](release-history-2026-12.md#public77) · [자리와 수령 기준](design/bond.md#bond-pickup)).
 - 은하계 확장은 매번 골드와 반짝이 중 한 가지를 골라 전액 결제한다. 합산이나 부족분 자동 대체는 없다. Lv.5~24는 골드 가격을 완화했다([3단계 공개](currency-adventure-history.md#galaxy-wallets)).
 - <a id="moa-price"></a>모아 영입 비용은 공개판과 테스트판 모두 반짝이 80개다. 영입하면 작은 상점에서 영입 카드와 수령 버튼이 사라지고, 은하계의 모아를 눌러 골드를 한 번에 받는다([5-12 통합 공개](log-2026-12-11.md#public-integrated-20261212) · [상점 표시 12-13 공개](currency-adventure-history.md#모아-영입-후-상점-표시--2026-12-13-확정)).
 
@@ -52,7 +52,7 @@
 ### 선물과 장식
 
 - Lv.3 이상이며 보관·탐험 중이 아닌 별에게 탐험 재료 한 개를 선물한다. 개체마다 한국 날짜 하루 한 번이고, 50종 모두 선호 재료가 있다. 선물은 재화·성장 보상을 주지 않는다([선물 정책](currency-adventure-history.md#gift-live-test) · [12-11 공개](currency-adventure-history.md#2026-12-11-공개-반영)).
-- 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history.md#economy1010) · [방과 가구](room-furniture-history.md#economy109)).
+- 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history-2026-12.md#economy1010) · [방과 가구](room-furniture-history.md#economy109)).
 - 은하계 Lv.100에서는 성장 지도에서 보유 설치물 탭을 열어 남은 강화를 할 수 있다([6-5 공개](design/screens-history.md#economy-63)).
 
 ### 검토 중 · 미확정
