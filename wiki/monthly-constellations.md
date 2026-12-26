@@ -8,9 +8,9 @@
 
 별자리 88종의 이야기를 모으는 방법과 달력, 완성 조건의 현재 기준.
 
-- 기준 날짜: 2026-12-25 · 공개 83 코드
-- 최종 수정일: 2026-12-25
-- 출처: 공개판 [이야기 적립](https://github.com/crazyjamy/dustgame/blob/52efc69/web/monthly-sky.mjs) · [관측 조건](https://github.com/crazyjamy/dustgame/blob/52efc69/web/constellation.mjs) · [원고 데이터](https://github.com/crazyjamy/dustgame/blob/52efc69/web/monthly-story-data.mjs). [대조 기록](sources-2026-12-21.md#sky-guide)
+- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
+- 최종 수정일: 2026-12-26
+- 출처: 공개판 [이야기 적립](https://github.com/crazyjamy/dustgame/blob/5a01264/web/monthly-sky.mjs) · [관측 조건](https://github.com/crazyjamy/dustgame/blob/5a01264/web/constellation.mjs) · [원고 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/monthly-story-data.mjs). [대조 기록](sources-2026-12-21.md#nari-sky86)
 
 <a id="current-preview"></a>
 
