@@ -101,7 +101,7 @@ Lv.2부터 Lv.6까지 레벨마다 성장 이야기가 한 편씩, 모두 다섯
 
 ## 검토 중 · 미확정
 
-- 이미 만난 별을 다시 만나도록 나리가 안내하는 안([재점검](dust-growth-history.md#story-gap-1226) · [확인할 사항](open-questions.md#oq-decide)).
+- 이미 만난 별을 다시 만나도록 나리가 안내한다. 테스트판에만 있다([재점검과 안내](dust-growth-history.md#story-gap-1226)).
 
 ## 이 문서를 고칠 때
 

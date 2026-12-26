@@ -197,7 +197,7 @@
 
 ## 최근 업데이트
 
-- 2026-12-26 · [별을 적게 키울 때의 이야기 간격 재점검](dust-growth-history.md#story-gap-1226), 추천안 검토 대기
+- 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 테스트판에 추가 · [확인](sources-2026-12-21.md#repeat-star)
 - 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
 - 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
 - 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)
