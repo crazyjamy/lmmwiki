@@ -8,8 +8,8 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-25 · 공개 86
-- 최종 수정일: 2026-12-25
+- 기준 날짜: 2026-12-26 · 공개 86
+- 최종 수정일: 2026-12-26
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 ## 처음 읽는 순서
@@ -41,7 +41,7 @@
 
   골드와 반짝이, 탐험, 선물
 
-- [방과 가구](room-furniture.md) · [이력](room-furniture-history.md)
+- [방과 설치물](room-furniture.md) · [이력](room-furniture-history.md)
 
   은하계 확장, 설치물과 장식, 공간
 
@@ -155,6 +155,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · ‘방과 가구’ 문서 이름을 [방과 설치물](room-furniture.md)로 바꾸고 공개 86 기준으로 갱신
 - 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
 - 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
 - 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85)
@@ -164,6 +165,5 @@
 - 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history-2026-12.md#public84)
 - 2026-12-25 · [게임 개요](overview.md)를 처음 읽는 사람에게 맞춰 공개 83 기준으로 다시 정리 · [이전 구성 분리](overview-history.md)
 - 2026-12-25 · [확인이 필요한 사항](open-questions.md)을 남은 일만 보이게 다시 정리 · [지난 기록 분리](open-questions-history.md)
-- 2026-12-25 · [은하계 성장 이야기](galaxy-stories.md)를 공개 83 기준으로 다시 정리 · [원고 100편](galaxy-story-texts.md)과 [이력](galaxy-stories-history.md) 분리
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

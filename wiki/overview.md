@@ -9,7 +9,7 @@
 **별이 머무는 곳**은 별을 만나 함께 지내고, 이야기를 읽으며 은하계를 넓히는 편안한 수집·육성 게임이다.
 
 - 기준 날짜: 2026-12-25 · 공개 83
-- 최종 수정일: 2026-12-25
+- 최종 수정일: 2026-12-26
 - 출처: 공개판 [코드](https://github.com/crazyjamy/dustgame/tree/52efc69/web) · [프로젝트 목표 원문](../raw/v1.13.35/user-request-excerpts.md). [대조 기록](sources-2026-12-21.md#overview-guide)
 
 <a id="current-preview"></a>
@@ -110,7 +110,7 @@
 | --- | --- |
 | 별 만나기, 합치기, 배웅 | [별 수집과 성장](dust-growth.md) |
 | 골드, 반짝이, 탐험, 선물 | [재화와 모험](currency-adventure.md) |
-| 은하계 확장, 설치물, 공간 | [방과 가구](room-furniture.md) |
+| 은하계 확장, 설치물, 공간 | [방과 설치물](room-furniture.md) |
 | 할 일 추천과 보상 | [나리의 미션](nari-missions.md) |
 | 이야기 | [은하계 성장](galaxy-stories.md) · [별자리](monthly-constellations.md) · [쉼터의 기억](shelter-tutorial.md) |
 | 화면과 디자인 | [화면별 기준](design/screens.md) · [디자인 가이드](design/index.md) |

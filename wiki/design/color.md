@@ -9,7 +9,7 @@
 화면에서 어떤 색을 쓰고 면을 얼마나 밝게 둘지 고르는 현재 기준.
 
 - 기준 날짜: 2026-12-25 · 공개 82 코드
-- 최종 수정일: 2026-12-25
+- 최종 수정일: 2026-12-26
 - 출처: 공개판 [색 토큰](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/color-tokens.css) · [버튼 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/action-surfaces.css) · [카드 면](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/card-surfaces.css) · [지평선](https://github.com/crazyjamy/dustgame/blob/a6ed7e6/web/level-horizon.mjs). [대조 기록](../sources-2026-12-21.md#color-guide)
 
 <a id="current-preview"></a>
@@ -134,7 +134,7 @@
 | 공방 배경의 농도 | 라일락과 여명 32%, 일식 38%, 물결 40% |
 | 별빛, 테두리 / 유성 | 54% / 36% |
 
-새 배경은 별 50마리 방에서도 얼굴과 수령 표시가 하늘보다 먼저 보여야 한다. 공간마다 다르게 고르는 규칙은 [방과 가구](../room-furniture.md)에 있다.
+새 배경은 별 50마리 방에서도 얼굴과 수령 표시가 하늘보다 먼저 보여야 한다. 공간마다 다르게 고르는 규칙은 [방과 설치물](../room-furniture.md)에 있다.
 
 <a id="color-new"></a>
 

@@ -9,7 +9,7 @@
 골드와 반짝이의 획득·사용, 생산과 정산, 탐험과 발견 임무, 선물과 장식 재료를 다룬다. 이 문서에는 현재 공개판 기준만 두고, 바뀐 과정은 [변경 이력](currency-adventure-history.md)에 둔다.
 
 - 기준 날짜: 2026-12-24 · [공개 81](release-history-2026-12.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
-- 최종 수정일: 2026-12-24
+- 최종 수정일: 2026-12-26
 - 출처: [재화 코드](../raw/v1.4.1/source/economy.mjs), [골드 누적 코드](../raw/v1.4.1/source/gold-clock.mjs), [하루 반짝이 코드](../raw/v1.4.1/source/daily-sparkles.mjs), [모험 코드](../raw/v1.4.1/source/adventures.mjs), [직접 탐험 코드](../raw/v1.4.1/source/desk-exploration.mjs), [과거 기획](../raw/earlier-plan/README.md)
 - 상태: 버전별 구현은 코드에서 확인했습니다. 배포 상태는 [저장과 배포](save-release.md)를 참고하세요.
 
@@ -52,7 +52,7 @@
 ### 선물과 장식
 
 - Lv.3 이상이며 보관·탐험 중이 아닌 별에게 탐험 재료 한 개를 선물한다. 개체마다 한국 날짜 하루 한 번이고, 50종 모두 선호 재료가 있다. 선물은 재화·성장 보상을 주지 않는다([선물 정책](currency-adventure-history.md#gift-live-test) · [12-11 공개](currency-adventure-history.md#2026-12-11-공개-반영)).
-- 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history-2026-12.md#economy1010) · [방과 가구](room-furniture-history.md#economy109)).
+- 마지막 재료로 선물할지 장식을 만들지 고를 수 있고, 고르기 전에는 차감하지 않는다([공개 49](release-history-2026-12.md#economy1010) · [방과 설치물](room-furniture-history.md#economy109)).
 - 은하계 Lv.100에서는 성장 지도에서 보유 설치물 탭을 열어 남은 강화를 할 수 있다([6-5 공개](design/screens-history.md#economy-63)).
 
 ### 검토 중 · 미확정

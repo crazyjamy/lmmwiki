@@ -9,7 +9,7 @@
 지금 공개판의 화면마다 무엇을 어떤 순서로 보여 주는지 정리한다. 버튼과 카드의 모양은 [컴포넌트와 패턴](components.md), 조건과 보상은 각 기획 문서를 따른다.
 
 - 기준 날짜: 2026-12-24 · [공개 81](../release-history-2026-12.md#public81). 위젯은 2026-12-02 공개 기준
-- 최종 수정일: 2026-12-25
+- 최종 수정일: 2026-12-26
 - 출처: 공개판 [화면 코드](https://github.com/crazyjamy/dustgame/blob/a3b44a6/web/dust.mjs) · [대조 기록](../sources-2026-12-21.md#screens-guide)
 
 <a id="current-preview"></a>
@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | 은하계 홈 | [홈과 별 선택 창](#screen-home) | [별 교감](bond.md) · [요정](fairies.md) |
 | 별 하나 | [별 상세와 배웅](#screen-detail) | [별 수집과 성장](../dust-growth.md) |
-| 모은 별 · 보관함 | [도감, 별자리, 앨범, 수집](#screen-collection) · [보관함](#screen-storage) | [방과 가구](../room-furniture.md) |
+| 모은 별 · 보관함 | [도감, 별자리, 앨범, 수집](#screen-collection) · [보관함](#screen-storage) | [방과 설치물](../room-furniture.md) |
 | 나리 | [오늘, 별 단서, 은하계 성장](#screen-nari) | [나리의 미션 정책](../nari-missions.md) |
 | 루미 | [탐험과 기록](#screen-lumi) · [별자리](#screen-sky) | [별자리 이야기](../monthly-constellations.md#sky-screen) |
 | 은하계 확장 | [성장과 공간](#screen-galaxy) | [은하계 성장 UX 점검](galaxy-growth-ux.md) |
