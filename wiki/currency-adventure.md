@@ -105,6 +105,7 @@
 
 - 서울 별자리를 정해 보내는 원정은 [별자리 이야기](monthly-constellations.md#sky-collect)에 있다.
 - 출발 전에 시간과 예상 보상을 보여 준다. 돌아오면 이야기 읽기, 제작, 선물 같은 다음 행동으로 이어진다.
+- 발견을 마친 목적지를 직접 고르면 오늘 선물에 필요한 탐험은 한 번이고, 선물을 다 전했으면 쉬어도 된다고 알린다([공개 89](release-history-2026-12.md#public89)).
 - 귀환할 때마다 목적지, 함께 간 별, 받은 양을 기록한다.
 - 직접 탐사는 새로 시작할 수 없다. 진행 중이던 탐사만 이어서 마치거나 돌아온다.
 
@@ -138,10 +139,11 @@
 
 ## 검토 중 · 미확정
 
-- 발견을 마친 목적지를 다시 찾을 이유([2-5 다음 실험](currency-adventure-history.md#repeat-economy-25)).
 - 루미의 별빛 산책([기획 초안·미구현](currency-adventure-history.md#walk-draft)).
 - 직접 탐사 재활용([백로그](currency-adventure-history.md#survey-backlog)).
 - [10-7 제안](currency-adventure-history.md#economy107)과 [10-8 테스트 기록](currency-adventure-history.md#economy108)은 당시 검토 자료다.
+
+발견을 마친 목적지의 반복 보상은 2026-12-26에 [지금대로 유지하기로 했다](open-questions-history.md#decided-1226).
 
 ## 이 문서를 고칠 때
 

@@ -32,6 +32,366 @@
 <li>합성 상태와 메모리 저장소에서 14개 검사 통과. 쓰기 실패는 세 단계 각각에서 한 번만 발생시켰고 탭 충돌은 비교 함수만 확인했다. 독립 저장의 번호 중복 사례는 연결 위험을 설명하며 새 기능의 동작 검증은 아니다. 게임 전체 테스트나 실제 기기 검증은 수행하지 않았다.</li>
 </ul>
 </details>
+<p><a id="public92"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--공개-92--세-요정의-몸짓-24종"><span class="heading-date">2026-12-26</span>공개 92 · 세 요정의 몸짓 24종</h3></summary>
+<p><a href="release-history-2026-12.html#public92">공개 92 이력</a> · <a href="https://github.com/crazyjamy/dustgame/commit/964c2337a6b29923e8e14574e21d2d8770ecc667">게임 964c233</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-public92/checks.txt">검사 결과</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-public92/care-joy-375.png">쓰다듬기</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-public92/care-proud-375.png">선물</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-public92/trip-375.png">탐험</a></p>
+<ul>
+<li>공개 후보에서 npm run build:web 성공, npm test 1,252건 통과, 실패와 건너뜀 0건. npm run test:design:browser 한국어·영어 10건 통과. 첫 로컬 검사에서 테스트판 전용 버튼 ID를 찾던 3개 스크립트가 멈춰 공개판의 기존 장면 선택 폼으로 검사 대상을 바꿨다. 수정 뒤 Chrome에서 일반 45건과 연습·상점 등 12건이 통과했다.</li>
+<li>공개 기본 주소의 HTML, 빌드 정보, game-67ac85f35436c615.mjs와 변경된 CSS 3개의 응답이 배포 파일과 일치했다. 공개 게임에서 check-fairy-cycle, fairy-care, companion-replies, fairy-results, fairy-encounter, fairy-growth, moa-crest 검사 45건을 다시 통과했다. 375px 한국어와 1280px 영어에서 일반 방의 세 요정이 각자 8종을 재생했다.</li>
+<li>별도 check-fairy-style 비교에서 375px 한국어와 1280px 영어 알림·안내·도감 네 탭을 확인했다. 375px에서 큰 스타일 재계산이 공개 91 로컬 6회에서 공개 92 웹 0회로 줄었다. 실기기 발열·배터리는 측정하지 않았다.</li>
+<li>공개 91 로컬에서 전날까지 모아 보상 2일을 기록한 시험 저장을 공개 92에 옮겼다. 골드 60 → 수령 63 → 새로고침 63, 보상 일수 2 → 3 → 3. 친밀 표정에서 기쁨으로 이어졌고 dev=1을 붙여도 연습 도구가 나타나지 않았다. 실제 사흘간의 관찰은 아니다.</li>
+<li>테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/dbe9aa2b45fce55a7f8f383cbed62800692ee955">dbe9aa2</a>의 파일은 병합 전과 같다. npm test 1,266건 통과, 실패와 건너뜀 0건. Vercel 별칭에서 기존 game-afafa8477c89bc83.mjs가 유지됐다.</li>
+</ul>
+</details>
+<p><a id="fairy-style"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--6-1단계-요정-표정-전환-중-전체-스타일-재계산-완화"><span class="heading-date">2026-12-26</span>6-1단계 요정 표정 전환 중 전체 스타일 재계산 완화</h3></summary>
+<p><a href="design/fairies-motion-history.html#fairy-style">전후 비교</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/e60144fbaa0c60b54116a1eecff814c5b1b3afa2">게임 e60144fbaa0c60b54116a1eecff814c5b1b3afa2</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/FMSVvktRisAZv8VRdtfy6wDJ2qX2">Vercel 성공</a></p>
+<ul>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/invalidation.txt">Chrome 추적 요약</a> · 표정 SVG를 바꾸면 body 아래 스타일을 다시 계산했다. 알림 위치와 귀환 메달의 선택자를 빼도 재현됐다. Chrome에서 관련 규칙으로 지목한 옛 도감의 :has() 뒤 전체 자식과 첫 자식 선택자를 web/galaxy-theme.css 및 galaxy-theme-1.css에서 제거했다. web/index.html은 첫 조각만 캐시 주소를 갱신했다.</li>
+<li><code>npm run build:web</code> 성공. 테스트판의 game-afafa8477c89bc83.mjs와 galaxy-theme-1.css 파일을 로컬 결과와 대조했다. JS는 수정 전과 동일하다. <code>npm test</code> 1,266개 통과, 실패·건너뜀 0개. <code>npm run test:design:browser</code> 한영 10개 통과.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/style.txt">로컬 전후</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/livestyle2.txt">기준 빌드와 테스트판</a>. 게임 루트에서 <code>node scripts/check-fairy-style.mjs 기준주소 비교주소</code>로 375px 한국어, 1280px 영어에서 시작 → 방 → 모은 별 → 도감·별자리·추억 앨범·수집의 배치를 대조했다. 첫 배포 비교에서는 기준 서버가 galaxy-theme-2.css를 전달하지 못해 탭 높이가 달랐다. 로컬 서버 요청 대기열을 늘린 뒤 스타일시트 21개를 모두 받은 상태에서 알림, 나리와 네 탭의 좌표와 크기가 일치했다.</li>
+<li>이전 빌드와 테스트판에서 375px 방의 표정 SVG 자식을 12회 바꿔 스타일 계산 범위를 비교했다. 전체 요소 절반 이상을 갱신한 횟수는 5회에서 0회로 줄었다. 이 검사는 실제 시간을 재는 아래 검사와 분리했다.</li>
+<li><code>node scripts/check-fairy-performance.mjs 게임경로 주소 60 375 4 motion 50</code> · Chrome 159에서 격리된 프로필로 3배 픽셀 밀도·별 50개·CPU 4배 감속을 사용했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/before.txt">수정 전</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/after.txt">수정 후</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/livemotion.txt">배포판</a> 순서로 각각 60초씩 다른 검사와 분리했다. 처음 두 조건은 같은 로컬 서버 설정으로 CSS 21개를 확인했다. 별도 기기 재검사와 장기 평균은 포함하지 않았다.</li>
+<li>배포판에서 <code>node scripts/check-이름.mjs 테스트판주소</code>로 아래 10개 스크립트 57건을 검사했다. 일반 진입과 DEV 연습으로 세 요정의 24종, 인사·화답, 보상, 저장 실패, 동작 줄이기, 별 끌기와 합치기를 확인했다.</li>
+</ul>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/companion-gestures.txt">companion-gestures</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/companion-replies.txt">companion-replies</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/fairy-care.txt">fairy-care</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/fairy-cycle.txt">fairy-cycle</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/fairy-encounter.txt">fairy-encounter</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/fairy-growth.txt">fairy-growth</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/fairy-results.txt">fairy-results</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/moa-crest.txt">moa-crest</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/moa-gestures.txt">moa-gestures</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-style/moa-surfaces.txt">moa-surfaces</a></p>
+</details>
+<p><a id="public91"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--공개-91-실서버-확인"><span class="heading-date">2026-12-26</span>공개 91 실서버 확인</h3></summary>
+<ul>
+<li>공개 트리 전체 테스트 1,232개 통과, 실패와 건너뜀 0. 디자인 브라우저 검사도 통과했다.</li>
+<li>실서버의 <code>index.html</code>, <code>VERSION.json</code>, 화면 묶음 <code>game-438cb14f5be6c297.mjs</code>가 로컬 공개 빌드와 바이트 단위로 같다.</li>
+<li>새 Chrome 프로필에 시험용 저장 기록을 넣고 실서버에서 50종의 5화를 한국어·영어, 320px로 열었다. 100장 모두 해당 별의 문장이 나왔고 넘침과 페이지 오류는 없었다. 실기기와 영어 원어민 확인은 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="fairy-performance"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--6단계-요정-몸짓-성능과-복귀-검사"><span class="heading-date">2026-12-26</span>6단계 요정 몸짓 성능과 복귀 검사</h3></summary>
+<p><a href="design/fairies-motion-history.html#fairy-performance">결과표</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/68352968a1e83ab82c661adc803e60edb9752e66">게임 68352968a1e83ab82c661adc803e60edb9752e66</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/9rm8n9mmscz8JcBaVieL8MBE1trP">Vercel 성공</a></p>
+<ul>
+<li><code>npm run build:web</code>의 game-afafa8477c89bc83.mjs와 테스트판 파일을 바이트 단위로 대조했다. 게임 코드 수정이나 재배포는 없었다.</li>
+<li>Mac 24GB, Chrome 159 헤드리스. 별도 프로필에서 일반 시작 버튼 → 방 진입 → 실제 시간 경과. <code>node scripts/check-fairy-performance.mjs 게임경로 테스트판주소 초 너비 CPU감속배수 motion또는reduce 별수</code>로 측정한다. 375px는 한국어 3배 픽셀 밀도, 1280px는 영어 1배다. 별 한 개 조건은 마지막 인자를 1로 둔다. 측정 중 일부 검사와 시뮬레이터가 같은 Mac에서 돌아갔다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/mobile.txt">375px 5분</a> · 세 요정 24종이 45번 나왔다. 몸짓 중 9,291개 간격에서 최장 16.8ms였다. 대기 구간의 최장 183.4ms는 원인이 확인되지 않았다. 30초 단위 JS 힙은 9.18~9.74MiB, 강제 정리 후 시작 8.19MiB와 종료 8.94MiB, 이벤트 리스너 161개로 동일했다. 브라우저 전체 메모리와 장기 누수 유무는 이 수치로 판단할 수 없다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/desktop.txt">1280px 50초</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/slow.txt">4배 감속 60초</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/reduced.txt">동작 줄이기 38초</a>. 세 조건 모두 별 50개다. 동작 줄이기에서는 자동 몸짓 0건이었다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/simulator.txt">시뮬레이터 출력</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/safari-probe.js.txt">측정 코드</a>. iPhone 17 시뮬레이터 iOS 27.2의 격리된 Safari에서 로컬 빌드와 게임의 check-room-device.mjs 검사 서버를 사용했다. new 빌드만 준비하고 기본 검사 코드 대신 첨부한 코드를 주입했다. 첫 검사는 복귀 전의 SVG를 계속 세어 제외했다. 화면이 바뀌면 새 SVG를 찾아 관찰하도록 고쳐 재측정했다. 앱 전환 구간은 별도로 보고 간격 표본에서 배경 체류 시간을 뺐다.</li>
+<li>4배 감속에서 별 50개로 35초씩 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/profile-motion.txt">일반 효과</a>와 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/profile-reduce.txt">동작 줄이기</a>를 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/profile.mjs.txt">추가 측정</a>했다. Chrome의 긴 애니메이션 프레임은 각각 20건과 8건이었다. 두 조건 모두 긴 프레임에서 주기적 타이머가 관측됐다. 동작 줄이기는 별과 UI 효과도 바꾸며 동시 실행 부하도 달라 요정만의 영향은 분리할 수 없다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-performance/day.txt">24시간분 계산</a> · <code>node scripts/check-fairy-day.mjs 게임경로</code>. 300ms씩 진행해 3개 조건을 검사했다. 함께 인사하는 상황 외에 두 요정의 대기가 겹친 경우는 없었다. 실제 기기를 하루 동안 구동한 결과는 아니다.</li>
+</ul>
+</details>
+<p><a id="moa-mouth"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--모아-입과-볼-표시-검사"><span class="heading-date">2026-12-26</span>모아 입과 볼 표시 검사</h3></summary>
+<p><a href="design/fairies-motion-history.html#moa-mouth">수정 이력</a> · <a href="https://crazyjamy.github.io/lmmwiki/design-examples/fairy-gestures-stage4/index.html?v=mouth-1&amp;pose=설렘">비교 재생</a></p>
+<ul>
+<li>위키 fairy-gestures-stage4에서 .fairy-expression을 전역으로 숨겨 기본 입이 없는 6종에 입이 빠졌다. CSS 범위를 svg[data-companion]으로 좁히고 갤러리 재생 링크에 새 버전을 붙였다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-mouth/after.txt">브라우저 검사</a> · scripts/check-fairy-mouth.mjs로 375px와 1280px에서 8종의 시작·0.5초·대표 자세·2.45초·끝을 확대와 52px로 대조했다. 160개 상태에서 입과 볼 표시를 확인했다. 루미와 나리의 전용 표정도 유지했다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-mouth/game.txt">게임 DEV 검사</a> · 테스트판 88a0cf6에서 모아 몸짓 8종의 대표 시점에 입 요소 표시 검사를 추가해 실행했다. 320px 동작 줄이기와 375px 한국어, 1280px 영어에서 통과했다. 게임 배포는 없었다.</li>
+</ul>
+</details>
+<p><a id="fairy-cycle"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--일반-방에서-세-요정의-몸짓-24종-검증"><span class="heading-date">2026-12-26</span>일반 방에서 세 요정의 몸짓 24종 검증</h3></summary>
+<p><a href="design/fairies-motion-history.html#fairy-cycle">재생 조건</a> · <a href="../design-examples/fairy-cycle/index.html">일반 방 캡처와 비교 재생</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/discovery.png">첫 발견 장면</a></p>
+<ul>
+<li>codex/vercel-preview <a href="https://github.com/crazyjamy/dustgame/commit/88a0cf66c2fccefcc007b17e302aa32a46eb6e8d">88a0cf66c2fccefcc007b17e302aa32a46eb6e8d</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/FziGm34kFT4uzPH9eXjJuMw3PhwK">Vercel 성공</a>. <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트판</a>의 game-b73ee11c8ed18f75.mjs가 <code>npm run build:web</code> 결과와 일치했다. 공개 90은 변경하지 않았다.</li>
+<li>web/fairy-moods.mjs에서 혼자 하는 몸짓의 순서와 교감·환영·발견 반응을 조정했다. <code>npm test</code> 1,263개 통과, 실패·건너뜀 0개. 혼자 있을 때, 모아가 없을 때, 배지가 계속 남을 때, 아침·낮·밤별로 재생 종료 직전까지 검사했다. <code>npm run test:design:browser</code> 한영 10개 통과.</li>
+<li>배포판 Chrome에서 <code>node scripts/check-이름.mjs</code> 뒤에 테스트판 주소를 붙여 10개 스크립트 57건 통과. 격리한 기록으로 시작 버튼부터 진입했다. fairy-cycle은 일반 방에서 브라우저 시계를 앞당겨 각 SVG의 동작 이름과 화면 중앙 노출, 모아의 골드 표시 유지를 확인했다. 375px 한국어와 1280px 영어 모두 3명 × 8종을 관측했다. 실기기 장시간 재생 속도와 발열은 이 검사로 판단하지 않는다.</li>
+<li>위키에는 375px 한국어 일반 방에서 3배 픽셀 밀도로 찍은 화면을 실었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/wiki.txt">갤러리 검사</a>에서 375px와 1280px 모두 24장과 8개 재생 링크를 확인했다.</li>
+</ul>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/companion-gestures.txt">companion-gestures</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/companion-replies.txt">companion-replies</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/fairy-care.txt">fairy-care</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/fairy-cycle.txt">fairy-cycle</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/fairy-encounter.txt">fairy-encounter</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/fairy-growth.txt">fairy-growth</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/fairy-results.txt">fairy-results</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/moa-crest.txt">moa-crest</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/moa-gestures.txt">moa-gestures</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-cycle/moa-surfaces.txt">moa-surfaces</a></p>
+</details>
+<p><a id="lumi-lines-check"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--루미의-관측-한-줄-테스트판-확인"><span class="heading-date">2026-12-26</span>루미의 관측 한 줄 테스트판 확인</h3></summary>
+<ul>
+<li>codex/vercel-preview <a href="https://github.com/crazyjamy/dustgame/commit/68352968a1e83ab82c661adc803e60edb9752e66">6835296</a>. <code>npm run build:web</code> 결과와 테스트판의 묶음 이름이 <code>game-afafa8477c89bc83.mjs</code>로 같다.</li>
+<li>전체 테스트 1,265개 통과, 실패와 건너뜀 0. 디자인 브라우저 검사도 통과했다. 새 테스트 2개는 50종의 두 언어 문장, 이름, 길이와 5화에서만 나오는지를 본다.</li>
+<li>배포된 테스트판에 시험용 저장 기록을 넣고 50종의 5화를 한국어·영어, Chrome 320px에서 열었다. 100장 모두 해당 별의 문장이 나왔고 넘침과 페이지 오류는 없었다.</li>
+<li>영어 원어민과 실기기 확인은 <strong>미확인</strong>이다.</li>
+</ul>
+<h4 id="앞서-한-초안-확인">앞서 한 초안 확인</h4>
+<ul>
+<li>말투를 바꾸기 전의 47종 초안을 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/4fc519d93348142bb8e70caa47565f83fe7aab05">4fc519d</a> 기반의 로컬 빌드에 넣어 봤다. 원격 저장소와 게임에는 올리지 않았다.</li>
+<li>기존 세 별을 포함한 50종의 5화를 한국어·영어, Chrome 320px에서 열었다. 모두 해당 별의 문장이 나왔고 넘침과 페이지 오류는 없었다.</li>
+<li>50종 모두 한 줄이 있고 같은 문장은 없다. 영어 원어민과 실기기 확인은 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="public90"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--공개-90-실서버-확인"><span class="heading-date">2026-12-26</span>공개 90 실서버 확인</h3></summary>
+<ul>
+<li>공개 트리 전체 테스트 1,230개 통과, 실패와 건너뜀 0. 디자인 브라우저 검사도 통과했다.</li>
+<li>실서버의 <code>index.html</code>, <code>VERSION.json</code>, 화면 묶음 <code>game-5811cb2ce1c9a525.mjs</code>가 로컬 공개 빌드와 바이트 단위로 같다.</li>
+<li>새 Chrome 프로필에 시험용 저장 기록을 넣고 실서버에서 지금 엽서와 예전 엽서 50종씩을 한국어·영어, 320px로 열었다. 200장 모두 제목이 맞고 넘침과 페이지 오류가 없었다. 실기기와 영어 원어민 확인은 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="fairy-events-5"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--5단계--요정-교감과-보상"><span class="heading-date">2026-12-26</span>5단계 · 요정 교감과 보상</h3></summary>
+<p><a href="design/fairies-motion-history.html#fairy-events-5">동작과 재생 조건</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트판</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1">DEV 연습</a></p>
+<ul>
+<li>codex/vercel-preview <a href="https://github.com/crazyjamy/dustgame/commit/93c587247c09ee15e24eb647e58e2d40a0363de0">첫 적용 93c5872</a> → <a href="https://github.com/crazyjamy/dustgame/commit/21d5a38e1c8da87b4bfb4f39071970efff9b0153">최종 21d5a38e1c8da87b4bfb4f39071970efff9b0153</a>. <a href="https://vercel.com/star-1fcf/dustgame-web/4stKQdsDcTvCA9p8z9jKvCGScdzC">Vercel 성공</a>. <code>npm run build:web</code> 결과 game-473e86e5d0bae56d.mjs와 테스트판 파일이 일치했다. 공개판은 이번 작업에 포함하지 않았다.</li>
+<li>web/dust.mjs에서 저장 성공 뒤에만 교감 신호를 보낸다. web/fairy-moods.mjs가 한 명을 골라 기존 SVG를 움직인다. 이미지 프레임, 저장 필드, 보상 지급과 친밀도 산정 규칙은 추가하거나 변경하지 않았다.</li>
+<li>최초 모바일 검사에서 별 정보 카드가 모아를 가렸다. 교감 시 초상화 중앙이 실제로 보이는지 검사하도록 고쳤다. 다른 임무가 남아 있으면 나리의 후속 동작이 빠진 문제도 수정했다. 기존 보상 표시를 그대로 두고 후속 동작을 끝낸다.</li>
+<li>검사 도구에서 움직이는 별의 위치가 고정되기를 기다리다가 시간 초과가 발생해 별 버튼의 클릭을 직접 실행했다. 새 단위 검사가 종료 시점의 동작을 기대해 실패한 부분은 끝나기 1ms 전과 종료 시점으로 구분했다. 최종 <code>npm test</code> 1,260개 통과, 실패·건너뜀 0개. <code>npm run test:design:browser</code> 320~1280px 한국어·영어 10개 통과.</li>
+<li>아래 9개 검사의 51개 조건을 Chrome에서 <code>node scripts/check-이름.mjs</code> 뒤에 테스트판 주소를 붙여 실행했다. 격리한 프로필에서 시작 버튼으로 진입했고 DEV는 연습 동작을 확인하는 데 사용했다.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>검사</th>
+<th>관측 결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/fairy-care.txt">fairy-care</a></td>
+<td>375px 한국어와 1280px 영어에서 별 상세 → 초상화 문지르기 → 반짝이 증가 → 닫기 → 기쁨, 재료 선물 → 재고 1개 감소 → 닫기 → 뿌듯함. 한 명만 보이는 위치에서 반응하고 친밀도는 그대로였다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/moa-surfaces.txt">moa-surfaces</a></td>
+<td>상점, 친해진 모아의 골드 수령과 미소 뒤 기쁨, 연습 종료 후 기록 유지</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/fairy-results.txt">fairy-results</a></td>
+<td>임무·귀환·첫 안내·발견·중복·저장 실패</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/companion-gestures.txt">companion-gestures</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/companion-replies.txt">companion-replies</a></td>
+<td>루미·나리 연습 16종, 동작 줄이기, 방에서 한 명씩 화답</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/fairy-encounter.txt">fairy-encounter</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/fairy-growth.txt">fairy-growth</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/moa-gestures.txt">moa-gestures</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/moa-crest.txt">moa-crest</a></td>
+<td>별 끌기와 시선, 합치기, 모아 연습 8종과 골드 수령</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/simple.txt">동작 줄이기와 시각 효과 끄기 6건</a>에서 교감 뒤 동작이 생략되고 새로고침 후 재료·반짝이·선물 기록이 유지됐다.</p>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-fairy-events/reload.txt">추가 검사 2건</a>은 전날까지 2일을 기록한 프로필로 시작했다. 귀환과 소원 보상을 각각 받아 3일째가 되면 루미의 뿌듯함, 나리의 윙크 뒤 기쁨이 나타났다. 새로고침 후 재화·방문·임무·탐험 상태가 유지되고 전용 연출은 반복되지 않았다. 실제 사흘 경과와 실기기 장시간 재생은 미확인이다.</p>
+</details>
+<p><a id="farewell-copy-test"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--마지막-관측-엽서-문구-테스트판-적용"><span class="heading-date">2026-12-26</span>마지막 관측 엽서 문구 테스트판 적용</h3></summary>
+<p>프로젝트 담당자가 <a href="#farewell-copy89">감수 결과</a>의 추천안을 승인했다. 같은 날 <a href="release-history-2026-12.html#public90">공개 90</a>으로 올렸다. <a href="https://github.com/crazyjamy/dustgame/commit/2f65edd52ca7b062258e2d98853fac328a38b8e2">테스트판 변경</a></p>
+<ul>
+<li>2026-12-11부터 받은 엽서와 앞으로 받을 엽서의 앞면에 별마다 써 둔 한마디를 보여 준다. 이미 받은 것도 바뀐다. 뒷면은 공통 문구 그대로다.</li>
+<li>구상성단의 한국어 노트, 소행성의 영어 제목, 전파별·오로라·중력파·얼음위성의 출처를 고쳤다. 제목과 노트는 예전 엽서도 함께 쓰므로 거기에도 적용된다. 예전 엽서의 앞뒷면과 이야기는 바꾸지 않았다.</li>
+<li>전체 테스트 1,259개 통과, 실패와 건너뜀 0. 디자인 브라우저 검사도 통과했다. 지금 엽서와 예전 엽서 50종씩을 한국어·영어, Chrome 320px에서 열어 200장 모두 넘침과 오류가 없었다. 실기기는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="farewell-copy89"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--마지막-관측-엽서-50종-한영-감수"><span class="heading-date">2026-12-26</span>마지막 관측 엽서 50종 한영 감수</h3></summary>
+<p><a href="https://github.com/crazyjamy/dustgame/blob/a3323f9/web/final-postcard-text.mjs">공개 89 원고</a> 50종의 제목, 앞면, 뒷면, 마지막 이야기, 관측 노트를 한국어와 영어로 모두 읽었다. AI 작업자의 감수이며 영어 원어민이나 천문 전문가의 확인은 받지 않았다. 감수할 때 게임은 바꾸지 않았고, 결과는 <a href="release-history-2026-12.html#public90">공개 90</a>에 반영했다.</p>
+<p><strong>엽서는 두 가지다.</strong> 지금 받는 엽서는 제목과 관측 노트만 별마다 다르고 앞뒷면은 <a href="https://github.com/crazyjamy/dustgame/blob/a3323f9/web/final-postcards.mjs">공통 문구</a>다. 2026-12-11 전에 받은 엽서는 별마다 다른 앞뒷면과 마지막 이야기를 그대로 보여 준다.</p>
+<p><strong>고칠 후보</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>별</th>
+<th>지금</th>
+<th>고칠 안</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>구상성단 · 노트</td>
+<td>중심 쪽 사진일수록 별빛이 촘촘하게 모여 보여요.</td>
+<td>사진에서는 중심으로 갈수록 별빛이 촘촘하게 모여 보여요.</td>
+</tr>
+<tr>
+<td>소행성 · 영어 제목</td>
+<td>A Wobbly Full Stop. 다른 영어 원고는 미국식인데 여기만 영국식 표현이다.</td>
+<td>A Wobbly Ending</td>
+</tr>
+<tr>
+<td>전파별 · 출처</td>
+<td>NRAO 주소가 두 방법 모두 시간 초과로 열리지 않는다.</td>
+<td><a href="https://science.nasa.gov/ems/05_radiowaves/">NASA 전파 안내</a>로 교체</td>
+</tr>
+<tr>
+<td>오로라, 중력파, 얼음위성 · 출처</td>
+<td>열리지만 내부용 주소이거나 검색용 꼬리가 붙어 있다.</td>
+<td>같은 자료의 정식 주소로 정리</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>예전 엽서에만 있는 차이</strong>　<a href="dust-growth-history.html#player-choice-farewell">기존 원고 보존</a>이 확정돼 있어 고치지 않는 쪽을 권한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>별</th>
+<th>한국어</th>
+<th>영어</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>베가 · 뒷면</td>
+<td>잠든 친구가 깨면 함께 보여 주자고 말한다.</td>
+<td>읽는 사람이 깨면 보여 주겠다고 말한다.</td>
+</tr>
+<tr>
+<td>전파별 · 이야기</td>
+<td>선이 기록지에 이어진다.</td>
+<td>선이 화면에서 길어진다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>결정이 필요한 것</strong>　지금 엽서에서는 ‘방석의 솔기’, ‘묶지 않은 리본’ 같은 제목의 사연이 보이지 않는다. 사연을 담은 앞뒷면과 이야기가 공통 문구로 바뀌었기 때문이다. <a href="open-questions-history.html#proposals-decided">결정</a></p>
+<p><strong>검사</strong></p>
+<ul>
+<li>50종 모두 원고가 있고 별 이름이 게임과 같다. 빈 문장, 겹친 문장, 이중 공백은 없다.</li>
+<li>출처는 51건, 주소는 50개다. 49개가 열렸고 페이지 제목이 표기한 자료와 맞았다. 노트의 내용은 일반 천문 지식과 출처 제목으로 읽었으며 모든 출처 본문과 한 문장씩 대조하지는 않았다.</li>
+<li>시험용 저장 기록으로 지금 엽서와 예전 엽서를 50종씩 한국어·영어, Chrome 320px에서 열었다. 200장 모두 제목이 맞고 앞뒷면이 넘치지 않았으며 페이지 오류는 없었다. 실기기는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="companions-4"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--루미나리-몸짓과-화답-검증"><span class="heading-date">2026-12-26</span>루미·나리 몸짓과 화답 검증</h3></summary>
+<ul>
+<li><a href="design/fairies-motion-history.html#companions-4">4단계 기록</a> · <a href="../design-examples/fairy-gestures-stage4/index.html">재생 화면</a> · <a href="../design-examples/fairy-audit-87/index.html">검토 원본</a></li>
+<li>codex/vercel-preview <a href="https://github.com/crazyjamy/dustgame/commit/9df33852ec4b724ee45b3a30542024bbc9c3cf4a">9df33852ec4b724ee45b3a30542024bbc9c3cf4a</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/6Au516bHtyAkUdssrn65EDp8B8sT">Vercel 성공</a>. <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a>의 game-e8a007334b2b6990.mjs와 dust-growth.css가 로컬 빌드와 일치했다. 이후 <a href="https://github.com/crazyjamy/dustgame/commit/3d20e6848754bb0625cdfc36b9eb41afa5ab2c57">3d20e68</a> 이력 병합도 같은 파일 트리였다. 이번 요정 작업은 공개판에 적용하지 않았다.</li>
+<li>web/icons.mjs가 공통 원화를 그리고 web/fairy-motion.mjs가 팔의 윤곽, 표정, 빛과 재생 시각을 계산한다. web/companion-gestures.mjs는 날개·고리와 손의 동작을 맡는다. 위키 poses.js는 이 커밋의 SVG와 자세 계산 함수를 묶었다. 이미지 프레임을 게임에 추가하지 않았다.</li>
+<li>초기에 루미 발에 회전이 두 번 적용돼 바깥 회전과 안쪽 동작을 분리했다. 공통 함수 정리 중 각도 계산의 PI 참조 오류로 전체 검사와 디자인 검사가 실패했다. Math.PI로 수정한 뒤 <code>npm test</code> 1,257개 통과, 실패·건너뜀 0개. <code>npm run test:design:browser</code> 한영 10개 통과.</li>
+<li>배포판 Chrome에서 아래 8개 검사를 <code>node scripts/check-이름.mjs</code> 뒤에 테스트판 주소를 붙여 실행했다. 47개 조건이 통과했다. 게임은 격리한 저장 기록으로 시작 버튼을 눌러 진입했다. 연습은 DEV 장면을 사용했다.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>검사</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/companion-gestures.txt">companion-gestures</a></td>
+<td>6개. 375px 한국어, 1280px 영어, 320px 동작 줄이기에서 요정별 8종을 확인했다. 포즈와 발 위치, 루미의 날개 접힘, 나리 고리 앞뒤 정렬과 별 이동, 홈 재진입, 일반 저장값 유지 확인</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/companion-replies.txt">companion-replies</a></td>
+<td>2개. 일반 방에서 모아 다음에 루미 또는 나리 한 명이 답하고 대기로 복귀했다. 루미에게 귀환 배지가 있을 때는 나리가 답했다</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/fairy-results.txt">fairy-results</a></td>
+<td>20개. 탐험 귀환, 임무, 첫 안내, 발견·중복·저장 실패 시 반응</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/fairy-encounter.txt">fairy-encounter</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/fairy-growth.txt">fairy-growth</a></td>
+<td>각 4개. 별 끌기와 시선 해제, 합치기 반응</td>
+</tr>
+<tr>
+<td><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/moa-gestures.txt">moa-gestures</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/moa-crest.txt">moa-crest</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/moa-surfaces.txt">moa-surfaces</a></td>
+<td>3·5·3개. 모아 8종, 개별·일괄 골드, 상점·친밀도, DEV 종료 후 일반 기록 확인</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/reload.txt">추가 재진입 검사</a>에서 귀환과 임무 수령 뒤 새로고침해 재화·수령 기록을 대조했다. 전용 반응은 반복되지 않았다. 실제 휴대폰에서 장시간 재생 성능은 미확인이다.</p>
+<p>실제 375px 화면 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/lumi-shy.png">루미 수줍음</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/nari-bored.png">나리 심심함</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/reply-keeper.png">루미 화답</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/reply-nari.png">나리 화답</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/trip-375.png">귀환 창</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/return4.png">귀환 반응</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/wish-375.png">임무 창</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-companions/wink4.png">윙크</a></p>
+</details>
+<p><a id="public89"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--공개-89-실서버-확인"><span class="heading-date">2026-12-26</span>공개 89 실서버 확인</h3></summary>
+<ul>
+<li>공개 트리 전체 테스트 1,230개 통과, 실패와 건너뜀 0. 디자인 브라우저 검사도 통과했다. 첫 실행에서 공개판에 없는 DEV 장면을 쓰던 새 테스트 하나가 실패해, 상태를 직접 만들게 고친 뒤 전부 다시 돌렸다.</li>
+<li>실서버의 <code>index.html</code>, <code>VERSION.json</code>, 화면 묶음 <code>game-d9e97705c7c131d2.mjs</code>가 로컬 공개 빌드와 바이트 단위로 같다.</li>
+<li>새 Chrome 프로필에 시험용 저장 기록을 넣고 한국어 390·1280px, 영어 320px에서 선물 전후와 재료 유무 네 상황의 문구를 확인했다. 가로 넘침과 페이지 오류는 없었다. 실기기는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="trip-rest"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--탐험-출발-안내-테스트판-적용"><span class="heading-date">2026-12-26</span>탐험 출발 안내 테스트판 적용</h3></summary>
+<p>같은 날 <a href="release-history-2026-12.html#public89">공개 89</a>로 올렸다. <a href="https://github.com/crazyjamy/dustgame/commit/f004b6f8e5348b80afdd8f1abd64f982a6309838">테스트판 변경</a> · 발견을 마친 목적지를 직접 골랐을 때만 쓴다. 귀환 화면 문구, 랜덤 탐험, 보상은 그대로다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>상황</th>
+<th>이전</th>
+<th>지금</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>선물할 재료가 없을 때</td>
+<td>귀환 보상을 받으면 솔라에게 1개 선물할 수 있어요.</td>
+<td>이번 탐험 한 번이면 솔라에게 선물할 수 있어요.</td>
+</tr>
+<tr>
+<td>오늘 선물을 다 했고 재료가 남았을 때</td>
+<td>남은 재료는 내일 선물에 쓸 수 있어요.</td>
+<td>탐험은 쉬어도 괜찮아요.</td>
+</tr>
+<tr>
+<td>오늘 선물을 다 했고 재료가 없을 때</td>
+<td>귀환 보상으로 1개를 모을 수 있어요.</td>
+<td>탐험은 쉬어도 괜찮아요.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>전체 테스트 1,249개 통과, 실패와 건너뜀 0. 디자인 브라우저 검사도 통과했다. 검사 도중 <a href="https://github.com/crazyjamy/dustgame/commit/5512392">모아 원화 통일</a>이 테스트판에 먼저 올라와 합친 뒤 전부 다시 돌렸다.</li>
+<li>로컬 빌드를 Chrome 한국어 390·1280px, 영어 320px로 열어 네 상황의 문구를 확인했다. 가로 넘침과 페이지 오류는 없었다. 실기기는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="moa-single"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--모아-원화-통일과-방-재진입-검증"><span class="heading-date">2026-12-26</span>모아 원화 통일과 방 재진입 검증</h3></summary>
+<ul>
+<li><a href="design/fairies-motion-history.html#moa-single">변경 범위</a> · <a href="../design-examples/moa-room-87/index.html#single">전후 비교</a> · <a href="#moa-switch">이전 현상</a></li>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/551239223dc0aacefc2fd837e5f5fb428e8956db">게임 커밋 551239223dc0aacefc2fd837e5f5fb428e8956db</a> · codex/vercel-preview · <a href="https://vercel.com/star-1fcf/dustgame-web/7zB7mJakJpRc7tXAW4JZzZoow1zq">Vercel 성공</a>. 배포 직후에는 이전 파일이 응답해 주소 갱신 후 다시 확인했다. game-6b523cdac16625b1.mjs와 dust-growth.css가 로컬 빌드와 바이트 단위로 일치했다. 공개판 변경 없음.</li>
+<li>web/icons.mjs에서 기존 모아 SVG를 제거하고 web/moa-gestures.mjs에서 정지 화면까지 완성해 반환한다. web/dust.mjs는 홈 재진입 때 진행 시각을 복원한다. web/fairy-moods.mjs와 web/dust-growth.css는 같은 팔과 표정에 반응을 연결한다. 골드 수령과 저장 정책은 변경하지 않았다.</li>
+<li><code>npm test</code> 1,248개 통과, 실패·건너뜀 0개. <code>npm run test:design:browser</code> 한국어·영어 10개 통과. Chrome 배포판 검사 39개 모두 통과했다. 각 검사 명령은 <code>node scripts/check-이름.mjs</code> 뒤에 <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판 주소</a>를 붙인다.</li>
+<li>일반 시작 버튼으로 들어간 별도 기록에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/moa-crest.txt">moa-crest 5개</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/fairy-encounter.txt">fairy-encounter 4개</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/fairy-growth.txt">fairy-growth 4개</a>, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/fairy-results.txt">fairy-results 20개</a>를 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/room.txt">방 기록</a>에서 골드가 60에서 63으로 늘고 재진입 후 유지됐다. 375px에서 수령액과 모아의 간격은 7px이었다. 인사 63장·별 끌기 29장·골드 수령 64장 모두 새 그림이었다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/surfaces.txt">moa-surfaces 3개</a>에서 한영 상점, 친밀도 골드 수령과 DEV 종료 후 일반 잔액 유지를 검사했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/shop-375.png">작은 상점</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/intro-375.png">첫 안내</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/discovery-375.png">발견 대화창</a></li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/moa-gestures.txt">moa-gestures 3개</a>에서 375px 한국어, 1280px 영어, 320px 동작 줄이기 각각 8종을 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-single/home.txt">홈 재진입 추가 기록</a>은 375px에서 각 동작 시작 약 1초 뒤 홈을 눌렀다. 846회 관측에서 기존 머리 경로는 숨김 또는 없음, 새 머리는 표시 상태였다. key의 첫 두 참거짓 값이 각각 기존 머리와 새 머리의 표시 여부다.</li>
+<li>비교 페이지는 3단계의 교체 전 테스트판과 이번 배포판을 나란히 보여 준다. 게임에는 비교용 프레임을 넣지 않았다. 실기기 장시간 성능, 시간대별 기지개와 하품은 미확인이다.</li>
+</ul>
+</details>
+<p><a id="decide1226"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--결정한-항목의-지금-화면"><span class="heading-date">2026-12-26</span>결정한 항목의 지금 화면</h3></summary>
+<ul>
+<li>프로젝트 담당자가 제안 세 개와 ‘정할 것’ 네 개를 추천안대로 정했다. <a href="open-questions-history.html#proposals-decided">결과</a></li>
+<li><strong>연속 누르기</strong> · 공개 88 이력에 <a href="https://github.com/crazyjamy/dustgame/commit/007de4c">같은 자리의 보상이 다른 별의 것으로 바뀔 때 300ms 동안 받지 않는 수정</a>이 있고, 회귀 테스트 <code>tests/room-pickup-repeat.test.mjs</code>도 있다.</li>
+<li><strong>부족한 골드</strong> · 공개 88 빌드에 Lv.30, 골드 100을 넣고 상점의 은하계 카드를 펼쳤다. 확장 버튼에 ‘38,330골드’와 ‘보유 100 · 38,230 부족’이 함께 나온다. 성장 지도도 같은 확장 카드 코드를 쓴다. 카드를 펼치기 전에는 확장 가격만 보인다.</li>
+<li><strong>선물에 필요한 탐험</strong> · 발견을 마친 목적지를 직접 고르면 선물할 재료가 없을 때와 오늘 선물을 마쳤을 때의 안내가 이미 있다. 한 번이면 된다거나 쉬어도 된다는 말은 없고, 랜덤 탐험에는 선물 안내가 없다.</li>
+<li>Chrome 한국어 390px, 영어 320px에서 확인했다. 실기기는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="moa-switch"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--기존-모아-표시-경로-재현"><span class="heading-date">2026-12-26</span>기존 모아 표시 경로 재현</h3></summary>
+<p><a href="design/fairies-motion-history.html#moa-switch">관찰 결과와 제안</a> · <a href="https://github.com/crazyjamy/dustgame/blob/2bd4f2432c8c586927e03e89637647adffb87caf/web/dust.mjs#L940">방 생성</a> · <a href="https://github.com/crazyjamy/dustgame/blob/2bd4f2432c8c586927e03e89637647adffb87caf/web/fairy-moods.mjs#L233">동작 선택</a> · <a href="https://github.com/crazyjamy/dustgame/blob/2bd4f2432c8c586927e03e89637647adffb87caf/web/moa-gestures.mjs#L339">기존 그림 전환</a></p>
+<ul>
+<li>Chrome 375px 한국어 테스트판에서 화면 갱신마다 기존 그림과 새 그림의 표시 너비 및 가시성을 확인했다. 원본 key의 첫 두 참거짓 값이 각각 기존·새 그림 표시 여부다. 마지막 값은 빈 문자열도 거짓으로 기록하므로 시선 판정에 쓰지 않았다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-switch/audit3.txt">DEV 8종</a> 단독 재생에서 기존 그림 노출은 없었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-switch/auditNormal.txt">일반 방</a>에서 별 끌기와 골드 수령 때 기존 그림만 표시됐다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-switch/auditRedraw.txt">DEV 재생 약 1초 후 홈 다시 누르기</a>에서 기쁨 166ms, 수줍음 200ms, 인사 267ms 동안 기존 그림이 나타났다. 한 번씩 측정한 값이다. 단말별 시간과 나머지 반응의 실제 전환은 미확인이다.</li>
+</ul>
+</details>
+<p><a id="moa-svg-stage3"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--모아-52px-실제-방-비교"><span class="heading-date">2026-12-26</span>모아 52px 실제 방 비교</h3></summary>
+<ul>
+<li><a href="design/fairies-motion-history.html#moa-svg-stage3">관찰과 후속 항목</a> · <a href="../design-examples/moa-room-87/index.html">비교 재생</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-room/fixed.txt">고정 빌드 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-room/live.txt">배포판 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-room/drop.txt">손을 뗀 뒤</a></li>
+<li>확인 중 <a href="#public88">공개 88</a>로 글자 굵기가 바뀌었다. 모아 코드는 동일하다. 비교 자료는 <a href="https://github.com/crazyjamy/dustgame/commit/820ffaacd3f482afbd683ce6122fe230d67a1225">공개 87</a>과 <a href="https://github.com/crazyjamy/dustgame/commit/fc43a75d0738f9d5a16af8f3d55e9feb251ba8e9">테스트판</a>의 web/build.cjs 결과를 고정해 다시 촬영했다. 게임 실행 파일은 각각 game-91384b202b653fb7.mjs와 game-f9805f21302925cc.mjs다.</li>
+<li>Chrome 한국어 375 × 812, 격리한 30레벨 저장 기록, 별 1개와 모아 보유 조건으로 시작 버튼을 눌렀다. 두 버전의 모아 크기는 52 × 52px로 같았다. 인사 각 54장, 골드 수령 각 50장, 별 끌기 각 22장이다. 처음에 확대 영상이 흐려 128px 영역을 384px로 다시 기록했다. 장면별 상대 시각을 사용하며 초당 약 10~12장이라 실제 부드러움과 차이가 있다. 이 파일들은 위키에서만 사용한다.</li>
+<li><a href="https://crazyjamy.github.io/dustgame/">공개 게임</a>과 <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a>에서도 인사 후 대기 복귀, 별 끌기 취소와 손 떼기 후 시선 해제, 골드 60에서 63으로 증가와 새로고침 후 잔액 유지, 별 안기 미반복을 확인했다. 팔과 몸통의 화면상 경계 상자 교차와 확대 화면을 함께 봤다. 모든 시점의 윤곽을 정밀 측정한 것은 아니다.</li>
+<li>비교 페이지는 320·375·1280px에서 장면 선택, 재생 위치, 처음부터, 정지와 0.5배속, 가로 넘침을 검사했다. 실제 휴대폰 장시간 성능은 미확인이다. 게임 변경이나 신규 배포는 없다.</li>
+</ul>
+</details>
+<p><a id="public88"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--공개-88-실서버-확인"><span class="heading-date">2026-12-26</span>공개 88 실서버 확인</h3></summary>
+<ul>
+<li>공개 트리 전체 테스트 1,229개 통과, 실패와 건너뜀 0. 디자인 브라우저 검사도 통과했다. 첫 실행에서 옛 캐시 이름을 고정한 테스트 두 개가 실패해 새 이름을 받도록 고친 뒤 다시 돌렸다.</li>
+<li>실서버의 <code>index.html</code>, <code>VERSION.json</code>, 바뀐 CSS 아홉 개, 화면 묶음 <code>game-91384b202b653fb7.mjs</code>가 로컬 공개 빌드와 바이트 단위로 같다.</li>
+<li>새 Chrome 프로필로 한국어 390·1280px, 영어 320px에서 모은 별, 보관함, 작은 상점을 열었다. 굵기는 400, 500, 600, 700만 나왔고 전체 선택과 복사로 클립보드가 바뀌지 않았다. 가로 넘침과 페이지 오류는 없었다. 실기기는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="weight-copy"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--글자-굵기-통일과-복사-방지-확인"><span class="heading-date">2026-12-26</span>글자 굵기 통일과 복사 방지 확인</h3></summary>
+<ul>
+<li>프로젝트 담당자가 글자 굵기는 하나로 통일하고, 글자와 이미지 복사는 막고, 위젯은 추후에 하기로 정했다.</li>
+<li><strong>굵기</strong> 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/fc43a75d0738f9d5a16af8f3d55e9feb251ba8e9">fc43a75</a>. 전체 테스트 1,248개와 디자인 브라우저 검사를 통과했고 Vercel 배포가 성공했다. 한국어 320·390·1280px과 영어 390px의 여덟 화면씩 32장을 수정 전후로 비교했다. 글자 칸 크기는 모두 같았다. 29장은 픽셀까지 같았고 3장은 색상값이 최대 1 달랐다. 눈에 보이지 않는 차이다.</li>
+<li><strong>복사</strong> 공개 87과 테스트판의 로컬 빌드를 PC Chrome 390px로 열었다. 홈, 모은 별, 보관함, 작은 상점, 별명 창에서 보이는 모든 요소의 복사, 잘라내기, 우클릭, 끌기, 선택이 막혔다. 단축키로 전체 선택하고 복사해도 클립보드가 바뀌지 않았다.</li>
+<li>별명 칸에서는 복사, 붙여넣기, 우클릭이 됐다. 배치하기를 켜면 설치물도 그대로 옮겨졌다.</li>
+<li>기존 동작이 빠지지 않게 회귀 테스트(<code>tests/copy-guard.test.mjs</code>)를 테스트판에 추가했다. iPhone과 Android는 <strong>미확인</strong>이다.</li>
+</ul>
+</details>
+<p><a id="moa-svg-stage2"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--모아-svg-몸짓-8종-테스트판"><span class="heading-date">2026-12-26</span>모아 SVG 몸짓 8종 테스트판</h3></summary>
+<ul>
+<li><a href="design/fairies-motion-history.html#moa-svg-stage2">적용 범위와 재생 순서</a> · 375px 한국어 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-svg-stage2/room.png">일반 인사와 화답</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-moa-svg-stage2/wave.png">DEV 인사</a></li>
+<li>게임 <code>codex/vercel-preview</code> <a href="https://github.com/crazyjamy/dustgame/commit/afb61f079ba9f6c802dd4f9d453a8c093d1ab6e6">afb61f079ba9f6c802dd4f9d453a8c093d1ab6e6</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/ArN45Jzm2xSfEyMWupPdC6nEWzqG">Vercel 성공</a>. <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">배포 주소</a>의 game-f9805f21302925cc.mjs, dust-growth.css, monthly-sky.css가 로컬 빌드와 일치했다. 공개 87 유지.</li>
+<li>구현은 web/moa-gestures.mjs의 자세와 시간 곡선, web/fairy-moods.mjs의 사건별 재생, web/dev-scenes.mjs와 web/dust.mjs의 연습 장면이다. <code>npm test</code> 1,247개 통과, 실패·건너뜀 0개. <code>npm run test:design:browser</code> 한국어·영어 10개 통과.</li>
+<li>배포판 Chrome에서 새 기록으로 시작해 첫 안내를 확인했다. 별도 30레벨 기록으로 시작한 일반 방에서 모아 인사와 루미 화답 후 대기 복귀를 확인했다. scripts/check-moa-gestures.mjs로 DEV 375px 한국어와 1280px 영어에서 8종 움직임, 320px 한국어 동작 줄이기에서 8종 정지 자세를 확인했다. 모아 크기는 각각 52·72·52px이고 재생 전후 일반 저장값이 같았다.</li>
+<li>배포판 scripts/check-moa-crest.mjs 5개 조건에서 골드 개별·일괄 수령과 새로고침 후 잔액 유지, check-fairy-growth.mjs 4개와 check-fairy-encounter.mjs 4개 조건에서 성장과 만남을 확인했다.</li>
+<li>초기 로컬 병렬 검사에서 스타일이 늦게 로드돼 서버 대기열과 크기 확인 절차를 조정했다. 기존 검사에서 숨은 그림을 참조하던 부분을 고친 뒤 발 위치 오차를 발견해 회전 적용 위치를 수정했다. 재검사 통과. 실제 휴대폰, 장시간 반복 성능, 전용 반응과의 시각적 연결은 미확인이다.</li>
+</ul>
+</details>
 <p><a id="stellar-10-1"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--9단계-여섯-장면의-기능별-검토"><span class="heading-date">2026-12-26</span>9단계 여섯 장면의 기능별 검토</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청 · 기준일·최종 수정일 2026-12-26 · <a href="stellar-life-backlog.html#thread-10-1">10-1 판단과 사람 검증 순서</a> · <a href="log.html#stellar-10-1">변경 기록</a></p>

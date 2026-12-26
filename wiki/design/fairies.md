@@ -8,9 +8,9 @@
 
 모아, 루미, 나리를 그리거나 새 장면에 넣을 때 쓰는 현재 기준.
 
-- 기준 날짜: 2026-12-26 · [공개 86](../release-history-2026-12.md#public86)
+- 기준 날짜: 2026-12-26 · [공개 92](../release-history-2026-12.md#public92)
 - 최종 수정일: 2026-12-26
-- 출처: 공개판 [원화](https://github.com/crazyjamy/dustgame/blob/5a01264/web/icons.mjs) · [표정과 반응 조건](https://github.com/crazyjamy/dustgame/blob/5a01264/web/fairy-moods.mjs) · [움직임](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-growth.css). [대조 기록](../sources-2026-12-21.md#design86)
+- 출처: 공개판 [원화](https://github.com/crazyjamy/dustgame/blob/964c233/web/icons.mjs) · [표정과 반응 조건](https://github.com/crazyjamy/dustgame/blob/964c233/web/fairy-moods.mjs) · [움직임](https://github.com/crazyjamy/dustgame/blob/964c233/web/dust-growth.css). [대조 기록](../sources-2026-12-21.md#public92)
 
 | 찾는 것 | 이동 |
 | --- | --- |
@@ -24,7 +24,7 @@
 
 ## 세 요정
 
-![공개 81의 모아, 루미, 나리 기본 원화](../../docs/design-examples/assets/fairies/public81.svg)
+[공개 92의 세 요정 몸짓 24종 비교](../../docs/design-examples/fairy-cycle/index.html) · [이전 공개 81 원화](../../docs/design-examples/assets/fairies/public81.svg)
 
 | 요정 | 모습 | 손과 장식 | 역할 |
 | --- | --- | --- | --- |
@@ -84,7 +84,9 @@
 | 임무 보상 받기 | — | — | 두 번 박수치고 윙크. 부탁은 수줍음, 테마 완성은 설렘 |
 | 별을 가까이 끌기 | 두 손을 뻗음 | 날개를 펼침 | 보석이 별 쪽으로 움직임 |
 
-- 저장에 성공하고 방이 보일 때 2.7초 동안 한 번 반응한다. 2분이 지난 반응은 생략한다.
+- 별을 쓰다듬거나 선물한 뒤 30초 안에 방으로 돌아오면 마지막 행동에 한 명이 반응한다. 처음은 각각 기쁨과 뿌듯함이다. 요정과 행동별로 순서가 바뀌며 새로고침하면 처음부터 시작한다. 모두 보상 대기 중이면 카드에 가리지 않은 한 명이 반응한다.
+- 친해진 요정은 보상 연출 2.7초 뒤 3.2초 더 움직인다. 시각 효과를 끄거나 동작 줄이기를 선택하면 추가 몸짓을 생략한다.
+- 기존 보상 연출은 저장에 성공하고 방이 보일 때 2.7초 동안 한 번 반응한다. 2분이 지난 반응은 생략한다.
 - 보상 반응이 합치기와 발견보다 먼저다. 방을 누르면 대기, 합치기, 발견 동작은 멈추고 보상 반응은 이어진다.
 - 별을 끌 때는 가까운 한 요정만 바라본다.
 - 요정마다 보상을 받은 날을 한국 시간으로 하루 한 번 센다. 세 번째 날부터 재방문과 보상 때 더 반갑게 웃는다. 보상량은 같다. [세는 행동](fairies-motion-history.md#guide-review-6)
@@ -99,7 +101,8 @@
 | 루미 | 4.8초 | 5.8초 | 6.8초 |
 | 나리 | 3.2초 | 4.3초 | 10초 |
 
-- 8초 동안 조작이 없으면 보상 대기 중이 아닌 요정이 한 명씩 다른 표정을 보인다.
+- 마지막 조작 8초 뒤부터 약 6.5초마다 한 명씩 여덟 몸짓을 각자 다른 순서로 돌아가며 보여 준다. 한 동작은 3.2초다. 보상 표시가 생긴 첫 차례는 쉬고, 표시가 계속 남아 있어도 다음 차례부터 혼자 움직인다.
+- 함께 인사할 때는 보상 대기 중인 요정이 빠진다. 상대가 0.84초 뒤 답해 두 동작이 끝날 때까지 4.04초가 걸린다.
 - 모아가 손을 흔들면 루미와 나리가 번갈아 답한다. 간격은 최소 32초다.
 - 기기 시각으로 6시부터 10시 전까지 기지개를 켜고, 21시부터 다음 날 6시 전까지 하품한다. 간격은 최소 45초다.
 
@@ -151,13 +154,15 @@
 | 나리의 임무 축하 | 팔짱을 끼는 시안 | 두 번 박수치고 윙크 | [시안](fairies-art-history.md#guide-gestures) · [적용](fairies-art-history.md#nari-clap) |
 | 상점의 모아 | 표정 변화 없는 초상 | 인사, 눈웃음, 별 안기 | [동작 시간표](fairies-motion-history.md#shop-moa-81) |
 
+### 공개 92 적용 과정
+
+[원화 통일](fairies-motion-history.md#moa-single) · [루미와 나리](fairies-motion-history.md#companions-4) · [교감과 보상](fairies-motion-history.md#fairy-events-5) · [24종 연결](fairies-motion-history.md#fairy-cycle) · [반복 성능](fairies-motion-history.md#fairy-performance) · [지연 완화](fairies-motion-history.md#fairy-style) · [공개 검증](../sources-2026-12-21.md#public92)
+
 <a id="open"></a>
 
 ## 아직 정하지 않았거나 확인할 것
 
 - [모아의 별빛 산책](fairies-motion-history.md#moa-search)에 나오는 장거리 이동, 자동 수집과 레벨은 게임에 없는 시안이다. 비용과 획득량은 미정이다.
-- [SVG 몸짓 개선 1단계](fairies-motion-history.md#svg-87)에서 공개 87과 검토안을 대조했다. 동작 전체를 유지하는 방향으로 검토 중이다.
-- [모아](fairies-art-history.md#moa-gestures)와 [루미·나리](fairies-art-history.md#guide-gestures)의 손짓 8종은 검토안이다. 위 표에 있는 동작만 게임에서 쓴다.
 - 실제 휴대폰의 장시간 발열과 배터리, 실제 사흘 동안의 친밀도 변화는 확인하지 않았다. [공개 80](../sources-2026-12-21.md#fairies-public80)과 [공개 81](../sources-2026-12-21.md#public81)의 검사 범위
 
 ## 이 문서를 고칠 때

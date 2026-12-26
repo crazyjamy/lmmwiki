@@ -1,0 +1,12 @@
+{"event": "start", "size": [402, 714, 3], "guides": 3, "stars": 50, "reload": false}
+{"event": "first", "pose": "keeper-wave+fairy-wave"}
+{"event": "hidden", "gesture": ""}
+{"event": "visible", "gesture": ""}
+{"event": "afterResume", "gesture": "", "rebuilds": 1, "connected": true, "resting": 3}
+{"event": "progress", "round": 1, "actions": 3, "visible": 30008, "nodes": 3191}
+{"event": "progress", "round": 2, "actions": 8, "visible": 60008, "nodes": 3217}
+{"event": "progress", "round": 3, "actions": 12, "visible": 90011, "nodes": 3216}
+{"event": "progress", "round": 4, "actions": 17, "visible": 120008, "nodes": 3203}
+{"event": "complete", "seconds": 122, "resumed": true, "rebuilds": 1, "actions": ["keeper-wave+fairy-wave", "keeper-eager", "fairy-bored", "keeper-wave", "nari-shy", "keeper-wave+fairy-wave", "keeper-bored", "nari-surprise", "fairy-shy", "keeper-surprise", "nari-proud", "keeper-wave+fairy-wave", "keeper-proud", "nari-bored", "fairy-joy", "keeper-sleep", "nari-wave"], "rest": {"n": 3806, "rate": 59.8, "p95": 17, "max": 119, "over50": 2}, "motion": {"n": 3377, "rate": 59.9, "p95": 17, "max": 51, "over50": 1}, "updated": 1932}
+{"event": "start", "size": [402, 714, 3], "guides": 3, "stars": 50, "reload": true}
+{"event": "reload", "matches": true}

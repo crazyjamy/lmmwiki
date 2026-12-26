@@ -1,0 +1,10 @@
+drag [
+  { t: 1747, key: '- false true calm false', count: 8 },
+  { t: 1880, key: '- true false calm false', count: 29 },
+  { t: 2363, key: '- false true calm false', count: 54 }
+]
+gold [
+  { t: 1767, key: '- false true joy false', count: 16 },
+  { t: 2034, key: '- true false proud false', count: 180 },
+  { t: 5034, key: '- false true calm false', count: 52 }
+]

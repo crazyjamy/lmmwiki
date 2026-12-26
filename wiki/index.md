@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-26 · 공개 87
+- 기준 날짜: 2026-12-26 · 공개 92
 - 최종 수정일: 2026-12-26
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -200,14 +200,15 @@
 ## 최근 업데이트
 
 - 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
-- 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.
-- 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
-- 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
-- 2026-12-26 · [주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 [실기기 점검표](ux-roadmap.md#roadmap-device) 추가 · [대조 기록](sources-2026-12-21.md#roadmap87)
-- 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
-- 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
-- 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
-- 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
-- 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
+- 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
+- 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
+- 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)
+- 2026-12-26 · [위키 비교 화면 모아 입과 볼 복구](design/fairies-motion-history.md#moa-mouth) · [표시 검사](sources-2026-12-21.md#moa-mouth)
+- 2026-12-26 · [5-1단계 요정 몸짓 24종](design/fairies-motion-history.md#fairy-cycle) · [테스트판 검증](sources-2026-12-21.md#fairy-cycle)
+- 2026-12-26 · [루미의 관측 한 줄 50종](dust-growth-history.md#lumi-lines-47) · [공개 91](release-history-2026-12.md#public91) 반영 · [확인](sources-2026-12-21.md#lumi-lines-check)
+- 2026-12-26 · [5단계 요정 교감과 보상](design/fairies-motion-history.md#fairy-events-5) · [테스트판 검증](sources-2026-12-21.md#fairy-events-5)
+- 2026-12-26 · 마지막 관측 엽서 50종의 한국어와 영어 [감수 결과](sources-2026-12-21.md#farewell-copy89) · [공개 90](release-history-2026-12.md#public90) 반영
+- 2026-12-26 · [4단계 루미·나리 몸짓 16종](design/fairies-motion-history.md#companions-4) · [세 요정 함께 재생](../docs/design-examples/fairy-gestures-stage4/index.html)
+- 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

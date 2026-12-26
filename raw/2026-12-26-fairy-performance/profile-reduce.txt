@@ -1,0 +1,7 @@
+{"width":375,"locale":"ko","cpu":"4","mode":"reduce","seconds":"35","stars":"50","chrome":"159.0.8154.113","bundle":"game-afafa8477c89bc83.mjs"}
+{"elapsed":0,"gc":true,"heapMiB":8.57,"documents":3,"nodes":3933,"jsEventListeners":161,"live":2576}
+{"elapsed":30,"gc":false,"heapMiB":9.28,"documents":3,"nodes":3966,"jsEventListeners":161,"live":2589}
+{"slowFrames":[{"ms":88,"at":8967,"style":86,"scripts":[]},{"ms":51,"at":12866,"style":0,"scripts":[["TimerHandler:setInterval","",1216460,50,44]]},{"ms":50,"at":15567,"style":47,"scripts":[]},{"ms":59,"at":15622,"style":46,"scripts":[]},{"ms":60,"at":22167,"style":59,"scripts":[]},{"ms":62,"at":29067,"style":0,"scripts":[["TimerHandler:setInterval","",1216460,61,58]]},{"ms":55,"at":30228,"style":48,"scripts":[]},{"ms":60,"at":30569,"style":44,"scripts":[]}],"rest":{"samples":2063,"seconds":34.88,"callbacksPerSec":59.14,"p50":16.7,"p95":16.8,"p99":16.8,"max":83.3,"over50":1},"moving":null,"counts":{},"changes":0,"hidden":0,"updates":0,"longTasks":[91,50,50,51,51,52,64,51,61,52],"connected":true}
+{"elapsed":35,"gc":false,"heapMiB":9.56,"documents":3,"nodes":3985,"jsEventListeners":161,"live":2589}
+{"elapsed":35,"gc":true,"heapMiB":9.13,"documents":3,"nodes":3946,"jsEventListeners":161,"live":2589}
+PASS

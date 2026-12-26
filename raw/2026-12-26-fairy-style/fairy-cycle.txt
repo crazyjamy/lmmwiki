@@ -1,0 +1,7 @@
+PASS 375 ko fairy bored,shy,joy,eager,sleep,proud,surprise,wave
+PASS 375 ko keeper eager,wave,bored,surprise,proud,sleep,joy,shy
+PASS 375 ko nari shy,surprise,proud,bored,wave,joy,eager,sleep
+PASS 1280 en fairy bored,shy,joy,eager,sleep,proud,surprise,wave
+PASS 1280 en keeper eager,wave,bored,surprise,proud,sleep,joy,shy
+PASS 1280 en nari shy,surprise,proud,bored,wave,joy,eager,sleep
+status=0

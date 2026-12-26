@@ -1,0 +1,244 @@
+## build
+> build:web
+> node web/build.cjs
+
+Web entry: game-67ac85f35436c615.mjs 1840294 bytes
+
+## design2
+> test:design:browser
+> node scripts/design-browser.mjs
+
+320 ko 홈 진입·카드·이야기 검사 통과
+320 en 홈 진입·카드·이야기 검사 통과
+375 ko 홈 진입·카드·이야기 검사 통과
+375 en 홈 진입·카드·이야기 검사 통과
+390 ko 홈 진입·카드·이야기 검사 통과
+390 en 홈 진입·카드·이야기 검사 통과
+430 ko 홈 진입·카드·이야기 검사 통과
+430 en 홈 진입·카드·이야기 검사 통과
+1280 ko 홈 진입·카드·이야기 검사 통과
+1280 en 홈 진입·카드·이야기 검사 통과
+
+## style
+{"elements":2502,"large":6,"peak":2502}
+{"elements":2578,"large":0,"peak":349}
+PASS 375 ko toast, guide, four collection tabs
+PASS 1280 en toast, guide, four collection tabs
+
+## bytes
+PASS  9933
+PASS ?v=964c233 9933
+PASS VERSION.json?v=964c233 158
+PASS dust-growth.css?v=home-targets-1-nari78-fairy81-effects84-fairy92 55629
+PASS galaxy-theme-1.css?v=shared56-final-card-scale-20261213-weight-20261218-nav72-qa029-w700p88-room61 70193
+PASS monthly-sky.css?v=shared56-seoul43-weight-20261218-room77-w700p88-fairy92 22905
+PASS game-67ac85f35436c615.mjs 1840294
+
+## live-upgrade
+http://127.0.0.1:8813/
+https://crazyjamy.github.io/dustgame/?v=964c233&dev=1
+PASS 91 -> 92 https://crazyjamy.github.io/dustgame/?v=964c233&dev=1 gold 60 63 63 visits 2 -> 3 -> 3, no DEV
+
+## live-style
+{"elements":2502,"large":6,"peak":2502}
+{"elements":2578,"large":0,"peak":349}
+PASS 375 ko toast, guide, four collection tabs
+PASS 1280 en toast, guide, four collection tabs
+
+## live/companion-replies.log
+keeper reply delay, movement, return PASS
+nari reply delay, movement, return PASS
+status=0
+
+## live/fairy-care.log
+PASS 375 ko keeper joy
+PASS 375 ko keeper proud
+PASS 1280 en fairy joy
+PASS 1280 en keeper proud
+status=0
+
+## live/fairy-cycle.log
+PASS 375 ko fairy bored,shy,joy,eager,sleep,proud,surprise,wave
+PASS 375 ko keeper eager,wave,bored,surprise,proud,sleep,joy,shy
+PASS 375 ko nari shy,surprise,proud,bored,wave,joy,eager,sleep
+PASS 1280 en fairy bored,shy,joy,eager,sleep,proud,surprise,wave
+PASS 1280 en keeper eager,wave,bored,surprise,proud,sleep,joy,shy
+PASS 1280 en nari shy,surprise,proud,bored,wave,joy,eager,sleep
+status=0
+
+## live/fairy-encounter.log
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 273.59375, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.23px', '-1.17901deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20277deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20368deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20374deg' ] ]
+320 PASS
+status=0
+
+## live/fairy-growth.log
+375 ko motion PASS
+320 en static PASS
+390 ko static PASS
+1280 en motion PASS
+status=0
+
+## live/fairy-results.log
+trip 390 PASS
+trip 320 PASS
+trip 375 PASS
+trip 1280 PASS
+wish 320 PASS
+wish 375 PASS
+wish 390 PASS
+wish 1280 PASS
+intro 320 PASS
+intro 375 PASS
+intro 390 PASS
+intro 1280 PASS
+discovery 320 PASS
+discovery 390 PASS
+discovery 375 PASS
+discovery 1280 PASS
+repeat 320 PASS
+repeat 375 PASS
+failed 320 PASS
+failed 375 PASS
+status=0
+
+## live/moa-crest.log
+live 360 single {"mood":"calm","shade":"rgb(195, 123, 137)","anim":0,"gap":174.7421875,"gold":"63","disabled":true}
+live 320 reduce {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 390 simple {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 1280 batch {"mood":"proud","shade":"rgb(199, 117, 105)","anim":1,"gap":31,"gold":"63","disabled":true}
+live 375 batch {"mood":"proud","shade":"rgb(199, 117, 102)","anim":1,"gap":7,"gold":"63","disabled":true}
+360 PASS
+320 PASS
+390 PASS
+1280 PASS
+375 PASS
+status=0
+
+## companion-gestures.log
+lumi 1280 en motion 71 8 poses PASS
+lumi 375 ko motion 52 8 poses PASS
+lumi 320 ko static 52 8 poses PASS
+nari 320 ko static 52 8 poses PASS
+nari 375 ko motion 52 8 poses PASS
+nari 1280 en motion 71 8 poses PASS
+status=0
+
+## local/companion-replies.log
+keeper reply delay, movement, return PASS
+nari reply delay, movement, return PASS
+status=0
+
+## local/fairy-care.log
+PASS 375 ko keeper joy
+PASS 375 ko keeper proud
+PASS 1280 en fairy joy
+PASS 1280 en keeper proud
+status=0
+
+## local/fairy-cycle.log
+PASS 375 ko fairy bored,shy,joy,eager,sleep,proud,surprise,wave
+PASS 375 ko keeper eager,wave,bored,surprise,proud,sleep,joy,shy
+PASS 375 ko nari shy,surprise,proud,bored,wave,joy,eager,sleep
+PASS 1280 en fairy bored,shy,joy,eager,sleep,proud,surprise,wave
+PASS 1280 en keeper eager,wave,bored,surprise,proud,sleep,joy,shy
+PASS 1280 en nari shy,surprise,proud,bored,wave,joy,eager,sleep
+status=0
+
+## local/fairy-encounter.log
+375 room 1 1
+375 [ 338, 611.65625 ] [ 337, 707 ] [ [ 271.125, 694 ] ] [ [ 'nari', 'joy', '-1.47px -0.22px', '-1.38868deg' ] ]
+375 PASS
+390 room 9 9
+390 [ 353, 611.65625 ] [ 352, 707 ] [ [ 294, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.2032deg' ] ]
+390 PASS
+360 room 24 24
+360 [ 323, 611.65625 ] [ 322, 707 ] [ [ 264, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.203deg' ] ]
+360 PASS
+320 room 50 50
+320 [ 283, 611.65625 ] [ 282, 707 ] [ [ 224, 707 ] ] [ [ 'nari', 'joy', '-1.5px', '-1.20375deg' ] ]
+320 PASS
+status=0
+
+## local/fairy-growth.log
+375 ko motion PASS
+320 en static PASS
+390 ko static PASS
+1280 en motion PASS
+status=0
+
+## local/fairy-results.log
+trip 320 PASS
+trip 390 PASS
+trip 375 PASS
+trip 1280 PASS
+wish 390 PASS
+wish 375 PASS
+wish 320 PASS
+wish 1280 PASS
+intro 375 PASS
+intro 320 PASS
+intro 390 PASS
+intro 1280 PASS
+discovery 320 PASS
+discovery 390 PASS
+discovery 375 PASS
+discovery 1280 PASS
+repeat 320 PASS
+repeat 375 PASS
+failed 375 PASS
+failed 320 PASS
+status=0
+
+## local/moa-crest.log
+live 390 simple {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 360 single {"mood":"calm","shade":"rgb(195, 123, 137)","anim":0,"gap":173.7421875,"gold":"63","disabled":true}
+live 320 reduce {"mood":"proud","shade":"rgb(202, 112, 77)","anim":0,"gap":7,"gold":"63","disabled":true}
+live 375 batch {"mood":"proud","shade":"rgb(200, 115, 91)","anim":1,"gap":7,"gold":"63","disabled":true}
+live 1280 batch {"mood":"proud","shade":"rgb(201, 114, 86)","anim":1,"gap":31,"gold":"63","disabled":true}
+360 PASS
+320 PASS
+390 PASS
+1280 PASS
+375 PASS
+status=0
+
+## moa-gestures.log
+375 ko animated 52 8 poses PASS
+320 ko static 52 8 poses PASS
+1280 en animated 72 8 poses PASS
+status=0
+
+## moa-surfaces.log
+375 ko shop PASS
+375 ko familiar + DEV exit PASS
+1280 en shop PASS
+status=0
+
+## unit2
+ℹ tests 1252
+ℹ suites 0
+ℹ pass 1252
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1779.77775
+## preview-unit
+ℹ tests 1266
+ℹ suites 0
+ℹ pass 1266
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1714.953791

@@ -1,0 +1,7 @@
+PASS 375 ko joy no movement
+PASS 375 ko proud no movement
+PASS 375 ko reload
+PASS 1280 en joy no movement
+PASS 1280 en proud no movement
+PASS 1280 en reload
+status=0

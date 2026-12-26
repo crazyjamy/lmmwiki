@@ -1,0 +1,7 @@
+{"width":1280,"locale":"en","cpu":"1","mode":"motion","seconds":"50","stars":"50","chrome":"159.0.8154.113","bundle":"game-afafa8477c89bc83.mjs"}
+{"elapsed":0,"gc":true,"heapMiB":9.06,"documents":3,"nodes":4378,"jsEventListeners":161,"live":2852}
+{"elapsed":30,"gc":false,"heapMiB":10.21,"documents":3,"nodes":4415,"jsEventListeners":161,"live":2888}
+{"rest":{"samples":1608,"seconds":26.88,"callbacksPerSec":59.82,"p50":16.7,"p95":16.8,"p99":16.8,"max":33.4,"over50":0},"moving":{"samples":1378,"seconds":23.05,"callbacksPerSec":59.79,"p50":16.7,"p95":16.8,"p99":16.8,"max":50.1,"over50":0},"counts":{"keeper-eager":1,"fairy-bored":1,"keeper-wave":1,"nari-shy":1,"fairy-shy":1,"keeper-bored":1,"nari-surprise":1},"changes":13,"hidden":0,"updates":668,"longTasks":[],"connected":true}
+{"elapsed":50,"gc":false,"heapMiB":10.03,"documents":3,"nodes":4435,"jsEventListeners":161,"live":2896}
+{"elapsed":50,"gc":true,"heapMiB":10.15,"documents":3,"nodes":4423,"jsEventListeners":161,"live":2896}
+PASS

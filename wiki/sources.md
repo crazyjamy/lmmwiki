@@ -16,7 +16,7 @@
 | --- | --- |
 | 지금 문서의 근거 | [문서별 대조 기록](#source-docs) |
 | 배포, QA, 시안의 검증 결과 | [기간별 검증 기록](#source-periods) |
-| 세 요정의 SVG 몸짓 | [공개 87과 검토안 대조](sources-2026-12-21.md#svg-87) |
+| 세 요정의 SVG 몸짓 | [공개 92](sources-2026-12-21.md#public92) · [6-1단계 지연 완화](sources-2026-12-21.md#fairy-style) · [6단계 성능](sources-2026-12-21.md#fairy-performance) · [모아 입과 볼](sources-2026-12-21.md#moa-mouth) · [일반 방 24종](sources-2026-12-21.md#fairy-cycle) · [교감과 보상](sources-2026-12-21.md#fairy-events-5) · [루미·나리 16종](sources-2026-12-21.md#companions-4) · [모아 원화 통일](sources-2026-12-21.md#moa-single) · [원화 전환 재현](sources-2026-12-21.md#moa-switch) · [실제 방 비교](sources-2026-12-21.md#moa-svg-stage3) · [모아 8종 테스트판](sources-2026-12-21.md#moa-svg-stage2) · [공개 87과 검토안 대조](sources-2026-12-21.md#svg-87) |
 | 모아의 SVG와 Blender 비교 | [원본과 측정 기록](sources-2026-12-21.md#moa-blender) |
 | S1~S27로 적힌 자료 | [초기 원본 자료](sources-2026-11.md#source-originals) |
 | ‘확정’, ‘코드 확인’의 뜻 | [상태 표기](#상태-표기) |
@@ -43,7 +43,7 @@
 | [기초 토큰](design/tokens.md) | [12-26](sources-2026-12-21.md#base87) |
 | [원화와 아이콘](design/art-icons.md) | [12-26](sources-2026-12-21.md#base87) |
 | [모션과 접근성](design/motion.md) | [12-26](sources-2026-12-21.md#base87) |
-| [요정](design/fairies.md) | [12-26](sources-2026-12-21.md#design86) |
+| [요정](design/fairies.md) | [12-26](sources-2026-12-21.md#public92) |
 | [별 교감](design/bond.md) | [12-26](sources-2026-12-21.md#design86) |
 | [컴포넌트와 패턴](design/components.md) | [12-26](sources-2026-12-21.md#design86) |
 | [화면 원칙과 문구](design/principles.md) | [12-26](sources-2026-12-21.md#base87) |

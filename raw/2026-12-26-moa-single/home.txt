@@ -1,0 +1,57 @@
+joy [ [ 'fairy-pose', 48.769073486328125 ] ]
+[
+  { t: 936, key: '- false true  false', count: 7 },
+  { t: 1053, key: '- false true calm false', count: 3 },
+  { t: 1103, key: 'joy false true joy false', count: 64 },
+  { t: 2170, key: 'joy false true  false', count: 5 },
+  { t: 2253, key: 'joy false true joy false', count: 34 }
+]
+shy [ [ 'fairy-pose', 49.736572265625 ] ]
+[
+  { t: 2820, key: 'joy false true joy false', count: 3 },
+  { t: 2870, key: 'shy false true shy false', count: 64 },
+  { t: 3936, key: 'shy false true  false', count: 7 },
+  { t: 4053, key: 'shy false true shy false', count: 32 }
+]
+wave [ [ 'fairy-pose', 52.757354736328125 ] ]
+[
+  { t: 4586, key: 'shy false true shy false', count: 3 },
+  { t: 4636, key: 'wave false true calm false', count: 63 },
+  { t: 5686, key: 'wave false true  false', count: 10 },
+  { t: 5853, key: 'wave false true calm false', count: 29 }
+]
+eager [ [ 'fairy-pose', 46.037384033203125 ] ]
+[
+  { t: 6336, key: 'wave false true calm false', count: 2 },
+  { t: 6370, key: 'eager false true eager false', count: 63 },
+  { t: 7419, key: 'eager false true  false', count: 14 },
+  { t: 7653, key: 'eager false true eager false', count: 25 }
+]
+surprise [ [ 'fairy-pose', 45.49853515625 ] ]
+[
+  { t: 8070, key: 'eager false true eager false', count: 2 },
+  { t: 8103, key: 'surprise false true surprise false', count: 64 },
+  { t: 9169, key: 'surprise false true  false', count: 17 },
+  { t: 9453, key: 'surprise false true surprise false', count: 22 }
+]
+sleep [ [ 'fairy-pose', 50.015533447265625 ] ]
+[
+  { t: 9819, key: 'surprise false true surprise false', count: 3 },
+  { t: 9869, key: 'sleep false true sleep false', count: 63 },
+  { t: 10919, key: 'sleep false true  false', count: 2 },
+  { t: 10953, key: 'sleep false true sleep false', count: 37 }
+]
+bored [ [ 'fairy-pose', 45.943450927734375 ] ]
+[
+  { t: 11569, key: 'sleep false true sleep false', count: 2 },
+  { t: 11603, key: 'bored false true bored false', count: 63 },
+  { t: 12653, key: 'bored false true  false', count: 6 },
+  { t: 12753, key: 'bored false true bored false', count: 33 }
+]
+proud [ [ 'fairy-pose', 48.745452880859375 ] ]
+[
+  { t: 13303, key: 'bored false true bored false', count: 2 },
+  { t: 13336, key: 'proud false true proud false', count: 63 },
+  { t: 14386, key: 'proud false true  false', count: 10 },
+  { t: 14553, key: 'proud false true proud false', count: 29 }
+]

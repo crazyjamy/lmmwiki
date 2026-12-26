@@ -1,0 +1,33 @@
+2 false { x: 308, y: 585.65625, width: 52, height: 52 } {
+  time: 1966.199999988079,
+  wave: undefined,
+  art: true,
+  join: true,
+  mood: 'calm',
+  badge: '',
+  gap: null,
+  gold: '60'
+}
+2 wave 63 0 [
+  [ 1, 'wave', true, 'eager', '', null, '60' ],
+  [ 4249, undefined, true, 'calm', '', null, '60' ]
+]
+2 drag 29 0 [ [ 1, undefined, true, 'calm', '', null, '60' ] ]
+2 false PASS
+2 true { x: 308, y: 585.65625, width: 52, height: 52 } {
+  time: 1740.199999988079,
+  wave: undefined,
+  art: true,
+  join: true,
+  mood: 'joy',
+  badge: '◉',
+  gap: null,
+  gold: '60'
+}
+2 gold 64 0 [
+  [ 0, undefined, true, 'joy', '◉', null, '60' ],
+  [ 716, undefined, true, 'joy', '', 7, '63' ],
+  [ 915, undefined, true, 'proud', '', 7, '63' ],
+  [ 3915, undefined, true, 'calm', '', null, '63' ]
+]
+2 true PASS

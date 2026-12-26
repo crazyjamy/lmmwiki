@@ -1,0 +1,69 @@
+0 false { x: 308, y: 585.65625, width: 52, height: 52 } {
+  time: 2182.400000035763,
+  wave: undefined,
+  art: false,
+  join: null,
+  mood: 'calm',
+  badge: '',
+  gap: null,
+  gold: '60'
+}
+1 false { x: 308, y: 585.65625, width: 52, height: 52 } {
+  time: 2614.800000011921,
+  wave: undefined,
+  art: true,
+  join: true,
+  mood: 'calm',
+  badge: '',
+  gap: null,
+  gold: '60'
+}
+0 wave 53 0 [
+  [ 1, 'wave', false, 'eager', '', null, '60' ],
+  [ 2108, undefined, false, 'calm', '', null, '60' ]
+]
+1 wave 52 0 [
+  [ 1, 'wave', true, 'eager', '', null, '60' ],
+  [ 4218, undefined, true, 'calm', '', null, '60' ]
+]
+0 drag 24 0 [ [ 1, undefined, false, 'calm', '', null, '60' ] ]
+0 false PASS
+1 drag 25 0 [
+  [ 1, undefined, false, 'calm', '', null, '60' ],
+  [ 632, undefined, true, 'calm', '', null, '60' ]
+]
+1 false PASS
+0 true { x: 308, y: 585.65625, width: 52, height: 52 } {
+  time: 1717,
+  wave: undefined,
+  art: false,
+  join: null,
+  mood: 'joy',
+  badge: '◉',
+  gap: null,
+  gold: '60'
+}
+1 true { x: 308, y: 585.65625, width: 52, height: 52 } {
+  time: 1812.699999988079,
+  wave: undefined,
+  art: true,
+  join: true,
+  mood: 'joy',
+  badge: '◉',
+  gap: null,
+  gold: '60'
+}
+0 gold 44 0 [
+  [ 1, undefined, false, 'joy', '◉', null, '60' ],
+  [ 712, undefined, false, 'joy', '', 7, '63' ],
+  [ 919, undefined, false, 'proud', '', 7, '63' ],
+  [ 3897, undefined, false, 'calm', '', null, '63' ]
+]
+1 gold 45 0 [
+  [ 1, undefined, true, 'joy', '◉', null, '60' ],
+  [ 792, undefined, true, 'joy', '', 7, '63' ],
+  [ 894, undefined, false, 'proud', '', 7, '63' ],
+  [ 3526, undefined, true, 'calm', '', null, '63' ]
+]
+0 true PASS
+1 true PASS

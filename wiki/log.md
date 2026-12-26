@@ -26,6 +26,96 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 공개 87의 예시 저장 검사 14개를 통과했다. 기존 귀환 내역은 친구 번호를 저장하지 않으므로 직접 이동을 보류하고, 합치기 때 이어지는 기존 진행과 새 개인 기록을 구분했다. [10-3 인계](stellar-life-backlog.md#resume-10-3)에 기기·성능·회귀 검증 범위를 적었다. 게임 코드와 실제 이용자 저장은 변경하지 않았으며 게임 배포는 하지 않았다.
 
+<a id="public92"></a>
+
+## 2026-12-26 · 공개 92 · 세 요정의 몸짓 24종
+
+[요정 가이드](design/fairies.md)와 [배포 이력](release-history-2026-12.md#public92)을 갱신하고 [저장 호환과 공개 화면 검사](sources-2026-12-21.md#public92)를 기록했다.
+
+<a id="fairy-style"></a>
+
+## 2026-12-26 · 요정 표정 전환 시 방 전체의 스타일 재계산 완화
+
+[별 50개 방의 고부하 비교](design/fairies-motion-history.md#fairy-style)와 [테스트판 검증 기록](sources-2026-12-21.md#fairy-style)을 추가했다. 공개판은 유지했다.
+
+## 2026-12-26 · 루미의 관측 한 줄 50종
+
+47종 초안을 동화책 말투로 다시 다듬고 솔라, 유로파, 리라의 문장도 맞춰 [50종 원고](dust-growth-history.md#lumi-lines-47)로 정리했다. 테스트판을 거쳐 [공개 91](release-history-2026-12.md#public91)에 반영했다. [확인](sources-2026-12-21.md#lumi-lines-check)
+
+<a id="fairy-performance"></a>
+
+## 2026-12-26 · 6단계 요정 반복 성능과 복귀
+
+[Chrome 5분 반복과 Safari 시뮬레이터 앱 전환](design/fairies-motion-history.md#fairy-performance)을 [측정 기록](sources-2026-12-21.md#fairy-performance)에 추가했다. 실제 휴대폰은 잠겨 있어 미확인이다.
+
+<a id="moa-mouth"></a>
+
+## 2026-12-26 · 모아의 입과 볼 복구
+
+[위키 비교 화면의 6종 표정 누락](design/fairies-motion-history.md#moa-mouth)을 수정하고 게임과 비교했다.
+
+<a id="fairy-cycle"></a>
+
+## 2026-12-26 · 일반 방의 요정 몸짓 24종
+
+[일반 방에서 24종을 모두 쓰도록 조정](design/fairies-motion-history.md#fairy-cycle)하고 [실제 화면과 재생 링크](../docs/design-examples/fairy-cycle/index.html) 및 [검증 결과](sources-2026-12-21.md#fairy-cycle)를 기록했다.
+
+## 2026-12-26 · 루미의 관측 한 줄 47종 초안
+
+솔라, 유로파, 리라에만 있던 5화 뒤의 한 줄을 나머지 47종으로 넓히는 [한국어·영어 원고](dust-growth-history.md#lumi-lines-47)를 썼다. 검토 대기이며 게임은 바꾸지 않았다. [화면 확인](sources-2026-12-21.md#lumi-lines-check)
+
+<a id="fairy-events-5"></a>
+
+## 2026-12-26 · 요정 몸짓 개선 5단계
+
+테스트판에서 [별 교감과 친밀도 보상](design/fairies-motion-history.md#fairy-events-5)에 몸짓을 연결했다. [가림과 남은 보상 표시 문제를 수정한 뒤 다시 검사했다](sources-2026-12-21.md#fairy-events-5).
+
+## 2026-12-26 · 마지막 관측 엽서 50종 감수
+
+공개 89의 한국어·영어 원고를 모두 읽고 화면 200장을 열어 봤다. 고칠 후보와 제목의 사연이 보이지 않는 문제를 정리했다. [추천안이 채택돼](open-questions-history.md#proposals-decided) [공개 90](release-history-2026-12.md#public90)에 반영했다. [감수 결과](sources-2026-12-21.md#farewell-copy89)
+
+<a id="companions-4"></a>
+
+## 2026-12-26 · 요정 몸짓 개선 4단계
+
+[루미·나리 16종](design/fairies-motion-history.md#companions-4)을 테스트판에 적용하고 [세 요정 비교 재생](../docs/design-examples/fairy-gestures-stage4/index.html)과 [화답·보상 검사](sources-2026-12-21.md#companions-4)를 추가했다.
+
+<a id="moa-single"></a>
+
+## 2026-12-26 · 3-1단계 모아 원화 통일
+
+[테스트판 모아](design/fairies-motion-history.md#moa-single)가 보상과 별 끌기 중에도 새 모습을 유지한다. [전후 비교](../docs/design-examples/moa-room-87/index.html#single)와 [일반·DEV 검사](sources-2026-12-21.md#moa-single)를 추가했다.
+
+## 2026-12-26 · 탐험 출발 안내 공개 89 반영
+
+채택한 [탐험 1회 추천](open-questions-history.md#proposals-decided)을 테스트판과 [공개 89](release-history-2026-12.md#public89)에 넣었다. 발견을 마친 목적지의 출발 화면에서 오늘 선물에 필요한 탐험은 한 번이고, 다 전했으면 쉬어도 된다고 알린다. [문구와 검사](sources-2026-12-21.md#trip-rest)
+
+## 2026-12-26 · 미뤄 둔 제안과 기준 결정
+
+프로젝트 담당자가 추천안대로 정했다. 연속 누르기 보호와 부족한 골드 표시는 [이미 게임에 있어](sources-2026-12-21.md#decide1226) 닫았다. 선물에 필요한 탐험 1회 추천은 채택했다. 나만의 별자리 조건과 반복 탐험 보상은 유지하고, 눈·입·재질과 날씨별 하늘은 보류한다. [결정된 제안](open-questions-history.md#proposals-decided) · [정한 기준](open-questions-history.md#decided-1226)
+
+<a id="moa-switch"></a>
+
+## 2026-12-26 · 모아 원화 전환 재현
+
+[일반 방과 DEV에서 기존 그림이 나타나는 조건](design/fairies-motion-history.md#moa-switch)과 [표시 검사](sources-2026-12-21.md#moa-switch)를 기록했다. 게임 변경은 없다.
+
+<a id="moa-svg-stage3"></a>
+
+## 2026-12-26 · 모아의 실제 방 비교
+
+[SVG 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3)에 [비교 재생](../docs/design-examples/moa-room-87/index.html)과 [검사 기록](sources-2026-12-21.md#moa-svg-stage3)을 추가했다. 공개 87과 테스트판의 인사, 골드 수령과 별 끌기를 비교했다.
+
+## 2026-12-26 · 글자 굵기 통일과 복사 방지 확정
+
+프로젝트 담당자가 [정할 것](open-questions.md#oq-decide) 두 가지를 정했다. [글자 굵기](design/type-spacing.md#type-weight)는 650을 없애고 700으로 통일해 테스트판과 [공개 88](release-history-2026-12.md#public88)에 반영했다. [복사 방지](design/principles.md#copy-guard)는 공개판의 지금 동작을 확정했다. 위젯은 계속 보류한다. [검사](sources-2026-12-21.md#weight-copy)
+
+<a id="moa-svg-stage2"></a>
+
+## 2026-12-26 · 모아 몸짓 8종 테스트판 적용
+
+[SVG 몸짓 개선 2단계](design/fairies-motion-history.md#moa-svg-stage2)에 3.2초 동작과 4.04초 인사, 기존 그림을 유지한 상황과 [배포판 검사 결과](sources-2026-12-21.md#moa-svg-stage2)를 기록했다.
+
 <a id="stellar-10-1"></a>
 
 ## 2026-12-26 · 10-1 기능별 판단과 체험 검증 순서

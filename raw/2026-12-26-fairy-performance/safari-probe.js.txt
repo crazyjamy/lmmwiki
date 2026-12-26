@@ -1,0 +1,78 @@
+(async()=>{
+ const s=window.__roomFixture,key='tiny-dust-club-v1',prefs='tiny-dust-settings-v1';
+ const report=data=>fetch('../report',{method:'POST',body:JSON.stringify(data)});
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ const q=sel=>document.querySelector(sel);
+ const snapshot=()=>{const {gold,sparkles,selectedUid,dusts}=JSON.parse(localStorage.getItem(key));return [gold,sparkles,selectedUid,dusts.length]};
+ const reload=location.hash==='#reload';
+ try{
+  if(!reload){
+   if(localStorage.getItem(key)||localStorage.getItem(prefs))throw Error('occupied');
+   s.fairyOwned=true;s.roomLevel=30;
+   for(const d of s.dusts)d.goldAt=Date.now()+180000;
+   localStorage.setItem(key,JSON.stringify(s));
+   localStorage.setItem(prefs,JSON.stringify({version:1,sound:false,volume:35,motionReduced:false,visualEffects:true,language:'ko',introSeen:true}));
+  }
+  await new Promise(r=>addEventListener('load',r,{once:true}));
+  for(let i=0;i<160&&!q('.room-dust.selected');i++)await wait(50);
+  q('#beginPlaying')?.click();
+  if(q('#modal:not(.hidden) .close'))q('#modal .close').click();
+  await wait(800);
+  const portraits=()=>[...document.querySelectorAll('.dust-room svg[data-fairy]')];
+  let guides=portraits(),rebuilds=0;
+  await report({event:'start',size:[innerWidth,innerHeight,devicePixelRatio],guides:guides.length,stars:document.querySelectorAll('.room-dust').length,reload});
+  if(guides.length!==3||document.querySelectorAll('.room-dust').length!==50)throw Error('room');
+  if(reload){
+   const matches=sessionStorage.getItem('snapshot')===JSON.stringify(snapshot());
+   await report({event:'reload',matches});
+   if(matches){localStorage.removeItem(key);localStorage.removeItem(prefs);sessionStorage.removeItem('snapshot');location.replace('../done')}
+   return;
+  }
+  let last,previous='',elapsed=0,round=0,token,updated=0,resumed=false;
+  const began=performance.now(),gaps=[[],[]],actions=[];
+  const current=()=>{
+   if(!guides.every(g=>g.isConnected)){
+    guides=portraits();rebuilds++;observe();
+   }
+   return guides.filter(g=>g.dataset.gesture).map(g=>g.dataset.fairy+'-'+g.dataset.gesture).join('+');
+  };
+  const observer=new MutationObserver(()=>updated++);
+  function observe(){
+   observer.disconnect();
+   for(const svg of guides)observer.observe(svg.querySelector('[data-joint=armL]'),{attributes:true,attributeFilter:['transform']});
+  }
+  observe();
+  document.addEventListener('visibilitychange',()=>{
+   last=null;resumed=!document.hidden;
+   report({event:document.hidden?'hidden':'visible',gesture:current()});
+   if(resumed)setTimeout(()=>report({event:'afterResume',gesture:current(),rebuilds,connected:guides.every(g=>g.isConnected),resting:guides.filter(g=>g.hasAttribute('data-resting')).length}),900);
+  });
+  const summary=arr=>{
+   if(!arr.length)return null;
+   arr.sort((a,b)=>a-b);
+   return {n:arr.length,rate:+(1000*arr.length/arr.reduce((x,y)=>x+y,0)).toFixed(1),p95:+arr[Math.floor(.95*arr.length)].toFixed(1),max:+arr.at(-1).toFixed(1),over50:arr.filter(x=>x>50.1).length};
+  };
+  function tick(){
+   const now=performance.now(),pose=current();
+   if(!document.hidden&&last){elapsed+=now-last;gaps[+!!pose].push(now-last)}
+   last=document.hidden?null:now;
+   if(previous!==pose){
+    if(pose){actions.push(pose);if(actions.length===1)report({event:'first',pose})}
+    previous=pose;
+   }
+   if(elapsed>=30000*(round+1))report({event:'progress',round:++round,actions:actions.length,visible:Math.round(elapsed),nodes:document.querySelectorAll('*').length});
+   if(elapsed<120000)token=requestAnimationFrame(tick);
+   else finish().catch(e=>report({event:'failed',reason:e.message}));
+  }
+  async function finish(){
+   observer.disconnect();
+   await report({event:'complete',seconds:Math.round((performance.now()-began)/1000),resumed,rebuilds,actions,rest:summary(gaps[0]),motion:summary(gaps[1]),updated});
+   q('#roomQuestGuide').click();await wait(750);
+   if(!q('#goalPanel .guide-fairy'))throw Error('mission');
+   q('#modal .close').click();await wait(700);
+   sessionStorage.setItem('snapshot',JSON.stringify(snapshot()));
+   location.hash='reload';location.reload();
+  }
+  token=requestAnimationFrame(tick);
+ }catch(e){report({event:'failed',reason:e.message.slice(0,120)})}
+})();
