@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-26 · 은하계 성장 UX 점검을 결론과 기록으로 분리
+
+[은하계 성장 UX 점검](design/galaxy-growth-ux.md)에는 고친 것, 다시 쓸 기준, 남은 확인만 두고 1~8차 기록은 [이력](design/galaxy-growth-ux-history.md)으로 옮겼다. 옛 주소로 들어오면 옮긴 기록으로 이동한다. [대조 기록](sources-2026-12-21.md#galaxy-ux-guide)
+
 <a id="stellar-8-7"></a>
 
 ## 2026-12-26 · 8-7 하루·일주일·한 달 비교
@@ -890,7 +894,7 @@ QA-026의 모바일 별 선택 버튼 글자 숨김을 [공개 75](release-histo
 
 ## 2026-12-23 · 은하계 성장 UX 2차 시안
 
-[나리의 성장 탭 전후 비교](../docs/design-examples/galaxy-ux/phase2/index.html) · [측정 결과](design/galaxy-growth-ux.md). 로컬 시안이며 게임 미반영.
+[나리의 성장 탭 전후 비교](../docs/design-examples/galaxy-ux/phase2/index.html) · [측정 결과](design/galaxy-growth-ux-history.md#2차-시안--2026-12-23). 로컬 시안이며 게임 미반영.
 
 ## 2026-12-23 · 은하계 성장 UX 1차 점검
 

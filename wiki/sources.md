@@ -43,6 +43,7 @@
 | [별 교감](design/bond.md) | [12-24](sources-2026-12-21.md#bond-guide) |
 | [컴포넌트와 패턴](design/components.md) | [12-25](sources-2026-12-21.md#components-guide) |
 | [화면 원칙과 문구](design/principles.md) | [12-25](sources-2026-12-21.md#copy-guide) |
+| [은하계 성장 UX 점검](design/galaxy-growth-ux.md) | [12-26](sources-2026-12-21.md#galaxy-ux-guide) |
 | [화면별 기준](design/screens.md) | [12-24](sources-2026-12-21.md#screens-guide) |
 | [주간 UX 로드맵](ux-roadmap.md) | [12-25](sources-2026-12-21.md#roadmap-guide) |
 | [확인이 필요한 사항](open-questions.md) | [12-25](sources-2026-12-21.md#open-guide) |
