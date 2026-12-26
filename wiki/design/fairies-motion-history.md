@@ -15,6 +15,14 @@
 
 제목을 누르면 본문이 열린다. 장면별 화면은 [요정 원화 이력](fairies-art-history.md)에 있다.
 
+<a id="public92"></a>
+
+## 2026-12-26 · 공개 92 · 세 요정의 몸짓 24종
+
+[공개 게임](https://crazyjamy.github.io/dustgame/) · [배포 기록](../release-history-2026-12.md#public92) · [확인 결과](../sources-2026-12-21.md#public92)
+
+방에 요정이 보일 때 8초간 조작을 멈추면 한 명씩 몸짓을 시작한다. [24종 비교](../../docs/design-examples/fairy-cycle/index.html)에서 원하는 자세를 따로 볼 수 있다. 공개 게임에서는 연습 메뉴가 열리지 않는다. SVG 관절과 표정으로 동작을 재생하고 Blender 실험은 연구로 남겼다.
+
 <a id="fairy-style"></a>
 
 ## 2026-12-26 · 6-1단계 · 별 50개 방에서 표정을 바꿀 때의 지연 완화
