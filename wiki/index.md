@@ -197,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)
 - 2026-12-26 · [확인할 사항](open-questions.md)의 제안 세 개와 기준 네 개 결정 · [결과](open-questions-history.md#proposals-decided)
 - 2026-12-26 · [모아 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3) · [실제 방 비교](../docs/design-examples/moa-room-87/index.html) · [기존 모아가 나타나는 조건](design/fairies-motion-history.md#moa-switch)
 - 2026-12-26 · [글자 굵기](design/type-spacing.md#type-weight) 700으로 통일([공개 88](release-history-2026-12.md#public88)), [복사 방지](design/principles.md#copy-guard) 확정 · [검사](sources-2026-12-21.md#weight-copy)
@@ -206,7 +207,5 @@
 - 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
 - 2026-12-26 · [주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 [실기기 점검표](ux-roadmap.md#roadmap-device) 추가 · [대조 기록](sources-2026-12-21.md#roadmap87)
 - 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
-- 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
-- 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

@@ -10,15 +10,15 @@ nav button{flex:1;padding:10px 2px}button:hover{background:#36405d}button[aria-p
 section{display:grid;grid-template-columns:1fr 1fr;gap:12px}article{background:#1c2135;border:1px solid #303750;text-align:center;border-radius:18px;overflow:hidden;min-width:0}
 h2{margin:10px 0;font-size:16px}article+article h2{color:#aeeadb}
 img{display:block;margin:auto}.real{width:128px;height:128px;border-radius:10px}.detail{height:clamp(186px,35vw,255px);overflow:hidden;position:relative;margin-top:4px;background:#05070f}
-.detail img{width:384px;position:absolute;top:50%;left:50%;transform:translate(-71.5%,-50%)}.full{width:100%;max-width:375px}small{display:block;padding:7px 0;font-size:13px}
+.detail img{width:384px;position:absolute;top:50%;left:50%;transform:translate(-71.5%,-47%)}.full{width:100%;max-width:375px}small{display:block;padding:7px 0;font-size:13px}
 .row{margin:12px 0;flex-wrap:wrap}input{width:100%;accent-color:#aeeadb;cursor:pointer;height:26px;margin:0}
 output{font-variant-numeric:tabular-nums;color:#ffe0ac}#note{padding:12px 14px;border-left:3px solid #ffc482;background:#1c2135;color:#f7f0df}
 [hidden],.room .detail,.room .real,.room small,body:not(.room) .full{display:none}
 @media(max-width:520px){main{padding:14px 10px}section,nav,.row{gap:5px}body{font-size:14px}.row button{padding:8px 10px}output{font-size:13px}h2{font-size:15px}}
 @media(max-width:360px){.detail img{width:320px}.row{font-size:13px}.row button{padding:7px}}
-#cue{background:transparent;color:#aeeadb;padding:3px 0;text-decoration:underline;text-underline-offset:4px}
+#cue,#hug{background:transparent;color:#aeeadb;padding:3px 0;text-decoration:underline;text-underline-offset:4px}
 </style></head>
-<body><main>
+<body id="single"><main>
 <header><span>요정 모션 연구　03 / 07</span><a href="../../wiki/design/fairies-motion-history.html#moa-svg-stage3">기록 보기 ↗</a></header>
 <h1>방 안의 모아, 어떻게 달라졌을까?</h1>
 <p>두 버전의 고정 빌드에서 촬영한 플레이를 같은 속도로 비교합니다. 위는 게임 크기, 아래는 확대 화면입니다.</p>
@@ -26,17 +26,27 @@ output{font-variant-numeric:tabular-nums;color:#ffe0ac}#note{padding:12px 14px;b
 <section></section>
 <div id="controls">
 <div class="row"><button id="play">재생</button><button id="restart">처음부터</button><button id="speed" aria-pressed="false">0.5배속</button><output></output></div>
-<input type="range" aria-label="재생 위치" min="0" step="1" value="0"><button id="cue"></button>
+<input type="range" aria-label="재생 위치" min="0" step="1" value="0"><button id="cue"></button> <button id="hug" hidden>1.46초 · 별 안기</button>
 </div>
 <p id="note" aria-live="polite"></p>
 <small>2026. 12. 26. · Chrome 375 × 812 · 방 Lv.30 · 한국어<br>장면별 첫 시점을 맞춘 초당 약 10~12장 기록입니다. 실제 게임의 부드러움은 <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a>에서 확인하세요.</small>
 </main>
 <script>
 const $=s=>document.querySelector(s), buttons=[...document.querySelectorAll('nav button')];
-const cards=['공개 87','테스트판'].map((name,i)=>{
+const single=location.hash==='#single';
+const versions=single?[1,2]:[0,1];
+if(single){
+ document.title='모아 원화 통일 전후 · 3-1단계';
+ $('header span').textContent='요정 모션 연구　03-1';
+ $('header a').hash='moa-single';
+ $('h1').textContent='모아의 얼굴과 머리, 그대로일까?';
+ $('main > p').textContent='왼쪽은 교체 전, 오른쪽은 새 원화만 쓰는 테스트판입니다. 위는 게임 크기, 아래는 확대 화면입니다.';
+ $('main > small').innerHTML=$('main > small').innerHTML.replace('10~12장','10~15장');
+}
+const cards=(single?['교체 전','교체 후']:['공개 87','테스트판']).map((name,i)=>{
  const card=document.createElement('article');
  card.innerHTML='<h2>'+name+'</h2><img class="real" alt="'+name+' 모아"><small>실제 52px　↓　확대</small><div class="detail"><img alt=""></div><a><img class="full" loading="lazy" alt="'+name+' 방 원본 열기"></a>';
- const file=i?'room1.png':'room0.png';
+ const file='room'+versions[i]+'.png';
  card.querySelector('a').href=file;
  card.querySelector('.full').src=file;
  $('section').append(card);return card;
@@ -45,6 +55,11 @@ const notes=['공개판은 한 손으로 인사합니다. 테스트판에서는 
 '두 버전 모두 수령 배지가 머리 끝을 일부 가립니다. 수령 후에는 가슴에 안은 별을 보세요. 테스트판도 별을 안는 동안에는 기존 얼굴과 머리로 바뀝니다.',
 '모아 가까이 별을 끌었다가 손을 떼는 장면입니다. 테스트판에서는 손을 뻗을 때 기존 그림을 쓰고 조작을 끝내면 새 그림으로 돌아옵니다.',
 '시작 직후의 방입니다. 화면 폭에 맞춰 축소했습니다. 각 화면을 누르면 원본을 열 수 있습니다.'];
+if(single){
+ notes[0]='양팔로 인사하는 3.2초 동작을 그대로 유지했습니다. 인사가 끝나면 두 버전 모두 같은 대기 자세로 돌아갑니다.';
+ notes[1]='0.15초에는 배지와 머리 끝 사이를, 1.46초에는 별을 안은 모습을 보세요. 오른쪽은 두 갈래 머리와 볼의 점이 그대로 보입니다.';
+ notes[2]='별을 가까이 끌면 오른쪽 모아가 새 얼굴을 유지한 채 별 쪽으로 손을 뻗습니다. 손을 떼면 같은 모습으로 돌아옵니다.';
+}
 const cache={},range=$('input'),play=$('#play'),speed=$('#speed');
 async function load(key){
  const [records,bytes]=await Promise.all(['json','bin'].map(async ext=>{
@@ -68,11 +83,12 @@ function start(){pause();if(t>=end)draw(0);last=performance.now();play.textConte
 async function select(i){
  pause();const n=++seq;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  document.body.classList.toggle('room',i===3);$('#controls').hidden=true;
+ $('#hug').hidden=!single||i!==1;$('#hug').onclick=()=>{pause();draw(1460)};
  $('#note').textContent=notes[i];if(i===3)return;
  const cue=[1100,150,750][i];$('#cue').textContent=['1.10초 · 양팔 보기','0.15초 · 배지 보기','0.75초 · 손을 뗀 직후'][i];$('#cue').onclick=()=>{pause();draw(cue)};
  const key=['wave','gold','drag'][i];
  try{
- const data=await (cache[key]??=Promise.all([load(key+0),load(key+1)]));
+ const data=await (cache[key]??=Promise.all(versions.map(id=>load(key+id))));
  if(n!==seq)return;
  tracks=data;end=Math.max(...tracks.map(list=>list.at(-1).t));range.max=end;$('#controls').hidden=false;
  if(matchMedia('(prefers-reduced-motion: reduce)').matches)draw(cue);else{draw(0);start()}
@@ -82,5 +98,5 @@ buttons.forEach((b,i)=>b.onclick=()=>select(i));
 range.oninput=()=>{pause();draw(+range.value)};play.onclick=()=>raf?pause():start();
 $('#restart').onclick=()=>{draw(0);start()};
 speed.onclick=()=>{rate=rate===1?.5:1;speed.setAttribute('aria-pressed',rate===.5)};
-document.onvisibilitychange=()=>{if(document.hidden)pause()};select(0);
+document.onvisibilitychange=()=>{if(document.hidden)pause()};select(single?1:0);
 </script></body></html>
