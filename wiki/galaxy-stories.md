@@ -22,7 +22,7 @@
 | 레벨별 장식 | [이야기 보상](#gal-reward) |
 | 100편 전문 | [이야기 원고](galaxy-story-texts.md) |
 | 문장을 바꿀 때 | [원고를 고칠 때](#gal-write) |
-| 이전 기준과 초안 | [달라진 점](#gal-changes) · [이야기 이력](galaxy-stories-history.md) |
+| 이전 기준과 초안 | [달라진 점](#gal-changes) · [이야기 이력](galaxy-stories-history.md) · [100편 전수 검토](galaxy-story-review-20261213.md) |
 
 레벨을 올리는 비용은 [재화와 모험](currency-adventure.md), 화면 배치는 [은하계 성장과 공간](design/screens.md#screen-galaxy)에 있다. [작은 쉼터의 기억](shelter-tutorial.md)은 레벨과 상관없는 초반 이야기다.
 
@@ -89,7 +89,7 @@
 
 1. 게임 파일을 고친 뒤 [이야기 원고](galaxy-story-texts.md)에 같은 문장을 옮긴다. 게임에 나오는 문장이 기준이다.
 2. 별을 얻거나 설치물을 놓는 일처럼 하지 않았을 수도 있는 행동을 이미 한 일로 쓰지 않는다.
-3. 관측 노트에는 확인한 사실만 쓰고 자료 링크를 함께 고친다.
+3. 관측 노트에는 확인한 사실만 쓰고 자료 링크를 함께 고친다. 편마다 대조한 자료는 [근거 목록](galaxy-story-review-20261213.md#review-science)에 있다.
 4. 해금 레벨을 바꾸면 그 기능을 말하는 이야기도 확인한다. Lv.2~6, 8, 12, 15, 18, 25, 35, 45, 47, 55, 65, 75, 84, 85, 88, 91, 95가 해당한다. [편별 연결](galaxy-stories-history.md#revised-stories-20261213)
 
 `rooms.mjs`의 메인 이야기 본문은 읽기 화면 원고가 없을 때만 쓰는 예비 문장이다. 평소에는 보이지 않는다.

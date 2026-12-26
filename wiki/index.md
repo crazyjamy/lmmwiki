@@ -77,7 +77,7 @@
 
   다음 할 일의 추천 순서, 별의 부탁, 보상
 
-- [은하계 성장 이야기](galaxy-stories.md) · [원고 100편](galaxy-story-texts.md) · [이력](galaxy-stories-history.md)
+- [은하계 성장 이야기](galaxy-stories.md) · [원고 100편](galaxy-story-texts.md) · [이력](galaxy-stories-history.md) · [100편 전수 검토](galaxy-story-review-20261213.md)
 
   이야기가 열리는 때와 보상, 원고 고치는 순서
 
@@ -147,7 +147,7 @@
 
   버튼 문구, 도움말, 읽는 순서
 
-- [디자인 변경 기록](design/changelog.md) · [공개 은하계 디자인 12-13 기준](design/public-galaxy-20261212.md)
+- [디자인 변경 기록](design/changelog.md) · [은하계 디자인 12-13 기록](design/public-galaxy-20261212.md)
 
   날짜별 디자인 변경
 
@@ -169,7 +169,7 @@
 
   단계별 개선의 상태와 남은 확인
 
-- [은하계 성장 UX 점검](design/galaxy-growth-ux.md) · [이력](design/galaxy-growth-ux-history.md) · [은하계 이야기 전수 검토](galaxy-story-review-20261213.md)
+- [은하계 성장 UX 점검](design/galaxy-growth-ux.md) · [이력](design/galaxy-growth-ux-history.md)
 
   끝난 점검의 결과
 
@@ -183,6 +183,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
 - 2026-12-26 · [8-8 종합 검토](stellar-life-backlog.md#thread-8-8)에서 귀환 뒤 이름 회상과 통합 체험 범위를 정리했다. 다음은 9-1이다.
 - 2026-12-26 · [은하계 성장 UX 점검](design/galaxy-growth-ux.md)을 고친 것과 남은 확인 중심으로 다시 정리 · [1~8차 기록 분리](design/galaxy-growth-ux-history.md)
 - 2026-12-26 · [8-7 장기 비교](stellar-life-backlog.md#thread-8-7)에서 방문 시간, 탄생 횟수와 쉬었다 돌아온 날을 비교했다. 다음은 8-8이다.
@@ -192,6 +193,5 @@
 - 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
 - 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
 - 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
-- 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
