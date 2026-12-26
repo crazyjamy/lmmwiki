@@ -54,6 +54,7 @@
 
 ## 기간별 검증 기록
 
+- [차기 기획 9-4 7일 공백 후 복귀](sources-2026-12-21.md#stellar-9-4) · [9-5 인계](stellar-life-backlog.md#resume-9-5)
 - [차기 기획 9-3 하루 5분](sources-2026-12-21.md#stellar-9-3) · [9-4 인계](stellar-life-backlog.md#resume-9-4)
 - [차기 기획 9-2 기존 이용자의 30초](sources-2026-12-21.md#stellar-9-2) · [9-3 인계](stellar-life-backlog.md#resume-9-3)
 - [차기 기획 9-1 첫 5분과 첫 보관](sources-2026-12-21.md#stellar-9-1) · [9-2 인계](stellar-life-backlog.md#resume-9-2)
