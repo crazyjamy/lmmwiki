@@ -9,7 +9,7 @@
 은하계 레벨마다 한 편씩 열리는 이야기 100편의 해금, 읽기, 보상의 현재 기준.
 
 - 기준 날짜: 2026-12-25 · 공개 83 코드
-- 최종 수정일: 2026-12-25
+- 최종 수정일: 2026-12-26
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [이야기와 읽음 기록](https://github.com/crazyjamy/dustgame/blob/52efc69/web/galaxy-stories.mjs) · [보상](https://github.com/crazyjamy/dustgame/blob/52efc69/web/rooms.mjs) · [읽기 화면 원고](https://github.com/crazyjamy/dustgame/blob/52efc69/web/field-book.mjs). [대조 기록](sources-2026-12-21.md#galaxy-guide)
 
@@ -88,7 +88,7 @@
 | 시작 이야기 | `rooms.mjs` | `en-world.mjs` |
 
 1. 게임 파일을 고친 뒤 [이야기 원고](galaxy-story-texts.md)에 같은 문장을 옮긴다. 게임에 나오는 문장이 기준이다.
-2. 별을 얻거나 가구를 놓는 일처럼 하지 않았을 수도 있는 행동을 이미 한 일로 쓰지 않는다.
+2. 별을 얻거나 설치물을 놓는 일처럼 하지 않았을 수도 있는 행동을 이미 한 일로 쓰지 않는다.
 3. 관측 노트에는 확인한 사실만 쓰고 자료 링크를 함께 고친다.
 4. 해금 레벨을 바꾸면 그 기능을 말하는 이야기도 확인한다. Lv.2~6, 8, 12, 15, 18, 25, 35, 45, 47, 55, 65, 75, 84, 85, 88, 91, 95가 해당한다. [편별 연결](galaxy-stories-history.md#revised-stories-20261213)
 

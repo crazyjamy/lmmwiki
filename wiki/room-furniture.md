@@ -1,21 +1,23 @@
 ---
 분류: 게임 기획
 순서: 4
-메뉴: 방과 가구
+메뉴: 방과 설치물
 ---
 
-# 방과 가구
+# 방과 설치물
 
-은하계 크기와 확장, 가구 자리·수령·강화, 장식, 공간을 다룬다. 이 문서에는 현재 공개판 기준만 두고, 바뀐 과정은 [변경 이력](room-furniture-history.md)에 둔다.
+<a id="방과-가구"></a>
 
-- 기준 날짜: 2026-12-24 · [공개 81](release-history-2026-12.md#public81). [코드 대조](sources-2026-12-21.md#plan-history)
-- 최종 수정일: 2026-12-24
-- 출처: [방 코드](../raw/v1.4.1/source/rooms.mjs), [재화 코드](../raw/v1.4.1/source/economy.mjs), [가구 코드](../raw/v1.4.1/source/furniture.mjs), [추가 가구 데이터](../raw/v1.4.1/source/furniture-extra.mjs), [변경 요청 맥락](../raw/2026-11-18-context-excerpt.md)
-- 상태: v1.4.1 구현은 코드 확인. v1.9.4 배포본에서 확장 구현을 확인했습니다. 아래 10종 표는 v1.4.1 이력입니다.
+은하계 크기와 확장, 설치물 자리·수령·강화, 장식, 공간을 다룬다. 이 문서에는 현재 공개판 기준만 두고, 바뀐 과정은 [변경 이력](room-furniture-history.md)에 둔다. 예전 문서 이름은 ‘방과 가구’다. 지난 기록의 ‘가구’는 지금의 설치물이다([물건을 부르는 말](design/principles.md#copy-left)).
+
+- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86). [코드 대조](sources-2026-12-21.md#room-rename)
+- 최종 수정일: 2026-12-26
+- 출처: [방 코드](../raw/v1.4.1/source/rooms.mjs), [재화 코드](../raw/v1.4.1/source/economy.mjs), [설치물 코드](../raw/v1.4.1/source/furniture.mjs), [추가 설치물 데이터](../raw/v1.4.1/source/furniture-extra.mjs), [변경 요청 맥락](../raw/2026-11-18-context-excerpt.md)
+- 상태: v1.4.1 구현은 코드 확인. v1.9.4 배포본에서 확장 구현을 확인했습니다. v1.4.1의 10종 표는 [변경 이력](room-furniture-history.md#가구-10종--최대-5단계--v141)에 있습니다.
 
 <a id="current-preview"></a>
 
-## 현재 기준 · 2026-12-24 · 공개 81
+## 현재 기준 · 2026-12-26 · 공개 86
 
 공개판에 들어간 규칙만 모았다. 각 줄의 링크가 근거가 되는 변경 이력이다. 채널별 배포 상태는 [저장과 배포](save-release.md#current-preview)를 따른다.
 
@@ -27,17 +29,19 @@
 - 은하계 레벨에 따라 지평선이 달라진다([공개 70](release-history-2026-12.md#public70) · [화면 기준](design/color.md#color-sky)).
 - Lv.6에 도달한 별은 홈에서 75% 크기로 보인다([12-07 공개 반영](room-furniture-history.md#home-star-size)).
 
-### 가구 자리와 수령
+<a id="가구-자리와-수령"></a>
 
-- 일반 가구 20종과 제작 가구 3종이 가구 자리를 함께 쓴다. 자리는 Lv.1의 2개에서 Lv.100의 23개까지 늘고, 별 자리·테마 장식·귀가의 별모빌·가구에 붙이는 장식은 자리를 쓰지 않는다([12-12 2단계 공개](room-furniture-history.md#furniture-slots)).
+### 설치물 자리와 수령
+
+- 일반 설치물 20종과 제작 설치물 3종이 설치물 자리를 함께 쓴다. 자리는 Lv.1의 2개에서 Lv.100의 23개까지 늘고, 별 자리·테마 장식·귀가의 별모빌·설치물에 붙이는 장식은 자리를 쓰지 않는다([12-12 2단계 공개](room-furniture-history.md#furniture-slots)).
 - 빈자리가 있으면 나리 임무 수령과 도안 제작 때 자동으로 놓이고, 가득 차면 보관된다. 보관 중에는 효과가 쉰다([12-12 2단계 공개](room-furniture-history.md#furniture-slots)).
 - 태양풍 감지기의 기본 자리는 새 별 만나기 위 하늘이다. 직접 옮긴 자리는 유지한다([공개 59](release-history-2026-12.md#public59)).
 - 작은 상점의 제작 버튼은 빈자리에 따라 ‘제작하고 놓기’ 또는 ‘제작 후 보관’이다. 보관함 → 보유 설치물에서 보관과 다시 놓기를 한다([5-1 공개판](room-furniture-history.md#shelf-51)).
-- 가구마다 해금에 필요한 은하계 최소 레벨과 임무가 있다([12-12 3.5단계 공개](room-furniture-history.md#balance35) · [나리의 미션](nari-missions.md#current-preview)).
+- 설치물마다 해금에 필요한 은하계 최소 레벨과 임무가 있다([12-12 3.5단계 공개](room-furniture-history.md#balance35) · [나리의 미션](nari-missions.md#current-preview)).
 
 ### 강화
 
-- 가구는 Lv.1~10이다. 강화마다 필요한 은하계 레벨이 있고(Lv.2 강화는 은하계 Lv.3부터), 일반 가구 한 종의 총 강화비는 39,350골드, 제작 가구는 900골드다([12-12 3.5단계 공개](room-furniture-history.md#balance35)).
+- 설치물은 Lv.1~10이다. 강화마다 필요한 은하계 레벨이 있고(Lv.2 강화는 은하계 Lv.3부터), 일반 설치물 한 종의 총 강화비는 39,350골드, 제작 설치물은 900골드다([12-12 3.5단계 공개](room-furniture-history.md#balance35)).
 - 강화 전에 현재 효과와 다음 레벨 효과, 비용과 부족액을 비교해 본다([5-2 공개판](room-furniture-history.md#upgrade-52)).
 
 ### 장식
@@ -47,8 +51,8 @@
 
 ### 공간과 장기 콘텐츠
 
-- Lv.10 별빛 공방과 공간 분리(매 10레벨마다 무료 공간 1개, Lv.100에 총 11공간), 공간별 꾸미기, Lv.30 손님, Lv.90 나만의 별자리, Lv.100 완성 이야기와 귀가의 은하수 장식은 12-12 통합 공개에 들어갔다([5-12 통합 공개](log-2026-12-11.md#public-integrated-20261212) · [게임 개요](overview.md#current-preview)). 공간이 늘어도 가구·별 한도와 재화는 공간별로 늘지 않는다([이전 기준](room-furniture-history.md#room-baseline-20261212)).
-- 별을 옮길 때 배치된 선호 가구와 위치를 확인하고, 다른 공간의 선호 가구 곁에 놓으면 그 공간으로 이동한다([5-4 공개판](room-furniture-history.md#zones-54)).
+- Lv.10 별빛 공방과 공간 분리(매 10레벨마다 무료 공간 1개, Lv.100에 총 11공간), 공간별 꾸미기, Lv.30 손님, Lv.90 나만의 별자리, Lv.100 완성 이야기와 귀가의 은하수 장식은 12-12 통합 공개에 들어갔다([5-12 통합 공개](log-2026-12-11.md#public-integrated-20261212) · [게임 개요](overview.md#current-preview)). 공간이 늘어도 설치물·별 한도와 재화는 공간별로 늘지 않는다([이전 기준](room-furniture-history.md#room-baseline-20261212)).
+- 별을 옮길 때 배치된 선호 설치물과 위치를 확인하고, 다른 공간의 선호 설치물 곁에 놓으면 그 공간으로 이동한다([5-4 공개판](room-furniture-history.md#zones-54)).
 - Lv.100에서는 성장 지도에서 보유 설치물 탭을 열어 남은 강화를 한다([6-5 공개](design/screens-history.md#economy-63)).
 
 ### 검토 중 · 미확정

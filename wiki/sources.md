@@ -9,7 +9,7 @@
 문서의 내용이 어떤 자료와 확인에서 나왔는지 찾는 곳이다.
 
 - 기준 날짜: 2026-12-25
-- 최종 수정일: 2026-12-25
+- 최종 수정일: 2026-12-26
 - 출처: 아래 원본 자료와 기간별 검증 기록
 
 | 찾는 것 | 이동 |
@@ -28,7 +28,8 @@
 | 문서 | 대조한 날 |
 | --- | --- |
 | [게임 개요](overview.md) | [12-25](sources-2026-12-21.md#overview-guide) |
-| [별 수집과 성장](dust-growth.md), [방과 가구](room-furniture.md), [재화와 모험](currency-adventure.md), [저장과 배포](save-release.md) | [12-24](sources-2026-12-21.md#plan-history) |
+| [별 수집과 성장](dust-growth.md), [재화와 모험](currency-adventure.md), [저장과 배포](save-release.md) | [12-24](sources-2026-12-21.md#plan-history) |
+| [방과 설치물](room-furniture.md) | [12-26](sources-2026-12-21.md#room-rename) |
 | [나리의 미션](nari-missions.md) | [12-25](sources-2026-12-21.md#nari-guide) |
 | [은하계 성장 이야기](galaxy-stories.md) | [12-25](sources-2026-12-21.md#galaxy-guide) |
 | [별자리 이야기](monthly-constellations.md) | [12-25](sources-2026-12-21.md#sky-guide) |
