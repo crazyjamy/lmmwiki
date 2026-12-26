@@ -43,7 +43,6 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | 2026-12-24 | 수집·별자리·나리 임무·모험·엽서를 유지하면서 소수 육성 시안의 교감과 행동을 연결한다. 기존 공간의 화면 밀집과 기기 부하를 따로 측정하고 보유 제한 없이 개선할 수 있는지 검토한다. | [5-11 종합 판단](stellar-life-backlog.md#thread-5-11) · [차기 백로그](stellar-life-backlog.md) · [실험 자료](sources-2026-12-21.md#stellar-playtest) · [전체 근거](open-questions-history.md#proposal-refs) | 검토 대기 |
 | 2026-12-24 | 한 은하계에서 소수의 별과 생활하고, 방문과 도감을 통해 다른 종을 만나며 반복 돌봄 부담을 줄이는 안을 검토한다. 현행 정책은 유지한다. | [차기 백로그](stellar-life-backlog.md) · [비교 자료](sources-2026-12-21.md#stellar-life-20261224) | 검토 대기 |
 | 2026-12-23 | 같은 위치의 수령 대상이 다른 별로 바뀔 때 다음 입력을 짧게 보류하는 안을 비교한다. 다른 위치의 버튼과 교감 답례는 기존 입력을 유지한다. | [3-41 연속 입력](sources-2026-12-21.md#room341) · [3-42 테스트판 비교](sources-2026-12-21.md#room342) | 검토 대기 |
-| 2026-12-21 | 성장 지도에서 Lv.100과 최고 단계 도달을 알리는 중복 문구를 한 번만 표시한다. | [12-19 design · skyEnd](sources-2026-12-21.md#play1221-input) | 검토 대기 |
 | 2026-12-21 | 성장 지도와 상점에 다음 확장까지 부족한 골드, 예상 접속 횟수와 30분 적립 상한에 닿은 별 수를 표시한다. | [12-21 balance · UX-cand-1](sources-2026-12-21.md#play1221-input) | 검토 대기 |
 | 2026-12-21 | Lv.100 이후 남는 골드와 반짝이로 생산량과 도감 완성에 영향이 없는 영구 외형을 선택 구매할 수 있게 한다. | [12-21 balance · UX-cand-2](sources-2026-12-21.md#play1221-input) · [부탁 보상 추정](sources-2026-12-21.md#balance1221-extra) | 검토 대기 |
 | 2026-12-21 | 장식이나 별자리 수집을 마친 뒤에는 오늘 선물에 필요한 탐험 1회만 추천하고 추가 파견은 선택임을 알린다. | [12-21 balance · UX-cand-3](sources-2026-12-21.md#play1221-input) · [원정 출발 화면](sources-2026-12-21.md#balance1221-extra) | 검토 대기 |
@@ -74,7 +73,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 
 | 검사 | 지금까지 확인한 범위 |
 | --- | --- |
-| iPhone과 Android 실기기 | [로드맵의 실기기 표](ux-roadmap.md#roadmap-left)에서 관리 |
+| iPhone과 Android 실기기 | [실기기 점검표](ux-roadmap.md#roadmap-device) 13개로 관리 |
 | 앱 실행 (Q8) | iOS는 [공개 72 시뮬레이터](release-history-2026-12.md#public72)까지. iPhone 앱, TestFlight, Android는 기록 없음 |
 | 복사 방지 | 공개 84의 PC Chrome에서 [글 복사와 우클릭 차단 확인](sources-2026-12-21.md#copy-guide). 실제 별명 창, 설치물 끌기, iPhone은 확인 필요 |
 | 배웅 엽서 50종의 한국어와 영어 감수 | 끝냈다는 기록을 찾지 못함. [12-11 요청](open-questions-history.md#farewell-open-review) |

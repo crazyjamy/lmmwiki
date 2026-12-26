@@ -1,0 +1,74 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세 요정 · 공개 87과 몸짓 검토안</title><link rel="stylesheet" href="public87.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101424;color:#f9f5ee;font:15px/1.55 system-ui,sans-serif;word-break:keep-all}
+main{max-width:1040px;margin:auto;padding:26px 20px}header,footer,.time,.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}header,footer,small,a{font-size:13px;color:#c1c9e0}h1{margin:20px 0 4px;letter-spacing:-1px;font-size:26px}p{margin:0;color:#c9cede}nav,.cast{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:18px 0}button{font:inherit;border:1px solid #414960;color:inherit;background:#242b41;padding:8px;border-radius:12px;cursor:pointer;min-height:44px}button[aria-pressed=true]{background:#ffdda7;color:#312135;border-color:#ffdda7;font-weight:650}button:hover{border-color:#ffdda7}
+.cast{grid-template-columns:repeat(3,1fr)}article{background:linear-gradient(#222944,#1a2037);border-radius:18px;padding:14px 6px;text-align:center}h2{font-size:18px;margin:0 0 10px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:5px}.pair>div+div{border-left:1px solid #373f58}svg{display:block;overflow:visible;width:100%;height:100%}.big{width:88%;aspect-ratio:56/52;margin:24px auto 10px}.mini{width:52px;height:52px;margin:0 auto}article p{margin:13px auto 4px;color:#ffdda7;font-size:14px}.time{margin:15px 0}input{flex:1;min-width:0;accent-color:#ffca8c;height:30px}output{font-variant-numeric:tabular-nums}.controls{justify-content:flex-start}footer{margin-top:20px;border-top:1px solid #343b52;padding-top:14px}a{color:#ffdda7}
+@media(max-width:740px){main{padding:14px 12px}nav{grid-template-columns:repeat(4,1fr)}.cast{grid-template-columns:1fr}.big{max-width:155px}h1{font-size:21px}.controls button{flex:1;padding:7px 4px;font-size:13px}nav button{padding:6px 2px}}
+</style>
+<main><header><a href="../../wiki/design/fairies-motion-history.html#svg-87">← 1단계 대조 기록</a><span>2026.12.26 · SVG</span></header>
+<h1>세 요정의 표정과 몸짓</h1><p>왼쪽은 공개 87의 정지 표정, 오른쪽은 위키의 3.2초 몸짓입니다. 아래 작은 그림은 52px입니다.</p>
+<nav aria-label="몸짓 선택"></nav>
+<div class="cast"></div>
+<div class="controls" id="exchange"><span>인사 길이 검토</span><button data-pair="0" aria-pressed="false">모아 → 루미</button><button data-pair="1" aria-pressed="false">모아 → 나리</button><button data-pair="-1" aria-pressed="true">함께 보기</button></div>
+<p id="timing" style="font-size:13px;margin:8px 0">모두 동시에 시작합니다. 인사 예시를 고르면 0.84초 뒤 상대가 화답합니다.</p>
+<div class="time"><input aria-label="검토안 재생 위치" type="range" min="0" max="3200" step="1"><output></output></div>
+<div class="controls"><button id="pause">재생</button><button id="again">처음부터</button><button id="slow" aria-pressed="false">0.35배속</button><button id="loop" aria-pressed="true">반복</button></div>
+<footer><span>인사는 평온한 기본 원화와 비교합니다. 왼쪽에는 게임의 보상·대기 애니메이션이 포함되지 않습니다.</span><a href="../guide-gestures/index.html?v=light-1">검토안 열기 ↗</a></footer></main>
+<script src="public87.js"></script>
+<script>
+const slots=[['모아','large','tiny'],['루미','moon','moonMini'],['나리','planet','planetMini']]
+slots.forEach(([name,big,mini],i)=>{
+ document.querySelector('.cast').insertAdjacentHTML('beforeend',`<article><h2>${name}</h2><div class="pair"><div class="dust-room"><small>공개 87</small><div class="big">${originals[i][0]}</div><div class="mini">${originals[i][1]}</div></div><div><small>몸짓 검토안</small><div id="${big}" class="big"></div><div id="${mini}" class="mini"></div></div></div><p></p></article>`)
+})
+</script>
+<script src="../guide-gestures/companions.js?v=light-1"></script><script src="../moa-gestures/moa.js?v=light-1"></script>
+<script>
+function syncPose(){
+ run(false);ms=actions[selected][4];draw(ms)
+ document.querySelectorAll('.dust-room svg').forEach(svg=>showMood(svg,actions[selected][3]))
+ document.querySelectorAll('article p').forEach((p,j)=>p.textContent=[actions[selected][1],...descriptions[selected]][j])
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',syncPose))
+syncPose()
+let partner=-1
+const baseRun=run,baseDraw=draw
+function pairDraw(time){
+ const t=time/1000,reply=Math.max(0,t-.84)
+ drawMoa(Math.min(3.2,t),0)
+ for(let i=0;i<2;i++)drawCompanions(i===partner?reply:0,0,i===partner?1-.95*pulse(reply,2.98,.085):1,i)
+ $('input').value=time
+ $('output').value=t.toFixed(2)+' / 4.04초'
+}
+function pairTick(now){
+ if(last)ms+=Math.min(80,now-last)*(slow?.35:1)
+ last=now
+ if(ms>=4040){
+  if(loop)ms%=4040
+  else{ms=4040;pairDraw(ms);return run(false)}
+ }
+ pairDraw(ms);frame=requestAnimationFrame(pairTick)
+}
+draw=function(time){if(partner<0)baseDraw(time);else pairDraw(time)}
+run=function(play){
+ if(partner<0)return baseRun(play)
+ cancelAnimationFrame(frame);last=0;paused=!play
+ $('#pause').textContent=paused?'재생':'일시정지'
+ if(play)frame=requestAnimationFrame(pairTick)
+}
+function setPartner(id){
+ partner=id
+ $('input').max=id<0?3200:4040
+ document.querySelectorAll('[data-pair]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.pair===id)))
+ $('#timing').textContent=id<0?'세 요정이 함께 시작합니다.':'시간 배치 예시 · 모아 0~3.20초 · '+['루미','나리'][id]+' 0.84~4.04초 · 실제 게임 적용 전'
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>setPartner(-1),true))
+for(const b of document.querySelectorAll('[data-pair]'))b.onclick=()=>{
+ run(false);setPartner(+b.dataset.pair)
+ if(partner<0){syncPose();return}
+ choose(0);syncPose()
+ document.querySelectorAll('article p').forEach((p,i)=>{if(i>0&&i!==partner+1)p.textContent='대기'})
+ ms=reduced.matches?1560:0;draw(ms);run(!reduced.matches)
+}
+$('#pause').onclick=()=>{if(ms>=+$('input').max)ms=0;run(paused)}
+</script></html>

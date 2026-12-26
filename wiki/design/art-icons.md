@@ -184,7 +184,7 @@
 ## 확인할 것
 
 - 32가지 감정 전체를 공개판에서 눈으로 확인한 기록이 없다.
-- 장식의 선택, 제작, 재접속을 휴대폰 실기기에서 확인한 기록이 없다.
+- 장식의 선택, 제작, 재접속을 휴대폰 실기기에서 확인한 기록이 없다. [실기기 점검표](../ux-roadmap.md#roadmap-device)의 10번이다.
 - 별마다 다른 [눈과 입](art-icons-history.md#individual-faces), [고유 재질](art-icons-history.md#star-material-guide), [표정 6쌍](art-icons-history.md#face-variants-21)은 위키 검토안이다. 게임에 넣을지 정하지 않았다.
 
 <a id="art-changes"></a>

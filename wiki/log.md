@@ -26,6 +26,14 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 [단일 HTML](../raw/2026-12-26-stellar-9-6/sky.html)에서 마지막 관측 후에도 두 로제타가 각자 놀이와 책갈피를 간직하는지 확인했다. 같은 방향으로 놀 때 구분하기 쉽도록 목록에 글 제목을 넣었다. 9단계 시안 검토를 마치고 [10-1 인계](stellar-life-backlog.md#resume-10-1)를 추가했다. 실제 이용자 검증과 채택 결정은 남아 있다. 게임 코드 수정·배포 없음.
 
+## 2026-12-26 · 세 요정 SVG 몸짓 개선 1단계
+
+[공개 87과 검토안 비교](design/fairies-motion-history.md#svg-87)에 세 요정의 8종과 재생 길이 보존 기준을 기록했다. 모아와 루미·나리의 4.04초 인사 예시도 추가했다. [검사 범위](sources-2026-12-21.md#svg-87) · 게임 변경과 배포는 없었다.
+
+## 2026-12-26 · 주간 UX 로드맵의 실기기 점검표
+
+[주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 여러 문서에 흩어진 실기기 확인을 [점검표](ux-roadmap.md#roadmap-device) 하나로 모았다. 성장 지도의 Lv.100 문구 제안은 프로젝트 담당자 결정으로 [닫았다](open-questions-history.md#proposals-decided). 게임은 바꾸지 않았다. [대조 기록](sources-2026-12-21.md#roadmap87)
+
 ## 2026-12-26 · 모아의 Blender 재질 연구와 적용 보류
 
 [요정 원화 이력](design/fairies-art-history.md#moa-blender)에 비교 시안과 [측정 근거](sources-2026-12-21.md#moa-blender)를 보존했다. [차기 기획 백로그](stellar-life-backlog.md#moa-blender)에 재검토 조건을 남겼다. 게임 수정·배포는 없었다.
