@@ -15,6 +15,15 @@
 
 ## 12월 21일부터
 
+<a id="public90"></a>
+
+### 2026-12-26 · 공개 90 · 마지막 관측 엽서 문구
+
+프로젝트 담당자 승인으로 [엽서 문구 수정](open-questions-history.md#proposals-decided)을 공개판에 올렸다. 2026-12-11부터 받은 엽서의 앞면에 별마다 써 둔 한마디가 나온다. 구상성단의 한국어 노트, 소행성의 영어 제목, 출처 네 곳도 고쳤다. 엽서를 받는 조건, 뒷면, 저장은 바뀌지 않는다. [바뀐 범위](sources-2026-12-21.md#farewell-copy-test)
+
+- [테스트 2f65edd](https://github.com/crazyjamy/dustgame/commit/2f65edd52ca7b062258e2d98853fac328a38b8e2)만 git cherry-pick -x로 옮겼다. 테스트판의 요정 몸짓 변경은 넣지 않았다. [기능 d963ae5](https://github.com/crazyjamy/dustgame/commit/d963ae5dab9f57452558677358b9d5c15a3bc2eb) · [배포 f8baacc](https://github.com/crazyjamy/dustgame/commit/f8baacc2669ae83223f3ec7e67c9ac001077a1f5) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51906180502) · 빌드 `1.13.81-d963ae5d-public.90` · 화면 진입점 캐시에 `letter90` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public90) · [테스트판 이력 병합 4fc519d](https://github.com/crazyjamy/dustgame/commit/4fc519d93348142bb8e70caa47565f83fe7aab05). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public89"></a>
 
 ### 2026-12-26 · 공개 89 · 탐험 출발 안내
