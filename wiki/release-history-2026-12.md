@@ -10,10 +10,19 @@
 공개판에 올린 변경의 커밋, 빌드, 검사, 테스트판 병합을 배포별로 적는다. 무엇이 언제 바뀌었는지는 [배포 이력](release-history.md)의 목록에서 먼저 찾는다. 제목을 누르면 본문이 열린다.
 
 - 기준 날짜: 항목별 표기. ‘현재’, ‘최신 공개’, ‘미확인’은 기록 당시의 상태다.
-- 최종 수정일: 2026-12-25
+- 최종 수정일: 2026-12-26
 - 출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 [배포 이력](release-history.md)에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 [11월 배포 기록](release-history-2026-11.md)에 있다.
 
 ## 12월 21일부터
+
+<a id="public87"></a>
+
+### 2026-12-26 · 공개 87 · 별자리 ‘더 보기’ 버튼과 별 도감 간격 (QA-035·QA-036)
+
+프로젝트 담당자 승인으로 [QA-035](qa-2026-12.md#closed-qa-035-2026-12-26)와 [QA-036](qa-2026-12.md#closed-qa-036-2026-12-26) 수정을 테스트판과 공개판에 함께 올렸다. 별자리 전체 일정의 ‘더 보기’ 버튼 두 개를 큰 행동(48px·14px)으로 맞추고, 별 도감의 ‘아직 만나지 못한 별’ 제목을 위 카드와 24px 띄웠다. 문구, 동작, 저장은 바뀌지 않는다.
+
+- [테스트 00059e2](https://github.com/crazyjamy/dustgame/commit/00059e285c965effcc17276269fc7b8bb65f9826)를 git cherry-pick -x로 옮겼다. [기능 443ebf0](https://github.com/crazyjamy/dustgame/commit/443ebf0097633848750bc290b863c9210e4e07b2) · [배포 820ffaa](https://github.com/crazyjamy/dustgame/commit/820ffaacd3f482afbd683ce6122fe230d67a1225) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51881723088) · 빌드 `1.13.81-443ebf00-public.87` · `collection-layout.css` 캐시에 `qa036p87`, 화면 진입점 캐시에 `qa035` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public87) · [테스트판 이력 병합 f4433e9](https://github.com/crazyjamy/dustgame/commit/f4433e9cb5f9d628bc2c953f0c029f582f101afd). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
 
 <a id="public86"></a>
 

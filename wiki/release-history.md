@@ -8,8 +8,8 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-25 · 공개 86
-- 최종 수정일: 2026-12-25
+- 기준 날짜: 2026-12-26 · 공개 87
+- 최종 수정일: 2026-12-26
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
 | 찾는 것 | 이동 |
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [87](release-history-2026-12.md#public87) | 별자리 ‘더 보기’ 버튼과 별 도감 구역 간격 | 12-26 · [820ffaa](https://github.com/crazyjamy/dustgame/commit/820ffaa) |
 | [86](release-history-2026-12.md#public86) | ‘설치물’ 용어 통일 | 12-25 · [5a01264](https://github.com/crazyjamy/dustgame/commit/5a01264) |
 | [85](release-history-2026-12.md#public85) | 엽서 위치 안내와 맞춤법 | 12-25 · [1b24e60](https://github.com/crazyjamy/dustgame/commit/1b24e60) |
 | [84](release-history-2026-12.md#public84) | 반짝이 장식 효과 끄기 | 12-25 · [f3062e3](https://github.com/crazyjamy/dustgame/commit/f3062e3) |

@@ -17,9 +17,9 @@
 <main><h1 id="컴포넌트와-패턴">컴포넌트와 패턴</h1>
 <p>버튼, 카드, 이야기 목록, 팝업을 새로 만들거나 고칠 때 보는 기준이다. 화면마다 무엇을 보여 줄지는 <a href="screens.html">화면별 기준</a>, 색과 간격 값은 <a href="tokens.html">토큰</a>을 따른다.</p>
 <ul>
-<li>기준 날짜: 2026-12-26 · <a href="../release-history-2026-12.html#public86">공개 86</a></li>
+<li>기준 날짜: 2026-12-26 · <a href="../release-history-2026-12.html#public87">공개 87</a></li>
 <li>최종 수정일: 2026-12-26</li>
-<li>출처: 게임 저장소의 <a href="https://github.com/crazyjamy/dustgame/blob/5a01264/COMPONENT-GUIDE.md">컴포넌트 가이드</a>와 공개판 코드 · <a href="../sources-2026-12-21.html#design86">대조 기록</a></li>
+<li>출처: 게임 저장소의 <a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/COMPONENT-GUIDE.md">컴포넌트 가이드</a>와 공개판 코드 · <a href="../sources-2026-12-21.html#design86">대조 기록</a></li>
 </ul>
 <p><a id="current-preview"></a></p>
 <div class="table-wrap"><table>
@@ -34,42 +34,42 @@
 <tr>
 <td>버튼</td>
 <td><a href="#comp-buttons">색과 크기</a> · <a href="#card-footer-action">카드 하단 버튼</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/action-surfaces.css">action-surfaces.css</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/action-surfaces.css">action-surfaces.css</a></td>
 </tr>
 <tr>
 <td>카드와 목록</td>
 <td><a href="#comp-cards">표면과 글자 역할</a> · <a href="#comp-records">펼치기</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/card-surfaces.css">card-surfaces.css</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css">card-surfaces.css</a></td>
 </tr>
 <tr>
 <td>이야기</td>
 <td><a href="#comp-story">목록과 읽기 화면</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/story-timeline.mjs">story-timeline.mjs</a> · <a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/story-reader-controls.mjs">story-reader-controls.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-timeline.mjs">story-timeline.mjs</a> · <a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-reader-controls.mjs">story-reader-controls.mjs</a></td>
 </tr>
 <tr>
 <td>엽서, 단서, 도안, 필터</td>
 <td><a href="#journal-components">공통 렌더러</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/journal-components.mjs">journal-components.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/journal-components.mjs">journal-components.mjs</a></td>
 </tr>
 <tr>
 <td>탭과 입력</td>
 <td><a href="#comp-tabs">탭, 필터, 키보드</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs">dust.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs">dust.mjs</a></td>
 </tr>
 <tr>
 <td>팝업</td>
 <td><a href="#comp-popup">크기와 이동</a> · <a href="#settings-action-rows">설정</a> · <a href="#first-visit-guide">처음 안내</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/mobile-dialog.css">mobile-dialog.css</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/mobile-dialog.css">mobile-dialog.css</a></td>
 </tr>
 <tr>
 <td>알림과 보상</td>
 <td><a href="#comp-feedback">토스트, 보상 칩</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs">dust.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs">dust.mjs</a></td>
 </tr>
 <tr>
 <td>고친 뒤 확인</td>
 <td><a href="#comp-check">자동 검사</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/scripts/design-nightly.sh">design-nightly.sh</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/820ffaa/scripts/design-nightly.sh">design-nightly.sh</a></td>
 </tr>
 <tr>
 <td>바뀐 과정</td>
@@ -175,7 +175,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><code>full</code>은 너비만 바꾼다. 크기 클래스 없이 쓰면 높이가 43px에 그칠 수 있다. <a href="../release-history-2026-12.html#public83">공개 83에서 고친 일곱 곳</a></p>
+<p><code>full</code>은 너비만 바꾼다. 크기 클래스 없이 쓰면 높이가 43px에 그칠 수 있다. 공개 83에서 <a href="../release-history-2026-12.html#public83">일곱 곳</a>, 공개 87에서 <a href="../release-history-2026-12.html#public87">두 곳</a>을 고쳤다.</p>
 <p>터치에서는 올림 효과를 쓰지 않는다. 동작 줄이기나 시각 효과 끄기에서는 크기를 바꾸지 않는다. <a href="motion.html#move-press">누름 모션</a> · <a href="color.html#color-use">버튼 색</a></p>
 <p>재료나 재화를 쓰는 제작은 보상이 아니므로 파랑을 쓴다. 2026-12-25 프로젝트 담당자가 모은 별과 상점의 ‘제작하고 놓기’를 모두 파랑으로 정했다. <a href="../release-history-2026-12.html#public82">공개 82</a>부터 적용했다.</p>
 <p><a id="card-footer-action"></a></p>

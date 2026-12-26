@@ -8,22 +8,22 @@
 
 버튼, 카드, 이야기 목록, 팝업을 새로 만들거나 고칠 때 보는 기준이다. 화면마다 무엇을 보여 줄지는 [화면별 기준](screens.md), 색과 간격 값은 [토큰](tokens.md)을 따른다.
 
-- 기준 날짜: 2026-12-26 · [공개 86](../release-history-2026-12.md#public86)
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
 - 최종 수정일: 2026-12-26
-- 출처: 게임 저장소의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/5a01264/COMPONENT-GUIDE.md)와 공개판 코드 · [대조 기록](../sources-2026-12-21.md#design86)
+- 출처: 게임 저장소의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/820ffaa/COMPONENT-GUIDE.md)와 공개판 코드 · [대조 기록](../sources-2026-12-21.md#design86)
 
 <a id="current-preview"></a>
 
 | 만들 것 | 이동 | 게임 코드 |
 | --- | --- | --- |
-| 버튼 | [색과 크기](#comp-buttons) · [카드 하단 버튼](#card-footer-action) | [action-surfaces.css](https://github.com/crazyjamy/dustgame/blob/5a01264/web/action-surfaces.css) |
-| 카드와 목록 | [표면과 글자 역할](#comp-cards) · [펼치기](#comp-records) | [card-surfaces.css](https://github.com/crazyjamy/dustgame/blob/5a01264/web/card-surfaces.css) |
-| 이야기 | [목록과 읽기 화면](#comp-story) | [story-timeline.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/story-timeline.mjs) · [story-reader-controls.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/story-reader-controls.mjs) |
-| 엽서, 단서, 도안, 필터 | [공통 렌더러](#journal-components) | [journal-components.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/journal-components.mjs) |
-| 탭과 입력 | [탭, 필터, 키보드](#comp-tabs) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs) |
-| 팝업 | [크기와 이동](#comp-popup) · [설정](#settings-action-rows) · [처음 안내](#first-visit-guide) | [mobile-dialog.css](https://github.com/crazyjamy/dustgame/blob/5a01264/web/mobile-dialog.css) |
-| 알림과 보상 | [토스트, 보상 칩](#comp-feedback) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs) |
-| 고친 뒤 확인 | [자동 검사](#comp-check) | [design-nightly.sh](https://github.com/crazyjamy/dustgame/blob/5a01264/scripts/design-nightly.sh) |
+| 버튼 | [색과 크기](#comp-buttons) · [카드 하단 버튼](#card-footer-action) | [action-surfaces.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/action-surfaces.css) |
+| 카드와 목록 | [표면과 글자 역할](#comp-cards) · [펼치기](#comp-records) | [card-surfaces.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css) |
+| 이야기 | [목록과 읽기 화면](#comp-story) | [story-timeline.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-timeline.mjs) · [story-reader-controls.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-reader-controls.mjs) |
+| 엽서, 단서, 도안, 필터 | [공통 렌더러](#journal-components) | [journal-components.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/journal-components.mjs) |
+| 탭과 입력 | [탭, 필터, 키보드](#comp-tabs) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
+| 팝업 | [크기와 이동](#comp-popup) · [설정](#settings-action-rows) · [처음 안내](#first-visit-guide) | [mobile-dialog.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/mobile-dialog.css) |
+| 알림과 보상 | [토스트, 보상 칩](#comp-feedback) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
+| 고친 뒤 확인 | [자동 검사](#comp-check) | [design-nightly.sh](https://github.com/crazyjamy/dustgame/blob/820ffaa/scripts/design-nightly.sh) |
 | 바뀐 과정 | [변경 이력](components-history.md) | [옛 기준과 달라진 점](#component-changes) |
 
 모험 엽서와 별자리 완성 엽서의 모습은 [시각 예시](../../docs/design-examples/index.html#postcards)에서 볼 수 있다.
@@ -64,7 +64,7 @@
 | 마우스를 올림 | 면은 그대로, 글자만 95% | 면 색만 바뀜 |
 | 누름 | 크기는 그대로, 면 색만 바뀜 | 95%로 줄어듦 |
 
-`full`은 너비만 바꾼다. 크기 클래스 없이 쓰면 높이가 43px에 그칠 수 있다. [공개 83에서 고친 일곱 곳](../release-history-2026-12.md#public83)
+`full`은 너비만 바꾼다. 크기 클래스 없이 쓰면 높이가 43px에 그칠 수 있다. 공개 83에서 [일곱 곳](../release-history-2026-12.md#public83), 공개 87에서 [두 곳](../release-history-2026-12.md#public87)을 고쳤다.
 
 터치에서는 올림 효과를 쓰지 않는다. 동작 줄이기나 시각 효과 끄기에서는 크기를 바꾸지 않는다. [누름 모션](motion.md#move-press) · [버튼 색](color.md#color-use)
 

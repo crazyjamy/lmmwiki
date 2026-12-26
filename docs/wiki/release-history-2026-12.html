@@ -18,10 +18,18 @@
 <p>공개판에 올린 변경의 커밋, 빌드, 검사, 테스트판 병합을 배포별로 적는다. 무엇이 언제 바뀌었는지는 <a href="release-history.html">배포 이력</a>의 목록에서 먼저 찾는다. 제목을 누르면 본문이 열린다.</p>
 <ul>
 <li>기준 날짜: 항목별 표기. ‘현재’, ‘최신 공개’, ‘미확인’은 기록 당시의 상태다.</li>
-<li>최종 수정일: 2026-12-25</li>
+<li>최종 수정일: 2026-12-26</li>
 <li>출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 <a href="release-history.html">배포 이력</a>에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 <a href="release-history-2026-11.html">11월 배포 기록</a>에 있다.</li>
 </ul>
 <h2 id="12월-21일부터">12월 21일부터</h2>
+<p><a id="public87"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--공개-87--별자리-더-보기-버튼과-별-도감-간격-qa-035qa-036"><span class="heading-date">2026-12-26</span>공개 87 · 별자리 ‘더 보기’ 버튼과 별 도감 간격 (QA-035·QA-036)</h3></summary>
+<p>프로젝트 담당자 승인으로 <a href="qa-2026-12.html#closed-qa-035-2026-12-26">QA-035</a>와 <a href="qa-2026-12.html#closed-qa-036-2026-12-26">QA-036</a> 수정을 테스트판과 공개판에 함께 올렸다. 별자리 전체 일정의 ‘더 보기’ 버튼 두 개를 큰 행동(48px·14px)으로 맞추고, 별 도감의 ‘아직 만나지 못한 별’ 제목을 위 카드와 24px 띄웠다. 문구, 동작, 저장은 바뀌지 않는다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/00059e285c965effcc17276269fc7b8bb65f9826">테스트 00059e2</a>를 git cherry-pick -x로 옮겼다. <a href="https://github.com/crazyjamy/dustgame/commit/443ebf0097633848750bc290b863c9210e4e07b2">기능 443ebf0</a> · <a href="https://github.com/crazyjamy/dustgame/commit/820ffaacd3f482afbd683ce6122fe230d67a1225">배포 820ffaa</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/51881723088">Pages 성공</a> · 빌드 <code>1.13.81-443ebf00-public.87</code> · <code>collection-layout.css</code> 캐시에 <code>qa036p87</code>, 화면 진입점 캐시에 <code>qa035</code> 추가.</li>
+<li><a href="sources-2026-12-21.html#public87">공개 화면 확인</a> · <a href="https://github.com/crazyjamy/dustgame/commit/f4433e9cb5f9d628bc2c953f0c029f582f101afd">테스트판 이력 병합 f4433e9</a>. 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.</li>
+</ul>
+</details>
 <p><a id="public86"></a></p>
 <details class="history"><summary><h3 id="2026-12-25--공개-86--설치물-용어-통일"><span class="heading-date">2026-12-25</span>공개 86 · ‘설치물’ 용어 통일</h3></summary>
 <p>프로젝트 담당자 승인으로 게임 안의 ‘가구’를 모두 ‘설치물’로 바꿨다. 자리 수, 성장표, 공간 옮기기, 보관함과 상점, 안내 문장, 은하계 성장 이야기 10편이 해당한다. 영어 문구, 동작, 저장은 바뀌지 않는다. <a href="design/principles.html#copy-left">부르는 말</a></p>
