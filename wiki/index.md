@@ -19,9 +19,11 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 10-1 기능별 판단과 체험 검증 우선순위
+**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음 검토는 10-2 기존 저장 호환성과 예외 처리
 
-**[새 스레드에서 10-1 이어가기](stellar-life-backlog.md#resume-10-1)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 10-2 이어가기](stellar-life-backlog.md#resume-10-2)** · 다음 비교 조건과 작업 범위
+
+**[10-1 · 기능별 판단과 체험 검증 순서](stellar-life-backlog.md#thread-10-1)** · 첫 보관과 재회, 30초 종료부터 확인
 
 **[9-6 · 전종 성장 이후](stellar-life-backlog.md#thread-9-6)** · [두 로제타의 밤 HTML](../raw/2026-12-26-stellar-9-6/sky.html)
 
@@ -195,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.
 - 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
 - 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
 - 2026-12-26 · [주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 [실기기 점검표](ux-roadmap.md#roadmap-device) 추가 · [대조 기록](sources-2026-12-21.md#roadmap87)
@@ -204,8 +207,5 @@
 - 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
 - 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
 - 2026-12-26 · [은하계 성장 이야기](galaxy-stories.md), [게임 개요](overview.md), [확인할 사항](open-questions.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#overview86)
-- 2026-12-26 · [9-4 7일 공백 후 복귀](stellar-life-backlog.md#thread-9-4)에서 배치로 쓴 글과 함께한 놀이를 구분했다. 다음은 9-5다.
-- 2026-12-26 · [9-3 하루 5분](stellar-life-backlog.md#thread-9-3)에서 도감 단서와 두 친구의 놀이를 연결했다. 다음은 9-4다.
-- 2026-12-26 · [나리의 별빛 임무](nari-missions.md)와 [별자리 이야기](monthly-constellations.md)를 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#nari-sky86)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

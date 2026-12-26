@@ -56,6 +56,7 @@
 
 ## 기간별 검증 기록
 
+- [차기 기획 10-1 기능별 판단](sources-2026-12-21.md#stellar-10-1) · [10-2 인계](stellar-life-backlog.md#resume-10-2)
 - [차기 기획 9-6 전종 성장 이후](sources-2026-12-21.md#stellar-9-6) · [10-1 인계](stellar-life-backlog.md#resume-10-1)
 - [차기 기획 9-5 49종에서 50종](sources-2026-12-21.md#stellar-9-5) · [9-6 인계](stellar-life-backlog.md#resume-9-6)
 - [차기 기획 9-4 7일 공백 후 복귀](sources-2026-12-21.md#stellar-9-4) · [9-5 인계](stellar-life-backlog.md#resume-9-5)

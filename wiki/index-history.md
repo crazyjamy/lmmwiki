@@ -19,6 +19,9 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [9-4 7일 공백 후 복귀](stellar-life-backlog.md#thread-9-4)에서 배치로 쓴 글과 함께한 놀이를 구분했다. 다음은 9-5다.
+- 2026-12-26 · [9-3 하루 5분](stellar-life-backlog.md#thread-9-3)에서 도감 단서와 두 친구의 놀이를 연결했다. 다음은 9-4다.
+- 2026-12-26 · [나리의 별빛 임무](nari-missions.md)와 [별자리 이야기](monthly-constellations.md)를 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#nari-sky86)
 - 2026-12-26 · [9-2 기존 이용자의 30초](stellar-life-backlog.md#thread-9-2)에서 마지막 선택과 귀환한 별을 구분했다. 다음은 9-3이다.
 - 2026-12-26 · [저장과 배포](save-release.md)를 지금 절차와 기록 보호 중심으로 다시 정리 · [이전 전문](save-release-history.md#baseline86)
 - 2026-12-26 · [별 수집과 성장](dust-growth.md)과 [재화와 모험](currency-adventure.md)을 공개 86 기준으로 다시 정리 · [대조 기록](sources-2026-12-21.md#growth-economy86)
