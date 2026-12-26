@@ -47,6 +47,7 @@ EXTRA_NAV = [
 PAST_RECORDS = {
     'galaxy-story-review-20261213': 'wiki/galaxy-stories.md',
     'public-galaxy-20261212': 'wiki/design/screens.md',
+    'changelog': 'wiki/design/index.md',
 }
 
 

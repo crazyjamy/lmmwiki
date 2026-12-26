@@ -121,7 +121,7 @@
 
 - [디자인 변경 기록](design/changelog.md) · [은하계 디자인 12-13 기록](design/public-galaxy-20261212.md)
 
-  날짜별 디자인 변경
+  12월 18일까지의 지난 기록. 이후는 [변경 기록](log.md)
 
 ## 운영과 기록
 
@@ -155,6 +155,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · 새 디자인 변경은 [전체 변경 기록](log.md) 한 곳에 적기로 통일 · [디자인 변경 기록](design/changelog.md)은 지난 기록으로 분류
 - 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
 - 2026-12-26 · [은하계 성장 UX 점검](design/galaxy-growth-ux.md)을 고친 것과 남은 확인 중심으로 다시 정리 · [1~8차 기록 분리](design/galaxy-growth-ux-history.md)
 - 2026-12-26 · ‘방과 가구’ 문서 이름을 [방과 설치물](room-furniture.md)로 바꾸고 공개 86 기준으로 갱신
@@ -164,6 +165,5 @@
 - 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
 - 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
 - 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
-- 2026-12-25 · [공개 84 · 반짝이 장식 효과 끄기](release-history-2026-12.md#public84)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
