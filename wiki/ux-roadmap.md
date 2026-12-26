@@ -96,9 +96,8 @@
 | Lv.100 이후 남는 골드와 반짝이로 살 수 있는 영구 외형 | [10-7](currency-adventure-history.md#economy107) |
 | 다음 확장까지 부족한 골드와 예상 접속 횟수 표시 | 10단계 |
 | 수집을 마친 뒤에는 오늘 선물에 필요한 탐험 1회만 추천 | [8-6](ux-roadmap-history.md#ux-8-6), 10단계 |
-| 성장 지도에서 Lv.100 도달 문구를 한 번만 표시. 공개 87에서는 이미 한 번만 나와 닫을지 정하면 된다. | [13단계](ux-roadmap-history.md#ux13) |
 
-반복 탐험의 보상 조정([2-5](currency-adventure-history.md#repeat-economy-25))도 미확정이다. 소수의 별과 생활하는 새 방향은 [차기 기획 백로그](stellar-life-backlog.md)에서 따로 검토한다.
+반복 탐험의 보상 조정([2-5](currency-adventure-history.md#repeat-economy-25))도 미확정이다. 성장 지도의 Lv.100 문구 제안은 2026-12-26에 [닫았다](open-questions-history.md#proposals-decided). 소수의 별과 생활하는 새 방향은 [차기 기획 백로그](stellar-life-backlog.md)에서 따로 검토한다.
 
 ### 지켜볼 화면
 

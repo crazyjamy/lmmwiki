@@ -20,7 +20,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-26 · 주간 UX 로드맵의 실기기 점검표
 
-[주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 여러 문서에 흩어진 실기기 확인을 [점검표](ux-roadmap.md#roadmap-device) 하나로 모았다. 게임과 제안의 상태는 바꾸지 않았다. [대조 기록](sources-2026-12-21.md#roadmap87)
+[주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 여러 문서에 흩어진 실기기 확인을 [점검표](ux-roadmap.md#roadmap-device) 하나로 모았다. 성장 지도의 Lv.100 문구 제안은 프로젝트 담당자 결정으로 [닫았다](open-questions-history.md#proposals-decided). 게임은 바꾸지 않았다. [대조 기록](sources-2026-12-21.md#roadmap87)
 
 ## 2026-12-26 · 모아의 Blender 재질 연구와 적용 보류
 

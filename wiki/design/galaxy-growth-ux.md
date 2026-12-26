@@ -56,7 +56,7 @@
 | Android | 기록 없음 |
 | 바뀐 순서가 실제로 더 읽기 쉬운지 | 화면 관찰에서 나온 판단이다. 사용자 실험은 없다. |
 
-실기기 확인은 [실기기 점검표](../ux-roadmap.md#roadmap-device)에서 함께 관리한다. Lv.100 도착 문구를 한 번만 보이게 하는 제안은 [검토 대기](../open-questions.md#proposals)다.
+실기기 확인은 [실기기 점검표](../ux-roadmap.md#roadmap-device)에서 함께 관리한다. Lv.100 도착 문구를 한 번만 보이게 하는 제안은 이미 한 번만 나오는 것을 확인해 2026-12-26에 [닫았다](../open-questions-history.md#proposals-decided).
 
 <a id="gx-stages"></a>
 
