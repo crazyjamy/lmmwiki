@@ -197,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [요정 가이드](design/fairies.md)를 공개 92 모습으로 갱신 · [바뀐 원화](design/fairies-art-history.md#art92) · [대조 기록](sources-2026-12-21.md#fairy-guide92)
 - 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 테스트판에 추가 · [확인](sources-2026-12-21.md#repeat-star)
 - 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
 - 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
@@ -207,6 +208,5 @@
 - 2026-12-26 · [5단계 요정 교감과 보상](design/fairies-motion-history.md#fairy-events-5) · [테스트판 검증](sources-2026-12-21.md#fairy-events-5)
 - 2026-12-26 · 마지막 관측 엽서 50종의 한국어와 영어 [감수 결과](sources-2026-12-21.md#farewell-copy89) · [공개 90](release-history-2026-12.md#public90) 반영
 - 2026-12-26 · [4단계 루미·나리 몸짓 16종](design/fairies-motion-history.md#companions-4) · [세 요정 함께 재생](../docs/design-examples/fairy-gestures-stage4/index.html)
-- 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
