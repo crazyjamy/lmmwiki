@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+## 2026-12-26 · 주간 UX 로드맵의 실기기 점검표
+
+[주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 여러 문서에 흩어진 실기기 확인을 [점검표](ux-roadmap.md#roadmap-device) 하나로 모았다. 게임과 제안의 상태는 바꾸지 않았다. [대조 기록](sources-2026-12-21.md#roadmap87)
+
 ## 2026-12-26 · 디자인 기초와 문구 문서를 공개 87과 대조
 
 [디자인 가이드](design/index.md), [기초 토큰](design/tokens.md), [색상과 명도](design/color.md), [글자와 여백](design/type-spacing.md), [모션과 접근성](design/motion.md), [원화와 아이콘](design/art-icons.md), [화면 원칙과 문구](design/principles.md)의 기준을 공개 87로 맞췄다. 값은 바뀌지 않았다. [대조 기록](sources-2026-12-21.md#base87)

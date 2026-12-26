@@ -102,7 +102,7 @@
 | 다른 입력칸과 선택 상자 | 가능 | 막음 |
 | 그 밖의 화면 | 막음 | 막음 |
 
-이 기준을 요청하거나 승인한 기록은 찾지 못했다. [정할 것](../open-questions.md#oq-decide)에 남아 있다. iPhone에서 길게 누를 때의 동작은 **미확인**이다.
+이 기준을 요청하거나 승인한 기록은 찾지 못했다. [정할 것](../open-questions.md#oq-decide)에 남아 있다. iPhone에서 길게 누를 때의 동작은 **미확인**이다. [실기기 점검표](../ux-roadmap.md#roadmap-device)의 9번이다.
 
 <a id="copy-left"></a>
 
