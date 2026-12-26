@@ -19,9 +19,9 @@
 
 ## 차기 기획 시안
 
-**[게임성 개선 로드맵 · 5-10부터 10단계까지](stellar-life-backlog.md#stellar-plan-10)** · 다음은 첫 보관과 재회 체험
+**[게임성 개선 로드맵](stellar-life-backlog.md#stellar-plan-10)** · [11~12단계 통합 플레이 계획](stellar-life-backlog.md#plan-11)
 
-**[새 스레드에서 첫 보관과 재회 체험 이어가기](stellar-life-backlog.md#resume-review-play)** · 다음 비교 조건과 작업 범위
+**[새 스레드에서 11-1 시작하기](stellar-life-backlog.md#resume-11-1)** · 전체 게임성 재평가와 통합 시안 설계
 
 **[첫 기획 승인 검토안](stellar-life-backlog.md#approval-review)** · [방금 만난 친구 다시 찾기 A·B 시안](../raw/2026-12-26-stellar-approval/sky.html)
 
@@ -203,6 +203,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [11-1 인계](stellar-life-backlog.md#resume-11-1)에 기존 실험의 성과와 한계, 한 저장에서 이어지는 통합 플레이 검토 순서를 정리했다.
 - 2026-12-26 · [첫 승인 검토안](stellar-life-backlog.md#approval-review)에서 보관함 위치 안내와 첫 이야기 보조 버튼을 따로 평가했다. 채택 미정.
 - 2026-12-26 · [10-3 구현 순서와 회귀 계획](stellar-life-backlog.md#thread-10-3)에서 목록 복귀 위치를 첫 검증 범위에 넣었다. 다음은 기획 승인 검토다.
 - 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
@@ -212,7 +213,5 @@
 - 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
 - 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)
 - 2026-12-26 · [위키 비교 화면 모아 입과 볼 복구](design/fairies-motion-history.md#moa-mouth) · [표시 검사](sources-2026-12-21.md#moa-mouth)
-- 2026-12-26 · [5-1단계 요정 몸짓 24종](design/fairies-motion-history.md#fairy-cycle) · [테스트판 검증](sources-2026-12-21.md#fairy-cycle)
-- 2026-12-26 · [루미의 관측 한 줄 50종](dust-growth-history.md#lumi-lines-47) · [공개 91](release-history-2026-12.md#public91) 반영 · [확인](sources-2026-12-21.md#lumi-lines-check)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
