@@ -1,0 +1,7 @@
+{"width":375,"locale":"ko","cpu":"4","mode":"reduce","seconds":"38","stars":"50","chrome":"159.0.8154.113","bundle":"game-afafa8477c89bc83.mjs"}
+{"elapsed":0,"gc":true,"heapMiB":8.57,"documents":3,"nodes":3933,"jsEventListeners":161,"live":2576}
+{"elapsed":30,"gc":false,"heapMiB":9.28,"documents":3,"nodes":3966,"jsEventListeners":161,"live":2589}
+{"rest":{"samples":2213,"seconds":37.87,"callbacksPerSec":58.44,"p50":16.7,"p95":16.8,"p99":16.8,"max":100.1,"over50":15},"moving":null,"counts":{},"changes":0,"hidden":0,"updates":0,"longTasks":[112,81,80,82,83,81,106,82,76,110,94,83,76,77,107],"connected":true}
+{"elapsed":38,"gc":false,"heapMiB":9.5,"documents":3,"nodes":3948,"jsEventListeners":161,"live":2576}
+{"elapsed":38,"gc":true,"heapMiB":9.12,"documents":3,"nodes":3936,"jsEventListeners":161,"live":2576}
+PASS

@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="fairy-performance"></a>
+
+## 2026-12-26 · 6단계 요정 반복 성능과 복귀
+
+[Chrome 5분 반복과 Safari 시뮬레이터 앱 전환](design/fairies-motion-history.md#fairy-performance)을 [측정 기록](sources-2026-12-21.md#fairy-performance)에 추가했다. 실제 휴대폰은 잠겨 있어 미확인이다.
+
 <a id="moa-mouth"></a>
 
 ## 2026-12-26 · 모아의 입과 볼 복구

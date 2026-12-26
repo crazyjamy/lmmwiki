@@ -1,0 +1,15 @@
+{"width":375,"locale":"ko","cpu":"1","mode":"motion","seconds":"300","chrome":"159.0.8154.113","bundle":"game-afafa8477c89bc83.mjs"}
+{"elapsed":0,"gc":true,"heapMiB":8.19,"documents":4,"nodes":1681,"jsEventListeners":161,"live":580}
+{"elapsed":30,"gc":false,"heapMiB":9.48,"documents":3,"nodes":1355,"jsEventListeners":161,"live":616}
+{"elapsed":60,"gc":false,"heapMiB":9.68,"documents":3,"nodes":1359,"jsEventListeners":161,"live":610}
+{"elapsed":90,"gc":false,"heapMiB":9.21,"documents":3,"nodes":1335,"jsEventListeners":161,"live":623}
+{"elapsed":120,"gc":false,"heapMiB":9.18,"documents":3,"nodes":1306,"jsEventListeners":161,"live":610}
+{"elapsed":150,"gc":false,"heapMiB":9.66,"documents":3,"nodes":1340,"jsEventListeners":161,"live":610}
+{"elapsed":180,"gc":false,"heapMiB":9.63,"documents":3,"nodes":1309,"jsEventListeners":161,"live":610}
+{"elapsed":210,"gc":false,"heapMiB":9.29,"documents":3,"nodes":1340,"jsEventListeners":161,"live":610}
+{"elapsed":240,"gc":false,"heapMiB":9.43,"documents":3,"nodes":1358,"jsEventListeners":161,"live":631}
+{"elapsed":270,"gc":false,"heapMiB":9.19,"documents":3,"nodes":1306,"jsEventListeners":161,"live":610}
+{"rest":{"samples":8695,"seconds":145.11,"callbacksPerSec":59.92,"p50":16.7,"p95":16.7,"p99":16.8,"max":183.4,"over50":1},"moving":{"samples":9291,"seconds":154.84,"callbacksPerSec":60,"p50":16.7,"p95":16.7,"p99":16.8,"max":16.8,"over50":0},"counts":{"keeper-eager":2,"fairy-bored":2,"keeper-wave":2,"nari-shy":2,"fairy-shy":2,"keeper-bored":2,"nari-surprise":2,"fairy-joy":2,"keeper-surprise":2,"nari-proud":2,"fairy-eager":2,"keeper-proud":2,"nari-bored":2,"fairy-sleep":2,"keeper-sleep":2,"nari-wave":2,"fairy-proud":2,"keeper-joy":2,"nari-joy":2,"fairy-surprise":2,"keeper-shy":2,"nari-eager":1,"fairy-wave":1,"nari-sleep":1},"changes":89,"hidden":0,"updates":4369,"longTasks":[],"connected":true}
+{"elapsed":300,"gc":false,"heapMiB":9.74,"documents":3,"nodes":1343,"jsEventListeners":161,"live":618}
+{"elapsed":300,"gc":true,"heapMiB":8.94,"documents":3,"nodes":1311,"jsEventListeners":161,"live":618}
+PASS
