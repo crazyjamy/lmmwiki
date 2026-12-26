@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-26일">12월 26일</h2>
+<p><a id="story-gap-1226"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--이야기-간격-재점검-근거"><span class="heading-date">2026-12-26</span>이야기 간격 재점검 근거</h3></summary>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/de151e406ac84e324f485ef2fdac5ae95af65653">공개 91 de151e4</a>의 web 코드로 실행했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/scripts/story-gap-1226.mjs">실행 스크립트</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/scripts/story-gap-1226.csv">480행 CSV</a>. 위키 루트에서 Node 24로 <code>node scripts/story-gap-1226.mjs ../dustgame</code>을 실행한다.</li>
+<li>하루 3회 방문, 시드 1~10, 가구와 확장 순서는 <a href="sources-2026-12-11.html#growth9">9단계 모형</a>과 같다. 여기에 주 1회 무작위 관측, 주 1회 같은 별 조합, 가장 긴 공백, 나리 목표 목록을 더했다. 같은 별 조합은 재료를 넣어 주고 계산했고 재료값은 따로 비교했다.</li>
+<li>공백은 기간 안에서 새 이야기가 열린 날 사이의 가장 긴 간격이다. 기간 끝까지 열리지 않은 날도 센다.</li>
+<li>나리 목표는 31일부터 7일마다 <code>growthGoals</code>를 불러 모았다. 튜토리얼을 마치고 이야기를 모두 읽은 것으로 바꾼 복사본을 썼다. 화면을 직접 열어 본 것은 아니다.</li>
+<li>9단계 기록과 겹치는 300행을 비교했다. 12마리의 이야기 수와 관측 수는 90행 모두 같다. 은하계 레벨은 여러 행에서 0~5 높고, 24마리 이상은 이야기 수도 일부 다르다. 그 사이 <a href="https://github.com/crazyjamy/dustgame/commit/009629f">10-8 경제 조정</a>이 들어갔다. 다시 실행한 결과는 같았다.</li>
+</ul>
+</details>
 <p><a id="fairy-style"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--6-1단계-요정-표정-전환-중-전체-스타일-재계산-완화"><span class="heading-date">2026-12-26</span>6-1단계 요정 표정 전환 중 전체 스타일 재계산 완화</h3></summary>
 <p><a href="design/fairies-motion-history.html#fairy-style">전후 비교</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/e60144fbaa0c60b54116a1eecff814c5b1b3afa2">게임 e60144fbaa0c60b54116a1eecff814c5b1b3afa2</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/FMSVvktRisAZv8VRdtfy6wDJ2qX2">Vercel 성공</a></p>

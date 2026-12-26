@@ -1,0 +1,481 @@
+limit,mode,seed,day,level,active,kinds,star,starGap,anyGap,stored,used,observations,checks,sparkles,nari
+12,stop,1,30,20,12,12,2,26.3,2.7,0,0,13,0,264,{}
+12,stop,1,90,36,12,12,2,60.0,5.3,0,0,13,8,984,{memory:8 discover:8 room:8}
+12,stop,1,180,54,12,12,2,90.0,6.7,0,0,13,21,2064,{memory:21 discover:21 room:21}
+12,stop,2,30,20,12,12,2,25.0,2.3,0,0,13,0,264,{}
+12,stop,2,90,36,12,12,2,60.0,5.3,0,0,13,8,984,{memory:8 discover:8 room:8}
+12,stop,2,180,54,12,12,2,90.0,6.7,0,0,13,21,2064,{memory:21 discover:21 room:21}
+12,stop,3,30,21,12,12,4,25.0,2.7,0,0,15,0,264,{}
+12,stop,3,90,37,12,12,4,60.0,5.0,0,0,15,8,984,{memory:8 discover:8 room:8}
+12,stop,3,180,56,12,12,4,90.0,6.3,0,0,15,21,2064,{memory:21 discover:21 room:21}
+12,stop,4,30,20,12,12,3,25.7,2.3,0,0,14,0,264,{}
+12,stop,4,90,37,12,12,3,60.0,5.0,0,0,14,8,984,{memory:8 discover:8 room:8}
+12,stop,4,180,55,12,12,3,90.0,6.3,0,0,14,21,2064,{memory:21 discover:21 room:21}
+12,stop,5,30,20,12,12,1,26.3,2.7,0,0,12,0,264,{}
+12,stop,5,90,35,12,12,1,60.0,4.7,0,0,12,8,984,{memory:8 discover:8 room:8}
+12,stop,5,180,53,12,12,1,90.0,6.7,0,0,12,21,2064,{memory:21 discover:21 room:21}
+12,stop,6,30,20,12,12,2,26.3,2.3,0,0,13,0,264,{}
+12,stop,6,90,37,12,12,2,60.0,5.0,0,0,13,8,984,{memory:8 discover:8 room:8}
+12,stop,6,180,54,12,12,2,90.0,7.0,0,0,13,21,2064,{memory:21 discover:21 room:21}
+12,stop,7,30,20,12,12,1,26.3,2.7,0,0,12,0,264,{}
+12,stop,7,90,36,12,12,1,60.0,5.3,0,0,12,8,984,{memory:8 discover:8 room:8}
+12,stop,7,180,54,12,12,1,90.0,6.3,0,0,12,21,2064,{memory:21 discover:21 room:21}
+12,stop,8,30,21,12,12,3,25.3,2.3,0,0,14,0,264,{}
+12,stop,8,90,38,12,12,3,60.0,5.0,0,0,14,8,984,{memory:8 discover:8 room:8}
+12,stop,8,180,57,12,12,3,90.0,6.0,0,0,14,21,2064,{memory:21 discover:21 room:21}
+12,stop,9,30,20,12,12,5,26.3,2.7,0,0,16,0,264,{}
+12,stop,9,90,35,12,12,5,60.0,4.7,0,0,16,8,984,{memory:8 discover:8 room:8}
+12,stop,9,180,53,12,12,5,90.0,6.3,0,0,16,21,2064,{memory:21 discover:21 room:21}
+12,stop,10,30,20,12,12,0,30.0,2.7,0,0,11,0,264,{}
+12,stop,10,90,35,12,12,0,60.0,5.3,0,0,11,8,984,{}
+12,stop,10,180,52,12,12,0,90.0,7.3,0,0,11,21,2064,{}
+12,weekly,1,30,20,12,15,3,16.0,2.7,3,0,17,0,264,{}
+12,weekly,1,90,36,12,23,3,60.0,5.3,11,0,25,8,984,{memory:8 discover:8 room:8}
+12,weekly,1,180,55,12,29,7,56.0,6.3,20,0,38,21,2064,{memory:21 discover:21 room:21 theme:9 storage:6}
+12,weekly,2,30,20,12,13,5,9.0,2.3,1,0,17,0,264,{}
+12,weekly,2,90,37,12,20,6,40.0,5.0,8,0,25,8,984,{memory:8 discover:8 room:8}
+12,weekly,2,180,57,12,28,8,63.0,6.0,19,0,38,21,2064,{memory:21 discover:21 room:21 storage:11}
+12,weekly,3,30,21,12,16,4,25.0,2.7,4,0,19,0,264,{}
+12,weekly,3,90,37,12,21,6,35.0,5.0,10,0,27,8,984,{memory:8 discover:8 room:8 storage:2}
+12,weekly,3,180,57,12,27,9,57.0,5.0,20,0,40,21,2064,{memory:21 discover:21 room:21 storage:15}
+12,weekly,4,30,20,12,15,3,25.7,2.3,4,0,18,0,264,{}
+12,weekly,4,90,37,12,22,4,40.0,4.7,11,0,26,8,984,{memory:8 storage:8 discover:8 room:8 theme:3 theme-ready:1}
+12,weekly,4,180,56,12,24,13,14.0,6.0,15,0,39,21,2064,{memory:21 storage:21 discover:21 room:21 theme:3 theme-ready:14}
+12,weekly,5,30,20,12,14,3,21.0,2.3,2,0,16,0,264,{}
+12,weekly,5,90,36,12,20,5,34.0,5.0,8,0,24,8,984,{memory:8 discover:8 room:8}
+12,weekly,5,180,55,12,29,7,42.0,6.3,19,0,37,21,2064,{memory:21 discover:21 room:21 storage:12}
+12,weekly,6,30,20,12,16,2,26.3,2.3,4,0,17,0,264,{}
+12,weekly,6,90,37,12,23,2,60.0,5.0,12,0,25,8,984,{memory:8 discover:8 room:8 storage:2}
+12,weekly,6,180,55,12,28,6,28.0,6.3,21,0,38,21,2064,{memory:21 discover:21 room:21 storage:15}
+12,weekly,7,30,20,12,15,2,17.3,2.7,3,0,16,0,264,{}
+12,weekly,7,90,36,12,20,4,27.0,5.3,9,0,24,8,984,{memory:8 storage:8 discover:8 room:8 theme:2}
+12,weekly,7,180,56,12,26,6,63.0,5.7,20,0,37,21,2064,{memory:21 storage:21 discover:21 room:21 theme:15}
+12,weekly,8,30,21,12,15,4,23.3,2.3,3,0,18,0,264,{}
+12,weekly,8,90,38,12,18,7,28.0,4.7,8,0,26,8,984,{memory:8 discover:8 room:8 storage:4}
+12,weekly,8,180,59,12,23,10,29.0,4.7,18,0,39,21,2064,{memory:21 discover:21 room:21 storage:17}
+12,weekly,9,30,20,12,13,8,9.0,2.7,1,0,20,0,264,{}
+12,weekly,9,90,36,12,19,10,27.0,5.3,7,0,28,8,984,{memory:8 discover:8 room:8}
+12,weekly,9,180,55,12,26,13,49.0,6.0,17,0,41,21,2064,{memory:21 discover:21 room:21 storage:13 theme:9}
+12,weekly,10,30,20,12,15,1,23.0,2.7,3,0,15,0,264,{}
+12,weekly,10,90,36,12,21,2,48.0,5.3,10,0,23,8,984,{memory:8 theme:8 discover:8 room:8 storage:2}
+12,weekly,10,180,54,12,29,4,56.0,6.3,21,0,36,21,2064,{memory:21 theme:21 discover:21 room:21 storage:15}
+12,again,1,30,20,12,12,6,7.0,2.3,0,0,17,0,264,{}
+12,again,1,90,37,12,12,14,7.0,4.7,0,0,25,8,984,{memory:8 discover:8 room:8}
+12,again,1,180,59,12,12,27,7.0,4.7,0,0,38,21,2064,{memory:21 discover:21 room:21}
+12,again,2,30,20,12,12,6,7.0,2.3,0,0,17,0,264,{}
+12,again,2,90,38,12,12,14,7.0,4.3,0,0,25,8,984,{memory:8 discover:8 room:8}
+12,again,2,180,58,12,12,27,7.0,4.7,0,0,38,21,2064,{memory:21 discover:21 room:21}
+12,again,3,30,21,12,12,8,7.0,2.7,0,0,19,0,264,{}
+12,again,3,90,38,12,12,16,7.0,3.7,0,0,27,8,984,{memory:8 discover:8 room:8}
+12,again,3,180,59,12,12,29,7.0,5.7,0,0,40,21,2064,{memory:21 discover:21 room:21}
+12,again,4,30,20,12,12,7,7.0,2.3,0,0,18,0,264,{}
+12,again,4,90,38,12,12,15,7.0,4.0,0,0,26,8,984,{memory:8 discover:8 room:8}
+12,again,4,180,59,12,12,28,7.0,5.0,0,0,39,21,2064,{memory:21 discover:21 room:21}
+12,again,5,30,20,12,12,5,7.0,2.7,0,0,16,0,264,{}
+12,again,5,90,36,12,12,13,7.0,4.3,0,0,24,8,984,{memory:8 discover:8 room:8}
+12,again,5,180,58,12,12,26,7.0,5.3,0,0,37,21,2064,{memory:21 discover:21 room:21}
+12,again,6,30,20,12,12,6,7.0,2.3,0,0,17,0,264,{}
+12,again,6,90,37,12,12,14,7.0,4.7,0,0,25,8,984,{memory:8 discover:8 room:8}
+12,again,6,180,59,12,12,27,7.0,4.7,0,0,38,21,2064,{memory:21 discover:21 room:21}
+12,again,7,30,20,12,12,5,7.0,2.7,0,0,16,0,264,{}
+12,again,7,90,37,12,12,13,7.0,4.7,0,0,24,8,984,{memory:8 discover:8 room:8}
+12,again,7,180,59,12,12,26,7.0,4.7,0,0,37,21,2064,{memory:21 discover:21 room:21}
+12,again,8,30,21,12,12,7,7.0,2.3,0,0,18,0,264,{}
+12,again,8,90,39,12,12,15,7.0,3.7,0,0,26,8,984,{memory:8 discover:8 room:8}
+12,again,8,180,60,12,12,28,7.0,4.7,0,0,39,21,2064,{memory:21 discover:21 room:21}
+12,again,9,30,20,12,12,9,7.0,2.7,0,0,20,0,264,{}
+12,again,9,90,37,12,12,17,7.0,4.0,0,0,28,8,984,{memory:8 discover:8 room:8}
+12,again,9,180,58,12,12,30,7.0,5.3,0,0,41,21,2064,{memory:21 discover:21 room:21}
+12,again,10,30,20,12,12,4,7.0,2.3,0,0,15,0,264,{}
+12,again,10,90,36,12,12,12,7.0,4.0,0,0,23,8,984,{memory:8 theme:8 discover:8 room:8}
+12,again,10,180,58,12,12,25,7.0,5.7,0,0,36,21,2064,{memory:21 theme:21 discover:21 room:21}
+12,daily,1,30,20,12,29,7,11.0,2.3,20,0,38,0,264,{}
+12,daily,1,90,38,12,44,20,14.0,3.7,67,0,98,8,984,{memory:8 storage:8 theme:8 discover:8 room:8}
+12,daily,1,180,60,12,49,37,14.0,4.7,140,0,188,21,2064,{memory:21 storage:12 theme:12 discover:21 room:21 theme-ready:12 farewell:9}
+12,daily,2,30,21,12,28,8,9.0,2.3,19,0,38,0,264,{}
+12,daily,2,90,39,12,46,22,8.0,3.7,65,0,98,8,984,{memory:8 storage:8 discover:8 room:8 theme:4 theme-ready:3}
+12,daily,2,180,61,12,50,44,13.0,4.0,133,0,188,21,2064,{memory:21 storage:10 discover:14 room:21 theme:10 theme-ready:16 farewell:11}
+12,daily,3,30,21,12,27,9,9.0,2.3,20,0,40,0,264,{}
+12,daily,3,90,38,12,43,19,12.0,3.7,70,0,100,8,984,{memory:8 storage:8 discover:8 room:8 theme:2}
+12,daily,3,180,60,12,50,41,11.0,5.3,138,0,190,21,2064,{memory:21 storage:15 discover:15 room:21 theme:7 theme-ready:9 farewell:6}
+12,daily,4,30,21,12,24,13,10.7,2.3,15,0,39,0,264,{}
+12,daily,4,90,39,12,41,32,13.0,3.7,56,0,99,8,984,{memory:8 storage:6 theme-ready:8 discover:8 room:8 theme:3 farewell:2}
+12,daily,4,180,62,12,48,46,16.0,5.3,132,0,189,21,2064,{memory:21 storage:6 theme-ready:21 discover:21 room:21 theme:5 farewell:15}
+12,daily,5,30,20,12,29,7,10.0,2.7,19,0,37,0,264,{}
+12,daily,5,90,37,12,44,15,18.0,5.0,71,0,97,8,984,{memory:8 storage:8 discover:8 room:8 theme:7 theme-ready:1}
+12,daily,5,180,59,12,50,29,17.0,4.3,147,0,187,21,2064,{memory:21 storage:11 discover:14 room:21 theme:13 theme-ready:14 farewell:10}
+12,daily,6,30,20,12,28,6,15.3,2.3,21,0,38,0,264,{}
+12,daily,6,90,38,12,40,15,10.0,3.7,72,0,98,8,984,{memory:8 storage:8 discover:8 room:8}
+12,daily,6,180,59,12,48,31,22.0,4.3,146,0,188,21,2064,{memory:21 storage:18 discover:21 room:21 theme:9 theme-ready:5 farewell:3}
+12,daily,7,30,20,12,26,6,9.0,2.7,20,0,37,0,264,{}
+12,daily,7,90,37,12,43,13,15.0,4.7,73,0,97,8,984,{memory:8 storage:8 theme:8 discover:8 room:8 theme-ready:3}
+12,daily,7,180,59,12,49,39,8.0,4.0,137,0,187,21,2064,{memory:21 storage:13 theme:12 discover:21 room:21 theme-ready:16 farewell:8}
+12,daily,8,30,21,12,23,10,5.0,2.0,18,0,39,0,264,{}
+12,daily,8,90,40,12,43,19,12.0,3.3,69,0,99,8,984,{memory:8 storage:8 theme:8 discover:8 room:8 theme-ready:6}
+12,daily,8,180,63,12,49,46,11.0,4.0,132,0,189,21,2064,{memory:21 storage:11 theme:18 discover:21 room:21 theme-ready:19 farewell:10}
+12,daily,9,30,20,12,26,13,7.0,2.3,17,0,41,0,264,{}
+12,daily,9,90,37,12,44,25,11.0,3.7,65,0,101,8,984,{memory:8 storage:6 theme:8 discover:8 room:8 farewell:2 theme-ready:2}
+12,daily,9,180,60,12,50,43,14.0,4.3,137,0,191,21,2064,{memory:21 storage:6 theme:13 discover:18 room:21 farewell:15 theme-ready:15}
+12,daily,10,30,20,12,29,4,8.0,2.3,21,0,36,0,264,{}
+12,daily,10,90,37,12,44,21,9.0,3.7,64,0,96,8,984,{memory:8 storage:8 theme:4 discover:8 room:8 theme-ready:7}
+12,daily,10,180,59,12,49,39,18.0,5.0,136,0,186,21,2064,{memory:21 storage:18 theme:5 discover:21 room:21 theme-ready:20 farewell:3}
+12,pair,1,30,20,12,29,7,11.0,2.3,20,0,38,0,264,{}
+12,pair,1,90,38,12,44,29,7.0,3.7,58,9,98,8,984,{memory:8 storage:8 theme:8 discover:8 room:8}
+12,pair,1,180,60,12,49,59,7.0,4.7,118,22,188,21,2064,{memory:21 storage:12 theme:12 discover:21 room:21 theme-ready:12 farewell:9}
+12,pair,2,30,21,12,28,8,9.0,2.3,19,0,38,0,264,{}
+12,pair,2,90,39,12,46,31,6.7,3.7,56,9,98,8,984,{memory:8 storage:8 discover:8 room:8 theme:4 theme-ready:3}
+12,pair,2,180,61,12,50,66,7.0,4.0,111,22,188,21,2064,{memory:21 storage:10 discover:14 room:21 theme:10 theme-ready:16 farewell:11}
+12,pair,3,30,21,12,27,9,9.0,2.3,20,0,40,0,264,{}
+12,pair,3,90,38,12,43,28,7.0,3.7,61,9,100,8,984,{memory:8 storage:8 discover:8 room:8 theme:2}
+12,pair,3,180,60,12,50,63,7.0,4.3,116,22,190,21,2064,{memory:21 storage:15 discover:15 room:21 theme:7 theme-ready:9 farewell:6}
+12,pair,4,30,21,12,24,13,10.7,2.3,15,0,39,0,264,{}
+12,pair,4,90,39,12,41,41,6.7,3.7,47,9,99,8,984,{memory:8 storage:6 theme-ready:8 discover:8 room:8 theme:3 farewell:2}
+12,pair,4,180,62,12,48,68,7.0,5.3,110,22,189,21,2064,{memory:21 storage:6 theme-ready:21 discover:21 room:21 theme:5 farewell:15}
+12,pair,5,30,20,12,29,7,10.0,2.7,19,0,37,0,264,{}
+12,pair,5,90,37,12,44,24,7.0,5.0,62,9,97,8,984,{memory:8 storage:8 discover:8 room:8 theme:7 theme-ready:1}
+12,pair,5,180,59,12,50,51,7.0,4.3,125,22,187,21,2064,{memory:21 storage:11 discover:14 room:21 theme:13 theme-ready:14 farewell:10}
+12,pair,6,30,20,12,28,6,15.3,2.3,21,0,38,0,264,{}
+12,pair,6,90,38,12,40,24,7.0,3.7,63,9,98,8,984,{memory:8 storage:8 discover:8 room:8}
+12,pair,6,180,59,12,48,53,7.0,4.3,124,22,188,21,2064,{memory:21 storage:18 discover:21 room:21 theme:9 theme-ready:5 farewell:3}
+12,pair,7,30,20,12,26,6,9.0,2.7,20,0,37,0,264,{}
+12,pair,7,90,37,12,43,22,7.0,4.0,64,9,97,8,984,{memory:8 storage:8 theme:8 discover:8 room:8 theme-ready:3}
+12,pair,7,180,59,12,49,61,7.0,4.0,115,22,187,21,2064,{memory:21 storage:13 theme:12 discover:21 room:21 theme-ready:16 farewell:8}
+12,pair,8,30,21,12,23,10,5.0,2.0,18,0,39,0,264,{}
+12,pair,8,90,40,12,43,28,7.0,3.3,60,9,99,8,984,{memory:8 storage:8 theme:8 discover:8 room:8 theme-ready:6}
+12,pair,8,180,63,12,49,68,7.0,4.0,110,22,189,21,2064,{memory:21 storage:11 theme:18 discover:21 room:21 theme-ready:19 farewell:10}
+12,pair,9,30,20,12,26,13,7.0,2.3,17,0,41,0,264,{}
+12,pair,9,90,37,12,44,34,6.7,3.7,56,9,101,8,984,{memory:8 storage:6 theme:8 discover:8 room:8 farewell:2 theme-ready:2}
+12,pair,9,180,60,12,50,65,7.0,4.3,115,22,191,21,2064,{memory:21 storage:6 theme:13 discover:18 room:21 farewell:15 theme-ready:15}
+12,pair,10,30,20,12,29,4,8.0,2.3,21,0,36,0,264,{}
+12,pair,10,90,37,12,44,30,7.0,3.7,55,9,96,8,984,{memory:8 storage:8 theme:4 discover:8 room:8 theme-ready:7}
+12,pair,10,180,59,12,49,61,7.0,4.3,114,22,186,21,2064,{memory:21 storage:18 theme:5 discover:21 room:21 theme-ready:20 farewell:3}
+24,stop,1,30,27,24,24,6,19.3,2.0,0,0,29,0,534,{}
+24,stop,1,90,54,24,24,6,60.0,3.0,0,0,29,8,1974,{memory:8 discover:8 room:8}
+24,stop,1,180,82,24,24,6,90.0,5.0,0,0,29,21,4134,{memory:21 discover:21 room:21}
+24,stop,2,30,27,24,24,8,20.7,2.0,0,0,31,0,534,{}
+24,stop,2,90,54,24,24,8,60.0,3.0,0,0,31,8,1974,{memory:8 discover:8 room:8}
+24,stop,2,180,83,24,24,8,90.0,5.0,0,0,31,21,4134,{memory:21 discover:21 room:21}
+24,stop,3,30,27,24,24,8,20.3,2.0,0,0,31,0,536,{}
+24,stop,3,90,54,24,24,8,60.0,3.3,0,0,31,8,1976,{memory:8 discover:8 room:8}
+24,stop,3,180,82,24,24,8,90.0,5.0,0,0,31,21,4136,{memory:21 discover:21 room:21}
+24,stop,4,30,28,24,24,12,18.3,2.0,0,0,35,0,536,{}
+24,stop,4,90,56,24,24,12,60.0,3.0,0,0,35,8,1976,{memory:8 theme-ready:8 discover:8 room:8}
+24,stop,4,180,86,24,24,12,90.0,4.7,0,0,35,21,4136,{memory:21 theme-ready:21 discover:21 room:21}
+24,stop,5,30,27,24,24,8,20.0,1.7,0,0,31,0,534,{}
+24,stop,5,90,53,24,24,8,60.0,3.3,0,0,31,8,1974,{memory:8 discover:8 room:8}
+24,stop,5,180,81,24,24,8,90.0,5.3,0,0,31,21,4134,{memory:21 discover:21 room:21}
+24,stop,6,30,28,24,24,5,19.7,1.7,0,0,28,0,536,{}
+24,stop,6,90,53,24,24,5,60.0,3.3,0,0,28,8,1976,{memory:8 discover:8 room:8}
+24,stop,6,180,81,24,24,5,90.0,5.0,0,0,28,21,4136,{memory:21 discover:21 room:21}
+24,stop,7,30,27,24,24,6,20.0,2.0,0,0,29,0,534,{}
+24,stop,7,90,53,24,24,6,60.0,3.0,0,0,29,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,stop,7,180,82,24,24,6,90.0,5.0,0,0,29,21,4134,{memory:21 theme:21 discover:21 room:21}
+24,stop,8,30,29,24,24,18,18.7,1.7,0,0,41,0,538,{}
+24,stop,8,90,57,24,24,18,60.0,3.0,0,0,41,8,1978,{memory:8 theme:8 discover:8 room:8}
+24,stop,8,180,87,24,24,18,90.0,4.7,0,0,41,21,4138,{memory:21 theme:21 discover:21 room:21}
+24,stop,9,30,27,24,24,13,20.3,2.0,0,0,36,0,534,{}
+24,stop,9,90,54,24,24,13,60.0,3.0,0,0,36,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,stop,9,180,83,24,24,13,90.0,4.7,0,0,36,21,4134,{memory:21 theme:21 discover:21 room:21}
+24,stop,10,30,27,24,24,6,19.3,2.0,0,0,29,0,534,{}
+24,stop,10,90,53,24,24,6,60.0,3.3,0,0,29,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,stop,10,180,81,24,24,6,90.0,5.3,0,0,29,21,4134,{memory:21 theme:21 discover:21 room:21}
+24,weekly,1,30,27,24,27,6,19.3,2.0,3,0,32,0,534,{}
+24,weekly,1,90,54,24,29,12,14.0,3.0,5,0,40,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,weekly,1,180,84,24,33,18,28.0,4.0,12,0,53,21,4134,{memory:21 theme:21 discover:21 room:21 storage:8}
+24,weekly,2,30,27,24,27,8,20.7,2.0,3,0,34,0,534,{}
+24,weekly,2,90,54,24,31,11,35.0,3.3,8,0,42,8,1974,{memory:8 discover:8 room:8 storage:6}
+24,weekly,2,180,83,24,35,17,35.0,4.3,15,0,55,21,4134,{memory:21 discover:21 room:21 storage:19}
+24,weekly,3,30,27,24,26,9,11.3,2.0,2,0,34,0,536,{}
+24,weekly,3,90,54,24,28,14,14.0,3.3,5,0,42,8,1976,{memory:8 storage:8 discover:8 room:8}
+24,weekly,3,180,83,24,33,20,28.0,4.0,12,0,55,21,4136,{memory:21 storage:21 discover:21 room:21}
+24,weekly,4,30,28,24,24,15,7.0,1.7,0,0,38,0,536,{}
+24,weekly,4,90,56,24,27,19,21.0,3.0,4,0,46,8,1976,{memory:8 theme-ready:8 discover:8 room:8 storage:6}
+24,weekly,4,180,87,24,33,25,40.0,4.7,11,0,59,21,4136,{memory:21 theme-ready:21 discover:21 room:21 storage:19 theme:2}
+24,weekly,5,30,27,24,27,8,20.0,1.7,3,0,34,0,534,{}
+24,weekly,5,90,53,24,30,12,20.0,3.0,7,0,42,8,1974,{memory:8 discover:8 room:8 storage:2}
+24,weekly,5,180,82,24,32,21,14.0,3.3,11,0,55,21,4134,{memory:21 discover:21 room:21 storage:15 theme:9}
+24,weekly,6,30,28,24,25,7,9.0,1.7,1,0,31,0,536,{}
+24,weekly,6,90,54,24,28,12,19.0,3.3,4,0,39,8,1976,{memory:8 discover:8 room:8}
+24,weekly,6,180,84,24,32,18,28.0,4.7,11,0,52,21,4136,{memory:21 discover:21 room:21 storage:10}
+24,weekly,7,30,27,24,25,8,9.0,2.0,1,0,32,0,534,{}
+24,weekly,7,90,54,24,28,12,20.0,3.3,5,0,40,8,1974,{memory:8 storage:8 theme:8 discover:8 room:8}
+24,weekly,7,180,83,24,34,17,56.0,4.0,13,0,53,21,4134,{memory:21 storage:21 theme:21 discover:21 room:21}
+24,weekly,8,30,29,24,24,21,7.0,1.7,0,0,44,0,538,{}
+24,weekly,8,90,57,24,30,22,41.0,3.0,7,0,52,8,1978,{memory:8 theme:7 discover:8 room:8 storage:2 theme-ready:1}
+24,weekly,8,180,87,24,36,25,42.0,4.7,17,0,65,21,4138,{memory:21 theme:20 discover:21 room:21 storage:15 theme-ready:14}
+24,weekly,9,30,27,24,25,15,11.3,2.0,1,0,39,0,534,{}
+24,weekly,9,90,54,24,28,20,20.0,3.3,4,0,47,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,weekly,9,180,84,24,35,24,35.0,4.7,13,0,60,21,4134,{memory:21 theme:21 discover:21 room:21 storage:5}
+24,weekly,10,30,27,24,27,6,19.3,2.0,3,0,32,0,534,{}
+24,weekly,10,90,54,24,29,12,14.0,3.3,5,0,40,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,weekly,10,180,82,24,34,18,28.0,5.0,12,0,53,21,4134,{memory:21 theme:14 discover:21 room:21 theme-ready:7 storage:6}
+24,again,1,30,28,24,24,9,7.0,1.7,0,0,32,0,534,{}
+24,again,1,90,56,24,24,17,7.0,2.3,0,0,40,8,1974,{memory:8 discover:8 room:8}
+24,again,1,180,86,24,24,30,7.0,4.0,0,0,53,21,4134,{memory:21 discover:21 room:21}
+24,again,2,30,27,24,24,11,7.0,2.0,0,0,34,0,534,{}
+24,again,2,90,55,24,24,19,7.0,2.3,0,0,42,8,1974,{memory:8 discover:8 room:8}
+24,again,2,180,86,24,24,32,7.0,3.7,0,0,55,21,4134,{memory:21 discover:21 room:21}
+24,again,3,30,27,24,24,11,7.0,2.0,0,0,34,0,536,{}
+24,again,3,90,55,24,24,19,7.0,2.7,0,0,42,8,1976,{memory:8 discover:8 room:8}
+24,again,3,180,86,24,24,32,7.0,4.0,0,0,55,21,4136,{memory:21 discover:21 room:21}
+24,again,4,30,28,24,24,15,7.0,2.0,0,0,38,0,536,{}
+24,again,4,90,57,24,24,23,7.0,3.0,0,0,46,8,1976,{memory:8 theme-ready:8 discover:8 room:8}
+24,again,4,180,88,24,24,36,7.0,3.0,0,0,59,21,4136,{memory:21 theme-ready:21 discover:21 room:21}
+24,again,5,30,27,24,24,11,7.0,2.0,0,0,34,0,534,{}
+24,again,5,90,55,24,24,19,7.0,2.7,0,0,42,8,1974,{memory:8 discover:8 room:8}
+24,again,5,180,86,24,24,32,7.0,4.0,0,0,55,21,4134,{memory:21 discover:21 room:21}
+24,again,6,30,28,24,24,8,7.0,1.7,0,0,31,0,536,{}
+24,again,6,90,55,24,24,16,7.0,2.7,0,0,39,8,1976,{memory:8 discover:8 room:8}
+24,again,6,180,86,24,24,29,7.0,3.7,0,0,52,21,4136,{memory:21 discover:21 room:21}
+24,again,7,30,27,24,24,9,7.0,2.0,0,0,32,0,534,{}
+24,again,7,90,55,24,24,17,7.0,3.0,0,0,40,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,again,7,180,85,24,24,30,7.0,4.3,0,0,53,21,4134,{memory:21 theme:21 discover:21 room:21}
+24,again,8,30,29,24,24,21,7.0,1.7,0,0,44,0,538,{}
+24,again,8,90,58,24,24,29,7.0,2.7,0,0,52,8,1978,{memory:8 theme:8 discover:8 room:8}
+24,again,8,180,89,24,24,42,7.0,4.0,0,0,65,21,4138,{memory:21 theme:21 discover:21 room:21}
+24,again,9,30,27,24,24,16,7.0,1.7,0,0,39,0,534,{}
+24,again,9,90,55,24,24,24,7.0,2.3,0,0,47,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,again,9,180,86,24,24,37,7.0,3.7,0,0,60,21,4134,{memory:21 theme:21 discover:21 room:21}
+24,again,10,30,27,24,24,9,7.0,2.0,0,0,32,0,534,{}
+24,again,10,90,55,24,24,17,7.0,2.7,0,0,40,8,1974,{memory:8 theme:8 discover:8 room:8}
+24,again,10,180,86,24,24,30,7.0,3.7,0,0,53,21,4134,{memory:21 theme:21 discover:21 room:21}
+24,daily,1,30,28,24,33,15,4.3,1.7,11,0,49,0,534,{}
+24,daily,1,90,56,24,47,36,12.0,2.3,50,0,109,8,1974,{memory:8 storage:8 theme:8 discover:8 room:8}
+24,daily,1,180,89,24,49,72,9.0,3.0,104,0,199,21,4134,{memory:21 storage:9 theme:11 discover:21 room:21 theme-ready:13 farewell:12}
+24,daily,2,30,27,24,34,15,5.0,2.0,13,0,51,0,534,{}
+24,daily,2,90,56,24,46,46,5.0,2.0,42,0,111,8,1974,{memory:8 storage:8 discover:8 room:8 theme:5 theme-ready:5}
+24,daily,2,180,90,24,50,86,6.0,3.3,92,0,201,21,4134,{memory:21 storage:8 discover:12 room:21 theme:9 theme-ready:18 farewell:13}
+24,daily,3,30,28,24,31,18,4.0,1.7,10,0,51,0,536,{}
+24,daily,3,90,57,24,44,50,5.0,2.7,38,0,111,8,1976,{memory:8 storage:8 discover:8 room:8 theme:3}
+24,daily,3,180,90,24,50,89,7.0,2.7,89,0,201,21,4136,{memory:21 storage:13 discover:13 room:21 theme:7 theme-ready:10 farewell:8}
+24,daily,4,30,29,24,29,25,3.7,1.7,6,0,54,0,536,{}
+24,daily,4,90,59,24,45,54,9.0,2.3,37,0,114,8,1976,{memory:8 storage:4 theme-ready:8 discover:8 room:8 theme:5 farewell:4}
+24,daily,4,180,93,24,48,90,10.0,3.7,91,0,204,21,4136,{memory:21 storage:4 theme-ready:21 discover:21 room:21 theme:5 farewell:17}
+24,daily,5,30,27,24,32,17,5.0,2.0,11,0,51,0,534,{}
+24,daily,5,90,56,24,47,44,6.0,2.7,44,0,111,8,1974,{memory:8 storage:3 theme:8 discover:8 room:8 farewell:5 theme-ready:3}
+24,daily,5,180,89,24,50,75,7.0,3.0,103,0,201,21,4134,{memory:21 storage:3 theme:12 discover:12 room:21 farewell:18 theme-ready:16}
+24,daily,6,30,28,24,29,17,6.0,2.0,8,0,48,0,536,{}
+24,daily,6,90,57,24,42,44,5.0,2.3,41,0,108,8,1976,{memory:8 storage:8 discover:8 room:8}
+24,daily,6,180,91,24,48,77,10.0,3.0,98,0,198,21,4136,{memory:21 storage:8 discover:21 room:21 farewell:13 theme:10 theme-ready:7}
+24,daily,7,30,27,24,33,14,8.0,1.7,12,0,49,0,534,{}
+24,daily,7,90,56,24,44,41,10.0,3.0,45,0,109,8,1974,{memory:8 storage:8 theme:8 discover:8 room:8 theme-ready:4}
+24,daily,7,180,89,24,49,83,8.0,2.7,93,0,199,21,4134,{memory:21 storage:8 theme:11 discover:21 room:21 theme-ready:17 farewell:13}
+24,daily,8,30,29,24,34,24,7.0,1.7,13,0,60,0,538,{}
+24,daily,8,90,58,24,46,49,8.0,2.3,48,0,120,8,1978,{memory:8 storage:8 theme-ready:8 theme:8 discover:8 room:8}
+24,daily,8,180,93,24,49,97,5.0,2.7,90,0,210,21,4138,{memory:21 storage:8 theme-ready:21 theme:15 discover:21 room:21 farewell:13}
+24,daily,9,30,28,24,33,23,5.0,1.7,10,0,56,0,534,{}
+24,daily,9,90,56,24,45,44,5.0,2.3,49,0,116,8,1974,{memory:8 storage:4 theme:8 discover:8 room:8 farewell:4 theme-ready:4}
+24,daily,9,180,89,24,50,72,14.0,3.0,111,0,206,21,4134,{memory:21 storage:4 theme:11 discover:16 room:21 farewell:17 theme-ready:17}
+24,daily,10,30,27,24,33,16,5.7,1.7,10,0,49,0,534,{}
+24,daily,10,90,56,24,46,42,4.0,2.7,44,0,109,8,1974,{memory:8 storage:4 theme-ready:8 discover:8 room:8 theme:4 farewell:4}
+24,daily,10,180,89,24,49,75,10.0,4.0,101,0,199,21,4134,{memory:21 storage:4 theme-ready:21 discover:21 room:21 theme:4 farewell:17}
+24,pair,1,30,28,24,33,15,4.3,1.7,11,0,49,0,534,{}
+24,pair,1,90,56,24,47,45,7.0,2.3,41,9,109,8,1974,{memory:8 storage:8 theme:8 discover:8 room:8}
+24,pair,1,180,89,24,49,94,7.0,3.0,82,22,199,21,4134,{memory:21 storage:9 theme:11 discover:21 room:21 theme-ready:13 farewell:12}
+24,pair,2,30,27,24,34,15,5.0,2.0,13,0,51,0,534,{}
+24,pair,2,90,56,24,46,55,4.7,2.0,33,9,111,8,1974,{memory:8 storage:8 discover:8 room:8 theme:5 theme-ready:5}
+24,pair,2,180,90,24,50,108,6.0,3.3,70,22,201,21,4134,{memory:21 storage:8 discover:12 room:21 theme:9 theme-ready:18 farewell:13}
+24,pair,3,30,28,24,31,18,4.0,1.7,10,0,51,0,536,{}
+24,pair,3,90,57,24,44,58,4.3,2.0,30,8,111,8,1976,{memory:8 storage:7 discover:8 room:8 theme:3}
+24,pair,3,180,90,24,50,110,6.3,2.7,68,21,201,21,4136,{memory:21 storage:12 discover:13 room:21 theme:7 theme-ready:10 farewell:8}
+24,pair,4,30,29,24,29,25,3.7,1.7,6,0,54,0,536,{}
+24,pair,4,90,59,24,45,61,6.3,2.3,30,7,114,8,1976,{memory:8 storage:4 theme-ready:8 discover:8 room:8 theme:5 farewell:4}
+24,pair,4,180,93,24,48,110,6.3,3.7,71,20,204,21,4136,{memory:21 storage:4 theme-ready:21 discover:21 room:21 theme:5 farewell:17}
+24,pair,5,30,27,24,32,17,5.0,2.0,11,0,51,0,534,{}
+24,pair,5,90,56,24,47,51,6.0,2.7,37,7,111,8,1974,{memory:8 storage:3 theme:8 discover:8 room:8 farewell:5 theme-ready:3}
+24,pair,5,180,89,24,50,95,6.7,2.7,83,20,201,21,4134,{memory:21 storage:3 theme:12 discover:12 room:21 farewell:18 theme-ready:16}
+24,pair,6,30,28,24,29,17,6.0,2.0,8,0,48,0,536,{}
+24,pair,6,90,57,24,42,53,5.0,2.3,32,9,108,8,1976,{memory:8 storage:8 discover:8 room:8}
+24,pair,6,180,91,24,48,99,6.3,3.0,76,22,198,21,4136,{memory:21 storage:8 discover:21 room:21 farewell:13 theme:10 theme-ready:7}
+24,pair,7,30,27,24,33,14,8.0,1.7,12,0,49,0,534,{}
+24,pair,7,90,56,24,44,50,5.7,3.0,36,9,109,8,1974,{memory:8 storage:8 theme:8 discover:8 room:8 theme-ready:4}
+24,pair,7,180,89,24,49,105,6.3,2.7,71,22,199,21,4134,{memory:21 storage:8 theme:11 discover:21 room:21 theme-ready:17 farewell:13}
+24,pair,8,30,29,24,34,24,7.0,1.7,13,0,60,0,538,{}
+24,pair,8,90,58,24,46,58,5.7,2.3,39,9,120,8,1978,{memory:8 storage:8 theme-ready:8 theme:8 discover:8 room:8}
+24,pair,8,180,93,24,49,119,4.0,2.7,68,22,210,21,4138,{memory:21 storage:8 theme-ready:21 theme:15 discover:21 room:21 farewell:13}
+24,pair,9,30,28,24,33,23,5.0,1.7,10,0,56,0,534,{}
+24,pair,9,90,56,24,45,53,5.0,2.3,40,9,116,8,1974,{memory:8 storage:4 theme:8 discover:8 room:8 farewell:4 theme-ready:4}
+24,pair,9,180,89,24,50,94,7.0,3.0,89,22,206,21,4134,{memory:21 storage:4 theme:11 discover:16 room:21 farewell:17 theme-ready:17}
+24,pair,10,30,27,24,33,16,5.7,1.7,10,0,49,0,534,{}
+24,pair,10,90,56,24,46,51,4.0,2.7,35,9,109,8,1974,{memory:8 storage:4 theme-ready:8 discover:8 room:8 theme:4 farewell:4}
+24,pair,10,180,89,24,49,97,7.0,4.0,79,22,199,21,4134,{memory:21 storage:4 theme-ready:21 discover:21 room:21 theme:4 farewell:17}
+50,stop,1,30,37,50,47,61,4.3,1.0,0,0,110,0,918,{}
+50,stop,1,90,86,50,48,98,47.3,2.0,0,0,148,8,3918,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,stop,1,180,100,50,48,98,90.0,70.3,0,0,148,21,8418,{memory:21 farewell:21 theme-ready:21 theme:1 discover:21 room:11}
+50,stop,2,30,36,50,46,61,4.7,1.0,0,0,110,0,920,{}
+50,stop,2,90,85,50,49,85,52.0,2.3,0,0,134,8,3920,{memory:8 farewell:8 theme:8 theme-ready:8 discover:8 room:8}
+50,stop,2,180,100,50,49,85,90.0,67.7,0,0,134,21,8420,{memory:21 farewell:21 theme:21 theme-ready:21 discover:21 room:12}
+50,stop,3,30,37,50,46,66,3.0,1.0,0,0,115,0,924,{}
+50,stop,3,90,86,50,50,98,49.3,2.0,0,0,147,8,3924,{memory:8 pair:1 theme-ready:8 theme:1 discover:1 room:8 farewell:7}
+50,stop,3,180,100,50,50,98,90.0,69.3,0,0,147,21,8424,{memory:21 pair:1 theme-ready:21 theme:1 discover:1 room:11 farewell:20 growth-detail:10}
+50,stop,4,30,37,50,45,67,3.7,1.0,0,0,116,0,930,{}
+50,stop,4,90,85,50,48,81,55.3,2.0,0,0,130,8,3930,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,stop,4,180,100,50,48,81,90.0,67.0,0,0,130,21,8430,{memory:21 farewell:21 theme-ready:21 discover:21 room:12}
+50,stop,5,30,36,50,47,61,3.7,1.0,0,0,110,0,914,{}
+50,stop,5,90,84,50,48,70,57.0,2.0,0,0,119,8,3914,{memory:8 farewell:8 theme:8 theme-ready:8 discover:8 room:8}
+50,stop,5,180,100,50,48,70,90.0,65.3,0,0,119,21,8414,{memory:21 farewell:21 theme:21 theme-ready:21 discover:21 room:12}
+50,stop,6,30,36,50,42,64,6.0,1.0,0,0,113,0,922,{}
+50,stop,6,90,87,50,48,125,39.7,2.0,0,0,174,8,3922,{memory:8 farewell:8 theme:7 discover:8 room:8 theme-ready:7}
+50,stop,6,180,100,50,48,125,90.0,72.3,0,0,174,21,8422,{memory:21 farewell:21 theme:20 discover:21 room:11 theme-ready:20}
+50,stop,7,30,36,50,45,64,3.7,1.0,0,0,113,0,918,{}
+50,stop,7,90,85,50,49,91,51.0,2.3,0,0,140,8,3918,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,stop,7,180,100,50,49,91,90.0,68.3,0,0,140,21,8418,{memory:21 farewell:21 theme-ready:21 discover:21 room:11}
+50,stop,8,30,38,50,46,74,2.0,1.0,0,0,123,0,942,{}
+50,stop,8,90,89,50,49,134,40.0,2.0,0,0,183,8,3942,{memory:8 farewell:8 theme-ready:8 theme:2 discover:8 room:8}
+50,stop,8,180,100,50,49,134,90.0,74.3,0,0,183,21,8442,{memory:21 farewell:21 theme-ready:21 theme:2 discover:21 room:11}
+50,stop,9,30,37,50,46,70,2.0,1.0,0,0,120,0,916,{}
+50,stop,9,90,86,50,49,86,54.7,2.3,0,0,136,8,3916,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,stop,9,180,100,50,49,86,90.0,68.7,0,0,136,21,8416,{memory:21 farewell:21 theme-ready:21 theme:1 discover:21 room:11}
+50,stop,10,30,36,50,46,61,5.7,1.0,0,0,110,0,916,{}
+50,stop,10,90,87,50,47,84,51.3,2.0,0,0,136,8,3916,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,stop,10,180,100,50,47,84,90.0,70.3,0,0,136,21,8416,{memory:21 farewell:21 theme-ready:21 discover:21 room:11}
+50,weekly,1,30,37,50,47,61,4.3,1.0,0,0,110,0,918,{}
+50,weekly,1,90,86,50,48,104,7.0,2.0,0,0,154,8,3918,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,weekly,1,180,100,50,48,116,14.0,14.0,0,0,167,21,8418,{memory:21 farewell:21 theme-ready:21 theme:1 discover:21 room:11}
+50,weekly,2,30,36,50,46,61,4.7,1.0,0,0,110,0,920,{}
+50,weekly,2,90,85,50,50,91,14.0,2.0,1,0,141,8,3920,{memory:8 farewell:8 theme:3 theme-ready:8 discover:3 room:8}
+50,weekly,2,180,100,50,50,102,14.0,14.0,3,0,154,21,8420,{memory:21 farewell:21 theme:3 theme-ready:21 discover:3 room:11 growth-detail:10}
+50,weekly,3,30,36,50,46,66,3.0,1.0,0,0,115,0,924,{}
+50,weekly,3,90,87,50,50,118,7.0,2.0,1,0,168,8,3924,{memory:8 pair:1 theme-ready:8 theme:1 discover:1 room:8 farewell:7}
+50,weekly,3,180,100,50,50,129,14.0,14.0,3,0,181,21,8424,{memory:21 pair:1 theme-ready:21 theme:1 discover:1 room:11 farewell:20 growth-detail:10}
+50,weekly,4,30,37,50,45,66,3.7,1.0,1,0,116,0,930,{}
+50,weekly,4,90,86,50,48,94,7.0,2.0,1,0,144,8,3930,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,weekly,4,180,100,50,48,106,14.0,7.0,1,0,157,21,8430,{memory:21 farewell:21 theme-ready:21 discover:21 room:11}
+50,weekly,5,30,36,50,47,61,3.7,1.0,0,0,110,0,914,{}
+50,weekly,5,90,84,50,48,77,14.0,1.7,1,0,127,8,3914,{memory:8 farewell:8 theme:8 theme-ready:8 discover:8 room:8}
+50,weekly,5,180,100,50,50,87,21.0,21.0,4,0,140,21,8414,{memory:21 farewell:21 theme:16 theme-ready:21 discover:16 room:12 growth-detail:5}
+50,weekly,6,30,36,50,42,63,6.0,1.0,1,0,113,0,922,{}
+50,weekly,6,90,87,50,48,129,7.0,2.0,2,0,180,8,3922,{memory:8 farewell:8 theme:7 discover:8 room:8 theme-ready:7}
+50,weekly,6,180,100,50,48,138,14.0,14.0,6,0,193,21,8422,{memory:21 farewell:21 theme:20 discover:21 room:11 theme-ready:20}
+50,weekly,7,30,36,50,45,64,3.7,1.0,0,0,113,0,918,{}
+50,weekly,7,90,86,50,49,97,14.0,2.0,1,0,147,8,3918,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,weekly,7,180,100,50,49,108,21.0,21.0,3,0,160,21,8418,{memory:21 farewell:21 theme-ready:21 discover:21 room:11}
+50,weekly,8,30,38,50,46,74,2.0,1.0,0,0,123,0,942,{}
+50,weekly,8,90,89,50,49,138,14.0,2.0,1,0,188,8,3942,{memory:8 farewell:8 theme-ready:8 theme:2 discover:8 room:8}
+50,weekly,8,180,100,50,49,149,14.0,14.0,3,0,201,21,8442,{memory:21 farewell:21 theme-ready:21 theme:2 discover:21 room:11}
+50,weekly,9,30,37,50,46,70,2.0,1.0,1,0,120,0,916,{}
+50,weekly,9,90,87,50,49,107,14.0,2.0,3,0,160,8,3916,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,weekly,9,180,100,50,50,115,28.0,28.0,5,0,173,21,8416,{memory:21 farewell:21 theme-ready:21 theme:1 discover:16 room:11 growth-detail:5}
+50,weekly,10,30,36,50,46,61,5.7,1.0,0,0,110,0,916,{}
+50,weekly,10,90,87,50,47,90,13.0,2.0,0,0,143,8,3916,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,weekly,10,180,100,50,48,101,14.0,14.0,1,0,156,21,8416,{memory:21 farewell:21 theme-ready:21 discover:21 room:11}
+50,again,1,30,37,50,47,61,4.3,1.0,0,0,110,0,918,{}
+50,again,1,90,87,50,48,108,7.0,2.0,0,0,158,8,3918,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,again,1,180,100,50,48,121,7.0,7.0,0,0,171,21,8418,{memory:21 farewell:21 theme-ready:21 theme:1 discover:21 room:11}
+50,again,2,30,36,50,46,61,4.7,1.0,0,0,110,0,920,{}
+50,again,2,90,86,50,49,95,7.0,2.0,0,0,144,8,3920,{memory:8 farewell:8 theme:8 theme-ready:8 discover:8 room:8}
+50,again,2,180,100,50,49,108,7.0,7.0,0,0,157,21,8420,{memory:21 farewell:21 theme:21 theme-ready:21 discover:21 room:11}
+50,again,3,30,37,50,44,66,3.0,1.0,0,0,115,0,924,{}
+50,again,3,90,86,50,50,108,7.0,2.0,0,0,157,8,3924,{memory:8 pair:1 theme:1 discover:1 room:8 farewell:7 theme-ready:7}
+50,again,3,180,100,50,50,121,7.0,7.0,0,0,170,21,8424,{memory:21 pair:1 theme:1 discover:1 room:11 farewell:20 theme-ready:20 growth-detail:10}
+50,again,4,30,37,50,45,67,3.7,1.0,0,0,116,0,930,{}
+50,again,4,90,85,50,48,91,7.0,2.3,0,0,140,8,3930,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,again,4,180,100,50,48,104,7.0,7.0,0,0,153,21,8430,{memory:21 farewell:21 theme-ready:21 discover:21 room:12}
+50,again,5,30,36,50,47,61,3.7,1.0,0,0,110,0,914,{}
+50,again,5,90,85,50,48,79,7.0,2.0,0,0,128,8,3914,{memory:8 farewell:8 theme:8 theme-ready:8 discover:8 room:8}
+50,again,5,180,100,50,48,92,7.0,7.0,0,0,141,21,8414,{memory:21 farewell:21 theme:21 theme-ready:21 discover:21 room:12}
+50,again,6,30,36,50,42,64,6.0,1.0,0,0,113,0,922,{}
+50,again,6,90,88,50,48,135,7.0,2.0,0,0,184,8,3922,{memory:8 farewell:8 theme:8 discover:8 room:8 theme-ready:6}
+50,again,6,180,100,50,48,148,7.0,7.0,0,0,197,21,8422,{memory:21 farewell:21 theme:21 discover:21 room:11 theme-ready:19}
+50,again,7,30,36,50,44,64,3.7,1.0,0,0,113,0,918,{}
+50,again,7,90,86,50,49,100,7.0,2.0,0,0,149,8,3918,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,again,7,180,100,50,49,113,7.0,7.0,0,0,162,21,8418,{memory:21 farewell:21 theme-ready:21 discover:21 room:11}
+50,again,8,30,38,50,46,74,2.0,1.0,0,0,123,0,942,{}
+50,again,8,90,89,50,49,144,7.0,1.7,0,0,193,8,3942,{memory:8 farewell:8 theme-ready:8 theme:2 discover:8 room:8}
+50,again,8,180,100,50,49,157,7.0,7.0,0,0,206,21,8442,{memory:21 farewell:21 theme-ready:21 theme:2 discover:21 room:10}
+50,again,9,30,37,50,45,71,2.0,1.0,0,0,120,0,916,{}
+50,again,9,90,86,50,49,96,7.0,2.0,0,0,146,8,3916,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,again,9,180,100,50,49,109,7.0,7.0,0,0,159,21,8416,{memory:21 farewell:21 theme-ready:21 theme:1 discover:21 room:11}
+50,again,10,30,36,50,46,61,5.7,1.0,0,0,110,0,916,{}
+50,again,10,90,87,50,47,94,7.0,2.0,0,0,146,8,3916,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,again,10,180,100,50,47,107,7.0,7.0,0,0,159,21,8416,{memory:21 farewell:21 theme-ready:21 discover:21 room:11}
+50,daily,1,30,36,50,47,60,4.3,1.0,1,0,110,0,918,{}
+50,daily,1,90,88,50,49,158,2.0,1.3,9,0,218,8,3918,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,daily,1,180,100,50,50,205,6.0,6.0,49,0,308,21,8418,{memory:21 farewell:21 theme-ready:21 theme:1 discover:20 room:11 growth-detail:1}
+50,daily,2,30,36,50,46,61,4.7,1.0,0,0,110,0,920,{}
+50,daily,2,90,87,50,50,136,3.0,1.7,10,0,195,8,3920,{memory:8 farewell:8 theme:1 theme-ready:8 discover:1 room:8}
+50,daily,2,180,100,50,50,189,6.0,6.0,41,0,285,21,8420,{memory:21 farewell:21 theme:1 theme-ready:21 discover:1 room:11 growth-detail:10}
+50,daily,3,30,36,50,46,64,3.0,1.0,2,0,115,0,924,{}
+50,daily,3,90,88,50,50,148,2.0,1.3,14,0,211,8,3924,{memory:8 pair:1 theme-ready:8 theme:1 discover:1 room:8 farewell:7}
+50,daily,3,180,100,50,50,201,9.0,9.0,49,0,301,21,8424,{memory:21 pair:1 theme-ready:21 theme:1 discover:1 room:11 farewell:20 growth-detail:10}
+50,daily,4,30,37,50,45,65,3.7,1.0,2,0,116,0,930,{}
+50,daily,4,90,88,50,48,145,3.0,1.3,9,0,208,8,3930,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,daily,4,180,100,50,50,196,6.0,6.0,41,0,298,21,8430,{memory:21 farewell:21 theme-ready:21 discover:19 room:11 growth-detail:2}
+50,daily,5,30,36,50,47,59,3.7,1.0,2,0,110,0,914,{}
+50,daily,5,90,86,50,50,122,3.0,1.3,13,0,186,8,3914,{memory:8 farewell:8 theme:1 theme-ready:8 discover:1 room:8}
+50,daily,5,180,100,50,50,182,5.0,5.0,37,0,276,21,8414,{memory:21 farewell:21 theme:1 theme-ready:21 discover:1 room:11 growth-detail:10}
+50,daily,6,30,36,50,42,60,6.0,1.0,4,0,113,0,922,{}
+50,daily,6,90,88,50,49,157,4.0,1.7,21,0,228,8,3922,{memory:8 farewell:8 theme:5 discover:8 room:8 theme-ready:7}
+50,daily,6,180,100,50,50,192,8.0,8.0,63,0,318,21,8422,{memory:21 farewell:21 theme:5 discover:10 room:11 theme-ready:20 growth-detail:10}
+50,daily,7,30,36,50,45,62,3.7,1.0,2,0,113,0,918,{}
+50,daily,7,90,87,50,49,144,2.0,1.3,8,0,202,8,3918,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,daily,7,180,100,50,50,203,5.0,5.0,38,0,292,21,8418,{memory:21 farewell:21 theme-ready:21 discover:11 room:11 growth-detail:10}
+50,daily,8,30,38,50,46,74,2.0,1.0,0,0,123,0,942,{}
+50,daily,8,90,90,50,50,165,5.0,1.3,19,0,233,8,3942,{memory:8 farewell:8 theme-ready:8 theme:2 discover:8 room:8}
+50,daily,8,180,100,50,50,206,9.0,9.0,60,0,323,21,8442,{memory:21 farewell:21 theme-ready:21 theme:2 discover:8 room:10 growth-detail:11}
+50,daily,9,30,37,50,46,66,2.0,1.0,5,0,120,0,916,{}
+50,daily,9,90,88,50,50,138,4.0,1.3,15,0,209,8,3916,{memory:8 farewell:8 theme-ready:8 theme:1 discover:3 room:8}
+50,daily,9,180,100,50,50,196,7.0,7.0,43,0,299,21,8416,{memory:21 farewell:21 theme-ready:21 theme:1 discover:3 room:11 growth-detail:10}
+50,daily,10,30,36,50,46,61,5.7,1.0,0,0,110,0,916,{}
+50,daily,10,90,87,50,49,126,2.0,1.3,5,0,188,8,3916,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,daily,10,180,100,50,50,188,4.0,4.0,29,0,278,21,8416,{memory:21 farewell:21 theme-ready:21 discover:11 room:11 growth-detail:10}
+50,pair,1,30,36,50,47,60,4.3,1.0,1,0,110,0,918,{}
+50,pair,1,90,88,50,49,160,2.0,1.3,7,2,218,8,3918,{memory:8 farewell:8 theme-ready:8 theme:1 discover:8 room:8}
+50,pair,1,180,100,50,50,207,6.0,6.0,47,2,308,21,8418,{memory:21 farewell:21 theme-ready:21 theme:1 discover:20 room:11 growth-detail:1}
+50,pair,2,30,36,50,46,61,4.7,1.0,0,0,110,0,920,{}
+50,pair,2,90,87,50,50,138,3.0,1.7,8,2,195,8,3920,{memory:8 farewell:8 theme:1 theme-ready:8 discover:1 room:8}
+50,pair,2,180,100,50,50,191,6.0,6.0,39,2,285,21,8420,{memory:21 farewell:21 theme:1 theme-ready:21 discover:1 room:11 growth-detail:10}
+50,pair,3,30,36,50,46,64,3.0,1.0,2,0,115,0,924,{}
+50,pair,3,90,88,50,50,148,3.0,1.3,13,1,211,8,3924,{memory:8 pair:1 theme-ready:8 theme:1 discover:1 room:8 farewell:7}
+50,pair,3,180,100,50,50,202,9.0,9.0,47,2,301,21,8424,{memory:21 pair:1 theme-ready:21 theme:1 discover:1 room:11 farewell:20 growth-detail:10}
+50,pair,4,30,37,50,45,65,3.7,1.0,2,0,116,0,930,{}
+50,pair,4,90,88,50,48,146,3.0,1.3,8,1,208,8,3930,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,pair,4,180,100,50,50,198,6.0,6.0,39,2,298,21,8430,{memory:21 farewell:21 theme-ready:21 discover:19 room:11 growth-detail:2}
+50,pair,5,30,36,50,47,59,3.7,1.0,2,0,110,0,914,{}
+50,pair,5,90,86,50,50,123,3.0,1.3,12,1,186,8,3914,{memory:8 farewell:8 theme:1 theme-ready:8 discover:1 room:8}
+50,pair,5,180,100,50,50,184,5.0,5.0,35,2,276,21,8414,{memory:21 farewell:21 theme:1 theme-ready:21 discover:1 room:11 growth-detail:10}
+50,pair,6,30,36,50,42,60,6.0,1.0,4,0,113,0,922,{}
+50,pair,6,90,88,50,49,162,3.0,1.7,16,5,228,8,3922,{memory:8 farewell:8 theme:5 discover:8 room:8 theme-ready:7}
+50,pair,6,180,100,50,50,197,8.0,8.0,58,5,318,21,8422,{memory:21 farewell:21 theme:5 discover:10 room:11 theme-ready:20 growth-detail:10}
+50,pair,7,30,36,50,45,62,3.7,1.0,2,0,113,0,918,{}
+50,pair,7,90,87,50,49,145,2.0,1.3,7,1,202,8,3918,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,pair,7,180,100,50,50,205,5.0,5.0,36,2,292,21,8418,{memory:21 farewell:21 theme-ready:21 discover:11 room:11 growth-detail:10}
+50,pair,8,30,38,50,46,74,2.0,1.0,0,0,123,0,942,{}
+50,pair,8,90,90,50,50,167,5.0,1.3,17,2,233,8,3942,{memory:8 farewell:8 theme-ready:8 theme:2 discover:8 room:8}
+50,pair,8,180,100,50,50,209,9.0,9.0,57,3,323,21,8442,{memory:21 farewell:21 theme-ready:21 theme:2 discover:8 room:10 growth-detail:11}
+50,pair,9,30,37,50,46,66,2.0,1.0,5,0,120,0,916,{}
+50,pair,9,90,88,50,50,139,4.0,1.3,14,1,209,8,3916,{memory:8 farewell:8 theme-ready:8 theme:1 discover:3 room:8}
+50,pair,9,180,100,50,50,199,7.0,7.0,40,3,299,21,8416,{memory:21 farewell:21 theme-ready:21 theme:1 discover:3 room:11 growth-detail:10}
+50,pair,10,30,36,50,46,61,5.7,1.0,0,0,110,0,916,{}
+50,pair,10,90,87,50,49,127,2.0,1.3,4,1,188,8,3916,{memory:8 farewell:8 theme-ready:8 discover:8 room:8}
+50,pair,10,180,100,50,50,191,4.0,4.0,26,3,278,21,8416,{memory:21 farewell:21 theme-ready:21 discover:11 room:11 growth-detail:10}
+full,stop,1,30,39,78,48,61,4.3,1.0,0,0,138,0,1044,{}
+full,stop,1,90,100,200,50,235,2.0,2.0,0,0,440,8,10918,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,1,180,100,200,50,250,50.0,50.0,0,0,710,21,28918,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
+full,stop,2,30,38,76,49,61,4.7,1.0,0,0,136,0,1042,{}
+full,stop,2,90,100,200,50,236,2.0,2.0,0,0,440,8,10840,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,2,180,100,200,50,250,37.3,37.3,0,0,710,21,28840,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
+full,stop,3,30,39,78,49,66,3.0,1.0,0,0,143,0,1054,{}
+full,stop,3,90,100,200,50,244,0.7,0.7,0,0,445,8,10914,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,3,180,100,200,50,250,66.0,66.0,0,0,715,21,28914,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
+full,stop,4,30,40,80,48,67,3.7,1.0,0,0,146,0,1076,{}
+full,stop,4,90,100,200,50,232,2.0,2.0,0,0,446,8,10942,{room:5 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:3}
+full,stop,4,180,100,200,50,250,46.7,46.7,0,0,716,21,28942,{room:5 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:16}
+full,stop,5,30,38,76,50,61,3.7,1.0,0,0,136,0,1032,{}
+full,stop,5,90,100,200,50,232,2.0,2.0,0,0,440,8,10868,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,5,180,100,200,50,250,46.7,46.7,0,0,710,21,28868,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
+full,stop,6,30,38,76,46,64,6.0,1.0,0,0,139,0,1044,{}
+full,stop,6,90,100,200,50,235,2.3,2.3,0,0,443,8,10860,{room:4 memory:8 farewell:8 theme:1 theme-ready:8 storage:8 growth-detail:4}
+full,stop,6,180,100,200,50,250,28.0,28.0,0,0,713,21,28860,{room:4 memory:21 farewell:21 theme:1 theme-ready:21 storage:21 growth-detail:17}
+full,stop,7,30,38,76,49,64,3.7,1.0,0,0,139,0,1040,{}
+full,stop,7,90,100,200,50,239,1.7,1.7,0,0,443,8,10860,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,7,180,100,200,50,250,55.0,55.0,0,0,713,21,28860,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
+full,stop,8,30,41,82,47,74,2.0,1.0,0,0,155,0,1106,{}
+full,stop,8,90,100,200,50,242,2.0,2.0,0,0,453,8,11084,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,8,180,100,200,50,250,32.3,32.3,0,0,723,21,29084,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
+full,stop,9,30,39,78,49,71,2.0,1.0,0,0,148,0,1050,{}
+full,stop,9,90,100,200,50,239,2.3,2.3,0,0,450,8,11006,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,9,180,100,200,50,250,25.3,25.3,0,0,720,21,29006,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
+full,stop,10,30,38,76,47,61,5.7,1.0,0,0,136,0,1038,{}
+full,stop,10,90,100,200,50,226,2.0,2.0,0,0,440,8,10908,{room:4 memory:8 farewell:8 theme-ready:8 storage:8 growth-detail:4}
+full,stop,10,180,100,200,50,250,19.0,19.0,0,0,710,21,28908,{room:4 memory:21 farewell:21 theme-ready:21 storage:21 growth-detail:17}
