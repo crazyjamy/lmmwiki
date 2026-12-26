@@ -19,6 +19,8 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
+- 2026-12-26 · [주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 [실기기 점검표](ux-roadmap.md#roadmap-device) 추가 · [대조 기록](sources-2026-12-21.md#roadmap87)
 - 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
 - 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
 - 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정

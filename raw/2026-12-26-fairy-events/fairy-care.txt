@@ -1,0 +1,5 @@
+PASS 375 ko keeper joy
+PASS 375 ko keeper proud
+PASS 1280 en fairy joy
+PASS 1280 en keeper proud
+status=0

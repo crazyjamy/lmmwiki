@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="fairy-events-5"></a>
+
+## 2026-12-26 · 요정 몸짓 개선 5단계
+
+테스트판에서 [별 교감과 친밀도 보상](design/fairies-motion-history.md#fairy-events-5)에 몸짓을 연결했다. [가림과 남은 보상 표시 문제를 수정한 뒤 다시 검사했다](sources-2026-12-21.md#fairy-events-5).
+
 ## 2026-12-26 · 마지막 관측 엽서 50종 감수
 
 공개 89의 한국어·영어 원고를 모두 읽고 화면 200장을 열어 봤다. 고칠 후보와 제목의 사연이 보이지 않는 문제를 정리했다. [추천안이 채택돼](open-questions-history.md#proposals-decided) [테스트판에 적용](sources-2026-12-21.md#farewell-copy-test)했다. 공개판에는 아직 없다. [감수 결과](sources-2026-12-21.md#farewell-copy89)
