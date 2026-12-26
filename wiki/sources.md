@@ -31,6 +31,7 @@
 | [별 수집과 성장](dust-growth.md), [재화와 모험](currency-adventure.md), [저장과 배포](save-release.md) | [12-24](sources-2026-12-21.md#plan-history) |
 | [방과 설치물](room-furniture.md) | [12-26](sources-2026-12-21.md#room-rename) |
 | [나리의 미션](nari-missions.md) | [12-25](sources-2026-12-21.md#nari-guide) |
+| [작은 쉼터의 기억](shelter-tutorial.md) | [12-26](sources-2026-12-21.md#shelter-guide) |
 | [은하계 성장 이야기](galaxy-stories.md) | [12-25](sources-2026-12-21.md#galaxy-guide) |
 | [별자리 이야기](monthly-constellations.md) | [12-25](sources-2026-12-21.md#sky-guide) |
 | [디자인 가이드](design/index.md)의 한눈에 보기 | [12-25](sources-2026-12-21.md#design-guide) |

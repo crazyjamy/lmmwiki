@@ -19,6 +19,7 @@
 
 ### 12월 25일
 
+- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
 - 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.
 - 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
 - 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.

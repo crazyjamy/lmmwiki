@@ -14,6 +14,7 @@
     'overview.html': [[/./, 'overview-history.html']],
     'open-questions.html': [[/./, 'open-questions-history.html']],
     'ux-roadmap.html': [[/^(?!현재-기준)/, 'ux-roadmap-history.html']],
+    'shelter-tutorial.html': [[/./, 'shelter-tutorial-history.html']],
     'nari-missions.html': [[/^(?!현재-기준)/, 'nari-missions-history.html']],
     'components.html': [[/^(?!현재-기준)/, 'components-history.html']],
     'screens.html': [[/^(?!현재-기준)/, 'screens-history.html']],

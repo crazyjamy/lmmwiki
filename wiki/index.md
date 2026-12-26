@@ -89,7 +89,7 @@
 
   첫인사, 성장 이야기, 후일담
 
-- [작은 쉼터의 기억](shelter-tutorial.md)
+- [작은 쉼터의 기억](shelter-tutorial.md) · [이력](shelter-tutorial-history.md)
 
   처음 시작한 사람이 만나는 기억 조각과 이야기 다섯 편
 
@@ -183,6 +183,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [작은 쉼터의 기억](shelter-tutorial.md)을 공개 86 기준으로 다시 정리 · [이력 분리](shelter-tutorial-history.md)
 - 2026-12-26 · 새 디자인 변경은 [전체 변경 기록](log.md) 한 곳에 적기로 통일 · [디자인 변경 기록](design/changelog.md)은 지난 기록으로 분류
 - 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
 - 2026-12-26 · [8-8 종합 검토](stellar-life-backlog.md#thread-8-8)에서 귀환 뒤 이름 회상과 통합 체험 범위를 정리했다. 다음은 9-1이다.
@@ -193,6 +194,5 @@
 - 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
 - 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
 - 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
-- 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
