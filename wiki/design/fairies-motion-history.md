@@ -15,6 +15,14 @@
 
 제목을 누르면 본문이 열린다. 장면별 화면은 [요정 원화 이력](fairies-art-history.md)에 있다.
 
+<a id="moa-mouth"></a>
+
+## 2026-12-26 · 함께 재생 화면에서 모아의 입과 볼 복구
+
+[설렘 재생](https://crazyjamy.github.io/lmmwiki/design-examples/fairy-gestures-stage4/index.html?v=mouth-1&pose=설렘) · [1.4초 수정 전](../../raw/2026-12-26-moa-mouth/before.png) · [수정 후](../../raw/2026-12-26-moa-mouth/after.png) · [검증 기록](../sources-2026-12-21.md#moa-mouth)
+
+비교 화면에서 인사·기쁨은 기본 입이 보였지만 설렘·놀람·수줍음·졸림·심심함·뿌듯함은 감정별 입과 볼이 사라졌다. 루미와 나리의 기본 얼굴을 숨기는 규칙을 두 요정에만 적용했다. 놀람에서 양손이 잠깐 입을 가리는 동작은 유지했다. 게임 테스트판에서 8종의 입이 표시되는 것을 확인해 게임 코드는 변경하지 않았다.
+
 <a id="fairy-cycle"></a>
 
 ## 2026-12-26 · 5-1단계 · 일반 방에서 세 요정의 24종 모두 보기
