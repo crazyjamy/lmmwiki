@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-26 · 공개 90
+- 기준 날짜: 2026-12-26 · 공개 91
 - 최종 수정일: 2026-12-26
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [91](release-history-2026-12.md#public91) | 루미의 관측 한 줄 50종 | 12-26 · [de151e4](https://github.com/crazyjamy/dustgame/commit/de151e4) |
 | [90](release-history-2026-12.md#public90) | 마지막 관측 엽서 앞면의 별별 한마디 | 12-26 · [f8baacc](https://github.com/crazyjamy/dustgame/commit/f8baacc) |
 | [89](release-history-2026-12.md#public89) | 탐험 출발 안내 문구 | 12-26 · [a3323f9](https://github.com/crazyjamy/dustgame/commit/a3323f9) |
 | [88](release-history-2026-12.md#public88) | 글자 굵기 650을 700으로 통일 | 12-26 · [c9ca23b](https://github.com/crazyjamy/dustgame/commit/c9ca23b) |

@@ -15,6 +15,15 @@
 
 ## 12월 21일부터
 
+<a id="public91"></a>
+
+### 2026-12-26 · 공개 91 · 루미의 관측 한 줄 50종
+
+프로젝트 담당자 승인으로 [루미의 관측 한 줄](dust-growth-history.md#lumi-lines-47)을 공개판에 올렸다. 솔라, 유로파, 리라에만 있던 5화 뒤의 한 줄이 50종 모두에 나온다. 한국어와 영어를 동화책처럼 읽기 편한 말투로 맞추면서 기존 세 문장도 고쳤다. 이야기를 여는 조건, 배웅, 보상, 저장은 바뀌지 않는다.
+
+- [테스트 6835296](https://github.com/crazyjamy/dustgame/commit/68352968a1e83ab82c661adc803e60edb9752e66)만 git cherry-pick -x로 옮겼다. 캐시 표기가 달라 생긴 충돌은 공개판 쪽을 유지했다. 테스트판의 요정 몸짓 변경은 넣지 않았다. [기능 5eea012](https://github.com/crazyjamy/dustgame/commit/5eea01240f593bdabb072342f6659c9433053085) · [배포 de151e4](https://github.com/crazyjamy/dustgame/commit/de151e406ac84e324f485ef2fdac5ae95af65653) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51915884818) · 빌드 `1.13.81-5eea0124-public.91` · 화면 진입점 캐시에 `lumi91` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public91) · [테스트판 이력 병합 e8ee09e](https://github.com/crazyjamy/dustgame/commit/e8ee09ed65d9053c606aee5e1ccd8aeb44dc9a96). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public90"></a>
 
 ### 2026-12-26 · 공개 90 · 마지막 관측 엽서 문구

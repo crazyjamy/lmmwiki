@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-26 · [공개 90](release-history-2026-12.md#public90)
+- 기준 날짜: 2026-12-26 · [공개 91](release-history-2026-12.md#public91)
 - 최종 수정일: 2026-12-26
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,7 +30,7 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 90 · f8baacc](https://github.com/crazyjamy/dustgame/commit/f8baacc2669ae83223f3ec7e67c9ac001077a1f5)<br>1.13.81-d963ae5d-public.90 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 91 · de151e4](https://github.com/crazyjamy/dustgame/commit/de151e406ac84e324f485ef2fdac5ae95af65653)<br>1.13.81-5eea0124-public.91 | 한국어 |
 | 테스트판 | `codex/vercel-preview` 최신 커밋 | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
