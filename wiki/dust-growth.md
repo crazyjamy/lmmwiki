@@ -102,7 +102,7 @@ Lv.2부터 Lv.6까지 레벨마다 성장 이야기가 한 편씩, 모두 다섯
 ## 검토 중 · 미확정
 
 - 별이 적을 때 이야기 간격을 넓히는 안과 은하계 Lv.85·95의 추가 단서([5-4](dust-growth-history.md#growth54) · [확인할 사항](open-questions.md#oq-decide)).
-- 마지막 관측 한 줄을 나머지 47종으로 넓히는 안([12-26 초안](dust-growth-history.md#lumi-lines-47)).
+- 마지막 관측 한 줄은 테스트판에서 50종으로 넓혔고 공개판 반영이 남았다([12-26 기록](dust-growth-history.md#lumi-lines-47)).
 
 ## 이 문서를 고칠 때
 
