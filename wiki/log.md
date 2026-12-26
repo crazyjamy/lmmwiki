@@ -20,7 +20,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-26 · 마지막 관측 엽서 50종 감수
 
-공개 89의 한국어·영어 원고를 모두 읽고 화면 200장을 열어 봤다. 고칠 후보와 [제목의 사연이 보이지 않는 문제](open-questions.md#proposals)를 정리했다. 게임은 바꾸지 않았다. [감수 결과](sources-2026-12-21.md#farewell-copy89)
+공개 89의 한국어·영어 원고를 모두 읽고 화면 200장을 열어 봤다. 고칠 후보와 제목의 사연이 보이지 않는 문제를 정리했다. [추천안이 채택돼](open-questions-history.md#proposals-decided) [테스트판에 적용](sources-2026-12-21.md#farewell-copy-test)했다. 공개판에는 아직 없다. [감수 결과](sources-2026-12-21.md#farewell-copy89)
 
 <a id="companions-4"></a>
 

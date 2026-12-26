@@ -197,7 +197,7 @@
 
 ## 최근 업데이트
 
-- 2026-12-26 · 마지막 관측 엽서 50종의 한국어와 영어 [감수 결과](sources-2026-12-21.md#farewell-copy89) · [제안](open-questions.md#proposals)
+- 2026-12-26 · 마지막 관측 엽서 50종의 한국어와 영어 [감수 결과](sources-2026-12-21.md#farewell-copy89) · [테스트판 적용](sources-2026-12-21.md#farewell-copy-test)
 - 2026-12-26 · [4단계 루미·나리 몸짓 16종](design/fairies-motion-history.md#companions-4) · [세 요정 함께 재생](../docs/design-examples/fairy-gestures-stage4/index.html)
 - 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)
 - 2026-12-26 · [확인할 사항](open-questions.md)의 제안 세 개와 기준 네 개 결정 · [결과](open-questions-history.md#proposals-decided) · [탐험 출발 안내](release-history-2026-12.md#public89)는 공개 89에 반영
