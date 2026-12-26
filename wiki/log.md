@@ -20,7 +20,7 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 ## 2026-12-26 · 글자 굵기 통일과 복사 방지 확정
 
-프로젝트 담당자가 [정할 것](open-questions.md#oq-decide) 두 가지를 정했다. [글자 굵기](design/type-spacing.md#type-weight)는 650을 없애고 700으로 통일해 테스트판에 적용했다. 공개판은 승인 대기다. [복사 방지](design/principles.md#copy-guard)는 공개판의 지금 동작을 확정했다. 위젯은 계속 보류한다. [검사](sources-2026-12-21.md#weight-copy)
+프로젝트 담당자가 [정할 것](open-questions.md#oq-decide) 두 가지를 정했다. [글자 굵기](design/type-spacing.md#type-weight)는 650을 없애고 700으로 통일해 테스트판과 [공개 88](release-history-2026-12.md#public88)에 반영했다. [복사 방지](design/principles.md#copy-guard)는 공개판의 지금 동작을 확정했다. 위젯은 계속 보류한다. [검사](sources-2026-12-21.md#weight-copy)
 
 <a id="moa-svg-stage2"></a>
 

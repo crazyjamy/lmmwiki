@@ -59,7 +59,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | 나만의 별자리를 다른 조건으로도 열지 | Lv.90과 도감 5종 유지. [5-4 제안](open-questions-history.md#growth54) |
 | 루미의 관측 한 줄을 나머지 47종에 넓힐지 | 솔라, 유로파, 리라만 있음. [기록](dust-growth-history.md#mature-home-notes) |
 | 발견을 마친 목적지의 반복 보상을 바꿀지 | 미확정. [2-5 실험](currency-adventure-history.md#repeat-economy-25) |
-| 별마다 다른 눈과 입, 고유 재질을 게임에 넣을지 | 위키 검토안. [원화와 아이콘](design/art-icons.md) |
+| 별마다 다른 눈과 입, 고유 재질을 게임에 넣을지 | 위키 검토안. 시안은 50종 중 여섯 별뿐이라 나머지 44종은 새로 정해야 한다. [원화와 아이콘](design/art-icons.md#art-open) |
 | 날씨와 시간대에 따라 하늘을 바꿀지 | 후보. [색상 이력](design/color-history.md#sky-horizon) |
 | 위젯 정책을 고칠지 | **보류** · 2026-12-26에도 추후로 미룸. 공개 기능 전체 점검 뒤 다시 시작. [12-18 결정](open-questions-history.md#widget-20261218) |
 

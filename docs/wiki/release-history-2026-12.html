@@ -22,6 +22,14 @@
 <li>출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 <a href="release-history.html">배포 이력</a>에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 <a href="release-history-2026-11.html">11월 배포 기록</a>에 있다.</li>
 </ul>
 <h2 id="12월-21일부터">12월 21일부터</h2>
+<p><a id="public88"></a></p>
+<details class="history"><summary><h3 id="2026-12-26--공개-88--글자-굵기-통일"><span class="heading-date">2026-12-26</span>공개 88 · 글자 굵기 통일</h3></summary>
+<p>프로젝트 담당자 승인으로 <code>--type-weight-title</code>(650)을 없애고 <code>--type-weight-bold</code>(700)로 합쳤다. 서체에 650이 없어 화면 모습은 같다. <a href="design/type-spacing.html#type-weight">굵기 기준</a> · <a href="design/principles.html#copy-guard">복사 방지</a>는 동작을 바꾸지 않고 회귀 테스트만 더했다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/fc43a75d0738f9d5a16af8f3d55e9feb251ba8e9">테스트 fc43a75</a>를 git cherry-pick -x로 옮겼다. <code>galaxy-looks.css</code>에서는 공개판에 없는 DEV 비교표 규칙을 뺐다. <a href="https://github.com/crazyjamy/dustgame/commit/b925a32ad1c29579ab13331928c2b767782ab467">기능 b925a32</a> · <a href="https://github.com/crazyjamy/dustgame/commit/c9ca23b457602907e0e9c0f3266145107821492b">배포 c9ca23b</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/51885644278">Pages 성공</a> · 빌드 <code>1.13.81-b925a32a-public.88</code> · 바뀐 CSS 아홉 개의 캐시에 <code>w700p88</code> 추가.</li>
+<li><a href="sources-2026-12-21.html#public88">공개 화면 확인</a> · <a href="https://github.com/crazyjamy/dustgame/commit/2bd4f2432c8c586927e03e89637647adffb87caf">테스트판 이력 병합 2bd4f24</a>. 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.</li>
+</ul>
+</details>
 <p><a id="public87"></a></p>
 <details class="history"><summary><h3 id="2026-12-26--공개-87--별자리-더-보기-버튼과-별-도감-간격-qa-035qa-036"><span class="heading-date">2026-12-26</span>공개 87 · 별자리 ‘더 보기’ 버튼과 별 도감 간격 (QA-035·QA-036)</h3></summary>
 <p>프로젝트 담당자 승인으로 <a href="qa-2026-12.html#closed-qa-035-2026-12-26">QA-035</a>와 <a href="qa-2026-12.html#closed-qa-036-2026-12-26">QA-036</a> 수정을 테스트판과 공개판에 함께 올렸다. 별자리 전체 일정의 ‘더 보기’ 버튼 두 개를 큰 행동(48px·14px)으로 맞추고, 별 도감의 ‘아직 만나지 못한 별’ 제목을 위 카드와 24px 띄웠다. 문구, 동작, 저장은 바뀌지 않는다.</p>

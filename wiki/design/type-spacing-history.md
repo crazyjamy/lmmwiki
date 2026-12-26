@@ -17,9 +17,9 @@
 
 <a id="weight-unify"></a>
 
-### 2026-12-26 · 굵기 650을 700으로 통일 · 테스트판
+### 2026-12-26 · 굵기 650을 700으로 통일 · 공개 88
 
-프로젝트 담당자 결정으로 `--type-weight-title`을 없애고 쓰던 33곳을 `--type-weight-bold`로 바꿨다. 굵기는 여섯 단계에서 다섯 단계가 됐다. 화면 모습은 같다. 테스트판 [fc43a75](https://github.com/crazyjamy/dustgame/commit/fc43a75d0738f9d5a16af8f3d55e9feb251ba8e9) · [검사](../sources-2026-12-21.md#weight-copy). 공개판은 바꾸지 않았다.
+프로젝트 담당자 결정으로 `--type-weight-title`을 없애고 쓰던 33곳을 `--type-weight-bold`로 바꿨다. 굵기는 여섯 단계에서 다섯 단계가 됐다. 화면 모습은 같다. 테스트판 [fc43a75](https://github.com/crazyjamy/dustgame/commit/fc43a75d0738f9d5a16af8f3d55e9feb251ba8e9) · [검사](../sources-2026-12-21.md#weight-copy). 같은 날 [공개 88](../release-history-2026-12.md#public88)로 올렸다.
 
 <a id="weight-tokens"></a>
 

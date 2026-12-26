@@ -8,9 +8,9 @@
 
 무엇을 먼저 읽게 할지, 글자와 간격을 어떻게 고를지 정한 현재 기준.
 
-- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
+- 기준 날짜: 2026-12-26 · [공개 88](../release-history-2026-12.md#public88)
 - 최종 수정일: 2026-12-26
-- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/color-tokens.css) · [카드 글자 역할](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css). [대조 기록](../sources-2026-12-21.md#base87)
+- 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/c9ca23b/web/color-tokens.css) · [카드 글자 역할](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
 
@@ -92,7 +92,7 @@
 
 제목과 고른 탭은 모두 700을 쓴다. 2026-12-26에 프로젝트 담당자가 650과 700을 하나로 합치기로 정했다. 둘의 차이는 크기, 색, 자리로 보여 준다.
 
-**테스트판 적용, 공개판은 승인 대기**다. 공개 87에는 `title` 650 토큰이 남아 있지만 서체에 650이 없어 화면은 700과 같다. [적용 기록](type-spacing-history.md#weight-unify)
+[공개 88](../release-history-2026-12.md#public88)부터 적용했다. [적용 기록](type-spacing-history.md#weight-unify)
 
 <a id="type-line"></a>
 
@@ -136,7 +136,6 @@
 
 ## 확인할 것
 
-- 공개판에서 `title` 650 토큰을 없애는 일은 승인을 기다린다.
 - 휴대폰에서 글자를 크게 설정했을 때의 줄바꿈은 이번 정리에서 확인하지 않았다. [실기기 점검표](../ux-roadmap.md#roadmap-device)의 12번이다.
 
 <a id="type-changes"></a>
@@ -145,7 +144,7 @@
 
 | 이전 기록 | 지금 |
 | --- | --- |
-| [굵기 650을 따로 적용](type-spacing-history.md#weight-tokens) | 700으로 통일. 공개판 반영은 승인 대기 |
+| [굵기 650을 따로 적용](type-spacing-history.md#weight-tokens) | [공개 88](../release-history-2026-12.md#public88)에서 700으로 통일 |
 | [카드 글자 역할은 테스트판 기준](type-spacing-history.md#type-card-roles) | 공개판도 같은 값 |
 
 ## 이 문서를 고칠 때

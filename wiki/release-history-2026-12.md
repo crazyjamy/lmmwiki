@@ -15,6 +15,15 @@
 
 ## 12월 21일부터
 
+<a id="public88"></a>
+
+### 2026-12-26 · 공개 88 · 글자 굵기 통일
+
+프로젝트 담당자 승인으로 `--type-weight-title`(650)을 없애고 `--type-weight-bold`(700)로 합쳤다. 서체에 650이 없어 화면 모습은 같다. [굵기 기준](design/type-spacing.md#type-weight) · [복사 방지](design/principles.md#copy-guard)는 동작을 바꾸지 않고 회귀 테스트만 더했다.
+
+- [테스트 fc43a75](https://github.com/crazyjamy/dustgame/commit/fc43a75d0738f9d5a16af8f3d55e9feb251ba8e9)를 git cherry-pick -x로 옮겼다. `galaxy-looks.css`에서는 공개판에 없는 DEV 비교표 규칙을 뺐다. [기능 b925a32](https://github.com/crazyjamy/dustgame/commit/b925a32ad1c29579ab13331928c2b767782ab467) · [배포 c9ca23b](https://github.com/crazyjamy/dustgame/commit/c9ca23b457602907e0e9c0f3266145107821492b) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/51885644278) · 빌드 `1.13.81-b925a32a-public.88` · 바뀐 CSS 아홉 개의 캐시에 `w700p88` 추가.
+- [공개 화면 확인](sources-2026-12-21.md#public88) · [테스트판 이력 병합 2bd4f24](https://github.com/crazyjamy/dustgame/commit/2bd4f2432c8c586927e03e89637647adffb87caf). 병합 전후 테스트판 파일은 같고 Vercel 배포도 성공했다.
+
 <a id="public87"></a>
 
 ### 2026-12-26 · 공개 87 · 별자리 ‘더 보기’ 버튼과 별 도감 간격 (QA-035·QA-036)
