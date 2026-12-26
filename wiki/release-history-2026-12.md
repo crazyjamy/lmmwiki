@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public92"></a>
+
+### 2026-12-26 · 공개 92 · 세 요정의 몸짓 24종
+
+[게임 열기](https://crazyjamy.github.io/dustgame/) · [동작별 보기](../docs/design-examples/fairy-cycle/index.html) · [적용 기준](design/fairies.md) · [공개 검증](sources-2026-12-21.md#public92)
+
+- 모아·루미·나리가 방에서 각자 여덟 가지 몸짓을 쓴다. 쓰다듬기와 선물, 친해진 요정의 보상 뒤에도 반응한다. 방과 상점, 안내에서 같은 모아를 쓴다. 표정 교체 때 불필요한 화면 전체 스타일 계산을 줄였다.
+- 공개 91에 테스트판의 afb61f0, 5512392, 9df3385, 93c5872, 21d5a38, 88a0cf6, e60144f를 순서대로 cherry-pick -x로 옮겼다. 연습 장면과 캐시 충돌은 공개판 기준으로 해결했고 테스트판 전용 장면은 제외했다.
+- 검사 버튼 조정까지 [b139488](https://github.com/crazyjamy/dustgame/commit/b1394884024a27c65fe87bbe43c7cbea8e8a3895) · 빌드와 캐시 [964c233](https://github.com/crazyjamy/dustgame/commit/964c2337a6b29923e8e14574e21d2d8770ecc667) · 1.13.81-b1394884-public.92 · [Pages 배포](https://github.com/crazyjamy/dustgame/actions/runs/51917867644). 웹 공개판에만 반영했다.
+- 테스트판 이력 병합 [dbe9aa2](https://github.com/crazyjamy/dustgame/commit/dbe9aa2b45fce55a7f8f383cbed62800692ee955) · 파일 변경 없음 · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/FxAoXwUFqqUFZ1g4FfLofanRRL7A).
+
 <a id="public91"></a>
 
 ### 2026-12-26 · 공개 91 · 루미의 관측 한 줄 50종
