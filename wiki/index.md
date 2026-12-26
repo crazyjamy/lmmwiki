@@ -183,6 +183,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
 - 2026-12-26 · [주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 [실기기 점검표](ux-roadmap.md#roadmap-device) 추가 · [대조 기록](sources-2026-12-21.md#roadmap87)
 - 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
 - 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
@@ -192,7 +193,5 @@
 - 2026-12-26 · [나리의 별빛 임무](nari-missions.md)와 [별자리 이야기](monthly-constellations.md)를 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#nari-sky86)
 - 2026-12-26 · [저장과 배포](save-release.md)를 지금 절차와 기록 보호 중심으로 다시 정리 · [이전 전문](save-release-history.md#baseline86)
 - 2026-12-26 · [별 수집과 성장](dust-growth.md)과 [재화와 모험](currency-adventure.md)을 공개 86 기준으로 다시 정리 · [대조 기록](sources-2026-12-21.md#growth-economy86)
-- 2026-12-26 · [작은 쉼터의 기억](shelter-tutorial.md)을 공개 86 기준으로 다시 정리 · [이력 분리](shelter-tutorial-history.md)
-- 2026-12-26 · 새 디자인 변경은 [전체 변경 기록](log.md) 한 곳에 적기로 통일 · [디자인 변경 기록](design/changelog.md)은 지난 기록으로 분류
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
