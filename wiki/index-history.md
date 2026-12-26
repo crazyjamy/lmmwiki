@@ -19,6 +19,7 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
 - 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
 - 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
 - 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.

@@ -197,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [4단계 루미·나리 몸짓 16종](design/fairies-motion-history.md#companions-4) · [세 요정 함께 재생](../docs/design-examples/fairy-gestures-stage4/index.html)
 - 2026-12-26 · [3-1단계 모아 원화 통일](design/fairies-motion-history.md#moa-single) · [골드 수령과 별 끌기 교체 전후](../docs/design-examples/moa-room-87/index.html#single)
 - 2026-12-26 · [확인할 사항](open-questions.md)의 제안 세 개와 기준 네 개 결정 · [결과](open-questions-history.md#proposals-decided) · [탐험 출발 안내](release-history-2026-12.md#public89)는 공개 89에 반영
 - 2026-12-26 · [모아 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3) · [실제 방 비교](../docs/design-examples/moa-room-87/index.html) · [기존 모아가 나타나는 조건](design/fairies-motion-history.md#moa-switch)
@@ -206,6 +207,5 @@
 - 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
 - 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
 - 2026-12-26 · [주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 [실기기 점검표](ux-roadmap.md#roadmap-device) 추가 · [대조 기록](sources-2026-12-21.md#roadmap87)
-- 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

@@ -156,6 +156,7 @@
 ## 아직 정하지 않았거나 확인할 것
 
 - [모아의 별빛 산책](fairies-motion-history.md#moa-search)에 나오는 장거리 이동, 자동 수집과 레벨은 게임에 없는 시안이다. 비용과 획득량은 미정이다.
+- [4단계 루미·나리 몸짓](fairies-motion-history.md#companions-4) · 테스트판에서 두 요정의 원화와 16종을 적용했다. [세 요정 함께 보기](../../docs/design-examples/fairy-gestures-stage4/index.html)
 - [3-1단계 모아 원화 통일](fairies-motion-history.md#moa-single) · 테스트판에서 방과 보상, 상점, 안내가 같은 모아 원화를 쓴다.
 - [SVG 몸짓 개선 3단계](fairies-motion-history.md#moa-svg-stage3)에서 실제 방을 비교했다. 배지 겹침과 전용 동작 중 그림 전환을 확인했다.
 - [SVG 몸짓 개선 2단계](fairies-motion-history.md#moa-svg-stage2)에서 테스트판의 방에 모아 8종을 옮겼다.

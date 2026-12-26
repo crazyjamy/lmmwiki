@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="companions-4"></a>
+
+## 2026-12-26 · 요정 몸짓 개선 4단계
+
+[루미·나리 16종](design/fairies-motion-history.md#companions-4)을 테스트판에 적용하고 [세 요정 비교 재생](../docs/design-examples/fairy-gestures-stage4/index.html)과 [화답·보상 검사](sources-2026-12-21.md#companions-4)를 추가했다.
+
 <a id="moa-single"></a>
 
 ## 2026-12-26 · 3-1단계 모아 원화 통일

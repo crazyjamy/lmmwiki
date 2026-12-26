@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세 요정의 몸짓 · 4단계</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 70% 0,#23233e,transparent 70%),#0b101e;color:#f7f4ff;font:15px/1.55 system-ui,sans-serif;min-height:100vh;word-break:keep-all}
+main{max-width:980px;margin:auto;padding:30px 20px}
+header,footer,.bar,.modes{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header,footer,p{color:#bdc6dd}a{color:#98eadb;text-underline-offset:4px}
+h1{font-size:clamp(24px,4vw,34px);letter-spacing:-.04em;margin:22px 0 4px}p{margin:0 0 18px}
+nav,section{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid #394059;background:#202740;min-height:44px;border-radius:12px;padding:8px 12px}
+nav button{padding:8px 1px}
+button:hover{border-color:#a4afca}button[aria-pressed=true],#play{background:#a6e8d8;border-color:#a6e8d8;color:#0a2425;font-weight:700}
+.modes{justify-content:flex-start;margin-top:12px}.modes button{background:transparent;border-radius:24px}.modes button[aria-pressed=true]{color:#ffdc9a;border-color:#ffdc9a}
+section{grid-template-columns:repeat(3,1fr);margin:16px 0}
+article{min-width:0;text-align:center;border-radius:22px;border:1px solid #353c55;background:radial-gradient(ellipse at 50% 40%,var(--halo),transparent 58%),#101624;padding:12px 2px;position:relative}
+article:nth-child(1){--halo:#d779532c;color:#ffc1a0}article:nth-child(2){--halo:#77dcff2c;color:#9be8ff}article:nth-child(3){--halo:#e4a6fc2c;color:#edc1ff}
+h2{margin:0;font-size:18px}svg{display:block;width:100%;max-width:212px;margin:10px auto;overflow:visible;height:auto}
+.fairy-base,.fairy-expression{display:none}[data-joint=gestureFace]{display:inline}
+article span{display:block;color:#edeaff;min-height:26px}article small{color:#b8c1d6}
+.mini svg{width:52px;margin:10px auto 0}
+output{color:#ffdc9a;font-variant-numeric:tabular-nums;margin-left:auto}
+input{width:100%;min-height:36px;cursor:pointer;accent-color:#a6e8d8;margin:4px 0}
+footer{border-top:1px solid #394059;margin-top:8px;padding-top:16px;font-size:14px}
+@media(max-width:730px){main{padding:16px 12px}nav{grid-template-columns:repeat(4,1fr)}body{font-size:14px}article span{min-height:44px;padding:0 4px}.modes button,.bar button{padding:6px 9px}section{gap:5px}article{border-radius:15px}h2{font-size:16px}article>div:first-of-type svg{width:91%}}
+@media(max-width:380px){main{padding:12px 8px}.bar,.modes{gap:4px}.bar button,.modes button{font-size:13px;padding:6px 7px}output{font-size:12px}}
+</style></head>
+<body><main>
+<header><span>요정 모션 연구　04 / 07</span><a href="../../wiki/design/fairies-motion-history.html#companions-4">검증 기록 ↗</a></header>
+<h1>세 요정의 몸짓</h1>
+<p>테스트판의 SVG와 동작을 확대해 봅니다. 아래 작은 그림은 게임에서 보는 52px 크기입니다.</p>
+<nav aria-label="몸짓 선택"></nav>
+<div class="modes" aria-label="재생 방식"><button>함께 보기</button><button>모아 → 루미</button><button>모아 → 나리</button></div>
+<section aria-label="동작 비교"></section>
+<div class="bar"><button id="play">재생</button><button id="restart">처음부터</button><button id="slow" aria-pressed="false">0.5배속</button><output></output></div>
+<input type="range" aria-label="재생 위치" min="0" max="3200" step="1" value="0">
+<p id="note"></p>
+<footer><span>2026. 12. 26. · 테스트판 9df3385</span><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1">게임에서 연습하기 ↗</a></footer>
+</main>
+<script type="module">
+import {sprites,drawMoa,drawCompanion} from './poses.js';
+const $=s=>document.querySelector(s),range=$('input'),play=$('#play');
+const actions=[
+ ['인사','양손 흔들기','한 손 흔들기','고개 숙이기',1140],
+ ['기쁨','두 번 만세','두 손 모아 반기기','두 번 박수',940],
+ ['설렘','두 손을 볼에','한 손을 가슴에','손 모아 들썩이기',1400],
+ ['놀람','입 가리기','팔과 날개 펼치기','고리 붙잡기',1000],
+ ['수줍음','손 사이로 빼꼼','날개로 감싸기','손끝 꼼지락거리기',1880],
+ ['졸림','눈 비비기','두 손을 베고 눕기','입 가리고 하품',1480],
+ ['심심함','별빛 던지기','날개 펴고 기지개','별빛 굴리기',1150],
+ ['뿌듯함','허리에 손 올리기','손 모아 끄덕이기','팔짱 끼기',1470]
+];
+const cards=['모아','루미','나리'].map((name,i)=>{
+ const el=document.createElement('article');
+ el.innerHTML='<h2>'+name+'</h2><div>'+sprites[0][i]+'</div><span></span><div class="mini">'+sprites[1][i]+'</div><small>52px</small>';
+ $('section').append(el);
+ return [...el.querySelectorAll('svg')].map(layer=>{
+  const n={layer,moon:i===1};
+  for(const joint of layer.querySelectorAll('[data-joint]'))n[joint.dataset.joint]=joint;
+  return n;
+ });
+});
+let action=0,partner=0,time=0,raf=0,last=0,rate=1;
+function draw(ms){
+ time=Math.max(0,Math.min(ms,+range.max));range.value=time;
+ $('output').textContent=(time/1000).toFixed(2)+' / '+(range.max/1000).toFixed(2)+'초';
+ cards.forEach((pair,i)=>{
+  const local=partner&&i?(partner===i?time-840:0):time;
+  const t=Math.min(3200,Math.max(0,local))/1000;
+  pair.forEach(n=>i?drawCompanion(n,t,action):drawMoa(n,t,action));
+ });
+}
+function pause(){cancelAnimationFrame(raf);raf=0;play.textContent='재생'}
+function frame(now){draw(time+Math.max(0,now-last)*rate);last=now;if(time>=+range.max)pause();else raf=requestAnimationFrame(frame)}
+function start(){pause();if(time>=+range.max)draw(0);last=performance.now();play.textContent='정지';raf=requestAnimationFrame(frame)}
+function select(k,id){
+ pause();action=k;partner=id;range.max=id?4040:3200;
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));
+ document.querySelectorAll('.modes button').forEach((b,i)=>b.setAttribute('aria-pressed',i===id));
+ document.querySelectorAll('article span').forEach((el,i)=>el.textContent=id&&i&&i!==id?'대기':actions[k][i+1]);
+ $('#note').textContent=id?'모아가 먼저 인사하고 0.84초 뒤 한 명이 답합니다. 각 동작은 3.2초 동안 이어집니다.':'같은 동작을 나란히 보여 주는 비교 화면입니다. 일반 방에서는 대기 순서와 보상 상태에 따라 동작이 달라집니다.';
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)draw(actions[k][4]+(id?840:0));else{draw(0);start()}
+}
+actions.forEach(([label],k)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>select(k,0);$('nav').append(b)});
+document.querySelectorAll('.modes button').forEach((b,i)=>b.onclick=()=>select(i?0:action,i));
+play.onclick=()=>raf?pause():start();
+$('#restart').onclick=()=>{draw(0);start()};
+$('#slow').onclick=()=>{rate=rate===1?0.5:1;$('#slow').setAttribute('aria-pressed',rate===0.5)};
+range.oninput=()=>{pause();draw(+range.value)};
+document.onvisibilitychange=()=>{if(document.hidden)pause()};
+select(1,0);
+</script></body></html>
