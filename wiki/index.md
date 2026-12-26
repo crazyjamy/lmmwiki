@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-26 · 공개 86
+- 기준 날짜: 2026-12-26 · 공개 87
 - 최종 수정일: 2026-12-26
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -193,6 +193,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
 - 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
 - 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
 - 2026-12-26 · [은하계 성장 이야기](galaxy-stories.md), [게임 개요](overview.md), [확인할 사항](open-questions.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#overview86)
