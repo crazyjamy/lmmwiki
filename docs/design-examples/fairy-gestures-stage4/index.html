@@ -89,5 +89,7 @@ $('#restart').onclick=()=>{draw(0);start()};
 $('#slow').onclick=()=>{rate=rate===1?0.5:1;$('#slow').setAttribute('aria-pressed',rate===0.5)};
 range.oninput=()=>{pause();draw(+range.value)};
 document.onvisibilitychange=()=>{if(document.hidden)pause()};
-select(1,0);
+const requested=new URLSearchParams(location.search).get('pose');
+const initial=actions.findIndex(([label])=>label===requested);
+select(initial<0?1:initial,0);
 </script></body></html>

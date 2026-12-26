@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="fairy-cycle"></a>
+
+## 2026-12-26 · 일반 방의 요정 몸짓 24종
+
+[일반 방에서 24종을 모두 쓰도록 조정](design/fairies-motion-history.md#fairy-cycle)하고 [실제 화면과 재생 링크](../docs/design-examples/fairy-cycle/index.html) 및 [검증 결과](sources-2026-12-21.md#fairy-cycle)를 기록했다.
+
 ## 2026-12-26 · 루미의 관측 한 줄 47종 초안
 
 솔라, 유로파, 리라에만 있던 5화 뒤의 한 줄을 나머지 47종으로 넓히는 [한국어·영어 원고](dust-growth-history.md#lumi-lines-47)를 썼다. 검토 대기이며 게임은 바꾸지 않았다. [화면 확인](sources-2026-12-21.md#lumi-lines-check)

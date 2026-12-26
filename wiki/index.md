@@ -197,6 +197,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-26 · [5-1단계 요정 몸짓 24종](design/fairies-motion-history.md#fairy-cycle) · [테스트판 검증](sources-2026-12-21.md#fairy-cycle)
 - 2026-12-26 · [루미의 관측 한 줄 47종 초안](dust-growth-history.md#lumi-lines-47), 검토 대기
 - 2026-12-26 · [5단계 요정 교감과 보상](design/fairies-motion-history.md#fairy-events-5) · [테스트판 검증](sources-2026-12-21.md#fairy-events-5)
 - 2026-12-26 · 마지막 관측 엽서 50종의 한국어와 영어 [감수 결과](sources-2026-12-21.md#farewell-copy89) · [공개 90](release-history-2026-12.md#public90) 반영
@@ -206,7 +207,5 @@
 - 2026-12-26 · [모아 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3) · [실제 방 비교](../docs/design-examples/moa-room-87/index.html) · [기존 모아가 나타나는 조건](design/fairies-motion-history.md#moa-switch)
 - 2026-12-26 · [글자 굵기](design/type-spacing.md#type-weight) 700으로 통일([공개 88](release-history-2026-12.md#public88)), [복사 방지](design/principles.md#copy-guard) 확정 · [검사](sources-2026-12-21.md#weight-copy)
 - 2026-12-26 · [SVG 몸짓 개선 2단계](design/fairies-motion-history.md#moa-svg-stage2)에서 모아의 8종을 테스트판에 적용했다.
-- 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.
-- 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
