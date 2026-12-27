@@ -14,7 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
-| 은하계 환영과 보관 | [공개 94 검사](sources-2026-12-21.md#public94) · [12-6 스무 마리](sources-2026-12-21.md#stellar-12-6) · [12-5 나만의 인사](sources-2026-12-21.md#stellar-12-5) · [12-4 다시 찾기](sources-2026-12-21.md#stellar-12-4) · [12-3 배포](sources-2026-12-21.md#stellar-12-3) |
+| 은하계 환영과 보관 | [차기 기획과 공개 94 대조](sources-2026-12-21.md#backlog94) · [공개 94 검사](sources-2026-12-21.md#public94) · [12-6 스무 마리](sources-2026-12-21.md#stellar-12-6) · [12-5 나만의 인사](sources-2026-12-21.md#stellar-12-5) · [12-4 다시 찾기](sources-2026-12-21.md#stellar-12-4) · [12-3 배포](sources-2026-12-21.md#stellar-12-3) |
 | 지금 문서의 근거 | [문서별 대조 기록](#source-docs) |
 | 배포, QA, 시안의 검증 결과 | [기간별 검증 기록](#source-periods) |
 | 세 요정의 SVG 몸짓 | [공개 92](sources-2026-12-21.md#public92) · [6-1단계 지연 완화](sources-2026-12-21.md#fairy-style) · [6단계 성능](sources-2026-12-21.md#fairy-performance) · [모아 입과 볼](sources-2026-12-21.md#moa-mouth) · [일반 방 24종](sources-2026-12-21.md#fairy-cycle) · [교감과 보상](sources-2026-12-21.md#fairy-events-5) · [루미·나리 16종](sources-2026-12-21.md#companions-4) · [모아 원화 통일](sources-2026-12-21.md#moa-single) · [원화 전환 재현](sources-2026-12-21.md#moa-switch) · [실제 방 비교](sources-2026-12-21.md#moa-svg-stage3) · [모아 8종 테스트판](sources-2026-12-21.md#moa-svg-stage2) · [공개 87과 검토안 대조](sources-2026-12-21.md#svg-87) |
@@ -57,18 +57,18 @@
 
 ## 기간별 검증 기록
 
-- [게임성 연구 종합과 11-1 인계](sources-2026-12-21.md#stellar-handoff-11) · [다음 작업](stellar-life-backlog.md#resume-11-1)
-- [첫 기획 승인 검토안과 A·B 비교](sources-2026-12-21.md#stellar-approval) · [체험 인계](stellar-life-backlog.md#resume-review-play)
-- [차기 기획 10-3 성능과 회귀 계획](sources-2026-12-21.md#stellar-10-3) · [기획 승인 검토 인계](stellar-life-backlog.md#resume-approval)
-- [차기 기획 10-2 기존 저장 호환성](sources-2026-12-21.md#stellar-10-2) · [10-3 인계](stellar-life-backlog.md#resume-10-3)
-- [차기 기획 10-1 기능별 판단](sources-2026-12-21.md#stellar-10-1) · [10-2 인계](stellar-life-backlog.md#resume-10-2)
-- [차기 기획 9-6 전종 성장 이후](sources-2026-12-21.md#stellar-9-6) · [10-1 인계](stellar-life-backlog.md#resume-10-1)
-- [차기 기획 9-5 49종에서 50종](sources-2026-12-21.md#stellar-9-5) · [9-6 인계](stellar-life-backlog.md#resume-9-6)
-- [차기 기획 9-4 7일 공백 후 복귀](sources-2026-12-21.md#stellar-9-4) · [9-5 인계](stellar-life-backlog.md#resume-9-5)
-- [차기 기획 9-3 하루 5분](sources-2026-12-21.md#stellar-9-3) · [9-4 인계](stellar-life-backlog.md#resume-9-4)
-- [차기 기획 9-2 기존 이용자의 30초](sources-2026-12-21.md#stellar-9-2) · [9-3 인계](stellar-life-backlog.md#resume-9-3)
-- [차기 기획 9-1 첫 5분과 첫 보관](sources-2026-12-21.md#stellar-9-1) · [9-2 인계](stellar-life-backlog.md#resume-9-2)
-- [차기 기획 8단계 종합 검토와 체험 수첩](sources-2026-12-21.md#stellar-8-8) · [9단계 검토 순서](stellar-life-backlog.md#thread-8-8)
+- [게임성 연구 종합과 11-1 인계](sources-2026-12-21.md#stellar-handoff-11) · [다음 작업](stellar-life-backlog-history.md#resume-11-1)
+- [첫 기획 승인 검토안과 A·B 비교](sources-2026-12-21.md#stellar-approval) · [체험 인계](stellar-life-backlog-history.md#resume-review-play)
+- [차기 기획 10-3 성능과 회귀 계획](sources-2026-12-21.md#stellar-10-3) · [기획 승인 검토 인계](stellar-life-backlog-history.md#resume-approval)
+- [차기 기획 10-2 기존 저장 호환성](sources-2026-12-21.md#stellar-10-2) · [10-3 인계](stellar-life-backlog-history.md#resume-10-3)
+- [차기 기획 10-1 기능별 판단](sources-2026-12-21.md#stellar-10-1) · [10-2 인계](stellar-life-backlog-history.md#resume-10-2)
+- [차기 기획 9-6 전종 성장 이후](sources-2026-12-21.md#stellar-9-6) · [10-1 인계](stellar-life-backlog-history.md#resume-10-1)
+- [차기 기획 9-5 49종에서 50종](sources-2026-12-21.md#stellar-9-5) · [9-6 인계](stellar-life-backlog-history.md#resume-9-6)
+- [차기 기획 9-4 7일 공백 후 복귀](sources-2026-12-21.md#stellar-9-4) · [9-5 인계](stellar-life-backlog-history.md#resume-9-5)
+- [차기 기획 9-3 하루 5분](sources-2026-12-21.md#stellar-9-3) · [9-4 인계](stellar-life-backlog-history.md#resume-9-4)
+- [차기 기획 9-2 기존 이용자의 30초](sources-2026-12-21.md#stellar-9-2) · [9-3 인계](stellar-life-backlog-history.md#resume-9-3)
+- [차기 기획 9-1 첫 5분과 첫 보관](sources-2026-12-21.md#stellar-9-1) · [9-2 인계](stellar-life-backlog-history.md#resume-9-2)
+- [차기 기획 8단계 종합 검토와 체험 수첩](sources-2026-12-21.md#stellar-8-8) · [9단계 검토 순서](stellar-life-backlog-history.md#thread-8-8)
 - [2026-12-21부터](sources-2026-12-21.md)
 - [2026-12-11~12-20](sources-2026-12-11.md)
 - [2026-12-01~12-10](sources-2026-12-01.md)

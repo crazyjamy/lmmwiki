@@ -19,23 +19,23 @@
 
 ### 12월 26일
 
-- 2026-12-26 · [11-4 새 별 탄생과 환영](stellar-life-backlog.md#thread-11-4)에서 공개 93의 탄생 결과에 먼저 살던 친구의 반응을 연결했다.
+- 2026-12-26 · [11-4 새 별 탄생과 환영](stellar-life-backlog-history.md#thread-11-4)에서 공개 93의 탄생 결과에 먼저 살던 친구의 반응을 연결했다.
 
 
-- 2026-12-26 · [11-9 그날의 인사](stellar-life-backlog.md#thread-11-9)에서 별 상세와 모험 엽서에 두 친구의 귀환 장면을 남겼다.
+- 2026-12-26 · [11-9 그날의 인사](stellar-life-backlog-history.md#thread-11-9)에서 별 상세와 모험 엽서에 두 친구의 귀환 장면을 남겼다.
 
-- 2026-12-26 · [11-7 성장과 중복 수집](stellar-life-backlog.md#thread-11-7)에서 새 솔라가 먼저 배운 몸짓으로 다음 놀이를 시작한다.
+- 2026-12-26 · [11-7 성장과 중복 수집](stellar-life-backlog-history.md#thread-11-7)에서 새 솔라가 먼저 배운 몸짓으로 다음 놀이를 시작한다.
 
-- 2026-12-26 · [11-5 친구와 재회](stellar-life-backlog.md#thread-11-5)에서 탄생 때 직접 인사한 두 별의 다음 놀이를 연결했다.
+- 2026-12-26 · [11-5 친구와 재회](stellar-life-backlog-history.md#thread-11-5)에서 탄생 때 직접 인사한 두 별의 다음 놀이를 연결했다.
 
-- 2026-12-26 · [11-3 빛이 돌아올 때](stellar-life-backlog.md#thread-11-3)에서 같은 종 두 친구가 빛을 맞는 시점을 다르게 했다.
+- 2026-12-26 · [11-3 빛이 돌아올 때](stellar-life-backlog-history.md#thread-11-3)에서 같은 종 두 친구가 빛을 맞는 시점을 다르게 했다.
 
-- 2026-12-26 · [11-2 별빛 인사](stellar-life-backlog.md#thread-11-2)에서 방을 바꾸지 않고 보관 중인 새 친구와 인사하도록 했다.
-- 2026-12-26 · [11-1 우리만의 인사](stellar-life-backlog.md#thread-11-1)에서 첫 만남과 두 친구의 몸짓, 재방문을 한 저장으로 연결했다.
-- 2026-12-26 · [11-1 인계](stellar-life-backlog.md#resume-11-1)에 기존 실험의 성과와 한계, 한 저장에서 이어지는 통합 플레이 검토 순서를 정리했다.
-- 2026-12-26 · [첫 승인 검토안](stellar-life-backlog.md#approval-review)에서 보관함 위치 안내와 첫 이야기 보조 버튼을 따로 평가했다. 채택 미정.
-- 2026-12-26 · [10-3 구현 순서와 회귀 계획](stellar-life-backlog.md#thread-10-3)에서 목록 복귀 위치를 첫 검증 범위에 넣었다. 다음은 기획 승인 검토다.
-- 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
+- 2026-12-26 · [11-2 별빛 인사](stellar-life-backlog-history.md#thread-11-2)에서 방을 바꾸지 않고 보관 중인 새 친구와 인사하도록 했다.
+- 2026-12-26 · [11-1 우리만의 인사](stellar-life-backlog-history.md#thread-11-1)에서 첫 만남과 두 친구의 몸짓, 재방문을 한 저장으로 연결했다.
+- 2026-12-26 · [11-1 인계](stellar-life-backlog-history.md#resume-11-1)에 기존 실험의 성과와 한계, 한 저장에서 이어지는 통합 플레이 검토 순서를 정리했다.
+- 2026-12-26 · [첫 승인 검토안](stellar-life-backlog-history.md#approval-review)에서 보관함 위치 안내와 첫 이야기 보조 버튼을 따로 평가했다. 채택 미정.
+- 2026-12-26 · [10-3 구현 순서와 회귀 계획](stellar-life-backlog-history.md#thread-10-3)에서 목록 복귀 위치를 첫 검증 범위에 넣었다. 다음은 기획 승인 검토다.
+- 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog-history.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
 - 2026-12-26 · [요정 가이드](design/fairies.md)를 공개 92 모습으로 갱신 · [바뀐 원화](design/fairies-art-history.md#art92) · [대조 기록](sources-2026-12-21.md#fairy-guide92)
 - 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 [공개 93](release-history-2026-12.md#public93)에 추가 · [확인](sources-2026-12-21.md#public93)
 - 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
@@ -52,50 +52,50 @@
 - 2026-12-26 · [모아 몸짓 개선 3단계](design/fairies-motion-history.md#moa-svg-stage3) · [실제 방 비교](../docs/design-examples/moa-room-87/index.html) · [기존 모아가 나타나는 조건](design/fairies-motion-history.md#moa-switch)
 - 2026-12-26 · [글자 굵기](design/type-spacing.md#type-weight) 700으로 통일([공개 88](release-history-2026-12.md#public88)), [복사 방지](design/principles.md#copy-guard) 확정 · [검사](sources-2026-12-21.md#weight-copy)
 - 2026-12-26 · [SVG 몸짓 개선 2단계](design/fairies-motion-history.md#moa-svg-stage2)에서 모아의 8종을 테스트판에 적용했다.
-- 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.
-- 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
+- 2026-12-26 · [10-1 기능별 검토](stellar-life-backlog-history.md#thread-10-1)에서 여섯 시안의 채택 후보와 보류 이유를 정리했다. 다음은 10-2다.
+- 2026-12-26 · [9-6 전종 성장 이후](stellar-life-backlog-history.md#thread-9-6)에서 관측한 친구와 같은 종의 남은 친구를 비교했다. 다음은 10-1이다.
 - 2026-12-26 · [세 요정 SVG 몸짓 개선 1단계](design/fairies-motion-history.md#svg-87) · [공개 87과 검토안 나란히 보기](../docs/design-examples/fairy-audit-87/index.html)
 - 2026-12-26 · [주간 UX 로드맵](ux-roadmap.md)을 공개 87과 대조하고 [실기기 점검표](ux-roadmap.md#roadmap-device) 추가 · [대조 기록](sources-2026-12-21.md#roadmap87)
 - 2026-12-26 · [모아 SVG·Blender 비교 연구](design/fairies-art-history.md#moa-blender) · [적용 보류와 재검토 조건](stellar-life-backlog.md#moa-blender)
 - 2026-12-26 · [디자인 기초와 문구 문서](design/index.md) 일곱 개를 공개 87과 대조 · [대조 기록](sources-2026-12-21.md#base87)
 - 2026-12-26 · [공개 87](release-history-2026-12.md#public87) 배포, 별자리 ‘더 보기’ 버튼과 별 도감 간격 수정
-- 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
+- 2026-12-26 · [9-5 49종에서 50종](stellar-life-backlog-history.md#thread-9-5)에서 50번째 친구와 마지막 종을 구분했다. 다음은 9-6이다.
 - 2026-12-26 · [화면별 기준](design/screens.md), [컴포넌트와 패턴](design/components.md), [별 교감](design/bond.md), [요정](design/fairies.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#design86)
 - 2026-12-26 · [은하계 성장 이야기](galaxy-stories.md), [게임 개요](overview.md), [확인할 사항](open-questions.md)을 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#overview86)
-- 2026-12-26 · [9-4 7일 공백 후 복귀](stellar-life-backlog.md#thread-9-4)에서 배치로 쓴 글과 함께한 놀이를 구분했다. 다음은 9-5다.
-- 2026-12-26 · [9-3 하루 5분](stellar-life-backlog.md#thread-9-3)에서 도감 단서와 두 친구의 놀이를 연결했다. 다음은 9-4다.
+- 2026-12-26 · [9-4 7일 공백 후 복귀](stellar-life-backlog-history.md#thread-9-4)에서 배치로 쓴 글과 함께한 놀이를 구분했다. 다음은 9-5다.
+- 2026-12-26 · [9-3 하루 5분](stellar-life-backlog-history.md#thread-9-3)에서 도감 단서와 두 친구의 놀이를 연결했다. 다음은 9-4다.
 - 2026-12-26 · [나리의 별빛 임무](nari-missions.md)와 [별자리 이야기](monthly-constellations.md)를 공개 86과 대조 · [대조 기록](sources-2026-12-21.md#nari-sky86)
-- 2026-12-26 · [9-2 기존 이용자의 30초](stellar-life-backlog.md#thread-9-2)에서 마지막 선택과 귀환한 별을 구분했다. 다음은 9-3이다.
+- 2026-12-26 · [9-2 기존 이용자의 30초](stellar-life-backlog-history.md#thread-9-2)에서 마지막 선택과 귀환한 별을 구분했다. 다음은 9-3이다.
 - 2026-12-26 · [저장과 배포](save-release.md)를 지금 절차와 기록 보호 중심으로 다시 정리 · [이전 전문](save-release-history.md#baseline86)
 - 2026-12-26 · [별 수집과 성장](dust-growth.md)과 [재화와 모험](currency-adventure.md)을 공개 86 기준으로 다시 정리 · [대조 기록](sources-2026-12-21.md#growth-economy86)
-- 2026-12-26 · [9-1 첫 5분과 첫 보관](stellar-life-backlog.md#thread-9-1)에서 같은 종 두 친구의 인사와 자리 교대를 확인했다. 다음은 9-2다.
+- 2026-12-26 · [9-1 첫 5분과 첫 보관](stellar-life-backlog-history.md#thread-9-1)에서 같은 종 두 친구의 인사와 자리 교대를 확인했다. 다음은 9-2다.
 - 2026-12-26 · [작은 쉼터의 기억](shelter-tutorial.md)을 공개 86 기준으로 다시 정리 · [이력 분리](shelter-tutorial-history.md)
 - 2026-12-26 · 새 디자인 변경은 [전체 변경 기록](log.md) 한 곳에 적기로 통일 · [디자인 변경 기록](design/changelog.md)은 지난 기록으로 분류
 - 2026-12-26 · [방과 설치물](room-furniture.md#room-levels)에 레벨별 자리와 확장 비용 표 추가 · 12월 13일 은하계 문서 두 개는 지난 기록으로 분류
-- 2026-12-26 · [8-8 종합 검토](stellar-life-backlog.md#thread-8-8)에서 귀환 뒤 이름 회상과 통합 체험 범위를 정리했다. 다음은 9-1이다.
+- 2026-12-26 · [8-8 종합 검토](stellar-life-backlog-history.md#thread-8-8)에서 귀환 뒤 이름 회상과 통합 체험 범위를 정리했다. 다음은 9-1이다.
 - 2026-12-26 · [은하계 성장 UX 점검](design/galaxy-growth-ux.md)을 고친 것과 남은 확인 중심으로 다시 정리 · [1~8차 기록 분리](design/galaxy-growth-ux-history.md)
-- 2026-12-26 · [8-7 장기 비교](stellar-life-backlog.md#thread-8-7)에서 방문 시간, 탄생 횟수와 쉬었다 돌아온 날을 비교했다. 다음은 8-8이다.
+- 2026-12-26 · [8-7 장기 비교](stellar-life-backlog-history.md#thread-8-7)에서 방문 시간, 탄생 횟수와 쉬었다 돌아온 날을 비교했다. 다음은 8-8이다.
 - 2026-12-26 · ‘방과 가구’ 문서 이름을 [방과 설치물](room-furniture.md)로 바꾸고 공개 86 기준으로 갱신
 
 ### 12월 25일
 
 - 2026-12-25 · [배포 이력](release-history.md)을 공개 1~86 목록으로 다시 정리 · 상세 기록은 [12월](release-history-2026-12.md)과 [11월](release-history-2026-11.md)로 분리
-- 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
+- 2026-12-25 · [8-6 모험·엽서](stellar-life-backlog-history.md#thread-8-6)에서 자정과 수령 순서, 첫 엽서와 후일담을 비교했다. 다음은 8-7이다.
 - 2026-12-25 · [공개 86 · ‘설치물’ 용어 통일](release-history-2026-12.md#public86)
-- 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
+- 2026-12-25 · [8-5 퀘스트와 자율 목표](stellar-life-backlog-history.md#thread-8-5)에서 자정에 바뀌는 부탁과 남는 보상을 비교했다. 다음은 8-6이다.
 - 2026-12-25 · [공개 85 · 엽서 위치 안내와 맞춤법 수정](release-history-2026-12.md#public85) · [‘설치물’로 용어 통일](design/principles.md#copy-left)은 테스트판 반영
-- 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.
+- 2026-12-25 · [8-4 별자리 이야기](stellar-life-backlog-history.md#thread-8-4)에서 88종 원고와 개별 책갈피를 비교했다. 다음은 8-5다.
 - 2026-12-25 · [화면 원칙과 문구](design/principles.md)를 공개 84 기준으로 다시 정리 · [문구 이력 분리](design/principles-history.md)
-- 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.
+- 2026-12-25 · [8-3 성장 완료 이후](stellar-life-backlog-history.md#thread-8-3)에서 마지막 관측과 배웅을 구분하고 친구의 기억을 따라 재회했다. 다음은 8-4다.
 
-- 2026-12-25 · [8-2 성장·합치기 경제](stellar-life-backlog.md#thread-8-2)에서 두 친구를 남기거나 합친 뒤의 일주일과 기억을 비교했다. 다음은 8-3이다.
-- 2026-12-25 · [8-1 발견 주기](stellar-life-backlog.md#thread-8-1)에서 특정 종의 조합과 무료 만남을 비교했다. 다음은 8-2다.
-- 2026-12-25 · [7-6 통합 체험](stellar-life-backlog.md#thread-7-6)에서 재회·이사·가구·도감 단서를 잇고 다음을 8-1로 옮겼다.
+- 2026-12-25 · [8-2 성장·합치기 경제](stellar-life-backlog-history.md#thread-8-2)에서 두 친구를 남기거나 합친 뒤의 일주일과 기억을 비교했다. 다음은 8-3이다.
+- 2026-12-25 · [8-1 발견 주기](stellar-life-backlog-history.md#thread-8-1)에서 특정 종의 조합과 무료 만남을 비교했다. 다음은 8-2다.
+- 2026-12-25 · [7-6 통합 체험](stellar-life-backlog-history.md#thread-7-6)에서 재회·이사·가구·도감 단서를 잇고 다음을 8-1로 옮겼다.
 
-- 2026-12-25 · [7-5 다시 만나기](stellar-life-backlog.md#thread-7-5)에서 최근 선택·♡·친구 목록·도감과 부재 상황을 비교했다.
-- 2026-12-25 · [7-4 가구와 행동](stellar-life-backlog.md#thread-7-4)에서 포드 거리, 두 움브라의 행동, 친구 놀이와 생산량을 비교했다.
+- 2026-12-25 · [7-5 다시 만나기](stellar-life-backlog-history.md#thread-7-5)에서 최근 선택·♡·친구 목록·도감과 부재 상황을 비교했다.
+- 2026-12-25 · [7-4 가구와 행동](stellar-life-backlog-history.md#thread-7-4)에서 포드 거리, 두 움브라의 행동, 친구 놀이와 생산량을 비교했다.
 
-- 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
+- 2026-12-25 · [7-3 은하계별 생활과 이동](stellar-life-backlog-history.md#thread-7-3)에서 선택 복귀와 혼자·동행 이사를 비교했다.
 - 2026-12-25 · [디자인 가이드](design/index.md) 첫 화면을 하려는 일과 자주 쓰는 값 중심으로 다시 정리 · [지난 소식 분리](design/index-history.md)
 
 - 2026-12-25 · [자료 목록과 출처](sources.md)를 문서별 근거 중심으로 다시 정리 · [기간별 검증 기록](sources.md#source-periods) 분리
@@ -108,41 +108,41 @@
 - 2026-12-25 · [배포 기준 동기화](sources-2026-12-21.md#play1225) · [현행 표](save-release.md#current-preview)와 [QA](qa.md)에 공개 83 반영
 - 2026-12-25 · [모션과 접근성](design/motion.md)을 공개 83 기준으로 다시 정리 · [모션 이력 분리](design/motion-history.md)
 - 2026-12-25 · [글자와 여백](design/type-spacing.md)을 공개 82 글자 견본과 함께 다시 정리 · [글자 이력 분리](design/type-spacing-history.md)
-- 2026-12-25 · [7-2 화면 밀집](stellar-life-backlog.md#thread-7-2)에서 공개판의 버튼 가림과 시안의 터치·선택·성능을 비교했다.
+- 2026-12-25 · [7-2 화면 밀집](stellar-life-backlog-history.md#thread-7-2)에서 공개판의 버튼 가림과 시안의 터치·선택·성능을 비교했다.
 - 2026-12-25 · [기초 토큰](design/tokens.md)을 공개 82 크기 견본과 함께 다시 정리 · [토큰 이력 분리](design/tokens-history.md)
-- 2026-12-25 · [7-1 다수 생활 구조](stellar-life-backlog.md#thread-7-1)에서 화면에 보인 별과 행동을 본 별을 구분했다.
+- 2026-12-25 · [7-1 다수 생활 구조](stellar-life-backlog-history.md#thread-7-1)에서 화면에 보인 별과 행동을 본 별을 구분했다.
 - 2026-12-25 · [색상과 명도](design/color.md)를 공개 82 색 견본과 함께 다시 정리 · [색상 이력 분리](design/color-history.md)
-- 2026-12-25 · [6-9 통합 체험](stellar-life-backlog.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
+- 2026-12-25 · [6-9 통합 체험](stellar-life-backlog-history.md#thread-6-9)에서 30초 관찰, 직접 놀이와 도감, 다시 만난 친구의 흔적을 연결했다.
 - 2026-12-25 · [원화와 아이콘](design/art-icons.md)을 공개 82 그림표와 함께 다시 정리 · [원화 이력 분리](design/art-icons-history.md)
 - 2026-12-25 · [주간 UX 로드맵](ux-roadmap.md)을 지금 상태와 남은 일로 다시 정리 · [단계별 결과 분리](ux-roadmap-history.md)
 
-- 2026-12-25 · [6-8 복귀 후 달라진 은하계](stellar-life-backlog.md#thread-6-8) · 수첩과 놀이 흔적, 재입장 경로와 첫 행동
+- 2026-12-25 · [6-8 복귀 후 달라진 은하계](stellar-life-backlog-history.md#thread-6-8) · 수첩과 놀이 흔적, 재입장 경로와 첫 행동
 
 - 2026-12-25 · [나리의 미션 정책](nari-missions.md)을 공개 82에 맞춰 다시 정리 · [변경 이력 분리](nari-missions-history.md)
 
-- 2026-12-25 · [6-7 부재 중 이야기](stellar-life-backlog.md#thread-6-7) · 한 줄 소식과 조용한 복귀 비교
+- 2026-12-25 · [6-7 부재 중 이야기](stellar-life-backlog-history.md#thread-6-7) · 한 줄 소식과 조용한 복귀 비교
 
-- 2026-12-25 · [6-6 감정과 기존 모션](stellar-life-backlog.md#thread-6-6) · 세 표정과 반응 우선순위 비교
+- 2026-12-25 · [6-6 감정과 기존 모션](stellar-life-backlog-history.md#thread-6-6) · 세 표정과 반응 우선순위 비교
 
 - 2026-12-25 · [공개 82 · 도안 제작 버튼 색 통일](release-history-2026-12.md#public82)
 - 2026-12-25 · [컴포넌트와 패턴](design/components.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/components-history.md)
 
-- 2026-12-25 · [6-5 함께 노는 사건](stellar-life-backlog.md#thread-6-5) · 짧은 인사와 두 별의 빛 놀이
+- 2026-12-25 · [6-5 함께 노는 사건](stellar-life-backlog-history.md#thread-6-5) · 짧은 인사와 두 별의 빛 놀이
 
-- 2026-12-25 · [6-4 친구 관계](stellar-life-backlog.md#thread-6-4) · 두 번의 인사와 새 친구가 받는 첫 인사
+- 2026-12-25 · [6-4 친구 관계](stellar-life-backlog-history.md#thread-6-4) · 두 번의 인사와 새 친구가 받는 첫 인사
 
 
 ### 12월 24일
 
 - 2026-12-24 · [화면별 기준](design/screens.md)을 공개 81에 맞춰 다시 정리 · [변경 이력 분리](design/screens-history.md)
 
-- 2026-12-24 · [6-3 경험에 따른 변화](stellar-life-backlog.md#thread-6-3) · 첫날 놀이와 두 번째 밤의 자율 행동
+- 2026-12-24 · [6-3 경험에 따른 변화](stellar-life-backlog-history.md#thread-6-3) · 첫날 놀이와 두 번째 밤의 자율 행동
 
-- 2026-12-24 · [6-2 생활 패턴](stellar-life-backlog.md#thread-6-2) · 30초에 보이는 행동과 개별 친구의 공백 비교
+- 2026-12-24 · [6-2 생활 패턴](stellar-life-backlog-history.md#thread-6-2) · 30초에 보이는 행동과 개별 친구의 공백 비교
 
 - 2026-12-24 · 현재 기준과 변경 이력 분리 · [별 수집과 성장](dust-growth.md) · [방과 가구](room-furniture.md) · [재화와 모험](currency-adventure.md) · [저장과 배포](save-release.md)
 
-- 2026-12-24 · [6-1 움브라의 밤](stellar-life-backlog.md#thread-6-1) · 무입력 30초 비교 시안과 6-2 검토 방향
+- 2026-12-24 · [6-1 움브라의 밤](stellar-life-backlog-history.md#thread-6-1) · 무입력 30초 비교 시안과 6-2 검토 방향
 
 - 2026-12-24 · [별 교감 가이드](design/bond.md) · [적용 이력](design/bond-history.md)과 [시안 이력](design/bond-study-history.md) 분리
 
@@ -188,7 +188,7 @@
 
 - 2026-12-24 · [요정 모션 1~6단계 테스트판 점검](design/fairies-motion-history.md#guide-review) · [세 번째 보상일 체험](../docs/design-examples/guide-familiar/index.html) · [실제 화면](design/fairies-art-history.md#guide-familiar)
 
-- 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog.md#thread-3-8) · [측정값과 화면](sources-2026-12-21.md#stellar-playtest) · 게임 변경 없음
+- 2026-12-24 · [3-8까지의 독립 시안 검토](stellar-life-backlog-history.md#thread-3-8) · [측정값과 화면](sources-2026-12-21.md#stellar-playtest) · 게임 변경 없음
 
 - 2026-12-24 · [QA 진행 목록](qa.md#issues) · 별빛 창가 가림 재개와 도감 버튼 글자 크기 [측정 근거](sources-2026-12-21.md#play1224)
 
@@ -944,71 +944,71 @@
 
 ### 1-1부터 6-8까지
 
-**[6-8 · 다시 만났을 때 남아 있는 것](stellar-life-backlog.md#thread-6-8)** · [별이 남긴 자리 HTML](../raw/2026-12-25-stellar-6-8/night.html)
+**[6-8 · 다시 만났을 때 남아 있는 것](stellar-life-backlog-history.md#thread-6-8)** · [별이 남긴 자리 HTML](../raw/2026-12-25-stellar-6-8/night.html)
 
-**[6-7 · 밤이가 그린 구름에 솔라가 별을 얹은 밤](stellar-life-backlog.md#thread-6-7)** · [밤사이의 일 HTML](../raw/2026-12-25-stellar-6-7/night.html)
+**[6-7 · 밤이가 그린 구름에 솔라가 별을 얹은 밤](stellar-life-backlog-history.md#thread-6-7)** · [밤사이의 일 HTML](../raw/2026-12-25-stellar-6-7/night.html)
 
-**[6-6 · 빛이 돌아온 순간, 밤이의 얼굴](stellar-life-backlog.md#thread-6-6)** · [세 표정 비교 HTML](../raw/2026-12-25-stellar-6-6/night.html)
+**[6-6 · 빛이 돌아온 순간, 밤이의 얼굴](stellar-life-backlog-history.md#thread-6-6)** · [세 표정 비교 HTML](../raw/2026-12-25-stellar-6-6/night.html)
 
-**[6-5 · 밤이가 보낸 빛을 솔라가 돌려준다면](stellar-life-backlog.md#thread-6-5)** · [작은 빛 하나 HTML](../raw/2026-12-25-stellar-6-5/night.html)
+**[6-5 · 밤이가 보낸 빛을 솔라가 돌려준다면](stellar-life-backlog-history.md#thread-6-5)** · [작은 빛 하나 HTML](../raw/2026-12-25-stellar-6-5/night.html)
 
-**[6-4 · 자리를 바꿔도 같은 친구를 찾을까](stellar-life-backlog.md#thread-6-4)** · [별빛이 건너가는 밤 HTML](../raw/2026-12-25-stellar-6-4/night.html)
+**[6-4 · 자리를 바꿔도 같은 친구를 찾을까](stellar-life-backlog-history.md#thread-6-4)** · [별빛이 건너가는 밤 HTML](../raw/2026-12-25-stellar-6-4/night.html)
 
-**[6-3 · 둘이 놀던 구름을 혼자 그릴 때](stellar-life-backlog.md#thread-6-3)** · [두 밤의 놀이 HTML](../raw/2026-12-24-stellar-6-3/night.html)
+**[6-3 · 둘이 놀던 구름을 혼자 그릴 때](stellar-life-backlog-history.md#thread-6-3)** · [두 밤의 놀이 HTML](../raw/2026-12-24-stellar-6-3/night.html)
 
-**[6-2 · 밤이를 보러 온 30초](stellar-life-backlog.md#thread-6-2)** · [5분 생활 패턴 비교 HTML](../raw/2026-12-24-stellar-6-2/night.html)
+**[6-2 · 밤이를 보러 온 30초](stellar-life-backlog-history.md#thread-6-2)** · [5분 생활 패턴 비교 HTML](../raw/2026-12-24-stellar-6-2/night.html)
 
-**[6-1 · 개별 성격과 행동 성향](stellar-life-backlog.md#thread-6-1)** · [움브라의 밤 단일 HTML](../raw/2026-12-24-stellar-6-1/night.html)
+**[6-1 · 개별 성격과 행동 성향](stellar-life-backlog-history.md#thread-6-1)** · [움브라의 밤 단일 HTML](../raw/2026-12-24-stellar-6-1/night.html)
 
-**[5-11 · 수집·성장·애착 종합 검토](stellar-life-backlog.md#thread-5-11)** · [독립 시안 8개 체험 수첩](../raw/2026-12-24-stellar-5-11/review.html)
+**[5-11 · 수집·성장·애착 종합 검토](stellar-life-backlog-history.md#thread-5-11)** · [독립 시안 8개 체험 수첩](../raw/2026-12-24-stellar-5-11/review.html)
 
-**[5-10 · 네 마리의 움브라](stellar-life-backlog.md#thread-5-10)** · [반복 합치기 단일 HTML](../raw/2026-12-24-stellar-5-10/memories.html)
+**[5-10 · 네 마리의 움브라](stellar-life-backlog-history.md#thread-5-10)** · [반복 합치기 단일 HTML](../raw/2026-12-24-stellar-5-10/memories.html)
 
-**[5-9 · 별명을 붙인 두 친구](stellar-life-backlog.md#thread-5-9)** · [합치기 단일 HTML](../raw/2026-12-24-stellar-5-9/merge.html)
+**[5-9 · 별명을 붙인 두 친구](stellar-life-backlog-history.md#thread-5-9)** · [합치기 단일 HTML](../raw/2026-12-24-stellar-5-9/merge.html)
 
-**[5-8 · 주사위로 고르는 별명](stellar-life-backlog.md#thread-5-8)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-8/names.html)
+**[5-8 · 주사위로 고르는 별명](stellar-life-backlog-history.md#thread-5-8)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-8/names.html)
 
-**[5-7 · 별명이 없는 두 움브라](stellar-life-backlog.md#thread-5-7)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-7/twins.html)
+**[5-7 · 별명이 없는 두 움브라](stellar-life-backlog-history.md#thread-5-7)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-7/twins.html)
 
-**[5-6 · 모아 둔 별들](stellar-life-backlog.md#thread-5-6)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-6/catalog.html)
+**[5-6 · 모아 둔 별들](stellar-life-backlog-history.md#thread-5-6)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-6/catalog.html)
 
-**[5-5 · 도감과 두 번째 밤](stellar-life-backlog.md#thread-5-5)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-5/together.html)
+**[5-5 · 도감과 두 번째 밤](stellar-life-backlog-history.md#thread-5-5)** · [단일 HTML 체험](../raw/2026-12-24-stellar-5-5/together.html)
 
-**[5-4 · 같은 하늘, 다른 엽서](stellar-life-backlog.md#thread-5-4)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-4/album.html)
+**[5-4 · 같은 하늘, 다른 엽서](stellar-life-backlog-history.md#thread-5-4)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-4/album.html)
 
-**[5-3 · 두 번의 밤](stellar-life-backlog.md#thread-5-3)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-3/night.html)
+**[5-3 · 두 번의 밤](stellar-life-backlog-history.md#thread-5-3)** · [단일 HTML로 체험](../raw/2026-12-24-stellar-5-3/night.html)
 
-**[5-2 · 수집과 애착의 개발 우선순위](stellar-life-backlog.md#thread-5-2)** · [공개판 기록 검사](sources-2026-12-21.md#stellar-5-2)
+**[5-2 · 수집과 애착의 개발 우선순위](stellar-life-backlog-history.md#thread-5-2)** · [공개판 기록 검사](sources-2026-12-21.md#stellar-5-2)
 
-**[엽서 디자인 유지 결정](stellar-life-backlog.md#postcard-design)** · [공개판 엽서를 적용한 통합 홈 HTML](../raw/2026-12-24-stellar-postcards/home-postcards.html)
+**[엽서 디자인 유지 결정](stellar-life-backlog-history.md#postcard-design)** · [공개판 엽서를 적용한 통합 홈 HTML](../raw/2026-12-24-stellar-postcards/home-postcards.html)
 
-**[4-11 · 많이 모은 뒤에도 내가 놀던 별을 찾을 수 있을까](stellar-life-backlog.md#thread-4-11)** · [화면 비교와 체험 기록지 HTML](../raw/2026-12-24-stellar-4-11/review-4-11.html)
+**[4-11 · 많이 모은 뒤에도 내가 놀던 별을 찾을 수 있을까](stellar-life-backlog-history.md#thread-4-11)** · [화면 비교와 체험 기록지 HTML](../raw/2026-12-24-stellar-4-11/review-4-11.html)
 
-**[4-10 · 돌아온 밤, 내가 고른 별은 어디에 있을까](stellar-life-backlog.md#thread-4-10)** · [통합 홈 HTML](../raw/2026-12-24-stellar-4-10/home-4-10.html)
+**[4-10 · 돌아온 밤, 내가 고른 별은 어디에 있을까](stellar-life-backlog-history.md#thread-4-10)** · [통합 홈 HTML](../raw/2026-12-24-stellar-4-10/home-4-10.html)
 
-**[4-9 · 좋아하는 한 별과 수집한 모든 별의 경제](stellar-life-backlog.md#thread-4-9)** · [다시 만난 별빛 HTML](../raw/2026-12-24-stellar-4-9/return-4-9.html)
+**[4-9 · 좋아하는 한 별과 수집한 모든 별의 경제](stellar-life-backlog-history.md#thread-4-9)** · [다시 만난 별빛 HTML](../raw/2026-12-24-stellar-4-9/return-4-9.html)
 
-**[4-8 · 나리와 잠깐 들여다본 두 별](stellar-life-backlog.md#thread-4-8)** · [작은 관측실 HTML](../raw/2026-12-24-stellar-4-8/nari-4-8.html)
+**[4-8 · 나리와 잠깐 들여다본 두 별](stellar-life-backlog-history.md#thread-4-8)** · [작은 관측실 HTML](../raw/2026-12-24-stellar-4-8/nari-4-8.html)
 
-**[4-7 · 같은 곳에서 별들은 무엇을 봤을까](stellar-life-backlog.md#thread-4-7)** · [별이 부친 안부 HTML](../raw/2026-12-24-stellar-4-7/letters-4-7.html)
+**[4-7 · 같은 곳에서 별들은 무엇을 봤을까](stellar-life-backlog-history.md#thread-4-7)** · [별이 부친 안부 HTML](../raw/2026-12-24-stellar-4-7/letters-4-7.html)
 
-**[4-6 · 같은 별자리를 누구와 읽었을까](stellar-life-backlog.md#thread-4-6)** · [함께 읽은 밤 HTML](../raw/2026-12-24-stellar-4-6/sky-4-6.html)
+**[4-6 · 같은 별자리를 누구와 읽었을까](stellar-life-backlog-history.md#thread-4-6)** · [함께 읽은 밤 HTML](../raw/2026-12-24-stellar-4-6/sky-4-6.html)
 
-**[4-5 · 밤이를 남기면 달이의 구름은 어디로 갈까](stellar-life-backlog.md#thread-4-5)** · [두 별 합치기 HTML](../raw/2026-12-24-stellar-4-5/merge-4-5.html)
+**[4-5 · 밤이를 남기면 달이의 구름은 어디로 갈까](stellar-life-backlog-history.md#thread-4-5)** · [두 별 합치기 HTML](../raw/2026-12-24-stellar-4-5/merge-4-5.html)
 
-**[4-4 · 이름표 없이 밤이 알아보기](stellar-life-backlog.md#thread-4-4)** · [두 움브라와 50종 비교 HTML](../raw/2026-12-24-stellar-4-4/stars-4-4.html)
+**[4-4 · 이름표 없이 밤이 알아보기](stellar-life-backlog-history.md#thread-4-4)** · [두 움브라와 50종 비교 HTML](../raw/2026-12-24-stellar-4-4/stars-4-4.html)
 
-**[4-3 · 함께 놀던 별 찾기와 친구 이사](stellar-life-backlog.md#thread-4-3)** · [단일 HTML 체험](../raw/2026-12-24-stellar-4-3/space-4-3.html)
+**[4-3 · 함께 놀던 별 찾기와 친구 이사](stellar-life-backlog-history.md#thread-4-3)** · [단일 HTML 체험](../raw/2026-12-24-stellar-4-3/space-4-3.html)
 
-**[4-2 · 한 공간에서 내 별을 고르기](stellar-life-backlog.md#thread-4-2)** · [18개 화면 비교 HTML](../raw/2026-12-24-stellar-4-2/space-4-2.html)
+**[4-2 · 한 공간에서 내 별을 고르기](stellar-life-backlog-history.md#thread-4-2)** · [18개 화면 비교 HTML](../raw/2026-12-24-stellar-4-2/space-4-2.html)
 
-**[4-1 · 공개판과 실험 통합 검토 — 새 별을 만나고 한 별을 다시 찾는 이유](stellar-life-backlog.md#thread-4-1)**
+**[4-1 · 공개판과 실험 통합 검토 — 새 별을 만나고 한 별을 다시 찾는 이유](stellar-life-backlog-history.md#thread-4-1)**
 
-**[3-2~3-8 실험 결과 · 기존 수집형 게임에 가져갈 경험](stellar-life-backlog.md#thread-3-8)**
+**[3-2~3-8 실험 결과 · 기존 수집형 게임에 가져갈 경험](stellar-life-backlog-history.md#thread-3-8)**
 
-[처음부터 3-1까지의 인수인계](stellar-life-backlog.md#thread-3-1) · [통합 HTML과 측정 자료](sources-2026-12-21.md#stellar-playtest)
+[처음부터 3-1까지의 인수인계](stellar-life-backlog-history.md#thread-3-1) · [통합 HTML과 측정 자료](sources-2026-12-21.md#stellar-playtest)
 
-[Orca 인수인계와 체험 순서](stellar-life-backlog.md#prototype-handoff) · [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)
+[Orca 인수인계와 체험 순서](stellar-life-backlog-history.md#prototype-handoff) · [2-1 생활과 돌봄](../docs/design-examples/stellar-life/stellar-2-1.html) · [2-1B 별들의 하루](../docs/design-examples/stellar-life/stellar-2-1B.html)
 
 ## 이전 기준 기록
 

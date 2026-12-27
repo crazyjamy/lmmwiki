@@ -7,7 +7,7 @@
 # 별이 머무는 곳 · 주간 UX 개선 로드맵
 
 - 기준 날짜: 2026-12-26 (한국) · [공개 87](release-history-2026-12.md#public87)
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-27
 - 출처: [단계별 결과](ux-roadmap-history.md) · [배포 이력](release-history.md) · [대조 기록](sources-2026-12-21.md#roadmap87)
 
 수집·성장·탐험·제작·꾸미기·이야기를 연결하고 짧은 플레이에서도 다음 발견이나 성장 목표를 알아볼 수 있게 한다. 점검에서 발견한 오류와 누락은 [QA 및 정합성 관리](qa.md)에 별도 번호로 기록한다.
@@ -114,7 +114,7 @@
 | 은하계 성장 화면 | 1~8차 | [은하계 성장 UX](design/galaxy-growth-ux.md) |
 | 나리 임무 개편 | 1~6단계 | [나리 미션 변경 이력](nari-missions-history.md) |
 | 세 요정의 움직임 | 1~12단계 | [요정 모션 이력](design/fairies-motion-history.md) |
-| 차기 기획 | 1~10단계 | [차기 기획 백로그](stellar-life-backlog.md) |
+| 차기 기획 | 1~12단계 | [차기 기획 백로그](stellar-life-backlog.md) |
 
 <a id="operating-rules"></a>
 
