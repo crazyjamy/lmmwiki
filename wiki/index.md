@@ -19,7 +19,7 @@
 
 ## 차기 기획 시안
 
-**[공개된 것과 다음 후보](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
+**[공개된 것과 티켓 21장](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
 
 **[12-6 스무 마리 보관함](../raw/2026-12-27-stellar-12-6/sky.html#20)** · [처음부터](../raw/2026-12-27-stellar-12-6/sky.html) · [측정과 판단](stellar-life-backlog-history.md#thread-12-6)
 
@@ -149,7 +149,7 @@
 
 - [차기 기획 백로그](stellar-life-backlog.md)
 
-  공개 94에 들어간 것, 다음 후보, 보류한 것. 시안과 판단은 [단계별 기록](stellar-life-backlog-history.md)에 있다.
+  공개 94에 들어간 것, 하나씩 골라 넣을 수 있는 티켓, 보류한 것. 시안과 판단은 [단계별 기록](stellar-life-backlog-history.md)에 있다.
 
 ## 디자인 가이드
 
@@ -233,6 +233,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-27 · 차기 기획 연구를 하나씩 골라 진행할 수 있는 [티켓 21장](stellar-life-backlog.md#backlog-next)으로 다시 묶었다.
 - 2026-12-27 · [차기 기획 백로그](stellar-life-backlog.md)를 공개 94와 대조해 공개된 것, 다음 후보, 보류로 나누고 이전 내용을 [단계별 기록](stellar-life-backlog-history.md)으로 옮겼다.
 - 2026-12-27 · [공개 94](release-history-2026-12.md#public94)에서 가까운 친구가 은하계 안에서 새 별을 맞이한다.
 - 2026-12-27 · [12-6 스무 마리 보관함](stellar-life-backlog-history.md#thread-12-6)에서 이름과 몸짓으로 별을 찾고 초상화로 다시 인사한다.
