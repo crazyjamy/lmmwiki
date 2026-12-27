@@ -9,11 +9,12 @@
 문서의 내용이 어떤 자료와 확인에서 나왔는지 찾는 곳이다.
 
 - 기준 날짜: 2026-12-25
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-27
 - 출처: 아래 원본 자료와 기간별 검증 기록
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 은하계 환영과 보관 | [공개 94 검사](sources-2026-12-21.md#public94) · [12-6 스무 마리](sources-2026-12-21.md#stellar-12-6) · [12-5 나만의 인사](sources-2026-12-21.md#stellar-12-5) · [12-4 다시 찾기](sources-2026-12-21.md#stellar-12-4) · [12-3 배포](sources-2026-12-21.md#stellar-12-3) |
 | 지금 문서의 근거 | [문서별 대조 기록](#source-docs) |
 | 배포, QA, 시안의 검증 결과 | [기간별 검증 기록](#source-periods) |
 | 세 요정의 SVG 몸짓 | [공개 92](sources-2026-12-21.md#public92) · [6-1단계 지연 완화](sources-2026-12-21.md#fairy-style) · [6단계 성능](sources-2026-12-21.md#fairy-performance) · [모아 입과 볼](sources-2026-12-21.md#moa-mouth) · [일반 방 24종](sources-2026-12-21.md#fairy-cycle) · [교감과 보상](sources-2026-12-21.md#fairy-events-5) · [루미·나리 16종](sources-2026-12-21.md#companions-4) · [모아 원화 통일](sources-2026-12-21.md#moa-single) · [원화 전환 재현](sources-2026-12-21.md#moa-switch) · [실제 방 비교](sources-2026-12-21.md#moa-svg-stage3) · [모아 8종 테스트판](sources-2026-12-21.md#moa-svg-stage2) · [공개 87과 검토안 대조](sources-2026-12-21.md#svg-87) |

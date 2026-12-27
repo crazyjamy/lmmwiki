@@ -1,0 +1,38 @@
+const {chromium}=require('../../../../dustgame/node_modules/playwright-core'),assert=require('node:assert/strict')
+const url=require('url').pathToFileURL(require('path').resolve(__dirname,'../sky.html')).href
+;(async()=>{
+const b=await chromium.launch({channel:'chrome'})
+try{await Promise.all([[320,568],[390,844],[430,932]].map(async([width,height])=>{
+const p=await b.newPage({viewport:{width,height},isMobile:true,hasTouch:true,locale:'ko-KR',reducedMotion:width===430?'reduce':'no-preference'})
+p.setDefaultTimeout(5800)
+const errors=[];p.on('pageerror',e=>errors.push(e.message))
+const snap=n=>p.screenshot({path:'/tmp/v122'+width+n+'.png'})
+const get=()=>p.evaluate(()=>JSON.parse(window.demo114.getItem('tiny-dust-club-v1')))
+await p.goto(url);await p.tap('#beginPlaying');await p.waitForTimeout(650)
+async function birth(g,e,n){
+ await p.tap('#glowTrigger')
+ for(const [k,v] of [['group',g],['rarity','common'],['essence',e]])await p.selectOption('#pick-'+k,v)
+ await p.tap('#summon')
+ await p.waitForSelector('.sky-visit')
+ await p.waitForTimeout(950);await snap(n+'a')
+ await p.waitForTimeout(1150);await snap(n+'b')
+ assert.ok(await p.locator('#modal.hidden').count())
+ const s=await get()
+ await p.tap('.visit-actor.guest')
+ await p.waitForTimeout(200)
+ assert.deepEqual((await get()).roomPositions,s.roomPositions)
+ await p.waitForTimeout(4300)
+ await snap(n+'c')
+ assert.equal(await p.locator('.visiting').count(),0)
+}
+await birth('pop','spark','welcome')
+await birth('daily','moon','store')
+assert.equal((await get()).dusts[2].stored,true)
+await p.tap('#visitNext');await p.waitForTimeout(530)
+console.log(width,await p.innerText('#modal'))
+await p.reload();await p.waitForTimeout(550)
+assert.equal((await get()).dusts.length,3)
+assert.equal(await p.locator('.sky-visit').count(),0)
+assert.deepEqual(errors,[]);console.log(width,'PASS')
+}))}finally{await b.close()}
+})()

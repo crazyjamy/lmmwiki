@@ -8,8 +8,8 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-26 · 공개 93
-- 최종 수정일: 2026-12-26
+- 기준 날짜: 2026-12-27 · 공개 94
+- 최종 수정일: 2026-12-27
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
 | 찾는 것 | 이동 |
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [94](release-history-2026-12.md#public94) | 가까운 친구가 은하계 안에서 새 별을 맞이하고 보관 여부를 안내 | 12-27 · [6d7beb8](https://github.com/crazyjamy/dustgame/commit/6d7beb8f961ee5bcd05b17abb2afdf46a70db5fe) |
 | [93](release-history-2026-12.md#public93) | 이미 만난 별을 한 번 더 만나는 나리의 안내 | 12-26 · [897a7c4](https://github.com/crazyjamy/dustgame/commit/897a7c4) |
 | [92](release-history-2026-12.md#public92) | 모아·루미·나리 몸짓 24종과 교감·보상 반응 | 12-26 · [964c233](https://github.com/crazyjamy/dustgame/commit/964c2337a6b29923e8e14574e21d2d8770ecc667) |
 | [91](release-history-2026-12.md#public91) | 루미의 관측 한 줄 50종 | 12-26 · [de151e4](https://github.com/crazyjamy/dustgame/commit/de151e4) |

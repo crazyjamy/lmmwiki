@@ -8,8 +8,8 @@
 
 별을 만나고, 같은 종류끼리 합쳐 키우고, 이야기를 읽은 뒤 성장을 마무리하는 규칙이다.
 
-- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
-- 최종 수정일: 2026-12-26
+- 기준 날짜: 2026-12-27 · [공개 94](release-history-2026-12.md#public94)
+- 최종 수정일: 2026-12-27
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [성장 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-engine.mjs) · [성장 완료 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-lifecycle.mjs) · [별 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-data.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
@@ -29,6 +29,10 @@
 <a id="growth-meet"></a>
 
 ## 별 만나기
+
+새 별이 탄생하면 같은 구역에서 가장 가까운 친구 한 마리가 다가와 인사한다. 탐험 중이거나 보관한 별은 마중 나오지 않는다. 별을 누르면 그 별부터 다시 인사한다. 다른 메뉴를 바로 열어도 된다. 동작 줄이기 또는 시각 효과 끄기에서는 이동을 생략한다.
+
+첫 발견 여부와 도감 진척을 보여 준다. 같은 종을 여러 마리 기르면 마릿수와 번호가 표시된다. 자리가 가득 차면 보관함에서 쉬며 골드 생산이 멈춘다는 안내가 나온다. [공개 94 검사](sources-2026-12-21.md#public94)
 
 별은 50종이다. 보통 18종, 특별 18종, 희귀 14종으로 나뉜다.
 

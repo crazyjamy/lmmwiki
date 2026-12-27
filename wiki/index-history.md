@@ -10,7 +10,7 @@
 [전체 목차](index.md)에 있던 날짜별 소식과 이전 기획 시안 목록이다. 새 소식은 전체 목차에서, 자세한 작업 내용은 [변경 기록](log.md)에서 본다. 제목을 누르면 본문이 열린다. 문구와 상태 표기는 기록 당시 그대로다.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-27
 - 출처: 각 항목의 근거 링크. 2026-12-25에 [전체 목차](index.md)에서 본문을 바꾸지 않고 옮겼다.
 
 <a id="recent-updates"></a>
@@ -19,6 +19,29 @@
 
 ### 12월 26일
 
+- 2026-12-26 · [11-4 새 별 탄생과 환영](stellar-life-backlog.md#thread-11-4)에서 공개 93의 탄생 결과에 먼저 살던 친구의 반응을 연결했다.
+
+
+- 2026-12-26 · [11-9 그날의 인사](stellar-life-backlog.md#thread-11-9)에서 별 상세와 모험 엽서에 두 친구의 귀환 장면을 남겼다.
+
+- 2026-12-26 · [11-7 성장과 중복 수집](stellar-life-backlog.md#thread-11-7)에서 새 솔라가 먼저 배운 몸짓으로 다음 놀이를 시작한다.
+
+- 2026-12-26 · [11-5 친구와 재회](stellar-life-backlog.md#thread-11-5)에서 탄생 때 직접 인사한 두 별의 다음 놀이를 연결했다.
+
+- 2026-12-26 · [11-3 빛이 돌아올 때](stellar-life-backlog.md#thread-11-3)에서 같은 종 두 친구가 빛을 맞는 시점을 다르게 했다.
+
+- 2026-12-26 · [11-2 별빛 인사](stellar-life-backlog.md#thread-11-2)에서 방을 바꾸지 않고 보관 중인 새 친구와 인사하도록 했다.
+- 2026-12-26 · [11-1 우리만의 인사](stellar-life-backlog.md#thread-11-1)에서 첫 만남과 두 친구의 몸짓, 재방문을 한 저장으로 연결했다.
+- 2026-12-26 · [11-1 인계](stellar-life-backlog.md#resume-11-1)에 기존 실험의 성과와 한계, 한 저장에서 이어지는 통합 플레이 검토 순서를 정리했다.
+- 2026-12-26 · [첫 승인 검토안](stellar-life-backlog.md#approval-review)에서 보관함 위치 안내와 첫 이야기 보조 버튼을 따로 평가했다. 채택 미정.
+- 2026-12-26 · [10-3 구현 순서와 회귀 계획](stellar-life-backlog.md#thread-10-3)에서 목록 복귀 위치를 첫 검증 범위에 넣었다. 다음은 기획 승인 검토다.
+- 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
+- 2026-12-26 · [요정 가이드](design/fairies.md)를 공개 92 모습으로 갱신 · [바뀐 원화](design/fairies-art-history.md#art92) · [대조 기록](sources-2026-12-21.md#fairy-guide92)
+- 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 [공개 93](release-history-2026-12.md#public93)에 추가 · [확인](sources-2026-12-21.md#public93)
+- 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
+- 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
+- 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)
+- 2026-12-26 · [위키 비교 화면 모아 입과 볼 복구](design/fairies-motion-history.md#moa-mouth) · [표시 검사](sources-2026-12-21.md#moa-mouth)
 - 2026-12-26 · [5-1단계 요정 몸짓 24종](design/fairies-motion-history.md#fairy-cycle) · [테스트판 검증](sources-2026-12-21.md#fairy-cycle)
 - 2026-12-26 · [루미의 관측 한 줄 50종](dust-growth-history.md#lumi-lines-47) · [공개 91](release-history-2026-12.md#public91) 반영 · [확인](sources-2026-12-21.md#lumi-lines-check)
 - 2026-12-26 · [5단계 요정 교감과 보상](design/fairies-motion-history.md#fairy-events-5) · [테스트판 검증](sources-2026-12-21.md#fairy-events-5)

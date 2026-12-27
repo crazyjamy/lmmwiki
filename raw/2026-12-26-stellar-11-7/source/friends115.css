@@ -1,0 +1,26 @@
+.room-playfield .reunion115{position:absolute;inset:0;z-index:37;pointer-events:none;overflow:hidden}
+.reunion115 span,.reunion115 i{position:absolute;left:0;top:0;font-style:normal;pointer-events:none}
+.reunion115 i{font-size:17px;color:#fff9de;text-shadow:0 0 6px #ffbd62,0 0 14px #ffce72;translate:-50% -50%}
+.reunion115 span{font-size:12px;font-weight:500;line-height:1.4;background:#131e32e8;color:#ffecbd;border:1px solid #ffda923b;border-radius:20px;padding:6px 12px;max-width:95%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.dust-room .room-dust[data-pair115]{margin-left:var(--dx115,0px)!important;margin-top:var(--dy115,0px)!important;z-index:26}
+[data-pair115] .dust-lift{rotate:var(--tilt115,0deg)!important;filter:drop-shadow(0 0 7px #ffe19388)}
+[data-pair115] .life-bubble{visibility:hidden!important}
+[data-pair115] .star-eye :is(.eye-open,.eye-rest,.eye-smile){animation:none!important;opacity:0!important}
+[data-pair115=sleep] .star-eye .eye-rest,[data-pair115=smile] .star-eye .eye-smile{opacity:1!important}
+#modal .note115{text-align:center;color:#ffe2a4;font-size:13px;line-height:1.6;margin:8px auto}
+
+.reunion115 b{position:absolute;width:33px;height:7px;border-radius:50%;background:#040612;box-shadow:0 0 8px #c0b5ff88;pointer-events:none}
+#furnitureActions button.invite116{display:block;width:100%;background:#253c50;color:#b8e9f9;border:1px solid #a3dffe35;border-radius:14px;min-height:44px;font-size:14px;font-weight:600;cursor:pointer;padding:7px 10px}
+#furnitureActions .invite116:active{background:#3c5266}
+.room-playfield .decor[data-visit116]{filter:drop-shadow(0 0 6px #ffd88f9c);opacity:1}
+.venue116{position:absolute;pointer-events:none;z-index:5;border:1.5px solid #ffdf9f92;border-radius:50%;box-shadow:0 0 11px #ffd68b38,inset 0 0 10px #ffdc9926;transform:translate(-50%,-50%) skewY(-20deg)}
+.venue116:not([data-orbit]){transform:translate(-50%,-50%);border:0;background:radial-gradient(ellipse,#ffe5aa44,transparent 70%);box-shadow:none}
+@media(max-height:650px){
+ .merge-confirm:has(#keep117) .merge-preview .dust{transform:scale(.8)}
+ .merge-confirm:has(#keep117) .merge-result-preview{padding:4px 8px}
+ .merge-confirm:has(#keep117) .merge-result-preview p,.merge-confirm:has(#keep117) .note115{font-size:12px;line-height:1.45;margin:3px 0}
+ .merge-confirm:has(#keep117){gap:6px}
+ .merge-confirm:has(#keep117) .merge-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .merge-confirm:has(#keep117) .merge-actions button{font-size:12px;padding:4px}
+ .merge-confirm:has(#keep117) .merge-actions button:last-child{grid-column:1/-1}
+}

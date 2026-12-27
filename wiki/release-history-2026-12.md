@@ -10,10 +10,19 @@
 공개판에 올린 변경의 커밋, 빌드, 검사, 테스트판 병합을 배포별로 적는다. 무엇이 언제 바뀌었는지는 [배포 이력](release-history.md)의 목록에서 먼저 찾는다. 제목을 누르면 본문이 열린다.
 
 - 기준 날짜: 항목별 표기. ‘현재’, ‘최신 공개’, ‘미확인’은 기록 당시의 상태다.
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-27
 - 출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 [배포 이력](release-history.md)에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 [11월 배포 기록](release-history-2026-11.md)에 있다.
 
 ## 12월 21일부터
+
+<a id="public94"></a>
+
+### 2026-12-27 · 공개 94 · 은하계에서 맞이하는 새 별
+
+프로젝트 담당자가 이번 기획에서 테스트판에 적용한 부분의 공개를 승인했다. 탄생 결과 팝업을 은하계 안의 [환영 인사](dust-growth.md#growth-meet)로 교체했다. 같은 종의 마릿수, 첫 발견과 도감 진척, 보관 여부를 보여 준다. 저장 형식과 성장, 보상은 유지했다.
+
+- 테스트판 5546518과 62e290d를 git cherry-pick -x로 옮긴 [3df7007](https://github.com/crazyjamy/dustgame/commit/3df70078a902a8a9f294fbc098daa0dbc82019a1) · [6dd6216](https://github.com/crazyjamy/dustgame/commit/6dd62162ec656fb96cda4e8dceefaeb8d410ae92). 공개판의 모듈·화면 캐시와 빌드를 별도 커밋 [6d7beb8](https://github.com/crazyjamy/dustgame/commit/6d7beb8f961ee5bcd05b17abb2afdf46a70db5fe)에 반영했다. 빌드 1.13.81-6dd62162-public.94 · [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52100897530).
+- 테스트판 병합 [2f61d1d](https://github.com/crazyjamy/dustgame/commit/2f61d1db934d0ab5200e811f9b1ba3cf8165bbd0) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/DGfoditZhvNtEbFSVxAf92xUgMdv). 병합 전후 파일은 같다. [실제 배포 검사](sources-2026-12-21.md#public94) · [다음 기획](stellar-life-backlog.md#release94).
 
 <a id="public93"></a>
 

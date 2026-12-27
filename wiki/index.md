@@ -8,8 +8,8 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-26 · 공개 93
-- 최종 수정일: 2026-12-26
+- 기준 날짜: 2026-12-27 · 공개 94
+- 최종 수정일: 2026-12-27
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 ## 처음 읽는 순서
@@ -21,7 +21,37 @@
 
 **[게임성 개선 로드맵](stellar-life-backlog.md#stellar-plan-10)** · [11~12단계 통합 플레이 계획](stellar-life-backlog.md#plan-11)
 
-**[새 스레드에서 11-1 시작하기](stellar-life-backlog.md#resume-11-1)** · 전체 게임성 재평가와 통합 시안 설계
+**[12-6 스무 마리 보관함](../raw/2026-12-27-stellar-12-6/sky.html#20)** · [처음부터](../raw/2026-12-27-stellar-12-6/sky.html) · [측정과 판단](stellar-life-backlog.md#thread-12-6)
+
+**[12-5 나만의 인사](../raw/2026-12-27-stellar-12-5/sky.html)** · [같은 종 구별과 첫 마중](stellar-life-backlog.md#thread-12-5)
+
+**[12-4 방금 만난 별 다시 찾기](../raw/2026-12-27-stellar-12-4/sky.html)** · [반복 플레이와 판단](stellar-life-backlog.md#thread-12-4)
+
+**[12-3 은하계 환영 테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)** · [적용 기록](stellar-life-backlog.md#thread-12-3) · [단일 HTML](../raw/2026-12-27-stellar-12-3/sky.html)
+
+**[12-2 은하계에서 직접 환영](../raw/2026-12-27-stellar-12-2/sky.html)** · [로컬 시안과 판단](stellar-life-backlog.md#thread-12-2)
+
+**[12단계 팝업판 기록](stellar-life-backlog.md#thread-12)** · [적용 범위와 다음 단계](stellar-life-backlog.md#thread-12) · [단일 HTML](../raw/2026-12-27-stellar-12/sky.html)
+
+**[11-10 첫 적용 제안 체험](../raw/2026-12-26-stellar-11-10/sky.html)** · [전체 재평가](stellar-life-backlog.md#thread-11-10)
+
+**[11-9 그날의 인사](../raw/2026-12-26-stellar-11-9/sky.html)** · [추억과 애착](stellar-life-backlog.md#thread-11-9)
+
+**[11-8 돌아온 솔라의 인사](../raw/2026-12-26-stellar-11-8/sky.html)** · [탐험과 귀환](stellar-life-backlog.md#thread-11-8) · [이전 시안과 적용 후보](stellar-life-backlog.md#review-11-10)
+
+**[11-7 오늘은 내가 먼저 빙글](../raw/2026-12-26-stellar-11-7/sky.html)** · [성장과 중복 수집](stellar-life-backlog.md#thread-11-7)
+
+**[11-6 솔라와 친구의 행성 고리](../raw/2026-12-26-stellar-11-6/sky.html)** · [설치물과 생활 공간](stellar-life-backlog.md#thread-11-6)
+
+**[11-5 처음 인사한 친구와 재회](../raw/2026-12-26-stellar-11-5/sky.html)** · [자율 생활과 친구 관계](stellar-life-backlog.md#thread-11-5)
+
+**[11-4 새 별 탄생과 환영](../raw/2026-12-26-stellar-11-4/sky.html)** · [공개판 적용 후보](stellar-life-backlog.md#thread-11-4)
+
+**[11-3 빛이 돌아올 때](../raw/2026-12-26-stellar-11-3/sky.html)** · [성격과 자율 행동](stellar-life-backlog.md#thread-11-3)
+
+**[11-2 별빛 인사](../raw/2026-12-26-stellar-11-2/sky.html)** · [공개판 적용 후보](stellar-life-backlog.md#thread-11-2)
+
+**[11-1 우리만의 인사](../raw/2026-12-26-stellar-11-1/sky.html)** · [게임성 재평가](stellar-life-backlog.md#thread-11-1)
 
 **[첫 기획 승인 검토안](stellar-life-backlog.md#approval-review)** · [방금 만난 친구 다시 찾기 A·B 시안](../raw/2026-12-26-stellar-approval/sky.html)
 
@@ -203,15 +233,15 @@
 
 ## 최근 업데이트
 
-- 2026-12-26 · [11-1 인계](stellar-life-backlog.md#resume-11-1)에 기존 실험의 성과와 한계, 한 저장에서 이어지는 통합 플레이 검토 순서를 정리했다.
-- 2026-12-26 · [첫 승인 검토안](stellar-life-backlog.md#approval-review)에서 보관함 위치 안내와 첫 이야기 보조 버튼을 따로 평가했다. 채택 미정.
-- 2026-12-26 · [10-3 구현 순서와 회귀 계획](stellar-life-backlog.md#thread-10-3)에서 목록 복귀 위치를 첫 검증 범위에 넣었다. 다음은 기획 승인 검토다.
-- 2026-12-26 · [10-2 저장 호환성](stellar-life-backlog.md#thread-10-2)에서 귀환·합치기·배웅 뒤 친구를 찾는 조건을 검토했다. 다음은 10-3이다.
-- 2026-12-26 · [요정 가이드](design/fairies.md)를 공개 92 모습으로 갱신 · [바뀐 원화](design/fairies-art-history.md#art92) · [대조 기록](sources-2026-12-21.md#fairy-guide92)
-- 2026-12-26 · [별을 적게 키울 때의 이야기 간격](dust-growth-history.md#story-gap-1226)을 다시 재고 나리의 안내를 [공개 93](release-history-2026-12.md#public93)에 추가 · [확인](sources-2026-12-21.md#public93)
-- 2026-12-26 · [공개 92 세 요정 몸짓 24종](design/fairies-motion-history.md#public92) · [공개판 검증](sources-2026-12-21.md#public92)
-- 2026-12-26 · [6-1단계 요정 표정 전환 지연 완화](design/fairies-motion-history.md#fairy-style) · [테스트판 검증](sources-2026-12-21.md#fairy-style)
-- 2026-12-26 · [6단계 요정 반복 성능과 앱 복귀](design/fairies-motion-history.md#fairy-performance) · [측정 기록](sources-2026-12-21.md#fairy-performance)
-- 2026-12-26 · [위키 비교 화면 모아 입과 볼 복구](design/fairies-motion-history.md#moa-mouth) · [표시 검사](sources-2026-12-21.md#moa-mouth)
+- 2026-12-27 · [공개 94](release-history-2026-12.md#public94)에서 가까운 친구가 은하계 안에서 새 별을 맞이한다.
+- 2026-12-27 · [12-6 스무 마리 보관함](stellar-life-backlog.md#thread-12-6)에서 이름과 몸짓으로 별을 찾고 초상화로 다시 인사한다.
+- 2026-12-27 · [12-5 나만의 인사](stellar-life-backlog.md#thread-12-5)에서 보관한 별의 몸짓을 다시 보고 첫 마중을 확인할 수 있다.
+- 2026-12-27 · [12-4 보관함에서 다시 찾기](stellar-life-backlog.md#thread-12-4)에서 같은 종 중 방금 만난 친구의 카드로 바로 연결했다.
+- 2026-12-27 · [12-3 테스트판](stellar-life-backlog.md#thread-12-3)에 가까운 친구가 은하계 안에서 직접 인사하는 연출을 반영했다.
+- 2026-12-27 · [12-2 로컬 시안](stellar-life-backlog.md#thread-12-2)에서 가까운 별이 새 친구에게 다가와 인사한다.
+- 2026-12-27 · [탄생 환영 테스트판](stellar-life-backlog.md#thread-12)에 친구 인사, 보관 안내와 도감 진척을 반영했다. 공개 93 유지.
+- 2026-12-26 · [11-10 공개판 첫 적용 제안](stellar-life-backlog.md#thread-11-10)에서 탄생 환영과 보관 인사, 다음 단서를 비교했다.
+- 2026-12-26 · [11-8 탐험과 귀환](stellar-life-backlog.md#thread-11-8)에서 돌아온 별의 인사와 이전 시안 검토 목록을 연결했다.
+- 2026-12-26 · [11-6 설치물과 생활 공간](stellar-life-backlog.md#thread-11-6)에서 좋아하는 장소로 친구를 초대하는 흐름을 연결했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
