@@ -65,9 +65,9 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 
 | 검사 | 지금까지 확인한 범위 |
 | --- | --- |
-| iPhone과 Android 실기기 | [실기기 점검표](ux-roadmap.md#roadmap-device) 13개로 관리 |
+| iPhone과 Android 실기기 | 2026-12-28 프로젝트 담당자 결정으로 종료. 앱을 빌드하면 [점검표](ux-roadmap.md#roadmap-device)를 바탕으로 QA에 새로 등록 |
 | 앱 실행 (Q8) | iOS는 [공개 72 시뮬레이터](release-history-2026-12.md#public72)까지. iPhone 앱, TestFlight, Android는 기록 없음 |
-| 복사 방지 | 공개 87의 PC Chrome에서 [복사 차단, 별명 창, 설치물 끌기 확인](sources-2026-12-21.md#weight-copy). iPhone은 확인 필요 |
+| 복사 방지 | 공개 87의 PC Chrome에서 [복사 차단, 별명 창, 설치물 끌기 확인](sources-2026-12-21.md#weight-copy). iPhone은 앱을 빌드할 때 확인 |
 | 오래 플레이할 때의 재미와 재화 균형 | 계산과 자동 실행만 있음. 여러 사람이 플레이한 기록을 찾지 못함 |
 
 <a id="oq-done"></a>
