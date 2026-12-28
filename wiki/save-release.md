@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-28 · [공개 106](release-history-2026-12.md#public106) · [게임 문구 공개 검사](sources-2026-12-21.md#public106)
+- 기준 날짜: 2026-12-28 · [공개 107](release-history-2026-12.md#public107) · [공개 검사](sources-2026-12-21.md#public107)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,8 +30,8 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 106 · 80975cc](https://github.com/crazyjamy/dustgame/commit/80975cc3a09827f6fdcc700f4c5a4474ef085b5a)<br>1.13.81-1e015897-public.106 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · 배포 확인 [a034796](https://github.com/crazyjamy/dustgame/commit/a0347966c12f649baac37cbcda4bec305572a049) ([12월 28일 15:10 확인](sources-2026-12-21.md#play1228)) · [은하계 합치기](stellar-life-backlog.md#merge-sky)와 [T-23](stellar-life-backlog.md#t-23) 테스트 중 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 107 · 5640e17](https://github.com/crazyjamy/dustgame/commit/5640e17)<br>1.13.81-90ceff9f-public.107 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · 배포 확인 [e46c932](https://github.com/crazyjamy/dustgame/commit/e46c932) ([12월 28일 확인](sources-2026-12-21.md#public107)) · [은하계 합치기](stellar-life-backlog.md#merge-sky) 테스트 중 | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.

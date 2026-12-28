@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="public107"></a>
+
+### 2026-12-28 · 공개 107 · 별 도감과 은하계 탄생
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [T-23](stellar-life-backlog.md#t-23)을 공개했다. 공개 직전에 도감 칸을 모두 같은 정사각형으로 맞췄다. [별 만나기 규칙](dust-growth.md#growth-meet), [별 조합](design/components.md), [모은 별 화면](design/screens.md#screen-collection)의 기준도 고쳤다. [배포 기록](release-history-2026-12.md#public107) · [검사](sources-2026-12-21.md#public107)
+
 <a id="device-close"></a>
 
 ### 2026-12-28 · 휴대폰 실기기 확인을 앱 빌드 뒤로
