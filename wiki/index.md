@@ -241,6 +241,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [T-22 원정 보낼 별 고르기](stellar-life-backlog.md#t-22)를 차기 기획 백로그에 더했다. 서울·먼 하늘 원정 전에 보낼 별을 보고 바꾸는 안이며 승인 전이다.
+
 - 2026-12-28 · [공개 101](release-history-2026-12.md#public101)에서 [두 별이 빛을 주고받는다](dust-growth.md#growth-light). [별 50종의 반응](stellar-life-backlog.md#t-10)과 [검사](sources-2026-12-21.md#public101)를 기록했다.
 
 - 2026-12-28 · [T-10 테스트판](stellar-life-backlog.md#t-10)에서 별마다 자신의 색으로 빛을 보내고 표정과 몸짓으로 답한다. 두 놀이가 모두 가능할 때는 첫 장면을 무작위로 고른다.
