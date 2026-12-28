@@ -432,7 +432,7 @@
 <h2 id="티켓-목록">티켓 목록</h2>
 <p>연구 하나를 티켓 한 장으로 묶었다. <a href="qa.html#issues">QA 진행 목록</a>처럼 지금 상태에 따라 나눈다. 진행할 때는 티켓 번호로 요청한다.</p>
 <p><strong>검토 대기</strong> → <strong>테스트 중</strong> → <strong>공개 후 확인</strong> → <strong>완료</strong> · 하지 않기로 하면 <strong>보류</strong>나 <strong>만들지 않음</strong></p>
-<p>2026-12-28 기준 23장 · 테스트 중 1장 · 공개 후 확인 7장 · 검토 대기 11장 · 보류 2장 · 만들지 않음 2장</p>
+<p>2026-12-28 기준 23장 · 테스트 중 2장 · 공개 후 확인 7장 · 검토 대기 10장 · 보류 2장 · 만들지 않음 2장</p>
 <p><a id="backlog-testing"></a></p>
 <h3 id="테스트-중">테스트 중</h3>
 <div class="table-wrap"><table>
@@ -452,6 +452,11 @@
 <tr>
 <td><a href="#t-23">T-23</a> 도감 한눈에 보기</td>
 <td>만난 별과 미발견 별을 번호순 네 칸으로 함께 본다</td>
+<td>휴대폰 실기기, 공개 승인</td>
+</tr>
+<tr>
+<td><a href="#t-22">T-22</a> 원정 보낼 별 고르기</td>
+<td>서울·먼 하늘 원정 전에 보낼 별과 갈 수 있는 곳, 시간을 보고 별을 바꾼다</td>
 <td>휴대폰 실기기, 공개 승인</td>
 </tr>
 </tbody>
@@ -533,12 +538,6 @@
 <tr>
 <td><a href="#t-07">T-07</a> 오늘 고른 목표 이어 가기</td>
 <td>보상을 미뤄도 내가 고른 목표가 먼저 보인다</td>
-<td>없음</td>
-<td>없음</td>
-</tr>
-<tr>
-<td><a href="#t-22">T-22</a> 원정 보낼 별 고르기</td>
-<td>서울·먼 하늘 원정 전에 보낼 별과 갈 수 있는 곳, 시간을 보고 별을 바꾼다</td>
 <td>없음</td>
 <td>없음</td>
 </tr>
@@ -664,7 +663,12 @@
 </ul>
 <p><a id="t-22"></a></p>
 <h3 id="t-22--원정-보낼-별-고르기">T-22 · 원정 보낼 별 고르기</h3>
-<p><strong>2026-12-28 추가 · 승인 전 · <a href="sources-2026-12-21.html#t22-trip-star">주간 밸런스 근거</a></strong></p>
+<p><strong>2026-12-28 추가 · 테스트판 적용 · 공개 승인 전 · <a href="sources-2026-12-21.html#t22-preview">검사</a> · <a href="sources-2026-12-21.html#t22-trip-star">주간 밸런스 근거</a></strong></p>
+<ul>
+<li><strong>테스트판</strong> · 출발 버튼 위에 보낼 별, 레벨, 갈 수 있는 곳, 시간을 보여 준다(<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-preview/390-seoul-many.png">서울</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-preview/390-distant-card.png">탐험 수첩의 먼 하늘</a>). 누르면 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-preview/390-seoul-many-list.png">은하계에 있는 별 목록</a>이 열린다. 지금 별이 맨 위, 갈 수 있는 곳이 많은 별이 그다음이다. 별을 고르면 출발 화면으로 돌아온다.</li>
+<li><strong>별을 바꾸면</strong> · 은하계에서 선택된 별도 함께 바뀐다. 지정 탐험에서 별을 바꿀 때와 같다. 바꾸지 않으면 전처럼 한 번에 출발한다. 별이 한 마리면 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-preview/320-distant-one.png">목록을 열지 않는다</a>.</li>
+<li><strong>시간</strong> · 먼 하늘 버튼마다 붙던 시간은 보낼 별 줄로 옮겼다.</li>
+</ul>
 <p>서울 관측 원정과 먼 하늘 원정을 보내기 전에 어느 별이 가는지 보여 주고, 다른 별로 바꿀 수 있게 한다. 출발 버튼 위에 ‘보낼 별 · 갈 수 있는 곳 · 걸리는 시간’을 한 줄로 둔다.</p>
 <ul>
 <li><strong>지금 공개판</strong> · 출발 버튼을 누르면 지금 선택된 별이 바로 떠난다. 출발 전 화면에는 누가 가는지 나오지 않는다. 먼 하늘 버튼에는 ‘90–135초’가 있지만 서울 버튼에는 시간이 없다. 확정 정책을 어긴 것은 아니다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-trip-star/390-seoul-before.png">서울 출발 전</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-trip-star/390-seoul-after.png">솔라가 바로 출발</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-trip-star/390-distant-before.png">먼 하늘 출발 전</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t22-trip-star/390-seoul-en-before.png">영어</a></li>
