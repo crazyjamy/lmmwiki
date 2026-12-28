@@ -241,6 +241,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [테스트판 버전](save-release.md#current-preview)에 [배포 파일과 대조한 시각](sources-2026-12-21.md#play1228)을 더했다.
+
 - 2026-12-28 · [테스트판 은하계 합치기](stellar-life-backlog.md#merge-sky)에서 두 별이 서로 다가와 웃은 뒤 남을 별의 자리에서 자란다. [검사 기록](sources-2026-12-21.md#merge-sky-preview)
 
 - 2026-12-28 · [차기 기획 티켓 목록](stellar-life-backlog.md#backlog-next)을 테스트 중·공개 후 확인·검토 대기·보류로 나눠 지금 볼 것만 모았다.
@@ -258,9 +260,5 @@
 - 2026-12-28 · [공개 101](release-history-2026-12.md#public101)에서 [두 별이 빛을 주고받는다](dust-growth.md#growth-light). [별 50종의 반응](stellar-life-backlog.md#t-10)과 [검사](sources-2026-12-21.md#public101)를 기록했다.
 
 - 2026-12-28 · [공개 100](release-history-2026-12.md#public100)에 [설치물 놀이](dust-growth.md#growth-play)를 넣었다. [두 별이 빛을 주고받는 장면](stellar-life-backlog.md#t-10)은 테스트판에서 확인할 수 있다.
-
-- 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 별 50종이 설치물 23종을 이용한다. 한 번에 한 마리만 놀고 다음 자동 놀이까지 2분 이상 쉰다.
-
-- 2026-12-28 · [T-09 자동 놀이](stellar-life-backlog.md#t-09)에서 고리를 타는 별이 더 작고 천천히 움직이며 말풍선은 잠시 사라진다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

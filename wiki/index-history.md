@@ -19,6 +19,10 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 별 50종이 설치물 23종을 이용한다. 한 번에 한 마리만 놀고 다음 자동 놀이까지 2분 이상 쉰다.
+
+- 2026-12-28 · [T-09 자동 놀이](stellar-life-backlog.md#t-09)에서 고리를 타는 별이 더 작고 천천히 움직이며 말풍선은 잠시 사라진다.
+
 - 2026-12-28 · [공개 99 · T-03](release-history-2026-12.md#public99)에서 별에게 어울리는 별명을 추천받을 수 있다. [별명 규칙](dust-growth.md#growth-name)과 [추천 이름](star-name-ideas.md)을 정리했다.
 - 2026-12-28 · [공개 98 · T-20](release-history-2026-12.md#public98)에서 겹친 별이 한마디 하고 옆으로 비켜선다. [규칙](dust-growth.md#growth-scoot)과 [대사 50종](star-scoot-lines.md)을 정리했다.
 - 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
