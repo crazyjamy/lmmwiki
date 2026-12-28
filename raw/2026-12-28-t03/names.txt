@@ -1,0 +1,5 @@
+PASS 390 en reduced Squish Beam Birch Sage → Squish
+PASS 320 ko 볕뉘 폭신이 달무리 새벽 → 볕뉘
+PASS 390 ko 볕뉘 폭신이 여울 고요 → 폭신이
+PASS 430 en Beam Squish Whisper Dusk → Beam
+PASS 1280 en Squish Beam Pebble Wren → Beam

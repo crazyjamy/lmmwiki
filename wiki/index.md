@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 98
+- 기준 날짜: 2026-12-28 · 공개 99
 - 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -118,6 +118,10 @@
 - [비켜서기 대사](star-scoot-lines.md)
 
   겹친 별이 자리를 비키며 하는 말 50종
+
+- [별명 추천 이름](star-name-ideas.md)
+
+  별과 성격에 맞춰 지은 한영 이름
 
 - [재화와 모험](currency-adventure.md) · [이력](currency-adventure-history.md)
 
@@ -237,6 +241,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [공개 99 · T-03](release-history-2026-12.md#public99)에서 별에게 어울리는 별명을 추천받을 수 있다. [별명 규칙](dust-growth.md#growth-name)과 [추천 이름](star-name-ideas.md)을 정리했다.
+
 - 2026-12-28 · [공개 98 · T-20](release-history-2026-12.md#public98)에서 겹친 별이 한마디 하고 옆으로 비켜선다. [규칙](dust-growth.md#growth-scoot)과 [대사 50종](star-scoot-lines.md)을 정리했다.
 
 - 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
@@ -251,6 +257,5 @@
 - 2026-12-27 · [공개 94](release-history-2026-12.md#public94)에서 가까운 친구가 은하계 안에서 새 별을 맞이한다.
 - 2026-12-27 · [12-6 스무 마리 보관함](stellar-life-backlog-history.md#thread-12-6)에서 이름과 몸짓으로 별을 찾고 초상화로 다시 인사한다.
 - 2026-12-27 · [12-5 나만의 인사](stellar-life-backlog-history.md#thread-12-5)에서 보관한 별의 몸짓을 다시 보고 첫 마중을 확인할 수 있다.
-- 2026-12-27 · [12-4 보관함에서 다시 찾기](stellar-life-backlog-history.md#thread-12-4)에서 같은 종 중 방금 만난 친구의 카드로 바로 연결했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

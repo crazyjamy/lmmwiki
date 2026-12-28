@@ -175,6 +175,7 @@ Lv.3 이상 별은 가만히 있을 때 성격에 맞는 감정을 차례로 보
 4. `growth-bond.mjs`에 레벨별 문구를 한국어와 영어로 쓴다. Lv.1~2는 행동 묘사, Lv.3부터는 직접 하는 말이다.
 5. `portrait-reactions.mjs`에 쓰다듬었을 때의 반응을 쓴다.
 6. `scoot-lines.mjs`에 [비켜서기 대사](../star-scoot-lines.md)를 한국어와 영어로 쓴다. 빠지면 자동 검사가 실패한다.
+7. `name-ideas.mjs`에 [추천 별명](../star-name-ideas.md) 3개씩을 한국어와 영어로 쓴다. 역시 빠지면 자동 검사가 실패한다.
 
 **새 반응**
 

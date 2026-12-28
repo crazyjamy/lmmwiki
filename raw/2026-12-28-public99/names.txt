@@ -1,0 +1,5 @@
+PASS 390 en reduced Squish Beam Whisper Willow → Beam
+PASS 320 ko 폭신이 볕뉘 고요 새벽 → 폭신이
+PASS 390 ko 폭신이 볕뉘 고요 새벽 → 폭신이
+PASS 430 en Squish Beam Aspen Willow → Squish
+PASS 1280 en Beam Squish Birch Moonbeam → Beam

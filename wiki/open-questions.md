@@ -70,6 +70,7 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | 복사 방지 | 공개 87의 PC Chrome에서 [복사 차단, 별명 창, 설치물 끌기 확인](sources-2026-12-21.md#weight-copy). iPhone은 확인 필요 |
 | 배웅 엽서 50종의 한국어와 영어 감수 | [AI 작업자가 전부 읽음](sources-2026-12-21.md#farewell-copy89). 고칠 곳은 [공개 90](release-history-2026-12.md#public90)에 반영. 원어민 확인이 남음 |
 | 비켜서기 대사 50종의 영어 | [대사 전문](star-scoot-lines.md). [공개 98](release-history-2026-12.md#public98)에 반영. 원어민 확인이 남음 |
+| 별명 추천 영어 이름 210개 | [이름 전체](star-name-ideas.md). [공개 99](release-history-2026-12.md#public99)에 반영. 원어민 확인이 남음 |
 | 오래 플레이할 때의 재미와 재화 균형 | 계산과 자동 실행만 있음. 여러 사람이 플레이한 기록을 찾지 못함 |
 
 <a id="oq-done"></a>

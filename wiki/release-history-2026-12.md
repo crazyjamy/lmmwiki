@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public99"></a>
+
+### 2026-12-28 · 공개 99 · 별명 추천받기
+
+프로젝트 담당자가 [T-03](stellar-life-backlog.md#t-03)을 확인하고 공개를 승인했다. 별명 창에서 별에게 어울리는 이름을 추천받는다. 저장 형식과 별명이 열리는 Lv.5는 그대로다. 같은 테스트판에 있던 [T-09](stellar-life-backlog.md#t-09)는 승인 범위가 아니라 넣지 않았다.
+
+- 테스트판 [385537c](https://github.com/crazyjamy/dustgame/commit/385537c)를 [0a63c7d](https://github.com/crazyjamy/dustgame/commit/0a63c7d)로 옮겼다. 기능 코드의 변경 내용은 테스트판과 같다. 공개 전용 모듈 주소와 캐시, 버전은 [450d2d5](https://github.com/crazyjamy/dustgame/commit/450d2d585fc69284e3ae756bf1f4fc457be7922f)로 분리했다.
+- [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52206688995) · 1.13.81-0a63c7d1-public.99 · [공개 화면 검사](sources-2026-12-21.md#public99)
+- 테스트판에 [08e5366](https://github.com/crazyjamy/dustgame/commit/08e5366)으로 병합했다. 직전 테스트판 044fb25와 파일 차이가 없고 T-09도 그대로다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/CZvau1m1bGsAWA8nD3A7TUnXefRs)
+
 <a id="public98"></a>
 
 ### 2026-12-28 · 공개 98 · 겹친 별 비켜서기

@@ -8,7 +8,7 @@
 
 별을 만나고, 같은 종류끼리 합쳐 키우고, 이야기를 읽은 뒤 성장을 마무리하는 규칙이다.
 
-- 기준 날짜: 2026-12-28 · [공개 98](release-history-2026-12.md#public98)
+- 기준 날짜: 2026-12-28 · [공개 99](release-history-2026-12.md#public99)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [성장 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-engine.mjs) · [성장 완료 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-lifecycle.mjs) · [별 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-data.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
@@ -20,6 +20,7 @@
 | 합치기와 레벨 | [합치기](#growth-merge) |
 | 이야기, 마지막 관측, 배웅 | [성장 완료](#growth-complete) |
 | 감정, 말, 선물 | [교감](#growth-bond) |
+| 별명을 짓고 추천받는 규칙 | [별명](#growth-name) |
 | 겹친 별이 자리를 비키는 규칙 | [비켜서기](#growth-scoot) |
 | 읽은 것을 다시 보는 곳 | [기록](#growth-records) |
 | 정하지 않은 것 | [검토 중](#growth-open) |
@@ -95,6 +96,18 @@ Lv.2부터 Lv.6까지 레벨마다 성장 이야기가 한 편씩, 모두 다섯
 - 감정은 저장하지 않고 성장이나 재화에 영향을 주지 않는다.
 - 생활 감정에는 강한 분노·슬픔·두려움을 쓰지 않는다. 성장 이야기의 첫 읽기 연출에는 쓸 수 있다([생활 감정 정책](dust-growth-history.md#live-emotion-policy) · [공개 64](release-history-2026-12.md#public64)).
 - 선물 규칙은 [재화와 모험](currency-adventure.md#economy-gift)에 있다.
+
+<a id="growth-name"></a>
+
+## 별명
+
+Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 하는 데 지장이 없다.
+
+- 최대 12자다. 같은 별명을 여러 별에게 붙일 수 있다. 원래 이름으로 돌아갈 수도 있다.
+- [공개 99](release-history-2026-12.md#public99)부터 별명 창에서 이름을 추천받는다. 그 별에게 어울리는 이름이 먼저 나오고 성격에 맞는 이름이 뒤따른다.
+- **게임이 별명을 대신 붙이지 않는다.** 추천은 입력칸만 채운다. ‘이 이름으로 부르기’를 눌러야 바뀐다.
+- 이미 쓰는 별명과 별의 원래 이름은 추천하지 않는다. [추천 규칙과 이름 전체](star-name-ideas.md)
+- 같은 종 두 마리를 합치면 플레이어가 남기기로 고른 별의 별명이 남는다.
 
 <a id="growth-scoot"></a>
 
