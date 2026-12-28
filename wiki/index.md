@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 115
+- 기준 날짜: 2026-12-28 · 공개 116
 - 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -243,6 +243,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [공개 116](release-history-2026-12.md#public116)에서 [생활 수첩](design/screens.md#screen-journal)을 별 그림과 설명 한 줄로 맞추고, 자리를 비운 동안의 긴 소식을 세 줄로 줄였다.
+
 - 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
 
 - 2026-12-28 · [공개 114](release-history-2026-12.md#public114)에서 [모은 별](design/screens.md#screen-collection)의 네 탭을 정리하고 추억 앨범을 작은 엽서로 바꿨다.
@@ -262,7 +264,5 @@
 - 2026-12-28 · [테스트판 버전](save-release.md#current-preview)에 [배포 파일과 대조한 시각](sources-2026-12-21.md#play1228)을 더했다.
 
 - 2026-12-28 · [테스트판 은하계 합치기](stellar-life-backlog.md#merge-sky)에서 두 별이 서로 다가와 웃은 뒤 남을 별의 자리에서 자란다. [검사 기록](sources-2026-12-21.md#merge-sky-preview)
-
-- 2026-12-28 · [차기 기획 티켓 목록](stellar-life-backlog.md#backlog-next)을 테스트 중·공개 후 확인·검토 대기·보류로 나눠 지금 볼 것만 모았다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

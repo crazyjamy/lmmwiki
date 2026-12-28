@@ -19,6 +19,8 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [차기 기획 티켓 목록](stellar-life-backlog.md#backlog-next)을 테스트 중·공개 후 확인·검토 대기·보류로 나눠 지금 볼 것만 모았다.
+
 - 2026-12-28 · [공개 107](release-history-2026-12.md#public107)에서 별 도감을 정사각형 네 칸으로 바꾸고, 새 별이 [은하계의 빛에서 바로](dust-growth.md#growth-meet) 태어나게 했다.
 
 - 2026-12-28 · [공개 106](release-history-2026-12.md#public106)에서 게임 문구 전체를 점검했다. 영어 화면에 섞이던 한글을 없애고 띄어쓰기, 탐험의 영어 이름, 제목 표기를 [한 가지로 맞췄다](design/principles.md#copy-one).

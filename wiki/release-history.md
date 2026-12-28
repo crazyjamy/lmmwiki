@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-28 · 공개 115
+- 기준 날짜: 2026-12-28 · 공개 116
 - 최종 수정일: 2026-12-28
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [116](release-history-2026-12.md#public116) | 생활 수첩을 별 옆 설명으로 맞추고 부재 소식을 세 줄로 줄임 | 12-28 · [53a637e](https://github.com/crazyjamy/dustgame/commit/53a637e) |
 | [115](release-history-2026-12.md#public115) | 접속 알림 문구를 “생활 수첩에 새 소식이 있어요.”로 줄임 | 12-28 · [e2bac63](https://github.com/crazyjamy/dustgame/commit/e2bac63) |
 | [114](release-history-2026-12.md#public114) | 모은 별 네 탭 정리, 추억 앨범을 작은 엽서와 수집·미수집 필터로 | 12-28 · [09fb5a1](https://github.com/crazyjamy/dustgame/commit/09fb5a1) |
 | [113](release-history-2026-12.md#public113) | 한 은하계에서 가로 이동, 보관한 짝 합치기, 짧은 인사와 이전 기록 보호 | 12-28 · [d729e82](https://github.com/crazyjamy/dustgame/commit/d729e82) |

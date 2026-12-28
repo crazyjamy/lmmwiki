@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public116"></a>
+
+### 2026-12-28 · 공개 116 · 생활 수첩을 별 옆 설명으로
+
+프로젝트 담당자 요청과 승인으로 [생활 수첩](design/screens.md#screen-journal)의 세 카드를 별 그림과 설명 한 줄로 맞췄다. ‘자리를 비운 동안’은 별마다 가장 최근 소식 한 줄씩 최대 세 줄만 먼저 보이고, 나머지는 ‘이야기 n개 더 보기’로 접는다. 전에는 수첩을 열지 않고 다시 들어올 때마다 소식이 한 카드에 끝없이 쌓였다. [검사](sources-2026-12-21.md#public116)
+
+- 같은 종류의 별 둘이 함께 있으면 “솔라는 다른 솔라 곁에서 나란히 잠을 잤어요.”로 적는다. 새로 쓰는 기록부터이고, 이미 저장된 문장은 바꾸지 않는다.
+- 테스트판 [76ef69e](https://github.com/crazyjamy/dustgame/commit/76ef69e), [1f6129e](https://github.com/crazyjamy/dustgame/commit/1f6129e), [1edd230](https://github.com/crazyjamy/dustgame/commit/1edd230), [46e8c67](https://github.com/crazyjamy/dustgame/commit/46e8c67)을 `git cherry-pick -x`로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 기록의 저장 형식과 보관 개수는 그대로다.
+- [공개 버전과 캐시 53a637e](https://github.com/crazyjamy/dustgame/commit/53a637e) · 1.13.81-042111a3-public.116 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52291620312)
+- [0b3541d](https://github.com/crazyjamy/dustgame/commit/0b3541d)로 공개 116의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public115"></a>
 
 ### 2026-12-28 · 공개 115 · 접속 알림 문구를 짧게
