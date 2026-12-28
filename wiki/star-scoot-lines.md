@@ -8,11 +8,11 @@
 
 별이 옆 별과 겹쳤을 때 자리를 비켜 주며 하는 말이다. 별 50종이 성향에 맞춰 한 줄씩, 한국어와 영어로 말한다.
 
-- 기준 날짜: 2026-12-28 · 테스트판 [8c58d3f](https://github.com/crazyjamy/dustgame/commit/8c58d3f2cef267137a7fed2d4675612876e1f900)
+- 기준 날짜: 2026-12-28 · [공개 98](release-history-2026-12.md#public98)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
-- 출처: 테스트판 [대사](https://github.com/crazyjamy/dustgame/blob/8c58d3f/web/scoot-lines.mjs) · [움직임](https://github.com/crazyjamy/dustgame/blob/8c58d3f/web/room-scoot.mjs) · [고유 몸짓](https://github.com/crazyjamy/dustgame/blob/8c58d3f/web/dust-character.mjs) · [검사 기록](sources-2026-12-21.md#t20-preview)
-- 상태: **테스트판에만 있다.** 공개 승인 전이고 영어는 원어민이 확인하지 않았다.
+- 출처: 공개판 [대사](https://github.com/crazyjamy/dustgame/blob/b3bf990/web/scoot-lines.mjs) · [움직임](https://github.com/crazyjamy/dustgame/blob/b3bf990/web/room-scoot.mjs) · [고유 몸짓](https://github.com/crazyjamy/dustgame/blob/b3bf990/web/dust-character.mjs) · [검사 기록](sources-2026-12-21.md#public98)
+- 상태: 공개 게임에 있다. 영어는 원어민이 확인하지 않았다.
 
 | 찾는 것 | 이동 |
 | --- | --- |
@@ -27,7 +27,7 @@
 - **Lv.3부터** 말한다. Lv.1~2는 말없이 비켜선다. [교감 규칙](dust-growth.md#growth-bond)과 같다.
 - 별마다 게임을 켠 동안 한 번만 말한다. 여러 별이 비켜서도 한 마리만 말하고, 다음 말까지 24초 이상 둔다.
 - 동작 줄이기나 시각 효과 끄기에서는 걷는 움직임 없이 자리만 바뀌고 대사는 그대로 나온다.
-- 비켜서는 조건과 순서는 [T-20](stellar-life-backlog.md#t-20)에 있다.
+- 비켜서는 조건과 순서는 [별 수집과 성장](dust-growth.md#growth-scoot)에 있다.
 
 <a id="scoot-write"></a>
 

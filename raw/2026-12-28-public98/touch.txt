@@ -1,0 +1,7 @@
+390 reply and reward restoration PASS
+timeout, switch, hold, drag cancellation PASS
+390 gold and sparkle collection PASS
+320 reply and reward restoration PASS
+320 gold and sparkle collection PASS
+1280 reply and reward restoration PASS
+1280 gold and sparkle collection PASS

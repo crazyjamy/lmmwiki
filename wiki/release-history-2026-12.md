@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public98"></a>
+
+### 2026-12-28 · 공개 98 · 겹친 별 비켜서기
+
+프로젝트 담당자가 [T-20](stellar-life-backlog.md#t-20)의 공개를 승인했다. 겹친 별이 성향에 맞는 한마디를 하고 옆으로 비켜선다. 저장 형식, 저장된 자리와 보상은 그대로다. 같은 테스트판에 있던 [T-09](stellar-life-backlog.md#t-09)는 승인 범위가 아니라 넣지 않았다.
+
+- 테스트판 [20de699](https://github.com/crazyjamy/dustgame/commit/20de699)와 [8c58d3f](https://github.com/crazyjamy/dustgame/commit/8c58d3f)를 [019a825](https://github.com/crazyjamy/dustgame/commit/019a825)와 [0796d7d](https://github.com/crazyjamy/dustgame/commit/0796d7d)로 옮겼다. 기능 코드의 변경 내용은 테스트판과 같다. 공개 전용 모듈 주소와 캐시, 버전은 [b3bf990](https://github.com/crazyjamy/dustgame/commit/b3bf99003ce67cfa8b20de93a07ff14a4e6e02b0)으로 분리했다.
+- [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52204244707) · 1.13.81-0796d7de-public.98 · [공개 화면 검사](sources-2026-12-21.md#public98)
+- 테스트판에 [09051c0](https://github.com/crazyjamy/dustgame/commit/09051c0)으로 병합했다. 직전 테스트판 e4ce9b6과 파일 차이가 없고 T-09도 그대로다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/H82p7cW4s14yey6GqBVGbpKeH1VM)
+
 <a id="public97"></a>
 
 ### 2026-12-28 · 공개 97 · 보관함에서 별 찾기

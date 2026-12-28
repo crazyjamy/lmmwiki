@@ -1,0 +1,8 @@
+{
+  fx: false,
+  vis: true,
+  t: '자리가 좁네! 반 바퀴만 데굴, 비켜 줄게.',
+  moving: 0,
+  left: '54.6154%',
+  errs: []
+}

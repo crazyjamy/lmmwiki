@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-28 · 공개 97
+- 기준 날짜: 2026-12-28 · 공개 98
 - 최종 수정일: 2026-12-28
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [98](release-history-2026-12.md#public98) | 겹친 별이 한마디 하고 옆으로 비켜서기 | 12-28 · [b3bf990](https://github.com/crazyjamy/dustgame/commit/b3bf99003ce67cfa8b20de93a07ff14a4e6e02b0) |
 | [97](release-history-2026-12.md#public97) | 보관한 별을 이름·별명·번호로 검색하고 보던 자리로 복귀 | 12-28 · [fe23e13](https://github.com/crazyjamy/dustgame/commit/fe23e1379edc3feeefc049780657ea7c18a06dcf) |
 | [96](release-history-2026-12.md#public96) | 방금 보관한 별로 이동하고 카드 배경 강조 | 12-28 · [ccadbbd](https://github.com/crazyjamy/dustgame/commit/ccadbbd7d2a772cc8a4a13f0362ae6049892cbf3) |
 | [95](release-history-2026-12.md#public95) | 확대 없이 같은 공간의 별들이 함께 환영 | 12-27 · [44d0180](https://github.com/crazyjamy/dustgame/commit/44d0180a1d114e69a7380b34a88acbf347a3866f) |

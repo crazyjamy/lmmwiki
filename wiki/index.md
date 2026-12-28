@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 97
+- 기준 날짜: 2026-12-28 · 공개 98
 - 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -117,7 +117,7 @@
 
 - [비켜서기 대사](star-scoot-lines.md)
 
-  겹친 별이 자리를 비키며 하는 말 50종. 테스트판
+  겹친 별이 자리를 비키며 하는 말 50종
 
 - [재화와 모험](currency-adventure.md) · [이력](currency-adventure-history.md)
 
@@ -237,9 +237,9 @@
 
 ## 최근 업데이트
 
-- 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
+- 2026-12-28 · [공개 98 · T-20](release-history-2026-12.md#public98)에서 겹친 별이 한마디 하고 옆으로 비켜선다. [규칙](dust-growth.md#growth-scoot)과 [대사 50종](star-scoot-lines.md)을 정리했다.
 
-- 2026-12-28 · 겹친 별이 한마디 하고 비켜서는 [T-20](stellar-life-backlog.md#t-20)을 테스트판에 적용하고 [대사 50종](star-scoot-lines.md)을 정리했다. 공개 승인 전이다.
+- 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
 
 - 2026-12-28 · [공개 97 · T-02](stellar-life-backlog.md#t-02)를 완료하고 [티켓별 공개 절차](save-release.md#ticket-release)를 정리했다. 이제 보관한 별이 다섯 마리 이상이면 이름, 별명, 번호로 찾을 수 있다.
 

@@ -8,7 +8,7 @@
 
 별을 만나고, 같은 종류끼리 합쳐 키우고, 이야기를 읽은 뒤 성장을 마무리하는 규칙이다.
 
-- 기준 날짜: 2026-12-28 · [공개 96](release-history-2026-12.md#public96)
+- 기준 날짜: 2026-12-28 · [공개 98](release-history-2026-12.md#public98)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [성장 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-engine.mjs) · [성장 완료 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-lifecycle.mjs) · [별 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-data.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
@@ -20,6 +20,7 @@
 | 합치기와 레벨 | [합치기](#growth-merge) |
 | 이야기, 마지막 관측, 배웅 | [성장 완료](#growth-complete) |
 | 감정, 말, 선물 | [교감](#growth-bond) |
+| 겹친 별이 자리를 비키는 규칙 | [비켜서기](#growth-scoot) |
 | 읽은 것을 다시 보는 곳 | [기록](#growth-records) |
 | 정하지 않은 것 | [검토 중](#growth-open) |
 | 바뀐 과정과 공개 81 기준 전문 | [이력](dust-growth-history.md) |
@@ -93,8 +94,25 @@ Lv.2부터 Lv.6까지 레벨마다 성장 이야기가 한 편씩, 모두 다섯
 - 은하계에서 별을 누르면 인사하고, 한 번 더 누르면 답례한다.
 - 감정은 저장하지 않고 성장이나 재화에 영향을 주지 않는다.
 - 생활 감정에는 강한 분노·슬픔·두려움을 쓰지 않는다. 성장 이야기의 첫 읽기 연출에는 쓸 수 있다([생활 감정 정책](dust-growth-history.md#live-emotion-policy) · [공개 64](release-history-2026-12.md#public64)).
-- 테스트판에서는 겹친 별이 한마디 하고 옆으로 비켜선다. 공개 승인 전이다([T-20](stellar-life-backlog.md#t-20) · [비켜서기 대사](star-scoot-lines.md)).
 - 선물 규칙은 [재화와 모험](currency-adventure.md#economy-gift)에 있다.
+
+<a id="growth-scoot"></a>
+
+## 겹친 별 비켜서기
+
+별이 서로 겹치면 한 마리가 천천히 옆으로 비켜선다. 가려져 있던 별도 바로 누를 수 있다. [공개 98](release-history-2026-12.md#public98)부터 적용한다.
+
+| 상황 | 규칙 |
+| --- | --- |
+| 비켜서는 순서 | 선택한 별은 그대로 있다. 자동으로 놓인 별이 직접 놓은 별보다 먼저 비켜선다. 둘 다 같으면 나중에 만난 별이 움직인다. |
+| 저장된 자리 | 바꾸지 않는다. 옆 별이 떠나면 원래 자리로 돌아온다. 배치 화면에는 저장된 자리가 보인다. |
+| 한 공간에 10마리 이상 | 선택한 별과 직접 놓은 별 주변만 움직인다. 빈자리가 없으면 그대로 있다. |
+| 걷는 중에 누르면 | 그 자리에서 멈춘다. |
+| 창이나 메뉴가 열려 있을 때 | 비켜서기를 시작하지 않는다. |
+| 동작 줄이기, 시각 효과 끄기 | 걷지 않고 자리만 바뀐다. |
+| 말 | Lv.3부터 한마디 한다. Lv.1~2는 말없이 비켜선다. [대사 50종](star-scoot-lines.md) |
+
+재화, 성장, 교감 기록에는 영향을 주지 않는다. [검사 기록](sources-2026-12-21.md#public98)
 
 <a id="growth-records"></a>
 
