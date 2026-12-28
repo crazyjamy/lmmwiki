@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public102"></a>
+
+### 2026-12-28 · 공개 102 · 별마다 다른 인사
+
+프로젝트 담당자 승인으로 [T-11](stellar-life-backlog.md#t-11)을 공개했다. 같은 종도 별마다 다르게 인사하고, 처음 반겨 준 별이 상세에 남는다. [공개 규칙](dust-growth.md#growth-greeting) · [검사](sources-2026-12-21.md#public102)
+
+- 테스트판 01bc116을 [공개 101 위에 옮겼다](https://github.com/crazyjamy/dustgame/compare/103a3ee...e0d3cd414e01db9870fcdd9794ee3b3521c70920). 테스트 중인 QA-032·037~040 수정은 넣지 않았다. 별 저장에 인사(`greeting`)와 첫 마중(`metBy`)이 더해진다. 옛 저장도 그대로 불러온다.
+- [공개 버전과 캐시 a00de43](https://github.com/crazyjamy/dustgame/commit/a00de43d6286f44b7ecc62b8352ca4c24b6a2def) · 1.13.81-e0d3cd41-public.102 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52227162640)
+- [505187e](https://github.com/crazyjamy/dustgame/commit/505187e)로 테스트판에 병합했다. 50종 검사 스크립트만 더했고 게임 파일은 그대로다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/CF25qycc62ZuBxixzF7Efki5ujtC)
+
 <a id="public101"></a>
 
 ### 2026-12-28 · 공개 101 · 두 별이 빛 주고받기

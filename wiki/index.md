@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 101
+- 기준 날짜: 2026-12-28 · 공개 102
 - 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -240,6 +240,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-28 · [공개 102](release-history-2026-12.md#public102)에서 [별마다 다르게 인사한다](dust-growth.md#growth-greeting). 별 50종에 모두 적용하고 [검사](sources-2026-12-21.md#public102)를 기록했다.
 
 - 2026-12-28 · [T-10 완료 기록](stellar-life-backlog.md#t-10)과 [자동 놀이 공통 정책](dust-growth.md#growth-auto-play)을 정리했다. 빛 놀이와 설치물 놀이의 순서와 대기 시간을 함께 볼 수 있다.
 
