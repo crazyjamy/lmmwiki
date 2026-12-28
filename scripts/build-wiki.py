@@ -103,6 +103,17 @@ def check_releases():
 
 check_releases()
 
+
+def check_current_release():
+    """현행 버전을 적은 문서가 배포 이력의 최신 공개 번호와 같은지 확인한다(QA-034)."""
+    from release_check import latest_release, stale_releases
+    wrong = stale_releases(ROOT)
+    if wrong:
+        raise SystemExit(f'배포 이력의 최신 공개 {latest_release(ROOT)[0]}과 다른 현행 표기: ' + ', '.join(wrong))
+
+
+check_current_release()
+
 # 사이드바에 소제목을 펼쳐 보이는 문서. 제목이 아주 많은 문서는 오른쪽 목차만 쓴다.
 SIDEBAR_SECTIONS_MAX = 30
 
@@ -283,7 +294,8 @@ def render(source):
     meta, markdown = split_front_matter((ROOT / source).read_text(encoding='utf-8'))
     if source.parent == Path('wiki') and source.stem.split('-')[0] == 'qa':
         from qa_history import render_qa
-        markdown = render_qa(ROOT / 'wiki', source.name, markdown)
+        from release_check import render_release
+        markdown = render_release(ROOT, render_qa(ROOT / 'wiki', source.name, markdown))
     document = json.loads(subprocess.check_output(
         ['pandoc', '-f', 'gfm', '-t', 'json'], input=markdown, text=True
     ))

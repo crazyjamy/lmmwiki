@@ -31,7 +31,7 @@
 | --- | --- | --- |
 | [97](release-history-2026-12.md#public97) | 보관한 별을 이름·별명·번호로 검색하고 보던 자리로 복귀 | 12-28 · [fe23e13](https://github.com/crazyjamy/dustgame/commit/fe23e1379edc3feeefc049780657ea7c18a06dcf) |
 | [96](release-history-2026-12.md#public96) | 방금 보관한 별로 이동하고 카드 배경 강조 | 12-28 · [ccadbbd](https://github.com/crazyjamy/dustgame/commit/ccadbbd7d2a772cc8a4a13f0362ae6049892cbf3) |
-| [95](release-history-2026-12.md#public95) | 확대 없이 같은 공간의 별들이 함께 환영 | 12-27 · [44d0180](https://github.com/crazyjamy/dustgame/commit/ccadbbd7d2a772cc8a4a13f0362ae6049892cbf3) |
+| [95](release-history-2026-12.md#public95) | 확대 없이 같은 공간의 별들이 함께 환영 | 12-27 · [44d0180](https://github.com/crazyjamy/dustgame/commit/44d0180a1d114e69a7380b34a88acbf347a3866f) |
 | [94](release-history-2026-12.md#public94) | 가까운 친구가 은하계 안에서 새 별을 맞이하고 보관 여부를 안내 | 12-27 · [6d7beb8](https://github.com/crazyjamy/dustgame/commit/6d7beb8f961ee5bcd05b17abb2afdf46a70db5fe) |
 | [93](release-history-2026-12.md#public93) | 이미 만난 별을 한 번 더 만나는 나리의 안내 | 12-26 · [897a7c4](https://github.com/crazyjamy/dustgame/commit/897a7c4) |
 | [92](release-history-2026-12.md#public92) | 모아·루미·나리 몸짓 24종과 교감·보상 반응 | 12-26 · [964c233](https://github.com/crazyjamy/dustgame/commit/964c2337a6b29923e8e14574e21d2d8770ecc667) |
@@ -162,4 +162,4 @@
 3. [현행 기준](save-release.md#current-preview)과 저장소 첫 화면의 공개 번호를 바꾼다.
 4. 달이 바뀌면 `release-history-YYYY-MM.md`를 새로 만든다.
 
-상세 기록에 있는 공개 번호가 이 목록에 없으면 위키 빌드가 실패한다.
+상세 기록에 있는 공개 번호가 이 목록에 없거나, 3번의 현행 기준·저장소 첫 화면·[위키 목차](index.md)가 최신 공개 번호와 다르면 위키 빌드가 실패한다. [QA](qa.md) 상단의 공개 번호는 이 목록에서 자동으로 가져온다.
