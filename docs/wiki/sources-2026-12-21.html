@@ -28,7 +28,8 @@
 <ul>
 <li><strong>테스트</strong> 공개판 <code>npm test</code> 1,343건, 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/d09647b">d09647b</a> 1,357건 통과. 실패 0건.</li>
 <li><strong>공개 주소</strong> Chrome 자동화로 320·375px 한영, 360·402·1280px 한국어에서 새 문구가 뜨는 것을 확인했다. 알림이 떠 있는 동안 말풍선과 겹치지 않았다. 320px에서는 알림이 별을 덮는다. 허용하기로 한 동작이다.</li>
-<li><strong>실패한 검사</strong> <code>npm run test:design:browser</code>가 320px 한영에서 실패한다. 다 자란 별 안내가 떠 있을 때 별 말풍선이 나타나지 않는다. 이 문구를 넣기 전인 <a href="https://github.com/crazyjamy/dustgame/commit/09fb5a1">공개 114</a>에서도 같다. 테스트판에서는 <a href="https://github.com/crazyjamy/dustgame/commit/36f620c">36f620c</a>부터 실패하고 <a href="https://github.com/crazyjamy/dustgame/commit/815ca2c">815ca2c</a>에서는 통과한다. 아직 고치지 않았다.</li>
+<li><strong>실패한 검사</strong> <code>npm run test:design:browser</code>가 320px 한영에서 실패한다. 다 자란 별 안내가 떠 있을 때 별 말풍선이 나타나지 않는다. 이 문구를 넣기 전인 <a href="https://github.com/crazyjamy/dustgame/commit/09fb5a1">공개 114</a>에서도 같다. 테스트판에서는 <a href="https://github.com/crazyjamy/dustgame/commit/36f620c">36f620c</a>부터 실패하고 <a href="https://github.com/crazyjamy/dustgame/commit/815ca2c">815ca2c</a>에서는 통과한다.</li>
+<li><strong>확인 결과</strong> 게임 오류가 아니라 검사가 예전 기준이었다. 한 은하계부터 별은 첫 인사를 <a href="stellar-life-backlog.html#t24-9-speech">한 탭에서 한 번만</a> 하고 조용해지는데, 검사는 같은 탭을 다시 열 때마다 말풍선을 기다렸다. 테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/c97cf51">c97cf51</a>에서 검사를 새 기준에 맞췄고 한영 다섯 폭이 모두 통과한다. 첫 인사와 별을 눌렀을 때의 긴 대사가 가려지지 않는지, 새로고침 뒤 인사를 되풀이하지 않는지 본다. 게임 코드는 바꾸지 않았다.</li>
 </ul>
 </details>
 <p><a id="public114"></a></p>
