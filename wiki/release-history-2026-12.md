@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public112"></a>
+
+### 2026-12-28 · 공개 112 · 작은 화면 토스트와 말풍선 겹침 해소
+
+프로젝트 담당자 요청과 승인으로 공개 111 검사에서 남은 겹침 두 가지를 고쳤다. [토스트](design/components.md#comp-feedback)가 [별 말풍선](design/screens.md)을 덮는 동안에는 말풍선을 숨기고, 토스트가 닫히면 다시 보인다. 별 아래에 뜬 말풍선이 하단 메뉴에 걸리면 별 쪽으로 올린다. [검사](sources-2026-12-21.md#public112)
+
+- 테스트판 [815ca2c](https://github.com/crazyjamy/dustgame/commit/815ca2c)를 `git cherry-pick -x`로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 알림 문구, 표시 시간, 저장 형식은 그대로다.
+- [공개 버전과 캐시 deec319](https://github.com/crazyjamy/dustgame/commit/deec319) · 1.13.81-3dbe0fd8-public.112 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52287902555)
+- [573fc57](https://github.com/crazyjamy/dustgame/commit/573fc57)로 공개 112의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public111"></a>
 
 ### 2026-12-28 · 공개 111 · 토스트와 말풍선을 글 길이에 맞춤

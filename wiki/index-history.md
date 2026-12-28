@@ -19,6 +19,8 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [T-10 완료 기록](stellar-life-backlog.md#t-10)과 [자동 놀이 공통 정책](dust-growth.md#growth-auto-play)을 정리했다. 빛 놀이와 설치물 놀이의 순서와 대기 시간을 함께 볼 수 있다.
+
 - 2026-12-28 · [공개 101](release-history-2026-12.md#public101)에서 [두 별이 빛을 주고받는다](dust-growth.md#growth-light). [별 50종의 반응](stellar-life-backlog.md#t-10)과 [검사](sources-2026-12-21.md#public101)를 기록했다.
 
 - 2026-12-28 · [공개 100](release-history-2026-12.md#public100)에 [설치물 놀이](dust-growth.md#growth-play)를 넣었다. [두 별이 빛을 주고받는 장면](stellar-life-backlog.md#t-10)은 테스트판에서 확인할 수 있다.
