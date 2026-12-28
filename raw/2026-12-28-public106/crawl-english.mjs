@@ -1,0 +1,19 @@
+// Walk the real screens in English and report any Hangul the player could see or hear.
+import {createRequire} from 'node:module';const [,,url,root]=process.argv;const {chromium}=createRequire(root+'/package.json')('playwright-core');
+const KEY='tiny-dust-club-v1',PREF='tiny-dust-settings-v1',b=await chromium.launch({channel:'chrome'});const found=new Map(),text=new Set();let clicks=0;
+const IDS='crumb soot pink puff violet star milk toast sprout moss cloud peach mint coral clover snow dew tangerine night opal'.split(' ');
+async function run(level,seed){const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,locale:'en',reducedMotion:'reduce'}),p=await c.newPage();p.setDefaultTimeout(9000);p.on('dialog',d=>d.dismiss().catch(()=>{}));p.on('pageerror',e=>found.set('PAGEERROR '+e.message,level));
+ await p.route('**/*',r=>r.request().method()==='GET'&&r.request().url().startsWith(url)?r.continue():r.abort());
+ await p.goto(url,{waitUntil:'domcontentloaded'});await p.tap('#beginPlaying');await p.waitForTimeout(400);
+ await p.evaluate(({KEY,PREF,level,IDS})=>{const s=JSON.parse(localStorage.getItem(KEY));s.roomLevel=level;if(level>1){s.gold=9e4;s.sparkles=900;s.dusts=IDS.slice(0,level>9?16:6).map((id,i)=>({...s.dusts[0],uid:i+1,id,nickname:i==2?'Pip':'',stored:i>8,readStories:i%2?[0,1]:[],xp:Math.min(10,i%6*2)}));s.nextUid=30}localStorage.setItem(KEY,JSON.stringify(s));const v=JSON.parse(localStorage.getItem(PREF));v.language='en';localStorage.setItem(PREF,JSON.stringify(v))},{KEY,PREF,level,IDS});
+ await p.reload({waitUntil:'domcontentloaded'});await p.waitForTimeout(700);
+ const scan=async where=>{const r=await p.evaluate(()=>{const o=[],t=[];const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);for(let n;n=w.nextNode();){const e=n.parentElement;if(!e||/SCRIPT|STYLE/.test(e.tagName))continue;const v=n.nodeValue.trim();if(!v)continue;if(e.checkVisibility?.())t.push(v);if(/[가-힣]/.test(v)&&e.checkVisibility?.()&&!e.closest('[lang="ko"],[translate="no"]'))o.push(v)}for(const e of document.querySelectorAll('[aria-label],[title],[placeholder],[alt]'))for(const a of ['aria-label','title','placeholder','alt']){const v=e.getAttribute(a);if(v){t.push(v);if(/[가-힣]/.test(v)&&!e.closest('[translate="no"]'))o.push(a+'='+v)}}return{o,t}});for(const x of r.t)text.add(x);for(const x of r.o)if(!found.has(x))found.set(x,`Lv${level} ${where}`)};
+ let x=seed;const rnd=()=>(x=(x*1103515245+12345)&0x7fffffff)/0x7fffffff;const done=new Map(),end=Date.now()+42000;await scan('home');
+ while(Date.now()<end){const els=await p.evaluate(()=>{const m=document.querySelector('#modal:not(.hidden)');const root=m||document;return [...root.querySelectorAll('button,summary,[role=tab],a[href^="#"]')].filter(e=>!e.disabled&&e.checkVisibility()&&!/export|import|reset|delete|download|language|언어/i.test(e.outerHTML.slice(0,300))).map((e,i)=>{e.dataset.cr=i;return (e.getAttribute('aria-label')||e.innerText||'').trim().slice(0,60)+'|'+[...e.attributes].filter(a=>a.name.startsWith('data-')&&a.name!=='data-cr').map(a=>a.name).join()})}).catch(()=>[]);
+  if(!els.length){await p.reload().catch(()=>{});await p.waitForTimeout(500);continue}
+  let best=[],m=1e9;els.forEach((k,i)=>{const n=(done.get(k)||0)+(/close|Close/.test(k)?3:0);if(n<m){m=n;best=[i]}else if(n===m)best.push(i)});const i=best[Math.floor(rnd()*best.length)];done.set(els[i],(done.get(els[i])||0)+1);
+  await p.evaluate(i=>document.querySelector(`[data-cr="${i}"]`)?.click(),i).catch(()=>{});clicks++;await p.waitForTimeout(170);await scan(els[i]).catch(()=>{});}
+ await c.close();}
+await Promise.all([run(1,7),run(5,11),run(12,3),run(30,21),run(60,5)]);await b.close();
+console.log({clicks,strings:text.size,hangul:found.size});for(const [k,v] of found)console.log('-',k.slice(0,160),' @',v.slice(0,90));
+(await import('node:fs')).writeFileSync(root+'/../aud/seen.json',JSON.stringify([...text]));

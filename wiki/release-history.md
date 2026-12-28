@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-28 · 공개 105
+- 기준 날짜: 2026-12-28 · 공개 106
 - 최종 수정일: 2026-12-28
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [106](release-history-2026-12.md#public106) | 게임 문구 전체 점검. 영어 화면의 한글, 영어 이야기 본문, 띄어쓰기와 이름 통일 | 12-28 · [80975cc](https://github.com/crazyjamy/dustgame/commit/80975cc3a09827f6fdcc700f4c5a4474ef085b5a) |
 | [105](release-history-2026-12.md#public105) | 영어 문구 24곳 고침 | 12-28 · [ee1ad49](https://github.com/crazyjamy/dustgame/commit/ee1ad49d23306c3ca18b5b7de81878fe95ff4aa3) |
 | [104](release-history-2026-12.md#public104) | 원정 보낼 별과 먼 하늘 별자리를 보고 고르기(T-22) | 12-28 · [111686e](https://github.com/crazyjamy/dustgame/commit/111686e92581d6f5649e719f6025e631b8446506) |
 | [103](release-history-2026-12.md#public103) | 별명 팝업 버튼, 영어 이름표, 좁은 화면 설치물 카드 디자인 수정(QA-032·037~040) | 12-28 · [9b6551e](https://github.com/crazyjamy/dustgame/commit/9b6551ee49acb41d5e65b4827598dc20c6ab2af8) |

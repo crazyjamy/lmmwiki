@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public106"></a>
+
+### 2026-12-28 · 공개 106 · 게임 문구 전체 점검
+
+프로젝트 담당자 요청과 승인으로 한국어와 영어 [문구 전체를 정리](https://github.com/crazyjamy/dustgame/commit/1e015897ac6cc8b7cf73ca3a75dc064864424267)했다. 영어 화면에 섞이던 한글, 별자리·은하계·성장 이야기의 어색한 영어, 띄어쓰기와 이름을 고쳤다. [고친 문장과 검사](sources-2026-12-21.md#public106) · [앞으로 쓰는 기준](design/principles.md#copy-one)
+
+- 문구만 바뀌고 저장 형식, 보상, 화면 구성은 그대로다. 테스트 중인 은하계 합치기와 T-23은 넣지 않았다.
+- [공개 버전과 캐시 80975cc](https://github.com/crazyjamy/dustgame/commit/80975cc3a09827f6fdcc700f4c5a4474ef085b5a) · 1.13.81-1e015897-public.106 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52247473828)
+- 테스트판에는 같은 문구가 먼저 들어가 있어 [7b142af](https://github.com/crazyjamy/dustgame/commit/7b142af)로 이력만 병합했다.
+
 <a id="public105"></a>
 
 ### 2026-12-28 · 공개 105 · 영어 문구 고침
