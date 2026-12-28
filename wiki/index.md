@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 112
+- 기준 날짜: 2026-12-28 · 공개 115
 - 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -241,6 +241,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
+
 - 2026-12-28 · [공개 112](release-history-2026-12.md#public112)에서 작은 화면의 [토스트](design/components.md#comp-feedback)와 별 말풍선이 겹치지 않게 했다.
 
 - 2026-12-28 · [공개 111](release-history-2026-12.md#public111)에서 [토스트](design/components.md#comp-feedback)를 가운데로 옮기고 토스트와 별 말풍선의 폭을 글 길이에 맞췄다.
@@ -264,7 +266,5 @@
 - 2026-12-28 · [공개 104](release-history-2026-12.md#public104)에서 원정을 보내기 전에 [보낼 별과 별자리를 그림으로 보고 고른다](currency-adventure.md#economy-send).
 
 - 2026-12-28 · [공개 103](release-history-2026-12.md#public103)에서 별명 팝업 버튼, 영어 화면의 골드·반짝이 이름표, 좁은 화면 설치물 카드를 [디자인 기준](design/components.md)에 맞췄다. [QA 해결 기록](qa-2026-12.md)
-
-- 2026-12-28 · [공개 102](release-history-2026-12.md#public102)에서 [별마다 다르게 인사한다](dust-growth.md#growth-greeting). 별 50종에 모두 적용하고 [검사](sources-2026-12-21.md#public102)를 기록했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

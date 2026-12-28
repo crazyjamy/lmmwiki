@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public115"></a>
+
+### 2026-12-28 · 공개 115 · 접속 알림 문구를 짧게
+
+프로젝트 담당자 승인으로 1분 넘게 비운 뒤 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)을 “생활 수첩에 새 소식이 있어요.”로 줄였다. 영어는 “New entries in your journal.”이다. 이전 문구는 “자리를 비운 동안의 소식이 생활 수첩에 적혔어요.”였다. 반짝이가 모였을 때 뜨는 알림은 그대로다. [검사](sources-2026-12-21.md#public115)
+
+- 테스트판 [d09647b](https://github.com/crazyjamy/dustgame/commit/d09647b)를 `git cherry-pick -x`로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 표시 시간과 저장 형식은 그대로다.
+- [공개 버전과 캐시 e2bac63](https://github.com/crazyjamy/dustgame/commit/e2bac63) · 1.13.81-54fcd1f0-public.115 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52290126437)
+- [860fff0](https://github.com/crazyjamy/dustgame/commit/860fff0)로 공개 114와 115의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public112"></a>
 
 ### 2026-12-28 · 공개 112 · 작은 화면 토스트와 말풍선 겹침 해소
