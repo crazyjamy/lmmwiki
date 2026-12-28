@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 103
+- 기준 날짜: 2026-12-28 · 공개 104
 - 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -244,6 +244,8 @@
 - 2026-12-28 · [테스트판 은하계 합치기](stellar-life-backlog.md#merge-sky)에서 두 별이 서로 다가와 웃은 뒤 남을 별의 자리에서 자란다. [검사 기록](sources-2026-12-21.md#merge-sky-preview)
 
 - 2026-12-28 · [차기 기획 티켓 목록](stellar-life-backlog.md#backlog-next)을 테스트 중·공개 후 확인·검토 대기·보류로 나눠 지금 볼 것만 모았다.
+
+- 2026-12-28 · [공개 104](release-history-2026-12.md#public104)에서 원정을 보내기 전에 [보낼 별과 별자리를 그림으로 보고 고른다](currency-adventure.md#economy-send).
 
 - 2026-12-28 · [공개 103](release-history-2026-12.md#public103)에서 별명 팝업 버튼, 영어 화면의 골드·반짝이 이름표, 좁은 화면 설치물 카드를 [디자인 기준](design/components.md)에 맞췄다. [QA 해결 기록](qa-2026-12.md)
 

@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public104"></a>
+
+### 2026-12-28 · 공개 104 · 원정 보낼 별과 별자리 고르기
+
+프로젝트 담당자 승인으로 [T-22](stellar-life-backlog.md#t-22)를 공개했다. 서울·먼 하늘 원정을 보내기 전에 보낼 별을 보고 바꾼다. 먼 하늘 별자리는 글자 버튼 대신 그림으로 고른 뒤 보낸다. [공개 규칙](currency-adventure.md#economy-send) · [검사](sources-2026-12-21.md#public104)
+
+- 테스트판 078a0d6, 904a6f5, 5791e6b를 [공개 103 위에 한 커밋으로 옮겼다](https://github.com/crazyjamy/dustgame/commit/468c61f9599de30240e8b7b39bee98848350491f). 테스트 중인 은하계 합치기와 T-23은 넣지 않았다. 저장 형식, 보상, 원정 시간은 그대로다.
+- [공개 버전과 캐시 111686e](https://github.com/crazyjamy/dustgame/commit/111686e92581d6f5649e719f6025e631b8446506) · 1.13.81-468c61f9-public.104 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52235423747)
+- [a999417](https://github.com/crazyjamy/dustgame/commit/a999417)로 테스트판에 병합했다. 검사 스크립트만 바뀌고 게임 파일은 그대로다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/BkuLR7Q985o4x2WrTyPgavtMWgiP)
+
 <a id="public103"></a>
 
 ### 2026-12-28 · 공개 103 · 별명 팝업과 설치물 카드 디자인 수정

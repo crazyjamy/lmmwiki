@@ -8,8 +8,8 @@
 
 골드와 반짝이를 얻고 쓰는 곳, 골드가 쌓이는 규칙, 탐험과 재료를 다룬다.
 
-- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
-- 최종 수정일: 2026-12-26
+- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86) · 원정 고르기는 [공개 104](release-history-2026-12.md#public104)
+- 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [재화 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/economy.mjs) · [골드 누적](https://github.com/crazyjamy/dustgame/blob/5a01264/web/gold-clock.mjs) · [탐험 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-trips.mjs) · [선물 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-gifts.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
@@ -20,6 +20,7 @@
 | 재료 가격 | [재료 가격](#economy-prices) |
 | 골드가 쌓이는 속도와 한도 | [생산과 정산](#gold-qa002) |
 | 목적지, 시간, 보상 | [탐험](#economy-trip) |
+| 원정 보낼 별과 별자리 | [고르기](#economy-send) |
 | 도안과 설치물 제작 | [발견 임무](#economy-design) |
 | 별에게 주는 재료 | [선물](#economy-gift) |
 | 정하지 않은 것 | [검토 중](#economy-open) |
@@ -108,6 +109,19 @@
 - 발견을 마친 목적지를 직접 고르면 오늘 선물에 필요한 탐험은 한 번이고, 선물을 다 전했으면 쉬어도 된다고 알린다([공개 89](release-history-2026-12.md#public89)).
 - 귀환할 때마다 목적지, 함께 간 별, 받은 양을 기록한다.
 - 직접 탐사는 새로 시작할 수 없다. 진행 중이던 탐사만 이어서 마치거나 돌아온다.
+
+<a id="economy-send"></a>
+
+### 원정 보낼 별과 별자리 고르기
+
+2026-12-28 · [공개 104](release-history-2026-12.md#public104) · [T-22](stellar-life-backlog.md#t-22)
+
+- **보낼 별** · 서울·먼 하늘 원정의 출발 버튼 위에 별, 레벨, 갈 수 있는 곳, 시간을 보여 준다. 기본은 은하계에서 선택된 별이다. [화면](../raw/2026-12-28-public104/390-seoul.png)
+- **별 바꾸기** · 줄을 누르면 은하계에 있는 별 목록이 열린다. 지금 별이 맨 위, 갈 수 있는 곳이 많은 별이 그다음이다. 별을 고르면 은하계에서 선택된 별도 바뀐다. 보관 중인 별은 목록에 나오지 않고, 은하계에 별이 하나뿐이면 목록을 열지 않는다.
+- **먼 하늘 별자리** · 하나를 크게 보여 주고 작은 그림 세 개에서 고른다. 이야기를 모으던 별자리가 먼저 나오고, 나머지는 날마다 순서가 돌아간다. [화면](../raw/2026-12-28-public104/390-trip.png) · [모으던 별자리](../raw/2026-12-28-public104/390-begun.png)
+- **모두 보기** · 네 개 이상이면 [오늘 갈 수 있는 별자리 전체](../raw/2026-12-28-public104/390-all-skies.png)를 그림으로 연다.
+- **출발** · 별자리를 누르면 그림만 바뀐다. ‘○○자리로 보내기’를 눌러야 떠난다. 탐험 수첩과 [별빛 창가](../raw/2026-12-28-public104/390-window.png)가 같다.
+- 보상, 시간, 장소 확률, 갈 수 있는 별자리는 그대로다.
 
 <a id="economy-design"></a>
 

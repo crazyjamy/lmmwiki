@@ -9,7 +9,7 @@
 별자리 88종의 이야기를 모으는 방법과 달력, 완성 조건의 현재 기준.
 
 - 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-28
 - 출처: 공개판 [이야기 적립](https://github.com/crazyjamy/dustgame/blob/5a01264/web/monthly-sky.mjs) · [관측 조건](https://github.com/crazyjamy/dustgame/blob/5a01264/web/constellation.mjs) · [원고 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/monthly-story-data.mjs). [대조 기록](sources-2026-12-21.md#nari-sky86)
 
 <a id="current-preview"></a>
@@ -53,7 +53,7 @@
 - 별빛은 별이 돌아온 순간이 아니라 귀환 보상을 받을 때 쌓인다. 날짜는 한국 시간을 따른다.
 - 원정은 출발할 때 고른 별자리를 지킨다. 자정을 넘겨도 바뀌지 않는다.
 - 상한까지 모은 뒤에는 더 쌓이지 않는다. 다 채운 별자리로는 원정을 보낼 수 없다.
-- 먼 하늘 원정은 은하계 Lv.10부터 보낸다. 시간은 기존 탐험의 1.5배이고 최소 90초다.
+- 먼 하늘 원정은 은하계 Lv.10부터 보낸다. 시간은 기존 탐험의 1.5배이고 최소 90초다. 별과 별자리를 고르는 화면은 [탐험 기준](currency-adventure.md#economy-send)에 있다.
 - 두 원정에서는 랜덤 모험 엽서를 주지 않는다.
 
 <a id="sky-when"></a>
