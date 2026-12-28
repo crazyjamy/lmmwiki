@@ -428,10 +428,25 @@
 <h2 id="티켓-목록">티켓 목록</h2>
 <p>연구 하나를 티켓 한 장으로 묶었다. <a href="qa.html#issues">QA 진행 목록</a>처럼 지금 상태에 따라 나눈다. 진행할 때는 티켓 번호로 요청한다.</p>
 <p><strong>검토 대기</strong> → <strong>테스트 중</strong> → <strong>공개 후 확인</strong> → <strong>완료</strong> · 하지 않기로 하면 <strong>보류</strong>나 <strong>만들지 않음</strong></p>
-<p>2026-12-28 기준 22장 · 테스트 중 0장 · 공개 후 확인 7장 · 검토 대기 12장 · 보류 2장 · 만들지 않음 1장</p>
+<p>2026-12-28 기준 23장 · 테스트 중 1장 · 공개 후 확인 7장 · 검토 대기 12장 · 보류 2장 · 만들지 않음 1장</p>
 <p><a id="backlog-testing"></a></p>
 <h3 id="테스트-중">테스트 중</h3>
-<p>지금 테스트판에서 진행 중인 티켓은 없다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>티켓</th>
+<th>바뀌는 것</th>
+<th>남은 확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#t-23">T-23</a> 도감 한눈에 보기</td>
+<td>만난 별과 미발견 별을 번호순 네 칸으로 함께 본다</td>
+<td>휴대폰 실기기, 공개 승인</td>
+</tr>
+</tbody>
+</table></div>
 <p><a id="backlog-after-release"></a></p>
 <h3 id="공개-후-확인이-남은-것">공개 후 확인이 남은 것</h3>
 <p>공개했지만 사람이 해 보거나 휴대폰에서 봐야 하는 것이 남았다. 모두 확인하면 완료로 바꾼다.</p>
@@ -563,7 +578,7 @@
 <tr>
 <td><a href="#t-21">T-21</a> 도감에서 보던 카드로 돌아오기</td>
 <td>목표를 정하고 닫아도 보던 카드가 제자리에 있다</td>
-<td>공개판에서 카드가 움직이는지 먼저 확인. 움직이지 않으면 닫는다</td>
+<td>공개판에서 카드가 움직이는지 먼저 확인. <a href="#t-23">T-23</a>의 네 칸 목록 기준으로 본다</td>
 <td>없음</td>
 </tr>
 </tbody>
@@ -650,6 +665,18 @@
 <li><strong>확인할 것</strong> · 출발 전 정보가 늘어 <a href="ux-roadmap-history.html#ux14">14단계 정보량 정리</a> 기준을 넘지 않는가. 320px 한영에서 한 줄이 넘치지 않는가. 빠르게 보내던 사람이 번거롭다고 느끼지 않는가. <a href="currency-adventure.html#economy-trip">탐험 기준</a>의 ‘출발 전에 시간과 예상 보상을 보여 준다’가 서울 원정 버튼에도 해당하는지는 정책 해석이 필요하다.</li>
 <li><strong>먼저 필요한 것</strong> · 없음. 저장 형식은 바뀌지 않는다.</li>
 <li><strong>자료</strong> · <a href="sources-2026-12-21.html#balance1221-extra">12-21 원정 출발 화면</a> · <a href="open-questions-history.html#decided-1226">12-26 결정</a>에서 채택한 ‘선물에 필요한 탐험 1회 추천’(<a href="release-history-2026-12.html#public89">공개 89</a>)과 방향이 같다.</li>
+</ul>
+<p><a id="t-23"></a></p>
+<h3 id="t-23--도감-한눈에-보기">T-23 · 도감 한눈에 보기</h3>
+<p><strong>2026-12-28 추가 · 테스트판 적용 · 공개 승인 전 · <a href="sources-2026-12-21.html#t23-dex-grid">검사</a></strong></p>
+<p>만난 별과 아직 만나지 못한 별을 같은 크기의 칸에 01~50 번호순으로 섞어, 빈칸이 어디인지 한눈에 보이게 한다.</p>
+<ul>
+<li><strong>정한 것</strong> · 프로젝트 담당자가 휴대폰 네 칸과 번호순을 골랐다. <a href="stellar-life-backlog-history.html#thread-5-5">5-5</a>에서 시안의 기준으로 삼은 두 칸 카드와 카드 위 단서를 이 결정으로 바꾼다.</li>
+<li><strong>테스트판</strong> · 만난 별은 번호·그림·이름, 미발견 별은 번호·실루엣만 보인다. 성장 완료한 별에는 체크를 붙인다. 640px부터는 폭에 맞춰 칸 수가 늘어난다. 필터 다섯 개는 그대로다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t23-dex-grid/390-ko-2.png">2종</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t23-dex-grid/390-ko-25.png">25종</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t23-dex-grid/390-ko-50.png">50종</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t23-dex-grid/320-en-50.png">영어 320px</a></li>
+<li><strong>칸에서 빠진 것</strong> · 마릿수, 그룹, 희귀도, 조합 단서. 단서는 칸을 누르면 열리고, 그룹과 희귀도는 상세의 ‘성장·조합 보기’에 재료로 나온다.</li>
+<li><strong>검토 중</strong> · 칸을 누르면 그 종의 소개를 한 화면에서 보고, 맨 아래 ‘내가 키우는 별 보기’로 보관함에 가는 구조. 보관함에는 쉬고 있는 별만 있어 은하계에 있는 별을 어떻게 보여 줄지 먼저 정해야 한다. 승인 전이다.</li>
+<li><strong>확인할 것</strong> · 실제 휴대폰에서 작은 칸을 잘못 누르지 않는가. 초반에 만난 별이 실루엣 사이에서 쉽게 보이는가.</li>
+<li><strong>먼저 필요한 것</strong> · 없음. 저장 형식은 바뀌지 않는다.</li>
 </ul>
 <p><a id="t-save"></a></p>
 <h2 id="새-기록을-저장해야-하는-것">새 기록을 저장해야 하는 것</h2>
@@ -742,7 +769,7 @@
 <p>도감에서 목표를 정하거나 상세를 닫은 뒤 보던 카드를 같은 위치에 보여 준다.</p>
 <ul>
 <li><strong>지금 공개판</strong> · 확인하지 못했다. 5-6의 54px 차이는 앞선 시안에서 잰 값이며 공개판 결함이 아니다.</li>
-<li><strong>넣지 않을 것</strong> · 도감의 카드 모양과 순서를 바꾸지 않는다.</li>
+<li><strong>넣지 않을 것</strong> · 이 티켓에서는 도감의 카드 모양과 순서를 바꾸지 않는다. 모양과 순서는 <a href="#t-23">T-23</a>에서 다룬다.</li>
 <li><strong>확인할 것</strong> · 먼저 공개판에서 카드가 움직이는지 본다. 움직이지 않으면 티켓을 닫는다.</li>
 <li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-5-6">5-6 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-5-6/catalog.html">시안</a></li>
 </ul>

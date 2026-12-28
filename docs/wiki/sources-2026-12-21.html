@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-28일">12월 28일</h2>
+<p><a id="t23-dex-grid"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--t-23-도감-한눈에-보기--테스트판-검사"><span class="heading-date">2026-12-28</span>T-23 도감 한눈에 보기 · 테스트판 검사</h3></summary>
+<p>고양이 개발자 제니 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/3ca998b974c894408517586e3fccdc12077f25d9">3ca998b</a> · <a href="stellar-life-backlog.html#t-23">티켓</a></p>
+<ul>
+<li><strong>테스트</strong> <code>npm test</code> 1,318건 통과, 실패·건너뜀 0건. 카드에서 단서 문장이 빠져 쓰이지 않게 된 줄바꿈 검사 1건(QA-012)은 규칙과 함께 지웠다. QA-036 검사는 도감에 구역 제목이 없는지 보도록 바꿨다.</li>
+<li><strong>배포 화면</strong> <code>node scripts/check-dex-grid.mjs</code>를 테스트 주소에서 실행했다. Chrome 자동화, 한영 320·360·390·430·768·1280px, 만난 별 2·25·50종의 36개 화면. 모두 50칸이 번호순이고 430px까지 네 칸이다. 가로 넘침과 칸 안 잘림은 없었다. 첫 칸을 누르면 별 상세가 열리고 닫힌다.</li>
+<li><strong>높이</strong> 390px 목록은 25종과 50종에서 1,636px이다. 이전 두 칸 카드의 50종 높이는 재지 않았다.</li>
+<li>영어 320px에서는 긴 이름을 하이픈으로 나눌 수 있다. 실기기(iOS·Android)와 영어 이름의 원어민 확인은 하지 않았다.</li>
+</ul>
+</details>
 <p><a id="public103"></a></p>
 <details class="history"><summary><h3 id="2026-12-28--공개-103--qa-032qa-037040-공개-검사"><span class="heading-date">2026-12-28</span>공개 103 · QA-032·QA-037~040 공개 검사</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 승인 · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/9b6551ee49acb41d5e65b4827598dc20c6ab2af8">9b6551e</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/52227687342">Pages 성공</a> · <a href="#qa032-040-fix">테스트판 검증</a></p>

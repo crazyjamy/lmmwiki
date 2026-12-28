@@ -19,7 +19,7 @@
 
 ## 차기 기획 시안
 
-**[공개된 것과 티켓 21장](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
+**[공개된 것과 티켓 23장](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
 
 **[12-6 스무 마리 보관함](../raw/2026-12-27-stellar-12-6/sky.html#20)** · [처음부터](../raw/2026-12-27-stellar-12-6/sky.html) · [측정과 판단](stellar-life-backlog-history.md#thread-12-6)
 
