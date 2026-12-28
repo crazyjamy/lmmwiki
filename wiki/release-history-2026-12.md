@@ -27,9 +27,14 @@
 
 <a id="public114"></a>
 
-### 2026-12-28 · 공개 114 · 모은 별과 추억 앨범
+### 2026-12-28 · 공개 114 · 모은 별 탭 정리와 엽서 앨범
 
-별도 작업에서 공개 113 위에 [모은 별과 앨범 변경](https://github.com/crazyjamy/dustgame/commit/1d6a0ca)을 반영했다. [09fb5a1](https://github.com/crazyjamy/dustgame/commit/09fb5a1) · 1.13.81-1d6a0cae-public.114 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52289820268) · [T-24 저장 재확인](sources-2026-12-21.md#public114)
+프로젝트 담당자 요청과 승인으로 [모은 별](design/screens.md#screen-collection)의 네 탭을 정리했다. 추억 앨범은 도감처럼 번호순으로 늘어놓은 작은 엽서가 됐고 ‘전체·수집·미수집’으로 고른다. 못 모은 엽서는 누를 수 없다. 별 도감의 만난 수 줄, 별자리의 겹치는 안내, 긴 테마 안내를 뺐다. [검사](sources-2026-12-21.md#public114)
+
+- 테스트판 [0484a4f](https://github.com/crazyjamy/dustgame/commit/0484a4f), [6445140](https://github.com/crazyjamy/dustgame/commit/6445140), [22ce0f6](https://github.com/crazyjamy/dustgame/commit/22ce0f6), [5e22fe1](https://github.com/crazyjamy/dustgame/commit/5e22fe1), [8247ed0](https://github.com/crazyjamy/dustgame/commit/8247ed0)의 변경을 [1d6a0ca](https://github.com/crazyjamy/dustgame/commit/1d6a0ca) 하나로 옮겼다. 엽서를 받는 조건과 저장 형식은 그대로다.
+- [공개 버전과 캐시 09fb5a1](https://github.com/crazyjamy/dustgame/commit/09fb5a1) · 1.13.81-1d6a0cae-public.114 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52289820268)
+- [860fff0](https://github.com/crazyjamy/dustgame/commit/860fff0)로 공개 114와 115의 이력을 테스트판에 병합했다.
+- 배포 뒤 [T-24 저장 재확인](sources-2026-12-21.md#public114-sky)도 통과했다.
 
 <a id="public113"></a>
 

@@ -24,6 +24,12 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 고양이 개발자 제니 · 프로젝트 담당자 승인으로 접속 알림 문구를 짧게 줄여 공개했다. 토스트는 잠깐 떴다 사라지므로 별을 덮어도 되는 것으로 프로젝트 담당자가 정했고, [토스트 기준](design/components.md#comp-feedback)에 적었다. [배포 기록](release-history-2026-12.md#public115) · [검사](sources-2026-12-21.md#public115)
 
+<a id="public114"></a>
+
+### 2026-12-28 · 공개 114 · 모은 별 탭 정리와 엽서 앨범
+
+고양이 개발자 제니 · 프로젝트 담당자 요청과 승인으로 [글자와 간격](#collection-layout), [작은 엽서 앨범](#album-postcards), [탭 모양](#album-tabs)을 공개했다. [화면 기준](design/screens.md#screen-collection)의 테스트판 표시를 공개 기준으로 바꿨다. [배포 기록](release-history-2026-12.md#public114) · [검사](sources-2026-12-21.md#public114)
+
 ### 2026-12-28 · 한 은하계 공개 113
 
 고양이 개발자 제니 · 프로젝트 담당자의 승인으로 [한 은하계와 합치기를 공개](release-history-2026-12.md#public113)했다. [이전 저장과 공개 화면](sources-2026-12-21.md#public113)을 확인하고 [생활감과 밀도](stellar-life-backlog.md#t24-11)를 다음 주간 UX 자동화에 한 번 반영했다.

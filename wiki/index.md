@@ -245,9 +245,12 @@
 
 - 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
 
-- 2026-12-28 · [공개 113 한 은하계](release-history-2026-12.md#public113)의 [기획·검증 자료와 다음 점검](stellar-life-backlog.md#t24-11), [공개 114](release-history-2026-12.md#public114) 이력을 추가했다.
+- 2026-12-28 · [공개 114](release-history-2026-12.md#public114)에서 [모은 별](design/screens.md#screen-collection)의 네 탭을 정리하고 추억 앨범을 작은 엽서로 바꿨다.
+
+- 2026-12-28 · [공개 113 한 은하계](release-history-2026-12.md#public113)의 [기획·검증 자료와 다음 점검](stellar-life-backlog.md#t24-11)을 추가했다.
 
 - 2026-12-28 · [공개 112](release-history-2026-12.md#public112)에서 작은 화면의 [토스트](design/components.md#comp-feedback)와 별 말풍선이 겹치지 않게 했다.
+
 - 2026-12-28 · [T-24 한 은하계 구현 승인안](stellar-life-backlog.md#t24-9)에 공개 106과 T-23 테스트판의 만석·조합·기존 저장 검사 결과를 정리했다.
 
 - 2026-12-28 · [공개 111](release-history-2026-12.md#public111)에서 [토스트](design/components.md#comp-feedback)를 가운데로 옮기고 토스트와 별 말풍선의 폭을 글 길이에 맞췄다.

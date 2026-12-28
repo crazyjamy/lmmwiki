@@ -31,6 +31,18 @@
 <li><strong>실패한 검사</strong> <code>npm run test:design:browser</code>가 320px 한영에서 실패한다. 다 자란 별 안내가 떠 있을 때 별 말풍선이 나타나지 않는다. 이 문구를 넣기 전인 <a href="https://github.com/crazyjamy/dustgame/commit/09fb5a1">공개 114</a>에서도 같다. 테스트판에서는 <a href="https://github.com/crazyjamy/dustgame/commit/36f620c">36f620c</a>부터 실패하고 <a href="https://github.com/crazyjamy/dustgame/commit/815ca2c">815ca2c</a>에서는 통과한다. 아직 고치지 않았다.</li>
 </ul>
 </details>
+<p><a id="public114"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--공개-114--모은-별-탭-정리와-엽서-앨범"><span class="heading-date">2026-12-28</span>공개 114 · 모은 별 탭 정리와 엽서 앨범</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 승인 · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/09fb5a1">09fb5a1</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/52289820268">Pages 성공</a></p>
+<ul>
+<li><strong>테스트</strong> 공개판 <code>npm test</code> 1,343건 통과, 실패 0건.</li>
+<li><strong>공개 주소</strong> Chrome 자동화로 <code>check-collection-layout.mjs</code>(한영 320·390·560·1280px), <code>check-dex-grid.mjs</code>(320~1280px), <code>check-species-flow.mjs</code>(320·390·430·1280px)를 실행해 모두 통과했다. 실행할 때 공개 주소는 공개 114를 담은 공개 115였다.</li>
+<li><strong>첫 귀환 기념 엽서</strong> 테스트판에서 보지 못한 화면이다. 기록을 만들어 390px 한국어와 320px 영어에서 표시와 열기를 확인했다.</li>
+<li><strong>배포 순서</strong> <code>check-species-flow.mjs</code>가 실패한 상태로 배포했다. 배포 뒤 공개 113에서도 같은 실패를 확인했다. 게임이 아니라 검사 쪽 문제였다. 한 은하계의 변환 전 백업이 남은 채 다른 옛 기록을 넣었고, 도감 격자 검사는 보관 한도를 넘는 기록을 넣었다. 두 검사를 <a href="https://github.com/crazyjamy/dustgame/commit/9574fde">9574fde</a>에서 고쳤다.</li>
+<li><strong>확인하지 않은 것</strong> ‘마지막 관측’ 엽서는 이 화면에서 보지 않았다. 이번에 바꾸지 않은 부분이다.</li>
+<li><strong>화면</strong> <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public114/390-ko-adv.png">모험 엽서</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public114/390-ko-got.png">수집 필터</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public114/390-ko-story.png">이야기 엽서</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public114/390-ko-homecoming.png">첫 귀환 엽서</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public114/320-en-got.png">영어 320px</a></li>
+</ul>
+</details>
 <p><a id="album-tabs"></a></p>
 <details class="history"><summary><h3 id="2026-12-28--추억-앨범-탭-모양-통일-테스트판"><span class="heading-date">2026-12-28</span>추억 앨범 탭 모양 통일 (테스트판)</h3></summary>
 <p>고양이 개발자 제니 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/8247ed0">8247ed0</a></p>
@@ -282,7 +294,7 @@
 <li>실기기(iOS·Android)는 확인하지 않았다.</li>
 </ul>
 </details>
-<p><a id="public114"></a></p>
+<p><a id="public114-sky"></a></p>
 <details class="history"><summary><h3 id="2026-12-28--공개-114--모은-별과-추억-앨범"><span class="heading-date">2026-12-28</span>공개 114 · 모은 별과 추억 앨범</h3></summary>
 <p>T-24 후속 확인 범위에서 <a href="release-history-2026-12.html#public114">공개 114</a>의 VERSION.json과 공개 113을 포함한 이력을 확인했다. 공개 주소에서 check-sky-backup.mjs를 다시 실행해 백업 오류 시 원본 내보내기, 재시도, 재접속을 확인했다. 앨범 자체 검사는 별도 작업이다.</p>
 </details>
