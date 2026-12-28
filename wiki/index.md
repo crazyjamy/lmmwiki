@@ -241,9 +241,12 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [테스트판 은하계 합치기](stellar-life-backlog.md#merge-sky)에서 두 별이 서로 다가와 웃은 뒤 남을 별의 자리에서 자란다. [검사 기록](sources-2026-12-21.md#merge-sky-preview)
+
 - 2026-12-28 · [차기 기획 티켓 목록](stellar-life-backlog.md#backlog-next)을 테스트 중·공개 후 확인·검토 대기·보류로 나눠 지금 볼 것만 모았다.
 
 - 2026-12-28 · [공개 103](release-history-2026-12.md#public103)에서 별명 팝업 버튼, 영어 화면의 골드·반짝이 이름표, 좁은 화면 설치물 카드를 [디자인 기준](design/components.md)에 맞췄다. [QA 해결 기록](qa-2026-12.md)
+
 - 2026-12-28 · [공개 102](release-history-2026-12.md#public102)에서 [별마다 다르게 인사한다](dust-growth.md#growth-greeting). 별 50종에 모두 적용하고 [검사](sources-2026-12-21.md#public102)를 기록했다.
 
 - 2026-12-28 · [T-10 완료 기록](stellar-life-backlog.md#t-10)과 [자동 놀이 공통 정책](dust-growth.md#growth-auto-play)을 정리했다. 빛 놀이와 설치물 놀이의 순서와 대기 시간을 함께 볼 수 있다.
@@ -257,13 +260,5 @@
 - 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 별 50종이 설치물 23종을 이용한다. 한 번에 한 마리만 놀고 다음 자동 놀이까지 2분 이상 쉰다.
 
 - 2026-12-28 · [T-09 자동 놀이](stellar-life-backlog.md#t-09)에서 고리를 타는 별이 더 작고 천천히 움직이며 말풍선은 잠시 사라진다.
-
-- 2026-12-28 · [공개 99 · T-03](release-history-2026-12.md#public99)에서 별에게 어울리는 별명을 추천받을 수 있다. [별명 규칙](dust-growth.md#growth-name)과 [추천 이름](star-name-ideas.md)을 정리했다.
-
-- 2026-12-28 · [공개 98 · T-20](release-history-2026-12.md#public98)에서 겹친 별이 한마디 하고 옆으로 비켜선다. [규칙](dust-growth.md#growth-scoot)과 [대사 50종](star-scoot-lines.md)을 정리했다.
-
-- 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
-
-- 2026-12-28 · [공개 97 · T-02](stellar-life-backlog.md#t-02)를 완료하고 [티켓별 공개 절차](save-release.md#ticket-release)를 정리했다. 이제 보관한 별이 다섯 마리 이상이면 이름, 별명, 번호로 찾을 수 있다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

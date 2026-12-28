@@ -22,6 +22,27 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-28일">12월 28일</h2>
+<p><a id="merge-sky-preview"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--은하계에서-바로-합치기--테스트판"><span class="heading-date">2026-12-28</span>은하계에서 바로 합치기 · 테스트판</h3></summary>
+<p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#merge-sky">기획</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/0416bbb3645d646e59da2be9ba963ad87d5a3615">0416bbb</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/9zJBtzMrJwts1RXaXL2j3bD79NSA">Vercel 성공</a></p>
+<ul>
+<li><a href="#t23-dex-grid">T-23</a> 위에 적용했다. 공개 103은 유지했다. <code>npm run build:web</code> 결과인 <code>game-6a884d213c1b1afc.mjs</code>와 <code>dust-growth.css</code>가 테스트 주소의 파일과 바이트 단위로 일치했다.</li>
+<li><code>npm test</code> 1,320건 통과, 실패·건너뜀 0건. 초기 검사에서 뒤로 가기, 반짝이 합계와 디자인 토큰 오류를 고쳤다. <code>npm run test:design:browser</code> 한영 10조합, <code>node scripts/check-dex-grid.mjs</code> 로컬 도감 검사 통과.</li>
+<li><code>node scripts/check-sky-merge.mjs</code>로 일반 테스트 주소에서 시작 버튼을 누른 뒤 별 두 개가 있는 격리된 저장을 사용했다. 320·390·430px 한국어와 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-preview/1280-pair.png">1280px 영어</a>에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-preview/390-list.png">후보</a> → <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-preview/320-pair.png">남을 별 바꾸기</a> → 다시 고르기 → 확정을 검사했다. 확정 전 두 별이 유지됐다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-preview/390-meet.png">만남</a> 뒤 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-preview/390-result.png">결과</a>에 2번 별만 Lv.4로 남고 읽은 이야기 두 편을 이어받았다. 직접 새 이야기를 열고 새로고침해도 레벨과 재화가 유지됐다. 430px는 동작 줄이기 조건이다.</li>
+<li>390px에서 저장 실패를 한 번 재현했다. 두 별이 유지되고 재시도할 수 있었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-preview/390-dev.png">첫 솔라</a> DEV 장면에서 1번 별로 첫 이야기를 열 수 있고 DEV 종료 후 일반 기록이 유지됐다. 별도 저장에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-preview/390-guided.png">보관함에서 꺼낸 두 별</a>을 합치고 은하계에 두면 한 별만 남았다.</li>
+<li>실기기, 끌어 놓기, 긴 별명, 다른 공간 사이의 연출, 설치물별 추가 정산 화면은 미확인이다.</li>
+</ul>
+</details>
+<p><a id="merge-sky"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--은하계-합치기-화면-시안"><span class="heading-date">2026-12-28</span>은하계 합치기 화면 시안</h3></summary>
+<p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#merge-sky">기획</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-sky/merge.html">첫 시안</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-motion/merge.html">동작 개선판</a></p>
+<ul>
+<li><p>개선판에서 320·390·430px로 같은 경로를 재검사했다. 390px에서는 솔라 세 마리 중 남길 별과 합쳐질 별을 고르는 여섯 조합을 검사했다. 첫 합치기 후 남은 별의 위치와 연출 종료를 확인하고, 나머지 한 마리와 이어서 합쳤다.</p></li>
+<li><p><a href="https://github.com/crazyjamy/dustgame/blob/9b6551e/web/dust.mjs#L1331-L1455">공개 103 합치기 화면</a>과 <a href="https://github.com/crazyjamy/dustgame/blob/9b6551e/web/dust-engine.mjs#L44-L76">후보 및 정산</a>을 대조했다. 해당 버전에서 렌더링한 별 원화와 은하계 배경, 솔라 이야기를 단일 파일에 담았다.</p></li>
+<li><p>모바일 브라우저 크기 320·390·430px에서 후보 선택, 확정 전 취소, 남을 별 바꾸기, 두 별이 한 마리로 줄어드는 결과, 이야기 열기와 초기화를 확인했다. 430px에서는 동작 줄이기를 켰다.</p></li>
+<li><p>가상 솔라 세 마리로 동작한다. 실제 저장과 재화, 다른 공간, 첫 솔라 안내 및 휴대폰 실기기는 검증하지 않았다. 게임 소스 변경이나 배포는 없다.</p></li>
+</ul>
+</details>
 <p><a id="t21-still"></a></p>
 <details class="history"><summary><h3 id="2026-12-28--t-21--도감-카드-위치-측정"><span class="heading-date">2026-12-28</span>T-21 · 도감 카드 위치 측정</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청 · <a href="stellar-life-backlog.html#t-21">T-21</a> · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> 공개 103 <code>9b6551e</code></p>

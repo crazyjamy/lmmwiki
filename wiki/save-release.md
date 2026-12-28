@@ -31,7 +31,7 @@
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
 | [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 103 · 9b6551e](https://github.com/crazyjamy/dustgame/commit/9b6551ee49acb41d5e65b4827598dc20c6ab2af8)<br>1.13.81-deb943c8-public.103 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [e42a7cc · 공개 103 병합](https://github.com/crazyjamy/dustgame/commit/e42a7cc) | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [0416bbb · T-23과 은하계 합치기](https://github.com/crazyjamy/dustgame/commit/0416bbb3645d646e59da2be9ba963ad87d5a3615) · [검사](sources-2026-12-21.md#merge-sky-preview) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.

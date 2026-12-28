@@ -19,6 +19,10 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [공개 99 · T-03](release-history-2026-12.md#public99)에서 별에게 어울리는 별명을 추천받을 수 있다. [별명 규칙](dust-growth.md#growth-name)과 [추천 이름](star-name-ideas.md)을 정리했다.
+- 2026-12-28 · [공개 98 · T-20](release-history-2026-12.md#public98)에서 겹친 별이 한마디 하고 옆으로 비켜선다. [규칙](dust-growth.md#growth-scoot)과 [대사 50종](star-scoot-lines.md)을 정리했다.
+- 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
+- 2026-12-28 · [공개 97 · T-02](stellar-life-backlog.md#t-02)를 완료하고 [티켓별 공개 절차](save-release.md#ticket-release)를 정리했다. 이제 보관한 별이 다섯 마리 이상이면 이름, 별명, 번호로 찾을 수 있다.
 - 2026-12-28 · [T-10 테스트판](stellar-life-backlog.md#t-10)에서 별마다 자신의 색으로 빛을 보내고 표정과 몸짓으로 답한다. 두 놀이가 모두 가능할 때는 첫 장면을 무작위로 고른다.
 - 2026-12-28 · [공개 96 · T-01](stellar-life-backlog.md#t-01)과 [스켈레톤 배경 가이드](design/components.md#arrival)를 추가했다. ‘보관함에서 보기’를 누르면 방금 만난 별의 카드로 이동하고 배경에 빛이 한 번 지나간다.
 - 2026-12-28 · [공개 95 전체 환영](release-history-2026-12.md#public95)과 [화면 검사](sources-2026-12-21.md#public95)를 정리했다. 새 별이 태어나면 같은 공간의 별들이 확대 없이 인사한다.

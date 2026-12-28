@@ -445,6 +445,11 @@
 </thead>
 <tbody>
 <tr>
+<td><a href="#merge-sky">은하계 합치기</a></td>
+<td>후보와 남길 별을 고른 뒤 은하계에서 자라는 모습을 본다</td>
+<td>휴대폰 실기기, 공개 승인</td>
+</tr>
+<tr>
 <td><a href="#t-23">T-23</a> 도감 한눈에 보기</td>
 <td>만난 별과 미발견 별을 번호순 네 칸으로 함께 본다</td>
 <td>휴대폰 실기기, 공개 승인</td>
@@ -684,6 +689,20 @@
 <p><a id="t-save"></a></p>
 <h2 id="새-기록을-저장해야-하는-것">새 기록을 저장해야 하는 것</h2>
 <p>예전 저장, 불러오기, 합치기, 배웅까지 함께 확인해야 한다. 공통 조건은 <a href="stellar-life-backlog-history.html#thread-10-2">10-2</a>와 <a href="stellar-life-backlog-history.html#thread-10-3">10-3</a>에 있다.</p>
+<p><a id="merge-sky"></a></p>
+<h3 id="은하계에서-바로-합치기">은하계에서 바로 합치기</h3>
+<p><strong>2026-12-28 · 테스트판 적용 · 공개 승인 전</strong> · <a href="sources-2026-12-21.html#merge-sky-preview">테스트판 검사</a> · <strong>시안</strong> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-motion/merge.html">동작 개선 시안</a> · <a href="sources-2026-12-21.html#merge-sky">시안 검사</a> · <a href="dust-growth.html#growth-merge">현재 합치기 규칙</a></p>
+<p><a href="release-history-2026-12.html#public103">공개 103</a>에서는 후보 선택 후 확인창과 새 이야기 창이 이어진다. 두 별이 한 마리가 되는 순간을 놓치지 않도록 은하계 화면을 유지한다. <a href="stellar-life-backlog-history.html#thread-5-9">5-9의 남을 별 선택</a>을 이어가고 <a href="#t-12">T-12</a>의 첫 마중 비교는 별도 검토로 남긴다.</p>
+<ol type="1">
+<li><strong>합치기</strong>를 누르면 화면 아래에 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-sky/390-choose.png">합칠 수 있는 후보</a>만 나타난다. 현재 고른 별이 남을 별이다. 후보를 눌러도 별은 사라지지 않는다.</li>
+<li>후보 목록이 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-sky/320-review.png">확정 버튼과 결과 안내</a>로 바뀐다. 은하계 원래 위치에 ‘남을 별’과 ‘합쳐질 별’을 표시한다. 번호, 레벨, 누구의 자리와 인사가 남는지 보고 역할을 바꾸거나 다시 고른다. 후보를 누른 직후의 연속 입력으로 합쳐지지 않게 한다.</li>
+<li><strong>#번호로 합치기</strong>를 직접 누르면 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-motion/390-moving.png">두 별이 서로를 바라보며 다가간다</a>. 남을 별도 조금 마중 나간다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-motion/390-meet.png">나란히 웃은 뒤</a> 빛이 포개지면 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-motion/390-warm.png">남은 별이 원래 자리로 돌아오며 자란다</a>. 거리에 따라 약 2.5~2.8초가 걸린다. 동작 줄이기에서는 결과로 바로 넘어간다.</li>
+<li>하단에 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-motion/390-result.png">성장 결과와 새 이야기</a>를 보여 준다. ‘이야기 읽기’를 눌렀을 때만 내용을 연다. ‘나중에’는 은하계로 돌아간다.</li>
+</ol>
+<p><strong>동작을 바꾼 이유</strong> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-merge-sky/merge.html">첫 시안</a>에서는 한 별만 이동하고 합치는 순간 은하계를 다시 그려 움직임이 끊겼다. 두 별 모두 속도를 줄이며 만나도록 바꾸고, 남은 별의 원화가 커지는 동안 주변 별의 움직임을 유지했다.</p>
+<p><strong>테스트판 적용 원칙</strong> · 기존 후보와 정산 규칙을 유지한다. 확정 시 두 번호와 자격을 다시 확인하고 저장이 성공한 뒤에만 연출한다. 실패하면 두 별을 그대로 보여 준다. 화면을 떠나도 합치기나 보상을 두 번 처리하지 않는다. 합치는 동안 자동 놀이는 쉰다.</p>
+<p><strong>시안에서 달라진 점</strong> · 끌어 겹쳐도 같은 확인 단계를 거친다. 잘못 놓아 별이 사라지는 일을 막기 위해서다. 첫 솔라와 보관함에서 함께 꺼낸 안내 경로는 남을 별이 정해져 있다. 다른 공간의 후보도 허용하고 남을 공간을 표시한다. 화면 가장자리나 하단 안내에 가릴 경우 표시 위치만 조정한다. 저장한 배치는 그대로 둔다.</p>
+<p><strong>다음 작업</strong> · 작은 휴대폰에서 긴 별명, 다른 공간으로 이어지는 합치기, 끌어 놓은 뒤 다시 고르기를 확인한다. 두 별의 첫 마중을 비교하는 <a href="#t-12">T-12</a>는 별도 검토한다. 공개 승인 뒤에만 현재 규칙 문서를 갱신한다.</p>
 <p><a id="t-12"></a></p>
 <h3 id="t-12--합치기-전에-첫-마중-보기">T-12 · 합치기 전에 첫 마중 보기</h3>
 <p>합치기 확인 화면에 두 별의 첫 마중과 인사 몸짓을 보여 준다.</p>
