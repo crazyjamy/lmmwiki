@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public100"></a>
+
+### 2026-12-28 · 공개 100 · 설치물에서 놀기
+
+프로젝트 담당자가 [T-09](stellar-life-backlog.md#t-09)를 승인했다. 같은 공간의 별 한 마리가 설치물에 맞춰 논다. [공개 규칙](dust-growth.md#growth-play) · [검사](sources-2026-12-21.md#public100)
+
+- 테스트판 e4ce9b6, 1be3afd, 044fb25, 2c64778, c034574를 차례로 옮겼다. [기능 변경](https://github.com/crazyjamy/dustgame/compare/450d2d5...fc87052666d77956808efea13015a82b0f4e90b3)에는 연습 장면과 보류한 T-04를 넣지 않았다.
+- [버전과 공개 캐시 d29c4bb](https://github.com/crazyjamy/dustgame/commit/d29c4bbcfb9edab2f5eab4ba9928dacbc8ab9157) · 1.13.81-fc870526-public.100 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52210328405)
+- [40ae496](https://github.com/crazyjamy/dustgame/commit/40ae496f4554c2bc797344feecbef50560f22882)으로 테스트판에 병합했다. 기존 9a000d2와 파일 차이가 없다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/6Kbc64bTrgWhWvPNWPSzDfhU7TD8) · 이후 T-10은 테스트판에만 올렸다.
+
 <a id="public99"></a>
 
 ### 2026-12-28 · 공개 99 · 별명 추천받기

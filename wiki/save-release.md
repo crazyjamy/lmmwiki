@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-28 · [공개 99](release-history-2026-12.md#public99) · [T-03 공개 검사](sources-2026-12-21.md#public99)
+- 기준 날짜: 2026-12-28 · [공개 100](release-history-2026-12.md#public100) · [T-09 공개 검사](sources-2026-12-21.md#public100)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,8 +30,8 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 99 · 450d2d5](https://github.com/crazyjamy/dustgame/commit/450d2d585fc69284e3ae756bf1f4fc457be7922f)<br>1.13.81-0a63c7d1-public.99 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [9a000d2 · T-04 제외](sources-2026-12-21.md#t04-hold) · [T-09 설치물 23종](sources-2026-12-21.md#t09-play) 유지 · 승인 전 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 100 · d29c4bb](https://github.com/crazyjamy/dustgame/commit/d29c4bbcfb9edab2f5eab4ba9928dacbc8ab9157)<br>1.13.81-fc870526-public.100 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [2cb2baf · T-10 빛 주고받기](sources-2026-12-21.md#t10-preview) · 승인 전 | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.
