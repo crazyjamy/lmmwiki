@@ -115,6 +115,10 @@
 
   별 만나기, 합치기, 성장 이야기, 배웅
 
+- [비켜서기 대사](star-scoot-lines.md)
+
+  겹친 별이 자리를 비키며 하는 말 50종. 테스트판
+
 - [재화와 모험](currency-adventure.md) · [이력](currency-adventure-history.md)
 
   골드와 반짝이, 탐험, 선물
@@ -233,6 +237,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · 겹친 별이 한마디 하고 비켜서는 [T-20](stellar-life-backlog.md#t-20)을 테스트판에 적용하고 [대사 50종](star-scoot-lines.md)을 정리했다. 공개 승인 전이다.
+
 - 2026-12-28 · [공개 97 · T-02](stellar-life-backlog.md#t-02)를 완료하고 [티켓별 공개 절차](save-release.md#ticket-release)를 정리했다. 이제 보관한 별이 다섯 마리 이상이면 이름, 별명, 번호로 찾을 수 있다.
 
 - 2026-12-28 · [공개 96 · T-01](stellar-life-backlog.md#t-01)과 [스켈레톤 배경 가이드](design/components.md#arrival)를 추가했다. ‘보관함에서 보기’를 누르면 방금 만난 별의 카드로 이동하고 배경에 빛이 한 번 지나간다.
@@ -244,7 +250,5 @@
 - 2026-12-27 · [12-6 스무 마리 보관함](stellar-life-backlog-history.md#thread-12-6)에서 이름과 몸짓으로 별을 찾고 초상화로 다시 인사한다.
 - 2026-12-27 · [12-5 나만의 인사](stellar-life-backlog-history.md#thread-12-5)에서 보관한 별의 몸짓을 다시 보고 첫 마중을 확인할 수 있다.
 - 2026-12-27 · [12-4 보관함에서 다시 찾기](stellar-life-backlog-history.md#thread-12-4)에서 같은 종 중 방금 만난 친구의 카드로 바로 연결했다.
-- 2026-12-27 · [12-3 테스트판](stellar-life-backlog-history.md#thread-12-3)에 가까운 친구가 은하계 안에서 직접 인사하는 연출을 반영했다.
-- 2026-12-27 · [12-2 로컬 시안](stellar-life-backlog-history.md#thread-12-2)에서 가까운 별이 새 친구에게 다가와 인사한다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

@@ -9,7 +9,7 @@
 별을 누르거나 가만히 지켜볼 때 나오는 표정, 몸짓, 빛의 현재 기준.
 
 - 기준 날짜: 2026-12-26 · [공개 86](../release-history-2026-12.md#public86) 코드. 교감은 [공개 77](../release-history-2026-12.md#public77)에서 적용
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-28
 - 출처: 공개판 [손길의 순서](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-touch.mjs) · [감정 우선순위](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-emotion-policy.mjs) · [성장별 표현](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-star-growth.mjs). [대조 기록](../sources-2026-12-21.md#design86)
 
 | 찾는 것 | 이동 |
@@ -174,6 +174,7 @@ Lv.3 이상 별은 가만히 있을 때 성격에 맞는 감정을 차례로 보
 3. `room-star-growth.mjs`에서 눈 비율 10가지, 간격 5가지, 표정 계열, 빛의 종류와 색을 고른다.
 4. `growth-bond.mjs`에 레벨별 문구를 한국어와 영어로 쓴다. Lv.1~2는 행동 묘사, Lv.3부터는 직접 하는 말이다.
 5. `portrait-reactions.mjs`에 쓰다듬었을 때의 반응을 쓴다.
+6. 테스트판은 `scoot-lines.mjs`에 [비켜서기 대사](../star-scoot-lines.md)도 한국어와 영어로 쓴다. 빠지면 자동 검사가 실패한다.
 
 **새 반응**
 

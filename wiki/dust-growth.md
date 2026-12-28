@@ -93,6 +93,7 @@ Lv.2부터 Lv.6까지 레벨마다 성장 이야기가 한 편씩, 모두 다섯
 - 은하계에서 별을 누르면 인사하고, 한 번 더 누르면 답례한다.
 - 감정은 저장하지 않고 성장이나 재화에 영향을 주지 않는다.
 - 생활 감정에는 강한 분노·슬픔·두려움을 쓰지 않는다. 성장 이야기의 첫 읽기 연출에는 쓸 수 있다([생활 감정 정책](dust-growth-history.md#live-emotion-policy) · [공개 64](release-history-2026-12.md#public64)).
+- 테스트판에서는 겹친 별이 한마디 하고 옆으로 비켜선다. 공개 승인 전이다([T-20](stellar-life-backlog.md#t-20) · [비켜서기 대사](star-scoot-lines.md)).
 - 선물 규칙은 [재화와 모험](currency-adventure.md#economy-gift)에 있다.
 
 <a id="growth-records"></a>

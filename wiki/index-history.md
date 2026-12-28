@@ -19,6 +19,8 @@
 
 ### 12월 27일
 
+- 2026-12-27 · [12-3 테스트판](stellar-life-backlog-history.md#thread-12-3)에 가까운 친구가 은하계 안에서 직접 인사하는 연출을 반영했다.
+- 2026-12-27 · [12-2 로컬 시안](stellar-life-backlog-history.md#thread-12-2)에서 가까운 별이 새 친구에게 다가와 인사한다.
 - 2026-12-27 · [탄생 환영 테스트판](stellar-life-backlog-history.md#thread-12)에 친구 인사, 보관 안내와 도감 진척을 반영했다. 공개 93 유지.
 
 ### 12월 26일

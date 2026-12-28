@@ -28,7 +28,6 @@
 
 | 번호 | 우선순위 · 분류 | 상태 | 확인 내용과 다음 조치 |
 | --- | --- | --- | --- |
-| QA-034 | P2 · DOC | 수정 완료·검증 대기 | 재발 2026-12-28 · [직전 해결](qa-2026-12.md#closed-qa-034-2026-12-25). 공개 95가 배포됐지만 [현행 표](save-release.md#current-preview)는 공개 94, 이 문서 상단은 공개 93이었다. [표](../raw/2026-12-28-qa034/wiki-save-release.png) · [QA 상단](../raw/2026-12-28-qa034/wiki-qa.png). 이 문서의 번호는 배포 이력에서 자동으로 가져오고, 현행 표기가 배포 이력과 다르면 빌드가 실패하게 했다. 공개 95 이력과 [새 별 환영 설명](dust-growth.md#growth-meet)은 [위키 a5f3bfa](https://github.com/crazyjamy/lmmwiki/commit/a5f3bfa1)에서 반영했다. 공개 웹 위키에서 확인하면 종료한다. |
 
 <a id="plans"></a>
 
