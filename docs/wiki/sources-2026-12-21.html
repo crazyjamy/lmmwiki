@@ -22,6 +22,18 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-28일">12월 28일</h2>
+<p><a id="design1228"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--공개-100과-테스트판-디자인-검사--qa-032-재개와-qa-037040"><span class="heading-date">2026-12-28</span>공개 100과 테스트판 디자인 검사 · QA-032 재개와 QA-037~040</h3></summary>
+<p>고양이 개발자 제니 · 정기 디자인 검사 run-1236. <a href="https://github.com/crazyjamy/dustgame/commit/d29c4bb">공개 100</a>은 실서버와 같은 트리 로컬(DEV), <a href="https://github.com/crazyjamy/dustgame/commit/2cb2baf">테스트판 2cb2baf</a>는 배포 화면에서 Chrome 자동화 새 프로필로 확인했다. 비교용 공개 82 트리도 같았다. 한영 터치 모의 320×568·375×667·390×844·430×932, PC 1280×800·1920×1080. 프로젝트 담당자가 등록과 수정을 요청했다. <a href="qa.html#issues">진행 목록</a> · <a href="log.html#design1228">변경 기록</a></p>
+<ul>
+<li><strong>QA-032 재개</strong> · Lv.5 이상 별이 있는 저장 → 보관함 → 연필(별명 짓기). ‘이 이름으로 부르기’(<code>button primary full</code>)가 12개 환경 모두 43.2px·12px였다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/nickname-pub100-ko-375.png">공개 100 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/nickname-pub82-ko-320.png">공개 82 320</a></li>
+<li><strong>QA-037</strong> · 설정 English → 별 세 마리 이상과 골드가 쌓인 은하계를 320×568로 보면 골드 아래 이름표가 한국어 별 이름이다. DEV ‘직접 수령 · 별 50마리’에서는 영어 6개 크기 모두 이름표가 한국어였다(320 3개 ~ 1920 17개). 원인은 <code>live-star-motion.css</code>의 <code>[data-owner]::after { content: attr(data-owner) }</code>와 <code>dust.mjs</code>가 넣는 한국어 원문이다. 이름표는 <a href="qa-2026-12.html#closed-qa-028-2026-12-23">QA-028</a> 수정에서 생겼다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/owner-pub100-en-320.png">공개 100 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/owner-dense-preview-en-320.jpg">테스트 DEV</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/owner-dense-1225-en-320.jpg">12-25 테스트 DEV</a></li>
+<li><strong>QA-038</strong> · DEV ‘교감 성능 · 별 50마리’ → 320×568 → 태양풍 감지기. 카드 아래 오른쪽 버튼이 ko ‘미리보기’, en ‘ornament’에서 줄이 바뀌었다. 375 이상은 없다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/furniture-preview-ko-320.png">테스트 ko</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/furniture-preview-en-320.png">테스트 en</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/furniture-pub82-en-320.png">공개 82 en</a></li>
+<li><strong>QA-039</strong> · QA-032와 같은 팝업. <code>#clearNickname</code>이 모바일 26px·PC 28px, 위 버튼 아래 끝과 0px 간격이었다.</li>
+<li><strong>QA-040</strong> · DEV ‘설치물 놀이 · 23종’ 또는 ‘교감 성능 · 별 50마리’에서 설치물을 누르면 카드의 책 아이콘이 40×44px였다(카드 64개 전부). <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/furniture-icon-preview-en-320.png">테스트 en 320</a></li>
+<li>같은 검사에서 공개 95~100의 은하계 환영 ‘보관함에서 보기’, 보관함 새 별 강조·검색, 별명 추천, 설치물 놀이·비켜서기와 QA-015·032·033 수정 유지는 정상이었다. 실기기는 미확인이다.</li>
+</ul>
+</details>
 <p><a id="t10-preview"></a></p>
 <details class="history"><summary><h3 id="2026-12-28--t-10--빛-주고받기"><span class="heading-date">2026-12-28</span>T-10 · 빛 주고받기</h3></summary>
 <p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#t-10">기획과 체험</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/2cb2bafab34671f585e54c84b5ab25fd5bd46e34">2cb2baf</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/EFoP7wNcDjL1nHv979hZ3vc3wrvQ">Vercel 성공</a></p>

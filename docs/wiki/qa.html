@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources-2026-12-11.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources-2026-12-11.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 0건</strong> · P0 0건 · P1 0건 · P2 0건 · 점검 계획 0건 · 누적 해결 기록 38건</p>
-<p><strong>번호 찾기</strong> · <a href="#qa-months">2026년 12월 해결 38건</a> · <strong>다음 번호 QA-037</strong></p>
+<p><strong>진행 5건</strong> · P0 0건 · P1 0건 · P2 5건 · 점검 계획 0건 · 누적 해결 기록 38건</p>
+<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-032</a> · <a href="#issues">QA-037</a> · <a href="#issues">QA-038</a> · <a href="#issues">QA-039</a> · <a href="#issues">QA-040</a> · <a href="#qa-months">2026년 12월 해결 38건</a> · <strong>다음 번호 QA-041</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -38,6 +38,36 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>QA-032</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>재발 2026-12-28 · <a href="qa-2026-12.html#closed-qa-032-2026-12-25">직전 해결</a>. 같은 원인(크기 역할 없이 <code>full</code>만 붙은 버튼)이 별명 팝업에 남았다. 보관함이나 별 상세 → 별명 짓기의 ‘이 이름으로 부르기’가 높이 43.2px·글자 12px이다. 기대는 <a href="design/components.html#comp-buttons">큰 행동 48px·14px</a>. 공개 100·테스트 2cb2baf 한영 6개 크기, 공개 82부터 같아 12-25 수정 범위에서 빠진 화면이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/nickname-pub100-ko-375.png">공개 100 375</a> · <a href="sources-2026-12-21.html#design1228">재현</a></td>
+</tr>
+<tr>
+<td>QA-037</td>
+<td>P2 · I18N</td>
+<td>미해결</td>
+<td>2026-12-28 최초 확인(프로젝트 담당자 요청 등록) · 영어 화면에서 별 곁의 골드·반짝이 아래 주인 이름표가 ‘솔라’, ‘아이오’처럼 한국어로 나온다. 이름표는 CSS <code>attr(data-owner)</code>로 그려 번역을 거치지 않는다. DEV ‘직접 수령 · 별 50마리’ 영어 6개 크기에서 이름표 3~17개 모두 한국어, 일반 경로는 수령 버튼이 몰린 320에서 확인했다. 12-25 테스트판에서도 같다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/owner-pub100-en-320.png">공개 100 320</a> · <a href="sources-2026-12-21.html#design1228">재현</a></td>
+</tr>
+<tr>
+<td>QA-038</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-28 최초 확인(프로젝트 담당자 요청 등록) · 320px 설치물 카드의 2열 버튼에서 ‘장식 미리 / 보기’, ‘Preview ornamen / t’처럼 단어 가운데가 끊긴다. 같은 카드의 영어 이름은 ‘Solar Wind …’로 잘린다. 기대는 <a href="design/components.html#comp-basics">긴 문구는 자르지 않고 줄을 바꾼다</a>. 공개 100·테스트판, 공개 82부터 같다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/furniture-preview-ko-320.png">테스트 320</a> · <a href="sources-2026-12-21.html#design1228">재현</a></td>
+</tr>
+<tr>
+<td>QA-039</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-28 최초 확인(프로젝트 담당자 요청 등록) · 별명 팝업의 ‘원래 이름으로 돌아가기’ 글자 버튼이 높이 26px(PC 28px)이고 위 버튼과 간격이 0이다. 기대는 <a href="design/components.html#comp-basics">누르는 영역 44px</a>. 공개 100·테스트판 한영 6개 크기, 공개 82부터 같다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/nickname-pub100-ko-375.png">공개 100 375</a> · <a href="sources-2026-12-21.html#design1228">재현</a></td>
+</tr>
+<tr>
+<td>QA-040</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-28 최초 확인(프로젝트 담당자 요청 등록) · 설치물 카드 오른쪽 위 ‘이야기 읽기’ 책 아이콘 버튼이 40×44px이다. 기대는 <a href="design/components.html#comp-buttons">아이콘 단독 44×44px</a>. 공개 100·테스트판 한영, 공개 82부터 같다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-design-qa/furniture-icon-preview-en-320.png">테스트 320</a> · <a href="sources-2026-12-21.html#design1228">재현</a></td>
+</tr>
 </tbody>
 </table></div>
 <p><a id="plans"></a></p>
