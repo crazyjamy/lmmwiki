@@ -22,6 +22,17 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-28일">12월 28일</h2>
+<p><a id="t09-play"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--t-09--설치물-23종과-별-50종"><span class="heading-date">2026-12-28</span>T-09 · 설치물 23종과 별 50종</h3></summary>
+<p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#t-09">놀이 표</a> · <a href="https://github.com/crazyjamy/dustgame/commit/c03457448ee72562639806606112743dea62cb52">c034574</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/HE5aP71HCfHdEsJUKYc1yYismWML">Vercel 성공</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="#public99">공개 99</a> 유지</p>
+<ul>
+<li>T-04 엽서 비교가 들어간 486b389 위에서 작업했다. 기존 취향 10종과 공용 설치물 13종을 연결했다. 동시 재생과 반복을 줄이기 위해 자동 놀이 시작을 5초에서 10초로, 다음 자동 놀이까지의 간격을 45초에서 120초로 늘렸다.</li>
+<li><code>npm test</code> 1,301건 통과, 실패와 건너뜀 0건. 50종의 취향, 같은 종류의 별이 차례를 나누는 순서, 120초 대기와 직접 선택을 검사했다. <code>npm run build:web</code> 성공. 배포된 game-0f7eb2c27761f494.mjs와 dust-growth.css가 로컬 빌드와 일치했다. <code>npm run test:design:browser</code> 한영 5개 너비 10건 통과.</li>
+<li>로컬과 배포 주소에서 <code>node scripts/check-furniture-play.mjs</code>, <code>node scripts/check-ring-ride.mjs</code> 실행. 일반 시작 버튼으로 들어가 독립된 검사 저장으로 설치물 23종을 각각 누르고 동작과 복귀를 확인했다. 320·390·430·1280px에서 나누어 검사했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t09-play/group.png">별이 여럿인 화면</a>에서 한 마리만 놀고, 직접 고른 솔라의 번호가 보이며, 보관함으로 이동하면 멈췄다. 동작 줄이기와 시각 효과 끄기도 확인했다.</li>
+<li><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1">DEV</a> → 설치물 놀이 · 23종 → <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t09-play/dev-before.png">시작</a> → <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t09-play/dev-ride.png">자동 탑승</a> → <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t09-play/dev-after.png">복귀</a>. 11개 공간의 설치물 목록과 DEV 종료 후 일반 저장의 별·위치·재화 유지를 확인했다.</li>
+<li>브라우저에서 설치물별 대표 별로 확인했다. 50종 전부의 실기기 재생, 실제 5분 체감과 재방문 의향은 미확인이다. 차례와 대기 시간은 모의 시각으로 검사했다.</li>
+</ul>
+</details>
 <p><a id="t09-quiet"></a></p>
 <details class="history"><summary><h3 id="2026-12-28--t-09--작은-별과-말풍선"><span class="heading-date">2026-12-28</span>T-09 · 작은 별과 말풍선</h3></summary>
 <p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#t-09">T-09</a> · <a href="https://github.com/crazyjamy/dustgame/commit/2c64778b0fa810a846d6d67fb5503d3118f7156a">2c64778</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/BN5MtaWwA8ekrVKnzzpREGfMhJja">Vercel 성공</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a></p>
