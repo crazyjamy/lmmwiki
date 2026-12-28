@@ -31,7 +31,7 @@
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
 | [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 99 · 450d2d5](https://github.com/crazyjamy/dustgame/commit/450d2d585fc69284e3ae756bf1f4fc457be7922f)<br>1.13.81-0a63c7d1-public.99 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [c034574 · T-09 설치물 23종](sources-2026-12-21.md#t09-play) · [T-04 엽서 비교](https://github.com/crazyjamy/dustgame/commit/486b38951c68aee83fd6b9680fbddce65093d968) 포함 · 승인 전 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [9a000d2 · T-04 제외](sources-2026-12-21.md#t04-hold) · [T-09 설치물 23종](sources-2026-12-21.md#t09-play) 유지 · 승인 전 | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.

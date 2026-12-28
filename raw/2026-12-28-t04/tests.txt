@@ -1,0 +1,30 @@
+✔ completed discovery guidance matches actual stock, ornament cost and individual gift day (16.965583ms)
+✔ exhausted materials suggest a future gift only when a recipient can receive it (6.020292ms)
+✔ departure copy says one trip is enough or none is needed, and return copy is unchanged (2.065792ms)
+✔ fifth story and ready furniture are simultaneously earned by actual collection (51.552375ms)
+✔ gift rehearsal permits exactly one gift with no other reward (0.419375ms)
+✔ other star rehearsal has a selected ineligible star and eligible returning dew star (0.347167ms)
+✔ UX labels use the actual quest, actual ornament target, placement and active trip bonus (1.389083ms)
+✔ unknown portraits return a flat neutral SVG before colored artwork is generated (8.695709ms)
+✔ QA-024 상단 골드·반짝이는 모두 walletCount로 자릿수 구분해 표시한다 (17.241042ms)
+✔ UX 14-1 별 기록 요약은 0인 항목을 숨기고 성장 진행은 항상 보여 준다 (1.965833ms)
+✔ UX 14-1 작은 상점 맨 위의 보유 재화 카드는 상단 바와 겹치므로 그리지 않는다 (0.205ms)
+✔ QA-023 안내 말풍선은 커서가 실제로 움직일 때만 띄워 창을 닫은 직후 저절로 뜨지 않는다 (0.108958ms)
+✔ UX 14-3 은하계 확장 카드는 한 줄 요약으로 접히고 펼친 상태는 다시 그려도 유지된다 (0.191125ms)
+✔ UX 14-3 모아 카드는 설명 문장 없이 이름·효과·영입 버튼만 둔다 (0.115041ms)
+✔ UX 14-3 상점 분류 탭은 스크롤해도 위에 고정되고 새 스타일은 페이지에 연결된다 (2.014166ms)
+✔ UX 14-4 도감 전체 보기는 만난 별 카드 뒤에 미발견 별을 번호·실루엣만 있는 작은 칸으로 모은다(기본 필터는 전체 유지) (0.463375ms)
+✔ UX 14-2 재방문 때 생활 수첩을 자동으로 열지 않고 토스트로 알리며 모인 반짝이를 함께 알린다 (0.55925ms)
+✔ UX 14-5 길 찾기: 모바일 하단 메뉴는 아이콘만, 별 선택 창 아이콘 이름, 모은 별 보상 점, 좋아하는 설치물 줄 안의 획득 퀘스트 (0.563792ms)
+✔ hosted build ships one content-addressed entry and keeps the source page intact (249.888167ms)
+✔ a slow startup offers manual retry without exposing the uninitialized game (0.977125ms)
+✔ startup follows the saved language, isolates the status and keeps retry hidden after success (0.502166ms)
+✔ solar wind detector default spot sits in the sky above the new-star glow (0.8605ms)
+ℹ tests 1299
+ℹ suites 0
+ℹ pass 1299
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3409.371708

@@ -1,0 +1,6 @@
+PASS 390 en reduced 358+358px both
+PASS 320 ko 288+288px second
+PASS 390 ko 358+358px both
+PASS 1280 ko 289+289px beside
+PASS 1280 en 289+289px beside
+PASS 430 en 398+398px both
