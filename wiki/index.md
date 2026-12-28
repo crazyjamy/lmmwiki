@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 109
+- 기준 날짜: 2026-12-28 · 공개 110
 - 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -241,6 +241,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [공개 110](release-history-2026-12.md#public110)에서 보관함의 [보유 설치물](design/screens.md#screen-storage) 위쪽을 한 줄로 줄이고 겹치는 문구를 뺐다.
+
 - 2026-12-28 · [공개 108](release-history-2026-12.md#public108)에서 보관함 위쪽을 [보관 수와 은하계 빈자리 한 줄](design/screens.md#screen-storage)로 줄였다.
 
 - 2026-12-28 · [테스트판 버전](save-release.md#current-preview)에 [배포 파일과 대조한 시각](sources-2026-12-21.md#play1228)을 더했다.
@@ -264,7 +266,5 @@
 - 2026-12-28 · [T-10 완료 기록](stellar-life-backlog.md#t-10)과 [자동 놀이 공통 정책](dust-growth.md#growth-auto-play)을 정리했다. 빛 놀이와 설치물 놀이의 순서와 대기 시간을 함께 볼 수 있다.
 
 - 2026-12-28 · [공개 101](release-history-2026-12.md#public101)에서 [두 별이 빛을 주고받는다](dust-growth.md#growth-light). [별 50종의 반응](stellar-life-backlog.md#t-10)과 [검사](sources-2026-12-21.md#public101)를 기록했다.
-
-- 2026-12-28 · [공개 100](release-history-2026-12.md#public100)에 [설치물 놀이](dust-growth.md#growth-play)를 넣었다. [두 별이 빛을 주고받는 장면](stellar-life-backlog.md#t-10)은 테스트판에서 확인할 수 있다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public110"></a>
+
+### 2026-12-28 · 공개 110 · 보유 설치물 문구 정리
+
+프로젝트 담당자 요청과 승인으로 [보관함](design/screens.md#screen-storage)의 ‘보유 설치물’을 ‘쉬고 있는 별’과 같은 형태로 맞췄다. 위쪽에는 설치물 자리와 ‘설치물 획득 조건’ 링크만 한 줄로 두었다. 구역 제목과 겹치는 개수와 상태, 자리 안내, 효과 앞의 ‘설치 시’·‘적용 중’, 별모빌의 소개 문장을 뺐다. [검사](sources-2026-12-21.md#public110)
+
+- 테스트판 [98130f2](https://github.com/crazyjamy/dustgame/commit/98130f2)를 `git cherry-pick -x`로 옮겼다. import 줄과 캐시 문자열만 겹쳐 공개판 값을 유지했다. 효과, 강화, 설치 규칙과 저장 형식은 그대로다.
+- [공개 버전과 캐시 600d205](https://github.com/crazyjamy/dustgame/commit/600d205) · 1.13.81-70492464-public.110 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52257472978)
+- [3043afd](https://github.com/crazyjamy/dustgame/commit/3043afd)로 공개 109와 110의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public109"></a>
 
 ### 2026-12-28 · 공개 109 · 게임 파일을 못 받으면 한 번 자동 새로고침
