@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public108"></a>
+
+### 2026-12-28 · 공개 108 · 보관함 위쪽 한 줄 정리
+
+프로젝트 담당자 요청과 승인으로 [보관함](design/screens.md#screen-storage) 위쪽을 정리했다. ‘보관한 별’ 이름과 ‘꺼내면 이어서 키울 수 있어요.’ 문장을 빼고, 보관 수를 은하계 빈자리 앞에 두었다. 11·14·18px이 섞여 있던 글자는 모두 14px이다. [검사](sources-2026-12-21.md#public108)
+
+- 테스트판 [1d16f4a](https://github.com/crazyjamy/dustgame/commit/1d16f4a) · [41bf06d](https://github.com/crazyjamy/dustgame/commit/41bf06d) · [8e99788](https://github.com/crazyjamy/dustgame/commit/8e99788)을 `git cherry-pick -x`로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 기능과 저장 형식은 그대로다.
+- [공개 버전과 캐시 5cb2182](https://github.com/crazyjamy/dustgame/commit/5cb2182) · 1.13.81-58af56db-public.108 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52256466595)
+- [9d2a46f](https://github.com/crazyjamy/dustgame/commit/9d2a46f)로 테스트판에 이력을 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public107"></a>
 
 ### 2026-12-28 · 공개 107 · 별 도감과 은하계 탄생
