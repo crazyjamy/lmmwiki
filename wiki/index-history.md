@@ -19,6 +19,16 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [공개 107](release-history-2026-12.md#public107)에서 별 도감을 정사각형 네 칸으로 바꾸고, 새 별이 [은하계의 빛에서 바로](dust-growth.md#growth-meet) 태어나게 했다.
+
+- 2026-12-28 · [공개 106](release-history-2026-12.md#public106)에서 게임 문구 전체를 점검했다. 영어 화면에 섞이던 한글을 없애고 띄어쓰기, 탐험의 영어 이름, 제목 표기를 [한 가지로 맞췄다](design/principles.md#copy-one).
+
+- 2026-12-28 · [공개 105](release-history-2026-12.md#public105)에서 어색하거나 다른 뜻으로 읽히던 영어 문구 24곳을 고쳤다. 새 영어 문구는 [배포 전에 Claude가 모두 읽는다](design/principles.md).
+
+- 2026-12-28 · [공개 104](release-history-2026-12.md#public104)에서 원정을 보내기 전에 [보낼 별과 별자리를 그림으로 보고 고른다](currency-adventure.md#economy-send).
+
+- 2026-12-28 · [공개 103](release-history-2026-12.md#public103)에서 별명 팝업 버튼, 영어 화면의 골드·반짝이 이름표, 좁은 화면 설치물 카드를 [디자인 기준](design/components.md)에 맞췄다. [QA 해결 기록](qa-2026-12.md)
+
 - 2026-12-28 · [공개 102](release-history-2026-12.md#public102)에서 [별마다 다르게 인사한다](dust-growth.md#growth-greeting). 별 50종에 모두 적용하고 [검사](sources-2026-12-21.md#public102)를 기록했다.
 
 - 2026-12-28 · [T-10 완료 기록](stellar-life-backlog.md#t-10)과 [자동 놀이 공통 정책](dust-growth.md#growth-auto-play)을 정리했다. 빛 놀이와 설치물 놀이의 순서와 대기 시간을 함께 볼 수 있다.

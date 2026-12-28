@@ -31,7 +31,7 @@
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
 | [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 115 · e2bac63](https://github.com/crazyjamy/dustgame/commit/e2bac63)<br>1.13.81-54fcd1f0-public.115 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · 배포 확인 [815ca2c](https://github.com/crazyjamy/dustgame/commit/815ca2c) ([12월 28일 확인](sources-2026-12-21.md#public112)) · [은하계 합치기](stellar-life-backlog.md#merge-sky) 테스트 중 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · 배포 확인 [ac74265](https://github.com/crazyjamy/dustgame/commit/ac74265) ([12월 28일 확인](release-history-2026-12.md#public113)) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.

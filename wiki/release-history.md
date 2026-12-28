@@ -30,6 +30,8 @@
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
 | [115](release-history-2026-12.md#public115) | 접속 알림 문구를 “생활 수첩에 새 소식이 있어요.”로 줄임 | 12-28 · [e2bac63](https://github.com/crazyjamy/dustgame/commit/e2bac63) |
+| [114](release-history-2026-12.md#public114) | 모은 별 탭과 추억 앨범 정리 | 12-28 · [09fb5a1](https://github.com/crazyjamy/dustgame/commit/09fb5a1) |
+| [113](release-history-2026-12.md#public113) | 한 은하계에서 가로 이동, 보관한 짝 합치기, 짧은 인사와 이전 기록 보호 | 12-28 · [d729e82](https://github.com/crazyjamy/dustgame/commit/d729e82) |
 | [112](release-history-2026-12.md#public112) | 작은 화면에서 토스트와 별 말풍선, 말풍선과 하단 메뉴가 겹치지 않게 함 | 12-28 · [deec319](https://github.com/crazyjamy/dustgame/commit/deec319) |
 | [111](release-history-2026-12.md#public111) | 토스트를 가운데로, 토스트와 별 말풍선 폭을 글 길이에 맞춤 | 12-28 · [014634a](https://github.com/crazyjamy/dustgame/commit/014634a) |
 | [110](release-history-2026-12.md#public110) | 보유 설치물 위쪽을 한 줄로, 겹치는 문구 삭제 | 12-28 · [600d205](https://github.com/crazyjamy/dustgame/commit/600d205) |

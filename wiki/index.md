@@ -19,7 +19,9 @@
 
 ## 차기 기획 시안
 
-**[공개된 것과 티켓 23장](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
+[공개 113 한 은하계](release-history-2026-12.md#public113) · [T-24-11 후속 점검](stellar-life-backlog.md#t24-11) · [T-24-9 말풍선 표시](stellar-life-backlog.md#t24-9-speech) · [T-24-9 화면 이동](stellar-life-backlog.md#t24-9-pan) · [T-24-9 한 은하계 로컬 구현](stellar-life-backlog.md#t24-9-local) · [T-24-9 구현 승인안](stellar-life-backlog.md#t24-9) · [T-24-8 일상 체험](stellar-life-backlog.md#t24-8) · [T-24-7 인사와 놀이](stellar-life-backlog.md#t24-7) · [T-24-6 터치와 스크롤](stellar-life-backlog.md#t24-6) · [T-24-5 별과 설치물 배치](stellar-life-backlog.md#t24-5) · [T-24-4 성장 비용 비교](stellar-life-backlog.md#t24-4) · [T-24 단계별 계획](stellar-life-backlog.md#t24-roadmap) · [이전과 배웅 시안](../raw/2026-12-28-t24/t24-3.html) · [보관함에서 합치기 시안](../raw/2026-12-28-t24/t24-2.html) · [만석 검사](sources-2026-12-21.md#t24-2)
+
+**[공개된 것과 티켓 24장](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
 
 **[12-6 스무 마리 보관함](../raw/2026-12-27-stellar-12-6/sky.html#20)** · [처음부터](../raw/2026-12-27-stellar-12-6/sky.html) · [측정과 판단](stellar-life-backlog-history.md#thread-12-6)
 
@@ -243,7 +245,10 @@
 
 - 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
 
+- 2026-12-28 · [공개 113 한 은하계](release-history-2026-12.md#public113)의 [기획·검증 자료와 다음 점검](stellar-life-backlog.md#t24-11), [공개 114](release-history-2026-12.md#public114) 이력을 추가했다.
+
 - 2026-12-28 · [공개 112](release-history-2026-12.md#public112)에서 작은 화면의 [토스트](design/components.md#comp-feedback)와 별 말풍선이 겹치지 않게 했다.
+- 2026-12-28 · [T-24 한 은하계 구현 승인안](stellar-life-backlog.md#t24-9)에 공개 106과 T-23 테스트판의 만석·조합·기존 저장 검사 결과를 정리했다.
 
 - 2026-12-28 · [공개 111](release-history-2026-12.md#public111)에서 [토스트](design/components.md#comp-feedback)를 가운데로 옮기고 토스트와 별 말풍선의 폭을 글 길이에 맞췄다.
 
@@ -256,15 +261,5 @@
 - 2026-12-28 · [테스트판 은하계 합치기](stellar-life-backlog.md#merge-sky)에서 두 별이 서로 다가와 웃은 뒤 남을 별의 자리에서 자란다. [검사 기록](sources-2026-12-21.md#merge-sky-preview)
 
 - 2026-12-28 · [차기 기획 티켓 목록](stellar-life-backlog.md#backlog-next)을 테스트 중·공개 후 확인·검토 대기·보류로 나눠 지금 볼 것만 모았다.
-
-- 2026-12-28 · [공개 107](release-history-2026-12.md#public107)에서 별 도감을 정사각형 네 칸으로 바꾸고, 새 별이 [은하계의 빛에서 바로](dust-growth.md#growth-meet) 태어나게 했다.
-
-- 2026-12-28 · [공개 106](release-history-2026-12.md#public106)에서 게임 문구 전체를 점검했다. 영어 화면에 섞이던 한글을 없애고 띄어쓰기, 탐험의 영어 이름, 제목 표기를 [한 가지로 맞췄다](design/principles.md#copy-one).
-
-- 2026-12-28 · [공개 105](release-history-2026-12.md#public105)에서 어색하거나 다른 뜻으로 읽히던 영어 문구 24곳을 고쳤다. 새 영어 문구는 [배포 전에 Claude가 모두 읽는다](design/principles.md).
-
-- 2026-12-28 · [공개 104](release-history-2026-12.md#public104)에서 원정을 보내기 전에 [보낼 별과 별자리를 그림으로 보고 고른다](currency-adventure.md#economy-send).
-
-- 2026-12-28 · [공개 103](release-history-2026-12.md#public103)에서 별명 팝업 버튼, 영어 화면의 골드·반짝이 이름표, 좁은 화면 설치물 카드를 [디자인 기준](design/components.md)에 맞췄다. [QA 해결 기록](qa-2026-12.md)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
