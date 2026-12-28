@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public101"></a>
+
+### 2026-12-28 · 공개 101 · 두 별이 빛 주고받기
+
+프로젝트 담당자 승인으로 [T-10](stellar-life-backlog.md#t-10)을 공개했다. 같은 공간에서 가까운 두 별이 빛을 보내고 표정으로 답한다. [공개 규칙](dust-growth.md#growth-light) · [검사](sources-2026-12-21.md#public101)
+
+- 테스트판 9fd8092, 2cb2baf, 7306a84를 차례로 [공개 100 위에 옮겼다](https://github.com/crazyjamy/dustgame/compare/d29c4bb...1873e318fee4abfcbd5e854d34bc049026ee0f84). 로컬 검사 버튼을 찾는 방식은 [f168d0f](https://github.com/crazyjamy/dustgame/commit/f168d0f)에서 조정했다.
+- [공개 버전과 캐시 103a3ee](https://github.com/crazyjamy/dustgame/commit/103a3eea6a4ccf299730f73da2220ef4dec8aa7b) · 1.13.81-1873e318-public.101 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52226265598)
+- [1d895cc](https://github.com/crazyjamy/dustgame/commit/1d895cc9cf94bfac3471297925021c98e60fad8d)으로 테스트판에 병합했다. 직전 01bc116에서 검사 스크립트만 바뀌었다. T-11 인사와 QA-032·037~040 수정은 테스트판에만 유지했다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/TDYrnb5BTeTxkg4ZLG8Bkg6pu29T)
+
 <a id="public100"></a>
 
 ### 2026-12-28 · 공개 100 · 설치물에서 놀기

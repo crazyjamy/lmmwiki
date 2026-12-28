@@ -17,7 +17,7 @@
 <main><h1 id="차기-기획-백로그">차기 기획 백로그</h1>
 <p>다음에 게임에 넣을지 검토하는 기획을 모았다. 이미 공개된 것과 아직 남은 것을 나눠 적는다.</p>
 <ul>
-<li>기준 날짜: 2026-12-28 · <a href="release-history-2026-12.html#public100">공개 100</a> · <a href="sources-2026-12-21.html#public100">T-09 공개 검사</a></li>
+<li>기준 날짜: 2026-12-28 · <a href="release-history-2026-12.html#public101">공개 101</a> · <a href="sources-2026-12-21.html#public101">T-10 공개 검사</a></li>
 <li>최종 수정일: 2026-12-28</li>
 <li>출처: <a href="sources-2026-12-21.html#public95">공개 95 환영 검사</a> · <a href="stellar-life-backlog-history.html">단계별 기록</a> · <a href="sources-2026-12-21.html#backlog94">공개 94 코드 대조</a> · <a href="sources-2026-12-21.html#stellar-life-20261224">기획 자료와 검토 범위</a></li>
 </ul>
@@ -92,6 +92,10 @@
 <tr>
 <td>별명 창에서 어울리는 이름 추천받기</td>
 <td><a href="#t-03">T-03</a> → <a href="release-history-2026-12.html#public99">공개 99</a></td>
+</tr>
+<tr>
+<td>가까운 두 별이 빛을 주고받고 표정으로 답하기</td>
+<td><a href="#t-10">T-10</a> → <a href="release-history-2026-12.html#public101">공개 101</a></td>
 </tr>
 <tr>
 <td>별 50종이 설치물 23종에서 각자 놀기</td>
@@ -321,6 +325,58 @@
 <li><strong>먼저 필요한 것</strong> · 없음. 둘이 노는 장면은 <a href="#t-13">T-13</a></li>
 <li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-11-6">11-6 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-11-6/sky.html">시안</a></li>
 </ul>
+<p><a id="t-10"></a></p>
+<h3 id="t-10--빛-주고받기-놀이">T-10 · 빛 주고받기 놀이</h3>
+<p><strong>2026-12-28 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> 적용 · <a href="sources-2026-12-21.html#t10-personal">별빛과 표정 검사</a> · <a href="sources-2026-12-21.html#t10-preview">첫 적용 검사</a> · <a href="release-history-2026-12.html#public101">공개 101</a> 완료 · <a href="sources-2026-12-21.html#public101">T-10 공개 검사</a></strong></p>
+<p><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1">연습 모드</a>에서 ‘빛 주고받기’를 고른다. ‘별’은 먼저 보내는 별, ‘빛을 돌려줄 별’은 답하는 별이다. 둘을 선택해 장면을 열고 10~15초 정도 지켜본다. 기본 조합은 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/390-send.png">노란빛을 보내는 솔라</a>와 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/390-reply.png">윙크하는 움브라</a>다. 다른 조합으로 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/1280-reply.png">로제타의 발그레한 볼</a>과 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/1280-smile.png">네뷸라의 뜀박질</a>을 비교할 수 있다.</p>
+<p><strong>언제 노는가</strong></p>
+<ul>
+<li><strong>첫 장면</strong> · 은하계에서 메뉴와 배치 화면을 닫고 약 10초 동안 조작하지 않으면 2초 간격으로 기회를 살핀다. 별들이 비켜서거나 다른 반응이 진행 중이면 더 기다린다.</li>
+<li><strong>설치물이 있을 때</strong> · 설치물과 빛 놀이 중 한 가지만 가능하면 그 놀이가 보인다. 둘 다 가능하면 첫 장면을 각각 50% 확률로 고른다. 이후 둘 다 가능할 때는 직전과 다른 놀이를 고른다. 짧게 접속해도 가구가 빛 놀이를 매번 밀어내지 않게 했다.</li>
+<li><strong>빈도</strong> · 두 놀이가 전체 공간에서 시간을 공유한다. 자동 또는 직접 놀이를 시작하고 최소 2분이 지나야 다음 자동 놀이가 가능하다. 직접 누른 설치물 놀이는 바로 시작할 수 있다. 새로고침하면 순서와 대기 시간이 초기화된다.</li>
+<li><strong>한 장면</strong> · 기존 이웃 판정으로 같은 공간의 거리 14 이내인 두 별이 참여한다. 같은 종류도 가능하다. 얼굴이 겹쳐 빛의 경로가 보이지 않으면 다른 짝을 살핀다. 화면을 확대하지 않는다.</li>
+<li><strong>진행</strong> · 6-5의 비교 시안에서 보내기, 응답, 웃음의 순서를 살리고 10초짜리 장면을 약 4.3초로 줄였다. 빛이 돌아올 때는 답한 별의 색을 띤다.</li>
+<li><strong>손길 우선</strong> · 빛에 터치 영역이 없다. 누르거나 화면을 떠나면 바로 멈춘다. 동작 줄이기나 시각 효과 끄기에서는 시작하지 않는다. 별도의 보상, 알림, 저장 기록은 없다.</li>
+<li><strong>다음 판단</strong> · 설명 없이 어느 별이 답했는지 알 수 있는지, 빛이 수령할 보상처럼 보이는지 살핀다. 실기기에서 별이 많은 장면의 부드러움을 확인한다.</li>
+</ul>
+<p><strong>빛을 받은 별의 반응</strong></p>
+<p>50종의 기존 원화 색과 성장 표정 다섯 가지를 사용한다. 움브라, 중성자별, 왜행성은 원래 색이 어두워 원화의 밝은 반사색으로 보낸다. 둘 다 같은 종류라면 빛깔은 같지만 가는 길과 돌아오는 길이 다르다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>감정 표현</th>
+<th>별</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>상대를 향해 작게 고개를 끄덕이고 웃는다</td>
+<td>솔라, 미라, 구상성단, 타이탄, 황금성, 중성자별, 유로파, 소행성, 얼음위성, 중력파, 스피카, 성간운</td>
+</tr>
+<tr>
+<td>몸을 기울여 한쪽 눈을 찡긋한다</td>
+<td>움브라, 시리온, 루나, 카펠라, 백색왜성, 목성, 왜행성, 트리톤, 전파별, 아이손, 칼리스토</td>
+</tr>
+<tr>
+<td>볼을 붉히며 살짝 물러났다 다가온다</td>
+<td>로제타, 설원성, 장미성운, 아리아, 나비성운, 암흑성운, 우주전파</td>
+</tr>
+<tr>
+<td>활짝 웃으며 크게 한 번, 작게 한 번 뛴다</td>
+<td>네뷸라, 베가, 청휘성, 장밋빛성, 적색거성, 셀레네, 태양핵, 은하수, 태양풍, 코마, 헬리아, 스텔라, 오로라, 초신성, 산개성단, 프리즘성</td>
+</tr>
+<tr>
+<td>눈을 감고 느리게 고개를 숙였다 든다</td>
+<td>리라, 아이오, 해왕성, 펄서</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>지금 공개판</strong> · 가까운 별끼리 낮잠과 그림자놀이를 하고 <a href="dust-growth.html#growth-light">빛도 주고받는다</a>.</li>
+<li><strong>넣지 않을 것</strong> · 빛을 누르게 하거나 보상으로 보이게 하지 않는다. 별을 만지면 놀이보다 손길이 먼저다.</li>
+<li><strong>확인할 것</strong> · 골드나 반짝이로 오해하지 않는가. 별이 많은 공간에서 느려지지 않는가.</li>
+<li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-6-5">6-5 기록</a> · <a href="stellar-life-backlog-history.html#thread-6-6">6-6 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-stellar-6-5/night.html">시안</a></li>
+</ul>
 <h3 id="공개판에-이미-있어-새로-만들지-않는-것">공개판에 이미 있어 새로 만들지 않는 것</h3>
 <p>시안에서 검토했지만 공개 94 코드에 같은 역할의 기능이 있다. 고칠 때는 지금 기능에서 시작한다.</p>
 <div class="table-wrap"><table>
@@ -363,7 +419,7 @@
 </table></div>
 <p><a id="backlog-next"></a> <a id="backlog-more"></a></p>
 <h2 id="티켓-목록">티켓 목록</h2>
-<p>연구 하나를 티켓 한 장으로 묶었다. ‘먼저 필요한 것’이 없으면 <strong>하나만 골라 진행할 수 있다.</strong> 앞 티켓이 필요한 것은 뒤에 두어 번호 순서대로 진행해도 된다. 21장 중 <a href="#t-01">T-01</a>, <a href="#t-02">T-02</a>, <a href="#t-03">T-03</a>, <a href="#t-20">T-20</a>, <a href="#t-09">T-09</a>를 공개했다. <a href="#t-08">T-08</a>은 이미 있는 기능이라 만들지 않는다. 남은 티켓은 15장이다.</p>
+<p>연구 하나를 티켓 한 장으로 묶었다. ‘먼저 필요한 것’이 없으면 <strong>하나만 골라 진행할 수 있다.</strong> 앞 티켓이 필요한 것은 뒤에 두어 번호 순서대로 진행해도 된다. 21장 중 <a href="#t-01">T-01</a>, <a href="#t-02">T-02</a>, <a href="#t-03">T-03</a>, <a href="#t-20">T-20</a>, <a href="#t-09">T-09</a>, <a href="#t-10">T-10</a>을 공개했다. <a href="#t-08">T-08</a>은 이미 있는 기능이라 만들지 않는다. 남은 티켓은 14장이다.</p>
 <p>프로젝트 담당자가 정한 작업 순서다. 공개 여부는 티켓별로 결정한다. 이 순서와 별도로 요청받은 <a href="#t-20">T-20</a>은 Claude가 맡아 공개 98로 완료했다.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -386,7 +442,7 @@
 </tr>
 <tr>
 <td>3</td>
-<td><a href="#t-10">T-10 빛 주고받기 놀이</a> · <strong>테스트 중</strong></td>
+<td><a href="#t-10">T-10 빛 주고받기 놀이</a> · <strong>공개 101 완료</strong></td>
 <td><a href="#t-08">T-08 관측 엽서에서 별 찾아가기</a> · <strong>이미 있어 만들지 않음</strong></td>
 </tr>
 <tr>
@@ -432,7 +488,7 @@
 <td>없음. 둘이 노는 장면은 <a href="#t-13">T-13</a></td>
 </tr>
 <tr>
-<td><a href="#t-10">T-10</a> 빛 주고받기 놀이 · <strong>테스트 중</strong></td>
+<td><a href="#t-10">T-10</a> 빛 주고받기 놀이 · <strong>공개 101 완료</strong></td>
 <td>한 별이 보낸 빛을 다른 별이 돌려준다</td>
 <td>없음</td>
 </tr>
@@ -554,58 +610,6 @@
 <li><strong>넣지 않을 것</strong> · 첫 이야기와 첫 탐험을 알려 주는 순서는 바꾸지 않는다. 못 받은 보상을 재촉하지 않는다.</li>
 <li><strong>확인할 것</strong> · 받을 보상이 있다는 것을 놓치지 않는가. T-05와 같은 화면을 다루지만 따로 넣을 수 있다.</li>
 <li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-8-5">8-5 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-stellar-8-5/sky.html">시안</a></li>
-</ul>
-<p><a id="t-10"></a></p>
-<h3 id="t-10--빛-주고받기-놀이">T-10 · 빛 주고받기 놀이</h3>
-<p><strong>2026-12-28 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> 적용 · <a href="sources-2026-12-21.html#t10-personal">별빛과 표정 검사</a> · <a href="sources-2026-12-21.html#t10-preview">첫 적용 검사</a> · 공개 대기</strong></p>
-<p><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/?dev=1">연습 모드</a>에서 ‘빛 주고받기’를 고른다. ‘별’은 먼저 보내는 별, ‘빛을 돌려줄 별’은 답하는 별이다. 둘을 선택해 장면을 열고 10~15초 정도 지켜본다. 기본 조합은 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/390-send.png">노란빛을 보내는 솔라</a>와 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/390-reply.png">윙크하는 움브라</a>다. 다른 조합으로 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/1280-reply.png">로제타의 발그레한 볼</a>과 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t10-color/1280-smile.png">네뷸라의 뜀박질</a>을 비교할 수 있다.</p>
-<p><strong>언제 노는가</strong></p>
-<ul>
-<li><strong>첫 장면</strong> · 은하계에서 메뉴와 배치 화면을 닫고 약 10초 동안 조작하지 않으면 2초 간격으로 기회를 살핀다. 별들이 비켜서거나 다른 반응이 진행 중이면 더 기다린다.</li>
-<li><strong>설치물이 있을 때</strong> · 설치물과 빛 놀이 중 한 가지만 가능하면 그 놀이가 보인다. 둘 다 가능하면 첫 장면을 각각 50% 확률로 고른다. 이후 둘 다 가능할 때는 직전과 다른 놀이를 고른다. 짧게 접속해도 가구가 빛 놀이를 매번 밀어내지 않게 했다.</li>
-<li><strong>빈도</strong> · 두 놀이가 전체 공간에서 시간을 공유한다. 자동 또는 직접 놀이를 시작하고 최소 2분이 지나야 다음 자동 놀이가 가능하다. 직접 누른 설치물 놀이는 바로 시작할 수 있다. 새로고침하면 순서와 대기 시간이 초기화된다.</li>
-<li><strong>한 장면</strong> · 기존 이웃 판정으로 같은 공간의 거리 14 이내인 두 별이 참여한다. 같은 종류도 가능하다. 얼굴이 겹쳐 빛의 경로가 보이지 않으면 다른 짝을 살핀다. 화면을 확대하지 않는다.</li>
-<li><strong>진행</strong> · 6-5의 비교 시안에서 보내기, 응답, 웃음의 순서를 살리고 10초짜리 장면을 약 4.3초로 줄였다. 빛이 돌아올 때는 답한 별의 색을 띤다.</li>
-<li><strong>손길 우선</strong> · 빛에 터치 영역이 없다. 누르거나 화면을 떠나면 바로 멈춘다. 동작 줄이기나 시각 효과 끄기에서는 시작하지 않는다. 별도의 보상, 알림, 저장 기록은 없다.</li>
-<li><strong>다음 판단</strong> · 설명 없이 어느 별이 답했는지 알 수 있는지, 빛이 수령할 보상처럼 보이는지 살핀다. 실기기에서 별이 많은 장면의 부드러움을 확인한 뒤 공개 여부를 결정한다.</li>
-</ul>
-<p><strong>빛을 받은 별의 반응</strong></p>
-<p>50종의 기존 원화 색과 성장 표정 다섯 가지를 사용한다. 움브라, 중성자별, 왜행성은 원래 색이 어두워 원화의 밝은 반사색으로 보낸다. 둘 다 같은 종류라면 빛깔은 같지만 가는 길과 돌아오는 길이 다르다.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>감정 표현</th>
-<th>별</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>상대를 향해 작게 고개를 끄덕이고 웃는다</td>
-<td>솔라, 미라, 구상성단, 타이탄, 황금성, 중성자별, 유로파, 소행성, 얼음위성, 중력파, 스피카, 성간운</td>
-</tr>
-<tr>
-<td>몸을 기울여 한쪽 눈을 찡긋한다</td>
-<td>움브라, 시리온, 루나, 카펠라, 백색왜성, 목성, 왜행성, 트리톤, 전파별, 아이손, 칼리스토</td>
-</tr>
-<tr>
-<td>볼을 붉히며 살짝 물러났다 다가온다</td>
-<td>로제타, 설원성, 장미성운, 아리아, 나비성운, 암흑성운, 우주전파</td>
-</tr>
-<tr>
-<td>활짝 웃으며 크게 한 번, 작게 한 번 뛴다</td>
-<td>네뷸라, 베가, 청휘성, 장밋빛성, 적색거성, 셀레네, 태양핵, 은하수, 태양풍, 코마, 헬리아, 스텔라, 오로라, 초신성, 산개성단, 프리즘성</td>
-</tr>
-<tr>
-<td>눈을 감고 느리게 고개를 숙였다 든다</td>
-<td>리라, 아이오, 해왕성, 펄서</td>
-</tr>
-</tbody>
-</table></div>
-<ul>
-<li><strong>지금 공개판</strong> · 가까운 별끼리 낮잠과 그림자놀이를 한다.</li>
-<li><strong>넣지 않을 것</strong> · 빛을 누르게 하거나 보상으로 보이게 하지 않는다. 별을 만지면 놀이보다 손길이 먼저다.</li>
-<li><strong>확인할 것</strong> · 골드나 반짝이로 오해하지 않는가. 별이 많은 공간에서 느려지지 않는가.</li>
-<li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-6-5">6-5 기록</a> · <a href="stellar-life-backlog-history.html#thread-6-6">6-6 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-25-stellar-6-5/night.html">시안</a></li>
 </ul>
 <p><a id="t-save"></a></p>
 <h2 id="새-기록을-저장해야-하는-것">새 기록을 저장해야 하는 것</h2>
