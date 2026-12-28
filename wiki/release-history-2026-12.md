@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public105"></a>
+
+### 2026-12-28 · 공개 105 · 영어 문구 고침
+
+프로젝트 담당자 승인으로 [영어 문구 24곳](https://github.com/crazyjamy/dustgame/commit/b18eb973d8af340370fc51f64598eef5000cac31)을 고쳤다. 비켜서기 대사 9개, 엽서 9곳, 별명 3개, 루미의 한 줄 1개, 화면 문구 2개다. [고친 문장과 검사](sources-2026-12-21.md#english-review)
+
+- 한국어 문구, 저장 형식, 보상은 그대로다. 테스트 중인 은하계 합치기와 T-23은 넣지 않았다.
+- [공개 버전과 캐시 ee1ad49](https://github.com/crazyjamy/dustgame/commit/ee1ad49d23306c3ca18b5b7de81878fe95ff4aa3) · 1.13.81-b18eb973-public.105 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52237248463)
+- 테스트판에도 같은 문구를 넣고 [5d8f8c1](https://github.com/crazyjamy/dustgame/commit/5d8f8c109a9b3e5597949f9a34c651e6a9f9e502)로 이력을 병합했다.
+
 <a id="public104"></a>
 
 ### 2026-12-28 · 공개 104 · 원정 보낼 별과 별자리 고르기

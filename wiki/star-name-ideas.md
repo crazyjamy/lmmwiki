@@ -11,8 +11,8 @@
 - 기준 날짜: 2026-12-28 · [공개 99](release-history-2026-12.md#public99)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
-- 출처: 공개판 [이름과 추천 순서](https://github.com/crazyjamy/dustgame/blob/450d2d5/web/name-ideas.mjs) · [처음 시안](stellar-life-backlog-history.md#thread-5-8) · [검사 기록](sources-2026-12-21.md#public99)
-- 상태: 공개 게임에 있다. 영어 이름은 원어민이 확인하지 않았다.
+- 출처: 공개판 [이름과 추천 순서](https://github.com/crazyjamy/dustgame/blob/ee1ad49/web/name-ideas.mjs) · [처음 시안](stellar-life-backlog-history.md#thread-5-8) · [검사 기록](sources-2026-12-21.md#public99)
+- 상태: 공개 게임에 있다. 영어 이름은 [Claude가 확인](sources-2026-12-21.md#english-review)해 3개를 고쳤다([공개 105](release-history-2026-12.md#public105)).
 
 | 찾는 것 | 이동 |
 | --- | --- |
@@ -36,7 +36,7 @@
 ## 이름을 정하는 기준
 
 - 별의 색, 모양, 태어난 이야기, 몸짓에서 가져온다. 빵 옆에서 태어난 베가는 ‘토스트’, 콧노래에서 나온 펄서는 ‘자장가’다.
-- 영어는 한국어를 옮기지 않고 같은 특징에서 새로 짓는다. 한 단어로 쓴다.
+- 영어는 한국어를 옮기지 않고 같은 특징에서 새로 짓는다. 한 단어로 쓰고, 다른 뜻으로 놀림처럼 들리지 않는지 본다.
 - 최대 12자다. 다른 추천 이름, 별의 원래 이름, 루미·나리·모아·제니와 겹치지 않게 한다.
 
 ## 별마다 지은 이름
@@ -49,10 +49,10 @@
 | --- | --- | --- | --- |
 | 솔라 | 조용한 관찰자 | 햇살이, 볕뉘, 폭신이 | Sunny, Beam, Squish |
 | 로제타 | 수줍은 다정함 | 발그레, 빼꼼이, 분홍이 | Blush, Rosie, Peek |
-| 아이오 | 느긋한 꿈꾸미 | 우유, 담요, 크림이 | Milky, Blanket, Creamy |
+| 아이오 | 느긋한 꿈꾸미 | 우유, 담요, 크림이 | Milky, Blanket, Latte |
 | 베가 | 수줍은 다정함 | 토스트, 식빵이, 아침이 | Toasty, Biscuit, Morning |
 | 장밋빛성 | 느긋한 꿈꾸미 | 복숭이, 하트, 나눔이 | Peachy, Sweetie, Halfsies |
-| 루나 | 수줍은 다정함 | 박하, 바람개비, 동글이 | Minty, Pinwheel, Roundie |
+| 루나 | 수줍은 다정함 | 박하, 바람개비, 동글이 | Minty, Pinwheel, Dottie |
 | 셀레네 | 느긋한 꿈꾸미 | 이슬이, 또르르, 물방울 | Dewdrop, Drip, Roly |
 | 태양핵 | 수줍은 다정함 | 귤이, 감귤, 탱글이 | Tangy, Clementine, Mandarin |
 | 해왕성 | 장난꾸러기 | 밤이, 그림자, 까무룩 | Midnight, Dusky, Shadow |
@@ -72,7 +72,7 @@
 
 | 별 | 성격 | 한국어 | 영어 |
 | --- | --- | --- | --- |
-| 움브라 | 느긋한 꿈꾸미 | 까망이, 데굴이, 몽글이 | Smudge, Tumble, Shady |
+| 움브라 | 느긋한 꿈꾸미 | 까망이, 데굴이, 몽글이 | Smudge, Tumble, Shade |
 | 네뷸라 | 장난꾸러기 | 하늘이, 방실이, 활짝이 | Puff, Bloom, Breezy |
 | 리라 | 호기심 수집가 | 꿈결이, 자장이, 라일락 | Dreamy, Lilac, Hush |
 | 청휘성 | 장난꾸러기 | 새싹이, 떡잎이, 쑥쑥이 | Sprout, Leafy, Beansprout |
