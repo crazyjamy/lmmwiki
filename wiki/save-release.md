@@ -31,7 +31,7 @@
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
 | [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 100 · d29c4bb](https://github.com/crazyjamy/dustgame/commit/d29c4bbcfb9edab2f5eab4ba9928dacbc8ab9157)<br>1.13.81-fc870526-public.100 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [7306a84 · T-10 별빛과 표정](sources-2026-12-21.md#t10-personal) · 승인 전 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [01bc116 · T-11 별마다 다른 인사](sources-2026-12-21.md#t11-preview) · 승인 전 | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.
