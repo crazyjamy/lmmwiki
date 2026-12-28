@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-28 · 공개 108
+- 기준 날짜: 2026-12-28 · 공개 109
 - 최종 수정일: 2026-12-28
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [109](release-history-2026-12.md#public109) | 게임 파일을 못 받으면 준비를 확인한 뒤 한 번 자동 새로고침 | 12-28 · [7651e3d](https://github.com/crazyjamy/dustgame/commit/7651e3d) |
 | [108](release-history-2026-12.md#public108) | 보관함 위쪽 문구를 한 줄로 | 12-28 · [5cb2182](https://github.com/crazyjamy/dustgame/commit/5cb2182) |
 | [107](release-history-2026-12.md#public107) | 별 도감을 정사각형 네 칸으로, 별은 은하계에서 바로 태어나게(T-23) | 12-28 · [5640e17](https://github.com/crazyjamy/dustgame/commit/5640e17) |
 | [106](release-history-2026-12.md#public106) | 게임 문구 전체 점검. 영어 화면의 한글, 영어 이야기 본문, 띄어쓰기와 이름 통일 | 12-28 · [80975cc](https://github.com/crazyjamy/dustgame/commit/80975cc3a09827f6fdcc700f4c5a4474ef085b5a) |

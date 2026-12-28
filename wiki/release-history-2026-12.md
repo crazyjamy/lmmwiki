@@ -15,6 +15,15 @@
 
 ## 12월 21일부터
 
+<a id="public109"></a>
+
+### 2026-12-28 · 공개 109 · 게임 파일을 못 받으면 한 번 자동 새로고침
+
+프로젝트 담당자 승인으로 공개했다. 배포 전후로 첫 화면과 게임 파일의 판이 달라 시작 화면에서 멈추면, 새 파일이 준비됐는지 확인한 뒤 한 번 새로고침한다. [동작과 검사](sources-2026-12-21.md#public109)
+
+- 테스트판 eea5a63을 [공개 108 위에 옮겼다](https://github.com/crazyjamy/dustgame/commit/1d431d2587d6163753787042eab66238d8fc3b94). 시작 화면만 바뀌고 게임 파일과 저장 형식은 그대로다.
+- [공개 버전 7651e3d](https://github.com/crazyjamy/dustgame/commit/7651e3d) · 1.13.81-1d431d25-public.109 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52257348630)
+
 <a id="public108"></a>
 
 ### 2026-12-28 · 공개 108 · 보관함 위쪽 한 줄 정리

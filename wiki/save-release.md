@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-28 · [공개 108](release-history-2026-12.md#public108) · [공개 검사](sources-2026-12-21.md#public108)
+- 기준 날짜: 2026-12-28 · [공개 109](release-history-2026-12.md#public109) · [공개 검사](sources-2026-12-21.md#public109)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,12 +30,12 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 108 · 5cb2182](https://github.com/crazyjamy/dustgame/commit/5cb2182)<br>1.13.81-58af56db-public.108 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 109 · 7651e3d](https://github.com/crazyjamy/dustgame/commit/7651e3d)<br>1.13.81-1d431d25-public.109 | 한국어 |
 | [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · 배포 확인 [8e99788](https://github.com/crazyjamy/dustgame/commit/8e99788) ([12월 28일 확인](sources-2026-12-21.md#public108)) · [은하계 합치기](stellar-life-backlog.md#merge-sky) 테스트 중 | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.
-- 테스트판은 게임 파일을 받지 못하면 새 파일이 준비됐는지 확인한 뒤 한 번 새로고침한다. 공개판에는 아직 없다. [검사](sources-2026-12-21.md#entry-reload)
+- 게임 파일을 받지 못하면 새 파일이 준비됐는지 확인한 뒤 한 번 새로고침한다([공개 109](release-history-2026-12.md#public109)). [검사](sources-2026-12-21.md#entry-reload)
 - 테스트판에는 아직 승인하지 않은 기능이 섞여 있다. 테스트판에 있다고 공개된 것이 아니다.
 - iOS 앱은 12월 23일 공개 72를 시뮬레이터에 넣은 것이 마지막 기록이다([기록](release-history-2026-12.md#public72)).
 - 예전 ChatGPT 테스트 주소와 ZIP은 과거 자료다.
