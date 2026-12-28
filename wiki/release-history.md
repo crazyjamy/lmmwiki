@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-28 · 공개 110
+- 기준 날짜: 2026-12-28 · 공개 111
 - 최종 수정일: 2026-12-28
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [111](release-history-2026-12.md#public111) | 토스트를 가운데로, 토스트와 별 말풍선 폭을 글 길이에 맞춤 | 12-28 · [014634a](https://github.com/crazyjamy/dustgame/commit/014634a) |
 | [110](release-history-2026-12.md#public110) | 보유 설치물 위쪽을 한 줄로, 겹치는 문구 삭제 | 12-28 · [600d205](https://github.com/crazyjamy/dustgame/commit/600d205) |
 | [109](release-history-2026-12.md#public109) | 게임 파일을 못 받으면 준비를 확인한 뒤 한 번 자동 새로고침 | 12-28 · [7651e3d](https://github.com/crazyjamy/dustgame/commit/7651e3d) |
 | [108](release-history-2026-12.md#public108) | 보관함 위쪽 문구를 한 줄로 | 12-28 · [5cb2182](https://github.com/crazyjamy/dustgame/commit/5cb2182) |

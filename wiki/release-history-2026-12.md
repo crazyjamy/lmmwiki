@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public111"></a>
+
+### 2026-12-28 · 공개 111 · 토스트와 말풍선을 글 길이에 맞춤
+
+프로젝트 담당자 요청과 승인으로 [토스트](design/components.md#comp-feedback)를 모든 화면에서 하단 메뉴 위 가운데에 띄운다. PC에서는 오른쪽 아래 구석에, 모바일 은하계에서는 왼쪽으로 치우쳐 떴고 짧은 글에도 폭이 길었다. 토스트와 [별 말풍선](design/screens.md)의 폭을 글 길이에 맞췄다. [검사](sources-2026-12-21.md#public111)
+
+- 테스트판 [568e41e](https://github.com/crazyjamy/dustgame/commit/568e41e)와 [ed02ca8](https://github.com/crazyjamy/dustgame/commit/ed02ca8)을 `git cherry-pick -x`로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 알림 문구, 표시 시간, 저장 형식은 그대로다.
+- [공개 버전과 캐시 014634a](https://github.com/crazyjamy/dustgame/commit/014634a) · 1.13.81-b5d2aeb4-public.111 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52263356804)
+- [a3d2b24](https://github.com/crazyjamy/dustgame/commit/a3d2b24)로 공개 111의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public110"></a>
 
 ### 2026-12-28 · 공개 110 · 보유 설치물 문구 정리
