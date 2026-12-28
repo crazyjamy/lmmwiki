@@ -99,3 +99,12 @@ toast.addEventListener('pointerenter', () => clearTimeout(toastTimer));
 toast.addEventListener('pointerleave', resumeToast);
 toast.addEventListener('focusin', () => clearTimeout(toastTimer));
 toast.addEventListener('focusout', () => queueMicrotask(resumeToast));
+
+for (const control of document.querySelectorAll('[data-arrival]')) {
+  control.addEventListener('click', () => {
+    const target = document.getElementById(control.dataset.arrival);
+    document.querySelector('.arrival-target')?.classList.remove('arrival-target', 'is-playing');
+    void target.offsetWidth;
+    target.classList.add('arrival-target', 'is-playing');
+  });
+}

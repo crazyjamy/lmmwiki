@@ -1,0 +1,9 @@
+✔ solar wind detector default spot sits in the sky above the new-star glow (1.165458ms)
+ℹ tests 1278
+ℹ suites 0
+ℹ pass 1278
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2571.520291

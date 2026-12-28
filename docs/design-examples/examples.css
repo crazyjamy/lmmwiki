@@ -139,3 +139,20 @@ dialog#modal:not([open]) { display: none; }
 .postcard-examples .star-record-card { position: relative; overflow: hidden; margin: 0; padding: 1rem; border-radius: var(--radius-card, 16px); background: var(--color-glass-control); color: var(--color-text-primary); }
 .postcard-examples .star-record-card::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: linear-gradient(90deg, transparent, #f3d447 34% 57%, transparent); opacity: .65; }
 .postcard-examples footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; color: var(--color-text-secondary); }
+
+/* Public 96 · stored-arrival */
+.arrival-list { margin: 16px 0; line-height: 1.6; }
+.arrival-list > div { padding: 12px; border-radius: var(--radius-button); }
+.arrival-target { background-color: color-mix(in srgb, var(--color-action-primary) 14%, transparent); }
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .arrival-target.is-playing {
+    background-image: linear-gradient(105deg, transparent 35%, color-mix(in srgb, var(--color-action-primary-hover) 10%, transparent) 50%, transparent 65%);
+    background-size: 300% 100%;
+    animation: wiki-arrival var(--motion-story-shimmer, 2s) var(--motion-easing-standard, cubic-bezier(.2,0,0,1)) 1;
+  }
+}
+@keyframes wiki-arrival { from { background-position: 100% 0 } to { background-position: 0% 0 } }
+@media (prefers-reduced-transparency: reduce) {
+  .arrival-list .arrival-target { background: var(--color-surface-hover, #283748); animation: none; }
+}
+@media (forced-colors: active) { .arrival-target { outline: 2px solid Highlight; } }

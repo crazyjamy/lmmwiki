@@ -17,9 +17,9 @@
 <main><h1 id="차기-기획-백로그">차기 기획 백로그</h1>
 <p>다음에 게임에 넣을지 검토하는 기획을 모았다. 이미 공개된 것과 아직 남은 것을 나눠 적는다.</p>
 <ul>
-<li>기준 날짜: 2026-12-27 · <a href="release-history-2026-12.html#public94">공개 94</a></li>
-<li>최종 수정일: 2026-12-27</li>
-<li>출처: <a href="stellar-life-backlog-history.html">단계별 기록</a> · <a href="sources-2026-12-21.html#backlog94">공개 94 코드 대조</a> · <a href="sources-2026-12-21.html#stellar-life-20261224">기획 자료와 검토 범위</a></li>
+<li>기준 날짜: 2026-12-28 · <a href="release-history-2026-12.html#public97">공개 97</a> · <a href="sources-2026-12-21.html#public97">보관함 검색 검사</a></li>
+<li>최종 수정일: 2026-12-28</li>
+<li>출처: <a href="sources-2026-12-21.html#public95">공개 95 환영 검사</a> · <a href="stellar-life-backlog-history.html">단계별 기록</a> · <a href="sources-2026-12-21.html#backlog94">공개 94 코드 대조</a> · <a href="sources-2026-12-21.html#stellar-life-20261224">기획 자료와 검토 범위</a></li>
 </ul>
 <div class="table-wrap"><table>
 <thead>
@@ -60,7 +60,7 @@
 </ul>
 <p><a id="release94"></a></p>
 <h2 id="공개판에-들어간-것">공개판에 들어간 것</h2>
-<p>2026-12-27 <a href="release-history-2026-12.html#public94">공개 94</a>에 이 기획의 첫 결과가 들어갔다. 지금 규칙은 <a href="dust-growth.html#growth-meet">별 만나기</a>에 있다.</p>
+<p>2026-12-27 <a href="release-history-2026-12.html#public94">공개 94</a>에 이 기획의 첫 결과가 들어갔다. <a href="release-history-2026-12.html#public95">공개 95</a>에서 마중을 같은 공간 전체로 넓혔다. 지금 규칙은 <a href="dust-growth.html#growth-meet">별 만나기</a>에 있다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -70,8 +70,8 @@
 </thead>
 <tbody>
 <tr>
-<td>새 별이 태어나면 같은 공간의 가장 가까운 친구가 다가와 인사</td>
-<td><a href="stellar-life-backlog-history.html#thread-11-4">11-4</a> → <a href="stellar-life-backlog-history.html#thread-12-2">12-2</a> → <a href="stellar-life-backlog-history.html#thread-12-3">12-3</a></td>
+<td>새 별이 태어나면 같은 공간의 별들이 원래 크기로 인사하고 최대 두 마리가 다가옴</td>
+<td><a href="stellar-life-backlog-history.html#thread-11-4">11-4</a> → <a href="stellar-life-backlog-history.html#thread-12-2">12-2</a> → <a href="stellar-life-backlog-history.html#thread-12-3">12-3</a> → <a href="release-history-2026-12.html#public95">공개 95</a></td>
 </tr>
 <tr>
 <td>첫 발견 여부, 도감 진척, 같은 종의 마릿수 표시</td>
@@ -81,9 +81,40 @@
 <td>보관함으로 간 별의 이름과 번호, 골드 생산이 멈춘다는 안내</td>
 <td><a href="stellar-life-backlog-history.html#thread-9-1">9-1</a> → <a href="stellar-life-backlog-history.html#thread-11-2">11-2</a> → <a href="stellar-life-backlog-history.html#thread-12">12단계</a></td>
 </tr>
+<tr>
+<td>방금 보관한 별로 이동하고 해당 카드를 강조</td>
+<td><a href="#t-01">T-01</a> → <a href="release-history-2026-12.html#public96">공개 96</a></td>
+</tr>
+<tr>
+<td>보관한 별을 이름·별명·번호로 찾고 보던 자리로 복귀</td>
+<td><a href="#t-02">T-02</a> → <a href="release-history-2026-12.html#public97">공개 97</a></td>
+</tr>
 </tbody>
 </table></div>
-<p>휴대폰 실기기 확인은 남아 있다.</p>
+<p><a href="sources-2026-12-21.html#public95">공개 95 검사</a>에서는 기존 별 1·2·5·11·20마리로 확인했다. 휴대폰 실기기에서 안내가 별빛 창가를 가리지 않는지 확인할 필요가 있다.</p>
+<p><a id="t-01"></a></p>
+<h3 id="t-01--방금-만난-별로-바로-가기">T-01 · 방금 만난 별로 바로 가기</h3>
+<p><strong>2026-12-28 · <a href="release-history-2026-12.html#public96">공개 96</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> 적용 · <a href="sources-2026-12-21.html#t01-style">화면 검사</a> · <a href="sources-2026-12-21.html#t01-preview">첫 적용</a></strong></p>
+<p>환영 인사 뒤 ‘보관함에서 보기’ 링크를 누르면 방금 보관한 별의 카드로 이동한다. 같은 종이 여러 마리여도 별 번호로 찾는다. ‘첫 이야기 준비하기’는 회색 보조 버튼으로 구분한다.</p>
+<p>해당 별의 <a href="design/components.html#arrival">스켈레톤 배경</a>에만 빛이 약 2초 동안 한 번 지나간다. 그 뒤에도 옅은 파란 배경은 남는다. 동작 줄이기나 시각 효과 끄기에서는 배경만 표시한다.</p>
+<p><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/320-actions.png">환영 뒤의 링크와 버튼</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/320-card.png">스무 번째 카드로 이동</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/390-rest.png">빛이 지나간 뒤</a></p>
+<ul>
+<li><strong>공개 95까지</strong> · ‘보관함에서 만나기’를 누르면 보관함의 맨 위가 열린다. 첫 이야기를 준비할 때는 그 안내만 나온다.</li>
+<li><strong>넣지 않을 것</strong> · 자리 바꾸기나 합치기를 자동으로 시작하지 않는다.</li>
+<li><strong>확인할 것</strong> · 자동 검사에서 같은 종의 #4와 #22를 각각 찾았다. 다음은 플레이어가 링크와 버튼의 차이를 바로 이해하는지, 작은 화면에서 안내를 놓치지 않는지 확인한다.</li>
+<li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-12-4">12-4 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-stellar-12-4/sky.html">시안</a></li>
+</ul>
+<p><a id="t-02"></a></p>
+<h3 id="t-02--보관함에서-별-찾기">T-02 · 보관함에서 별 찾기</h3>
+<p><strong>완료 · 2026-12-28 · <a href="release-history-2026-12.html#public97">공개 97</a> · <a href="sources-2026-12-21.html#public97">공개 검사</a> · <a href="sources-2026-12-21.html#t02-preview">테스트판 기록</a></strong></p>
+<p>보관한 별이 다섯 마리 이상이면 ‘쉬고 있는 별’에 검색칸이 나타난다. 이름과 별명은 일부만 입력해도 된다. 별명을 붙인 별은 원래 이름으로도 찾는다. 번호는 <code>20</code> 또는 <code>#20</code>처럼 입력한다. 검색칸은 목록을 내리는 동안에도 위에 남는다.</p>
+<ul>
+<li><strong>검색 범위</strong> · ‘은하계 별 찾기’는 배치된 별을 찾는다. 이 검색칸은 보관한 별만 찾는다. 몸짓 검색은 <a href="#t-11">T-11</a> 이후 검토한다.</li>
+<li><strong>목록 복귀</strong> · 상세를 닫으면 검색 결과로 돌아온다. 검색어를 지우면 원래 순서와 스크롤 위치가 복원된다. 탭을 바꾸면 검색어가 초기화된다. 저장 형식과 정렬은 유지한다.</li>
+<li><strong>확인 결과</strong> · 20마리 중 원하는 한 마리를 찾고 원래 위치로 복귀했다. 휴대폰 실기기의 한글 조합과 키보드가 열린 상태의 한 손 조작은 미확인이다.</li>
+<li><strong>화면</strong> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/320-list.png">목록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/320-scroll.png">스크롤 중</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/390-match.png">별명 검색</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/430-none.png">결과 없음</a></li>
+<li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-12-6">12-6 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-stellar-12-6/sky.html#20">시안</a></li>
+</ul>
 <h3 id="공개판에-이미-있어-새로-만들지-않는-것">공개판에 이미 있어 새로 만들지 않는 것</h3>
 <p>시안에서 검토했지만 공개 94 코드에 같은 역할의 기능이 있다. 고칠 때는 지금 기능에서 시작한다.</p>
 <div class="table-wrap"><table>
@@ -122,7 +153,34 @@
 </table></div>
 <p><a id="backlog-next"></a> <a id="backlog-more"></a></p>
 <h2 id="티켓-목록">티켓 목록</h2>
-<p>연구 하나를 티켓 한 장으로 묶었다. ‘먼저 필요한 것’이 없으면 <strong>하나만 골라 진행할 수 있다.</strong> 앞 티켓이 필요한 것은 뒤에 두어 번호 순서대로 진행해도 된다. 21장 모두 검토 대기이며 승인된 것은 없다.</p>
+<p>연구 하나를 티켓 한 장으로 묶었다. ‘먼저 필요한 것’이 없으면 <strong>하나만 골라 진행할 수 있다.</strong> 앞 티켓이 필요한 것은 뒤에 두어 번호 순서대로 진행해도 된다. 21장 중 <a href="#t-01">T-01</a>과 <a href="#t-02">T-02</a>를 공개했다. 남은 티켓은 19장이다.</p>
+<p>프로젝트 담당자가 정한 작업 순서다. 공개 여부는 티켓별로 결정한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>Codex · 은하계와 보관함</th>
+<th>Claude · 별명, 엽서, 도감</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="#t-02">T-02 보관함에서 별 찾기</a> · <strong>공개 97 완료</strong></td>
+<td><a href="#t-03">T-03 별명 추천받기 · 영어 이름 포함</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="#t-09">T-09 행성 고리에서 놀기</a></td>
+<td><a href="#t-04">T-04 같은 곳의 엽서 나란히 읽기</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="#t-10">T-10 빛 주고받기 놀이</a></td>
+<td><a href="#t-08">T-08 관측 엽서에서 별 찾아가기</a></td>
+</tr>
+</tbody>
+</table></div>
 <p><strong>저장 변경 없이 넣을 수 있는 것</strong></p>
 <div class="table-wrap"><table>
 <thead>
@@ -133,16 +191,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><a href="#t-01">T-01</a> 방금 만난 별로 바로 가기</td>
-<td>보관함에서 새 별의 카드를 바로 보여 준다</td>
-<td>없음</td>
-</tr>
-<tr>
-<td><a href="#t-02">T-02</a> 보관함에서 별 찾기</td>
-<td>보관한 별을 이름, 별명, 번호로 찾는다</td>
-<td>없음</td>
-</tr>
 <tr>
 <td><a href="#t-03">T-03</a> 별명 추천받기</td>
 <td>별명 창에서 주사위로 이름을 고른다</td>
@@ -264,28 +312,10 @@
 </tr>
 </tbody>
 </table></div>
-<p>진행할 때는 “T-01 테스트판에 넣어줘”처럼 번호로 요청한다. 공개하면 티켓을 지우고 <a href="#release94">공개판에 들어간 것</a>에 적는다. 하지 않기로 하면 <a href="#backlog-hold">보류와 제외</a>로 옮긴다.</p>
+<p>진행할 때는 티켓 번호로 요청한다. <a href="save-release.html#ticket-release">티켓별 공개 절차</a>에 따라 공개와 검증이 끝나면 상세 기록을 <a href="#release94">공개판에 들어간 것</a>으로 옮긴다. 하지 않기로 하면 <a href="#backlog-hold">보류와 제외</a>로 옮긴다.</p>
 <p><a id="t-simple"></a></p>
 <h2 id="저장-변경-없이-넣을-수-있는-것">저장 변경 없이 넣을 수 있는 것</h2>
 <p>기존 저장 형식을 그대로 두고 시작할 수 있을 것으로 본 티켓이다. 개발할 때 다시 확인한다.</p>
-<p><a id="t-01"></a></p>
-<h3 id="t-01--방금-만난-별로-바로-가기">T-01 · 방금 만난 별로 바로 가기</h3>
-<p>새 별이 보관함으로 가면 안내에 ‘보관함에서 보기’를 붙인다. 누르면 그 별의 카드로 이동하고 금색 테두리로 표시한다.</p>
-<ul>
-<li><strong>지금 공개판</strong> · ‘보관함에서 만나기’를 누르면 보관함의 맨 위가 열린다. 첫 이야기를 준비할 때는 그 안내만 나온다.</li>
-<li><strong>넣지 않을 것</strong> · 자리 바꾸기나 합치기를 자동으로 시작하지 않는다.</li>
-<li><strong>확인할 것</strong> · 같은 종이 여럿이어도 방금 만난 별에 표시되는가. ‘첫 이야기 준비하기’와 버튼이 둘이어도 헷갈리지 않는가.</li>
-<li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-12-4">12-4 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-stellar-12-4/sky.html">시안</a></li>
-</ul>
-<p><a id="t-02"></a></p>
-<h3 id="t-02--보관함에서-별-찾기">T-02 · 보관함에서 별 찾기</h3>
-<p>보관한 별이 다섯 마리 이상이면 찾기 칸을 보여 준다. 이름, 별명, 번호로 찾는다. 시안에 있는 몸짓 검색은 <a href="#t-11">T-11</a>를 넣은 뒤에 더한다.</p>
-<ul>
-<li><strong>지금 공개판</strong> · ‘은하계 별 찾기’는 은하계에 있는 별만 찾는다. 보관 중인 별은 목록을 내려 가며 찾는다.</li>
-<li><strong>넣지 않을 것</strong> · 보관함의 순서를 바꾸거나 자동으로 정리하지 않는다.</li>
-<li><strong>확인할 것</strong> · 스무 마리에서 원하는 한 마리를 찾는가. 찾기를 지우면 보던 자리로 돌아오는가. 이름 검색만 따로 뗀 시안은 아직 없다.</li>
-<li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-12-6">12-6 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-stellar-12-6/sky.html#20">시안</a></li>
-</ul>
 <p><a id="t-03"></a></p>
 <h3 id="t-03--별명-추천받기">T-03 · 별명 추천받기</h3>
 <p>별명 창에 추천 버튼을 더한다. 고른 이름은 저장을 눌러야 바뀐다. 이미 쓰는 별명과 별 이름은 추천에서 뺀다.</p>
@@ -367,9 +397,9 @@
 <h3 id="t-11--별마다-다른-인사">T-11 · 별마다 다른 인사</h3>
 <p>별이 태어날 때 빙글, 폴짝, 살랑 중 하나를 그 별의 인사로 정한다. 누가 처음 마중 나왔는지도 남긴다. 보관함의 초상화를 누르면 다시 인사한다.</p>
 <ul>
-<li><strong>지금 공개판</strong> · 인사 몸짓은 종마다 정해져 있어 같은 종이면 같다. 누가 마중 나왔는지는 남지 않는다.</li>
+<li><strong>지금 공개판</strong> · 같은 공간의 별들이 모두 인사한다. 같은 종은 몸짓이 같고, 첫 마중 상대를 저장하지 않는다.</li>
 <li><strong>넣지 않을 것</strong> · 능력이나 보상에 차이를 두지 않는다. 기록이 없는 옛 별에게 첫 마중을 지어내지 않는다.</li>
-<li><strong>확인할 것</strong> · 몸짓이 세 가지라 네 번째부터 겹친다. 불러오기, 초기화, 합치기 뒤에도 기록이 맞는가.</li>
+<li><strong>확인할 것</strong> · 여럿이 반길 때 누구를 첫 마중으로 남길지 정했는가. 몸짓이 세 가지라 네 번째부터 겹친다. 불러오기, 초기화, 합치기 뒤에도 기록이 맞는가.</li>
 <li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-12-5">12-5 기록</a> · <a href="stellar-life-backlog-history.html#thread-12-6">12-6 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-stellar-12-5/sky.html">시안</a></li>
 </ul>
 <p><a id="t-12"></a></p>
@@ -386,7 +416,7 @@
 <h3 id="t-13--처음-인사한-두-별의-재회">T-13 · 처음 인사한 두 별의 재회</h3>
 <p>새 별이 태어났을 때 플레이어가 눌러 인사시킨 두 별을 기억한다. 같은 공간에 있으면 가끔 서로 다가와 논다.</p>
 <ul>
-<li><strong>지금 공개판</strong> · 가까이 있는 별끼리 낮잠과 그림자놀이를 하고 첫 순간을 기록한다. 태어날 때 인사한 상대는 기억하지 않는다.</li>
+<li><strong>지금 공개판</strong> · 가까이 있는 별끼리 낮잠과 그림자놀이를 하고 첫 순간을 기록한다. 탄생 때 다 함께 인사하지만 플레이어가 눌러 본 별과 새 별의 관계는 저장하지 않는다.</li>
 <li><strong>넣지 않을 것</strong> · 친밀도 점수와 보상을 만들지 않는다. 보관하거나 탐험 중인 별을 불러오지 않는다.</li>
 <li><strong>확인할 것</strong> · 합치거나 배웅하면 기록을 어떻게 할지 정했는가. 인사를 건너뛴 사람이 손해라고 느끼지 않는가.</li>
 <li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-11-5">11-5 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-26-stellar-11-5/sky.html">시안</a></li>
@@ -458,7 +488,7 @@
 <ul>
 <li><strong>지금 공개판</strong> · 맨 위에 있는 별이 바로 선택된다. 공개 83에서 50마리로 검사했을 때 작은 화면은 다른 별이 자주 눌렸다.</li>
 <li><strong>넣지 않을 것</strong> · 누를 때마다 묻지 않는다. 별의 자리를 자동으로 옮기지 않는다.</li>
-<li><strong>확인할 것</strong> · 먼저 공개 94에서 다시 재 본다. 7-2에서는 작은 화면에서 후보가 너무 자주 떠 보류하자고 했다.</li>
+<li><strong>확인할 것</strong> · 먼저 공개 96에서 다시 재 본다. 7-2에서는 작은 화면에서 후보가 너무 자주 떠 보류하자고 했다.</li>
 <li><strong>자료</strong> · <a href="stellar-life-backlog-history.html#thread-4-3">4-3 기록</a> · <a href="stellar-life-backlog-history.html#thread-4-11">4-11 기록</a> · <a href="stellar-life-backlog-history.html#thread-7-2">7-2 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-24-stellar-4-3/space-4-3.html">시안</a></li>
 </ul>
 <p><a id="t-21"></a></p>
@@ -502,11 +532,11 @@
 <p><strong>제외</strong> · 별 보유 수 제한, 매일 돌봐야 하는 의무, 별마다 도는 일일 보상, 연속 탄생 보너스, 자동 합치기와 자동 배웅, 같은 종이라는 이유로 다른 별에게 기억 넘기기. 이유는 <a href="stellar-life-backlog-history.html#thread-4-11">4-11</a>과 <a href="stellar-life-backlog-history.html#thread-10-1">10-1</a>에 있다.</p>
 <p><a id="backlog-check"></a></p>
 <h2 id="사람이-해-봐야-아는-것">사람이 해 봐야 아는 것</h2>
-<p>지금까지는 자동 검사와 계산만 했다. 실제로 해 본 사람의 기록은 없다. 공개 94에서 먼저 볼 것은 세 가지다.</p>
+<p>자동 검사로 동작을 확인했다. 공개 96에서 플레이어에게 먼저 확인할 것은 세 가지다.</p>
 <ol type="1">
-<li>새 별이 태어난 뒤 누가 마중 나왔고 새 별이 어디로 갔는지 말할 수 있는가.</li>
+<li>다 함께 인사해도 새 별을 놓치지 않고, 누가 다가왔고 새 별은 어디로 갔는지 말할 수 있는가.</li>
 <li>별을 연달아 만날 때 인사가 길게 느껴지는가.</li>
-<li>보관함에 간 별을 스스로 다시 찾아가는가. 못 찾으면 <a href="#t-01">T-01</a>이 먼저다.</li>
+<li>보관함에 간 별을 스스로 다시 찾아가는가. <a href="#t-01">T-01</a>에서 별을 보기만 하려는 사람이 첫 이야기 준비와 구별하는지 본다.</li>
 </ol>
 <p><a id="backlog-stages"></a> <a id="thread-3-1"></a> <a id="thread-4-2"></a> <a id="thread-4-11"></a> <a id="thread-5-1"></a></p>
 <h2 id="단계별-기록-찾기">단계별 기록 찾기</h2>

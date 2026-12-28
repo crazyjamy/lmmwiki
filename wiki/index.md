@@ -8,8 +8,8 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-27 · 공개 94
-- 최종 수정일: 2026-12-27
+- 기준 날짜: 2026-12-28 · 공개 97
+- 최종 수정일: 2026-12-28
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 ## 처음 읽는 순서
@@ -149,7 +149,7 @@
 
 - [차기 기획 백로그](stellar-life-backlog.md)
 
-  공개 94에 들어간 것, 하나씩 골라 넣을 수 있는 티켓, 보류한 것. 시안과 판단은 [단계별 기록](stellar-life-backlog-history.md)에 있다.
+  공개 97까지 들어간 것, 하나씩 골라 넣을 수 있는 티켓, 보류한 것. 시안과 판단은 [단계별 기록](stellar-life-backlog-history.md)에 있다.
 
 ## 디자인 가이드
 
@@ -233,6 +233,11 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [공개 97 · T-02](stellar-life-backlog.md#t-02)를 완료하고 [티켓별 공개 절차](save-release.md#ticket-release)를 정리했다. 이제 보관한 별이 다섯 마리 이상이면 이름, 별명, 번호로 찾을 수 있다.
+
+- 2026-12-28 · [공개 96 · T-01](stellar-life-backlog.md#t-01)과 [스켈레톤 배경 가이드](design/components.md#arrival)를 추가했다. ‘보관함에서 보기’를 누르면 방금 만난 별의 카드로 이동하고 배경에 빛이 한 번 지나간다.
+
+- 2026-12-28 · [공개 95 전체 환영](release-history-2026-12.md#public95)과 [화면 검사](sources-2026-12-21.md#public95)를 정리했다. 새 별이 태어나면 같은 공간의 별들이 확대 없이 인사한다.
 - 2026-12-27 · 차기 기획 연구를 하나씩 골라 진행할 수 있는 [티켓 21장](stellar-life-backlog.md#backlog-next)으로 다시 묶었다.
 - 2026-12-27 · [차기 기획 백로그](stellar-life-backlog.md)를 공개 94와 대조해 공개된 것, 다음 후보, 보류로 나누고 이전 내용을 [단계별 기록](stellar-life-backlog-history.md)으로 옮겼다.
 - 2026-12-27 · [공개 94](release-history-2026-12.md#public94)에서 가까운 친구가 은하계 안에서 새 별을 맞이한다.
@@ -241,9 +246,5 @@
 - 2026-12-27 · [12-4 보관함에서 다시 찾기](stellar-life-backlog-history.md#thread-12-4)에서 같은 종 중 방금 만난 친구의 카드로 바로 연결했다.
 - 2026-12-27 · [12-3 테스트판](stellar-life-backlog-history.md#thread-12-3)에 가까운 친구가 은하계 안에서 직접 인사하는 연출을 반영했다.
 - 2026-12-27 · [12-2 로컬 시안](stellar-life-backlog-history.md#thread-12-2)에서 가까운 별이 새 친구에게 다가와 인사한다.
-- 2026-12-27 · [탄생 환영 테스트판](stellar-life-backlog-history.md#thread-12)에 친구 인사, 보관 안내와 도감 진척을 반영했다. 공개 93 유지.
-- 2026-12-26 · [11-10 공개판 첫 적용 제안](stellar-life-backlog-history.md#thread-11-10)에서 탄생 환영과 보관 인사, 다음 단서를 비교했다.
-- 2026-12-26 · [11-8 탐험과 귀환](stellar-life-backlog-history.md#thread-11-8)에서 돌아온 별의 인사와 이전 시안 검토 목록을 연결했다.
-- 2026-12-26 · [11-6 설치물과 생활 공간](stellar-life-backlog-history.md#thread-11-6)에서 좋아하는 장소로 친구를 초대하는 흐름을 연결했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

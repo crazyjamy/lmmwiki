@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="dust.css">
 <link rel="stylesheet" href="dust-growth.css">
 <link rel="stylesheet" href="galaxy-theme.css">
-<link rel="stylesheet" href="examples.css?v=postcards">
+<link rel="stylesheet" href="examples.css?v=arrival96">
 </head>
 <body>
 <div class="galaxy-sky" aria-hidden="true"></div>
@@ -122,6 +122,18 @@
         <button type="button" class="filter-choice" aria-controls="filter-result" aria-pressed="false">발견한 별</button>
       </div>
       <p id="filter-result" role="status">모든 별 · 50종</p>
+    </section>
+    <section class="sample" id="ex-arrival">
+      <h2>새 소식과 카드 강조 · 스켈레톤 배경</h2>
+      <p>강조할 항목을 골라 보세요. 빛이 한 번 지나가고 파란 배경이 남아요. 동작 줄이기를 켜면 배경만 바뀌어요.</p>
+      <div class="arrival-list">
+        <div id="arrival-news"><strong>새 소식</strong> · 이제 별들이 함께 인사해요</div>
+        <div id="arrival-star" class="arrival-target"><strong>#4 솔라</strong> · 방금 보관한 별</div>
+      </div>
+      <div class="sample-row">
+        <button type="button" class="button secondary" data-arrival="arrival-news">새 소식 강조</button>
+        <button type="button" class="button secondary" data-arrival="arrival-star">별 카드 강조</button>
+      </div>
     </section>
     <section class="sample">
       <h2>별 카드와 엽서</h2>
@@ -269,6 +281,6 @@
 <template id="icon-gold"><svg class="ui-icon" data-icon="gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5" fill="currentColor" stroke="none"/></svg></template>
 <template id="icon-sparkle"><svg class="ui-icon" data-icon="sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2q1 8 10 10-9 2-10 10-1-8-10-10 9-2 10-10Z"/></svg></template>
 <template id="icon-recipe"><svg class="ui-icon" data-icon="recipe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6m-5 0v7l-5 7a2.5 2.5 0 0 0 2 4h10a2.5 2.5 0 0 0 2-4l-5-7V3M8 14h8"/></svg></template>
-<script type="module" src="examples.mjs"></script>
+<script type="module" src="examples.mjs?v=arrival96"></script>
 </body>
 </html>

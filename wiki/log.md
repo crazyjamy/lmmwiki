@@ -18,6 +18,42 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="public97"></a>
+
+### 2026-12-28 · 공개 97 · T-02 완료
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [보관함 검색](stellar-life-backlog.md#t-02)을 공개했다. [티켓별 공개 절차](save-release.md#ticket-release)를 정리하고 분담표와 완료 목록, [보관함 화면 기준](design/screens.md#screen-storage)을 갱신했다. [배포](release-history-2026-12.md#public97) · [검사](sources-2026-12-21.md#public97)
+
+<a id="t02-preview"></a>
+
+### 2026-12-28 · T-02 테스트판 · 보관함에서 별 찾기
+
+고양이 개발자 제니 · 프로젝트 담당자가 정한 [분담 순서](stellar-life-backlog.md#backlog-next)에 따라 [T-02](stellar-life-backlog.md#t-02)를 테스트판에 반영했다. 같은 종이 여럿일 때도 별명과 번호로 찾고 목록의 원래 자리로 돌아올 수 있다. [테스트 기록](sources-2026-12-21.md#t02-preview) · 공개 96 유지.
+
+<a id="public96"></a>
+
+### 2026-12-28 · 공개 96 · 방금 보관한 별과 스켈레톤 배경
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [T-01](stellar-life-backlog.md#t-01)을 [공개했다](release-history-2026-12.md#public96). [스켈레톤 배경](design/components.md#arrival)을 새 소식과 카드에 재사용하도록 정리하고 재생 예시를 추가했다. [검사 결과](sources-2026-12-21.md#public96)
+
+<a id="t01-style"></a>
+
+### 2026-12-28 · T-01 테스트판 · 보관함 안내와 카드 강조
+
+고양이 개발자 제니 · 프로젝트 담당자 요청. 기존 금색 테두리가 보상 표시와 비슷해 [보관함 이동](stellar-life-backlog.md#t-01)은 공통 상세 링크로, 도착한 카드는 옅은 파란 배경과 한 번 지나가는 빛으로 구분했다. [화면 검사](sources-2026-12-21.md#t01-style). 공개 95 유지.
+
+<a id="t01-preview"></a>
+
+### 2026-12-28 · T-01 방금 만난 별로 바로 가기 · 테스트판
+
+고양이 개발자 제니 · 프로젝트 담당자 승인. [T-01](stellar-life-backlog.md#t-01)에서 환영 뒤 방금 보관한 별을 찾는 버튼을 첫 이야기 안내와 분리했다. 별을 찾아보려는 사람은 자리를 바꾸거나 합치기를 시작할 필요가 없다. [배포 및 검사](sources-2026-12-21.md#t01-preview). 공개 95 유지.
+
+<a id="public95"></a>
+
+### 2026-12-28 · 공개 95 전체 환영과 백로그 현행화
+
+고양이 개발자 제니 · 프로젝트 담당자 요청. 12월 27일 배포한 [공개 95](release-history-2026-12.md#public95)의 [검사 자료](sources-2026-12-21.md#public95)를 보존하고 [별 만나기](dust-growth.md#growth-meet)와 배포처를 갱신했다. [백로그](stellar-life-backlog.md#release94)에서 함께 인사하는 현재 동작과 [개별 인사](stellar-life-backlog.md#t-11)·[재회](stellar-life-backlog.md#t-13) 후보를 구분했다. 티켓 21장과 단계별 기록은 유지했다. 이번 문서 정리로 게임을 수정하거나 다시 배포하지 않았다.
+
 <a id="backlog-tickets"></a>
 
 ### 2026-12-27 · 차기 기획을 티켓으로 정리

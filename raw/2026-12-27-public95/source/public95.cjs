@@ -1,0 +1,68 @@
+const {chromium}=require('../../../../dustgame/node_modules/playwright-core')
+const assert=require('node:assert/strict')
+const url=process.argv[2]||'http://127.0.0.1:8214/'
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{await Promise.all([[320,568,'ko'],[390,844,'ko'],[430,932,'en'],[1280,900,'en']].map(async ([width,height,lang])=>{
+ const p=await b.newPage({viewport:{width,height},isMobile:width<1000,hasTouch:true,locale:lang,reducedMotion:width===430?'reduce':'no-preference'})
+ p.setDefaultTimeout(35000)
+ const errors=[];p.on('pageerror',e=>{errors.push(e.message);console.log(width,'error',e.message)})
+ await p.route('**/*',r=>r.request().method()==='GET'&&r.request().url().startsWith(url)?r.continue():r.abort())
+ const read=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('tiny-dust-club-v1')))
+ const snap=n=>p.screenshot({path:'/tmp/pub95-'+width+(p.url().includes('dev=1')?'dev':'')+n+'.png'})
+ await p.goto(url,{waitUntil:'domcontentloaded'})
+ await p.tap('#beginPlaying');await p.waitForTimeout(600)
+ if(lang==='en'){
+  await p.evaluate(()=>{
+   const pref=JSON.parse(localStorage.getItem('tiny-dust-settings-v1'))
+   pref.language='en'
+   localStorage.setItem('tiny-dust-settings-v1',JSON.stringify(pref))
+   const s=JSON.parse(localStorage.getItem('tiny-dust-club-v1'));s.dusts[0].nickname='Blue & Moon!'
+   localStorage.setItem('tiny-dust-club-v1',JSON.stringify(s))
+  })
+  await p.reload({waitUntil:'domcontentloaded'});await p.waitForTimeout(700)
+ }
+ async function birth(group,essence){
+  await p.tap('#glowTrigger')
+  if(group)for(const [k,v] of [['group',group],['rarity','common'],['essence',essence]])await p.selectOption('#pick-'+k,v)
+  await p.tap('#summon');await p.waitForSelector('.greeting-smile')
+  await p.waitForTimeout(970)
+  assert.equal(await p.locator('#modal.hidden').count(),1)
+  assert.equal(await p.locator('.greeting-smile').count(),group==='daily'&&!(await p.evaluate(()=>sessionStorage.getItem('dustgame-practice-mode')==='on'))?3:2)
+  await snap(group+'approach')
+  await p.waitForTimeout(width===430?450:1190)
+  await snap(group+'hello')
+  const text=await p.innerText('.sky-visit')
+  console.log(width,group,text.replaceAll('\n',' '))
+  if(lang==='en')assert.ok(!/[가-힣]/.test(text))
+  if(width===430)assert.equal(await p.locator('.greeting-smile').first().evaluate(e=>e.getAnimations().length),0)
+ }
+ await birth('pop','spark')
+ const after=await read()
+ if(width===390){
+ const r=await p.locator('.room-dust[data-dust="1"] .dust-hit-area').boundingBox()
+ await p.touchscreen.tap(r.x+r.width/2,r.y+r.height/2)
+ console.log('tap',await p.locator('.sky-visit').count(),await p.locator('#dustPopupName').count())
+ }await p.waitForTimeout(330)
+ assert.deepEqual((await read()).roomPositions,after.roomPositions)
+ if(width===320)await p.tap('#roomQuestGuide')
+ else if(width===1280)await p.tap('[data-page="collection"]')
+ else await p.waitForFunction(()=>!document.querySelector('.sky-visit:not(.settled)'))
+ assert.equal(await p.locator('.greeting-smile').count(),0)
+ if(width===320||width===1280)assert.equal(await p.locator('.sky-visit').count(),0)
+ await p.reload({waitUntil:'domcontentloaded'});await p.waitForTimeout(600)
+ await birth('daily','moon')
+ const stored=await read()
+ assert.equal(stored.dusts[2].stored,true)
+ await p.waitForSelector('#visitNext');await p.waitForTimeout(400);await snap('settled')
+ assert.equal(await p.locator('.greeting-smile').count(),0)
+ assert.match(await p.innerText('.visit-words'),/보관함|storage/)
+ await p.tap('#visitNext');await p.waitForTimeout(600)
+ assert.equal(await p.locator('.story-seat').count(),1)
+ await p.reload({waitUntil:'domcontentloaded'});await p.waitForTimeout(750)
+ const final=await read()
+ for(const k of ['gold','sparkles','materials','roomPositions','collectionBook','selectedUid'])assert.deepEqual(final[k],stored[k])
+ assert.deepEqual(final.dusts.map(d=>[d.uid,d.stored]),[[1,false],[2,false],[3,true]])
+ assert.deepEqual(errors,[]);console.log(width,'PASS')
+ }))}finally{await b.close()}
+})()

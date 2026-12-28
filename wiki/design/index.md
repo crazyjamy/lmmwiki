@@ -8,14 +8,15 @@
 
 「별이 머무는 곳」의 화면을 만들거나 고칠 때 맞는 문서를 찾는 곳이다.
 
-- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
-- 최종 수정일: 2026-12-26
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87) · 배경 강조는 [공개 96](../release-history-2026-12.md#public96)
+- 최종 수정일: 2026-12-28
 - 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/color-tokens.css)과 아래 문서. [대조 기록](../sources-2026-12-21.md#base87)
 
 | 하려는 일 | 먼저 볼 문서 |
 | --- | --- |
 | 새 화면을 만들거나 배치를 바꾼다 | [화면별 기준](screens.md) → [컴포넌트와 패턴](components.md) |
 | 버튼, 카드, 팝업을 고른다 | [컴포넌트와 패턴](components.md) · [직접 눌러 보는 예시](../../docs/design-examples/index.html) |
+| 새 소식이나 방금 찾은 카드를 강조한다 | [스켈레톤 배경](components.md#arrival) · [직접 재생](../../docs/design-examples/index.html#ex-arrival) |
 | 색이나 글자, 간격을 정한다 | [색상과 명도](color.md) · [글자와 여백](type-spacing.md) |
 | 별이나 요정을 새 장면에 넣는다 | [별 교감](bond.md#bond-reuse) · [요정](fairies.md#reuse) |
 | 움직임을 더한다 | [모션과 접근성](motion.md#move-time) |

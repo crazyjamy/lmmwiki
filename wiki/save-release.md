@@ -8,8 +8,8 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-27 · [공개 94](release-history-2026-12.md#public94)
-- 최종 수정일: 2026-12-27
+- 기준 날짜: 2026-12-28 · [공개 97](release-history-2026-12.md#public97) · [T-02 공개 검사](sources-2026-12-21.md#public97)
+- 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
 
@@ -30,8 +30,8 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 94 · 6d7beb8](https://github.com/crazyjamy/dustgame/commit/6d7beb8f961ee5bcd05b17abb2afdf46a70db5fe)<br>1.13.81-6dd62162-public.94 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [2f61d1d · 공개 94 이력 병합](sources-2026-12-21.md#public94) | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 97 · fe23e13](https://github.com/crazyjamy/dustgame/commit/fe23e1379edc3feeefc049780657ea7c18a06dcf)<br>1.13.81-a44fce31-public.97 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [9b9610b · 공개 97 이력 병합](release-history-2026-12.md#public97) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.
@@ -58,6 +58,19 @@
 - 테스트판의 접근 보호 설정은 작업자가 임의로 바꾸지 않는다.
 - 테스트판 전용 기능에 기대는 수정은 그대로 옮길 수 없다. 공개 76은 담당자가 승인한 범위만 공개판 구조에 맞게 이식했다([기록](release-history-2026-12.md#public76)).
 - 공개한 뒤에는 [새 배포를 적는 방법](release-history.md)에 따라 기록한다.
+
+<a id="ticket-release"></a>
+
+### 여러 담당자가 티켓을 하나씩 공개할 때
+
+[분담표](stellar-life-backlog.md#backlog-next)의 순서는 담당자별 작업 순서다. 한 티켓의 승인 범위에 다른 담당자의 작업이나 다음 순서의 티켓은 포함되지 않는다.
+
+1. **작업 시작** · 최신 로컬 위키와 두 브랜치를 확인한다. 티켓 번호별로 코드와 검사를 묶어 커밋한다. 같은 파일을 함께 고쳤다면 다른 담당자의 변경을 보존한다.
+2. **테스트판 적용** · 티켓에 커밋과 배포 주소, 확인한 경로와 남은 점을 적는다. 승인 전에 테스트판이 바뀌면 승인할 변경과 현재 화면의 차이를 확인한다.
+3. **공개 승인 후** · 최신 공개판 위에 승인된 티켓의 커밋만 옮긴다. 미승인 기능에 의존하는지 확인한다. 배포 값은 분리하고 실제로 배포할 코드에서 전체 검사와 관련 기능 검사를 다시 한다.
+4. **완료 처리** · 공개 주소에서 빌드와 동작을 확인하고 테스트판에 이력을 병합한다. [배포 이력](release-history.md#rel-write)과 [검사 기록](sources.md)을 남긴다. 티켓 번호와 원래 링크는 유지하고 상세 내용을 [공개판에 들어간 것](stellar-life-backlog.md#release94)으로 옮긴다. 대기 목록에서 빼고 분담표에는 완료한 공개 번호를 남긴다.
+
+[적용 사례 · T-02](release-history-2026-12.md#public97)
 
 <a id="dev-scenes"></a>
 

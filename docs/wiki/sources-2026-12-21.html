@@ -18,10 +18,71 @@
 <p>배포, QA, 시안, 문서 정리를 무엇으로 확인했는지 적은 기록이다. 새 검증 기록은 이 문서의 해당 날짜 맨 위에 추가한다. 다른 기간은 <a href="sources.html#source-periods">자료 목록과 출처</a>에 있다. 제목을 누르면 본문이 열린다. 문구와 상태 표기는 기록 당시 그대로다.</p>
 <ul>
 <li>기준 날짜: 항목별 표기</li>
-<li>최종 수정일: 2026-12-27</li>
+<li>최종 수정일: 2026-12-28</li>
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
+<h2 id="12월-28일">12월 28일</h2>
+<p><a id="public97"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--공개-97--보관함에서-별-찾기"><span class="heading-date">2026-12-28</span>공개 97 · 보관함에서 별 찾기</h3></summary>
+<p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#t-02">T-02 완료</a> · <a href="#t02-preview">테스트판</a> · <a href="release-history-2026-12.html#public97">공개와 병합</a> · <a href="https://github.com/crazyjamy/dustgame/blob/fe23e13/scripts/check-storage-search.mjs">검색 검사 코드</a></p>
+<ul>
+<li>공개용 커밋 fe23e13에서 npm test <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/tests.txt">1,266건 통과</a>, 실패·건너뜀 0건. npm run test:design:browser <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/design.txt">5개 화면 폭 × 한영 10건 통과</a>. npm run build:web 이후 <a href="https://crazyjamy.github.io/dustgame/">공개 주소</a>의 VERSION.json, index.html, game-52064aec2389937b.mjs, dust-growth.css가 로컬 산출물과 일치했다.</li>
+<li>로컬과 공개 주소에서 격리한 Chrome으로 시작 버튼을 누른 뒤 시험 기록을 사용했다. 320·390px 한국어, 430·1280px 영어에서 4마리 때 검색칸이 없고 5마리부터 나타났다. 20마리에서 ‘달빛’, ‘솔라’ 또는 ‘soLA’, 숫자 2와 #20을 찾았다. 결과 없음, 입력 지우기와 목록 위치 복귀, 상세 닫기, 탭 전환, 배치한 별과 보관한 별의 구분을 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/search.txt">검색 결과</a></li>
+<li>기존 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public97/welcome.txt">T-01 바로가기</a>도 네 폭에서 #22 또는 #4로 정확히 이동했다. 휴대폰 실기기의 한글 조합과 가상 키보드는 확인하지 않았다.</li>
+</ul>
+</details>
+<p><a id="t02-preview"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--t-02--보관함-검색과-목록-위치-복귀"><span class="heading-date">2026-12-28</span>T-02 · 보관함 검색과 목록 위치 복귀</h3></summary>
+<p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#t-02">T-02</a> · <a href="https://github.com/crazyjamy/dustgame/commit/71ee17b6bc2c42cbe3744c4cab332f4fdfbb1427">71ee17b</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/H5avDmBTDB6ph7PkowTB6oTKu2kv">Vercel 성공</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a></p>
+<ul>
+<li>처음 npm test에서 새 모듈 버전 누락과 글자 크기 직접 지정으로 두 건이 실패했다. 같은 버전 주소와 공통 글자 크기를 적용했다. 최종 npm test <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t02/tests.txt">1,280건 통과</a>, 실패·건너뜀 0건. npm run test:design:browser <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t02/design.txt">5개 폭 한영 10건 통과</a>. npm run build:web 결과 game-7d2139ed8123ce50.mjs와 dust-growth.css는 배포 파일과 일치했다. HTML에는 Vercel 스크립트가 덧붙었다.</li>
+<li>로컬과 배포 주소의 격리된 Chrome에서 시작 버튼을 눌렀다. 시험 기록의 보관한 별을 4·5·20마리로 바꿔 보관함에 들어갔다. <a href="https://github.com/crazyjamy/dustgame/blob/71ee17b/scripts/check-storage-search.mjs">검색 검사</a>에서 다섯 마리부터 칸이 나타났다. ‘달빛’, ‘솔라’와 영어 ‘soLA’, 2와 #20, 결과 없음, 지운 뒤 순서와 스크롤 복귀, 상세 열기와 닫기, 탭 전환 후 초기화, 은하계 별 목록 분리를 확인했다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t02/search.txt">검색 결과</a>와 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t02/welcome.txt">T-01 바로가기</a> 모두 320·390px 한국어와 430·1280px 영어 통과. 실제 휴대폰 키보드와 한글 조합 중 조작은 미확인이다. 저장 형식과 공개 96은 유지했다.</li>
+</ul>
+</details>
+<p><a id="public96"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--공개-96--보관함-이동과-스켈레톤-배경"><span class="heading-date">2026-12-28</span>공개 96 · 보관함 이동과 스켈레톤 배경</h3></summary>
+<p>고양이 개발자 제니 · <a href="release-history-2026-12.html#public96">배포와 병합</a> · <a href="#t01-style">테스트판</a> · <a href="design/components.html#arrival">디자인 기준</a> · <a href="https://github.com/crazyjamy/dustgame/blob/ccadbbd/scripts/check-stored-welcome.mjs">검사 코드</a></p>
+<ul>
+<li>공개용 커밋에서 npm test <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/tests.txt">1,264건 통과</a>, 실패와 건너뜀 0건. npm run test:design:browser <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/design.txt">5개 폭 × 한영 통과</a>. npm run build:web 이후 로컬 Python 서버에서 시작 버튼 대기 시간이 초과돼 같은 산출물을 Node로 제공해 다시 검사했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/local.txt">일반 플레이와 DEV 복귀 통과</a>.</li>
+<li><a href="https://crazyjamy.github.io/dustgame/">공개 게임</a>에서 VERSION.json, index.html, game-5a75ec0c7b5baafb.mjs, dust-growth.css가 로컬 빌드와 일치했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/320-actions.png">320px 링크</a>로 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/320-card.png">20번째 카드 #22</a>를 찾았다. 1280px도 #22, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/390-rest.png">390px</a>과 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/430-card.png">430px 동작 줄이기</a>는 같은 종 중 #4로 이동했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/storage.txt">네 폭 검사</a>.</li>
+<li>처음에는 공개판에 없는 DEV 도구를 기다려 시간이 초과됐다. 공개용 검사에서 도구가 숨겨지고 연습 모드가 꺼져 있는지 재확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-public96/normal.txt">일반 플레이</a>에서 첫 이야기 진입과 새로고침 뒤 재화, 도감, 보관 상태 유지를 확인했다. 격리한 Chrome 환경에서 검사했다. 모바일 실기기와 새 소식 실제 적용은 범위 밖이다.</li>
+</ul>
+</details>
+<p><a id="t01-style"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--t-01-보관함-링크와-카드-강조-검사"><span class="heading-date">2026-12-28</span>T-01 보관함 링크와 카드 강조 검사</h3></summary>
+<p>고양이 개발자 제니 · <a href="stellar-life-backlog.html#t-01">T-01</a> · <a href="#t01-preview">이전 검사</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/94c7d110f3e6e8ca3bac12b139ef3d16c8bfe86e">94c7d11</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/vngXuxXC2aQsgBt1zAuRnVnSuyEx">Vercel 성공</a></p>
+<ul>
+<li><a href="design/components.html#comp-buttons">버튼 기준</a>과 <a href="design/color.html#color-use">색 기준</a>에 따라 보상을 연상시키는 금색 테두리를 제거했다. ‘보관함에서 보기’는 공통 상세 링크로 꺾쇠 하나와 44px 터치 높이를 유지한다. ‘첫 이야기 준비하기’는 회색 보조 버튼이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/320-actions.png">320px 화면</a></li>
+<li>카드 안쪽에 옅은 파란 배경을 두고 빛이 약 2초간 한 번 지나가게 했다. 키보드 초점은 별도로 유지한다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/390-rest.png">390px 정지 화면</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/430-card.png">430px 동작 줄이기</a></li>
+<li>로컬 npm test <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/tests.txt">1,278건 통과</a> · npm run test:design:browser <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/design.txt">10건 통과</a>. <a href="https://github.com/crazyjamy/dustgame/blob/94c7d11/scripts/check-stored-welcome.mjs">검사 코드</a>를 로컬과 배포 후 각각 실행했다. 320px(효과 끔)과 1280px에서는 기존 19마리 뒤에 추가된 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/320-card.png">20번째 카드 #22</a>, 390px과 430px에서는 솔라 두 마리 중 #4로 이동했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/storage.txt">배포판 검사</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01-style/play.txt">일반 플레이와 DEV 검사</a></li>
+<li>공개 95 유지. 브라우저에서 화면 폭을 조정해 확인했다. 실기기와 강제 색상 모드는 미확인이다. 다음에는 첫 이야기와 보관함의 동작을 구분하는지, 빛이 멈춘 뒤에도 새 별을 찾는지 관찰한다.</li>
+</ul>
+</details>
+<p><a id="t01-preview"></a></p>
+<details class="history"><summary><h3 id="2026-12-28--t-01-방금-만난-별로-바로-가기"><span class="heading-date">2026-12-28</span>T-01 방금 만난 별로 바로 가기</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 테스트판 승인 · <a href="stellar-life-backlog.html#t-01">티켓과 남은 확인</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/8a9a8450c1fe3e92c0c26591f6bed22dff0ee06d">커밋 8a9a845</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/GjQTJDocnMRyGjs5XYF7qZVUW1tp">Vercel 성공</a></p>
+<ul>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/tests.txt">npm test</a> 1,278개 통과, 실패와 건너뜀 0건. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/design.txt">npm run test:design:browser</a> 한국어·영어 10건 통과. 테스트 주소의 game-fd4d3feb5b32220e.mjs와 dust-growth.css가 npm run build:web 결과와 일치했다.</li>
+<li><a href="https://github.com/crazyjamy/dustgame/blob/8a9a845/scripts/check-stored-welcome.mjs">보관함 이동 검사</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/storage.txt">결과</a>. 390px 한국어와 430px 영어에서 로제타에 이어 솔라를 두 번 만나 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/390-card.png">#3과 #4 중 #4</a>에 금색 테두리와 초점이 생겼다. 430px는 동작 줄이기 조건이다.</li>
+<li>예시 저장 19마리에 새 솔라 한 마리를 더했다. 320px 한국어에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/320-actions.png">첫 이야기와 두 버튼</a>, 첫 이야기를 읽은 1280px 영어에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/1280-actions.png">보관함 버튼만</a> 확인했다. 두 조건 모두 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/320-card.png">스무 번째 카드 #22</a>로 이동했다. 자리 교체와 합치기 창은 열리지 않았고 재접속 뒤 별·배치·재화·도감이 유지됐다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/play.txt">일반·DEV 검사</a>에서 첫 이야기 준비와 DEV 종료 후 일반 저장 유지 확인. 병렬 실행 중 별도 탐험 검사가 첫 진입 버튼에서 시간 초과돼 단독으로 다시 실행했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-28-t01/story.txt">재검사</a>에서 합치기, 첫 이야기, 20초 탐험, 보상 수령과 재접속을 통과했다.</li>
+<li>Chrome 화면 모사와 PC 검사다. 휴대폰 실기기에서 두 버튼을 구별하는지는 아직 확인하지 않았다. 공개 게임은 <a href="release-history-2026-12.html#public95">공개 95</a>를 유지한다.</li>
+</ul>
+</details>
 <h2 id="12월-27일">12월 27일</h2>
+<p><a id="public95"></a></p>
+<details class="history"><summary><h3 id="2026-12-27--공개-95--은하계-전체-환영-검사"><span class="heading-date">2026-12-27</span>공개 95 · 은하계 전체 환영 검사</h3></summary>
+<p>고양이 개발자 제니 · 2026-12-28 정리 · <a href="release-history-2026-12.html#public95">승인과 커밋</a> · <a href="https://github.com/crazyjamy/dustgame/blob/44d0180a1d114e69a7380b34a88acbf347a3866f/web/star-welcome.mjs">환영 코드</a></p>
+<ul>
+<li>npm test 전체 결과는 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/public-tests.txt">공개판</a> 1,264개, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/preview-tests.txt">병합한 테스트판</a> 1,278개 통과다. 실패·건너뜀 모두 0개. 공개판 npm run build:web 성공, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/d95.txt">npm run test:design:browser</a> 한국어·영어 5개 너비씩 통과. 테스트판 개발 중 고정 여백 값 검사 1건을 기존 디자인 토큰으로 수정한 뒤 다시 통과했다.</li>
+<li><a href="https://crazyjamy.github.io/dustgame/">공개 게임</a>의 index.html, VERSION.json, game-d626fe8a95bb9a89.mjs, dust-growth.css가 배포 당시 로컬 공개 빌드와 바이트 단위로 일치했다. 12월 28일에도 공개 빌드와 두 원격 브랜치의 커밋을 대조했다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/crowd95.cjs">참여 수 검사</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/live95c.txt">결과</a>. 기존 별 1·2·5·11·20마리에서 새 별까지 2·3·6·12·21마리의 반응 상태를 확인했다. 이동한 기존 별은 각각 1·2·1·0·2마리였다. 11마리는 동작 줄이기 조건이었다. 1마리 외에는 격리된 브라우저에 예시 저장을 넣었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/visit95-2.png">320px 보관행</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/visit95-20.png">1280px 스무 마리</a>.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/public95.cjs">공개판 일반 플레이</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/live95r.txt">결과</a>. 한국어 320·390px, 영어 430·1280px에서 로제타 첫 발견, 솔라 중복과 보관 안내, 첫 이야기 준비, 다시 불러온 별·재화·배치를 확인했다. 390px에서 인사 중 터치, 320·1280px에서 메뉴 전환도 확인했다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/trip97.cjs">이야기와 귀환 검사</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/live95t.txt">결과</a>. 솔라 합치기, 첫 이야기, 20초 탐험, 보상 수령 뒤 재접속해 읽은 기록과 재화가 유지되고 중복 수령되지 않음을 확인했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/verify97.cjs">테스트판 일반·DEV 검사</a>에서도 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/p95r.txt">일반 기록 복원</a>을 확인했다.</li>
+<li>검사 스크립트는 Playwright 모듈 경로를 저장소 기준으로 바꿔 보관했다. 실행할 때 첫 인수로 배포 주소를 끝의 /까지 넣는다. Chrome 화면 모사 결과이며 휴대폰 실기기, 앱, 20마리 초과 성능은 미확인이다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-27-public95/source/done95-2.png">작은 화면에서 보관 안내와 별빛 창가가 가까운 장면</a>은 실기기에서 다시 확인한다.</li>
+</ul>
+</details>
 <p><a id="backlog94"></a></p>
 <details class="history"><summary><h3 id="2026-12-27--차기-기획-백로그와-공개-94-코드-대조"><span class="heading-date">2026-12-27</span>차기 기획 백로그와 공개 94 코드 대조</h3></summary>
 <p>고양이 개발자 제니 · <a href="stellar-life-backlog.html">정리한 문서</a> · 기준 커밋 <a href="https://github.com/crazyjamy/dustgame/commit/6d7beb8f961ee5bcd05b17abb2afdf46a70db5fe">6d7beb8</a></p>
@@ -3669,7 +3730,7 @@
 <p>공개 59에서는 기본 성장 날 0/60이었고, 일상 날 21/60이 별빛 창가와 겹쳤다. 공개 60 실서버를 새 Chrome 프로필로 한영 6개 화면 크기에서 열었다(일반 화면 96). 잘림·넘침·작은 버튼·안전 영역·단어 분리 0건, 페이지 오류도 없었다. 공개 58 실서버 측정과 비교해 새로 생긴 겹침은 없다.</p>
 </details>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#12월-27일">12월 27일</a></li><li><a href="#12월-26일">12월 26일</a></li><li class="nav-date">2026-12-26</li><li><a href="#2026-12-26--11-10-공개판-첫-적용-범위-제안">11-10 공개판 첫 적용 범위 제안</a></li><li><a href="#2026-12-26--11-9-그날의-인사-다시-보기">11-9 그날의 인사 다시 보기</a></li><li><a href="#2026-12-26--11-8-돌아온-솔라의-인사">11-8 돌아온 솔라의 인사</a></li><li><a href="#2026-12-26--11-7-먼저-자란-솔라의-놀이">11-7 먼저 자란 솔라의 놀이</a></li><li><a href="#12월-25일">12월 25일</a></li><li><a href="#12월-24일">12월 24일</a></li><li><a href="#12월-23일">12월 23일</a></li><li><a href="#12월-22일">12월 22일</a></li><li><a href="#12월-21일">12월 21일</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#12월-28일">12월 28일</a></li><li><a href="#12월-27일">12월 27일</a></li><li><a href="#12월-26일">12월 26일</a></li><li class="nav-date">2026-12-26</li><li><a href="#2026-12-26--11-10-공개판-첫-적용-범위-제안">11-10 공개판 첫 적용 범위 제안</a></li><li><a href="#2026-12-26--11-9-그날의-인사-다시-보기">11-9 그날의 인사 다시 보기</a></li><li><a href="#2026-12-26--11-8-돌아온-솔라의-인사">11-8 돌아온 솔라의 인사</a></li><li><a href="#2026-12-26--11-7-먼저-자란-솔라의-놀이">11-7 먼저 자란 솔라의 놀이</a></li><li><a href="#12월-25일">12월 25일</a></li><li><a href="#12월-24일">12월 24일</a></li><li><a href="#12월-23일">12월 23일</a></li><li><a href="#12월-22일">12월 22일</a></li><li><a href="#12월-21일">12월 21일</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>

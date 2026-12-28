@@ -8,8 +8,8 @@
 
 버튼, 카드, 이야기 목록, 팝업을 새로 만들거나 고칠 때 보는 기준이다. 화면마다 무엇을 보여 줄지는 [화면별 기준](screens.md), 색과 간격 값은 [토큰](tokens.md)을 따른다.
 
-- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
-- 최종 수정일: 2026-12-26
+- 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87) · 배경 강조는 [공개 96](../release-history-2026-12.md#public96)
+- 최종 수정일: 2026-12-28
 - 출처: 게임 저장소의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/820ffaa/COMPONENT-GUIDE.md)와 공개판 코드 · [대조 기록](../sources-2026-12-21.md#design86)
 
 <a id="current-preview"></a>
@@ -17,7 +17,7 @@
 | 만들 것 | 이동 | 게임 코드 |
 | --- | --- | --- |
 | 버튼 | [색과 크기](#comp-buttons) · [카드 하단 버튼](#card-footer-action) | [action-surfaces.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/action-surfaces.css) |
-| 카드와 목록 | [표면과 글자 역할](#comp-cards) · [펼치기](#comp-records) | [card-surfaces.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css) |
+| 카드와 목록 | [표면과 글자 역할](#comp-cards) · [스켈레톤 배경](#arrival) · [펼치기](#comp-records) | [card-surfaces.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css) |
 | 이야기 | [목록과 읽기 화면](#comp-story) | [story-timeline.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-timeline.mjs) · [story-reader-controls.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-reader-controls.mjs) |
 | 엽서, 단서, 도안, 필터 | [공통 렌더러](#journal-components) | [journal-components.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/journal-components.mjs) |
 | 탭과 입력 | [탭, 필터, 키보드](#comp-tabs) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
@@ -119,6 +119,25 @@
 - 받을 보상, 완료, 선택, 엽서 원화는 각자의 상태 색을 유지한다. 공통 테두리로 덮지 않는다.
 - 누를 수 있는 카드와 행은 올리면 `--color-surface-hover`, 누르면 `--color-surface-pressed`와 95%로 반응한다. 행이 하나뿐인 묶음은 묶음 전체가 함께 줄어든다.
 - 8px 이상 움직이거나 스크롤하면 누름을 푼다. 잠김, 비활성, 선택, 현재, 완료 항목은 반응하지 않는다.
+
+<a id="arrival"></a>
+
+### 새 소식과 카드 강조 · 스켈레톤 배경
+
+[새 소식과 별 카드로 직접 재생](../../docs/design-examples/index.html#ex-arrival) · [보관함 적용 화면](../../raw/2026-12-28-public96/390-rest.png) · [공개 96 CSS](https://github.com/crazyjamy/dustgame/blob/ccadbbd/web/dust-growth.css)
+
+목록에서 지금 봐야 할 항목 하나를 안내할 때 쓴다. 처음부터 제목과 내용, 버튼을 보여 주고 배경에만 빛을 한 번 흘린다. 플레이어가 늦게 보더라도 옅은 파란 바탕과 제목으로 대상을 찾을 수 있어야 한다.
+
+| 장면 | 시작과 종료 |
+| --- | --- |
+| 보관함 · 공개 적용 | ‘보관함에서 보기’로 이동한 직후 방금 만난 별 한 장을 강조한다. 같은 종은 별 번호로 구분한다. 일반 진입 때는 재생하지 않는다. |
+| 새 소식 · 활용 예 | 새 글이 여러 개면 안내 링크가 가리킨 글 하나에 쓴다. 읽은 뒤에는 기본 배경으로 돌린다. 읽음 여부는 글자로도 표시한다. |
+| 다른 카드 · 활용 예 | 목록 밖에서 특정 카드로 건너온 경우에 쓴다. 정렬이나 스크롤 때마다 재생하지 않는다. |
+
+- **바탕** · 기본 행동색 `--color-action-primary` 14%를 투명색과 섞는다. 모서리는 `--radius-button` 12px이다. 금색 테두리와 보상 표시는 쓰지 않는다.
+- **빛** · 105° 그라데이션의 35%와 65% 지점은 투명하게, 가운데는 `--color-action-primary-hover` 10%로 둔다. 너비 300% 배경을 100%에서 0%로 움직인다. `--motion-story-shimmer` 2초와 `--motion-easing-standard`를 사용해 한 번만 재생한다.
+- **조작** · 배경은 내용 뒤에 두고 터치를 받지 않는다. 카드 크기와 버튼 위치를 유지한다. 키보드 초점 테두리는 따로 보인다.
+- **접근성** · 동작 줄이기나 간단한 효과 설정에서는 빛을 멈춘다. 투명도 줄이기에서는 단색 표면을, 강제 색상에서는 시스템 강조선을 쓴다. [검사 기록](../sources-2026-12-21.md#public96)
 
 <a id="completed-cards"></a>
 

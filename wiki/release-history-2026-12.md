@@ -10,10 +10,40 @@
 공개판에 올린 변경의 커밋, 빌드, 검사, 테스트판 병합을 배포별로 적는다. 무엇이 언제 바뀌었는지는 [배포 이력](release-history.md)의 목록에서 먼저 찾는다. 제목을 누르면 본문이 열린다.
 
 - 기준 날짜: 항목별 표기. ‘현재’, ‘최신 공개’, ‘미확인’은 기록 당시의 상태다.
-- 최종 수정일: 2026-12-27
+- 최종 수정일: 2026-12-28
 - 출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 [배포 이력](release-history.md)에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 [11월 배포 기록](release-history-2026-11.md)에 있다.
 
 ## 12월 21일부터
+
+<a id="public97"></a>
+
+### 2026-12-28 · 공개 97 · 보관함에서 별 찾기
+
+프로젝트 담당자가 [T-02](stellar-life-backlog.md#t-02)를 테스트판에서 확인하고 공개를 승인했다. 보관한 별이 다섯 마리 이상이면 이름·별명·번호로 찾을 수 있다. 저장 형식, 보상과 별의 순서는 유지했다.
+
+- 테스트판 [71ee17b](https://github.com/crazyjamy/dustgame/commit/71ee17b)을 [a44fce3](https://github.com/crazyjamy/dustgame/commit/a44fce3)으로 옮겼다. 공개 전용 모듈 주소와 캐시, 버전은 [fe23e13](https://github.com/crazyjamy/dustgame/commit/fe23e1379edc3feeefc049780657ea7c18a06dcf)으로 분리했다.
+- [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52202506403) · 1.13.81-a44fce31-public.97 · [공개 화면 검사](sources-2026-12-21.md#public97)
+- 테스트판에 [9b9610b](https://github.com/crazyjamy/dustgame/commit/9b9610b)으로 병합했다. 71ee17b과 파일 차이가 없다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/EhrHRmwCFeVpATEaRyeueR1ra9r3)
+
+<a id="public96"></a>
+
+### 2026-12-28 · 공개 96 · 방금 보관한 별로 이동
+
+프로젝트 담당자가 [T-01](stellar-life-backlog.md#t-01) 테스트판의 링크와 배경을 확인하고 공개를 승인했다. 환영 안내에서 같은 종의 별도 번호로 찾아간다. 새 소식은 [디자인 활용 예](design/components.md#arrival)로 남겼다. 저장과 보상은 그대로다.
+
+- 테스트판 [8a9a845](https://github.com/crazyjamy/dustgame/commit/8a9a845)와 [94c7d11](https://github.com/crazyjamy/dustgame/commit/94c7d11)을 각각 [1b693c8](https://github.com/crazyjamy/dustgame/commit/1b693c8)과 [08426e4](https://github.com/crazyjamy/dustgame/commit/08426e4)로 옮겼다. 공개 캐시와 버전은 [ccadbbd](https://github.com/crazyjamy/dustgame/commit/ccadbbd7d2a772cc8a4a13f0362ae6049892cbf3)에 분리했다.
+- [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52200437687) · 1.13.81-08426e4d-public.96 · [공개 화면 검사](sources-2026-12-21.md#public96)
+- 테스트판에 [bb9bcb0](https://github.com/crazyjamy/dustgame/commit/bb9bcb0)으로 병합했다. 테스트판 캐시와 버전을 유지했고 94c7d11과 파일 차이가 없다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/8PeyUz4KAdJ9vJVFJha3hRJwMygy)
+
+<a id="public95"></a>
+
+### 2026-12-27 · 공개 95 · 은하계에서 함께 맞이하는 새 별
+
+프로젝트 담당자가 테스트판을 확인한 뒤 전체 환영 연출의 공개를 승인했다. [공개 94](#public94)에서 두 별을 중앙에 확대해 보여 주던 장면을 바꿨다. [별 만나기](dust-growth.md#growth-meet)에서 같은 공간의 친구들이 각자 반응하고 최대 두 마리가 다가온다. 발견·보관 안내, 성장, 보상과 저장 형식은 유지했다.
+
+- 테스트 [8296b98](https://github.com/crazyjamy/dustgame/commit/8296b982c9ae8c3c81ad6223aba533b9e78d8b12) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/ADEEpqzvF7iyPLfXURb9GkPzvMfQ). 검증한 변경만 git cherry-pick -x로 [c447f18](https://github.com/crazyjamy/dustgame/commit/c447f181a687402b53fec94f1009e1c988b7e788)에 옮겼다. 공개판 캐시와 빌드는 [44d0180](https://github.com/crazyjamy/dustgame/commit/44d0180a1d114e69a7380b34a88acbf347a3866f)로 분리했다.
+- [GitHub Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52103429142) · [1.13.81-c447f181-public.95](../raw/2026-12-27-public95/source/VERSION.json) · [공개 화면과 저장 검사](sources-2026-12-21.md#public95).
+- 테스트판 병합 [4f151a9](https://github.com/crazyjamy/dustgame/commit/4f151a937803c44c58b6622ca47bf23961c41e56) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/nnjqZSuAFEe2qsaSqaur5cqmBiWF). 테스트판의 빌드와 캐시를 유지했고 병합 전후 파일이 같다.
 
 <a id="public94"></a>
 

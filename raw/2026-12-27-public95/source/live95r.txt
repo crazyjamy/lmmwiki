@@ -1,0 +1,13 @@
+390 pop 반가워, #2 로제타! 첫 발견 · 도감 2/50
+320 pop 반가워, #2 로제타! 첫 발견 · 도감 2/50
+tap 1 1
+430 pop Hello, #2 Rosetta! First discovery · Collection 2/50
+1280 pop Hello, #2 Rosetta! First discovery · Collection 2/50
+430 daily Hello, #3 Sola! 2 of this kind · Collection 2/50 Heading to storage · Gold production paused
+320 daily 반가워, #3 솔라! 같은 종 2마리 · 도감 2/50 인사 후 보관함으로 · 골드 생산 멈춤
+390 daily 반가워, #3 솔라! 같은 종 2마리 · 도감 2/50 인사 후 보관함으로 · 골드 생산 멈춤
+1280 daily Hello, #3 Sola! 2 of this kind · Collection 2/50 Heading to storage · Gold production paused
+430 PASS
+320 PASS
+390 PASS
+1280 PASS
