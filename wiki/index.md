@@ -237,6 +237,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
+
 - 2026-12-28 · 겹친 별이 한마디 하고 비켜서는 [T-20](stellar-life-backlog.md#t-20)을 테스트판에 적용하고 [대사 50종](star-scoot-lines.md)을 정리했다. 공개 승인 전이다.
 
 - 2026-12-28 · [공개 97 · T-02](stellar-life-backlog.md#t-02)를 완료하고 [티켓별 공개 절차](save-release.md#ticket-release)를 정리했다. 이제 보관한 별이 다섯 마리 이상이면 이름, 별명, 번호로 찾을 수 있다.

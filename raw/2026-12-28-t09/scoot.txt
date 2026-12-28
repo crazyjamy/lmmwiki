@@ -1,0 +1,15 @@
+320 gap 38 tappable 1 → 2
+PASS pair320
+390 gap 38 tappable 1 → 2
+PASS pair390
+430 gap 36 tappable 1 → 2
+PASS pair430en
+1280 gap 43 tappable 1 → 2
+PASS pair1280en
+PASS reduced
+PASS press
+PASS young
+PASS home
+PASS placement
+dense moved 1 tappable centers 26 → 27
+PASS dense
