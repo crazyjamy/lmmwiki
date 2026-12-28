@@ -241,11 +241,11 @@
 
 ## 최근 업데이트
 
+- 2026-12-28 · [T-10 완료 기록](stellar-life-backlog.md#t-10)과 [자동 놀이 공통 정책](dust-growth.md#growth-auto-play)을 정리했다. 빛 놀이와 설치물 놀이의 순서와 대기 시간을 함께 볼 수 있다.
+
 - 2026-12-28 · [T-22 원정 보낼 별 고르기](stellar-life-backlog.md#t-22)를 차기 기획 백로그에 더했다. 서울·먼 하늘 원정 전에 보낼 별을 보고 바꾸는 안이며 승인 전이다.
 
 - 2026-12-28 · [공개 101](release-history-2026-12.md#public101)에서 [두 별이 빛을 주고받는다](dust-growth.md#growth-light). [별 50종의 반응](stellar-life-backlog.md#t-10)과 [검사](sources-2026-12-21.md#public101)를 기록했다.
-
-- 2026-12-28 · [T-10 테스트판](stellar-life-backlog.md#t-10)에서 별마다 자신의 색으로 빛을 보내고 표정과 몸짓으로 답한다. 두 놀이가 모두 가능할 때는 첫 장면을 무작위로 고른다.
 
 - 2026-12-28 · [공개 100](release-history-2026-12.md#public100)에 [설치물 놀이](dust-growth.md#growth-play)를 넣었다. [두 별이 빛을 주고받는 장면](stellar-life-backlog.md#t-10)은 테스트판에서 확인할 수 있다.
 
@@ -260,14 +260,5 @@
 - 2026-12-28 · [T-09 테스트판](stellar-life-backlog.md#t-09)에서 행성 고리를 좋아하는 별이 가까이 있으면 고리를 한 바퀴 탈 수 있다.
 
 - 2026-12-28 · [공개 97 · T-02](stellar-life-backlog.md#t-02)를 완료하고 [티켓별 공개 절차](save-release.md#ticket-release)를 정리했다. 이제 보관한 별이 다섯 마리 이상이면 이름, 별명, 번호로 찾을 수 있다.
-
-- 2026-12-28 · [공개 96 · T-01](stellar-life-backlog.md#t-01)과 [스켈레톤 배경 가이드](design/components.md#arrival)를 추가했다. ‘보관함에서 보기’를 누르면 방금 만난 별의 카드로 이동하고 배경에 빛이 한 번 지나간다.
-
-- 2026-12-28 · [공개 95 전체 환영](release-history-2026-12.md#public95)과 [화면 검사](sources-2026-12-21.md#public95)를 정리했다. 새 별이 태어나면 같은 공간의 별들이 확대 없이 인사한다.
-- 2026-12-27 · 차기 기획 연구를 하나씩 골라 진행할 수 있는 [티켓 21장](stellar-life-backlog.md#backlog-next)으로 다시 묶었다.
-- 2026-12-27 · [차기 기획 백로그](stellar-life-backlog.md)를 공개 94와 대조해 공개된 것, 다음 후보, 보류로 나누고 이전 내용을 [단계별 기록](stellar-life-backlog-history.md)으로 옮겼다.
-- 2026-12-27 · [공개 94](release-history-2026-12.md#public94)에서 가까운 친구가 은하계 안에서 새 별을 맞이한다.
-- 2026-12-27 · [12-6 스무 마리 보관함](stellar-life-backlog-history.md#thread-12-6)에서 이름과 몸짓으로 별을 찾고 초상화로 다시 인사한다.
-- 2026-12-27 · [12-5 나만의 인사](stellar-life-backlog-history.md#thread-12-5)에서 보관한 별의 몸짓을 다시 보고 첫 마중을 확인할 수 있다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

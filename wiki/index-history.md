@@ -17,8 +17,19 @@
 
 ## 날짜별 소식
 
+### 12월 28일
+
+- 2026-12-28 · [T-10 테스트판](stellar-life-backlog.md#t-10)에서 별마다 자신의 색으로 빛을 보내고 표정과 몸짓으로 답한다. 두 놀이가 모두 가능할 때는 첫 장면을 무작위로 고른다.
+- 2026-12-28 · [공개 96 · T-01](stellar-life-backlog.md#t-01)과 [스켈레톤 배경 가이드](design/components.md#arrival)를 추가했다. ‘보관함에서 보기’를 누르면 방금 만난 별의 카드로 이동하고 배경에 빛이 한 번 지나간다.
+- 2026-12-28 · [공개 95 전체 환영](release-history-2026-12.md#public95)과 [화면 검사](sources-2026-12-21.md#public95)를 정리했다. 새 별이 태어나면 같은 공간의 별들이 확대 없이 인사한다.
+
 ### 12월 27일
 
+- 2026-12-27 · 차기 기획 연구를 하나씩 골라 진행할 수 있는 [티켓 21장](stellar-life-backlog.md#backlog-next)으로 다시 묶었다.
+- 2026-12-27 · [차기 기획 백로그](stellar-life-backlog.md)를 공개 94와 대조해 공개된 것, 다음 후보, 보류로 나누고 이전 내용을 [단계별 기록](stellar-life-backlog-history.md)으로 옮겼다.
+- 2026-12-27 · [공개 94](release-history-2026-12.md#public94)에서 가까운 친구가 은하계 안에서 새 별을 맞이한다.
+- 2026-12-27 · [12-6 스무 마리 보관함](stellar-life-backlog-history.md#thread-12-6)에서 이름과 몸짓으로 별을 찾고 초상화로 다시 인사한다.
+- 2026-12-27 · [12-5 나만의 인사](stellar-life-backlog-history.md#thread-12-5)에서 보관한 별의 몸짓을 다시 보고 첫 마중을 확인할 수 있다.
 - 2026-12-27 · [12-4 보관함에서 다시 찾기](stellar-life-backlog-history.md#thread-12-4)에서 같은 종 중 방금 만난 친구의 카드로 바로 연결했다.
 - 2026-12-27 · [12-3 테스트판](stellar-life-backlog-history.md#thread-12-3)에 가까운 친구가 은하계 안에서 직접 인사하는 연출을 반영했다.
 - 2026-12-27 · [12-2 로컬 시안](stellar-life-backlog-history.md#thread-12-2)에서 가까운 별이 새 친구에게 다가와 인사한다.
