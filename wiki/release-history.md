@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-28 · 공개 102
+- 기준 날짜: 2026-12-28 · 공개 103
 - 최종 수정일: 2026-12-28
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [103](release-history-2026-12.md#public103) | 별명 팝업 버튼, 영어 이름표, 좁은 화면 설치물 카드 디자인 수정(QA-032·037~040) | 12-28 · [9b6551e](https://github.com/crazyjamy/dustgame/commit/9b6551ee49acb41d5e65b4827598dc20c6ab2af8) |
 | [102](release-history-2026-12.md#public102) | 별마다 다른 인사, 처음 반겨 준 별 기억하기 | 12-28 · [a00de43](https://github.com/crazyjamy/dustgame/commit/a00de43d6286f44b7ecc62b8352ca4c24b6a2def) |
 | [101](release-history-2026-12.md#public101) | 두 별이 자기 색으로 빛을 주고받고 표정으로 답하기 | 12-28 · [103a3ee](https://github.com/crazyjamy/dustgame/commit/103a3eea6a4ccf299730f73da2220ef4dec8aa7b) |
 | [100](release-history-2026-12.md#public100) | 별 50종이 설치물 23종에서 놀기 | 12-28 · [d29c4bb](https://github.com/crazyjamy/dustgame/commit/d29c4bbcfb9edab2f5eab4ba9928dacbc8ab9157) |

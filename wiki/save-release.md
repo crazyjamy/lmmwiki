@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-28 · [공개 102](release-history-2026-12.md#public102) · [T-11 공개 검사](sources-2026-12-21.md#public102)
+- 기준 날짜: 2026-12-28 · [공개 103](release-history-2026-12.md#public103) · [디자인 수정 공개 검사](sources-2026-12-21.md#public103)
 - 최종 수정일: 2026-12-28
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,8 +30,8 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 102 · a00de43](https://github.com/crazyjamy/dustgame/commit/a00de43d6286f44b7ecc62b8352ca4c24b6a2def)<br>1.13.81-e0d3cd41-public.102 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [505187e · 공개 102 병합](https://github.com/crazyjamy/dustgame/commit/505187e) · 디자인 수정(QA-032·037~040) 테스트 중 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 103 · 9b6551e](https://github.com/crazyjamy/dustgame/commit/9b6551ee49acb41d5e65b4827598dc20c6ab2af8)<br>1.13.81-deb943c8-public.103 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [e42a7cc · 공개 103 병합](https://github.com/crazyjamy/dustgame/commit/e42a7cc) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.

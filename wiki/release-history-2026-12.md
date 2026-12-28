@@ -15,13 +15,23 @@
 
 ## 12월 21일부터
 
+<a id="public103"></a>
+
+### 2026-12-28 · 공개 103 · 별명 팝업과 설치물 카드 디자인 수정
+
+프로젝트 담당자 승인으로 [QA-032·QA-037~040](qa-2026-12.md) 수정을 공개했다. 별명 팝업 버튼 크기, 영어 화면의 골드·반짝이 이름표, 좁은 화면 설치물 카드의 줄바꿈과 책 아이콘 크기를 고쳤다. 화면 표시만 바뀌고 저장 형식은 그대로다. [검사](sources-2026-12-21.md#public103)
+
+- 테스트판 8126dc4를 [공개 102 위에 옮겼다](https://github.com/crazyjamy/dustgame/commit/deb943c89063aa0f1e2ae8d7bfbd73c0c0bf3073). `dust-growth.css`의 별명 입력 규칙은 공개판에 이미 있어 QA-039 한 줄만 더했다.
+- [공개 버전과 캐시 9b6551e](https://github.com/crazyjamy/dustgame/commit/9b6551ee49acb41d5e65b4827598dc20c6ab2af8) · 1.13.81-deb943c8-public.103 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52227687342). `galaxy-theme-4.css`·`dust-growth.css`·진입 모듈 주소를 바꿨다.
+- [e42a7cc](https://github.com/crazyjamy/dustgame/commit/e42a7cc)로 테스트판에 병합했다. 테스트판 파일은 그대로다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/HXM2K8gpV7cqR5idcXA2aZ4g3LdX)
+
 <a id="public102"></a>
 
 ### 2026-12-28 · 공개 102 · 별마다 다른 인사
 
 프로젝트 담당자 승인으로 [T-11](stellar-life-backlog.md#t-11)을 공개했다. 같은 종도 별마다 다르게 인사하고, 처음 반겨 준 별이 상세에 남는다. [공개 규칙](dust-growth.md#growth-greeting) · [검사](sources-2026-12-21.md#public102)
 
-- 테스트판 01bc116을 [공개 101 위에 옮겼다](https://github.com/crazyjamy/dustgame/compare/103a3ee...e0d3cd414e01db9870fcdd9794ee3b3521c70920). 테스트 중인 QA-032·037~040 수정은 넣지 않았다. 별 저장에 인사(`greeting`)와 첫 마중(`metBy`)이 더해진다. 옛 저장도 그대로 불러온다.
+- 테스트판 01bc116을 [공개 101 위에 옮겼다](https://github.com/crazyjamy/dustgame/compare/103a3ee...e0d3cd414e01db9870fcdd9794ee3b3521c70920). 테스트 중이던 QA-032·037~040 수정은 넣지 않고 [공개 103](#public103)에 따로 올렸다. 별 저장에 인사(`greeting`)와 첫 마중(`metBy`)이 더해진다. 옛 저장도 그대로 불러온다.
 - [공개 버전과 캐시 a00de43](https://github.com/crazyjamy/dustgame/commit/a00de43d6286f44b7ecc62b8352ca4c24b6a2def) · 1.13.81-e0d3cd41-public.102 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52227162640)
 - [505187e](https://github.com/crazyjamy/dustgame/commit/505187e)로 테스트판에 병합했다. 50종 검사 스크립트만 더했고 게임 파일은 그대로다. [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/CF25qycc62ZuBxixzF7Efki5ujtC)
 
