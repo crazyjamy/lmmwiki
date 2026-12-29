@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public125"></a>
+
+### 2026-12-29 · 공개 125 · 합치기 ‘취소’ 크기와 탄생 슬롯 비켜 서기
+
+프로젝트 담당자 승인으로 [QA-043](qa-2026-12.md#closed-qa-043-2026-12-29)과 [QA-044](qa-2026-12.md#closed-qa-044-2026-12-29)의 수정을 공개했다. [검사](sources-2026-12-21.md#public125)
+
+- 은하계 합치기 창의 ‘취소’가 44×44px이 되고, 창이 열린 동안 하단 메뉴가 숨는다. 은하계 탄생 슬롯은 놓인 설치물이나 다른 슬롯과 겹치면 가까운 빈자리로 비켜 선다. 저장과 보상은 바꾸지 않았다.
+- 테스트판 [f49b5e4](https://github.com/crazyjamy/dustgame/commit/f49b5e4)를 `git cherry-pick -x`로 옮겼다([007bac8](https://github.com/crazyjamy/dustgame/commit/007bac8)). 파일을 불러오는 줄이 겹쳐 공개판 값을 유지하고, 새 모듈은 공개판 주소 문자열로 불렀다.
+- [공개 버전과 캐시 c086f49](https://github.com/crazyjamy/dustgame/commit/c086f49) · 1.13.81-007bac8f-public.125 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52455267997)
+- [1aaab52](https://github.com/crazyjamy/dustgame/commit/1aaab52)로 공개 125의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public124"></a>
 
 ### 2026-12-29 · 공개 124 · 엽서를 보낸 별 기억하기
