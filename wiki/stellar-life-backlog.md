@@ -8,7 +8,7 @@
 
 앞으로 게임에 넣으면 좋을 기획을 쌓아 두는 곳이다. 공개된 기획은 확정된 정책으로 보고 따로 모은다.
 
-- 기준 날짜: 2026-12-29 · [공개 119](release-history-2026-12.md#public119)
+- 기준 날짜: 2026-12-29 · [공개 120](release-history-2026-12.md#public120)
 - 최종 수정일: 2026-12-29
 - 출처: 2026-12-29 프로젝트 담당자 요청 · [공개된 기획의 작업 기록](stellar-life-backlog-released-history.md) · [단계별 기록](stellar-life-backlog-history.md) · [공개 94 코드 대조](sources-2026-12-21.md#backlog94) · [기획 자료와 검토 범위](sources-2026-12-21.md#stellar-life-20261224)
 
@@ -39,7 +39,7 @@
 | <a id="t-23"></a>**별 도감과 은하계 탄생** `확인 필요`<br>T-23 · [기록](stellar-life-backlog-released-history.md#done-t-23) | 도감은 번호순 네 칸이다. 새 별은 은하계의 빛에서 바로 태어나고, 재료를 한두 가지만 놓아도 만난다. 은하계만 가득 차면 새 별은 보관함으로 간다고 나리가 알린다([공개 119](release-history-2026-12.md#public119)). [별 만나기](dust-growth.md#growth-meet) · [모은 별 화면](design/screens.md#screen-collection) | [공개 107](release-history-2026-12.md#public107) | 작은 빛이 재료를 놓는 곳인 줄 알아보는가. 재료를 채워 주어도 새 별을 만나는 설렘이 남는가 |
 | <a id="t-22"></a>**원정 보낼 별과 별자리 고르기** `확인 필요`<br>T-22 · [기록](stellar-life-backlog-released-history.md#done-t-22) | 출발 전에 보낼 별과 갈 수 있는 곳, 시간을 보여 준다. 별자리는 그림으로 고르고, 보내기를 눌러야 떠난다. [원정 규칙](currency-adventure.md#economy-send) | [공개 104](release-history-2026-12.md#public104) | 큰 별자리 그림이 고르고 싶게 하는가. 누를 일이 하나 늘어 번거롭지 않은가 |
 | <a id="t-11"></a>**별마다 다른 인사** `확인 필요`<br>T-11 · [기록](stellar-life-backlog-released-history.md#done-t-11) | 모든 별이 여섯 가지 인사 중 하나를 갖는다. 같은 종은 여섯 마리까지 겹치지 않는다. 처음 반겨 준 별도 기억한다. [인사 규칙](dust-growth.md#growth-greeting) | [공개 102](release-history-2026-12.md#public102) | 인사만 보고 내 별을 찾는 게 재미있는가. 며칠 뒤에도 기억나는가 |
-| <a id="t-10"></a>**빛 주고받기 놀이** `확인 필요`<br>T-10 · [기록](stellar-life-backlog-released-history.md#done-t-10) | 가까운 두 별이 자기 색으로 빛을 주고받는다. 자동으로만 시작하고 보상은 없다. [빛 놀이 규칙](dust-growth.md#growth-light) | [공개 101](release-history-2026-12.md#public101) | 빛을 수령 보상으로 오해하지 않는가 |
+| <a id="t-10"></a>**빛 주고받기 놀이** `확인 필요`<br>T-10 · [기록](stellar-life-backlog-released-history.md#done-t-10) | 가까운 두 별이 자기 색으로 빛을 주고받는다. 이웃이 없으면 화면 안에서 가장 가까운 별과 한다([공개 120](release-history-2026-12.md#public120)). 자동으로만 시작하고 보상은 없다. [빛 놀이 규칙](dust-growth.md#growth-light) | [공개 101](release-history-2026-12.md#public101) | 빛을 수령 보상으로 오해하지 않는가 |
 | <a id="t-09"></a>**설치물에서 놀기** `확인 필요`<br>T-09 · [기록](stellar-life-backlog-released-history.md#done-t-09) | 설치물 23종에서 가까운 별이 논다. 자동 놀이는 한 번에 한 장면, 시작 간격은 최소 2분이다. 비용과 보상은 없다. [설치물 놀이](dust-growth.md#growth-play) · [자동 놀이 공통 정책](dust-growth.md#growth-auto-play) | [공개 100](release-history-2026-12.md#public100) | 30초 안에 놀이를 알아보는가. 5분 동안 거슬리지 않는가. 배치하기나 별 누르기와 부딪치지 않는가 |
 | <a id="t-03"></a>**별명 추천받기**<br>T-03 · [기록](stellar-life-backlog-released-history.md#done-t-03) | 추천은 입력칸만 채운다. 저장을 눌러야 별명이 바뀐다. [별명 규칙](dust-growth.md#growth-name) | [공개 99](release-history-2026-12.md#public99) | 없음 |
 | <a id="t-20"></a>**겹친 별 비켜서기**<br>T-20 · [기록](stellar-life-backlog-released-history.md#done-t-20) | 별이 겹치면 한 마리가 옆으로 비켜선다. 저장된 자리는 바꾸지 않는다. [비켜서기 규칙](dust-growth.md#growth-scoot) | [공개 98](release-history-2026-12.md#public98) | 없음 |

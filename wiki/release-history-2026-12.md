@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public120"></a>
+
+### 2026-12-29 · 공개 120 · 떨어져 지내는 별도 빛 주고받기
+
+프로젝트 담당자 승인으로 [빛 주고받기](dust-growth.md#growth-light)가 나오지 않던 [QA-042](qa-2026-12.md#closed-qa-042-2026-12-29)를 공개판에서 고쳤다. 가까운 이웃이 없으면 화면 안의 가장 가까운 별과 거리 30까지 빛을 주고받는다. [검사](sources-2026-12-21.md#public120)
+
+- 약 10초 뒤 시작, 2분 쉼, 설치물 놀이와 번갈아 나오는 규칙은 그대로다. 저장 형식과 친구 기록도 바꾸지 않았다.
+- 테스트판 [78b7c43](https://github.com/crazyjamy/dustgame/commit/78b7c43)을 `git cherry-pick -x`로 옮겼다([7040cbd](https://github.com/crazyjamy/dustgame/commit/7040cbd)). 충돌은 없었다.
+- [공개 버전과 캐시 71bbb19](https://github.com/crazyjamy/dustgame/commit/71bbb19) · 1.13.81-7040cbd1-public.120 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52439025385)
+- [679b252](https://github.com/crazyjamy/dustgame/commit/679b252)으로 공개 120의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public119"></a>
 
 ### 2026-12-29 · 공개 119 · 은하계만 찼을 때 나리의 안내
