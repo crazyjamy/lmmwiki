@@ -19,7 +19,7 @@
 
 ## 차기 기획
 
-[13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [13-1 현행 분석부터](stellar-life-roadmap.md#life-13-1). 구현 승인 전.
+[13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-1 현행 분석부터](stellar-life-roadmap.md#life-13-1). 구현 승인 전.
 
 T-14는 테스트판에서 공개 승인을 기다린다. 나머지 세 장은 승인 전이며 진행할 것은 티켓 번호로 고른다.
 
@@ -170,13 +170,15 @@ T-14는 테스트판에서 공개 승인을 기다린다. 나머지 세 장은 �
 
 ## 최근 업데이트
 
+- 2026-12-29 · [차기 기획 13단계 상위 개발 원칙](stellar-life-roadmap.md#life-reduction)을 승인된 방향으로 반영했다. 신규 기능보다 정리·제거·통합 및 검증 우선.
 - 2026-12-29 · [QA-045·046 배포판 검사](sources-2026-12-21.md#play1229)에서 별 중앙을 눌렀을 때 열리는 창과 상점 보상 버튼 색을 확인했다.
 - 2026-12-29 · 테스트판에서 탐험에서 돌아온 별을 [친구가 반긴다](stellar-life-backlog.md#t-14). [테스트판 검증](sources-2026-12-21.md#t14)
 - 2026-12-29 · [차기 기획 13단계](stellar-life-roadmap.md)를 등록했다. 기존 자율 행동과 부담 없는 돌봄의 중복 대조·검증 계획이며 구현 전이다.
-
 - 2026-12-29 · [공개 127](release-history-2026-12.md#public127)에서 별빛 창가와 별 선택 창, 상점의 겹치는 버튼과 정보 팝업을 줄였다.
 - 2026-12-29 · [공개 126](release-history-2026-12.md#public126)에서 [처음 인사한 두 별](dust-growth.md#growth-reunion)이 다시 만나 한마디씩 나눈다.
-- 2026-12-29 · 이 문서의 [차기 기획](stellar-life-backlog.md#backlog-next)에 아직 게임에 없는 기획만 남기고, 지난 시안은 [지난 소식](index-history.md#previous-plans)으로 옮겼다.
+- 2026-12-29 · 이 문서의 [차기 기획](stellar-life-backlog.md#backlog-next)에 아직 게임에 없는 기획만 남기고, 지난 시안은 
+
+[지난 소식](index-history.md#previous-plans)으로 옮겼다.
 - 2026-12-29 · [공개 125](release-history-2026-12.md#public125)에서 합치기 창 ‘취소’를 44px로 키우고 은하계 탄생 슬롯이 설치물을 비켜 서게 했다([QA-043·044](qa-2026-12.md#closed-qa-043-2026-12-29)).
 - 2026-12-29 · [공개판 사용감 11건](open-questions-history.md#review124)을 모두 이상 없음으로 정리했다.
 
