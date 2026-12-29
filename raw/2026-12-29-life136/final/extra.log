@@ -1,0 +1,8 @@
+320 ko double 10
+claim 1 고마움 받기 · ✧ 4
+after double 10 [ '1' ] 반짝이 4개를 받았어요. <summary class="ui-disclosure-summary"><span class="guide-symbol"><svg class="ui-icon" data-icon="sp
+PASS []
+390 en keyboard 10
+claim 1 Collect thank-you gift · ✧ 4
+after keyboard 10 [ '1' ] Collected 4 sparkles. <summary class="ui-disclosure-summary"><span class="guide-symbol"><svg class="ui-icon icon-playing"
+PASS []

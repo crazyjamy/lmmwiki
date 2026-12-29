@@ -1,0 +1,13 @@
+dense PASS
+reduced PASS
+tap PASS
+ko390 너 온 날, 내가 제일 빨랐지! (12px) / 응, 그날 인사 기억해. (12px)
+ko390 PASS
+en320 I was the quickest, the day you came! (12px) / Yes, I remember that hello. (12px)
+en320 PASS
+small I said hello first, the day you came. (12px) / Sleepy… but I remember that day. (12px)
+small PASS
+once 너 온 날, 내가 제일 빨랐지! (12px) / 응! 네가 제일 먼저 왔어. (12px)
+ko1280 너 온 날, 내가 제일 빨랐지! (12px) / 응! 네가 제일 먼저 왔어. (12px)
+ko1280 PASS
+once PASS

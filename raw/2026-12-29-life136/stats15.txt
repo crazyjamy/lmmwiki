@@ -1,0 +1,14 @@
+12 duration 902.09 errors [] frames 54082 p50 p95 max 16.7 16.7 83.4 long 0
+samples 901 hidden 0 visible 4 motion 4 zero 0.0
+turns 22 uids 4 roles {'light-friend': 22, 'plant': 11, 'rug': 11, 'windchime': 11} times [10.7, 52.7, 94.7, 136.7, 178.7, 220.7, 262.7, 304.7, 346.7, 388.7, 430.7, 472.7, 514.7, 556.7, 598.7, 640.7, 682.7, 724.7, 766.7, 808.7, 850.7, 892.7]
+animations start60median end60median min max 64.0 58.0 50 80
+DOM start60median end60median min max 1200.0 1215.0 1142 1253
+heap bytes start60median end60median min max 10574489.5 11265090.5 9871270 12642329
+sparkles start60median end60median min max 6.0 6.0 6 6
+30 duration 902.18 errors [] frames 54085 p50 p95 max 16.7 16.7 100 long 0
+samples 901 hidden 0 visible 10 motion 10 zero 0.0
+turns 22 uids 7 roles {'light-friend': 44} times [10.7, 52.7, 94.7, 136.7, 178.7, 220.7, 262.7, 304.7, 346.7, 388.7, 430.7, 472.7, 514.7, 556.7, 598.7, 640.7, 682.7, 724.7, 766.7, 808.7, 850.7, 892.7]
+animations start60median end60median min max 102.0 105.5 88 120
+DOM start60median end60median min max 2165.0 2184.0 2063 2210
+heap bytes start60median end60median min max 10728246.0 11227435.5 9887779 12420682
+sparkles start60median end60median min max 6.0 6.0 6 6

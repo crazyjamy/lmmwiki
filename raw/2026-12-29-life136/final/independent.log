@@ -1,0 +1,30 @@
+390 ko fast 10
+done 390 ko fast 12 0 1669 [["반짝이 3개를 받았어요.","status","polite",null,127.015625,244.96875,0],["반짝이 3개를 받았어요.","status","polite",null,127.015625,244.96875,0]] 1
+reload PASS []
+320 en fail 10
+failure Could not save. Check your storage and try again. 6 10
+ax [
+  '  - button "Sparkles and materials": "9"',
+  '    - status',
+  '- status: Collected 3 sparkles.'
+]
+done 320 en fail 12 0 2524 [["Collected 3 sparkles.","status","polite",null,90.65625,211.328125,0],["Collected 3 sparkles.","status","polite",null,90.65625,211.328125,0]] 1
+reload PASS []
+320 ko reduced 10 고마움 받기 · ✧ 3
+ax [
+  '      - button "고마움 받기 · ✧ 3"',
+  '      - button "고마움 받기 · ✧ 3"',
+  '      - button "고마움 받기 · ✧ 3"',
+  '      - button "고마움 받기 · ✧ 3"',
+  '- status: 반짝이 3개를 받았어요.'
+]
+done 320 ko reduced 12 0 1398 [["반짝이 3개를 받았어요.","status","polite",null,92.015625,209.96875,0],["반짝이 3개를 받았어요.","status","polite",null,92.015625,209.96875,0]] 1
+reload PASS []
+390 en simple 10 Collect thank-you gift · ✧ 3
+ax [
+  '  - button "Sparkles and materials": "9"',
+  '    - status',
+  '- status: Collected 3 sparkles.'
+]
+done 390 en simple 12 0 1480 [["Collected 3 sparkles.","status","polite",null,125.65625,246.328125,0],["Collected 3 sparkles.","status","polite",null,125.65625,246.328125,0]] 1
+reload PASS []

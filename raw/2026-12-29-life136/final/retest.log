@@ -1,0 +1,16 @@
+320 ko reduced 10 고마움 받기 · ✧ 3
+targets 320 ko reduced [{"uid":"2","x":135.0625,"y":329.90625,"hit":true,"over":false,"under":false},{"uid":"3","x":135.0625,"y":474.078125,"hit":true,"over":false,"under":false}] 반짝이 3개를 받았어요.
+tapped 3 12 8
+dismiss PASS []
+320 ko normal 10
+targets 320 ko normal [{"uid":"2","x":135.0625,"y":329.90625,"hit":true,"over":false,"under":false},{"uid":"3","x":135.0625,"y":474.078125,"hit":true,"over":false,"under":false}] 반짝이 3개를 받았어요.
+tapped 3 12 8
+dismiss PASS []
+320 en normal 10
+targets 320 en normal [{"uid":"2","x":163.796875,"y":330.703125,"hit":true,"over":false,"under":false},{"uid":"3","x":163.796875,"y":474.671875,"hit":true,"over":false,"under":false}] Collected 3 sparkles.
+tapped 3 12 8
+dismiss PASS []
+390 ko normal 10
+targets 390 ko normal [{"uid":"2","x":135.0625,"y":683.734375,"hit":true,"over":false,"under":false},{"uid":"3","x":135.0625,"y":805.515625,"hit":true,"over":false,"under":false}] 반짝이 3개를 받았어요.
+390 en normal 10
+targets 390 en normal [{"uid":"2","x":163.796875,"y":683.53125,"hit":true,"over":false,"under":false},{"uid":"3","x":163.796875,"y":805.109375,"hit":true,"over":false,"under":false}] Collected 3 sparkles.
