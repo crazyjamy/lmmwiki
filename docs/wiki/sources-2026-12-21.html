@@ -22,6 +22,17 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-29일">12월 29일</h2>
+<p><a id="public123"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--공개-123--별의-부탁과-자동-놀이"><span class="heading-date">2026-12-29</span>공개 123 · 별의 부탁과 자동 놀이</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 승인 · <a href="release-history-2026-12.html#public123">공개 123</a> · <a href="#wish-play">테스트판 부탁</a> · <a href="#parallel-play">테스트판 자동 놀이</a> · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a></p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/actions/runs/52452664274">공개 배포</a> 성공 · <a href="https://github.com/crazyjamy/dustgame/commit/329644a2df1955b10e5477428ca775e461938dfb">329644a</a> · <code>1.13.81-d458dd33-public.123</code>. 공개 주소의 VERSION.json과 실행 파일을 확인했다. 로컬 <code>npm run build:web</code>과 공개 <code>game-bd09c5513ccc27c3.mjs</code>의 SHA-256이 일치했다.</li>
+<li><code>npm test</code> 공개판 1,356개 통과. 테스트판 병합 준비본은 1,372개 통과했다. T-18 추가 후 최신 테스트판에 다시 병합한 <a href="https://github.com/crazyjamy/dustgame/commit/5e6906d56126b42baceca3447f47273365a8c164">5e6906d</a>는 1,377개 통과했다. 모두 실패 0개, 건너뜀 0개. <a href="https://vercel.com/star-1fcf/dustgame-web/8Hn5yxyYFHCRWZ8z5kjaY1j6dyDr">Vercel success</a> · 기존 테스트판과 파일 차이 없음.</li>
+<li><code>node scripts/check-wish-play.mjs https://crazyjamy.github.io/dustgame/</code> 통과. 일반 시작 → 나리 → 오늘의 부탁 → 행성 고리 놀이 → 고마움 받기 → 새로고침. 375px 한국어에서 다른 화면으로 이동, 390px 한국어에서 보관한 고리 설치, 1280px 영어에서 제자리 놀이를 확인했다. 320px 영어 동작 줄이기와 414px 한국어 시각 효과 끄기를 포함해 반짝이 3개씩 한 번만 지급했다.</li>
+<li><code>node scripts/check-parallel-play.mjs https://crazyjamy.github.io/dustgame/</code> 통과. 320px 한국어에서 가까운 한 장면, 375px 영어에서 설치물과 빛 놀이, 1280px 영어에서 빛 놀이 두 장면, 390px 한국어에서 설치물 놀이 두 장면을 확인했다. 나리를 열면 두 장면이 멈췄다. 390px에서 자동 놀이 시작 간격은 41.789초였고 두 별의 부탁 완료만 저장됐다. 반짝이와 위치는 그대로였다.</li>
+<li>Chrome 격리 환경에서 테스트용 기록을 사용했다. 공개판 DEV, 실물 단말과 모든 조합은 확인하지 않았다. 공개 범위는 웹 게임이다.</li>
+</ul>
+</details>
 <p><a id="public122"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--공개-122--나리에서-목표-이어-보기와-귀환-뒤-별-선택"><span class="heading-date">2026-12-29</span>공개 122 · 나리에서 목표 이어 보기와 귀환 뒤 별 선택</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 승인 · <a href="release-history-2026-12.html#public122">공개 122</a> · <a href="#t07-t05">테스트판 검사</a> · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a></p>

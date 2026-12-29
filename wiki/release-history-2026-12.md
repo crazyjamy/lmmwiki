@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public123"></a>
+
+### 2026-12-29 · 공개 123 · 별의 부탁과 자동 놀이
+
+프로젝트 담당자 승인으로 [나리의 오늘의 부탁](nari-missions.md#nari-wishes)과 [자동 놀이](dust-growth.md#growth-auto-play) 1~3단계를 공개했다. [공개 검사](sources-2026-12-21.md#public123)
+
+- `git cherry-pick -x`로 [c48edd6](https://github.com/crazyjamy/dustgame/commit/c48edd6) → [45eebf3](https://github.com/crazyjamy/dustgame/commit/45eebf3), [c02aa1c](https://github.com/crazyjamy/dustgame/commit/c02aa1c) → [d458dd3](https://github.com/crazyjamy/dustgame/commit/d458dd3) 순서로 옮겼다. 공개 122의 나리 목표 유지와 공개판 모듈 주소를 보존했다.
+- [329644a](https://github.com/crazyjamy/dustgame/commit/329644a2df1955b10e5477428ca775e461938dfb) · 1.13.81-d458dd33-public.123 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52452664274)
+- [5e6906d](https://github.com/crazyjamy/dustgame/commit/5e6906d56126b42baceca3447f47273365a8c164)에서 공개 이력을 테스트판에 병합했다. 테스트판 엽서를 포함해 기존 테스트판 파일은 유지했다.
+
 <a id="public122"></a>
 
 ### 2026-12-29 · 공개 122 · 나리에서 목표 이어 보기와 귀환 뒤 별 선택
