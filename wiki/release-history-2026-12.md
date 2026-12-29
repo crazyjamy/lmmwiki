@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public126"></a>
+
+### 2026-12-29 · 공개 126 · 처음 인사한 두 별의 재회
+
+프로젝트 담당자 승인으로 [T-13](stellar-life-backlog-released-history.md#done-t-13)을 공개했다. [검사](sources-2026-12-21.md#public126)
+
+- 태어난 날 처음 반겨 준 별과 같은 화면에 있으면 둘이 다가가 한마디씩 나누고 제자리로 돌아간다. 빛 주고받기와 설치물 놀이는 그대로다. 저장과 보상은 바꾸지 않았다. [규칙](dust-growth.md#growth-reunion)
+- 테스트판 [cecd667](https://github.com/crazyjamy/dustgame/commit/cecd667)을 옮겼다([e6df02f](https://github.com/crazyjamy/dustgame/commit/e6df02f)). 파일을 불러오는 줄과 DEV 장면 목록이 겹쳐 공개판 값을 유지하고 T-13 항목만 더했다. 테스트판의 다른 기능은 넣지 않았다.
+- [공개 버전과 캐시 3a55f4d](https://github.com/crazyjamy/dustgame/commit/3a55f4d) · 1.13.81-e6df02f0-public.126 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52460501408)
+- [35fcbf8](https://github.com/crazyjamy/dustgame/commit/35fcbf8)로 공개 126의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public125"></a>
 
 ### 2026-12-29 · 공개 125 · 합치기 ‘취소’ 크기와 탄생 슬롯 비켜 서기
