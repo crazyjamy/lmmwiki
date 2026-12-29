@@ -10,10 +10,21 @@
 공개판에 올린 변경의 커밋, 빌드, 검사, 테스트판 병합을 배포별로 적는다. 무엇이 언제 바뀌었는지는 [배포 이력](release-history.md)의 목록에서 먼저 찾는다. 제목을 누르면 본문이 열린다.
 
 - 기준 날짜: 항목별 표기. ‘현재’, ‘최신 공개’, ‘미확인’은 기록 당시의 상태다.
-- 최종 수정일: 2026-12-28
+- 최종 수정일: 2026-12-29
 - 출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 [배포 이력](release-history.md)에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 [11월 배포 기록](release-history-2026-11.md)에 있다.
 
 ## 12월 21일부터
+
+<a id="public118"></a>
+
+### 2026-12-29 · 공개 118 · 수첩과 탐험 일지의 날짜를 가볍게
+
+프로젝트 담당자 요청과 승인으로 [생활 수첩](design/screens.md#screen-journal)과 루미의 탐험 수첩에 있는 탐험 일지의 날짜 굵기를 700에서 400으로 낮췄다. 날짜가 제목과 같은 굵기라 내용보다 먼저 읽혔다. [검사](sources-2026-12-21.md#public118)
+
+- 글자 크기 12px과 보조 글자색은 그대로다. 탐험 일지 날짜의 줄 높이는 1.6에서 기준값 1.5로 맞췄다.
+- 테스트판 [ffcf58c](https://github.com/crazyjamy/dustgame/commit/ffcf58c), [aa9a111](https://github.com/crazyjamy/dustgame/commit/aa9a111)을 `git cherry-pick -x`로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 스타일만 바뀌어 게임 파일은 공개 117과 같다.
+- [공개 버전과 캐시 02b5ab8](https://github.com/crazyjamy/dustgame/commit/02b5ab8) · 1.13.81-bddb859e-public.118 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52430258586)
+- [64efb5d](https://github.com/crazyjamy/dustgame/commit/64efb5d)로 공개 118의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
 
 <a id="public117"></a>
 

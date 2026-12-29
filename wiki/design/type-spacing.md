@@ -9,7 +9,7 @@
 무엇을 먼저 읽게 할지, 글자와 간격을 어떻게 고를지 정한 현재 기준.
 
 - 기준 날짜: 2026-12-26 · [공개 88](../release-history-2026-12.md#public88)
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-29
 - 출처: 공개판 [토큰 선언](https://github.com/crazyjamy/dustgame/blob/c9ca23b/web/color-tokens.css) · [카드 글자 역할](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
@@ -82,7 +82,7 @@
 
 | 토큰 | 쓰는 곳 |
 | --- | --- |
-| `regular` 400 | 본문, 설명 |
+| `regular` 400 | 본문, 설명, 기록을 묶는 날짜([공개 118](../release-history-2026-12.md#public118)) |
 | `medium` 500 | 별의 말, 가벼운 강조 |
 | `semibold` 600 | 재화와 보상 수량, 작은 이름 |
 | `bold` 700 | 구역과 카드 제목, 팝업 제목, 고른 탭 |
