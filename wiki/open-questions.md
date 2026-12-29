@@ -60,7 +60,6 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 | 2026-12-25 | 특정 종의 단서를 맞췄을 때 탐험 후 조합을 이어 가고, 해당 종을 만나면 발견 안내를 마치는 흐름을 검토한다. | [8-1 발견 주기](stellar-life-backlog-history.md#thread-8-1) · [공개 84 비교](sources-2026-12-21.md#stellar-8-1) | 검토 대기 |
 | 2026-12-24 | 수집·별자리·나리 임무·모험·엽서를 유지하면서 소수 육성 시안의 교감과 행동을 연결한다. 기존 공간의 화면 밀집과 기기 부하를 따로 측정하고 보유 제한 없이 개선할 수 있는지 검토한다. | [5-11 종합 판단](stellar-life-backlog-history.md#thread-5-11) · [차기 백로그](stellar-life-backlog.md) · [실험 자료](sources-2026-12-21.md#stellar-playtest) · [전체 근거](open-questions-history.md#proposal-refs) | 검토 대기 |
 | 2026-12-24 | 한 은하계에서 소수의 별과 생활하고, 방문과 도감을 통해 다른 종을 만나며 반복 돌봄 부담을 줄이는 안을 검토한다. 현행 정책은 유지한다. | [차기 백로그](stellar-life-backlog.md) · [비교 자료](sources-2026-12-21.md#stellar-life-20261224) | 검토 대기 |
-| 2026-12-21 | Lv.100 이후 남는 골드와 반짝이로 생산량과 도감 완성에 영향이 없는 영구 외형을 선택 구매할 수 있게 한다. `확인 필요` | [12-21 balance · UX-cand-2](sources-2026-12-21.md#play1221-input) · [부탁 보상 추정](sources-2026-12-21.md#balance1221-extra) | 검토 대기 |
 
 <a id="oq-decide"></a>
 
