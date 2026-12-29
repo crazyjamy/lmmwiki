@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources-2026-12-11.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources-2026-12-11.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 0건</strong> · P0 0건 · P1 0건 · P2 0건 · 점검 계획 0건 · 누적 해결 기록 49건</p>
-<p><strong>번호 찾기</strong> · <a href="#qa-months">2026년 12월 해결 49건</a> · <strong>다음 번호 QA-047</strong></p>
+<p><strong>진행 2건</strong> · P0 0건 · P1 0건 · P2 2건 · 점검 계획 0건 · 누적 해결 기록 49건</p>
+<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-047</a> · <a href="#issues">QA-048</a> · <a href="#qa-months">2026년 12월 해결 49건</a> · <strong>다음 번호 QA-049</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -38,6 +38,18 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>QA-047</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-29 <a href="stellar-life-roadmap.html#life-13-1">13-1 검토</a> 중 발견, 프로젝트 담당자 요청으로 등록. 첫 탐험에서 별이 돌아오면 나리는 “별이 돌아왔어요. 선물을 확인해요!”라고 하는데 버튼 이름은 ‘별 자리 정하기’로 나온다. 누르면 귀환 보상 화면으로 제대로 간다. 은하계 Lv.1에서 별 두 마리로 자리가 찬 채 첫 이야기 전에 탐험을 보내면 생긴다. 공개 129 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa047/nari-ko-390.png">한국어 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa047/nari-en-320.png">영어 320</a>에서 재현했다. 기대는 <a href="nari-missions.html#nari-first">첫 귀환 안내</a>에 맞는 ‘귀환 보상 보기’다. <code>nari-journey.mjs</code>가 자리가 찼는지를 첫 이야기 안내뿐 아니라 첫 탐험 안내에도 적용해 생긴다. 고친 뒤 탐험 보내기, 기다리기, 귀환 세 단계의 버튼 이름을 한영으로 확인한다.</td>
+</tr>
+<tr>
+<td>QA-048</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-29 <a href="stellar-life-roadmap.html#life-13-1">13-1 검토</a> 중 발견, 프로젝트 담당자 요청으로 등록. 생활 수첩의 두 별 첫 만남 문장이 “프리즘성와 중력파”처럼 조사가 틀린다. 받침으로 끝나는 27종이 앞에 오면 생긴다. 공개 129 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa048/journal-ko-390.png">한국어 390</a>에서 재현했다. 영어는 해당하지 않는다. 기대는 “프리즘성과 중력파”다. <code>dust-life.mjs</code>가 이름 뒤에 ‘와’를 고정해 붙인다. 이미 저장된 문장도 바르게 보여야 하고, 예전 기록을 후일담과 묶는 처리가 ‘와’로 이름을 나누므로 함께 확인한다.</td>
+</tr>
 </tbody>
 </table></div>
 <p><a id="plans"></a></p>
