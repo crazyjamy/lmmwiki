@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="public131"></a>
+
+### 2026-12-29 · 공개 131 · 화면 정리 4~6과 첫 만남 안내
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [공개 131](release-history-2026-12.md#public131)을 기록했다. [은하계 홈](design/screens.md#screen-home), [처음 안내](design/components.md#first-visit-guide), [나리 배지](nari-missions.md)의 현행 기준을 고쳤다. [검사](sources-2026-12-21.md#public131)
+
 <a id="public130"></a>
 
 ### 2026-12-29 · 공개 130 · 휴대폰 별 움직임과 QA-047·048 해결

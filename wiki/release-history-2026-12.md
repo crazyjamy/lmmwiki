@@ -15,6 +15,21 @@
 
 ## 12월 21일부터
 
+<a id="public131"></a>
+
+### 2026-12-29 · 공개 131 · 화면 정리 4~6과 첫 만남 안내
+
+프로젝트 담당자 승인으로 별과 은하계가 먼저 보이게 홈을 정리하고, 처음 하는 사람을 위한 안내를 공개했다. [검사](sources-2026-12-21.md#public131)
+
+- **나리** · 받을 보상이 있으면 숫자 대신 노란 점으로 알린다. 개수는 화면 읽기 이름에 남는다.
+- **별 선택 창** · 보관 버튼을 빼고 별 상세의 ‘보관하기’로 모았다. 합칠 짝이 없으면 합치기를 강조하지 않는다. [기준](design/screens.md#screen-home)
+- **홈의 별** · 별 그림을 1.25배로 키우고 탄생 빛은 약하게 했다. 만날 별이 정해졌거나 나리가 부를 때는 원래 밝기다.
+- **‘랜덤으로 만나기’ 글자** · 홈에서 빼고 빛만 둔다. 화면 읽기 이름과 도움말은 그대로다.
+- **첫 만남 안내** · 첫 별을 만나기 전에만 빛을 밝히고 ‘빛을 눌러 새 별 만나기’를 보인다. 첫날 안내 2쪽 문구도 지금 화면에 맞췄다. [기준](design/components.md#first-visit-guide)
+- 테스트판 [6e2c844](https://github.com/crazyjamy/dustgame/commit/6e2c844), [58f0220](https://github.com/crazyjamy/dustgame/commit/58f0220), [d53b9d7](https://github.com/crazyjamy/dustgame/commit/d53b9d7)를 옮겼다([3a5e557](https://github.com/crazyjamy/dustgame/commit/3a5e557)까지 4건, 마지막은 검사 스크립트). 먼저 올라간 공개 130 위에 얹었고 저장 형식은 바꾸지 않았다.
+- [공개 버전과 캐시 b14db76](https://github.com/crazyjamy/dustgame/commit/b14db76) · 1.13.81-3a5e5576-public.131 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52476055863)
+- [99a5c05](https://github.com/crazyjamy/dustgame/commit/99a5c05)로 공개 131의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public130"></a>
 
 ### 2026-12-29 · 공개 130 · 휴대폰에서 계속 움직이는 별과 안내 문구 수정
