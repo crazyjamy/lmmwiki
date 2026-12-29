@@ -243,6 +243,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · 테스트판에서 [오늘의 부탁](nari-missions.md#nari-wishes)을 누르면 좋아하는 설치물에서 놀고 고마움을 받을 수 있다. [테스트판 검증](sources-2026-12-21.md#wish-play)
+
 - 2026-12-29 · [공개 120](release-history-2026-12.md#public120)에서 별이 많거나 떨어져 있어도 [빛을 주고받게](dust-growth.md#growth-light) 했다.
 
 - 2026-12-29 · [공개 119](release-history-2026-12.md#public119)에서 은하계만 가득 찼을 때 [나리](nari-missions.md)가 새 별은 보관함에서 지낸다고 알리게 했다.
@@ -260,11 +262,5 @@
 - 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
 
 - 2026-12-28 · [공개 114](release-history-2026-12.md#public114)에서 [모은 별](design/screens.md#screen-collection)의 네 탭을 정리하고 추억 앨범을 작은 엽서로 바꿨다.
-
-- 2026-12-28 · [공개 113 한 은하계](release-history-2026-12.md#public113)의 [기획·검증 자료와 다음 점검](stellar-life-backlog-released-history.md#t24-11)을 추가했다.
-
-- 2026-12-28 · [공개 112](release-history-2026-12.md#public112)에서 작은 화면의 [토스트](design/components.md#comp-feedback)와 별 말풍선이 겹치지 않게 했다.
-
-- 2026-12-28 · [T-24 한 은하계 구현 승인안](stellar-life-backlog-released-history.md#t24-9)에 공개 106과 T-23 테스트판의 만석·조합·기존 저장 검사 결과를 정리했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
