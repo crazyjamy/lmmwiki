@@ -15,6 +15,19 @@
 
 ## 12월 21일부터
 
+<a id="public133"></a>
+
+### 2026-12-29 · 공개 133 · 합치기 창과 은하계 성장 정리, 넓은 알림
+
+프로젝트 담당자 승인으로 [QA-043](qa-2026-12.md#closed-qa-043-2026-12-29) 재발과 [QA-049](qa-2026-12.md#closed-qa-049-2026-12-29)의 수정, 휴대폰 알림의 폭 변경을 공개했다. [검사](sources-2026-12-21.md#public133)
+
+- **합치기 창** · iOS 앱에서도 창이 열린 동안 하단 메뉴를 숨긴다. ‘보관함 살펴보기’와 ‘탄생 재료 고르기’를 나란히 두고 공통 버튼 색과 크기를 쓴다.
+- **은하계 성장** · 접히는 행도 다른 행과 같은 올림과 누름 반응을 쓴다. 여백, 구분선, 화살표를 통일하고 카드 안의 이중 카드를 없앴다.
+- **알림** · 700px 이하에서는 화면 폭을 쓰고 나리와 배치 버튼 줄 위에 뜬다. 넓은 화면은 글 길이에 맞추는 [공개 111](#public111) 기준 그대로다.
+- 테스트판 [c3d7796](https://github.com/crazyjamy/dustgame/commit/c3d7796)을 [121e9a2](https://github.com/crazyjamy/dustgame/commit/121e9a2)로 옮겼다. 스타일 파일을 불러오는 줄이 겹쳐 공개판 값에 새 표시만 더했다.
+- [공개 버전과 캐시 24afc97](https://github.com/crazyjamy/dustgame/commit/24afc97) · 1.13.81-121e9a26-public.133 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52501222072)
+- [ef7cb43](https://github.com/crazyjamy/dustgame/commit/ef7cb43)으로 공개 133의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public132"></a>
 
 ### 2026-12-29 · 공개 132 · 나리의 고마움 연속 수령

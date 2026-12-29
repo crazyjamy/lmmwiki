@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-29 · 공개 132
+- 기준 날짜: 2026-12-29 · 공개 133
 - 최종 수정일: 2026-12-29
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [133](release-history-2026-12.md#public133) | 합치기 창을 가리던 iOS 메뉴 숨김과 버튼 정리, 은하계 성장 행 통일, 휴대폰 알림을 화면 폭으로(QA-043·049) | 12-29 · [24afc97](https://github.com/crazyjamy/dustgame/commit/24afc97) |
 | [132](release-history-2026-12.md#public132) | 나리의 고마움을 작은 알림으로 표시해 연속 수령 가능 | 12-29 · [6014a09](https://github.com/crazyjamy/dustgame/commit/6014a09) |
 | [131](release-history-2026-12.md#public131) | 홈의 별 1.25배, 나리 점, 별 선택 창 정리, 첫 별을 만나기 전 탄생 빛 안내 | 12-29 · [b14db76](https://github.com/crazyjamy/dustgame/commit/b14db76) |
 | [130](release-history-2026-12.md#public130) | 휴대폰 한 구역 12마리까지 별이 계속 움직임, 첫 탐험 버튼 이름과 수첩 조사(QA-047·048) | 12-29 · [c4a33be](https://github.com/crazyjamy/dustgame/commit/c4a33be) |
