@@ -22,6 +22,19 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-29일">12월 29일</h2>
+<p><a id="life-density"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--13-2-멈춤-기준-비교"><span class="heading-date">2026-12-29</span>13-2 멈춤 기준 비교</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> <a href="https://github.com/crazyjamy/dustgame/commit/073575d">073575d</a> · Vercel 성공 · <code>npm test</code> 1,403건 통과, 실패 0 · 공개판은 129 그대로다.</p>
+<ul>
+<li><strong>방법</strong> 한국어 390px, 자동 배치 저장, 조작 없이 약 1분. 1초마다 화면 안 별의 몸 위치와 크기를 재서 움직인 별을 셌다. 12·30마리의 전은 직전 커밋 58f0220을 로컬에서, 후는 배포판에서 쟀다. 27마리는 별 크기 1.25배가 들어오기 전 테스트판(2f13981) 위에서 전후를 로컬로 쟀다.</li>
+<li><strong>화면</strong> <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-life-13-2/compare-12.png">12마리 전후</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-life-13-2/compare-30.png">30마리 전후</a></li>
+<li><strong>다른 마릿수(후)</strong> 9마리 8.4, 10마리 3.6, 50마리 0.8마리. 50마리는 한 화면에 17마리라 멈춤을 유지한다.</li>
+<li><strong>성능</strong> 전후 모두 프레임 간격 중간값 16.7ms, 95백분위 16.7~16.8ms. 별에서 실행 중인 애니메이션은 12마리 10.5 → 26.8개, 27마리 13.7 → 60.6개로 늘었다.</li>
+<li><strong>경계</strong> 28마리와 폭 600px 이상은 예전처럼 멈춘다. 27마리에서 화면 안 별 9마리의 중앙을 누르는 자리는 모두 자기 별이었다. 동작 줄이기를 켜면 모두 멈춘다. 가로로 옮기는 중에는 화면 끝에 걸친 별 두 마리쯤이 멈춰 보인다.</li>
+<li><strong>30마리도 움직이게 하면</strong> 배포하지 않은 로컬 실험(2f13981 기준)에서 초당 9.4마리가 움직이고 애니메이션은 72.7개, 프레임 간격은 같았다.</li>
+<li><strong>확인하지 않은 것</strong> 실기기 성능과 발열, 직접 꾸민 배치, 1분보다 긴 관찰, 영어 화면. 이 변경에는 문구가 없다.</li>
+</ul>
+</details>
 <p><a id="life-review"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--차기-기획-13-1-두-분석-대조"><span class="heading-date">2026-12-29</span>차기 기획 13-1 두 분석 대조</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청 · <a href="stellar-life-roadmap.html#life-13-1">통합 판단</a> · 아래 두 분석은 공개 128 당시의 독립 의견이다. 이후 변경과 승인 상태는 로드맵을 따른다.</p>
