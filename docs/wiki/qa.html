@@ -21,8 +21,8 @@
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources-2026-12-11.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources-2026-12-11.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 0건</strong> · P0 0건 · P1 0건 · P2 0건 · 점검 계획 0건 · 누적 해결 기록 45건</p>
-<p><strong>번호 찾기</strong> · <a href="#qa-months">2026년 12월 해결 45건</a> · <strong>다음 번호 QA-043</strong></p>
+<p><strong>진행 2건</strong> · P0 0건 · P1 0건 · P2 2건 · 점검 계획 0건 · 누적 해결 기록 45건</p>
+<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-043</a> · <a href="#issues">QA-044</a> · <a href="#qa-months">2026년 12월 해결 45건</a> · <strong>다음 번호 QA-045</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -38,6 +38,18 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>QA-043</td>
+<td>P2 · UI</td>
+<td>수정 중</td>
+<td>2026-12-29 정기 디자인 검사에서 발견, 프로젝트 담당자 요청으로 등록. 은하계 안 합치기 창 오른쪽 위 ‘취소’가 글자 크기만큼만 눌린다. 공개 122 로컬 DEV ‘합치기 직전’ 한국어 20×26px, 영어 34×26px, PC 높이 28px. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa043/before-ko-320.jpg">한국어 320</a> · PC 1280에서는 창이 하단 메뉴 가운데만 덮어 ‘Shop’이 ‘op’로 보인다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa043/before-en-1280.jpg">영어 1280</a> · 기대는 <a href="design/components.html#comp-basics">누르는 영역 44px부터</a>. 공개 113 한 은하계부터 생겼다. <a href="qa-2026-12.html#closed-qa-039-2026-12-28">QA-039</a>와 같은 유형이지만 다른 버튼이다. ‘취소’를 44px로 키우고, 팝업처럼 창이 열린 동안 하단 메뉴를 숨겨 테스트판에서 확인한다.</td>
+</tr>
+<tr>
+<td>QA-044</td>
+<td>P2 · UI</td>
+<td>수정 중</td>
+<td>2026-12-29 정기 디자인 검사에서 발견, 프로젝트 담당자 요청으로 등록. 은하계 탄생의 ‘희귀도 재료 고르기’ 슬롯(44×44)이 태양풍 감지기 가운데를 덮어, 감지기를 누르면 이야기 대신 재료 고르기가 열린다. 공개 122 로컬 DEV ‘오늘의 손님 · Lv.30’ 한국어 320×568·375×667에서 감지기 9점 중 3·5점만 감지기가 눌렸고 390 이상은 겹치지 않았다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa044/before-ko-320.jpg">한국어 320</a> · 공개 107 탄생 슬롯부터 생겼다. <a href="qa-2026-12.html#closed-qa-022-2026-12-22">QA-022</a>와 같은 증상이지만 다른 요소다. 슬롯이 놓인 설치물과 겹치면 겹치지 않는 가까운 자리로 비켜 서게 해 테스트판에서 확인한다.</td>
+</tr>
 </tbody>
 </table></div>
 <p><a id="plans"></a></p>
