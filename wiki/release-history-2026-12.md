@@ -15,6 +15,22 @@
 
 ## 12월 21일부터
 
+<a id="public122"></a>
+
+### 2026-12-29 · 공개 122 · 나리에서 목표 이어 보기와 귀환 뒤 별 선택
+
+프로젝트 담당자 승인으로 [나리의 목표](nari-missions.md#nari-order)와 [귀환 뒤 선택](currency-adventure.md#return-selection)을 공개했다. [공개 검사](sources-2026-12-21.md#public122)
+
+- `git cherry-pick -x`로 T-07 [f0466dd](https://github.com/crazyjamy/dustgame/commit/f0466dd) → [bef1155](https://github.com/crazyjamy/dustgame/commit/bef1155), T-05 [5a5c9b2](https://github.com/crazyjamy/dustgame/commit/5a5c9b2) → [4cf730a](https://github.com/crazyjamy/dustgame/commit/4cf730a) 순서로 옮겼다. 테스트판 전용 장면과 부탁 변경은 제외하고 공개판용 회귀 검사에 필요한 상태를 직접 구성했다.
+- [0dacf8a](https://github.com/crazyjamy/dustgame/commit/0dacf8a) · 1.13.81-4cf730a8-public.122 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52452391514) · `npm test` 1,352건 통과, 실패와 건너뜀 0건.
+- [e5fb3e0](https://github.com/crazyjamy/dustgame/commit/e5fb3e0)에서 공개 이력을 테스트판에 병합했다. 웹 파일은 유지하고 귀환 검사 두 건을 더했다.
+
+<a id="public121"></a>
+
+### 2026-12-29 · 공개 121 · 합치기 전 첫 마중
+
+공개 122 직전의 배포 이력이다. [069e4ac](https://github.com/crazyjamy/dustgame/commit/069e4ac) · [f4819b3](https://github.com/crazyjamy/dustgame/commit/f4819b3) · 1.13.81-069e4ac6-public.121 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52452174164). 공개 122와 함께 테스트판에 병합했다.
+
 <a id="public120"></a>
 
 ### 2026-12-29 · 공개 120 · 떨어져 지내는 별도 빛 주고받기

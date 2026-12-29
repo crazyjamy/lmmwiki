@@ -19,6 +19,8 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [공개 116](release-history-2026-12.md#public116)에서 [생활 수첩](design/screens.md#screen-journal)을 별 그림과 설명 한 줄로 맞추고, 자리를 비운 동안의 긴 소식을 세 줄로 줄였다.
+
 - 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
 
 - 2026-12-28 · [공개 114](release-history-2026-12.md#public114)에서 [모은 별](design/screens.md#screen-collection)의 네 탭을 정리하고 추억 앨범을 작은 엽서로 바꿨다.
