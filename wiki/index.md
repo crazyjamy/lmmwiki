@@ -19,7 +19,7 @@
 
 ## 차기 기획
 
-[13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-1 현행 분석 진행 중](stellar-life-roadmap.md#life-13-1) · 기존 티켓 중복 검토 포함. 구현 승인 전.
+[13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-1 통합 결과 · 최종 검토 대기](stellar-life-roadmap.md#life-13-1) · 기존 티켓 중복 검토 포함. 구현 승인 전.
 
 아직 게임에 없는 기획은 세 장이고 모두 승인 전이다. 진행할 것은 티켓 번호로 고른다.
 
@@ -169,6 +169,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [13-1 통합 검토](stellar-life-roadmap.md#life-13-1) · 별의 움직임과 부탁 부담을 나눠 검토하고 네 티켓과 후속 단계의 우선순위를 정리했다.
 - 2026-12-29 · [QA-047·048](qa.md#issues)을 등록했다. 첫 귀환 안내의 버튼 이름과 생활 수첩의 조사 오류다.
 - 2026-12-29 · [공개 129](release-history-2026-12.md#public129)에서 버튼에 가리던 별이 비켜 서고 보상 버튼이 노랑으로 나온다([QA-045·046](qa-2026-12.md#closed-qa-045-2026-12-29)).
 - 2026-12-29 · [QA-045·046 테스트판](sources-2026-12-21.md#qa4546-preview)에서 별 선택과 보상 색을 확인했다. 공개 129에 반영했다.
@@ -178,9 +179,5 @@
 - 2026-12-29 · [QA-045·046 배포판 검사](sources-2026-12-21.md#play1229)에서 별 중앙을 눌렀을 때 열리는 창과 상점 보상 버튼 색을 확인했다.
 - 2026-12-29 · [차기 기획 13단계](stellar-life-roadmap.md)를 등록했다. 기존 자율 행동과 부담 없는 돌봄의 중복 대조·검증 계획이며 구현 전이다.
 - 2026-12-29 · [공개 127](release-history-2026-12.md#public127)에서 별빛 창가와 별 선택 창, 상점의 겹치는 버튼과 정보 팝업을 줄였다.
-- 2026-12-29 · [공개 126](release-history-2026-12.md#public126)에서 [처음 인사한 두 별](dust-growth.md#growth-reunion)이 다시 만나 한마디씩 나눈다.
-- 2026-12-29 · 이 문서의 [차기 기획](stellar-life-backlog.md#backlog-next)에 아직 게임에 없는 기획만 남기고, 지난 시안은 [지난 소식](index-history.md#previous-plans)으로 옮겼다.
-- 2026-12-29 · [공개 125](release-history-2026-12.md#public125)에서 합치기 창 ‘취소’를 44px로 키우고 은하계 탄생 슬롯이 설치물을 비켜 서게 했다([QA-043·044](qa-2026-12.md#closed-qa-043-2026-12-29)).
-- 2026-12-29 · [공개판 사용감 11건](open-questions-history.md#review124)을 모두 이상 없음으로 정리했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

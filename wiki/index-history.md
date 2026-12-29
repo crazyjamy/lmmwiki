@@ -19,6 +19,11 @@
 
 ### 12월 29일
 
+- 2026-12-29 · [공개 126](release-history-2026-12.md#public126)에서 [처음 인사한 두 별](dust-growth.md#growth-reunion)이 다시 만나 한마디씩 나눈다.
+- 2026-12-29 · 이 문서의 [차기 기획](stellar-life-backlog.md#backlog-next)에 아직 게임에 없는 기획만 남기고, 지난 시안은 [지난 소식](index-history.md#previous-plans)으로 옮겼다.
+- 2026-12-29 · [공개 125](release-history-2026-12.md#public125)에서 합치기 창 ‘취소’를 44px로 키우고 은하계 탄생 슬롯이 설치물을 비켜 서게 했다([QA-043·044](qa-2026-12.md#closed-qa-043-2026-12-29)).
+- 2026-12-29 · [공개판 사용감 11건](open-questions-history.md#review124)을 모두 이상 없음으로 정리했다.
+
 - 2026-12-29 · [공개 124](release-history-2026-12.md#public124)에서 새 모험 엽서에 [보낸 별의 이름](currency-adventure.md#postcard-sender)을 남긴다.
 
 - 2026-12-29 · [공개 123](release-history-2026-12.md#public123)에서 [오늘의 부탁](nari-missions.md#nari-wishes)을 설치물 놀이와 연결했다. 멀리 떨어진 곳에서는 [두 장면](dust-growth.md#growth-auto-play)이 함께 진행된다.
