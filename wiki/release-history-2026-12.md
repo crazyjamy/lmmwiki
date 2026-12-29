@@ -15,6 +15,18 @@
 
 ## 12월 21일부터
 
+<a id="public129"></a>
+
+### 2026-12-29 · 공개 129 · 버튼에 가리는 별과 회색 보상 버튼 수정
+
+프로젝트 담당자 승인으로 [QA-045](qa-2026-12.md#closed-qa-045-2026-12-29)와 [QA-046](qa-2026-12.md#closed-qa-046-2026-12-29)의 수정을 공개했다. [검사](sources-2026-12-21.md#public129)
+
+- **별 자리** · 자동으로 선 별이 나리·모아·루미·배치 버튼이나 탄생 자리에 가리면 가장 가까운 빈자리에 보인다. 저장된 자리와 직접 놓은 별은 그대로다.
+- **보상 버튼** · 지금 받는 보상 버튼이 정한 대로 노랑으로 나온다.
+- 테스트판 [8c6dccc](https://github.com/crazyjamy/dustgame/commit/8c6dccc)를 옮겼다([daa506e](https://github.com/crazyjamy/dustgame/commit/daa506e)). 파일을 불러오는 줄이 겹쳐 공개판 값을 유지하고 새 파일 한 줄만 더했다.
+- [공개 버전과 캐시 9a8e3fe](https://github.com/crazyjamy/dustgame/commit/9a8e3fe) · 1.13.81-daa506e6-public.129 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52465526583)
+- [2f13981](https://github.com/crazyjamy/dustgame/commit/2f13981)로 공개 129의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public128"></a>
 
 ### 2026-12-29 · 공개 128 · 돌아온 별을 반기는 친구

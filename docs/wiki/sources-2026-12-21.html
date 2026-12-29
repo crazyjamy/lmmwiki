@@ -22,6 +22,17 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-29일">12월 29일</h2>
+<p><a id="public129"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--공개-129--qa-045046"><span class="heading-date">2026-12-29</span>공개 129 · QA-045·046</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 승인 · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/9a8e3fe">9a8e3fe</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/52465526583">Pages</a> 성공</p>
+<ul>
+<li><strong>테스트</strong> 공개판 <code>npm test</code> 1,382건, 테스트판 1,398건 통과. 실패 0건.</li>
+<li><strong>공개 빌드 로컬 검사</strong> <code>check-room-clear</code>, <code>check-room-scoot</code>, <code>check-reunion</code>, <code>check-calm-screens</code>, <code>check-light-exchange</code>, <code>check-ring-ride</code>, <code>check-return-friend</code>, <code>check-room-speech</code>, <code>check-one-sky</code> 통과. <code>check-return-friend</code>는 여러 검사를 겹쳐 돌리면 실패했다. 전체 테스트와 겹친 조건에서는 공개 128도 실패했고, 그 부하가 없을 때는 두 버전 모두 세 번 다 통과했다.</li>
+<li><strong>공개 주소</strong> 게임 파일이 로컬 빌드와 같다. <code>node scripts/check-room-clear.mjs https://crazyjamy.github.io/dustgame/</code>와 <code>check-calm-screens</code> 통과. QA 등록 때와 같은 저장으로 한영 다섯 폭의 별 선택과 390px 보상 버튼 색을 다시 확인했다.</li>
+<li><strong>화면</strong> 공개 129 한국어. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public129/qa045-ko-320.jpg">별 320</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public129/qa045-ko-390.jpg">별 390</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public129/qa046-ko-shop.jpg">상점</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public129/qa046-ko-missions.jpg">획득 조건</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public129/qa046-ko-themes.jpg">테마</a></li>
+<li><strong>확인하지 않은 것</strong> 실기기.</li>
+</ul>
+</details>
 <p><a id="qa4546-preview"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--qa-045046-테스트판-재검증"><span class="heading-date">2026-12-29</span>QA-045·046 테스트판 재검증</h3></summary>
 <p><a href="https://github.com/crazyjamy/dustgame/commit/8c6dccc6bd51e29b54b3cbd81e2d259239072d9f">수정 8c6dccc</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/7bYR6Tidg1pPnEr9Utp9Qiww8yzP">Vercel 성공</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트 게임</a>의 <code>game-bf3e7dbb072b073c.mjs</code>와 격리 빌드 일치. <a href="#play1229">수정 전</a>과 같은 크기·언어 12개 조합에서 독립 재검사했다. 공개 128은 수정 전이다.</p>

@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-29 · 공개 128
+- 기준 날짜: 2026-12-29 · 공개 129
 - 최종 수정일: 2026-12-29
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [129](release-history-2026-12.md#public129) | 버튼에 가리던 별이 비켜 서고 보상 버튼이 노랑으로(QA-045·046) | 12-29 · [9a8e3fe](https://github.com/crazyjamy/dustgame/commit/9a8e3fe) |
 | [128](release-history-2026-12.md#public128) | 탐험에서 돌아온 별을 친구가 반김(T-14) | 12-29 · [a0196e7](https://github.com/crazyjamy/dustgame/commit/a0196e7) |
 | [127](release-history-2026-12.md#public127) | 별빛 창가의 겹치는 원정·달력 삭제, 골드 대기 시간은 표시만, 상점 설치물 줄에 획득 조건 | 12-29 · [bd70ddb](https://github.com/crazyjamy/dustgame/commit/bd70ddb) |
 | [126](release-history-2026-12.md#public126) | 처음 인사한 두 별이 다시 만나 한마디씩 나눔(T-13) | 12-29 · [3a55f4d](https://github.com/crazyjamy/dustgame/commit/3a55f4d) |
