@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-29 · 공개 123
+- 기준 날짜: 2026-12-29 · 공개 124
 - 최종 수정일: 2026-12-29
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -243,6 +243,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [공개 124](release-history-2026-12.md#public124)에서 새 모험 엽서에 [보낸 별의 이름](currency-adventure.md#postcard-sender)을 남긴다.
 - 2026-12-29 · [공개 123](release-history-2026-12.md#public123)에서 [오늘의 부탁](nari-missions.md#nari-wishes)을 설치물 놀이와 연결했다. 멀리 떨어진 곳에서는 [두 장면](dust-growth.md#growth-auto-play)이 함께 진행된다.
 
 - 2026-12-29 · [공개 122](release-history-2026-12.md#public122)에서 [나리의 목표](nari-missions.md#nari-order)를 이어 보고 [귀환 보상](currency-adventure.md#return-selection)을 받아도 보던 별을 유지한다.

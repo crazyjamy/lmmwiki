@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-29 · 공개 123
+- 기준 날짜: 2026-12-29 · 공개 124
 - 최종 수정일: 2026-12-29
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [124](release-history-2026-12.md#public124) | 새 모험 엽서에 보낸 별의 이름과 번호를 남김(T-18) | 12-29 · [0c0837f](https://github.com/crazyjamy/dustgame/commit/0c0837f) |
 | [123](release-history-2026-12.md#public123) | 배치에 맞는 부탁과 설치물 놀이, 자동 놀이 두 장면 | 12-29 · [329644a](https://github.com/crazyjamy/dustgame/commit/329644a2df1955b10e5477428ca775e461938dfb) |
 | [122](release-history-2026-12.md#public122) | 나리에서 목표 이어 보기와 귀환 뒤 별 선택 | 12-29 · [0dacf8a](https://github.com/crazyjamy/dustgame/commit/0dacf8a) |
 | [121](release-history-2026-12.md#public121) | 합치기 전에 두 별이 차례로 인사하고 처음 반겨 준 별을 보여 줌(T-12) | 12-29 · [f4819b3](https://github.com/crazyjamy/dustgame/commit/f4819b3) |

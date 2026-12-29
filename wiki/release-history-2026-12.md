@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public124"></a>
+
+### 2026-12-29 · 공개 124 · 엽서를 보낸 별 기억하기
+
+프로젝트 담당자 승인으로 [T-18](stellar-life-backlog-released-history.md#done-t-18)을 공개했다. 새 모험 엽서에 [보낸 별의 이름과 번호](currency-adventure.md#postcard-sender)를 남긴다. [검사](sources-2026-12-21.md#public124)
+
+- 저장의 엽서마다 보낸 별의 번호와 별명이 더해진다. 옛 저장과 옛 엽서는 그대로 열린다. 엽서가 나올 확률과 보상은 바꾸지 않았다.
+- 테스트판 [3abb758](https://github.com/crazyjamy/dustgame/commit/3abb758)을 `git cherry-pick -x`로 옮겼다([6eb6bc2](https://github.com/crazyjamy/dustgame/commit/6eb6bc2)). 파일을 불러오는 줄이 겹쳐 공개판 값을 유지했다.
+- [공개 버전과 캐시 0c0837f](https://github.com/crazyjamy/dustgame/commit/0c0837f) · 1.13.81-6eb6bc2a-public.124 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52453803510)
+- [e526af8](https://github.com/crazyjamy/dustgame/commit/e526af8)으로 공개 124의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public123"></a>
 
 ### 2026-12-29 · 공개 123 · 별의 부탁과 자동 놀이
