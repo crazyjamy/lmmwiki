@@ -19,6 +19,8 @@
 
 ### 12월 29일
 
+- 2026-12-29 · [차기 기획 백로그](stellar-life-backlog.md)에서 공개된 기획을 [확정된 정책](stellar-life-backlog.md#release94) 목록으로 모으고, 직접 볼 것에는 위키 전체에서 빨간 ‘확인 필요’를 붙였다. [모아 보기](open-questions.md#need-check)
+
 - 2026-12-29 · 테스트판에서 [나리에게 고른 목표](stellar-life-backlog.md#t-07)를 이어 보고 [귀환 보상을 받아도 보던 별](stellar-life-backlog.md#t-05)을 유지한다. [테스트판 검증](sources-2026-12-21.md#t07-t05)
 
 - 2026-12-29 · 테스트판 [자동 놀이](dust-growth.md#growth-auto-play)는 오래 쉰 별을 먼저 고르고 멀리 떨어진 두 장면을 함께 보여 준다. [3단계 검증](sources-2026-12-21.md#parallel-play)

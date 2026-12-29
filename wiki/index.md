@@ -19,6 +19,8 @@
 
 ## 차기 기획
 
+[13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [13-1 현행 분석부터](stellar-life-roadmap.md#life-13-1). 구현 승인 전.
+
 아직 게임에 없는 기획은 네 장이고 모두 승인 전이다. 진행할 것은 티켓 번호로 고른다.
 
 | 티켓 | 바뀌는 것 |
@@ -81,6 +83,8 @@
   iOS ‘오늘 밤 별자리’ 위젯의 정책과 다른 위젯 후보
 
 - [차기 기획 백로그](stellar-life-backlog.md)
+
+  [살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 1~12단계를 이어받는 13단계.
 
   공개돼서 확정된 정책, 앞으로 넣을 수 있는 기획, 보류한 것. [공개된 기획의 작업 기록](stellar-life-backlog-released-history.md) · [단계별 기록](stellar-life-backlog-history.md)
 
@@ -165,6 +169,8 @@
 <a id="recent-updates"></a>
 
 ## 최근 업데이트
+
+- 2026-12-29 · [차기 기획 13단계](stellar-life-roadmap.md)를 등록했다. 기존 자율 행동과 부담 없는 돌봄의 중복 대조·검증 계획이며 구현 전이다.
 
 - 2026-12-29 · [공개 127](release-history-2026-12.md#public127)에서 별빛 창가와 별 선택 창, 상점의 겹치는 버튼과 정보 팝업을 줄였다.
 - 2026-12-29 · [공개 126](release-history-2026-12.md#public126)에서 [처음 인사한 두 별](dust-growth.md#growth-reunion)이 다시 만나 한마디씩 나눈다.
