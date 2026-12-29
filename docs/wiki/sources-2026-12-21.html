@@ -31,7 +31,15 @@
 <li><strong>확인하지 않은 것</strong> 320px와 PC 폭, 실기기는 따로 보지 않았다.</li>
 <li><strong>화면</strong> <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public119/390-ko-nari.png">나리</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public119/390-ko-mix.png">재료 창</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public119/390-en-nari.png">영어</a></li>
 </ul>
+<p><a id="qa042"></a></p>
 </details>
+<h2 id="2026-12-29--qa-042-떨어진-별의-빛-주고받기--테스트판"><span class="heading-date">2026-12-29</span>QA-042 떨어진 별의 빛 주고받기 · 테스트판</h2>
+<ul>
+<li><strong>변경</strong> <a href="https://github.com/crazyjamy/dustgame/commit/78b7c43">78b7c43</a>. 이웃이 없을 때 화면 안의 가장 가까운 별을 짝으로 고른다. 설치물 놀이, 2분 쉼, 친구 거리는 바꾸지 않았다.</li>
+<li><strong>원인 측정</strong> 자동 배치에서 별이 30·50마리면 빛을 주고받을 짝이 0쌍이었다. 한 은하계로 합치기 전 공개 112의 배치 계산도 별 10마리 이상에서 0쌍이라, 공개 113이 만든 문제는 아니다. 수정 뒤 30마리 16쌍, 50마리 33쌍이다.</li>
+<li><strong>검사</strong> <code>npm test</code> 1,362개 통과. 한국어 Chrome 모바일 모의 390×844에서 별 12·30·50마리와 고리를 놓은 30마리를 32초씩 관찰했다. 공개 119는 모두 나오지 않았고 테스트판은 모두 나왔다. 영어 화면, 다른 크기, 실기기는 확인하지 않았다.</li>
+<li><strong>화면</strong> <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa042/before-30.png">공개 119</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa042/preview-50.png">테스트판 50마리</a></li>
+</ul>
 <p><a id="nari-storage"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--은하계만-찼을-때-나리의-안내--테스트판"><span class="heading-date">2026-12-29</span>은하계만 찼을 때 나리의 안내 · 테스트판</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 결정 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/3c39b68">3c39b68</a> · 공개판은 그대로다.</p>
@@ -4858,7 +4866,7 @@
 <p>공개 59에서는 기본 성장 날 0/60이었고, 일상 날 21/60이 별빛 창가와 겹쳤다. 공개 60 실서버를 새 Chrome 프로필로 한영 6개 화면 크기에서 열었다(일반 화면 96). 잘림·넘침·작은 버튼·안전 영역·단어 분리 0건, 페이지 오류도 없었다. 공개 58 실서버 측정과 비교해 새로 생긴 겹침은 없다.</p>
 </details>
 </main>
-<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#12월-29일">12월 29일</a></li><li><a href="#12월-28일">12월 28일</a></li><li><a href="#12월-27일">12월 27일</a></li><li><a href="#12월-26일">12월 26일</a></li><li class="nav-date">2026-12-26</li><li><a href="#2026-12-26--11-10-공개판-첫-적용-범위-제안">11-10 공개판 첫 적용 범위 제안</a></li><li><a href="#2026-12-26--11-9-그날의-인사-다시-보기">11-9 그날의 인사 다시 보기</a></li><li><a href="#2026-12-26--11-8-돌아온-솔라의-인사">11-8 돌아온 솔라의 인사</a></li><li><a href="#2026-12-26--11-7-먼저-자란-솔라의-놀이">11-7 먼저 자란 솔라의 놀이</a></li><li><a href="#12월-25일">12월 25일</a></li><li><a href="#12월-24일">12월 24일</a></li><li><a href="#12월-23일">12월 23일</a></li><li><a href="#12월-22일">12월 22일</a></li><li><a href="#12월-21일">12월 21일</a></li></ul></aside>
+<aside class="wiki-toc" aria-label="이 페이지"><p class="toc-title">이 페이지</p><ul><li><a href="#12월-29일">12월 29일</a></li><li class="nav-date">2026-12-29</li><li><a href="#2026-12-29--qa-042-떨어진-별의-빛-주고받기--테스트판">QA-042 떨어진 별의 빛 주고받기 · 테스트판</a></li><li><a href="#12월-28일">12월 28일</a></li><li><a href="#12월-27일">12월 27일</a></li><li><a href="#12월-26일">12월 26일</a></li><li class="nav-date">2026-12-26</li><li><a href="#2026-12-26--11-10-공개판-첫-적용-범위-제안">11-10 공개판 첫 적용 범위 제안</a></li><li><a href="#2026-12-26--11-9-그날의-인사-다시-보기">11-9 그날의 인사 다시 보기</a></li><li><a href="#2026-12-26--11-8-돌아온-솔라의-인사">11-8 돌아온 솔라의 인사</a></li><li><a href="#2026-12-26--11-7-먼저-자란-솔라의-놀이">11-7 먼저 자란 솔라의 놀이</a></li><li><a href="#12월-25일">12월 25일</a></li><li><a href="#12월-24일">12월 24일</a></li><li><a href="#12월-23일">12월 23일</a></li><li><a href="#12월-22일">12월 22일</a></li><li><a href="#12월-21일">12월 21일</a></li></ul></aside>
 </div>
 <script src="../wiki.js" defer></script>
 </body></html>
