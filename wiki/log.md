@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="public131"></a>
 
+### 2026-12-29 · 차기 기획 티켓 정리
+
+고양이 개발자 제니 · 프로젝트 담당자가 승인한 [13단계 검토 결과](stellar-life-roadmap.md#life-tickets)를 [백로그](stellar-life-backlog.md#backlog-closed)와 [전체 목차](index.md)에 반영했다. 별 상세에서 인사를 볼 수 있어 [T-15](stellar-life-backlog.md#t-15)를, 읽음 표시와 앞뒤 이동이 있어 [T-17](stellar-life-backlog.md#t-17)을 닫았다. [T-19](stellar-life-backlog.md#t-19)는 보류하고 수첩의 반복 문구만 추후 검토한다. 기존 시안과 주소를 보존했다. 게임과 저장 형식은 바뀌지 않았다.
+
 ### 2026-12-29 · 공개 132와 13단계 종료
 
 고양이 개발자 제니 · 프로젝트 담당자 승인으로 Claude가 배포한 [공개 132](release-history-2026-12.md#public132)를 [독립 검증](sources-2026-12-21.md#public132)했다. 현행 공개 기준과 나리 정책을 갱신하고 [13단계](stellar-life-roadmap.md#life-13-7)를 마쳤다.

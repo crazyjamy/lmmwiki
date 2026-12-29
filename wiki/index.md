@@ -21,13 +21,7 @@
 
 [13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-6 고마움 수령](stellar-life-roadmap.md#life-13-6) · [13-7 독립 검증](stellar-life-roadmap.md#life-13-7) · 공개 132 검증 완료.
 
-아직 게임에 없는 기획은 세 장이고 모두 승인 전이다. 진행할 것은 티켓 번호로 고른다.
-
-| 티켓 | 바뀌는 것 |
-| --- | --- |
-| [T-15 그날의 인사 다시 보기](stellar-life-backlog.md#t-15) | 처음 반긴 장면을 별 상세에서 다시 본다 |
-| [T-17 별자리 이야기 책갈피](stellar-life-backlog.md#t-17) | 별마다 마지막으로 함께 읽은 한 편을 남긴다 |
-| [T-19 없는 동안 있었던 일 한 줄](stellar-life-backlog.md#t-19) | 실제로 끝낸 놀이만 수첩에 한 줄 남긴다 |
+현재 검토 대기 또는 테스트 중인 기획은 없다. [다음 기획](stellar-life-backlog.md#backlog-next)
 
 [이미 게임에 들어간 기획](stellar-life-backlog.md#release94) · [보류와 만들지 않음](stellar-life-backlog.md#backlog-closed) · [지난 시안 목록](index-history.md#previous-plans)
 
