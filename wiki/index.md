@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-28 · 공개 116
+- 기준 날짜: 2026-12-29 · 공개 117
 - 최종 수정일: 2026-12-29
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -243,6 +243,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [공개 117](release-history-2026-12.md#public117)에서 작은 화면의 [별 말풍선](design/screens.md)이 조합 재료 칸을 가리지 않게 했다.
+
 - 2026-12-29 · [게임 개요](overview.md#ov-size)와 [레벨별 규모](room-furniture.md#room-levels)에 한 은하계의 새 게임 한도와 이전 저장에서 보장하는 자리를 구분했다.
 
 - 2026-12-28 · [공개 116](release-history-2026-12.md#public116)에서 [생활 수첩](design/screens.md#screen-journal)을 별 그림과 설명 한 줄로 맞추고, 자리를 비운 동안의 긴 소식을 세 줄로 줄였다.
@@ -260,7 +262,5 @@
 - 2026-12-28 · [공개 111](release-history-2026-12.md#public111)에서 [토스트](design/components.md#comp-feedback)를 가운데로 옮기고 토스트와 별 말풍선의 폭을 글 길이에 맞췄다.
 
 - 2026-12-28 · [공개 110](release-history-2026-12.md#public110)에서 보관함의 [보유 설치물](design/screens.md#screen-storage) 위쪽을 한 줄로 줄이고 겹치는 문구를 뺐다.
-
-- 2026-12-28 · [공개 108](release-history-2026-12.md#public108)에서 보관함 위쪽을 [보관 수와 은하계 빈자리 한 줄](design/screens.md#screen-storage)로 줄였다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

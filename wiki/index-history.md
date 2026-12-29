@@ -19,6 +19,8 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [공개 108](release-history-2026-12.md#public108)에서 보관함 위쪽을 [보관 수와 은하계 빈자리 한 줄](design/screens.md#screen-storage)로 줄였다.
+
 - 2026-12-28 · [테스트판 버전](save-release.md#current-preview)에 [배포 파일과 대조한 시각](sources-2026-12-21.md#play1228)을 더했다.
 
 - 2026-12-28 · [테스트판 은하계 합치기](stellar-life-backlog.md#merge-sky)에서 두 별이 서로 다가와 웃은 뒤 남을 별의 자리에서 자란다. [검사 기록](sources-2026-12-21.md#merge-sky-preview)

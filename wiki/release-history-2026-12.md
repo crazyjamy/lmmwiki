@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public117"></a>
+
+### 2026-12-29 · 공개 117 · 작은 화면의 별 말풍선 위치
+
+프로젝트 담당자 요청과 승인으로 [별 말풍선](design/screens.md)의 위치를 고쳤다. 320×568px에서 다 자란 별 안내가 떠 있으면 말풍선이 위로 올라가 재료 칸을 가렸다. 이제 별 그림 아래에 자리가 있으면 별 바로 아래에 띄운다. [검사](sources-2026-12-21.md#public117)
+
+- 테스트판 [83cc546](https://github.com/crazyjamy/dustgame/commit/83cc546)을 `git cherry-pick -x`로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 말풍선 문구, 표시 시간, 저장 형식은 그대로다.
+- 디자인 자동 검사를 새 대사 규칙에 맞춘 [c97cf51](https://github.com/crazyjamy/dustgame/commit/c97cf51)도 함께 옮겼다. 게임에는 영향이 없다.
+- [공개 버전과 캐시 831f82e](https://github.com/crazyjamy/dustgame/commit/831f82e) · 1.13.81-4ffccc50-public.117 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52430096498)
+- [49fd347](https://github.com/crazyjamy/dustgame/commit/49fd347)로 공개 117의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public116"></a>
 
 ### 2026-12-28 · 공개 116 · 생활 수첩을 별 옆 설명으로

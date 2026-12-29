@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 <a href="release-history.html">배포 이력</a>에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 <a href="release-history-2026-11.html">11월 배포 기록</a>에 있다.</li>
 </ul>
 <h2 id="12월-21일부터">12월 21일부터</h2>
+<p><a id="public117"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--공개-117--작은-화면의-별-말풍선-위치"><span class="heading-date">2026-12-29</span>공개 117 · 작은 화면의 별 말풍선 위치</h3></summary>
+<p>프로젝트 담당자 요청과 승인으로 <a href="design/screens.html">별 말풍선</a>의 위치를 고쳤다. 320×568px에서 다 자란 별 안내가 떠 있으면 말풍선이 위로 올라가 재료 칸을 가렸다. 이제 별 그림 아래에 자리가 있으면 별 바로 아래에 띄운다. <a href="sources-2026-12-21.html#public117">검사</a></p>
+<ul>
+<li>테스트판 <a href="https://github.com/crazyjamy/dustgame/commit/83cc546">83cc546</a>을 <code>git cherry-pick -x</code>로 옮겼다. 캐시 문자열만 겹쳐 공개판 값을 유지했다. 말풍선 문구, 표시 시간, 저장 형식은 그대로다.</li>
+<li>디자인 자동 검사를 새 대사 규칙에 맞춘 <a href="https://github.com/crazyjamy/dustgame/commit/c97cf51">c97cf51</a>도 함께 옮겼다. 게임에는 영향이 없다.</li>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/831f82e">공개 버전과 캐시 831f82e</a> · 1.13.81-4ffccc50-public.117 · <a href="https://github.com/crazyjamy/dustgame/actions/runs/52430096498">Pages 성공</a></li>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/49fd347">49fd347</a>로 공개 117의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.</li>
+</ul>
+</details>
 <p><a id="public116"></a></p>
 <details class="history"><summary><h3 id="2026-12-28--공개-116--생활-수첩을-별-옆-설명으로"><span class="heading-date">2026-12-28</span>공개 116 · 생활 수첩을 별 옆 설명으로</h3></summary>
 <p>프로젝트 담당자 요청과 승인으로 <a href="design/screens.html#screen-journal">생활 수첩</a>의 세 카드를 별 그림과 설명 한 줄로 맞췄다. ‘자리를 비운 동안’은 별마다 가장 최근 소식 한 줄씩 최대 세 줄만 먼저 보이고, 나머지는 ‘이야기 n개 더 보기’로 접는다. 전에는 수첩을 열지 않고 다시 들어올 때마다 소식이 한 카드에 끝없이 쌓였다. <a href="sources-2026-12-21.html#public116">검사</a></p>
