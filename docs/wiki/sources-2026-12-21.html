@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-29일">12월 29일</h2>
+<p><a id="parallel-play"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--테스트판-자동-놀이-3단계"><span class="heading-date">2026-12-29</span>테스트판 자동 놀이 3단계</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청 · <a href="dust-growth.html#growth-auto-play">자동 놀이 정책</a> · <a href="https://github.com/crazyjamy/dustgame/commit/c02aa1c1bdab2ec60261753c584a749f6c6cab67">c02aa1c1bdab2ec60261753c584a749f6c6cab67</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/7uTSVgfZDrfNtYCzQnB8y7bi8qtU">Vercel success</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트판</a></p>
+<ul>
+<li><code>npm test</code> 1,366개 통과, 실패 0개, 건너뜀 0개. 40초 경계와 오래 쉰 별 우선순위, 같은 별과 설치물 중복 금지, 이동 영역 사이 거리 120px 경계를 확인했다. 로컬 브라우저를 동시에 띄웠을 때 일부 진입과 관찰이 시간 안에 끝나지 않아 배포판은 화면별로 순차 검증했다.</li>
+<li><code>node scripts/check-parallel-play.mjs https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/</code> 통과. 격리된 저장을 불러와 시작 버튼을 누르고 은하계를 그대로 두었다. 375px 영어에서 설치물과 빛 놀이 각 하나, 320px 한국어에서 가까운 한 장면, 1280px 영어에서 빛 놀이 두 장면, 390px 한국어에서 설치물 놀이 두 장면을 확인했다. 첫 장면은 10.3~12.3초 뒤였다. 두 장면 도중 나리를 열면 둘 다 중단됐다.</li>
+<li>390px에서 첫 자동 놀이와 다음 시작 간격은 41.788초였다. 두 별의 부탁 완료가 함께 저장됐고 반짝이와 배치는 그대로였다. <code>node scripts/check-wish-play.mjs https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/</code>로 1~2단계 한영 5개 조건에서 수령 및 새로고침 후 중복 방지를 재확인했다.</li>
+<li>DEV 320px에서 빛 주고받기 중 별을 눌러 중단한 뒤 연습을 끄고 일반 기록의 골드, 반짝이, 별, 배치를 대조했다. 실물 단말과 모든 별·설치물 조합은 미확인이다. 공개 120 유지.</li>
+</ul>
+</details>
 <p><a id="wish-play"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--오늘의-부탁과-설치물-놀이-12단계"><span class="heading-date">2026-12-29</span>오늘의 부탁과 설치물 놀이 1~2단계</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청 · <a href="nari-missions.html#nari-wishes">나리 정책</a> · <a href="https://github.com/crazyjamy/dustgame/commit/c48edd624c3138b2eccaf3da34cde1db65bd00da">c48edd624c3138b2eccaf3da34cde1db65bd00da</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/FUu9b9gxeUGDQ2BKLcsmZ2GZeByB">Vercel success</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트판</a></p>
