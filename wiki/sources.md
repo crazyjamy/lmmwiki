@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 차기 기획 13-1 · 공개 131 대조 | [최신 버전과 수령 실측](sources-2026-12-21.md#life-review131) · [Claude 최종 검토](stellar-life-roadmap.md#life-handoff) |
 | 차기 기획 13-1 · 통합 | [독립 보고서와 대조 근거](sources-2026-12-21.md#life-review) · [검토 순서](stellar-life-roadmap.md#life-stages) |
 | 차기 기획 13-1 · 기존 백로그 검토 추가 | [13-1 분석과 인계](stellar-life-roadmap.md#life-13-1) · [요청 원문](../raw/2026-12-29-stellar-life-13-1-backlog/user-request.md) |
 | 차기 기획 13단계 · 정리·제거·통합 우선 | [상위 개발 원칙](stellar-life-roadmap.md#life-reduction) · [요청 원문](../raw/2026-12-29-stellar-life-roadmap-principles/user-request.md) |

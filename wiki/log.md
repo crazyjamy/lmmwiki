@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="public131"></a>
 
+### 2026-12-29 · 13-1 통합본을 공개 131과 대조
+
+고양이 개발자 제니 · 프로젝트 담당자 요청 · [검증 기록](sources-2026-12-21.md#life-review131)을 바탕으로 [로드맵](stellar-life-roadmap.md#life-stages)을 갱신했다. Claude가 수정한 QA-047·048의 공개 130 해결 기록과 홈 변경을 반영했다. 추가 게임 변경·배포·티켓 상태 변경 없음.
+
 ### 2026-12-29 · 공개 131 · 화면 정리 4~6과 첫 만남 안내
 
 고양이 개발자 제니 · 프로젝트 담당자 승인으로 [공개 131](release-history-2026-12.md#public131)을 기록했다. [은하계 홈](design/screens.md#screen-home), [처음 안내](design/components.md#first-visit-guide), [나리 배지](nari-missions.md)의 현행 기준을 고쳤다. [검사](sources-2026-12-21.md#public131)
