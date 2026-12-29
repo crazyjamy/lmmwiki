@@ -15,6 +15,20 @@
 
 ## 12월 21일부터
 
+<a id="public127"></a>
+
+### 2026-12-29 · 공개 127 · 겹치는 버튼과 정보 팝업 정리
+
+프로젝트 담당자 승인으로 화면 정리 세 가지를 공개했다. [검사](sources-2026-12-21.md#public127)
+
+- **별빛 창가** · 관측한 별자리와 이야기만 남겼다. 루미의 탐험 수첩과 겹치던 먼 하늘 원정과 별자리 달력을 뺐다. 은하계 Lv.10 전에는 팝업 대신 짧은 알림으로 열리는 때를 알린다.
+- **골드 대기 시간** · 별 선택 창에서 누를 수 없는 표시로 바꿨다. ‘성장과 골드 안내’는 설정에 있다.
+- **상점의 얻지 않은 설치물** · 줄에 획득 조건을 적고, 조건을 채웠을 때만 ‘받기’를 둔다. 받은 뒤에도 상점에 머문다. 줄을 눌러 획득 퀘스트를 열던 길은 없앴다.
+- 저장, 가격, 획득 조건은 바꾸지 않았다.
+- 테스트판 [1b7d3b5](https://github.com/crazyjamy/dustgame/commit/1b7d3b5)를 옮겼다([9aabc9f](https://github.com/crazyjamy/dustgame/commit/9aabc9f)). 캐시 문자열만 공개판 값을 썼다.
+- [공개 버전과 캐시 bd70ddb](https://github.com/crazyjamy/dustgame/commit/bd70ddb) · 1.13.81-9aabc9f3-public.127 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52460982308)
+- [160116b](https://github.com/crazyjamy/dustgame/commit/160116b)로 공개 127의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public126"></a>
 
 ### 2026-12-29 · 공개 126 · 처음 인사한 두 별의 재회
