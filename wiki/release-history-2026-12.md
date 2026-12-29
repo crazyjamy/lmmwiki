@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public132"></a>
+
+### 2026-12-29 · 공개 132 · 나리의 고마움 연속 수령
+
+프로젝트 담당자 승인 후 Claude가 배포했다. [별의 부탁](nari-missions.md)에서 고마움을 받으면 반짝이 수량을 작은 알림으로 보여 준다. 개별 수령, 지급액, 저장 형식과 다른 보상 메달은 유지한다. [공개판 독립 검사](sources-2026-12-21.md#public132) · [13단계 종료](stellar-life-roadmap.md#life-13-7)
+
+- 테스트판에서 [알림 4c733ab](https://github.com/crazyjamy/dustgame/commit/4c733ab), [다른 행 터치 0ce0c82](https://github.com/crazyjamy/dustgame/commit/0ce0c82), [검사 ef5c2f7](https://github.com/crazyjamy/dustgame/commit/ef5c2f7)을 옮겼다.
+- [버전과 공개 캐시 6014a09](https://github.com/crazyjamy/dustgame/commit/6014a09) · 1.13.81-ef5c2f73-public.132 · [Pages 실행](https://github.com/crazyjamy/dustgame/actions/runs/52495794255)
+- [df25e97](https://github.com/crazyjamy/dustgame/commit/df25e97)로 테스트판에 공개 이력을 병합했다. bf57aa8과 파일 차이는 없다.
+
 <a id="public131"></a>
 
 ### 2026-12-29 · 공개 131 · 화면 정리 4~6과 첫 만남 안내

@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 공개 132 | [고마움 연속 수령과 메달](sources-2026-12-21.md#public132) |
 | 차기 기획 13-6·13-7 | [수령과 장시간 관찰](sources-2026-12-21.md#life136) · [검토 의견](stellar-life-roadmap.md#life-handoff) |
 | 차기 기획 13-1 · 공개 131 대조 | [최신 버전과 수령 실측](sources-2026-12-21.md#life-review131) · [Claude 최종 검토](stellar-life-roadmap.md#life-handoff) |
 | 차기 기획 13-1 · 통합 | [독립 보고서와 대조 근거](sources-2026-12-21.md#life-review) · [검토 순서](stellar-life-roadmap.md#life-stages) |
