@@ -45,7 +45,7 @@
 | <a id="t-20"></a>**겹친 별 비켜서기**<br>T-20 · [기록](stellar-life-backlog-released-history.md#done-t-20) | 별이 겹치면 한 마리가 옆으로 비켜선다. 저장된 자리는 바꾸지 않는다. [비켜서기 규칙](dust-growth.md#growth-scoot) | [공개 98](release-history-2026-12.md#public98) | 없음 |
 | <a id="t-02"></a>**보관함에서 별 찾기**<br>T-02 · [기록](stellar-life-backlog-released-history.md#done-t-02) | 보관한 별이 다섯 마리부터 이름, 별명, 번호로 찾는다. [보관함 화면](design/screens.md#screen-storage) | [공개 97](release-history-2026-12.md#public97) | 없음 |
 | <a id="t-01"></a>**방금 만난 별로 바로 가기** `확인 필요`<br>T-01 · [기록](stellar-life-backlog-released-history.md#done-t-01) | ‘보관함에서 보기’를 누르면 방금 보관한 별의 카드로 이동한다. [별 만나기](dust-growth.md#growth-meet) | [공개 96](release-history-2026-12.md#public96) | 링크와 ‘첫 이야기 준비하기’ 버튼의 차이를 바로 이해하는가. 보관함에 간 별을 스스로 다시 찾아가는가 |
-| **함께 맞이하는 새 별** `확인 필요`<br>[기록](stellar-life-backlog-released-history.md#done-welcome) | 새 별이 태어나면 은하계의 별들이 인사하고 최대 두 마리가 다가온다. 첫 발견 여부, 도감 진척, 같은 종의 마릿수를 보여 준다. 자리가 없으면 보관함으로 가고 골드 생산이 멈춘다고 알린다. [별 만나기](dust-growth.md#growth-meet) | [공개 95](release-history-2026-12.md#public95) | 다 함께 인사해도 새 별을 놓치지 않는가. 별을 연달아 만날 때 인사가 길게 느껴지지 않는가 |
+| **함께 맞이하는 새 별** `확인 필요`<br>[기록](stellar-life-backlog-released-history.md#done-welcome) | 새 별이 태어나면 은하계의 별들이 인사하고 최대 두 마리가 다가온다. 인사 길이는 지금대로 확정했다(12-29). 첫 발견 여부, 도감 진척, 같은 종의 마릿수를 보여 준다. 자리가 없으면 보관함으로 가고 골드 생산이 멈춘다고 알린다. [별 만나기](dust-growth.md#growth-meet) | [공개 95](release-history-2026-12.md#public95) | 다 함께 인사해도 새 별을 놓치지 않는가 |
 
 <a id="backlog-next"></a>
 <a id="backlog-more"></a>
