@@ -18,6 +18,12 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+<a id="t18"></a>
+
+### 2026-12-29 · 공개 121 · T-12, T-06 닫음, T-18 테스트판
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [T-12](stellar-life-backlog-released-history.md#done-t-12)를 [공개 121](release-history-2026-12.md#public121)에 반영하고 [T-06](stellar-life-backlog.md#t-06)을 만들지 않음으로 닫았다. [T-18](stellar-life-backlog.md#t-18)은 테스트판에 넣었고 공개 승인 전이다. [검사](sources-2026-12-21.md#t18)
+
 ### 2026-12-29 · 공개 122 · 나리에서 목표 이어 보기와 귀환 뒤 별 선택
 
 고양이 개발자 제니 · 프로젝트 담당자 승인으로 T-07과 T-05를 [공개 122](release-history-2026-12.md#public122)에 반영했다. [확정된 정책](stellar-life-backlog.md#release94) · [공개 검사](sources-2026-12-21.md#public122)

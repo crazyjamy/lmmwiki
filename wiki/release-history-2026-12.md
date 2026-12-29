@@ -27,9 +27,14 @@
 
 <a id="public121"></a>
 
-### 2026-12-29 · 공개 121 · 합치기 전 첫 마중
+### 2026-12-29 · 공개 121 · 합치기 전에 첫 마중 보기
 
-공개 122 직전의 배포 이력이다. [069e4ac](https://github.com/crazyjamy/dustgame/commit/069e4ac) · [f4819b3](https://github.com/crazyjamy/dustgame/commit/f4819b3) · 1.13.81-069e4ac6-public.121 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52452174164). 공개 122와 함께 테스트판에 병합했다.
+프로젝트 담당자 승인으로 [T-12](stellar-life-backlog-released-history.md#done-t-12)를 공개했다. 합치기 확인 화면에서 두 별이 차례로 인사하고, 인사 이름과 처음 반겨 준 별을 보여 준다. 합치기 창의 버튼 높이도 기준인 44px로 맞췄다. [검사](sources-2026-12-21.md#public121)
+
+- 저장 형식, 합치기 규칙과 보상은 그대로다.
+- 테스트판 [851d823](https://github.com/crazyjamy/dustgame/commit/851d823)을 `git cherry-pick -x`로 옮겼다([069e4ac](https://github.com/crazyjamy/dustgame/commit/069e4ac)). 파일을 불러오는 줄이 겹쳐 공개판 값을 유지하고 필요한 이름 두 개만 더했다. 테스트판의 자동 놀이와 오늘의 부탁 변경은 넣지 않았다.
+- [공개 버전과 캐시 f4819b3](https://github.com/crazyjamy/dustgame/commit/f4819b3) · 1.13.81-069e4ac6-public.121 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52452174164)
+- 공개 121의 이력은 [e5fb3e0](https://github.com/crazyjamy/dustgame/commit/e5fb3e0)에서 공개 122와 함께 테스트판에 병합됐다.
 
 <a id="public120"></a>
 

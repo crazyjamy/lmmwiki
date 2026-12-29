@@ -30,7 +30,7 @@
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
 | [122](release-history-2026-12.md#public122) | 나리에서 목표 이어 보기와 귀환 뒤 별 선택 | 12-29 · [0dacf8a](https://github.com/crazyjamy/dustgame/commit/0dacf8a) |
-| [121](release-history-2026-12.md#public121) | 합치기 전 첫 마중 | 12-29 · [f4819b3](https://github.com/crazyjamy/dustgame/commit/f4819b3) |
+| [121](release-history-2026-12.md#public121) | 합치기 전에 두 별이 차례로 인사하고 처음 반겨 준 별을 보여 줌(T-12) | 12-29 · [f4819b3](https://github.com/crazyjamy/dustgame/commit/f4819b3) |
 | [120](release-history-2026-12.md#public120) | 별이 많거나 떨어져 있어도 빛을 주고받게 함 | 12-29 · [71bbb19](https://github.com/crazyjamy/dustgame/commit/71bbb19) |
 | [119](release-history-2026-12.md#public119) | 은하계만 가득 찼을 때 나리가 새 별은 보관함에서 지낸다고 알림 | 12-29 · [0f6e122](https://github.com/crazyjamy/dustgame/commit/0f6e122) |
 | [118](release-history-2026-12.md#public118) | 생활 수첩과 탐험 일지의 날짜 굵기를 본문과 같게 낮춤 | 12-29 · [02b5ab8](https://github.com/crazyjamy/dustgame/commit/02b5ab8) |
