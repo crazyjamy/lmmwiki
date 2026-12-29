@@ -19,6 +19,10 @@
 
 ### 12월 29일
 
+- 2026-12-29 · [공개 118](release-history-2026-12.md#public118)에서 [생활 수첩](design/screens.md#screen-journal)과 탐험 일지의 날짜 굵기를 낮춰 내용이 먼저 읽히게 했다.
+
+- 2026-12-29 · [공개 117](release-history-2026-12.md#public117)에서 작은 화면의 [별 말풍선](design/screens.md)이 조합 재료 칸을 가리지 않게 했다.
+
 - 2026-12-29 · [게임 개요](overview.md#ov-size)와 [레벨별 규모](room-furniture.md#room-levels)에 한 은하계의 새 게임 한도와 이전 저장에서 보장하는 자리를 구분했다.
 
 ### 12월 28일

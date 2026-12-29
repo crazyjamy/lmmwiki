@@ -243,6 +243,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [공개판 사용감 11건](open-questions-history.md#review124)을 모두 이상 없음으로 정리했다.
+
 - 2026-12-29 · [공개 124](release-history-2026-12.md#public124)에서 새 모험 엽서에 [보낸 별의 이름](currency-adventure.md#postcard-sender)을 남긴다.
 - 2026-12-29 · [공개 123](release-history-2026-12.md#public123)에서 [오늘의 부탁](nari-missions.md#nari-wishes)을 설치물 놀이와 연결했다. 멀리 떨어진 곳에서는 [두 장면](dust-growth.md#growth-auto-play)이 함께 진행된다.
 
@@ -259,9 +261,5 @@
 - 2026-12-29 · [공개 119](release-history-2026-12.md#public119)에서 은하계만 가득 찼을 때 [나리](nari-missions.md)가 새 별은 보관함에서 지낸다고 알리게 했다.
 
 - 2026-12-29 · [차기 기획 백로그](stellar-life-backlog.md)에서 공개된 기획을 [확정된 정책](stellar-life-backlog.md#release94) 목록으로 모으고, 직접 볼 것에는 위키 전체에서 빨간 ‘확인 필요’를 붙였다. [모아 보기](open-questions.md#need-check)
-
-- 2026-12-29 · [공개 118](release-history-2026-12.md#public118)에서 [생활 수첩](design/screens.md#screen-journal)과 탐험 일지의 날짜 굵기를 낮춰 내용이 먼저 읽히게 했다.
-
-- 2026-12-29 · [공개 117](release-history-2026-12.md#public117)에서 작은 화면의 [별 말풍선](design/screens.md)이 조합 재료 칸을 가리지 않게 했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
