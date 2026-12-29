@@ -73,7 +73,7 @@
 
 ### 2026-12-28 · 공개 113 · 한 은하계
 
-프로젝트 담당자의 승인으로 [은하계 합치기](stellar-life-backlog.md#merge-sky)와 [T-24](stellar-life-backlog.md#t-24)를 함께 공개했다. 모바일에서 좌우로 이어진 하늘을 이동하고 보관한 짝도 은하계에서 합친다. 기존 저장의 자리 한도와 별을 보존한다.
+프로젝트 담당자의 승인으로 [은하계 합치기](stellar-life-backlog-released-history.md#merge-sky)와 [T-24](stellar-life-backlog.md#t-24)를 함께 공개했다. 모바일에서 좌우로 이어진 하늘을 이동하고 보관한 짝도 은하계에서 합친다. 기존 저장의 자리 한도와 별을 보존한다.
 
 - 테스트판 0416bbb와 36f620c를 공개 112 위에 각각 a1a578b와 cc13b0a로 적용했다. 합치기 안내 세 곳은 테스트판 문구로 맞췄다. [기능 기준 060e693](https://github.com/crazyjamy/dustgame/commit/060e693)
 - [공개 d729e82](https://github.com/crazyjamy/dustgame/commit/d729e82) · 1.13.81-060e6931-public.113 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52289421304) · [검사 기록](sources-2026-12-21.md#public113)

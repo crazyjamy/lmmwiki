@@ -91,6 +91,22 @@ def build_nav():
 NAV_GROUPS = build_nav()
 
 
+def collect_checks():
+    """현재 문서의 ‘확인 필요’ 표시를 문서별로 모은다."""
+    from need_check import find, is_live
+    pages = []
+    for source in SOURCES:
+        meta, body = split_front_matter(source.read_text(encoding='utf-8'))
+        items = find(body) if is_live(source, meta) else []
+        if items:
+            pages.append((source, meta['메뉴'], items))
+    return pages
+
+
+CHECKS = collect_checks()
+CHECK_COUNTS = {source.relative_to(ROOT).as_posix(): len(items) for source, _, items in CHECKS}
+
+
 def check_releases():
     """달별 배포 기록에 있는 공개 번호가 배포 이력 목록에 한 번씩 있는지 확인한다."""
     listed = re.findall(r'^\| \[(\d+)\]\(', (ROOT / 'wiki/release-history.md').read_text(encoding='utf-8'), flags=re.M)
@@ -185,6 +201,7 @@ def home_layout(content):
 
     wiki/index.md는 새 소식을 '최근 업데이트' 맨 위에 추가하고, 지난 소식은 wiki/index-history.md로 옮긴다.
     """
+    from need_check import count_badge
     head, *chunks = re.split(r'(?=<h2 )', content)
     sections = {re.match(r'<h2 id="([^"]+)"', c).group(1): c for c in chunks}
     missing = {'차기-기획-시안', '최근-업데이트', *HOME_DOCS} - sections.keys()
@@ -192,6 +209,10 @@ def home_layout(content):
         raise ValueError(f'첫 화면 구역을 찾지 못했습니다: {sorted(missing)}')
     for name in HOME_DOCS:
         sections[name] = sections[name].replace(f'<h2 id="{name}"', f'<h2 id="{name}" class="home-docs"', 1)
+        for source, _, items in CHECKS:
+            href = relative_url(OUTPUT / 'index.html', output_path(source.relative_to(ROOT)))
+            sections[name] = re.sub(rf'(<a href="{re.escape(href)}">.*?</a>)',
+                                    lambda m: m.group(1) + count_badge(len(items)), sections[name], count=1)
 
     def folded(label, body):
         return f'<details class="home-archive"><summary>{label}</summary>\n{body}</details>\n'
@@ -211,6 +232,7 @@ def home_layout(content):
 
 
 def page_sidebar(destination, sections=()):
+    from need_check import count_badge
     parts = []
     for group, entries in NAV_GROUPS:
         parts.append(f'<h2 class="side-group">{group}</h2><ul>')
@@ -232,7 +254,7 @@ def page_sidebar(destination, sections=()):
             # 메뉴에서 뺀 지난 기록은 관련 문서에 속한 것으로 표시한다
             inside = inside or PAST_RECORDS.get(destination.stem) == key
             attr = ' aria-current="page"' if current or inside else ''
-            parts.append(f'<li><a href="{href}"{attr}>{label}</a>')
+            parts.append(f'<li><a href="{href}"{attr}>{label}{count_badge(CHECK_COUNTS.get(key, 0))}</a>')
             if current and sections and len(sections) <= SIDEBAR_SECTIONS_MAX:
                 parts.append(f'<ul class="side-sections">{section_links(sections)}</ul>')
             parts.append('</li>')
@@ -296,6 +318,8 @@ def render(source):
         from qa_history import render_qa
         from release_check import render_release
         markdown = render_release(ROOT, render_qa(ROOT / 'wiki', source.name, markdown))
+    from need_check import badges, fill, is_live
+    markdown = fill(markdown, CHECKS, (ROOT / source).parent)
     document = json.loads(subprocess.check_output(
         ['pandoc', '-f', 'gfm', '-t', 'json'], input=markdown, text=True
     ))
@@ -394,6 +418,8 @@ def render(source):
             DESIGN_ANCHORS.setdefault(anchor, destination)
     if destination == OUTPUT / 'index.html':
         content = home_layout(link_rows(content))
+    if is_live(source, meta):
+        content = badges(content)
     sections = headings(content)
     content = mark_dates(content)
     if meta.get('목차') == '이력':

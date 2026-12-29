@@ -357,6 +357,26 @@ th {
 td:first-child { color: var(--color-text-primary); font-weight: 600; }
 th[align="right"], td[align="right"] { text-align: right; font-variant-numeric: tabular-nums; }
 
+/* 프로젝트 담당자가 직접 보거나 정할 것. 색만으로 구분하지 않도록 글자를 함께 쓴다 */
+.need-check {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: #C62F3B;
+  color: #FFFFFF;
+  font-size: var(--type-metadata);
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  vertical-align: 1px;
+  scroll-margin-top: calc(var(--header-height) + var(--space-panel));
+}
+
+.wiki-side a .need-check { flex: none; margin-inline-start: var(--space-related); }
+/* 확정된 정책 표는 네 칸이라 좁은 화면에서는 글자를 쪼개지 않고 옆으로 민다 */
+.table-wrap:has(#t-24) table { min-width: 680px; }
+.table-wrap:has(#t-24) td:nth-child(3) { white-space: nowrap; }
+
 /* 코드와 토큰 이름 */
 code {
   padding: 1px 5px;

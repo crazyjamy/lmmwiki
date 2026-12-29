@@ -141,7 +141,7 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 ## 설치물에서 놀기
 
-[공개 100](release-history-2026-12.md#public100)부터 은하계에서 설치물을 누르면 함께 놀 수 있는 별의 이름과 놀이가 보인다. [설치물별 놀이와 별 목록](stellar-life-backlog.md#t-09) · [참여 조건 코드](https://github.com/crazyjamy/dustgame/blob/d29c4bb/web/furniture-play.mjs)
+[공개 100](release-history-2026-12.md#public100)부터 은하계에서 설치물을 누르면 함께 놀 수 있는 별의 이름과 놀이가 보인다. [설치물별 놀이와 별 목록](stellar-life-backlog-released-history.md#done-t-09) · [참여 조건 코드](https://github.com/crazyjamy/dustgame/blob/d29c4bb/web/furniture-play.mjs)
 
 - 같은 공간의 거리 18 이내에 있는 별 중 한 마리가 논다. 취향이 있는 설치물 10종은 그 설치물을 좋아하는 별만 참여하고 13종은 누구나 참여한다. 보관하거나 탐험을 떠난 별은 쉰다.
 - 자동으로 고를 때는 오래 쉰 설치물과 별을 먼저 고른다. 같은 종류의 별도 각자 차례가 있다. 직접 누르면 참여 가능한 별 중 선택한 별을 우선한다.
@@ -151,7 +151,7 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 ## 별마다 다른 인사
 
-[공개 102](release-history-2026-12.md#public102)부터 별 50종의 모든 별이 인사 하나를 갖는다. 같은 종도 인사가 달라 생김새가 같은 별을 알아볼 수 있다. [처음 정한 이유](stellar-life-backlog.md#t-11) · [인사 코드](https://github.com/crazyjamy/dustgame/blob/a00de43/web/star-greetings.mjs)
+[공개 102](release-history-2026-12.md#public102)부터 별 50종의 모든 별이 인사 하나를 갖는다. 같은 종도 인사가 달라 생김새가 같은 별을 알아볼 수 있다. [처음 정한 이유](stellar-life-backlog-released-history.md#done-t-11) · [인사 코드](https://github.com/crazyjamy/dustgame/blob/a00de43/web/star-greetings.mjs)
 
 | 상황 | 규칙 |
 | --- | --- |
@@ -169,7 +169,7 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 ## 두 별의 빛 놀이
 
-[공개 101](release-history-2026-12.md#public101)부터 같은 공간에서 거리 14 이내에 있는 별 두 마리가 약 4.3초 동안 자기 색으로 빛을 주고받는다. 종류나 레벨 제한이 없다. 보관 중이거나 탐험을 떠난 별은 참여하지 않는다. [종류별 반응](stellar-life-backlog.md#t-10) · [동작 코드](https://github.com/crazyjamy/dustgame/blob/103a3ee/web/light-exchange.mjs)
+[공개 101](release-history-2026-12.md#public101)부터 같은 공간에서 거리 14 이내에 있는 별 두 마리가 약 4.3초 동안 자기 색으로 빛을 주고받는다. 종류나 레벨 제한이 없다. 보관 중이거나 탐험을 떠난 별은 참여하지 않는다. [종류별 반응](stellar-life-backlog-released-history.md#done-t-10) · [동작 코드](https://github.com/crazyjamy/dustgame/blob/103a3ee/web/light-exchange.mjs)
 
 - 기존 이웃 관계에서 짝을 찾는다. 두 별 중 더 최근에 논 별의 차례를 기준으로, 둘 다 오래 쉰 짝을 우선한다. 같은 짝을 두 번 세지 않는다. 별이 겹치거나 화면 밖이라 빛이 보이기 어려우면 한 번에 최대 세 쌍까지 살핀다.
 - 먼저 보낸 별의 색으로 빛이 건너가고, 받은 별이 자기 표정과 몸짓으로 답한 뒤 자신의 색으로 돌려준다. 처음 보낸 별이 반응하면 끝난다. 같은 종류라 색이 같아도 오가는 길은 서로 다르다.

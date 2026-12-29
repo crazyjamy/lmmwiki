@@ -11,6 +11,7 @@
     'release-history.html': [[/^(2026-11-|v1|이전에-확인한|주요-배포)/, 'release-history-2026-11.html'], [/^(?!rel-)/, 'release-history-2026-12.html']],
     'monthly-constellations.html': [[/^(sky-[a-z]{3}|별자리-찾기|\d+일--.*|완성-엽서(-\d+)?|[가-힣]+자리--.*)$/, 'constellation-stories.html'], [/^(?!현재-기준)/, 'monthly-constellations-history.html']],
     'galaxy-stories.html': [[/^(?!현재-기준)/, 'galaxy-stories-history.html']],
+    'stellar-life-backlog.html': [[/^(t24-|merge-sky)/, 'stellar-life-backlog-released-history.html']],
     'overview.html': [[/./, 'overview-history.html']],
     'open-questions.html': [[/./, 'open-questions-history.html']],
     'ux-roadmap.html': [[/^(?!현재-기준)/, 'ux-roadmap-history.html']],

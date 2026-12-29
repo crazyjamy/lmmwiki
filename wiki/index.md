@@ -19,9 +19,9 @@
 
 ## 차기 기획 시안
 
-[공개 113 한 은하계](release-history-2026-12.md#public113) · [T-24-11 후속 점검](stellar-life-backlog.md#t24-11) · [T-24-9 말풍선 표시](stellar-life-backlog.md#t24-9-speech) · [T-24-9 화면 이동](stellar-life-backlog.md#t24-9-pan) · [T-24-9 한 은하계 로컬 구현](stellar-life-backlog.md#t24-9-local) · [T-24-9 구현 승인안](stellar-life-backlog.md#t24-9) · [T-24-8 일상 체험](stellar-life-backlog.md#t24-8) · [T-24-7 인사와 놀이](stellar-life-backlog.md#t24-7) · [T-24-6 터치와 스크롤](stellar-life-backlog.md#t24-6) · [T-24-5 별과 설치물 배치](stellar-life-backlog.md#t24-5) · [T-24-4 성장 비용 비교](stellar-life-backlog.md#t24-4) · [T-24 단계별 계획](stellar-life-backlog.md#t24-roadmap) · [이전과 배웅 시안](../raw/2026-12-28-t24/t24-3.html) · [보관함에서 합치기 시안](../raw/2026-12-28-t24/t24-2.html) · [만석 검사](sources-2026-12-21.md#t24-2)
+[공개 113 한 은하계](release-history-2026-12.md#public113) · [T-24-11 후속 점검](stellar-life-backlog-released-history.md#t24-11) · [T-24-9 말풍선 표시](stellar-life-backlog-released-history.md#t24-9-speech) · [T-24-9 화면 이동](stellar-life-backlog-released-history.md#t24-9-pan) · [T-24-9 한 은하계 로컬 구현](stellar-life-backlog-released-history.md#t24-9-local) · [T-24-9 구현 승인안](stellar-life-backlog-released-history.md#t24-9) · [T-24-8 일상 체험](stellar-life-backlog-released-history.md#t24-8) · [T-24-7 인사와 놀이](stellar-life-backlog-released-history.md#t24-7) · [T-24-6 터치와 스크롤](stellar-life-backlog-released-history.md#t24-6) · [T-24-5 별과 설치물 배치](stellar-life-backlog-released-history.md#t24-5) · [T-24-4 성장 비용 비교](stellar-life-backlog-released-history.md#t24-4) · [T-24 단계별 계획](stellar-life-backlog-released-history.md#t24-roadmap) · [이전과 배웅 시안](../raw/2026-12-28-t24/t24-3.html) · [보관함에서 합치기 시안](../raw/2026-12-28-t24/t24-2.html) · [만석 검사](sources-2026-12-21.md#t24-2)
 
-**[공개된 것과 티켓 24장](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
+**[확정된 정책과 티켓 24장](stellar-life-backlog.md)** · [단계별 기록](stellar-life-backlog-history.md) · [11~12단계 통합 플레이 계획](stellar-life-backlog-history.md#plan-11)
 
 **[12-6 스무 마리 보관함](../raw/2026-12-27-stellar-12-6/sky.html#20)** · [처음부터](../raw/2026-12-27-stellar-12-6/sky.html) · [측정과 판단](stellar-life-backlog-history.md#thread-12-6)
 
@@ -159,7 +159,7 @@
 
 - [차기 기획 백로그](stellar-life-backlog.md)
 
-  공개 97까지 들어간 것, 하나씩 골라 넣을 수 있는 티켓, 보류한 것. 시안과 판단은 [단계별 기록](stellar-life-backlog-history.md)에 있다.
+  공개돼서 확정된 정책, 앞으로 넣을 수 있는 기획, 보류한 것. [공개된 기획의 작업 기록](stellar-life-backlog-released-history.md) · [단계별 기록](stellar-life-backlog-history.md)
 
 ## 디자인 가이드
 
@@ -243,6 +243,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [차기 기획 백로그](stellar-life-backlog.md)에서 공개된 기획을 [확정된 정책](stellar-life-backlog.md#release94) 목록으로 모으고, 직접 볼 것에는 위키 전체에서 빨간 ‘확인 필요’를 붙였다. [모아 보기](open-questions.md#need-check)
+
 - 2026-12-29 · [공개 118](release-history-2026-12.md#public118)에서 [생활 수첩](design/screens.md#screen-journal)과 탐험 일지의 날짜 굵기를 낮춰 내용이 먼저 읽히게 했다.
 
 - 2026-12-29 · [공개 117](release-history-2026-12.md#public117)에서 작은 화면의 [별 말풍선](design/screens.md)이 조합 재료 칸을 가리지 않게 했다.
@@ -255,14 +257,12 @@
 
 - 2026-12-28 · [공개 114](release-history-2026-12.md#public114)에서 [모은 별](design/screens.md#screen-collection)의 네 탭을 정리하고 추억 앨범을 작은 엽서로 바꿨다.
 
-- 2026-12-28 · [공개 113 한 은하계](release-history-2026-12.md#public113)의 [기획·검증 자료와 다음 점검](stellar-life-backlog.md#t24-11)을 추가했다.
+- 2026-12-28 · [공개 113 한 은하계](release-history-2026-12.md#public113)의 [기획·검증 자료와 다음 점검](stellar-life-backlog-released-history.md#t24-11)을 추가했다.
 
 - 2026-12-28 · [공개 112](release-history-2026-12.md#public112)에서 작은 화면의 [토스트](design/components.md#comp-feedback)와 별 말풍선이 겹치지 않게 했다.
 
-- 2026-12-28 · [T-24 한 은하계 구현 승인안](stellar-life-backlog.md#t24-9)에 공개 106과 T-23 테스트판의 만석·조합·기존 저장 검사 결과를 정리했다.
+- 2026-12-28 · [T-24 한 은하계 구현 승인안](stellar-life-backlog-released-history.md#t24-9)에 공개 106과 T-23 테스트판의 만석·조합·기존 저장 검사 결과를 정리했다.
 
 - 2026-12-28 · [공개 111](release-history-2026-12.md#public111)에서 [토스트](design/components.md#comp-feedback)를 가운데로 옮기고 토스트와 별 말풍선의 폭을 글 길이에 맞췄다.
-
-- 2026-12-28 · [공개 110](release-history-2026-12.md#public110)에서 보관함의 [보유 설치물](design/screens.md#screen-storage) 위쪽을 한 줄로 줄이고 겹치는 문구를 뺐다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
