@@ -22,6 +22,19 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-29일">12월 29일</h2>
+<p><a id="public130"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--공개-130--별의-움직임과-qa-047048"><span class="heading-date">2026-12-29</span>공개 130 · 별의 움직임과 QA-047·048</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 승인 · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/c4a33be">c4a33be</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/52474381095">Pages</a> 성공</p>
+<ul>
+<li><strong>테스트</strong> 공개판 <code>npm test</code> 1,386건, 테스트판 1,408건 통과. 실패 0건. 공개판 <code>npm run test:design:browser</code> 통과.</li>
+<li><strong>움직임</strong> 공개 주소, 한국어 390px, 자동 배치 저장, 조작 없이 약 1분. 초당 움직인 별은 12마리 3.5, 30마리 9.5마리이고 모두 멈춘 시간은 없었다. 30마리는 바꾸기 전 1.1마리였다. 프레임 간격 중간값 16.7ms, 95백분위 16.7~16.8ms. 별에서 실행 중인 애니메이션은 30마리에서 약 17개가 73개로 늘었다. 36마리는 올리기 전 같은 코드를 로컬에서 재서 11.5마리, 애니메이션 84개였다.</li>
+<li><strong>경계</strong> 공개 주소에서 36마리는 움직이고 37마리와 폭 1280px의 30마리는 멈춘다. 36마리에서 화면 안 별 12마리의 가운데를 누르는 자리는 모두 자기 별이었다.</li>
+<li><strong>QA</strong> 공개 주소에서 <a href="qa-2026-12.html#closed-qa-047-2026-12-29">QA-047</a>과 <a href="qa-2026-12.html#closed-qa-048-2026-12-29">QA-048</a>을 한영으로 다시 확인했다.</li>
+<li><strong>회귀</strong> 공개 주소에서 <code>check-room-clear</code>, 같은 코드의 로컬 화면에서 <code>check-reunion</code>, <code>check-light-exchange</code>, <code>check-return-friend</code>, <code>check-ring-ride</code> 통과. 뒤의 넷은 공개 주소에 없는 DEV 장면을 쓴다.</li>
+<li><strong>화면</strong> 공개 130 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public130/stars30-ko-390.png">30마리</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public130/qa047-ko-390.png">나리 한국어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public130/qa047-en-320.png">나리 영어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public130/qa048-ko-390.png">수첩 한국어</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-public130/qa048-en-320.png">수첩 영어</a></li>
+<li><strong>확인하지 않은 것</strong> 실기기의 성능과 발열, 직접 꾸민 배치.</li>
+</ul>
+</details>
 <p><a id="life-density"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--13-2-멈춤-기준-비교"><span class="heading-date">2026-12-29</span>13-2 멈춤 기준 비교</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> <a href="https://github.com/crazyjamy/dustgame/commit/073575d">073575d</a> · Vercel 성공 · <code>npm test</code> 1,403건 통과, 실패 0 · 공개판은 129 그대로다.</p>

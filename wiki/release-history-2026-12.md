@@ -15,6 +15,19 @@
 
 ## 12월 21일부터
 
+<a id="public130"></a>
+
+### 2026-12-29 · 공개 130 · 휴대폰에서 계속 움직이는 별과 안내 문구 수정
+
+프로젝트 담당자 승인으로 [13-2 비교](stellar-life-roadmap.md#life-13-2)의 새 기준과 [QA-047](qa-2026-12.md#closed-qa-047-2026-12-29), [QA-048](qa-2026-12.md#closed-qa-048-2026-12-29)의 수정을 공개했다. [검사](sources-2026-12-21.md#public130)
+
+- **별의 움직임** · 폭 600px 미만에서는 은하계 전체가 아니라 한 구역의 별 수로 멈춤을 정한다. 한 구역에 12마리까지 계속 움직인다. 넓은 화면은 전체 9마리까지로 그대로다. [기준](design/bond.md#bond-quiet)
+- **나리의 첫 탐험 안내** · 별 자리가 차 있어도 버튼이 ‘탐험 소식 보기’, ‘귀환 보상 보기’로 단계에 맞게 나온다.
+- **생활 수첩** · 두 별의 첫 만남이 “프리즘성과 중력파”처럼 바르게 나온다. 예전 기록도 바르게 보인다.
+- 테스트판 [073575d](https://github.com/crazyjamy/dustgame/commit/073575d), [76d91e9](https://github.com/crazyjamy/dustgame/commit/76d91e9), [4899154](https://github.com/crazyjamy/dustgame/commit/4899154)를 옮겼다([0459e2f](https://github.com/crazyjamy/dustgame/commit/0459e2f)까지 3건). 스타일 파일을 불러오는 줄이 겹쳐 공개판 값에 새 표시만 더했다. 테스트판의 화면 정리 4~6과 첫날 안내는 넣지 않았다.
+- [공개 버전과 캐시 c4a33be](https://github.com/crazyjamy/dustgame/commit/c4a33be) · 1.13.81-0459e2f9-public.130 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52474381095)
+- [3c0b66d](https://github.com/crazyjamy/dustgame/commit/3c0b66d)로 공개 130의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public129"></a>
 
 ### 2026-12-29 · 공개 129 · 버튼에 가리는 별과 회색 보상 버튼 수정
