@@ -9,7 +9,7 @@
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
 - 기준 날짜: 2026-12-28 · 공개 116
-- 최종 수정일: 2026-12-28
+- 최종 수정일: 2026-12-29
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
 ## 처음 읽는 순서
@@ -131,7 +131,7 @@
 
 - [방과 설치물](room-furniture.md) · [이력](room-furniture-history.md)
 
-  은하계 확장, 설치물과 장식, 공간
+  은하계 확장, 별 자리와 보관함, 설치물과 장식
 
 - [나리의 미션](nari-missions.md) · [이력](nari-missions-history.md)
 
@@ -243,6 +243,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [게임 개요](overview.md#ov-size)와 [레벨별 규모](room-furniture.md#room-levels)에 한 은하계의 새 게임 한도와 이전 저장에서 보장하는 자리를 구분했다.
+
 - 2026-12-28 · [공개 116](release-history-2026-12.md#public116)에서 [생활 수첩](design/screens.md#screen-journal)을 별 그림과 설명 한 줄로 맞추고, 자리를 비운 동안의 긴 소식을 세 줄로 줄였다.
 
 - 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
@@ -260,9 +262,5 @@
 - 2026-12-28 · [공개 110](release-history-2026-12.md#public110)에서 보관함의 [보유 설치물](design/screens.md#screen-storage) 위쪽을 한 줄로 줄이고 겹치는 문구를 뺐다.
 
 - 2026-12-28 · [공개 108](release-history-2026-12.md#public108)에서 보관함 위쪽을 [보관 수와 은하계 빈자리 한 줄](design/screens.md#screen-storage)로 줄였다.
-
-- 2026-12-28 · [테스트판 버전](save-release.md#current-preview)에 [배포 파일과 대조한 시각](sources-2026-12-21.md#play1228)을 더했다.
-
-- 2026-12-28 · [테스트판 은하계 합치기](stellar-life-backlog.md#merge-sky)에서 두 별이 서로 다가와 웃은 뒤 남을 별의 자리에서 자란다. [검사 기록](sources-2026-12-21.md#merge-sky-preview)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

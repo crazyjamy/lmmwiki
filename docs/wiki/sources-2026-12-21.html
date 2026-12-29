@@ -18,10 +18,18 @@
 <p>배포, QA, 시안, 문서 정리를 무엇으로 확인했는지 적은 기록이다. 새 검증 기록은 이 문서의 해당 날짜 맨 위에 추가한다. 다른 기간은 <a href="sources.html#source-periods">자료 목록과 출처</a>에 있다. 제목을 누르면 본문이 열린다. 문구와 상태 표기는 기록 당시 그대로다.</p>
 <ul>
 <li>기준 날짜: 항목별 표기</li>
-<li>최종 수정일: 2026-12-28</li>
+<li>최종 수정일: 2026-12-29</li>
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-29일">12월 29일</h2>
+<p><a id="sky-limits"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--한-은하계의-별-자리와-보관함"><span class="heading-date">2026-12-29</span>한 은하계의 별 자리와 보관함</h3></summary>
+<ul>
+<li>근거는 <a href="stellar-life-backlog.html#t24-9">T-24 승인안</a>과 <a href="release-history-2026-12.html#public113">공개 113</a>이다. 공개 116의 <a href="https://github.com/crazyjamy/dustgame/blob/53a637e/web/one-sky.mjs">한도와 전환</a>, <a href="https://github.com/crazyjamy/dustgame/blob/53a637e/web/rooms.mjs">레벨별 비용</a>, <a href="https://github.com/crazyjamy/dustgame/blob/53a637e/web/furniture-space.mjs">설치물 자리</a>, <a href="https://github.com/crazyjamy/dustgame/blob/53a637e/web/star-welcome.mjs">마중 대상</a>을 확인했다.</li>
+<li>새 기록을 convertSky로 전환하고 currentRoom과 furnitureLimit으로 <a href="room-furniture.html#room-levels">표</a>의 16개 레벨을 대조했다. 별 자리는 Lv.25부터 50개다. 보관함은 Lv.25에 60칸, Lv.100에 100칸이다. 기존 한도는 각각 보장한다.</li>
+<li>공개 116 격리본에서 <code>node --test tests/one-sky.test.mjs</code>를 실행했다. 통과 8건, 실패 0건, 건너뜀 0건. <a href="https://github.com/crazyjamy/dustgame/blob/53a637e/tests/one-sky.test.mjs">회귀 검사</a>로 새 게임 Lv.1~100과 이전 저장 전환을 확인했다. 이번 정정에서는 실제 플레이를 다시 검사하지 않았다.</li>
+</ul>
+</details>
 <p><a id="speech-below"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--작은-화면의-별-말풍선-위치-테스트판"><span class="heading-date">2026-12-29</span>작은 화면의 별 말풍선 위치 (테스트판)</h3></summary>
 <p>고양이 개발자 제니 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/83cc546">83cc546</a></p>

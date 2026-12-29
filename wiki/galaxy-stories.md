@@ -8,8 +8,8 @@
 
 은하계 레벨마다 한 편씩 열리는 이야기 100편의 해금, 읽기, 보상의 현재 기준.
 
-- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
-- 최종 수정일: 2026-12-26
+- 기준 날짜: 2026-12-29 · [공개 116](release-history-2026-12.md#public116) · [한 은하계 대조](sources-2026-12-21.md#sky-limits)
+- 최종 수정일: 2026-12-29
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [이야기와 읽음 기록](https://github.com/crazyjamy/dustgame/blob/5a01264/web/galaxy-stories.mjs) · [보상](https://github.com/crazyjamy/dustgame/blob/5a01264/web/rooms.mjs) · [읽기 화면 원고](https://github.com/crazyjamy/dustgame/blob/5a01264/web/field-book.mjs). [대조 기록](sources-2026-12-21.md#overview86)
 
@@ -73,7 +73,7 @@
 
 - 받은 장식은 바로 은하계에 놓인다. 한 번에 하나만 놓고, 성장 지도에서 바꾸거나 넣어 둔다.
 - 놓인 장식을 누르면 그 이야기를 다시 읽는다.
-- 항로, 손님, 공간, 나만의 별자리는 이야기를 읽지 않아도 레벨에 도달하면 열린다. 보상 안내에 함께 적지 않는다.
+- 항로, 손님, 나만의 별자리는 이야기를 읽지 않아도 레벨에 도달하면 열린다. 보상 안내에 함께 적지 않는다.
 - Lv.70 이야기에는 별 조합 단서 한 줄이 더 나온다.
 
 <a id="gal-write"></a>

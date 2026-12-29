@@ -9,12 +9,13 @@
 문서의 내용이 어떤 자료와 확인에서 나왔는지 찾는 곳이다.
 
 - 기준 날짜: 2026-12-25
-- 최종 수정일: 2026-12-28
+- 최종 수정일: 2026-12-29
 - 출처: 아래 원본 자료와 기간별 검증 기록
 
 | 찾는 것 | 이동 |
 | --- | --- |
 | 테스트판 버전 확인 | [12월 28일 배포 파일 대조](sources-2026-12-21.md#play1228) |
+| 한 은하계의 별 자리와 보관함 | [공개 116 한도와 확장 비용 대조](sources-2026-12-21.md#sky-limits) |
 | 은하계 환영과 보관 | [공개 113](sources-2026-12-21.md#public113) · [T-24-10 테스트판 검증](sources-2026-12-21.md#t24-10-test) · [통합 검사](sources-2026-12-21.md#t24-10) · [T-24-9 말풍선 표시](sources-2026-12-21.md#t24-9-speech) · [T-24-9 화면 이동](sources-2026-12-21.md#t24-9-pan) · [T-24-9 로컬 검사](sources-2026-12-21.md#t24-9-local) · [T-24-9 구현 전 대조](sources-2026-12-21.md#t24-9) · [T-24-8 일상 체험](sources-2026-12-21.md#t24-8) · [T-24-7 인사와 놀이](sources-2026-12-21.md#t24-7) · [T-24-6 터치와 스크롤](sources-2026-12-21.md#t24-6) · [T-24-5 별과 설치물](sources-2026-12-21.md#t24-5) · [T-24-4 성장 비용](sources-2026-12-21.md#t24-4) · [T-24-3 저장과 배웅](sources-2026-12-21.md#t24-3) · [T-24-2 보관함 합치기](sources-2026-12-21.md#t24-2) · [한 은하계 검토](sources-2026-12-21.md#one-sky) · [테스트판 합치기](sources-2026-12-21.md#merge-sky-preview) · [은하계 합치기 시안과 동작 검사](sources-2026-12-21.md#merge-sky) · [공개 102 별마다 다른 인사](sources-2026-12-21.md#public102) · [자동 놀이 공통 정책 대조](sources-2026-12-21.md#t10-policy) · [공개 101 빛 주고받기](sources-2026-12-21.md#public101) · [T-11 별마다 다른 인사](sources-2026-12-21.md#t11-preview) · [T-10 별빛과 표정](sources-2026-12-21.md#t10-personal) · [T-10 빛 주고받기](sources-2026-12-21.md#t10-preview) · [공개 100 설치물 놀이](sources-2026-12-21.md#public100) · [공개 99 별명 추천](sources-2026-12-21.md#public99) · [T-03 별명 추천 테스트판](sources-2026-12-21.md#t03-preview) · [공개 98 비켜서기](sources-2026-12-21.md#public98) · [T-09 설치물 23종](sources-2026-12-21.md#t09-play) · [T-09 크기와 말풍선](sources-2026-12-21.md#t09-quiet) · [회전 속도](sources-2026-12-21.md#t09-pace) · [자동 놀이](sources-2026-12-21.md#t09-auto) · [첫 적용](sources-2026-12-21.md#t09-preview) · [T-20 비켜서기 테스트판](sources-2026-12-21.md#t20-preview) · [공개 97 보관함 검색](sources-2026-12-21.md#public97) · [T-02 보관함 검색](sources-2026-12-21.md#t02-preview) · [공개 96 보관함 이동](sources-2026-12-21.md#public96) · [T-01 테스트판](sources-2026-12-21.md#t01-style) · [공개 95 전체 환영](sources-2026-12-21.md#public95) · [차기 기획과 공개 94 대조](sources-2026-12-21.md#backlog94) · [공개 94 검사](sources-2026-12-21.md#public94) · [12-6 스무 마리](sources-2026-12-21.md#stellar-12-6) · [12-5 나만의 인사](sources-2026-12-21.md#stellar-12-5) · [12-4 다시 찾기](sources-2026-12-21.md#stellar-12-4) · [12-3 배포](sources-2026-12-21.md#stellar-12-3) |
 | 지금 문서의 근거 | [문서별 대조 기록](#source-docs) |
 | 배포, QA, 시안의 검증 결과 | [기간별 검증 기록](#source-periods) |
