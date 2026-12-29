@@ -19,6 +19,8 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [공개 115](release-history-2026-12.md#public115)에서 다시 접속했을 때 뜨는 [알림](design/components.md#comp-feedback)의 문구를 짧게 줄였다.
+
 - 2026-12-28 · [공개 114](release-history-2026-12.md#public114)에서 [모은 별](design/screens.md#screen-collection)의 네 탭을 정리하고 추억 앨범을 작은 엽서로 바꿨다.
 
 - 2026-12-28 · [공개 113 한 은하계](release-history-2026-12.md#public113)의 [기획·검증 자료와 다음 점검](stellar-life-backlog-released-history.md#t24-11)을 추가했다.

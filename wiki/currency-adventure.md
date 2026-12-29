@@ -9,7 +9,7 @@
 골드와 반짝이를 얻고 쓰는 곳, 골드가 쌓이는 규칙, 탐험과 재료를 다룬다.
 
 - 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86) · 원정 고르기는 [공개 104](release-history-2026-12.md#public104)
-- 최종 수정일: 2026-12-28
+- 최종 수정일: 2026-12-29
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [재화 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/economy.mjs) · [골드 누적](https://github.com/crazyjamy/dustgame/blob/5a01264/web/gold-clock.mjs) · [탐험 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-trips.mjs) · [선물 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-gifts.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
@@ -107,6 +107,7 @@
 - 서울 별자리를 정해 보내는 원정은 [별자리 이야기](monthly-constellations.md#sky-collect)에 있다.
 - 출발 전에 시간과 예상 보상을 보여 준다. 돌아오면 이야기 읽기, 제작, 선물 같은 다음 행동으로 이어진다.
 - 발견을 마친 목적지를 직접 고르면 오늘 선물에 필요한 탐험은 한 번이고, 선물을 다 전했으면 쉬어도 된다고 알린다([공개 89](release-history-2026-12.md#public89)).
+- **12월 29일 테스트판** · [T-05](stellar-life-backlog.md#t-05)에서 보상을 받아도 보던 별이 남아 있으면 선택을 유지한다. 결과에서 ‘돌아온 별 보러 가기’를 누르면 해당 별로 이동한다. [테스트판 검증](sources-2026-12-21.md#t07-t05)
 - 귀환할 때마다 목적지, 함께 간 별, 받은 양을 기록한다.
 - 직접 탐사는 새로 시작할 수 없다. 진행 중이던 탐사만 이어서 마치거나 돌아온다.
 
