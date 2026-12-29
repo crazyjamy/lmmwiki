@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+### 2026-12-29 · 차기 기획을 공개 125 기준으로 정리
+
+고양이 개발자 제니 · 프로젝트 담당자 요청. [전체 목차](index.md)의 차기 기획에는 아직 게임에 없는 다섯 장만 두고, 지난 시안 목록은 문구를 바꾸지 않고 [지난 소식](index-history.md#previous-plans)으로 옮겼다. [백로그](stellar-life-backlog.md)는 [T-13](stellar-life-backlog.md#t-13)과 [T-19](stellar-life-backlog.md#t-19)의 ‘지금 공개판’을 [공개 코드](https://github.com/crazyjamy/dustgame/blob/c086f49/web/star-greetings.mjs)에 맞추고, 보류하거나 닫은 티켓의 상세를 따로 모았다. 티켓의 상태와 승인 여부는 바꾸지 않았다.
+
 ### 2026-12-29 · 공개 125 · QA-043·044 해결
 
 고양이 개발자 제니 · 프로젝트 담당자 승인으로 합치기 ‘취소’와 탄생 슬롯 수정을 [공개 125](release-history-2026-12.md#public125)에 반영하고 두 번호를 [해결 이력](qa-2026-12.md#closed-qa-043-2026-12-29)으로 옮겼다. [검사](sources-2026-12-21.md#public125)

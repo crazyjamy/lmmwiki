@@ -204,7 +204,7 @@ def home_layout(content):
     from need_check import count_badge
     head, *chunks = re.split(r'(?=<h2 )', content)
     sections = {re.match(r'<h2 id="([^"]+)"', c).group(1): c for c in chunks}
-    missing = {'차기-기획-시안', '최근-업데이트', *HOME_DOCS} - sections.keys()
+    missing = {'차기-기획', '최근-업데이트', *HOME_DOCS} - sections.keys()
     if missing:
         raise ValueError(f'첫 화면 구역을 찾지 못했습니다: {sorted(missing)}')
     for name in HOME_DOCS:
@@ -224,10 +224,10 @@ def home_layout(content):
     if items[HOME_RECENT:]:
         recent += folded('이어지는 소식 펼치기', '<ul>\n' + ''.join(items[HOME_RECENT:]) + '</ul>')
     recent += older
-    rest = [n for n in sections if n not in {'처음-읽는-순서', '차기-기획-시안', '최근-업데이트', *HOME_DOCS}]
+    rest = [n for n in sections if n not in {'처음-읽는-순서', '차기-기획', '최근-업데이트', *HOME_DOCS}]
     return (
         head + sections.get('처음-읽는-순서', '') + ''.join(sections[n] for n in HOME_DOCS)
-        + recent + sections['차기-기획-시안'] + ''.join(sections[n] for n in rest)
+        + recent + sections['차기-기획'] + ''.join(sections[n] for n in rest)
     )
 
 

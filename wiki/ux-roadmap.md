@@ -153,7 +153,7 @@
 | 옛 기록 | 지금 |
 | --- | --- |
 | 9-5 게임 적용 전, 9-6·9-7 테스트판에만 적용 | [공개 47](release-history-2026-12.md#growth98)에 반영 |
-| 10-7 정책 승인 전, 10-9 공개 승인 대기 | 모아 혜택, 생산 재개, 먼 하늘 시간은 [공개 48](release-history-2026-12.md#public48), 선물과 제작 선택은 [공개 49](release-history-2026-12.md#economy1010). 영구 외형은 검토 대기 |
+| 10-7 정책 승인 전, 10-9 공개 승인 대기 | 모아 혜택, 생산 재개, 먼 하늘 시간은 [공개 48](release-history-2026-12.md#public48), 선물과 제작 선택은 [공개 49](release-history-2026-12.md#economy1010). 영구 외형은 2026-12-29에 [보류](open-questions-history.md#proposals-decided) |
 | 먼 하늘 원정 기본 120·120·180초 (8-3, 8-4) | 90·90·135초 |
 | 12·13단계는 점검 범위만 있음 | 2026-12-18에 브라우저 검사를 마쳤다. [12단계](ux-roadmap-history.md#ux12) · [13단계](ux-roadmap-history.md#ux13) |
 | 14-1~14-6 테스트판, 공개판 미변경 | [공개 69](release-history-2026-12.md#public69)에 반영 |
