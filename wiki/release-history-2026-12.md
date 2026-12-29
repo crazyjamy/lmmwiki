@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public128"></a>
+
+### 2026-12-29 · 공개 128 · 돌아온 별을 반기는 친구
+
+프로젝트 담당자 승인으로 [T-14](stellar-life-backlog-released-history.md#done-t-14)를 공개했다. [검사](sources-2026-12-21.md#public128)
+
+- 탐험 보상을 받으면 처음 인사를 나눈 별이 결과 화면에 함께 나와 답인사한다. 보상과 버튼의 순서, 저장은 바꾸지 않았다. [규칙](currency-adventure.md#return-friend)
+- 테스트판 [5a2fc1f](https://github.com/crazyjamy/dustgame/commit/5a2fc1f)를 옮겼다([8761e83](https://github.com/crazyjamy/dustgame/commit/8761e83)). 파일을 불러오는 줄과 DEV 장면 목록이 겹쳐 공개판 값을 유지하고 T-14 항목만 더했다.
+- [공개 버전과 캐시 a0196e7](https://github.com/crazyjamy/dustgame/commit/a0196e7) · 1.13.81-8761e83f-public.128 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52462423516)
+- [726a1d2](https://github.com/crazyjamy/dustgame/commit/726a1d2)로 공개 128의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public127"></a>
 
 ### 2026-12-29 · 공개 127 · 겹치는 버튼과 정보 팝업 정리

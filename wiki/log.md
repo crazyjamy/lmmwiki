@@ -22,6 +22,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 고양이 개발자 제니 · 프로젝트 담당자 요청으로 [상위 개발 원칙](stellar-life-roadmap.md#life-reduction)을 등록했다. 정리 → 제거·통합 → 개선 → 검증 → 근거와 별도 승인 후 최소 추가 순서를 모든 단계 및 [Orca 인계](stellar-life-roadmap.md#life-handoff)에 적용한다. 기존 티켓 상태·확정 정책·게임 코드·배포는 변경하지 않았다. [요청 원문](../raw/2026-12-29-stellar-life-roadmap-principles/user-request.md)
 
+### 2026-12-29 · 공개 128 · T-14 돌아온 별을 반기는 친구
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [T-14](stellar-life-backlog-released-history.md#done-t-14)를 [공개 128](release-history-2026-12.md#public128)에 반영했다. 13단계는 정리 중이라 포함하지 않았다. [검사](sources-2026-12-21.md#public128)
+
 ### 2026-12-29 · T-14 돌아온 별을 반기는 친구 테스트판
 
 고양이 개발자 제니 · 프로젝트 담당자 요청. [T-14](stellar-life-backlog.md#t-14)를 테스트판에 반영하고 검사 결과를 적었다. 공개 승인 전이다. [검사](sources-2026-12-21.md#t14)
