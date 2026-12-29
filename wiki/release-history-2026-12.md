@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public119"></a>
+
+### 2026-12-29 · 공개 119 · 은하계만 찼을 때 나리의 안내
+
+프로젝트 담당자 승인으로 나리가 보관함 자리까지 보고 안내하게 했다. 수집 목표가 있고 은하계만 찼으면 ‘새 별은 보관함에서 지내요.’와 ‘○○ 만나러 가기’를 보여 준다. 전에는 자리를 먼저 준비하라고 했다. [검사](sources-2026-12-21.md#public119)
+
+- 모자란 재료가 있으면 그 수를 먼저 알린다. 은하계와 보관함이 모두 찼을 때만 자리를 먼저 준비하라고 한다. 저장 형식, 재료, 확률은 그대로다.
+- 테스트판 [3c39b68](https://github.com/crazyjamy/dustgame/commit/3c39b68)을 `git cherry-pick -x`로 옮겼다([903600e](https://github.com/crazyjamy/dustgame/commit/903600e)). 캐시 문자열만 겹쳐 공개판 값을 유지했다.
+- [공개 버전과 캐시 0f6e122](https://github.com/crazyjamy/dustgame/commit/0f6e122) · 1.13.81-903600ee-public.119 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52437587685)
+- [0363316](https://github.com/crazyjamy/dustgame/commit/0363316)으로 공개 119의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public118"></a>
 
 ### 2026-12-29 · 공개 118 · 수첩과 탐험 일지의 날짜를 가볍게

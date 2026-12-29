@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-29 · 공개 118
+- 기준 날짜: 2026-12-29 · 공개 119
 - 최종 수정일: 2026-12-29
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [119](release-history-2026-12.md#public119) | 은하계만 가득 찼을 때 나리가 새 별은 보관함에서 지낸다고 알림 | 12-29 · [0f6e122](https://github.com/crazyjamy/dustgame/commit/0f6e122) |
 | [118](release-history-2026-12.md#public118) | 생활 수첩과 탐험 일지의 날짜 굵기를 본문과 같게 낮춤 | 12-29 · [02b5ab8](https://github.com/crazyjamy/dustgame/commit/02b5ab8) |
 | [117](release-history-2026-12.md#public117) | 작은 화면에서 별 말풍선이 재료 칸을 가리지 않게 별 바로 아래에 띄움 | 12-29 · [831f82e](https://github.com/crazyjamy/dustgame/commit/831f82e) |
 | [116](release-history-2026-12.md#public116) | 생활 수첩을 별 옆 설명으로 맞추고 부재 소식을 세 줄로 줄임 | 12-28 · [53a637e](https://github.com/crazyjamy/dustgame/commit/53a637e) |

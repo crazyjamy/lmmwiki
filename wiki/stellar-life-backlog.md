@@ -8,7 +8,7 @@
 
 앞으로 게임에 넣으면 좋을 기획을 쌓아 두는 곳이다. 공개된 기획은 확정된 정책으로 보고 따로 모은다.
 
-- 기준 날짜: 2026-12-29 · [공개 118](release-history-2026-12.md#public118)
+- 기준 날짜: 2026-12-29 · [공개 119](release-history-2026-12.md#public119)
 - 최종 수정일: 2026-12-29
 - 출처: 2026-12-29 프로젝트 담당자 요청 · [공개된 기획의 작업 기록](stellar-life-backlog-released-history.md) · [단계별 기록](stellar-life-backlog-history.md) · [공개 94 코드 대조](sources-2026-12-21.md#backlog94) · [기획 자료와 검토 범위](sources-2026-12-21.md#stellar-life-20261224)
 
@@ -36,7 +36,7 @@
 | --- | --- | --- | --- |
 | <a id="t-24"></a>**한 은하계에서 함께 살기**<br>T-24 · [기록](stellar-life-backlog-released-history.md#done-t-24) | 공간을 나누지 않고 하늘 하나에서 지낸다. 새 게임은 별 자리 50개, 보관함 100칸까지 늘고, 이전 저장의 더 큰 한도는 보장한다. [은하계 크기와 확장](room-furniture.md#current-preview) | [공개 113](release-history-2026-12.md#public113) | 다음 주간 UX 점검에서 확인([T-24-11](stellar-life-backlog-released-history.md#t24-11)) |
 | **은하계에서 바로 합치기**<br>[기록](stellar-life-backlog-released-history.md#merge-sky) | 은하계 화면을 떠나지 않고 합친다. 남길 별은 플레이어가 고르고, 보관한 짝도 후보에 나온다. [합치기](dust-growth.md#growth-merge) | [공개 113](release-history-2026-12.md#public113) | 없음 |
-| <a id="t-23"></a>**별 도감과 은하계 탄생** `확인 필요`<br>T-23 · [기록](stellar-life-backlog-released-history.md#done-t-23) | 도감은 번호순 네 칸이다. 새 별은 은하계의 빛에서 바로 태어나고, 재료를 한두 가지만 놓아도 만난다. [별 만나기](dust-growth.md#growth-meet) · [모은 별 화면](design/screens.md#screen-collection) | [공개 107](release-history-2026-12.md#public107) | **공개할지 정할 것** · 은하계만 찼을 때 나리가 “새 별은 보관함에서 지내요”라고 알리고 바로 만나러 가게 고쳤다. [테스트판 화면](../raw/2026-12-29-nari-storage/390-ko-nari.png) · [검사](sources-2026-12-21.md#nari-storage)<br>**해 볼 것** · 작은 빛이 재료를 놓는 곳인 줄 알아보는가. 재료를 채워 주어도 새 별을 만나는 설렘이 남는가 |
+| <a id="t-23"></a>**별 도감과 은하계 탄생** `확인 필요`<br>T-23 · [기록](stellar-life-backlog-released-history.md#done-t-23) | 도감은 번호순 네 칸이다. 새 별은 은하계의 빛에서 바로 태어나고, 재료를 한두 가지만 놓아도 만난다. 은하계만 가득 차면 새 별은 보관함으로 간다고 나리가 알린다([공개 119](release-history-2026-12.md#public119)). [별 만나기](dust-growth.md#growth-meet) · [모은 별 화면](design/screens.md#screen-collection) | [공개 107](release-history-2026-12.md#public107) | 작은 빛이 재료를 놓는 곳인 줄 알아보는가. 재료를 채워 주어도 새 별을 만나는 설렘이 남는가 |
 | <a id="t-22"></a>**원정 보낼 별과 별자리 고르기** `확인 필요`<br>T-22 · [기록](stellar-life-backlog-released-history.md#done-t-22) | 출발 전에 보낼 별과 갈 수 있는 곳, 시간을 보여 준다. 별자리는 그림으로 고르고, 보내기를 눌러야 떠난다. [원정 규칙](currency-adventure.md#economy-send) | [공개 104](release-history-2026-12.md#public104) | 큰 별자리 그림이 고르고 싶게 하는가. 누를 일이 하나 늘어 번거롭지 않은가 |
 | <a id="t-11"></a>**별마다 다른 인사** `확인 필요`<br>T-11 · [기록](stellar-life-backlog-released-history.md#done-t-11) | 모든 별이 여섯 가지 인사 중 하나를 갖는다. 같은 종은 여섯 마리까지 겹치지 않는다. 처음 반겨 준 별도 기억한다. [인사 규칙](dust-growth.md#growth-greeting) | [공개 102](release-history-2026-12.md#public102) | 인사만 보고 내 별을 찾는 게 재미있는가. 며칠 뒤에도 기억나는가 |
 | <a id="t-10"></a>**빛 주고받기 놀이** `확인 필요`<br>T-10 · [기록](stellar-life-backlog-released-history.md#done-t-10) | 가까운 두 별이 자기 색으로 빛을 주고받는다. 자동으로만 시작하고 보상은 없다. [빛 놀이 규칙](dust-growth.md#growth-light) | [공개 101](release-history-2026-12.md#public101) | 빛을 수령 보상으로 오해하지 않는가 |

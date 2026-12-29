@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-29 · 공개 118
+- 기준 날짜: 2026-12-29 · 공개 119
 - 최종 수정일: 2026-12-29
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -243,6 +243,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [공개 119](release-history-2026-12.md#public119)에서 은하계만 가득 찼을 때 [나리](nari-missions.md)가 새 별은 보관함에서 지낸다고 알리게 했다.
+
 - 2026-12-29 · [차기 기획 백로그](stellar-life-backlog.md)에서 공개된 기획을 [확정된 정책](stellar-life-backlog.md#release94) 목록으로 모으고, 직접 볼 것에는 위키 전체에서 빨간 ‘확인 필요’를 붙였다. [모아 보기](open-questions.md#need-check)
 
 - 2026-12-29 · [공개 118](release-history-2026-12.md#public118)에서 [생활 수첩](design/screens.md#screen-journal)과 탐험 일지의 날짜 굵기를 낮춰 내용이 먼저 읽히게 했다.
@@ -262,7 +264,5 @@
 - 2026-12-28 · [공개 112](release-history-2026-12.md#public112)에서 작은 화면의 [토스트](design/components.md#comp-feedback)와 별 말풍선이 겹치지 않게 했다.
 
 - 2026-12-28 · [T-24 한 은하계 구현 승인안](stellar-life-backlog-released-history.md#t24-9)에 공개 106과 T-23 테스트판의 만석·조합·기존 저장 검사 결과를 정리했다.
-
-- 2026-12-28 · [공개 111](release-history-2026-12.md#public111)에서 [토스트](design/components.md#comp-feedback)를 가운데로 옮기고 토스트와 별 말풍선의 폭을 글 길이에 맞췄다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

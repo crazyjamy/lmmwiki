@@ -19,6 +19,8 @@
 
 ### 12월 28일
 
+- 2026-12-28 · [공개 111](release-history-2026-12.md#public111)에서 [토스트](design/components.md#comp-feedback)를 가운데로 옮기고 토스트와 별 말풍선의 폭을 글 길이에 맞췄다.
+
 - 2026-12-28 · [공개 110](release-history-2026-12.md#public110)에서 보관함의 [보유 설치물](design/screens.md#screen-storage) 위쪽을 한 줄로 줄이고 겹치는 문구를 뺐다.
 
 - 2026-12-28 · [공개 108](release-history-2026-12.md#public108)에서 보관함 위쪽을 [보관 수와 은하계 빈자리 한 줄](design/screens.md#screen-storage)로 줄였다.
