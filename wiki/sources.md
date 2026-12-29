@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 차기 기획 13-1 · 기존 백로그 검토 추가 | [13-1 분석과 인계](stellar-life-roadmap.md#life-13-1) · [요청 원문](../raw/2026-12-29-stellar-life-13-1-backlog/user-request.md) |
 | 차기 기획 13단계 · 정리·제거·통합 우선 | [상위 개발 원칙](stellar-life-roadmap.md#life-reduction) · [요청 원문](../raw/2026-12-29-stellar-life-roadmap-principles/user-request.md) |
 | 차기 기획 13단계 · 살아 있는 은하계 | [로드맵과 중복 대조](stellar-life-roadmap.md#life-overlap) · [공개 120 플레이 평가 원본](../raw/2026-12-29-stellar-life-roadmap/stellar-public120-ux-roadmap-20261229.md) |
 | 공개 123 · 오늘의 부탁과 자동 놀이 | [공개 검사](sources-2026-12-21.md#public123) |

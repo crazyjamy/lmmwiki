@@ -19,6 +19,16 @@
 
 ### 12월 29일
 
+- 2026-12-29 · [공개 124](release-history-2026-12.md#public124)에서 새 모험 엽서에 [보낸 별의 이름](currency-adventure.md#postcard-sender)을 남긴다.
+
+- 2026-12-29 · [공개 123](release-history-2026-12.md#public123)에서 [오늘의 부탁](nari-missions.md#nari-wishes)을 설치물 놀이와 연결했다. 멀리 떨어진 곳에서는 [두 장면](dust-growth.md#growth-auto-play)이 함께 진행된다.
+
+- 2026-12-29 · [공개 122](release-history-2026-12.md#public122)에서 [나리의 목표](nari-missions.md#nari-order)를 이어 보고 [귀환 보상](currency-adventure.md#return-selection)을 받아도 보던 별을 유지한다.
+
+- 2026-12-29 · [공개 120](release-history-2026-12.md#public120)에서 별이 많거나 떨어져 있어도 [빛을 주고받게](dust-growth.md#growth-light) 했다.
+
+- 2026-12-29 · [공개 119](release-history-2026-12.md#public119)에서 은하계만 가득 찼을 때 [나리](nari-missions.md)가 새 별은 보관함에서 지낸다고 알리게 했다.
+
 - 2026-12-29 · [차기 기획 백로그](stellar-life-backlog.md)에서 공개된 기획을 [확정된 정책](stellar-life-backlog.md#release94) 목록으로 모으고, 직접 볼 것에는 위키 전체에서 빨간 ‘확인 필요’를 붙였다. [모아 보기](open-questions.md#need-check)
 
 - 2026-12-29 · 테스트판에서 [나리에게 고른 목표](stellar-life-backlog.md#t-07)를 이어 보고 [귀환 보상을 받아도 보던 별](stellar-life-backlog.md#t-05)을 유지한다. [테스트판 검증](sources-2026-12-21.md#t07-t05)

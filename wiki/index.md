@@ -19,7 +19,7 @@
 
 ## 차기 기획
 
-[13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-1 현행 분석부터](stellar-life-roadmap.md#life-13-1). 구현 승인 전.
+[13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-1 현행 분석 진행 중](stellar-life-roadmap.md#life-13-1) · 기존 티켓 중복 검토 포함. 구현 승인 전.
 
 아직 게임에 없는 기획은 세 장이고 모두 승인 전이다. 진행할 것은 티켓 번호로 고른다.
 
@@ -169,27 +169,15 @@
 
 ## 최근 업데이트
 
+- 2026-12-29 · [13-1 분석 범위](stellar-life-roadmap.md#life-13-1)에 T-14·15·17·19 검토를 포함했다. 분석은 계속 진행하고 신규 기능 구현은 별도 승인 전까지 보류한다.
 - 2026-12-29 · [공개 128](release-history-2026-12.md#public128)에서 탐험에서 돌아온 별을 [친구가 반긴다](currency-adventure.md#return-friend).
 - 2026-12-29 · [차기 기획 13단계 상위 개발 원칙](stellar-life-roadmap.md#life-reduction)을 승인된 방향으로 반영했다. 신규 기능보다 정리·제거·통합 및 검증 우선.
 - 2026-12-29 · [QA-045·046 배포판 검사](sources-2026-12-21.md#play1229)에서 별 중앙을 눌렀을 때 열리는 창과 상점 보상 버튼 색을 확인했다.
 - 2026-12-29 · [차기 기획 13단계](stellar-life-roadmap.md)를 등록했다. 기존 자율 행동과 부담 없는 돌봄의 중복 대조·검증 계획이며 구현 전이다.
 - 2026-12-29 · [공개 127](release-history-2026-12.md#public127)에서 별빛 창가와 별 선택 창, 상점의 겹치는 버튼과 정보 팝업을 줄였다.
 - 2026-12-29 · [공개 126](release-history-2026-12.md#public126)에서 [처음 인사한 두 별](dust-growth.md#growth-reunion)이 다시 만나 한마디씩 나눈다.
-- 2026-12-29 · 이 문서의 [차기 기획](stellar-life-backlog.md#backlog-next)에 아직 게임에 없는 기획만 남기고, 지난 시안은 
-
-[지난 소식](index-history.md#previous-plans)으로 옮겼다.
+- 2026-12-29 · 이 문서의 [차기 기획](stellar-life-backlog.md#backlog-next)에 아직 게임에 없는 기획만 남기고, 지난 시안은 [지난 소식](index-history.md#previous-plans)으로 옮겼다.
 - 2026-12-29 · [공개 125](release-history-2026-12.md#public125)에서 합치기 창 ‘취소’를 44px로 키우고 은하계 탄생 슬롯이 설치물을 비켜 서게 했다([QA-043·044](qa-2026-12.md#closed-qa-043-2026-12-29)).
 - 2026-12-29 · [공개판 사용감 11건](open-questions-history.md#review124)을 모두 이상 없음으로 정리했다.
-
-- 2026-12-29 · [공개 124](release-history-2026-12.md#public124)에서 새 모험 엽서에 [보낸 별의 이름](currency-adventure.md#postcard-sender)을 남긴다.
-- 2026-12-29 · [공개 123](release-history-2026-12.md#public123)에서 [오늘의 부탁](nari-missions.md#nari-wishes)을 설치물 놀이와 연결했다. 멀리 떨어진 곳에서는 [두 장면](dust-growth.md#growth-auto-play)이 함께 진행된다.
-
-- 2026-12-29 · [공개 122](release-history-2026-12.md#public122)에서 [나리의 목표](nari-missions.md#nari-order)를 이어 보고 [귀환 보상](currency-adventure.md#return-selection)을 받아도 보던 별을 유지한다.
-
-- 2026-12-29 · [공개 120](release-history-2026-12.md#public120)에서 별이 많거나 떨어져 있어도 [빛을 주고받게](dust-growth.md#growth-light) 했다.
-
-- 2026-12-29 · [공개 119](release-history-2026-12.md#public119)에서 은하계만 가득 찼을 때 [나리](nari-missions.md)가 새 별은 보관함에서 지낸다고 알리게 했다.
-
-- 2026-12-29 · [차기 기획 백로그](stellar-life-backlog.md)에서 공개된 기획을 [확정된 정책](stellar-life-backlog.md#release94) 목록으로 모으고, 직접 볼 것에는 위키 전체에서 빨간 ‘확인 필요’를 붙였다. [모아 보기](open-questions.md#need-check)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
