@@ -20,6 +20,10 @@ GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보�
 
 <a id="public131"></a>
 
+### 2026-12-29 · QA-043 재개와 QA-049 등록
+
+고양이 개발자 제니 · 프로젝트 담당자의 iPhone 앱 직접 제보 · 합치기 창에 남는 iOS 탭바와 버튼 모양을 QA-043으로 재개하고, 은하계 성장 화면의 행 간격과 누름 반응을 QA-049로 [진행 목록](qa.md#issues)에 등록했다. 공개 게임은 아직 바뀌지 않았다.
+
 ### 2026-12-29 · 차기 기획 티켓 정리
 
 고양이 개발자 제니 · 프로젝트 담당자가 승인한 [13단계 검토 결과](stellar-life-roadmap.md#life-tickets)를 [백로그](stellar-life-backlog.md#backlog-closed)와 [전체 목차](index.md)에 반영했다. 별 상세에서 인사를 볼 수 있어 [T-15](stellar-life-backlog.md#t-15)를, 읽음 표시와 앞뒤 이동이 있어 [T-17](stellar-life-backlog.md#t-17)을 닫았다. [T-19](stellar-life-backlog.md#t-19)는 보류하고 수첩의 반복 문구만 추후 검토한다. 기존 시안과 주소를 보존했다. 게임과 저장 형식은 바뀌지 않았다.
