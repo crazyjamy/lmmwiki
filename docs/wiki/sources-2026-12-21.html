@@ -22,6 +22,15 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-29일">12월 29일</h2>
+<p><a id="qa4546-preview"></a></p>
+<details class="history"><summary><h3 id="2026-12-29--qa-045046-테스트판-재검증"><span class="heading-date">2026-12-29</span>QA-045·046 테스트판 재검증</h3></summary>
+<p><a href="https://github.com/crazyjamy/dustgame/commit/8c6dccc6bd51e29b54b3cbd81e2d259239072d9f">수정 8c6dccc</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/7bYR6Tidg1pPnEr9Utp9Qiww8yzP">Vercel 성공</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트 게임</a>의 <code>game-bf3e7dbb072b073c.mjs</code>와 격리 빌드 일치. <a href="#play1229">수정 전</a>과 같은 크기·언어 12개 조합에서 독립 재검사했다. 공개 128은 수정 전이다.</p>
+<ul>
+<li><strong>QA-045</strong> · 자동 자리만 화면에서 비켜 선다. 오늘의 손님 저장에 헬리아 한 마리를 남겼다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa/after-en-focus320.png">영어 320</a>을 포함해 나리와 겹침 0%, 중앙을 누르면 헬리아 선택 창이 열렸다. 별도 검사에서 자리 32가지 × 5폭, 탭 100회, 크기 변경과 직접 놓은 위치 유지도 통과했다.</li>
+<li><strong>QA-046</strong> · 공통 버튼 규칙과 보상 규칙의 우선순위를 맞췄다. 수집 조건을 충족시킨 검사 저장에서 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa/after-ko-focus390shop.png">상점</a>·<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa/after-ko-focus390missions.png">설치물 획득 조건</a>·<a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-29-qa/after-ko-focus390themes.png">테마</a>의 즉시 수령 버튼은 모두 노랑 <code>#f1d397</code>, 나리의 받을 보상은 연보라와 살구색 그대로였다. 이 검사는 색과 표시를 확인했다.</li>
+<li><code>npm test</code> 1,398건, <code>npm run test:design</code> 28건 통과. 각각 실패·건너뜀 0건. Chrome 159 한국어 320·1280, 영어 390·1920에서 일반 진입 → 관측 → 루미 첫 탐험 → 실제 수령 후 다시 열어 골드 60→65 유지 및 재수령 버튼 없음, DEV 성장 지도 Lv.100 종료 뒤 일반 기록 유지 확인. 모바일은 터치 에뮬레이션이다.</li>
+</ul>
+</details>
 <p><a id="public128"></a></p>
 <details class="history"><summary><h3 id="2026-12-29--공개-128--돌아온-별을-반기는-친구"><span class="heading-date">2026-12-29</span>공개 128 · 돌아온 별을 반기는 친구</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 승인 · <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a> · <a href="https://github.com/crazyjamy/dustgame/commit/a0196e7">a0196e7</a> · <a href="https://github.com/crazyjamy/dustgame/actions/runs/52462423516">Pages 성공</a> · <a href="#t14">테스트판 검증</a></p>
