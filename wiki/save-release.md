@@ -31,7 +31,7 @@
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
 | [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 136 · 780d90a](https://github.com/crazyjamy/dustgame/commit/780d90a)<br>1.13.81-90f728ad-public.136 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · [2026-12-30 15:53 KST 배포 파일 대조 · f06fe8a](sources-2026-12-21.md#icons6) · [15:37 KST 대조 · 1c2f5bb](sources-2026-12-21.md#nari-back27) | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · [2026-12-30 16:04 KST 배포 파일 대조 · 5c3a59f](sources-2026-12-21.md#pay7) · [15:53 KST 대조 · f06fe8a](sources-2026-12-21.md#icons6) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.
