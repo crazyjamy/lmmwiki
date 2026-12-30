@@ -9,7 +9,7 @@
 별, 설치물, 재료, 골드, 조작 아이콘을 그리고 고르는 현재 기준.
 
 - 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-30
 - 출처: 공개판 [별 원화](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/star-art.mjs) · [눈](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/star-eyes.mjs) · [재료와 골드](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/icons.mjs) · [설치물](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/space-items.mjs) · [조작 아이콘](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/ui-icons.mjs). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
@@ -116,7 +116,7 @@
 
 ## 조작 아이콘
 
-새로 그리기 전에 같은 뜻의 아이콘이 있는지 먼저 찾는다. 이름은 `uiIcon('이름')`에 그대로 쓴다.
+새로 그리기 전에 같은 뜻의 아이콘이 있는지 먼저 찾는다. 프로젝트 담당자의 [12월 30일 기준](../sources-2026-12-21.md#icons6)에 따라 기존 게임 아이콘을 먼저 쓰고, 새 표준 조작은 [useAnimations](https://useanimations.com/#icons)에서 우선 고른다. 적합한 도형이 없는 게임 고유 동작은 같은 규격으로 그린다. 이름은 `uiIcon('이름')`에 그대로 쓴다.
 
 ![조작 아이콘 39개의 모양, 뜻, 코드 이름](assets/art-82/icons.png)
 
