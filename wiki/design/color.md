@@ -9,7 +9,7 @@
 화면에서 어떤 색을 쓰고 면을 얼마나 밝게 둘지 고르는 현재 기준.
 
 - 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87)
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-30
 - 출처: 공개판 [색 토큰](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/color-tokens.css) · [버튼 면](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/action-surfaces.css) · [카드 면](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css) · [지평선](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/level-horizon.mjs). [대조 기록](../sources-2026-12-21.md#base87)
 
 <a id="current-preview"></a>
@@ -76,6 +76,7 @@
 | `#2B3138` | 마우스를 올린 행, 비활성 버튼 |
 | `#313840` | 누른 행 |
 
+- [테스트판](../sources-2026-12-21.md#guide-symbol-tint) 추억 앨범 이야기와 나리의 펼침 행 아이콘 바탕은 카드 색에 기본 파란색을 18% 섞는다. 아이콘 선은 기존 하늘색을 유지한다.
 - 묶음 안의 행은 투명하게 두고 구분선으로 나눈다. 카드 안에 카드를 넣지 않는다.
 - 카드 외곽은 1px 안쪽 선 하나, 불투명도 5%다. 그림자와 반사 그라데이션은 넣지 않는다.
 - 카드 전체의 불투명도를 낮추지 않는다. 글자까지 흐려진다.
