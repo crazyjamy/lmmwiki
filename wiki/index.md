@@ -20,6 +20,8 @@
 
 ## 차기 기획
 
+**[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · 기존 작업을 재사용하는 게임 기획 검증 계획. G1 착수 가능, 개발·공개는 별도 승인.
+
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
 [13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-6 고마움 수령](stellar-life-roadmap.md#life-13-6) · [13-7 독립 검증](stellar-life-roadmap.md#life-13-7) · 공개 132 검증 완료.
@@ -166,6 +168,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-30 · [게임성 개선 로드맵](game-design-roadmap.md)을 G1~G8로 구체화했다.
 - 2026-12-30 · [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)를 정리했다. 직접 플레이 만족 뒤 외부 테스트.
 - 2026-12-30 · [공개 139](sources-2026-12-21.md#public139)에서 탐험 출발을 카드 하나로 모으고 별자리 일정을 간단하게 했어요.
 - 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
@@ -175,7 +178,5 @@
 - 2026-12-30 · [최근 바뀐 정책](policy-updates.md)에 공개 96~139의 규칙과 확인할 것을 모았다.
 - 2026-12-30 · [루미의 출발 카드 통합](sources-2026-12-21.md#sky23) 테스트판.
 - 2026-12-30 · [탐험에서 서울 관측 원정 선택](sources-2026-12-21.md#sky22) 테스트판.
-- 2026-12-30 · [별자리 첫 화면과 관측 일정](sources-2026-12-21.md#sky21) 테스트판.
-- 2026-12-30 · [별자리 추천과 선택 관측 기록](sources-2026-12-21.md#sky20) 테스트판.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

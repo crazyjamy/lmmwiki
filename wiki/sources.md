@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 게임성 개선 계획 | [G1~G8 로드맵](game-design-roadmap.md) · [기존 작업 중복 방지](game-design-roadmap.md#game-overlap) · [공개 139 기록](sources-2026-12-21.md#public139) · [기존 원정 분석](monthly-constellations-history.md#economy106) |
 | 공개 139 이후 개선 범위 | [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230) · [공개 139 검증](sources-2026-12-21.md#public139) · [13단계 종료](stellar-life-roadmap.md#life-13-7) |
 | 테스트판 상점 | [확장 이야기 안내와 하단 구분선](sources-2026-12-21.md#shop-story-line) |
 | 테스트판 상점 | [성장 지도와 확장 카드 통일](sources-2026-12-21.md#shop-expansion) |
