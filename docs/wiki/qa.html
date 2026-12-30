@@ -17,12 +17,12 @@
 <main><h1 id="qa-및-정합성-관리">QA 및 정합성 관리</h1>
 <ul>
 <li>기준 날짜: 2026-12-29 (한국) · <a href="release-history-2026-12.html#public133">공개 133</a></li>
-<li>최종 수정일: 2026-12-29</li>
+<li>최종 수정일: 2026-12-30</li>
 <li>출처: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-18-qa/request.md">프로젝트 담당자 요청</a> · <a href="sources-2026-12-11.html#qa-20261218">점검 근거</a> · <a href="log-2026-12-11.html#qa-20261218">변경 기록</a> · <a href="sources-2026-12-11.html#qa-history-20261218">해결 이력 관리 방식</a></li>
 </ul>
 <p>점검 중 발견한 문제는 이곳에서 <strong>QA 번호 하나로 발견부터 재검증까지</strong> 추적한다. <a href="ux-roadmap.html">주간 UX 로드맵</a>은 새 경험과 개선 실험을 다룬다. 기존 단계 번호와 진행 상태는 유지한다.</p>
-<p><strong>진행 1건</strong> · P0 0건 · P1 0건 · P2 1건 · 점검 계획 0건 · 누적 해결 기록 52건</p>
-<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-050</a> · <a href="#qa-months">2026년 12월 해결 52건</a> · <strong>다음 번호 QA-051</strong></p>
+<p><strong>진행 2건</strong> · P0 0건 · P1 0건 · P2 2건 · 점검 계획 0건 · 누적 해결 기록 52건</p>
+<p><strong>번호 찾기</strong> · 진행 <a href="#issues">QA-050</a> · <a href="#issues">QA-051</a> · <a href="#qa-months">2026년 12월 해결 52건</a> · <strong>다음 번호 QA-052</strong></p>
 <p><strong><a href="#issues">진행 목록</a> · <a href="#plans">점검 계획</a> · <a href="#recent-qa">최근 해결 5건</a> · <a href="#qa-months">월별 해결 이력</a> · <a href="#rules">기록 기준</a></strong></p>
 <p><a id="issues"></a></p>
 <h2 id="진행-목록">진행 목록</h2>
@@ -43,6 +43,12 @@
 <td>P2 · UI</td>
 <td>공개 대기</td>
 <td>2026-12-29 프로젝트 담당자 제보 · 3131f5f 설정 → 은하계 성장 지도. 단계 목록이 펼쳐져 있고 마우스를 올린 행의 모서리가 각지며 별 자리만 강조됐다. <a href="qa-2026-12.html#closed-qa-049-2026-12-29">이전 행 반응 수정</a>과 별개로 <a href="sources-2026-12-21.html#map-cards">테스트판 검증</a> 완료. 공개 승인 후 두 경로와 확장 결제를 다시 확인한다.</td>
+</tr>
+<tr>
+<td>QA-051</td>
+<td>P2 · UI</td>
+<td>미해결</td>
+<td>2026-12-30 정기 디자인 검사(design run-1231)에서 발견, 프로젝트 담당자 요청으로 등록. 나리에게 가려지던 헬리아가 <a href="qa-2026-12.html#closed-qa-045-2026-12-29">QA-045 수정</a>으로 비켜 선 자리가 항법 비콘 위라서, 비콘 가운데를 누르면 이야기 대신 헬리아 카드가 열린다. 공개 133 실서버에 DEV ‘오늘의 손님 · Lv.30’ 저장을 넣은 한영 375×667에서 비콘 9점 중 5점만 비콘이 눌렸다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-qa051/before-ko-375.jpg">한국어 375</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-qa051/before-ko-375-tap.jpg">누른 결과</a> · 테스트판 DEV는 375·390에서 같다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-qa051/before-en-390-dev.jpg">영어 390 DEV</a> · 기대는 <a href="design/components.html#comp-basics">누르는 영역 44px부터</a>와 조작 대상끼리 겹치지 않는 것. 공개 129부터 생겼다. 별이 비켜 설 때 피하는 대상에 설치물이 없다(<code>web/dust.mjs</code> 525~537행). QA-045와 다른 증상이며 <a href="qa-2026-12.html#closed-qa-044-2026-12-29">QA-044</a>와 같은 유형이다. 설치물도 피하게 한 뒤 다른 장면·설치물까지 넓혀 확인한다.</td>
 </tr>
 </tbody>
 </table></div>
