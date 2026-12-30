@@ -22,7 +22,7 @@
 
 [13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-6 고마움 수령](stellar-life-roadmap.md#life-13-6) · [13-7 독립 검증](stellar-life-roadmap.md#life-13-7) · 공개 132 검증 완료.
 
-현재 검토 대기 또는 테스트 중인 티켓은 없다. 티켓 없이 테스트판에서 공개를 기다리는 변경은 [확인할 것](policy-updates.md#policy-check)에 있다. [다음 기획](stellar-life-backlog.md#backlog-next)
+현재 검토 대기 또는 테스트 중인 티켓은 없다. 티켓 없이 테스트판에서 공개를 기다리는 변경은 [공개 여부 확인](policy-updates.md#policy-check)에 있다. [다음 기획](stellar-life-backlog.md#backlog-next)
 
 [이미 게임에 들어간 기획](stellar-life-backlog.md#release94) · [보류와 만들지 않음](stellar-life-backlog.md#backlog-closed) · [지난 시안 목록](index-history.md#previous-plans)
 

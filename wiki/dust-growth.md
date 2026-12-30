@@ -17,13 +17,13 @@
 | 찾는 것 | 이동 |
 | --- | --- |
 | 새 별을 만나는 방법 | [별 만나기](#growth-meet) |
-| 별마다 다른 인사와 첫 마중 | [별마다 다른 인사](#growth-greeting) |
+| 별마다 다른 인사와 첫 마중 | [별의 인사](#growth-greeting) |
 | 합치기와 레벨 | [합치기](#growth-merge) |
 | 이야기, 마지막 관측, 배웅 | [성장 완료](#growth-complete) |
 | 감정, 말, 선물 | [교감](#growth-bond) |
 | 별명을 짓고 추천받는 규칙 | [별명](#growth-name) |
 | 두 놀이가 함께 가능할 때의 순서와 대기 시간 | [자동 놀이 공통 정책](#growth-auto-play) |
-| 빛을 주고받는 조건과 표정 | [두 별의 빛 놀이](#growth-light) |
+| 빛을 주고받는 조건과 표정 | [빛 주고받기](#growth-light) |
 | 설치물에서 노는 조건과 간격 | [설치물 놀이](#growth-play) |
 | 겹친 별이 자리를 비키는 규칙 | [비켜서기](#growth-scoot) |
 | 읽은 것을 다시 보는 곳 | [기록](#growth-records) |
@@ -121,7 +121,9 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 <a id="growth-auto-play"></a>
 
-## 은하계 자동 놀이 공통 정책
+<a id="은하계-자동-놀이-공통-정책"></a>
+
+## 자동 놀이 공통 규칙
 
 [공개 123](release-history-2026-12.md#public123) · [공개 검사](sources-2026-12-21.md#public123) · [3단계 검증](sources-2026-12-21.md#parallel-play)
 
@@ -136,7 +138,9 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 <a id="growth-play"></a>
 
-## 설치물에서 놀기
+<a id="설치물에서-놀기"></a>
+
+## 설치물 놀이
 
 [공개 100](release-history-2026-12.md#public100)부터 은하계에서 설치물을 누르면 함께 놀 수 있는 별의 이름과 놀이가 보인다. [설치물별 놀이와 별 목록](stellar-life-backlog-released-history.md#done-t-09) · [참여 조건 코드](https://github.com/crazyjamy/dustgame/blob/d29c4bb/web/furniture-play.mjs)
 
@@ -146,7 +150,9 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 <a id="growth-greeting"></a>
 
-## 별마다 다른 인사
+<a id="별마다-다른-인사"></a>
+
+## 별의 인사
 
 [공개 102](release-history-2026-12.md#public102)부터 별 50종의 모든 별이 인사 하나를 갖는다. 같은 종도 인사가 달라 생김새가 같은 별을 알아볼 수 있다. [처음 정한 이유](stellar-life-backlog-released-history.md#done-t-11) · [인사 코드](https://github.com/crazyjamy/dustgame/blob/a00de43/web/star-greetings.mjs)
 
@@ -164,7 +170,9 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 <a id="growth-reunion"></a>
 
-## 처음 인사한 두 별의 재회
+<a id="처음-인사한-두-별의-재회"></a>
+
+## 두 별의 재회
 
 [공개 126](release-history-2026-12.md#public126)부터 별이 [처음 반겨 준 별](#growth-greeting)과 다시 만난다. 서로 다가가 한마디씩 나누고, 처음 반겨 준 별의 인사를 함께 한 뒤 제자리로 돌아간다. 약 7초 걸린다. [동작 코드](https://github.com/crazyjamy/dustgame/blob/3a55f4d/web/star-reunion.mjs)
 
@@ -182,7 +190,9 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 <a id="growth-light"></a>
 
-## 두 별의 빛 놀이
+<a id="두-별의-빛-놀이"></a>
+
+## 빛 주고받기
 
 [공개 101](release-history-2026-12.md#public101)부터 같은 공간에 있는 별 두 마리가 약 4.3초 동안 자기 색으로 빛을 주고받는다. 종류나 레벨 제한이 없다. 보관 중이거나 탐험을 떠난 별은 참여하지 않는다. [종류별 반응](stellar-life-backlog-released-history.md#done-t-10) · [동작 코드](https://github.com/crazyjamy/dustgame/blob/103a3ee/web/light-exchange.mjs)
 
@@ -193,7 +203,9 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 <a id="growth-scoot"></a>
 
-## 겹친 별 비켜서기
+<a id="겹친-별-비켜서기"></a>
+
+## 비켜서기
 
 별이 서로 겹치면 한 마리가 천천히 옆으로 비켜선다. 가려져 있던 별도 바로 누를 수 있다. [공개 98](release-history-2026-12.md#public98)부터 적용한다.
 
@@ -226,6 +238,8 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 지금은 없다. 보류한 것은 [확인할 사항](open-questions.md#oq-decide)에서 본다.
 
-## 이 문서를 고칠 때
+<a id="이-문서를-고칠-때"></a>
+
+## 문서 수정 방법
 
 여기에는 공개판의 지금 규칙만 적는다. 바뀌기 전 내용과 이유는 [이력](dust-growth-history.md)에 남긴다.

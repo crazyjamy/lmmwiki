@@ -21,7 +21,7 @@
 | 이미 있는 아이콘, 크기, 움직임 | [조작 아이콘](#art-icon) |
 | 요정 | [요정 가이드](fairies.md) |
 | 별의 감정과 몸짓 | [별 교감 가이드](bond.md#bond-rank) |
-| 새 그림을 넣는 순서 | [새로 그릴 때](#art-new) |
+| 새 그림을 넣는 순서 | [새 원화 제작 기준](#art-new) |
 | 외부 자료의 사용 조건 | [이용 조건](#art-terms) |
 | 표정과 재질 시안, 이전 기준 | [달라진 점](#art-changes) · [원화 이력](art-icons-history.md) |
 
@@ -149,7 +149,9 @@
 
 <a id="art-new"></a>
 
-## 새로 그릴 때
+<a id="새로-그릴-때"></a>
+
+## 새 원화 제작 기준
 
 | 대상 | 넣는 곳 | 먼저 볼 것 |
 | --- | --- | --- |
@@ -189,7 +191,9 @@
 
 <a id="art-changes"></a>
 
-## 옛 기준과 달라진 점
+<a id="옛-기준과-달라진-점"></a>
+
+## 이전 기준과 차이
 
 | 이전 기록 | 지금 |
 | --- | --- |
@@ -202,6 +206,8 @@
 | 별 표시 전환에 [Feather Icons](art-icons-history.md#game-licenses) | useAnimations의 Visibility V3 |
 | 영문 글꼴 [DM Sans](art-icons-history.md#game-licenses) | 한국어와 영어 모두 Noto Sans KR |
 
-## 이 문서를 고칠 때
+<a id="이-문서를-고칠-때"></a>
+
+## 문서 수정 방법
 
 공개판의 현재 기준만 둔다. 값이 바뀌면 해당 줄을 고치고 이전 값은 위 표에 남긴다. 시안과 검사 과정은 [원화 이력](art-icons-history.md)에 추가한다. 원화가 바뀌면 그림표도 새 코드로 다시 만든다.

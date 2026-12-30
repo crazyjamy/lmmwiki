@@ -14,13 +14,15 @@
 
 | 표시 | 뜻 |
 | --- | --- |
-| 빨간 점 | 직접 보고 정할 것. 아래 [확인할 것](#policy-check)에만 있다. |
+| 빨간 점 | 직접 보고 정할 것. 아래 [공개 여부 확인](#policy-check)에만 있다. |
 | 표시 없음 | 이미 공개된 확정 정책. 읽기만 하면 된다. |
 | 흐린 줄 | 끝난 일. 다시 보지 않아도 된다. |
 
 <a id="policy-check"></a>
 
-## 확인할 것
+<a id="확인할-것"></a>
+
+## 공개 여부 확인
 
 [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에만 있고 [공개 게임](https://crazyjamy.github.io/dustgame/)에는 아직 없는 변경이다. 줄마다 **공개할지**만 정하면 된다. 2026-12-30 17:39 테스트판까지 담았고, 그 뒤의 변경은 들어 있지 않다.
 
@@ -95,7 +97,9 @@
 
 <a id="policy-done"></a>
 
-## 끝난 것
+<a id="끝난-것"></a>
+
+## 완료·종료
 
 다시 확인하지 않아도 되는 일이다. 문제가 생기면 [QA](qa.md)에 새로 올린다.
 
@@ -108,8 +112,10 @@
 | [T-06](stellar-life-backlog.md#t-06) · [T-08](stellar-life-backlog.md#t-08) · [T-15](stellar-life-backlog.md#t-15) · [T-17](stellar-life-backlog.md#t-17) · [T-21](stellar-life-backlog.md#t-21) `닫음` | 만들지 않음. 이미 있거나 전제가 맞지 않는 기획 |
 | [T-04](stellar-life-backlog.md#t-04) · [T-16](stellar-life-backlog.md#t-16) · [T-19](stellar-life-backlog.md#t-19) `닫음` | 보류. 다시 볼 조건은 각 티켓에 있다. |
 
-## 이 문서를 고칠 때
+<a id="이-문서를-고칠-때"></a>
 
-- 공개되면 ‘확인할 것’에서 줄을 빼고 ‘공개된 정책’의 알맞은 표에 지금 규칙과 공개 번호를 적는다.
+## 문서 수정 방법
+
+- 공개되면 ‘공개 여부 확인’에서 줄을 빼고 ‘공개된 정책’의 알맞은 표에 지금 규칙과 공개 번호를 적는다.
 - 표마다 한 줄에 한 정책만 적고, 검사 수치와 커밋 설명은 배포 이력에 둔다.
 - 한 달이 지난 정책은 이 문서에서 빼고 기준 문서에만 남긴다.

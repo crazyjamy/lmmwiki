@@ -17,7 +17,7 @@
 | 찾는 것 | 이동 |
 | --- | --- |
 | 별자리마다 있는 것 | [구성](#sky-parts) |
-| 별빛을 얻는 탐험 | [모으는 방법](#sky-collect) |
+| 별빛을 얻는 탐험 | [별빛 수집 방법](#sky-collect) |
 | 원정을 보낼 수 있는 날 | [관측 조건](#sky-when) |
 | 달력과 다시 읽기 | [화면 흐름](#sky-screen) |
 | 목표와 완성 | [완성](#sky-complete) |
@@ -41,7 +41,9 @@
 
 <a id="sky-collect"></a>
 
-## 모으는 방법
+<a id="모으는-방법"></a>
+
+## 별빛 수집 방법
 
 | 탐험 | 대상 | 쌓이는 것 |
 | --- | --- | --- |
@@ -94,7 +96,9 @@
 
 <a id="sky-write"></a>
 
-## 원고를 고칠 때
+<a id="원고를-고칠-때"></a>
+
+## 원고 수정 방법
 
 1. 게임의 `monthly-story-data.mjs`를 고친다. 게임에 나오는 문장이 기준이다.
 2. 영어는 `en-sky-a.mjs`, `en-sky-b.mjs`, `en-sky-c.mjs`에서 같은 별자리를 고친다.
@@ -112,7 +116,9 @@
 
 <a id="sky-changes"></a>
 
-## 옛 기준과 달라진 점
+<a id="옛-기준과-달라진-점"></a>
+
+## 이전 기준과 차이
 
 | 이전 기록 | 지금 |
 | --- | --- |
@@ -121,6 +127,8 @@
 | [먼 하늘 원정 2배, 최소 120초](monthly-constellations-history.md#starlight-window-expedition) | 1.5배, 최소 90초 |
 | [서울 별자리는 랜덤 탐험으로만 수집](monthly-constellations-history.md#observation-based-stories) | 골라서 원정을 보낼 수도 있음 |
 
-## 이 문서를 고칠 때
+<a id="이-문서를-고칠-때"></a>
+
+## 문서 수정 방법
 
 공개판의 현재 기준만 둔다. 규칙이 바뀌면 이전 내용과 검사 과정을 [별자리 이력](monthly-constellations-history.md)에 남긴다.

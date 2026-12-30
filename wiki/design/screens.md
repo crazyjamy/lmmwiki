@@ -26,7 +26,7 @@
 | 은하계 확장 | [성장과 공간](#screen-galaxy) | [은하계 성장 UX 점검](galaxy-growth-ux.md) |
 | 상점 | [상점, 공방, 장식, 선물](#screen-shop) | [재화와 모험](../currency-adventure.md) |
 | 앱 위젯 | [오늘 밤 별자리](#screen-widget) | [앱 위젯](../widget-ideas.md) |
-| 바뀐 과정 | [변경 이력](screens-history.md) | [옛 기준과 달라진 점](#screen-changes) |
+| 바뀐 과정 | [변경 이력](screens-history.md) | [이전 기준과 차이](#screen-changes) |
 
 <a id="screen-common"></a>
 
@@ -305,7 +305,9 @@ iOS 홈 화면·잠금 화면 위젯. 별자리 달력의 ‘오늘 밤’ 카�
 
 <a id="screen-changes"></a>
 
-## 옛 기준과 달라진 점
+<a id="옛-기준과-달라진-점"></a>
+
+## 이전 기준과 차이
 
 이력을 읽을 때 지금과 헷갈리기 쉬운 부분이다.
 

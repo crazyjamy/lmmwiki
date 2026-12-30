@@ -24,13 +24,15 @@
 | 팝업 | [크기와 이동](#comp-popup) · [설정](#settings-action-rows) · [처음 안내](#first-visit-guide) | [mobile-dialog.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/mobile-dialog.css) |
 | 알림과 보상 | [토스트, 보상 칩](#comp-feedback) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
 | 고친 뒤 확인 | [자동 검사](#comp-check) | [design-nightly.sh](https://github.com/crazyjamy/dustgame/blob/820ffaa/scripts/design-nightly.sh) |
-| 바뀐 과정 | [변경 이력](components-history.md) | [옛 기준과 달라진 점](#component-changes) |
+| 바뀐 과정 | [변경 이력](components-history.md) | [이전 기준과 차이](#component-changes) |
 
 모험 엽서와 별자리 완성 엽서의 모습은 [시각 예시](../../docs/design-examples/index.html#postcards)에서 볼 수 있다.
 
 <a id="comp-basics"></a>
 
-## 먼저 지킬 것
+<a id="먼저-지킬-것"></a>
+
+## 공통 원칙
 
 - **있는 것부터 쓴다** 아래 컴포넌트로 만들 수 있으면 화면 전용 스타일을 새로 만들지 않는다. 화면별 CSS는 배치, 특별한 상태, 원화만 맡는다.
 - **카드 안에 카드를 넣지 않는다** 묶음은 바깥 면 한 장과 구분선으로 만든다.
@@ -348,7 +350,9 @@
 
 <a id="component-changes"></a>
 
-## 옛 기준과 달라진 점
+<a id="옛-기준과-달라진-점"></a>
+
+## 이전 기준과 차이
 
 이력을 읽을 때 지금과 헷갈리기 쉬운 부분이다.
 

@@ -154,6 +154,16 @@ def headings(content, level='h2'):
 DATED = re.compile(r'^(\d{4}-\d{2}-\d{2})(?: · | )(.+)$', re.S)
 
 
+def date_sections(content):
+    """날짜별 기록이 아주 많은 문서는 문장 제목 대신 날짜와 건수만 목차에 둔다."""
+    items = [(a, DATED.match(t)) for a, t in re.findall(r'<h[23] id="([^"]+)"[^>]*>(.*?)</h[23]>', content, re.S)]
+    days = {}
+    for anchor, dated in items:
+        if dated:
+            days.setdefault(dated.group(1), []).append(anchor)
+    return [(anchors[0], f'{int(day[5:7])}월 {int(day[8:])}일 · {len(anchors)}건') for day, anchors in days.items()]
+
+
 def section_links(items):
     """제목 앞의 날짜가 같은 항목은 날짜 하나 아래에 묶는다."""
     parts, last_date = [], None
@@ -443,6 +453,8 @@ def render(source):
     if source == Path('wiki/policy-updates.md'):
         content = policy_cells(content)
     sections = headings(content)
+    if sum(bool(DATED.match(text)) for _, text in sections) > SIDEBAR_SECTIONS_MAX:
+        sections = date_sections(content)
     content = mark_dates(content)
     if meta.get('목차') == '이력':
         content = fold_history(content)

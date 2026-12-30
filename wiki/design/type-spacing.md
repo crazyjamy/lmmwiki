@@ -140,13 +140,17 @@
 
 <a id="type-changes"></a>
 
-## 옛 기준과 달라진 점
+<a id="옛-기준과-달라진-점"></a>
+
+## 이전 기준과 차이
 
 | 이전 기록 | 지금 |
 | --- | --- |
 | [굵기 650을 따로 적용](type-spacing-history.md#weight-tokens) | [공개 88](../release-history-2026-12.md#public88)에서 700으로 통일 |
 | [카드 글자 역할은 테스트판 기준](type-spacing-history.md#type-card-roles) | 공개판도 같은 값 |
 
-## 이 문서를 고칠 때
+<a id="이-문서를-고칠-때"></a>
+
+## 문서 수정 방법
 
 공개판의 현재 기준만 둔다. 값이 바뀌면 표와 견본 그림을 함께 고치고, 이전 값과 검사 과정은 [글자 이력](type-spacing-history.md)에 남긴다.

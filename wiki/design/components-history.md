@@ -7,7 +7,7 @@
 
 # 컴포넌트 변경 이력
 
-지금 쓰는 기준은 [컴포넌트와 패턴](components.md#current-preview)에 있다. 제목을 누르면 본문이 열린다. 상태 표기(테스트판·공개·검토 중)는 기록 당시 그대로다. 지금과 다른 부분은 [옛 기준과 달라진 점](components.md#component-changes)에 모았다.
+지금 쓰는 기준은 [컴포넌트와 패턴](components.md#current-preview)에 있다. 제목을 누르면 본문이 열린다. 상태 표기(테스트판·공개·검토 중)는 기록 당시 그대로다. 지금과 다른 부분은 [이전 기준과 차이](components.md#component-changes)에 모았다.
 
 - 기준 날짜: 항목별 표기
 - 최종 수정일: 2026-12-28
