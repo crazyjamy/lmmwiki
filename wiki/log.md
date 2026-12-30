@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+### 2026-12-30 · dev 관측 목록 갱신
+
+[dev 직행](https://crazyjamy.github.io/playground/dustgame/)에서 관측 목록과 기록 분리를 확인했다. [배포 검증](sources-2026-12-21.md#pg-sky25)
+
 ### 2026-12-30 · dev 배포 주소와 확인 절차
 
 [dev 직행 주소와 배포 절차](save-release.md#development-workflow)를 갱신했다. [확인 기록](sources-2026-12-21.md#pg-dev)
