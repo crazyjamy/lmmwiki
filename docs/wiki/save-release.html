@@ -77,8 +77,8 @@
 <td>한국어</td>
 </tr>
 <tr>
-<td><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a></td>
-<td><a href="sources-2026-12-21.html#public138">공개 138 병합 · 6c60d37</a> · <a href="https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/">브랜치 이력</a> · <a href="sources-2026-12-21.html#check13">2026-12-30 17:13 KST 대조 · d962083</a> · <a href="sources-2026-12-21.html#nari-final210">17:12 KST 대조 · 4eb8cbf</a> · <a href="sources-2026-12-21.html#shop-story-line">2026-12-30 17:03 KST 대조 · 49786ea</a> · <a href="sources-2026-12-21.html#sky12">2026-12-30 16:57 KST 대조 · c2d9118</a> · <a href="sources-2026-12-21.html#shop-expansion">2026-12-30 16:56 KST 대조 · 063e6f4</a> · <a href="sources-2026-12-21.html#expansion-preview">2026-12-30 16:49 KST 대조 · 5a75653</a> · <a href="sources-2026-12-21.html#growth-ring">2026-12-30 16:45 KST 대조 · 0db8b56</a> · <a href="sources-2026-12-21.html#needs10">2026-12-30 16:39 KST 대조 · 0379424</a> · <a href="sources-2026-12-21.html#nari-late29">2026-12-30 16:36 KST 대조 · c669764</a> · <a href="sources-2026-12-21.html#shelf9">2026-12-30 16:31 KST 대조 · 8f2d7dc</a> · <a href="sources-2026-12-21.html#cost8">2026-12-30 16:14 KST 배포 파일 대조 · 050df58</a></td>
+<td><a href="https://crazyjamy.github.io/playground/dustgame/">dev</a></td>
+<td><a href="https://crazyjamy.github.io/playground/dustgame/VERSION.json">배포 버전</a> · <a href="sources-2026-12-21.html#pg-dev">첫 배포 검증</a></td>
 <td>한국어</td>
 </tr>
 <tr>
@@ -91,7 +91,7 @@
 <ul>
 <li>앱 버전 1.13.81은 계속 같다. 공개 여부는 <strong>커밋, 배포 성공, 빌드 번호</strong>로 판단한다.</li>
 <li>게임 파일을 받지 못하면 새 파일이 준비됐는지 확인한 뒤 한 번 새로고침한다(<a href="release-history-2026-12.html#public109">공개 109</a>). <a href="sources-2026-12-21.html#entry-reload">검사</a></li>
-<li>테스트판에는 아직 승인하지 않은 기능이 섞여 있다. 테스트판에 있다고 공개된 것이 아니다.</li>
+<li>개발판 이름은 <strong>dev</strong>다. 작업 결과에는 <a href="https://crazyjamy.github.io/playground/dustgame/">게임 직행 주소</a>를 보낸다. 장면을 골라 확인할 때만 <a href="https://crazyjamy.github.io/playground/dustgame/?dev=1">연습 모드</a>를 함께 보낸다. dev에는 공개 승인 전인 기능이 포함될 수 있다.</li>
 <li>iOS 앱은 12월 23일 공개 72를 시뮬레이터에 넣은 것이 마지막 기록이다(<a href="release-history-2026-12.html#public72">기록</a>).</li>
 <li>예전 ChatGPT 테스트 주소와 ZIP은 과거 자료다.</li>
 </ul>
@@ -101,17 +101,17 @@
 <p>프로젝트 담당자가 확정한 절차다. <strong>테스트 요청이나 위키 기록 요청은 공개 승인이 아니다.</strong> 공개하겠다고 명시한 범위만 공개한다.</p>
 <ol type="1">
 <li><strong>시작 전 확인.</strong> 위키 목차와 변경 기록, 확정 정책, 공개판과 <code>codex/vercel-preview</code>의 최신 커밋을 본다. 정책이 바뀌면 관련 화면·문구·보상을 함께 점검한다.</li>
-<li><strong>테스트판에서 수정.</strong> <code>codex/vercel-preview</code>에서 고치고 회귀 테스트를 더한다. 배포할 변경분에서 <code>npm test</code> 전체를 돌린다. 실패가 있으면 배포하지 않는다.</li>
-<li><strong>테스트 배포 확인.</strong> 커밋과 Vercel 상태, 테스트 주소가 맞는지 대조한다. 빌드 성공만으로 화면 검증이 끝난 것은 아니다.</li>
+<li><strong>dev에서 수정.</strong> <code>codex/vercel-preview</code>에서 고치고 회귀 테스트를 더한다. 배포할 변경분에서 <code>npm test</code> 전체를 돌린다. 실패가 있으면 배포하지 않는다.</li>
+<li><strong>dev 배포 확인.</strong> 원본 브랜치에 푸시한 뒤 <a href="https://github.com/crazyjamy/playground">playground</a>에서 <code>bash scripts/update.sh</code>를 실행한다. 이 명령은 원격 브랜치의 최신 커밋을 가져온다. 다른 작업이 먼저 올라왔으면 배포할 변경 범위를 다시 확인한다. 생성된 <code>dustgame/VERSION.json</code>의 <code>sourceCommit</code>이 검증한 커밋과 일치하면 변경 파일을 검토하고 playground의 main에 커밋·푸시한다. GitHub Pages 배포 성공과 <a href="https://crazyjamy.github.io/playground/dustgame/VERSION.json">실제 버전</a>을 대조한다.</li>
 <li><strong>실제 플레이.</strong> 실제 버튼부터 눌러 본다. 모바일을 먼저 보고, 변경에 따라 PC·한영·디자인 가이드를 확인한다. 재현이 어려우면 DEV 장면을 쓴다.</li>
 <li><strong>기록 확인.</strong> 저장·해금·보상을 바꾸면 예전 기록 유지, 새로고침 뒤 진행도, 중복 수령 방지, DEV를 끈 뒤 일반 기록 유지를 확인한다. 사용자의 기록은 초기화하지 않는다.</li>
 <li><strong>보고.</strong> 변경 범위, 테스트 수치, 커밋, 배포 상태와 링크, 플레이 경로와 결과, 미확인 항목을 나눠 적는다. 접속하지 못했으면 화면 검증은 미완료다.</li>
 <li><strong>공개.</strong> 프로젝트 담당자가 따로 승인한 범위만 반영한다. 공개 뒤 커밋, 배포 상태, 바뀐 화면을 다시 확인한다.</li>
-<li><strong>브랜치 맞추기.</strong> 검증한 커밋을 <code>git cherry-pick -x</code>로 <code>main</code>에 옮기고 다시 작성하지 않는다. 공개판 배포 값은 별도 커밋으로 나눈다. 공개 직후 <code>main</code>을 테스트판에 병합하고, 배포 값이 충돌하면 테스트판 값을 유지한다. 테스트판 전체를 <code>main</code>에 병합하지 않는다.</li>
+<li><strong>브랜치 맞추기.</strong> 검증한 커밋을 <code>git cherry-pick -x</code>로 <code>main</code>에 옮기고 다시 작성하지 않는다. 공개판 배포 값은 별도 커밋으로 나눈다. 공개 직후 <code>main</code>을 <code>codex/vercel-preview</code>에 병합하고, 배포 값이 충돌하면 개발 브랜치 값을 유지한다. 개발 브랜치 전체를 <code>main</code>에 병합하지 않는다.</li>
 </ol>
 <ul>
-<li>테스트판의 접근 보호 설정은 작업자가 임의로 바꾸지 않는다.</li>
-<li>테스트판 전용 기능에 기대는 수정은 그대로 옮길 수 없다. 공개 76은 담당자가 승인한 범위만 공개판 구조에 맞게 이식했다(<a href="release-history-2026-12.html#public76">기록</a>).</li>
+<li>dev의 접근 보호 설정은 작업자가 임의로 바꾸지 않는다.</li>
+<li>dev 전용 기능에 기대는 수정은 그대로 옮길 수 없다. 공개 76은 담당자가 승인한 범위만 공개판 구조에 맞게 이식했다(<a href="release-history-2026-12.html#public76">기록</a>).</li>
 <li>공개한 뒤에는 <a href="release-history.html">새 배포를 적는 방법</a>에 따라 기록한다.</li>
 </ul>
 <p><a id="ticket-release"></a></p>
@@ -119,15 +119,15 @@
 <p>한 티켓의 승인 범위에 다른 담당자의 작업이나 <a href="stellar-life-backlog.html#backlog-next">다른 티켓</a>은 포함되지 않는다.</p>
 <ol type="1">
 <li><strong>작업 시작</strong> · 최신 로컬 위키와 두 브랜치를 확인한다. 티켓 번호별로 코드와 검사를 묶어 커밋한다. 같은 파일을 함께 고쳤다면 다른 담당자의 변경을 보존한다.</li>
-<li><strong>테스트판 적용</strong> · 티켓에 커밋과 배포 주소, 확인한 경로와 남은 점을 적는다. 승인 전에 테스트판이 바뀌면 승인할 변경과 현재 화면의 차이를 확인한다.</li>
+<li><strong>dev 적용</strong> · 티켓에 커밋과 배포 주소, 확인한 경로와 남은 점을 적는다. 승인 전에 dev가 바뀌면 승인할 변경과 현재 화면의 차이를 확인한다.</li>
 <li><strong>공개 승인 후</strong> · 최신 공개판 위에 승인된 티켓의 커밋만 옮긴다. 미승인 기능에 의존하는지 확인한다. 배포 값은 분리하고 실제로 배포할 코드에서 전체 검사와 관련 기능 검사를 다시 한다.</li>
-<li><strong>완료 처리</strong> · 공개 주소에서 빌드와 동작을 확인하고 테스트판에 이력을 병합한다. <a href="release-history.html#rel-write">배포 이력</a>과 <a href="sources.html">검사 기록</a>을 남긴다. 대기 목록에서 빼고 <a href="stellar-life-backlog.html#release94">확정된 정책</a>에 한 줄로 넣는다. 티켓 번호의 링크는 유지하고 상세 내용은 <a href="stellar-life-backlog-released-history.html">작업 기록</a>으로 옮긴다.</li>
+<li><strong>완료 처리</strong> · 공개 주소에서 빌드와 동작을 확인하고 개발 브랜치에 이력을 병합한다. <a href="release-history.html#rel-write">배포 이력</a>과 <a href="sources.html">검사 기록</a>을 남긴다. 대기 목록에서 빼고 <a href="stellar-life-backlog.html#release94">확정된 정책</a>에 한 줄로 넣는다. 티켓 번호의 링크는 유지하고 상세 내용은 <a href="stellar-life-backlog-released-history.html">작업 기록</a>으로 옮긴다.</li>
 </ol>
-<p>적용 사례 · <a href="release-history-2026-12.html#public97">T-02</a> · <a href="release-history-2026-12.html#public98">T-20</a> 테스트판에 있던 T-09를 빼고 공개</p>
+<p>적용 사례 · <a href="release-history-2026-12.html#public97">T-02</a> · <a href="release-history-2026-12.html#public98">T-20</a> dev에 있던 T-09를 빼고 공개</p>
 <p><a id="dev-scenes"></a></p>
 <p><a id="dev-장면"></a></p>
 <h2 id="dev-테스트-장면">DEV 테스트 장면</h2>
-<p>원하는 상태를 골라 바로 확인하는 연습 모드다. <strong>테스트판과 개발자 컴퓨터의 로컬 실행에서만</strong> 열린다. 공개 게임과 앱에서는 버튼이 없고 주소로도 들어갈 수 없다.</p>
+<p>원하는 상태를 골라 바로 확인하는 연습 모드다. <strong>dev와 개발자 컴퓨터의 로컬 실행에서만</strong> 열린다. 공개 게임과 앱에서는 버튼이 없고 주소로도 들어갈 수 없다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -138,7 +138,7 @@
 <tbody>
 <tr>
 <td>켜기</td>
-<td>설정의 ‘DEV 모드’, 또는 테스트 주소 끝에 <code>?dev=1</code></td>
+<td>설정의 ‘DEV 모드’, 또는 dev 주소 끝에 <code>?dev=1</code></td>
 </tr>
 <tr>
 <td>장면 고르기</td>
@@ -187,7 +187,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>기록은 주소마다 따로다. 테스트판, 공개 게임, itch.io, 다른 기기 사이는 내보내기와 불러오기로 옮긴다.</p>
+<p>dev와 공개 게임은 같은 도메인에서 서로 다른 저장 키를 사용한다. dev 키는 <code>playground:</code>로 시작한다. 이전 개발 환경의 기록은 자동으로 옮겨지지 않는다. dev, 공개 게임, itch.io, 다른 기기 사이는 내보내기와 불러오기로 옮긴다.</p>
 <p><a id="save-protect"></a></p>
 <h3 id="기록-보호">기록 보호</h3>
 <div class="table-wrap"><table>

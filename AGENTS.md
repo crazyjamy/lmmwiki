@@ -109,7 +109,7 @@
 
 게임 변경을 시작할 때 [개발 변경의 테스트·공개 절차](wiki/save-release.md#development-workflow)를 따른다. 일반 테스트와 DEV에서 확인한 내용을 기록하고 프로젝트 담당자가 최종 승인한 범위만 공개한다. 게임 저장소의 웹 게임 원본은 `web/`, iOS는 `ios/`, Android는 `android/`에 있다(2026-11-29 구조 변경, [저장과 배포](wiki/save-release-history.md#platform-structure)).
 
-2026-12-08부터 신규 웹 변경은 Vercel Preview를 기본 테스트 환경으로 사용한다. `npm test` 전체 결과, `codex/vercel-preview` 커밋 SHA 및 배포 상태, 실제 일반/DEV 플레이 검증, 저장·보상 회귀 검증, 실패·미확인 항목을 구분해 기록한다. 인증 제한은 UI 검증 완료가 아니다. 공개 배포는 별도 승인 및 관련 검증 완료 후 진행한다.
+2026-12-30부터 신규 웹 변경은 [dev](https://crazyjamy.github.io/playground/dustgame/)에서 확인하고 이 직행 주소를 전달한다. 원본 브랜치만 푸시하면 dev가 갱신되지 않는다. [배포 절차](wiki/save-release.md#development-workflow)에 따라 playground를 갱신하고 실제 sourceCommit을 대조한다. `npm test` 전체 결과, `codex/vercel-preview` 커밋 SHA 및 배포 상태, 실제 일반/DEV 플레이 검증, 저장·보상 회귀 검증, 실패·미확인 항목을 구분해 기록한다. 인증 제한은 UI 검증 완료가 아니다. 공개 배포는 별도 승인 및 관련 검증 완료 후 진행한다.
 
 ## QA 번호 발급과 직접 제보
 

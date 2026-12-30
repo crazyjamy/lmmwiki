@@ -10,12 +10,18 @@
 지금 쓰는 기준은 [저장과 배포](save-release.md#current-preview)에 있다. 제목을 누르면 본문이 열린다.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-26
+- 최종 수정일: 2026-12-30
 - 출처: 각 항목의 근거 링크. 2026-12-24에 [저장과 배포](save-release.md)에서 본문을 바꾸지 않고 옮겼다.
 
 ## 변경 이력
 
 날짜 역순이다. 각 항목의 상태 표기(테스트판·공개·검토 중)는 기록 당시 그대로다.
+
+### 2026-12-30 · dev 배포 주소와 확인 절차
+
+기본 확인 환경을 GitHub Pages의 dev로 옮겼다. 이전 배포 환경은 보류했다. [검증 기록](sources-2026-12-21.md#pg-dev)
+
+이전 개발판 검증 내역 · [공개 138 병합 · 6c60d37](sources-2026-12-21.md#public138) · [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · [2026-12-30 17:13 KST 대조 · d962083](sources-2026-12-21.md#check13) · [17:12 KST 대조 · 4eb8cbf](sources-2026-12-21.md#nari-final210) · [2026-12-30 17:03 KST 대조 · 49786ea](sources-2026-12-21.md#shop-story-line) · [2026-12-30 16:57 KST 대조 · c2d9118](sources-2026-12-21.md#sky12) · [2026-12-30 16:56 KST 대조 · 063e6f4](sources-2026-12-21.md#shop-expansion) · [2026-12-30 16:49 KST 대조 · 5a75653](sources-2026-12-21.md#expansion-preview) · [2026-12-30 16:45 KST 대조 · 0db8b56](sources-2026-12-21.md#growth-ring) · [2026-12-30 16:39 KST 대조 · 0379424](sources-2026-12-21.md#needs10) · [2026-12-30 16:36 KST 대조 · c669764](sources-2026-12-21.md#nari-late29) · [2026-12-30 16:31 KST 대조 · 8f2d7dc](sources-2026-12-21.md#shelf9) · [2026-12-30 16:14 KST 배포 파일 대조 · 050df58](sources-2026-12-21.md#cost8)
 
 <a id="baseline86"></a>
 
