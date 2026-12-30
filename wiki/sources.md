@@ -16,6 +16,7 @@
 | --- | --- |
 | 테스트판 상점 | [확장 이야기 안내와 하단 구분선](sources-2026-12-21.md#shop-story-line) |
 | 테스트판 상점 | [성장 지도와 확장 카드 통일](sources-2026-12-21.md#shop-expansion) |
+| 테스트판 2-10 | [나리 통합 검사와 공개 137 후보 범위](sources-2026-12-21.md#nari-final210) |
 | 테스트판 2-9 후속 | [확장 카드의 이야기 미리보기](sources-2026-12-21.md#expansion-preview) |
 | 테스트판 2-9 후속 | [성장 지도 현재 위치와 연결선](sources-2026-12-21.md#growth-ring) |
 | 테스트판 2-9 | [나리의 후반 성장 목표와 앨범형 이야기 목록](sources-2026-12-21.md#nari-late29) |
