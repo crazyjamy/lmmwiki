@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public134"></a>
+
+### 2026-12-30 · 공개 134 · 비켜 선 별이 설치물을 덮지 않게
+
+프로젝트 담당자 승인 후 Claude가 배포했다. [QA-051](qa-2026-12.md#closed-qa-051-2026-12-30)의 수정을 공개했다. [검사](sources-2026-12-21.md#public134)
+
+- **별 자리** · 나리 등 고정 버튼에 가려져 옮겨지는 별이 새 자리를 고를 때 설치물 가운데 절반을 비운다. 가려지지 않은 별과 좋아하는 설치물 곁 자리는 그대로다.
+- 테스트판 [57bfe95](https://github.com/crazyjamy/dustgame/commit/57bfe95)를 [2281615](https://github.com/crazyjamy/dustgame/commit/2281615)로 옮겼다. 모듈 주소의 캐시 키가 달라 공개판 값을 두고 같은 수정만 얹었다.
+- [공개 버전과 캐시 2ea5324](https://github.com/crazyjamy/dustgame/commit/2ea5324) · 1.13.81-22816156-public.134 · [Pages](https://github.com/crazyjamy/dustgame/actions/runs/52679370860)
+- [c7af3a1](https://github.com/crazyjamy/dustgame/commit/c7af3a1)으로 공개 134의 이력을 테스트판에 병합했다. 테스트판 파일은 그대로다.
+
 <a id="public133"></a>
 
 ### 2026-12-29 · 공개 133 · 합치기 창과 은하계 성장 정리, 넓은 알림
