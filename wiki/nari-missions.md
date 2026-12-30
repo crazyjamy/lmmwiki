@@ -8,7 +8,7 @@
 
 나리는 지금 할 일 하나를 골라 주고, 받을 보상과 별의 부탁을 모아 보여 준다. 이 문서는 무엇을 언제 추천하고 보상을 어떻게 주는지 정한다. 카드 배치와 간격은 [화면별 기준](design/screens.md#screen-nari)을 따른다.
 
-- 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
+- 기준 날짜: 2026-12-30 · [공개 135](release-history-2026-12.md#public135)
 - 최종 수정일: 2026-12-30
 - 출처: 공개판 코드와 실행 화면 · [대조 기록](sources-2026-12-21.md#nari-sky86)
 
@@ -16,13 +16,13 @@
 
 | 알고 싶은 것 | 이동 | 게임 코드 |
 | --- | --- | --- |
-| 나리를 누르면 보이는 것 | [화면 구성](#nari-screen) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs) |
-| 처음 시작한 사람의 안내 | [첫 이야기와 첫 탐험](#nari-first) | [nari-journey.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-journey.mjs) |
-| 다음 할 일을 고르는 순서 | [첫 귀환 뒤의 추천](#nari-order) | [nari-growth.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-growth.mjs) |
-| 은하계에 별이 없을 때 | [빈 은하계](#nari-empty) | [progression.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/progression.mjs) |
-| 매일 받는 반짝이 | [별의 부탁](#nari-wishes) | [dust-life.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-life.mjs) |
-| 설치물 20종의 조건 | [획득 조건표](#nari-furniture) | [furniture-quests.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/furniture-quests.mjs) |
-| 은하계 이야기와 쉼터의 기억 | [한 번 받는 보상](#nari-stories) | [rooms.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/rooms.mjs) · [room-memory.mjs](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-memory.mjs) |
+| 나리를 누르면 보이는 것 | [화면 구성](#nari-screen) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/dust.mjs) |
+| 처음 시작한 사람의 안내 | [첫 이야기와 첫 탐험](#nari-first) | [nari-journey.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/nari-journey.mjs) |
+| 다음 할 일을 고르는 순서 | [첫 귀환 뒤의 추천](#nari-order) | [nari-growth.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/nari-growth.mjs) |
+| 은하계에 별이 없을 때 | [빈 은하계](#nari-empty) | [progression.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/progression.mjs) |
+| 매일 받는 반짝이 | [별의 부탁](#nari-wishes) | [dust-life.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/dust-life.mjs) |
+| 설치물 20종의 조건 | [획득 조건표](#nari-furniture) | [furniture-quests.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/furniture-quests.mjs) |
+| 은하계 이야기와 쉼터의 기억 | [한 번 받는 보상](#nari-stories) | [rooms.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/rooms.mjs) · [room-memory.mjs](https://github.com/crazyjamy/dustgame/blob/0f48435/web/room-memory.mjs) |
 | 바뀐 과정 | [변경 이력](nari-missions-history.md) | [옛 기준과 달라진 점](#nari-changes) |
 
 <a id="nari-rules"></a>
@@ -44,7 +44,7 @@
 
 | 순서 | 내용 | 보이는 때 |
 | --- | --- | --- |
-| 지금 할 일 | 목표, 진행, 주 버튼 하나. 후보가 둘 이상이면 ‘다른 일 보기’ | 항상 |
+| 지금 할 일 | 목표, 진행, 주 버튼 하나. 후보가 둘 이상이면 ‘다른 목표’와 남은 개수 | 항상 |
 | 받을 보상 | 고마움 → 설치물 → 읽은 은하계 이야기의 보상. 고마움만 있으면 ‘받을 고마움’으로 적는다. | 받을 것이 있을 때 |
 | 오늘의 부탁 | 아직 들어주지 않은 부탁과 오늘 받은 부탁 | 표시할 부탁이 있을 때 |
 | 쉼터의 기억 조각 | 세 조건의 완료 여부와 다음 이야기 | 다섯 편을 다 읽기 전 |
@@ -83,30 +83,28 @@
 
 ## 첫 귀환 뒤의 추천 순서
 
-**테스트판 · 2026-12-30** 첫 귀환 뒤 목표가 여러 개여도 대표 목표는 바로 실행할 수 있게 전체를 보여 준다. 직접 고른 별에 할 일이 있으면 그 별을 맨 앞에 둔다. ‘다른 목표’를 누르면 나머지 목표가 한 번에 모두 펼쳐진다. 각 카드의 버튼으로 바로 이동한다. 펼치거나 접어도 도감 목표는 바뀌지 않는다. [검증](sources-2026-12-21.md#nari-all)
+**공개 135 · 2026-12-30** 첫 귀환 뒤 목표가 여러 개여도 대표 목표는 바로 실행할 수 있게 전체를 보여 준다. 직접 고른 별에 할 일이 있으면 그 별을 맨 앞에 둔다. ‘다른 목표’를 누르면 나머지 목표가 한 번에 모두 펼쳐진다. 각 카드의 버튼으로 바로 이동한다. 펼치거나 접어도 도감 목표는 바뀌지 않는다. [검증](sources-2026-12-21.md#public135)
 
 목표가 없거나 이미 만난 별에 후속 할 일이 없으면 같은 테마의 미발견 별부터 추천한다. 받을 귀환 보상, 진행 중인 보관함 성장, 읽은 이야기의 미수령 보상은 일반 추천보다 우선한다. 새 별을 기다리고 있거나 은하계에 자리가 없으면 새 추천은 건너뛴다. [검증](sources-2026-12-21.md#nari-focus)
 
-[공개 122](release-history-2026-12.md#public122) · 첫 귀환 뒤에는 ‘다른 일 보기’로 고른 일이 가능하면 나리를 다시 열어도 그 일부터 보여 준다. 도감 목표를 바꾸거나 해제하거나 새로고침하면 이번 방문의 선택은 풀린다. 도감 목표는 새로고침해도 남는다.
-
-받을 탐험 보상과 직접 고른 목표가 겹치면 목표 아래에 ‘귀환 보상 보기’를 둔다. 보상을 받지 않아도 다른 일을 볼 수 있다. 따로 고른 일이 없으면 아래 순서로 추천한다. [공개 검사](sources-2026-12-21.md#public122)
+받을 탐험 보상과 직접 고른 목표가 겹치면 첫 카드 아래에 ‘귀환 보상 보기’를 둔다. 도감 목표는 새로고침해도 남는다. 아래 순서에서 같은 행동은 한 번만 보여 준다.
 
 | 순서 | 추천 | 조건 |
 | ---: | --- | --- |
-| 1 | 귀환 보상 보기 | 돌아온 별이 있다. |
-| 2 | 보관함의 두 별 이어 하기 | 꺼내거나 합친 뒤 마무리하지 않았다. |
-| 3 | 은하계 이야기 보상 받기 | 읽었지만 보상을 받지 않았다. |
-| 4 | 내가 고른 별 | 도감에서 목표로 정했다. 마지막 관측, 새 이야기, 합치기, 보관함, 탐험 소식, 단서 순으로 할 일을 찾는다. 은하계만 가득 차면 새 별은 보관함에서 지낸다고 알리고, 보관함까지 차면 자리를 먼저 준비하라고 한다([공개 119](release-history-2026-12.md#public119)). |
-| 5 | 은하계 이야기 읽기 | 도달한 레벨에 읽지 않은 이야기가 있다. 낮은 레벨부터 안내한다. |
-| 6 | 은하계 확장 | Lv.1이거나 별 자리가 가득 찼다. |
-| 7 | 모아 만나기 | 은하계 Lv.2 이상이고 [영입할 반짝이 80개](currency-adventure.md#moa-price)를 모았다. |
-| 8 | 작은 쉼터의 기억 읽기 | 읽을 수 있는 편이 있다. |
-| 9 | 설치물 Lv.2 강화 | 쉼터의 둘째 조각이 없고, 강화할 수 있는 설치물과 골드가 있다. |
-| 10 | 별의 다음 성장 | 은하계의 별 가운데 마지막 관측, 새 이야기, 합칠 짝이 있다. |
-| 11 | 보관한 두 별 추천 | [아래 조건](#nari-pair)을 만족한다. |
-| 12 | 테마 | 완성했는데 보상을 받지 않았거나 한 종만 남았다. |
-| 13 | 모아를 위한 반짝이 모으기 | 은하계 Lv.2 이상이고 반짝이가 모자란다. |
-| 14 | 아직 만나지 못한 별 | 자리가 있고, 고른 별과 진행 중인 탄생이 없다. |
+| 1 | 내가 고른 별 | 도감에서 목표로 정했다. 마지막 관측, 새 이야기, 합치기, 보관함, 탐험 소식, 단서 순으로 할 일을 찾는다. 은하계만 가득 차면 새 별은 보관함에서 지낸다고 알리고, 보관함까지 차면 자리를 먼저 준비하라고 한다([공개 119](release-history-2026-12.md#public119)). |
+| 2 | 귀환 보상 보기 | 돌아온 별이 있다. |
+| 3 | 보관함의 두 별 이어 하기 | 꺼내거나 합친 뒤 마무리하지 않았다. |
+| 4 | 은하계 이야기 보상 받기 | 읽었지만 보상을 받지 않았다. |
+| 5 | 아직 만나지 못한 별 | 빈자리가 있고 탄생 대기 중이 아니다. 직접 고른 목표가 진행 중이면 다른 별 추천은 맨 뒤에 둔다. |
+| 6 | 은하계 이야기 읽기 | 도달한 레벨에 읽지 않은 이야기가 있다. 낮은 레벨부터 안내한다. |
+| 7 | 은하계 확장 | Lv.1이거나 별 자리가 가득 찼다. |
+| 8 | 모아 만나기 | 은하계 Lv.2 이상이고 [영입할 반짝이 80개](currency-adventure.md#moa-price)를 모았다. |
+| 9 | 작은 쉼터의 기억 읽기 | 읽을 수 있는 편이 있다. |
+| 10 | 설치물 Lv.2 강화 | 쉼터의 둘째 조각이 없고, 강화할 수 있는 설치물과 골드가 있다. |
+| 11 | 별의 다음 성장 | 은하계의 별 가운데 마지막 관측, 새 이야기, 합칠 짝이 있다. |
+| 12 | 보관한 두 별 추천 | [아래 조건](#nari-pair)을 만족한다. |
+| 13 | 테마 | 완성했는데 보상을 받지 않았거나 한 종만 남았다. |
+| 14 | 모아를 위한 반짝이 모으기 | 은하계 Lv.2 이상이고 반짝이가 모자란다. |
 | 15 | 별 자리 만들기 | 별 자리가 가득 찼다. |
 | 16 | 은하계 확장 | 아직 최고 레벨이 아니다. |
 

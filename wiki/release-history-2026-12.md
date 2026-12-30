@@ -10,10 +10,20 @@
 공개판에 올린 변경의 커밋, 빌드, 검사, 테스트판 병합을 배포별로 적는다. 무엇이 언제 바뀌었는지는 [배포 이력](release-history.md)의 목록에서 먼저 찾는다. 제목을 누르면 본문이 열린다.
 
 - 기준 날짜: 항목별 표기. ‘현재’, ‘최신 공개’, ‘미확인’은 기록 당시의 상태다.
-- 최종 수정일: 2026-12-29
+- 최종 수정일: 2026-12-30
 - 출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 [배포 이력](release-history.md)에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 [11월 배포 기록](release-history-2026-11.md)에 있다.
 
 ## 12월 21일부터
+
+<a id="public135"></a>
+
+### 2026-12-30 · 공개 135 · 나리의 목표 카드
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [나리의 목표 카드](design/screens.md#screen-nari)와 준비물·완료 표시를 공개했다. 앨범, 은하계 성장 화면 개편, 탐험 귀환 변경은 제외했다. [검증 기록](sources-2026-12-21.md#public135)
+
+- 테스트판 9e9639d, 8da0807, db89bd9, 5b9e8e0, 68e5f12의 나리 부분, d51f347, e5e8c57을 순서대로 옮겼다. [공개 변경 비교](https://github.com/crazyjamy/dustgame/compare/2ea5324...0f48435)
+- [가이드 194b5c2](https://github.com/crazyjamy/dustgame/commit/194b5c2) · [배포 0f48435](https://github.com/crazyjamy/dustgame/commit/0f48435d16be5af9941567431e4006e9471fbae9) · 1.13.81-194b5c24-public.135 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52684681270)
+- [테스트판 병합 c3d488b](https://github.com/crazyjamy/dustgame/commit/c3d488b)에서 가이드만 갱신하고 게임 파일은 유지했다.
 
 <a id="public134"></a>
 

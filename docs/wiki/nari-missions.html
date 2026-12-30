@@ -17,7 +17,7 @@
 <main><h1 id="별빛-임무지기-나리">별빛 임무지기 나리</h1>
 <p>나리는 지금 할 일 하나를 골라 주고, 받을 보상과 별의 부탁을 모아 보여 준다. 이 문서는 무엇을 언제 추천하고 보상을 어떻게 주는지 정한다. 카드 배치와 간격은 <a href="design/screens.html#screen-nari">화면별 기준</a>을 따른다.</p>
 <ul>
-<li>기준 날짜: 2026-12-26 · <a href="release-history-2026-12.html#public86">공개 86</a></li>
+<li>기준 날짜: 2026-12-30 · <a href="release-history-2026-12.html#public135">공개 135</a></li>
 <li>최종 수정일: 2026-12-30</li>
 <li>출처: 공개판 코드와 실행 화면 · <a href="sources-2026-12-21.html#nari-sky86">대조 기록</a></li>
 </ul>
@@ -34,37 +34,37 @@
 <tr>
 <td>나리를 누르면 보이는 것</td>
 <td><a href="#nari-screen">화면 구성</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust.mjs">dust.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/dust.mjs">dust.mjs</a></td>
 </tr>
 <tr>
 <td>처음 시작한 사람의 안내</td>
 <td><a href="#nari-first">첫 이야기와 첫 탐험</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-journey.mjs">nari-journey.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/nari-journey.mjs">nari-journey.mjs</a></td>
 </tr>
 <tr>
 <td>다음 할 일을 고르는 순서</td>
 <td><a href="#nari-order">첫 귀환 뒤의 추천</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/nari-growth.mjs">nari-growth.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/nari-growth.mjs">nari-growth.mjs</a></td>
 </tr>
 <tr>
 <td>은하계에 별이 없을 때</td>
 <td><a href="#nari-empty">빈 은하계</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/progression.mjs">progression.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/progression.mjs">progression.mjs</a></td>
 </tr>
 <tr>
 <td>매일 받는 반짝이</td>
 <td><a href="#nari-wishes">별의 부탁</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-life.mjs">dust-life.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/dust-life.mjs">dust-life.mjs</a></td>
 </tr>
 <tr>
 <td>설치물 20종의 조건</td>
 <td><a href="#nari-furniture">획득 조건표</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/furniture-quests.mjs">furniture-quests.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/furniture-quests.mjs">furniture-quests.mjs</a></td>
 </tr>
 <tr>
 <td>은하계 이야기와 쉼터의 기억</td>
 <td><a href="#nari-stories">한 번 받는 보상</a></td>
-<td><a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/rooms.mjs">rooms.mjs</a> · <a href="https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-memory.mjs">room-memory.mjs</a></td>
+<td><a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/rooms.mjs">rooms.mjs</a> · <a href="https://github.com/crazyjamy/dustgame/blob/0f48435/web/room-memory.mjs">room-memory.mjs</a></td>
 </tr>
 <tr>
 <td>바뀐 과정</td>
@@ -97,7 +97,7 @@
 <tbody>
 <tr>
 <td>지금 할 일</td>
-<td>목표, 진행, 주 버튼 하나. 후보가 둘 이상이면 ‘다른 일 보기’</td>
+<td>목표, 진행, 주 버튼 하나. 후보가 둘 이상이면 ‘다른 목표’와 남은 개수</td>
 <td>항상</td>
 </tr>
 <tr>
@@ -187,10 +187,9 @@
 </ul>
 <p><a id="nari-order"></a></p>
 <h2 id="첫-귀환-뒤의-추천-순서">첫 귀환 뒤의 추천 순서</h2>
-<p><strong>테스트판 · 2026-12-30</strong> 첫 귀환 뒤 목표가 여러 개여도 대표 목표는 바로 실행할 수 있게 전체를 보여 준다. 직접 고른 별에 할 일이 있으면 그 별을 맨 앞에 둔다. ‘다른 목표’를 누르면 나머지 목표가 한 번에 모두 펼쳐진다. 각 카드의 버튼으로 바로 이동한다. 펼치거나 접어도 도감 목표는 바뀌지 않는다. <a href="sources-2026-12-21.html#nari-all">검증</a></p>
+<p><strong>공개 135 · 2026-12-30</strong> 첫 귀환 뒤 목표가 여러 개여도 대표 목표는 바로 실행할 수 있게 전체를 보여 준다. 직접 고른 별에 할 일이 있으면 그 별을 맨 앞에 둔다. ‘다른 목표’를 누르면 나머지 목표가 한 번에 모두 펼쳐진다. 각 카드의 버튼으로 바로 이동한다. 펼치거나 접어도 도감 목표는 바뀌지 않는다. <a href="sources-2026-12-21.html#public135">검증</a></p>
 <p>목표가 없거나 이미 만난 별에 후속 할 일이 없으면 같은 테마의 미발견 별부터 추천한다. 받을 귀환 보상, 진행 중인 보관함 성장, 읽은 이야기의 미수령 보상은 일반 추천보다 우선한다. 새 별을 기다리고 있거나 은하계에 자리가 없으면 새 추천은 건너뛴다. <a href="sources-2026-12-21.html#nari-focus">검증</a></p>
-<p><a href="release-history-2026-12.html#public122">공개 122</a> · 첫 귀환 뒤에는 ‘다른 일 보기’로 고른 일이 가능하면 나리를 다시 열어도 그 일부터 보여 준다. 도감 목표를 바꾸거나 해제하거나 새로고침하면 이번 방문의 선택은 풀린다. 도감 목표는 새로고침해도 남는다.</p>
-<p>받을 탐험 보상과 직접 고른 목표가 겹치면 목표 아래에 ‘귀환 보상 보기’를 둔다. 보상을 받지 않아도 다른 일을 볼 수 있다. 따로 고른 일이 없으면 아래 순서로 추천한다. <a href="sources-2026-12-21.html#public122">공개 검사</a></p>
+<p>받을 탐험 보상과 직접 고른 목표가 겹치면 첫 카드 아래에 ‘귀환 보상 보기’를 둔다. 도감 목표는 새로고침해도 남는다. 아래 순서에서 같은 행동은 한 번만 보여 준다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -202,73 +201,73 @@
 <tbody>
 <tr>
 <td style="text-align: right;">1</td>
-<td>귀환 보상 보기</td>
-<td>돌아온 별이 있다.</td>
-</tr>
-<tr>
-<td style="text-align: right;">2</td>
-<td>보관함의 두 별 이어 하기</td>
-<td>꺼내거나 합친 뒤 마무리하지 않았다.</td>
-</tr>
-<tr>
-<td style="text-align: right;">3</td>
-<td>은하계 이야기 보상 받기</td>
-<td>읽었지만 보상을 받지 않았다.</td>
-</tr>
-<tr>
-<td style="text-align: right;">4</td>
 <td>내가 고른 별</td>
 <td>도감에서 목표로 정했다. 마지막 관측, 새 이야기, 합치기, 보관함, 탐험 소식, 단서 순으로 할 일을 찾는다. 은하계만 가득 차면 새 별은 보관함에서 지낸다고 알리고, 보관함까지 차면 자리를 먼저 준비하라고 한다(<a href="release-history-2026-12.html#public119">공개 119</a>).</td>
 </tr>
 <tr>
+<td style="text-align: right;">2</td>
+<td>귀환 보상 보기</td>
+<td>돌아온 별이 있다.</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>보관함의 두 별 이어 하기</td>
+<td>꺼내거나 합친 뒤 마무리하지 않았다.</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>은하계 이야기 보상 받기</td>
+<td>읽었지만 보상을 받지 않았다.</td>
+</tr>
+<tr>
 <td style="text-align: right;">5</td>
+<td>아직 만나지 못한 별</td>
+<td>빈자리가 있고 탄생 대기 중이 아니다. 직접 고른 목표가 진행 중이면 다른 별 추천은 맨 뒤에 둔다.</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
 <td>은하계 이야기 읽기</td>
 <td>도달한 레벨에 읽지 않은 이야기가 있다. 낮은 레벨부터 안내한다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
 <td>은하계 확장</td>
 <td>Lv.1이거나 별 자리가 가득 찼다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">7</td>
+<td style="text-align: right;">8</td>
 <td>모아 만나기</td>
 <td>은하계 Lv.2 이상이고 <a href="currency-adventure.html#moa-price">영입할 반짝이 80개</a>를 모았다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">8</td>
+<td style="text-align: right;">9</td>
 <td>작은 쉼터의 기억 읽기</td>
 <td>읽을 수 있는 편이 있다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">9</td>
+<td style="text-align: right;">10</td>
 <td>설치물 Lv.2 강화</td>
 <td>쉼터의 둘째 조각이 없고, 강화할 수 있는 설치물과 골드가 있다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">10</td>
+<td style="text-align: right;">11</td>
 <td>별의 다음 성장</td>
 <td>은하계의 별 가운데 마지막 관측, 새 이야기, 합칠 짝이 있다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">11</td>
+<td style="text-align: right;">12</td>
 <td>보관한 두 별 추천</td>
 <td><a href="#nari-pair">아래 조건</a>을 만족한다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">12</td>
+<td style="text-align: right;">13</td>
 <td>테마</td>
 <td>완성했는데 보상을 받지 않았거나 한 종만 남았다.</td>
 </tr>
 <tr>
-<td style="text-align: right;">13</td>
+<td style="text-align: right;">14</td>
 <td>모아를 위한 반짝이 모으기</td>
 <td>은하계 Lv.2 이상이고 반짝이가 모자란다.</td>
-</tr>
-<tr>
-<td style="text-align: right;">14</td>
-<td>아직 만나지 못한 별</td>
-<td>자리가 있고, 고른 별과 진행 중인 탄생이 없다.</td>
 </tr>
 <tr>
 <td style="text-align: right;">15</td>
