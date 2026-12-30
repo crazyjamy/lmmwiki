@@ -13,7 +13,7 @@
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [이야기와 읽음 기록](https://github.com/crazyjamy/dustgame/blob/5a01264/web/galaxy-stories.mjs) · [보상](https://github.com/crazyjamy/dustgame/blob/5a01264/web/rooms.mjs) · [읽기 화면 원고](https://github.com/crazyjamy/dustgame/blob/5a01264/web/field-book.mjs). [대조 기록](sources-2026-12-21.md#overview86)
 
-**테스트판** · 도감 → 추억 앨범 → 성장 → 은하계 성장에서도 열린 이야기를 읽고 보상을 받을 수 있다. 은하계 성장 지도와 읽음·수령 기록을 공유한다. [검증](sources-2026-12-21.md#growth-album)
+**테스트판** · 도감 → 추억 앨범 → [이야기](sources-2026-12-21.md#album-two-tabs) → 은하계 성장에서도 열린 이야기를 읽고 보상을 받을 수 있다. 은하계 성장 지도와 읽음·수령 기록을 공유한다. [검증](sources-2026-12-21.md#growth-album)
 
 <a id="current-preview"></a>
 
