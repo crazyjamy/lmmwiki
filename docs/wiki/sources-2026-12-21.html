@@ -22,6 +22,17 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-30일">12월 30일</h2>
+<p><a id="plan58"></a></p>
+<details class="history"><summary><h3 id="버튼-5차와-은하계-성장-단계">버튼 5차와 은하계 성장 단계</h3></summary>
+<p>고양이 개발자 제니 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트판</a>에서 분리된 저장으로 확인했다. 공개 배포는 보류했다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/45a838c">버튼 45a838cec62b718a203df46e4e27a83c1b697d4e</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/D5PC4BojqbX7n5TTgSFaBiHGxTsT">Vercel 성공</a>. 도감과 별 선물, 나리의 이동과 보상 수령을 구분했다. check-collection-actions, nari-expedition, nari-priority, nari-furniture, story-reading, nari-shelter, return-friend 통과. nari-stars는 새로고침 시간 초과 뒤 재검사에서 통과했다.</li>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/58c069c">성장 지도 58c069cda708d7bb4410b716afe1073ef4c77304</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/wXyTnS8miJ6B9FETDuJ5SEeAbNQX">Vercel 성공</a>. npm run build:web 결과와 15:35 KST 일반 테스트 주소의 game-e533fb8c72fcf246.mjs 및 CSS 21개가 일치했다.</li>
+<li>두 커밋 각각 npm test 1,449건 통과, 실패와 건너뜀 0건. npm run test:design:browser 한영 10환경 통과. 성장 지도 변경 중 기존 캐시 문자열과 접힘 행 수, 비용표가 즉시 보인다는 가정, 펼침 직후의 읽기 시점을 조정하고 재검사했다.</li>
+<li>node scripts/check-growth-plan.mjs에 테스트 주소를 전달했다. 게임 시작 → 상점 → 은하계 성장 → 성장 단계와 확장 비용에서 320px 한영, 474px 한국어, 1280px 영어 통과. Lv.3에서 가까운 변화만 보이고 너비 442px에서 높이 461px였다. 펼친 비용표는 Lv.5부터 5행이고 Lv.10 구간을 추가하면 총 15행이다. 가로 넘침은 없었다.</li>
+<li>같은 주소로 check-nari-scroll, check-nari-galaxy, check-collection-actions, check-story-reading, check-nari-priority, check-return-friend를 실행했다. 앞의 다섯 검사는 통과했다. 귀환 검사는 처음 한국어 390·320px에서 동작 두 개 중 하나만 감지했다. 단독 재검사 13건 모두 통과했으며 최초 원인은 확정하지 않았다. 실제 기기와 공개판의 변경 화면은 확인하지 않았다. 공개 주소의 VERSION.json은 1.13.81-90f728ad-public.136이다.</li>
+</ul>
+</details>
 <p><a id="nari-priority26"></a></p>
 <details class="history"><summary><h3 id="2026-12-30--2-6-나리의-목표-순서와-쉼터-중복-정리"><span class="heading-date">2026-12-30</span>2-6 나리의 목표 순서와 쉼터 중복 정리</h3></summary>
 <p>고양이 개발자 제니 · <a href="https://github.com/crazyjamy/dustgame/commit/7d3ae963b00207a2b145887da1192407725e56cb">테스트판 7d3ae963b00207a2b145887da1192407725e56cb</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/7UVZzsUj61skda9RExK9L7ReiiBq">Vercel 성공</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트판</a> · 공개 136 유지.</p>
