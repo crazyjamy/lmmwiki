@@ -15,6 +15,17 @@
 
 ## 12월 21일부터
 
+<a id="public137"></a>
+
+### 2026-12-30 · 공개 137 · 나리와 은하계 성장 목표
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [나리 2-2부터 2-10](sources-2026-12-21.md#nari-final210)을 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다. 공개 136 위에 검증한 변경을 선별했다. 별도 합치기, 관측 일정, 도감과 탐험 후속 변경은 제외했다.
+
+- [공개 8e1951a23e019d305bf6919129c5f9f6d51639c4](https://github.com/crazyjamy/dustgame/commit/8e1951a23e019d305bf6919129c5f9f6d51639c4) · 1.13.81-7adebb23-public.137 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52711706612) · [변경 비교](https://github.com/crazyjamy/dustgame/compare/780d90a...8e1951a23e019d305bf6919129c5f9f6d51639c4)
+- [테스트판 병합 fd19030565150bfaf4dd0d5a0148d96fed715274](https://github.com/crazyjamy/dustgame/commit/fd19030565150bfaf4dd0d5a0148d96fed715274) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/5qX34VGht1Z5ALGFhozEQBkmWU8Y) · [테스트 주소](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)
+
+[검사 결과와 화면](sources-2026-12-21.md#public137)
+
 <a id="public136"></a>
 
 ### 2026-12-30 · 공개 136 · 은하계 성장과 추억 앨범

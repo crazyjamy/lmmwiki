@@ -22,6 +22,26 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-30일">12월 30일</h2>
+<p><a id="public137"></a></p>
+<details class="history"><summary><h3 id="2026-12-30--공개-137--나리와-은하계-성장-목표"><span class="heading-date">2026-12-30</span>공개 137 · 나리와 은하계 성장 목표</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 승인으로 <a href="sources-2026-12-21.html#nari-final210">나리 2-2부터 2-10</a>을 <a href="https://crazyjamy.github.io/dustgame/">공개 게임</a>에 반영했다. 공개 136 위에 검증한 변경을 선별했다. 별도 합치기, 관측 일정, 도감과 탐험 후속 변경은 제외했다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/8e1951a23e019d305bf6919129c5f9f6d51639c4">공개 8e1951a23e019d305bf6919129c5f9f6d51639c4</a> · 1.13.81-7adebb23-public.137 · <a href="https://github.com/crazyjamy/dustgame/actions/runs/52711706612">Pages 성공</a> · <a href="https://github.com/crazyjamy/dustgame/compare/780d90a...8e1951a23e019d305bf6919129c5f9f6d51639c4">변경 비교</a></li>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/fd19030565150bfaf4dd0d5a0148d96fed715274">테스트판 병합 fd19030565150bfaf4dd0d5a0148d96fed715274</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/5qX34VGht1Z5ALGFhozEQBkmWU8Y">Vercel 성공</a> · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트 주소</a></li>
+</ul>
+<h4 id="공개-주소에서-확인한-동작">공개 주소에서 확인한 동작</h4>
+<ul>
+<li>대표 목표에서 다른 목표를 한 번에 펼치고 마지막 카드 아래에서 접었다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-public137/shop-open-ko375.png">상점</a>과 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-public137/nari-ko474.png">성장 지도</a>의 다음 이야기, 해금 임무와 결제 금액이 일치했다. 상점 하단 버튼 위에는 구분선이 한 줄만 보였다.</li>
+<li>나리에서 9편 읽기 → 골드로 Lv.10 확장 → <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-public137/chapter.png">10편 읽기</a> → 지도에서 수령 가능 확인 → 앨범에서 수령 → 새로고침. 햇살 정수 3개가 한 번만 늘고 수령 버튼은 비활성화됐다. 나리에는 Lv.11 목표가 나타났다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-public137/galaxy-complete375.png">Lv.100과 마지막 관측 완료</a> 후 앨범을 열 수 있었다.</li>
+<li>격리한 일반 Lv.11 저장으로 공개 주소에 DEV 매개변수를 붙여도 연습 메뉴가 나타나지 않았다. 로컬 빌드와 테스트판에서 연습 장면을 열고 종료한 뒤 레벨, 읽음, 수령 목록, 정수, 골드와 반짝이가 유지됐다.</li>
+</ul>
+<h4 id="검사-기록">검사 기록</h4>
+<ul>
+<li>공개 후보에서 공방 표지에 행성 아이콘을 기대하는 이전 검사가 중복돼 잠금과 편집 검사로 통합했다. 나리에서 이어지는 설치물 강화 버튼에 빠진 가격 표시도 050df58에서 가져왔다. 공개판 DEV 장면 열기 검사에는 공개판의 폼 제출 버튼을 사용했다. 로컬 서버에서 연결 초기화와 일부 CSS 요청 누락으로 접기 위치·구분선 검사가 실패해 단독 검사와 대기열을 늘린 서버에서 재확인했다.</li>
+<li>최종 <code>npm test</code> 공개판 1,436건, 병합한 테스트판 1,460건 통과. 각각 실패 0건, 건너뜀 0건. <code>npm run build:web</code> 결과와 배포 파일이 각 22개씩 일치했다. 공개 JS는 game-9f07d87f5a865b7b.mjs, 테스트판은 game-500df450ab966b79.mjs다. 테스트판 602cde5의 파일을 유지하고 병합 이력만 추가했다. 테스트판 성장 지도 검사도 통과했다.</li>
+<li>공개 주소에서 <code>node scripts/check-이름.mjs URL</code>로 growth-plan, expansion-buttons, nari-journey, nari-growth, nari-galaxy, nari-late, nari-costs, nari-rewards, nari-priority, nari-stars, nari-scroll, nari-shelter, nari-focus, nari-expedition, nari-return, nari-furniture, nari-motion을 실행해 17종 모두 통과했다. Chrome 한국어·영어 모바일 모의 화면과 PC 기준이며 실제 휴대폰과 브라우저에서 처음부터 Lv.100까지 연속 플레이는 미확인이다.</li>
+</ul>
+</details>
 <p><a id="nari15"></a></p>
 <details class="history"><summary><h3 id="2026-12-30--나리-첫-이야기-읽기와-탐험-수첩-검토"><span class="heading-date">2026-12-30</span>나리 첫 이야기 읽기와 탐험 수첩 검토</h3></summary>
 <p><a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/602cde5d0e963d54224a7843a8a8c057004e9529">602cde5d0e963d54224a7843a8a8c057004e9529</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/eb8KCtceTPr2mG3soq4y1aK7233R">Vercel success</a>. 별도 공개 137(8e1951a)에 이번 변경은 미포함. 이후 테스트판 fd19030과 변경 파일 차이 없음. 클로드 작업과 함께 후속 공개 검토 시 공개 137과 중복되는 변경 제외, 별도 승인 전 보류.</p>
