@@ -9,7 +9,7 @@
 프로젝트 담당자가 정할 것과 아직 확인하지 않은 것만 모은 문서.
 
 - 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
-- 최종 수정일: 2026-12-29
+- 최종 수정일: 2026-12-30
 - 출처: 공개 86 코드와 각 항목의 기록. [대조 기록](sources-2026-12-21.md#overview86)
 
 <a id="current-preview"></a>
@@ -29,7 +29,7 @@
 
 ## 확인 필요 목록
 
-위키 전체에서 빨간 ‘확인 필요’가 붙은 것을 모았다. 지금 <!-- need-check-total -->건이다. 누르면 그 줄로 간다.
+위키 전체에서 빨간 점과 ‘확인 필요’가 붙은 것을 모았다. 지금 <!-- need-check-total -->건이다. 누르면 그 줄로 간다.
 
 <!-- need-check-list -->
 
@@ -86,14 +86,14 @@ QA 검사와 밸런스 분석에서 나온 기획 제안을 한 행씩 쌓는다
 
 | 항목 | 지금 |
 | --- | --- |
-| [여러 날 뒤의 하루 반짝이](sources-2026-12-21.md#overview86) | 며칠을 비워도 별마다 하루치만 놓임. 4일 뒤로 맞춘 기록에서 확인 |
-| [두 탭에서 동시에 저장](open-questions-history.md#audit52) | 저장 순서를 잠그고, 다른 탭의 기록이 있으면 저장을 멈춰 안내 |
-| [저장 실패 때 골드와 반짝이 증가](open-questions-history.md#audit52) | 저장에 성공해야 받음. 이야기 보상과 생활 수첩도 같음 |
-| [합친 별이 남긴 반짝이의 위치](open-questions-history.md#audit51) | 별이 마지막에 있던 공간에 남음 |
-| [손님이 들른 공간](open-questions-history.md#audit51) | 손님 이야기에 공간 이름 표시 |
-| [다른 공간의 친구 안내](open-questions-history.md#audit51) | 같은 공간에 놓아야 한다고 안내 |
-| [혜성 얼음 시료 조건](open-questions-history.md#audit51) | 외곽 관측소 완주도 조건에 표시 |
-| [배웅한 별 찾기](open-questions-history.md#farewell-open-review) | 별 도감에 ‘배웅’ 필터 |
+| [여러 날 뒤의 하루 반짝이](sources-2026-12-21.md#overview86) `완료` | 며칠을 비워도 별마다 하루치만 놓임. 4일 뒤로 맞춘 기록에서 확인 |
+| [두 탭에서 동시에 저장](open-questions-history.md#audit52) `완료` | 저장 순서를 잠그고, 다른 탭의 기록이 있으면 저장을 멈춰 안내 |
+| [저장 실패 때 골드와 반짝이 증가](open-questions-history.md#audit52) `완료` | 저장에 성공해야 받음. 이야기 보상과 생활 수첩도 같음 |
+| [합친 별이 남긴 반짝이의 위치](open-questions-history.md#audit51) `완료` | 별이 마지막에 있던 공간에 남음 |
+| [손님이 들른 공간](open-questions-history.md#audit51) `완료` | 손님 이야기에 공간 이름 표시 |
+| [다른 공간의 친구 안내](open-questions-history.md#audit51) `완료` | 같은 공간에 놓아야 한다고 안내 |
+| [혜성 얼음 시료 조건](open-questions-history.md#audit51) `완료` | 외곽 관측소 완주도 조건에 표시 |
+| [배웅한 별 찾기](open-questions-history.md#farewell-open-review) `완료` | 별 도감에 ‘배웅’ 필터 |
 
 ## 이 문서를 고칠 때
 

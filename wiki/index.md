@@ -14,6 +14,7 @@
 
 ## 처음 읽는 순서
 
+- **요즘 무엇이 바뀌었는지 볼 때** [최근 바뀐 정책](policy-updates.md) · 확인할 것은 [빨간 점](policy-updates.md#policy-check)으로 표시
 - 게임을 처음 본다면 [게임 개요](overview.md) → [별 수집과 성장](dust-growth.md) → [화면별 기준](design/screens.md)
 - 이어서 작업한다면 [현재 공개된 버전](save-release.md#current-preview) → [개발 변경 절차](save-release.md#development-workflow) → [확인이 필요한 사항](open-questions.md)
 
@@ -21,7 +22,7 @@
 
 [13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-6 고마움 수령](stellar-life-roadmap.md#life-13-6) · [13-7 독립 검증](stellar-life-roadmap.md#life-13-7) · 공개 132 검증 완료.
 
-현재 검토 대기 또는 테스트 중인 기획은 없다. [다음 기획](stellar-life-backlog.md#backlog-next)
+현재 검토 대기 또는 테스트 중인 티켓은 없다. 티켓 없이 테스트판에서 공개를 기다리는 변경은 [확인할 것](policy-updates.md#policy-check)에 있다. [다음 기획](stellar-life-backlog.md#backlog-next)
 
 [이미 게임에 들어간 기획](stellar-life-backlog.md#release94) · [보류와 만들지 않음](stellar-life-backlog.md#backlog-closed) · [지난 시안 목록](index-history.md#previous-plans)
 
@@ -163,9 +164,9 @@
 
 ## 최근 업데이트
 
+- 2026-12-30 · [최근 바뀐 정책](policy-updates.md)에 공개 96~137의 규칙과 확인할 것을 모았다.
 - 2026-12-30 · [별자리 첫 화면과 성장 지도·공방·기록](sources-2026-12-21.md#sky16) 테스트판.
 - 2026-12-30 · [공개 137](sources-2026-12-21.md#public137)에서 나리와 은하계 성장 목표를 연결했어요.
-
 - 2026-12-30 · [나리 첫 이야기 3/4와 탐험 수첩 검토](sources-2026-12-21.md#nari15) 테스트판.
 - 2026-12-30 · [탐험 설치물 상세와 이야기 진입](sources-2026-12-21.md#travel14) 테스트판 점검.
 - 2026-12-30 · [성장 지도](sources-2026-12-21.md#nari-final210)와 [나리](nari-missions.md)의 2-10 통합 점검을 마치고 공개 137 후보를 정리했다.
@@ -174,12 +175,5 @@
 - 2026-12-30 · [루미의 관측 일정과 방향 표시](sources-2026-12-21.md#sky12)를 정리했다.
 - 2026-12-30 · [성장 지도](sources-2026-12-21.md#shop-expansion)와 상점에서 같은 임무 카드와 확장 효과를 보여준다.
 - 2026-12-30 · [성장 지도](sources-2026-12-21.md#expansion-preview)에서 확장 후 열릴 이야기를 바로 확인한다.
-- 2026-12-30 · [성장 지도](sources-2026-12-21.md#growth-ring)의 현재 레벨에 부드럽게 빛이 퍼지는 원을 표시한다.
-- 2026-12-30 · [합치기 준비](sources-2026-12-21.md#needs10)에서 부족한 재료를 바로 채운다.
-- 2026-12-30 · [테스트판 나리 2-9](sources-2026-12-21.md#nari-late29)에서 후반 성장 목표와 성장 지도, 이야기 목록을 다듬었다.
-- 2026-12-30 · [보관함과 합치기](sources-2026-12-21.md#shelf9)에서 이동과 닫기 버튼을 정리했다.
-- 2026-12-30 · [테스트판 나리와 상점](sources-2026-12-21.md#cost8)에서 가격과 부족량, 구매 동작을 구분했다.
-- 2026-12-30 · [테스트판 나리](sources-2026-12-21.md#nari-fold-end)에서 ‘접기’가 펼친 목표 목록의 마지막 카드 아래에 보인다.
-- 2026-12-30 · [테스트판 확장 결제](sources-2026-12-21.md#pay7)에서 골드와 반짝이 버튼을 같은 크기로 나란히 배치했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

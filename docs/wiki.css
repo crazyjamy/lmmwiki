@@ -357,25 +357,35 @@ th {
 td:first-child { color: var(--color-text-primary); font-weight: 600; }
 th[align="right"], td[align="right"] { text-align: right; font-variant-numeric: tabular-nums; }
 
-/* 프로젝트 담당자가 직접 보거나 정할 것. 색만으로 구분하지 않도록 글자를 함께 쓴다 */
+/* 프로젝트 담당자가 직접 보거나 정할 것. 색만으로 구분하지 않도록 빨간 점 옆에 글자를 함께 쓴다 */
 .need-check {
-  display: inline-block;
-  padding: 1px 7px;
-  border-radius: 6px;
-  background: #C62F3B;
-  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #FF9A9F;
   font-size: var(--type-metadata);
   font-weight: 600;
   line-height: 1.5;
   white-space: nowrap;
-  vertical-align: 1px;
   scroll-margin-top: calc(var(--header-height) + var(--space-panel));
 }
+.need-check::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: #FF4D57; }
+
+/* 끝난 일: 줄 전체를 한 단계 흐리게 한다. 읽고 누를 수는 있게 둔다 */
+.is-done { margin-inline-start: 4px; font-size: var(--type-metadata); font-weight: 600; white-space: nowrap; }
+tr:has(.is-done) :is(td, a, strong), tr:has(.is-done) td:first-child { color: #8A929C; font-weight: 400; }
 
 .wiki-side a .need-check { flex: none; margin-inline-start: var(--space-related); }
 /* 확정된 정책 표는 네 칸이라 좁은 화면에서는 글자를 쪼개지 않고 옆으로 민다 */
 .table-wrap:has(#t-24) table { min-width: 680px; }
 .table-wrap:has(#t-24) td:nth-child(3) { white-space: nowrap; }
+
+/* 최근 바뀐 정책: 같은 칸끼리 줄이 맞게 폭을 고정하고, 좁은 화면에서는 한 줄을 한 묶음으로 쌓는다 */
+.policy-page table { table-layout: fixed; }
+.policy-page tr > :first-child { width: 26%; }
+.policy-page tr > :nth-child(3) { width: 20%; }
+.policy-page td em { color: var(--color-text-secondary); font-style: normal; }
+.policy-page td:first-child .need-check { display: flex; }
 
 /* 코드와 토큰 이름 */
 code {
@@ -584,6 +594,12 @@ main > section[id^="sky-"] > .history { margin: 0; }
   .wiki-side a { min-height: var(--size-reading-target); }
   main { border-radius: var(--radius-card); }
   th, td { padding: var(--space-related) var(--space-action); }
+  .policy-page thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .policy-page :is(table, tbody, tr) { display: block; }
+  .policy-page tr { padding: var(--space-action) var(--space-panel); }
+  .policy-page tr + tr { border-top: 1px solid var(--color-border-subtle); }
+  .policy-page tr > td:is(:first-child, :nth-child(n)) { display: block; width: auto; padding: 2px 0; border: 0; }
+  .policy-page td[data-label]::before { content: attr(data-label) ' · '; color: var(--color-text-secondary); }
   /* 제안 목록은 문장이 길어 좁은 화면에서 한 건씩 펼친다 */
   [id="기획-제안-목록"] + p + .table-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   [id="기획-제안-목록"] + p + .table-wrap :is(table, tbody) { display: block; }

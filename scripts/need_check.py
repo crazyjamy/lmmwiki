@@ -43,7 +43,7 @@ def fill(markdown, pages, base):
 
 
 def badges(content):
-    """코드 모양으로 나온 표시를 앵커가 있는 배지로 바꾼다."""
+    """확인 필요는 앵커가 있는 배지로, 완료와 닫음은 줄을 흐리게 하는 표시로 바꾼다."""
     count = 0
 
     def badge(_):
@@ -51,8 +51,9 @@ def badges(content):
         count += 1
         return f'<span class="need-check" id="need-check-{count}">확인 필요</span>'
 
+    content = re.sub(r'<code>(완료|닫음)</code>', r'<span class="is-done">\1</span>', content)
     return re.sub(r'<code>확인 필요</code>', badge, content)
 
 
 def count_badge(count):
-    return f' <span class="need-check" title="확인 필요 {count}건">확인 필요 {count}</span>' if count else ''
+    return f' <span class="need-check" title="확인 필요 {count}건" aria-label="확인 필요 {count}건">{count}</span>' if count else ''

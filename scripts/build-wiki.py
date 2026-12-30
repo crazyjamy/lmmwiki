@@ -312,6 +312,26 @@ def fold_history(content):
     return ''.join(fold(section) for section in re.split(r'(?=<h2 id=)', content))
 
 
+def policy_cells(content):
+    """최근 바뀐 정책: 좁은 화면에서 머리글이 없어도 읽히도록 뒤쪽 칸에 이름을 붙인다."""
+    def table(match):
+        labels = re.findall(r'<th[^>]*>(.*?)</th>', match.group(0))
+
+        def row(tr):
+            index = -1
+
+            def cell(td):
+                nonlocal index
+                index += 1
+                return f'<td data-label="{labels[index]}">{td.group(1)}</td>' if index > 1 else td.group(0)
+
+            return re.sub(r'<td>(.*?)</td>', cell, tr.group(0), flags=re.S)
+
+        return re.sub(r'<tr>.*?</tr>', row, match.group(0), flags=re.S)
+
+    return re.sub(r'<table>.*?</table>', table, content, flags=re.S)
+
+
 def render(source):
     meta, markdown = split_front_matter((ROOT / source).read_text(encoding='utf-8'))
     if source.parent == Path('wiki') and source.stem.split('-')[0] == 'qa':
@@ -420,6 +440,8 @@ def render(source):
         content = home_layout(link_rows(content))
     if is_live(source, meta):
         content = badges(content)
+    if source == Path('wiki/policy-updates.md'):
+        content = policy_cells(content)
     sections = headings(content)
     content = mark_dates(content)
     if meta.get('목차') == '이력':
@@ -429,6 +451,8 @@ def render(source):
     title = html.escape(markdown.splitlines()[0].removeprefix('# '))
     css = relative_url(destination, OUTPUT / 'wiki.css')
     main_class = ' class="wiki-home"' if destination == OUTPUT / 'index.html' else ''
+    if source == Path('wiki/policy-updates.md'):
+        main_class = ' class="policy-page"'
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(f'''<!doctype html>
 <html lang="ko" class="dark">
