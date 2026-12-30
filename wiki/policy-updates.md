@@ -8,7 +8,7 @@
 
 12월 28일부터 30일까지 바뀐 게임 규칙을 한 장에 모았다. 자세한 규칙은 각 줄의 링크에 있다.
 
-- 기준 날짜: 2026-12-30 · 공개 96~137
+- 기준 날짜: 2026-12-30 · 공개 96~138
 - 최종 수정일: 2026-12-30
 - 출처: [배포 이력](release-history.md) · [확정된 정책](stellar-life-backlog.md#release94) · [검증 기록](sources-2026-12-21.md) · 공개판과 테스트판 커밋 대조
 
@@ -24,19 +24,13 @@
 
 ## 공개 여부 확인
 
-[테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에만 있고 [공개 게임](https://crazyjamy.github.io/dustgame/)에는 아직 없는 변경이다. 줄마다 **공개할지**만 정하면 된다. 2026-12-30 17:39 테스트판까지 담았고, 그 뒤의 변경은 들어 있지 않다.
+[테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에만 있고 [공개 게임](https://crazyjamy.github.io/dustgame/)에는 아직 없는 변경이다. 줄마다 **공개할지**만 정하면 된다. 2026-12-30 테스트판 [c8606c2](sources-2026-12-21.md#sky25)까지 담았다.
 
 | 볼 것 | 테스트판에서 바뀐 점 | 보는 곳 |
 | --- | --- | --- |
-| **탐험에서 돌아온 화면** `확인 필요` | 결과 화면에서 도안을 바로 제작하고 새 이야기로 이어 간다. 별 방문과 탐험 기록 바로가기는 뺐다. 루미는 첫 귀환, 새 도안, 별자리 완성 때만 나온다. [기준](design/screens.md#screen-lumi) | 루미 → 귀환 보상 |
-| **합칠 짝이 없을 때** `확인 필요` | 모자란 탄생 재료만 골라 산다. 사기만 해서는 조합되지 않는다. 선택 창은 오른쪽 위 ×로 닫는다. [검증](sources-2026-12-21.md#needs10) | 별 선택 → 합치기 |
-| **루미의 별자리 탭** `확인 필요` | 하늘 비교와 관측 노트를 접어 둔다([검증](sources-2026-12-21.md#sky16)). 일정은 이야기와 별점 진행을 나누고 날짜를 오른쪽에 맞췄다. 전체와 주말만 골라 볼 수 있다. [검증](sources-2026-12-21.md#sky12) | 루미 → 별자리 |
-| **이야기 읽기** `확인 필요` | 문단 간격을 16px에서 14px로 줄였다. 추억 앨범에서도 관측 노트와 출처가 보인다. [기준](design/components.md#comp-story) | 별 상세, 추억 앨범 |
-| **도감과 탐험 목적지** `확인 필요` | 재료가 모자라면 버튼이 다음 할 일을 알려 준다. 고른 목적지는 체크, 잠긴 곳은 자물쇠와 조건으로 표시한다. [검증](sources-2026-12-21.md#collection-actions4) | 별 도감, 루미 → 탐험 |
-| **탐험 설치물 상세** `확인 필요` | 이야기를 먼저, 재료와 조건은 아래에 둔다. 끝낸 발견 임무는 숨긴다. [검증](sources-2026-12-21.md#travel14) | 보관함 → 탐험 설치물 |
-| **나리의 첫 이야기 읽기** `확인 필요` | 3/4 단계에 버튼 하나와 행성 고리 보상만 남긴다. [검증](sources-2026-12-21.md#nari15) | 새 게임 → 나리 |
-| **설정의 게임 안내** `확인 필요` | 안내 메뉴 네 개를 ‘게임 안내’ 하나로 묶었다. [e11e11c](https://github.com/crazyjamy/dustgame/commit/e11e11c) | 설정 → 게임 안내 |
-| **아이콘, 간격, 반복 문구** `확인 필요` | 완료와 선택 아이콘을 구분했다([검증](sources-2026-12-21.md#check13)). 성장 지도, 공방, 탐험 기록의 겹치는 안내도 뺐다([검증](sources-2026-12-21.md#sky16)). 11px 글자와 어긋난 여백을 기준에 맞추고 겹치는 문구를 뺐다([a78bf32](https://github.com/crazyjamy/dustgame/commit/a78bf32) · [ff2010c](https://github.com/crazyjamy/dustgame/commit/ff2010c)). | 여러 화면 |
+| **루미의 출발 카드** `확인 필요` | 랜덤, 지정, 서울 관측, 먼 하늘을 카드 하나에서 고르고 출발한다. 별자리 탭의 ‘관측 준비’가 이 카드로 이어진다. [검증](sources-2026-12-21.md#sky23) | 루미 → 탐험 |
+| **별자리 일정** `확인 필요` | 고른 날짜와 지역의 일정만 보인다. 관측 기록은 이야기 상세에서 본다. 목록 간격도 같게 맞췄다. [검증](sources-2026-12-21.md#sky24) · [간격](sources-2026-12-21.md#sky25) | 루미 → 별자리 |
+| **흐린 글자와 아이콘** `확인 필요` | 잘 안 보이던 글자와 아이콘을 더 또렷하게 바꿨다. [검증](sources-2026-12-21.md#contrast1230) | 여러 화면 |
 
 <a id="policy-new"></a>
 
@@ -57,6 +51,7 @@
 | --- | --- | --- |
 | [태어나는 곳](dust-growth.md#growth-meet) | 은하계의 빛에서 바로 태어난다. 재료를 한두 가지만 놓아도 된다. | [107](release-history-2026-12.md#public107) |
 | [합치기](dust-growth.md#growth-merge) | 은하계에서 바로 합치고 남길 별을 고른다. 합치기 전에 두 별이 인사한다. | [113](release-history-2026-12.md#public113) · [121](release-history-2026-12.md#public121) |
+| [합칠 짝이 없을 때](design/screens.md#screen-nari) | 모자란 탄생 재료만 골라 산다. 사기만 해서는 조합되지 않는다. | [138](release-history-2026-12.md#public138) |
 | [인사](dust-growth.md#growth-greeting) | 별마다 여섯 가지 인사 중 하나를 갖고, 처음 반겨 준 별을 기억한다. | [102](release-history-2026-12.md#public102) |
 | [재회](dust-growth.md#growth-reunion) | 처음 반겨 준 별과 다시 만나면 한마디씩 나눈다. 둘 다 Lv.3부터, 접속마다 한 번이다. | [126](release-history-2026-12.md#public126) |
 | [빛 주고받기](dust-growth.md#growth-light) | 가까운 이웃이 없으면 화면 안의 가장 가까운 별과 한다.<br>*전에는 · 떨어져 있으면 나오지 않음* | [101](release-history-2026-12.md#public101) · [120](release-history-2026-12.md#public120) |
@@ -81,6 +76,9 @@
 | [원정 보내기](currency-adventure.md#economy-send) | 보낼 별과 별자리를 직접 고르고, 보내기를 눌러야 떠난다. | [104](release-history-2026-12.md#public104) |
 | [귀환 뒤 보던 별](currency-adventure.md#return-selection) | 보상을 받아도 보던 별을 그대로 둔다. | [122](release-history-2026-12.md#public122) |
 | [마중](currency-adventure.md#return-friend) | 처음 인사를 나눈 별이 결과 화면에서 반긴다. 추가 보상은 없다. | [128](release-history-2026-12.md#public128) |
+| [귀환 결과](design/screens.md#screen-lumi) | 결과 화면에서 도안을 바로 제작하고 새 이야기로 이어 간다. 루미는 첫 귀환, 새 도안, 별자리 완성 때만 나온다.<br>*전에는 · 별 방문과 탐험 기록 바로가기가 있음* | [138](release-history-2026-12.md#public138) |
+| [서울 관측 원정](design/screens.md#screen-lumi) | 탐험 탭에서 오늘 볼 수 있는 별자리를 골라 바로 보낸다. 보상과 조건은 같다. | [138](release-history-2026-12.md#public138) |
+| [별자리 탭](design/screens.md#screen-sky) | 오늘의 별자리와 다음 할 일 하나만 먼저 보인다. 날짜, 비교, 추천, 기록은 한 번에 펼친다.<br>*전에는 · 모두 펼쳐져 있음* | [138](release-history-2026-12.md#public138) |
 | [모험 엽서](currency-adventure.md#postcard-sender) | 보낸 별의 이름이나 번호가 받은 날 그대로 남는다.<br>옛 엽서는 별 종류만 나온다. | [124](release-history-2026-12.md#public124) |
 
 ### 화면과 안내
@@ -94,6 +92,12 @@
 | [상점의 얻지 않은 설치물](release-history-2026-12.md#public127) | 줄에 획득 조건을 적고, 채웠을 때만 ‘받기’가 나온다.<br>*전에는 · 줄을 누르면 획득 퀘스트가 열림* | [127](release-history-2026-12.md#public127) |
 | [생활 수첩](design/screens.md#screen-journal) | 자리를 비운 동안의 소식은 세 줄까지 먼저 보인다.<br>*전에는 · 다시 올 때마다 계속 쌓임* | [116](release-history-2026-12.md#public116) |
 | [휴대폰 알림](design/components.md#comp-feedback) | 화면 폭 700px 이하에서는 화면 너비를 쓴다.<br>*전에는 · 글 길이에 맞춤* | [133](release-history-2026-12.md#public133) |
+| [상점](design/screens.md#screen-shop) | 분류 탭이 맨 위에 있다. 은하계 확장과 모아는 ‘은하계 꾸미기’ 탭 안에 있다.<br>*전에는 · 확장과 모아가 탭보다 위에 있음* | [138](release-history-2026-12.md#public138) |
+| [설정의 게임 안내](design/components.md#settings-action-rows) | 사용법, 게임 설명, 성장과 골드, 설치물 효과를 ‘게임 안내’ 하나에서 연다.<br>*전에는 · 설정에 안내 메뉴 네 개* | [138](release-history-2026-12.md#public138) |
+| [창, 탭, 펼침 줄](design/components.md#page-frame) | 어느 화면에서나 바탕색, 탭, 펼침 줄, 이동 링크 모양이 같다. | [138](release-history-2026-12.md#public138) |
+| [이야기 읽기](design/components.md#comp-story) | 문단 간격은 14px이다. 추억 앨범에서도 관측 노트와 출처가 보인다. | [138](release-history-2026-12.md#public138) |
+| [도감과 탐험 목적지](design/screens.md#screen-collection) | 재료가 모자라면 버튼이 다음 할 일을 알려 준다. 고른 목적지는 체크, 잠긴 곳은 자물쇠와 조건으로 표시한다. | [138](release-history-2026-12.md#public138) |
+| [탐험 설치물 상세](design/screens.md#current-preview) | 이야기를 먼저, 재료와 조건은 아래에 둔다. 끝낸 발견 임무는 숨긴다. | [138](release-history-2026-12.md#public138) |
 
 <a id="policy-done"></a>
 

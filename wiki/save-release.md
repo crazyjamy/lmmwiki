@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-30 · [공개 137](release-history-2026-12.md#public137) · [공개 검사](sources-2026-12-21.md#public137)
+- 기준 날짜: 2026-12-30 · [공개 138](release-history-2026-12.md#public138) · [공개 검사](sources-2026-12-21.md#public138)
 - 최종 수정일: 2026-12-30
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,8 +30,8 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 137 · 8e1951a](https://github.com/crazyjamy/dustgame/commit/8e1951a23e019d305bf6919129c5f9f6d51639c4)<br>1.13.81-7adebb23-public.137 | 한국어 |
-| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [공개 137 병합 · fd19030](sources-2026-12-21.md#public137) · [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · [2026-12-30 17:13 KST 대조 · d962083](sources-2026-12-21.md#check13) · [17:12 KST 대조 · 4eb8cbf](sources-2026-12-21.md#nari-final210) · [2026-12-30 17:03 KST 대조 · 49786ea](sources-2026-12-21.md#shop-story-line) · [2026-12-30 16:57 KST 대조 · c2d9118](sources-2026-12-21.md#sky12) · [2026-12-30 16:56 KST 대조 · 063e6f4](sources-2026-12-21.md#shop-expansion) · [2026-12-30 16:49 KST 대조 · 5a75653](sources-2026-12-21.md#expansion-preview) · [2026-12-30 16:45 KST 대조 · 0db8b56](sources-2026-12-21.md#growth-ring) · [2026-12-30 16:39 KST 대조 · 0379424](sources-2026-12-21.md#needs10) · [2026-12-30 16:36 KST 대조 · c669764](sources-2026-12-21.md#nari-late29) · [2026-12-30 16:31 KST 대조 · 8f2d7dc](sources-2026-12-21.md#shelf9) · [2026-12-30 16:14 KST 배포 파일 대조 · 050df58](sources-2026-12-21.md#cost8) | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 138 · a85b4d9](https://github.com/crazyjamy/dustgame/commit/a85b4d994a8777784331f913f50f86c0e0a185bc)<br>1.13.81-dc3df31f-public.138 | 한국어 |
+| [테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/) | [공개 138 병합 · 6c60d37](sources-2026-12-21.md#public138) · [브랜치 이력](https://github.com/crazyjamy/dustgame/commits/codex/vercel-preview/) · [2026-12-30 17:13 KST 대조 · d962083](sources-2026-12-21.md#check13) · [17:12 KST 대조 · 4eb8cbf](sources-2026-12-21.md#nari-final210) · [2026-12-30 17:03 KST 대조 · 49786ea](sources-2026-12-21.md#shop-story-line) · [2026-12-30 16:57 KST 대조 · c2d9118](sources-2026-12-21.md#sky12) · [2026-12-30 16:56 KST 대조 · 063e6f4](sources-2026-12-21.md#shop-expansion) · [2026-12-30 16:49 KST 대조 · 5a75653](sources-2026-12-21.md#expansion-preview) · [2026-12-30 16:45 KST 대조 · 0db8b56](sources-2026-12-21.md#growth-ring) · [2026-12-30 16:39 KST 대조 · 0379424](sources-2026-12-21.md#needs10) · [2026-12-30 16:36 KST 대조 · c669764](sources-2026-12-21.md#nari-late29) · [2026-12-30 16:31 KST 대조 · 8f2d7dc](sources-2026-12-21.md#shelf9) · [2026-12-30 16:14 KST 배포 파일 대조 · 050df58](sources-2026-12-21.md#cost8) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
 - 앱 버전 1.13.81은 계속 같다. 공개 여부는 **커밋, 배포 성공, 빌드 번호**로 판단한다.

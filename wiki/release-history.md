@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-30 · 공개 137
+- 기준 날짜: 2026-12-30 · 공개 138
 - 최종 수정일: 2026-12-30
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [138](release-history-2026-12.md#public138) | 화면 바탕·탭·상점 구조 통일, 탐험 귀환과 별자리 정리, 부족한 탄생 재료 채우기, 게임 안내 통합 | 12-30 · [a85b4d9](https://github.com/crazyjamy/dustgame/commit/a85b4d994a8777784331f913f50f86c0e0a185bc) |
 | [137](release-history-2026-12.md#public137) | 나리 목표와 성장 지도, 상점 확장과 이야기 보상 | 12-30 · [8e1951a](https://github.com/crazyjamy/dustgame/commit/8e1951a23e019d305bf6919129c5f9f6d51639c4) |
 | [136](release-history-2026-12.md#public136) | 성장 지도와 확장 결제, 추억 앨범 두 탭과 이야기 복귀 | 12-30 · [780d90a](https://github.com/crazyjamy/dustgame/commit/780d90a) |
 | [135](release-history-2026-12.md#public135) | 나리의 첫 목표 전체 표시와 다른 목표 한 번에 펼치기 | 12-30 · [0f48435](https://github.com/crazyjamy/dustgame/commit/0f48435) |

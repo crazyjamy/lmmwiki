@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+### 2026-12-30 · 공개 138 반영
+
+[공개 138](release-history-2026-12.md#public138) 배포와 검사를 기록했다. [상점](design/screens.md#screen-shop), [별자리 탭](design/screens.md#screen-sky), [창·탭·펼침 줄](design/components.md#page-frame), [설정의 게임 안내](design/components.md#settings-action-rows) 기준을 공개판에 맞췄다. [최근 바뀐 정책](policy-updates.md)의 공개 대기 9건은 공개된 정책으로 옮기고, 그 뒤 테스트판에 올라온 3건을 새로 적었다.
+
 ### 2026-12-30 · 관측 목록의 간격과 표시 수
 
 [추천부터 더 보기까지 8px 간격](sources-2026-12-21.md#sky25)을 확인하고 비교 줄에 공통 카드형을 적용했다.

@@ -15,6 +15,18 @@
 
 ## 12월 21일부터
 
+<a id="public138"></a>
+
+### 2026-12-30 · 공개 138 · 화면 통일과 탐험·별자리 정리
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 공개 137 뒤 테스트판에 쌓인 변경을 a1e2f1c까지 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다. DEV 연습 모드의 은하계 비교 도구와, 승인 뒤에 올라온 [루미 출발 카드 통합](sources-2026-12-21.md#sky23)은 제외했다.
+
+- 테스트판 커밋 29개를 순서대로 옮겼다. 공개 137에서 빠졌던 가격 표시 세 곳(부족한 재료 묶음 구매, 모아 영입, 장식 제작)은 050df58에서 가져와 [dc3df31](https://github.com/crazyjamy/dustgame/commit/dc3df31)로 넣었다.
+- [공개 a85b4d994a8777784331f913f50f86c0e0a185bc](https://github.com/crazyjamy/dustgame/commit/a85b4d994a8777784331f913f50f86c0e0a185bc) · 1.13.81-dc3df31f-public.138 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52731472625) · [변경 비교](https://github.com/crazyjamy/dustgame/compare/8e1951a...a85b4d994a8777784331f913f50f86c0e0a185bc)
+- [테스트판 병합 6c60d37abdd8f48a28279882ebe245cf555e5cb3](https://github.com/crazyjamy/dustgame/commit/6c60d37abdd8f48a28279882ebe245cf555e5cb3) · [Vercel 성공](https://vercel.com/star-1fcf/dustgame-web/4E5NaVKSLR2p3jFL81gvtdBT7fAU). 테스트판 파일은 그대로 두고 이력만 합쳤다.
+
+[검사 결과와 화면](sources-2026-12-21.md#public138)
+
 <a id="public137"></a>
 
 ### 2026-12-30 · 공개 137 · 나리와 은하계 성장 목표
