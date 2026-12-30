@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-30 · 공개 138
+- 기준 날짜: 2026-12-30 · 공개 139
 - 최종 수정일: 2026-12-30
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -22,7 +22,7 @@
 
 [13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-6 고마움 수령](stellar-life-roadmap.md#life-13-6) · [13-7 독립 검증](stellar-life-roadmap.md#life-13-7) · 공개 132 검증 완료.
 
-현재 검토 대기 또는 테스트 중인 티켓은 없다. 티켓 없이 테스트판에서 공개를 기다리는 변경은 [공개 여부 확인](policy-updates.md#policy-check)에 있다. [다음 기획](stellar-life-backlog.md#backlog-next)
+현재 검토 대기 또는 테스트 중인 티켓은 없다. 티켓 없이 dev에서 공개를 기다리는 변경은 [공개 여부 확인](policy-updates.md#policy-check)에 있다. [다음 기획](stellar-life-backlog.md#backlog-next)
 
 [이미 게임에 들어간 기획](stellar-life-backlog.md#release94) · [보류와 만들지 않음](stellar-life-backlog.md#backlog-closed) · [지난 시안 목록](index-history.md#previous-plans)
 
@@ -164,20 +164,15 @@
 
 ## 최근 업데이트
 
+- 2026-12-30 · [공개 139](sources-2026-12-21.md#public139)에서 탐험 출발을 카드 하나로 모으고 별자리 일정을 간단하게 했어요.
 - 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
-
 - 2026-12-30 · [공개 138](sources-2026-12-21.md#public138)에서 화면 모양을 하나로 맞추고 탐험, 별자리, 상점, 설정을 정리했어요.
 - 2026-12-30 · [관측 목록의 간격과 표시 수](sources-2026-12-21.md#sky25) 테스트판.
 - 2026-12-30 · [선택한 날의 별자리와 루미의 노트](sources-2026-12-21.md#sky24) 테스트판.
-- 2026-12-30 · [최근 바뀐 정책](policy-updates.md)에 공개 96~138의 규칙과 확인할 것을 모았다.
+- 2026-12-30 · [최근 바뀐 정책](policy-updates.md)에 공개 96~139의 규칙과 확인할 것을 모았다.
 - 2026-12-30 · [루미의 출발 카드 통합](sources-2026-12-21.md#sky23) 테스트판.
 - 2026-12-30 · [탐험에서 서울 관측 원정 선택](sources-2026-12-21.md#sky22) 테스트판.
 - 2026-12-30 · [별자리 첫 화면과 관측 일정](sources-2026-12-21.md#sky21) 테스트판.
 - 2026-12-30 · [별자리 추천과 선택 관측 기록](sources-2026-12-21.md#sky20) 테스트판.
-- 2026-12-30 · [관측 지역 필터와 목록 여백](sources-2026-12-21.md#sky19) 테스트판.
-- 2026-12-30 · [별자리 진행별 버튼과 관측 일정](sources-2026-12-21.md#sky18) 테스트판.
-- 2026-12-30 · [비교 노트와 공방 초점](sources-2026-12-21.md#sky17) 테스트판.
-- 2026-12-30 · [별자리 첫 화면과 성장 지도·공방·기록](sources-2026-12-21.md#sky16) 테스트판.
-- 2026-12-30 · [공개 137](sources-2026-12-21.md#public137)에서 나리와 은하계 성장 목표를 연결했어요.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

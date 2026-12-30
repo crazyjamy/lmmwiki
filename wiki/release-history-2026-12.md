@@ -15,6 +15,18 @@
 
 ## 12월 21일부터
 
+<a id="public139"></a>
+
+### 2026-12-30 · 공개 139 · 루미의 출발 카드와 별자리 일정
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [루미의 출발 카드](sources-2026-12-21.md#sky23), [별자리 일정과 관측 기록](sources-2026-12-21.md#sky24), [목록 간격](sources-2026-12-21.md#sky25), [글자와 아이콘 대비](sources-2026-12-21.md#contrast1230)를 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다. 저장 형식과 재화·보상 규칙은 바뀌지 않았다.
+
+- 개발 브랜치의 b0610ea, 554b3cf, 5638ecd, c8606c2와 개발 지침 문서 22606fb를 순서대로 옮겼다.
+- [공개 6512737dc8e5a2369f66a5487ef5f5e8e9c077e5](https://github.com/crazyjamy/dustgame/commit/6512737dc8e5a2369f66a5487ef5f5e8e9c077e5) · 1.13.81-036cc04f-public.139 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52737125706) · [변경 비교](https://github.com/crazyjamy/dustgame/compare/a85b4d9...6512737dc8e5a2369f66a5487ef5f5e8e9c077e5)
+- [개발 브랜치 병합 f5cea76c00a4827f92a2d1e1a69c35408158f7b8](https://github.com/crazyjamy/dustgame/commit/f5cea76c00a4827f92a2d1e1a69c35408158f7b8). 파일은 그대로 두고 이력만 합쳤다. 게임 파일이 같아 [dev](https://crazyjamy.github.io/playground/dustgame/)는 22606fb 배포를 유지했다.
+
+[검사 결과와 화면](sources-2026-12-21.md#public139)
+
 <a id="public138"></a>
 
 ### 2026-12-30 · 공개 138 · 화면 통일과 탐험·별자리 정리

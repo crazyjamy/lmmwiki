@@ -8,9 +8,9 @@
 
 12월 28일부터 30일까지 바뀐 게임 규칙을 한 장에 모았다. 자세한 규칙은 각 줄의 링크에 있다.
 
-- 기준 날짜: 2026-12-30 · 공개 96~138
+- 기준 날짜: 2026-12-30 · 공개 96~139
 - 최종 수정일: 2026-12-30
-- 출처: [배포 이력](release-history.md) · [확정된 정책](stellar-life-backlog.md#release94) · [검증 기록](sources-2026-12-21.md) · 공개판과 테스트판 커밋 대조
+- 출처: [배포 이력](release-history.md) · [확정된 정책](stellar-life-backlog.md#release94) · [검증 기록](sources-2026-12-21.md) · 공개판과 dev 커밋 대조
 
 | 표시 | 뜻 |
 | --- | --- |
@@ -24,13 +24,9 @@
 
 ## 공개 여부 확인
 
-[테스트판](https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/)에만 있고 [공개 게임](https://crazyjamy.github.io/dustgame/)에는 아직 없는 변경이다. 줄마다 **공개할지**만 정하면 된다. 2026-12-30 테스트판 [c8606c2](sources-2026-12-21.md#sky25)까지 담았다.
+[dev](https://crazyjamy.github.io/playground/dustgame/)에만 있고 [공개 게임](https://crazyjamy.github.io/dustgame/)에는 아직 없는 변경을 적는다. 줄마다 **공개할지**만 정하면 된다.
 
-| 볼 것 | 테스트판에서 바뀐 점 | 보는 곳 |
-| --- | --- | --- |
-| **루미의 출발 카드** `확인 필요` | 랜덤, 지정, 서울 관측, 먼 하늘을 카드 하나에서 고르고 출발한다. 별자리 탭의 ‘관측 준비’가 이 카드로 이어진다. [검증](sources-2026-12-21.md#sky23) | 루미 → 탐험 |
-| **별자리 일정** `확인 필요` | 고른 날짜와 지역의 일정만 보인다. 관측 기록은 이야기 상세에서 본다. 목록 간격도 같게 맞췄다. [검증](sources-2026-12-21.md#sky24) · [간격](sources-2026-12-21.md#sky25) | 루미 → 별자리 |
-| **흐린 글자와 아이콘** `확인 필요` | 잘 안 보이던 글자와 아이콘을 더 또렷하게 바꿨다. [검증](sources-2026-12-21.md#contrast1230) | 여러 화면 |
+지금은 없다. 2026-12-30 dev의 변경까지 모두 [공개 139](release-history-2026-12.md#public139)로 공개했다.
 
 <a id="policy-new"></a>
 
@@ -77,8 +73,9 @@
 | [귀환 뒤 보던 별](currency-adventure.md#return-selection) | 보상을 받아도 보던 별을 그대로 둔다. | [122](release-history-2026-12.md#public122) |
 | [마중](currency-adventure.md#return-friend) | 처음 인사를 나눈 별이 결과 화면에서 반긴다. 추가 보상은 없다. | [128](release-history-2026-12.md#public128) |
 | [귀환 결과](design/screens.md#screen-lumi) | 결과 화면에서 도안을 바로 제작하고 새 이야기로 이어 간다. 루미는 첫 귀환, 새 도안, 별자리 완성 때만 나온다.<br>*전에는 · 별 방문과 탐험 기록 바로가기가 있음* | [138](release-history-2026-12.md#public138) |
-| [서울 관측 원정](design/screens.md#screen-lumi) | 탐험 탭에서 오늘 볼 수 있는 별자리를 골라 바로 보낸다. 보상과 조건은 같다. | [138](release-history-2026-12.md#public138) |
+| [탐험 출발](design/screens.md#screen-lumi) | 카드 하나에서 랜덤, 지정, 별자리 관측을 고르고 출발한다. 보상과 조건은 같다.<br>*전에는 · 방식마다 카드와 보내기 버튼이 따로 있음* | [139](release-history-2026-12.md#public139) |
 | [별자리 탭](design/screens.md#screen-sky) | 오늘의 별자리와 다음 할 일 하나만 먼저 보인다. 날짜, 비교, 추천, 기록은 한 번에 펼친다.<br>*전에는 · 모두 펼쳐져 있음* | [138](release-history-2026-12.md#public138) |
+| [별자리 일정](design/screens.md#screen-sky) | 고른 날짜와 지역의 일정만 보인다. 지난 관측 기록은 이야기 상세에서 연다.<br>*전에는 · 수집 상태와 주말로도 걸러 봄* | [139](release-history-2026-12.md#public139) |
 | [모험 엽서](currency-adventure.md#postcard-sender) | 보낸 별의 이름이나 번호가 받은 날 그대로 남는다.<br>옛 엽서는 별 종류만 나온다. | [124](release-history-2026-12.md#public124) |
 
 ### 화면과 안내
@@ -95,6 +92,7 @@
 | [상점](design/screens.md#screen-shop) | 분류 탭이 맨 위에 있다. 은하계 확장과 모아는 ‘은하계 꾸미기’ 탭 안에 있다.<br>*전에는 · 확장과 모아가 탭보다 위에 있음* | [138](release-history-2026-12.md#public138) |
 | [설정의 게임 안내](design/components.md#settings-action-rows) | 사용법, 게임 설명, 성장과 골드, 설치물 효과를 ‘게임 안내’ 하나에서 연다.<br>*전에는 · 설정에 안내 메뉴 네 개* | [138](release-history-2026-12.md#public138) |
 | [창, 탭, 펼침 줄](design/components.md#page-frame) | 어느 화면에서나 바탕색, 탭, 펼침 줄, 이동 링크 모양이 같다. | [138](release-history-2026-12.md#public138) |
+| [글자와 아이콘 대비](design/color.md#color-text) | 읽는 글자는 4.5:1, 뜻이 있는 아이콘은 3:1 이상이다. | [139](release-history-2026-12.md#public139) |
 | [이야기 읽기](design/components.md#comp-story) | 문단 간격은 14px이다. 추억 앨범에서도 관측 노트와 출처가 보인다. | [138](release-history-2026-12.md#public138) |
 | [도감과 탐험 목적지](design/screens.md#screen-collection) | 재료가 모자라면 버튼이 다음 할 일을 알려 준다. 고른 목적지는 체크, 잠긴 곳은 자물쇠와 조건으로 표시한다. | [138](release-history-2026-12.md#public138) |
 | [탐험 설치물 상세](design/screens.md#current-preview) | 이야기를 먼저, 재료와 조건은 아래에 둔다. 끝낸 발견 임무는 숨긴다. | [138](release-history-2026-12.md#public138) |

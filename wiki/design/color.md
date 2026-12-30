@@ -132,7 +132,7 @@
 | 뜻이 있는 아이콘, 포커스, 진행 막대 | 3:1 |
 | 비활성 조작 | 예외. 읽어야 하는 조건은 보조 글자색으로 쓴다. |
 
-기준은 WCAG 2.2의 [글자 대비](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)와 [글자가 아닌 것의 대비](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)다. 비치는 면은 뒤 배경까지 합친 색으로 잰다. 흐리게 할 때는 그림에만 불투명도를 쓰고, 글자에는 색 토큰을 쓴다. [테스트판 측정](../sources-2026-12-21.md#contrast1230) 위 값은 불투명한 색으로 계산했다. `#8B939D`는 올린 행에서 4.23:1이므로 어두운 면에서만 쓴다.
+기준은 WCAG 2.2의 [글자 대비](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)와 [글자가 아닌 것의 대비](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)다. 비치는 면은 뒤 배경까지 합친 색으로 잰다. 흐리게 할 때는 그림에만 불투명도를 쓰고, 글자에는 색 토큰을 쓴다. [측정 기록](../sources-2026-12-21.md#contrast1230) · [공개 139](../release-history-2026-12.md#public139). 위 값은 불투명한 색으로 계산했다. `#8B939D`는 올린 행에서 4.23:1이므로 어두운 면에서만 쓴다.
 
 <a id="color-sky"></a>
 
@@ -165,13 +165,13 @@
 4. 받기 전과 후, 읽기 전과 후를 나란히 본다. 강조가 제때 사라지는지 확인한다.
 5. 390px와 PC, 한국어와 영어에서 본다.
 
-게임 저장소의 `tests/action-surfaces.test.mjs`, `tests/card-surfaces.test.mjs`, `tests/level-horizon.test.mjs`, `tests/galaxy-looks.test.mjs`가 이 기준의 일부를 검사한다. 테스트판에는 토큰 대비를 보는 `tests/color-contrast.test.mjs`와 실제 화면을 재는 `scripts/check-contrast.mjs`가 더 있다.
+게임 저장소의 `tests/action-surfaces.test.mjs`, `tests/card-surfaces.test.mjs`, `tests/level-horizon.test.mjs`, `tests/galaxy-looks.test.mjs`가 이 기준의 일부를 검사한다. `tests/color-contrast.test.mjs`는 토큰 대비를, `scripts/check-contrast.mjs`는 실제 화면의 대비를 잰다.
 
 <a id="color-open"></a>
 
 ## 확인할 것
 
-- 비치는 하단 메뉴, 토스트와 공방 배경 위의 글자는 [테스트판 브라우저 측정](../sources-2026-12-21.md#contrast1230)에서 기준을 넘었다. 실기기에서 잰 기록은 없다. [실기기 점검표](../ux-roadmap.md#roadmap-device)의 11번이다.
+- 비치는 하단 메뉴, 토스트와 공방 배경 위의 글자는 [브라우저 측정](../sources-2026-12-21.md#contrast1230)에서 기준을 넘었다. 실기기에서 잰 기록은 없다. [실기기 점검표](../ux-roadmap.md#roadmap-device)의 11번이다.
 - 레벨을 실제로 올려 지평선 10종이 차례로 열리는 과정은 실기기에서 확인하지 않았다.
 - 날씨, 시간대에 따른 하늘 변화는 [후보](color-history.md#sky-horizon)였고 2026-12-26에 [보류했다](../open-questions-history.md#decided-1226).
 

@@ -18,6 +18,10 @@
 이 기록의 날짜는 위키에 자료를 반영한 날짜입니다. 원본 자료의 작성·배포 날짜를 뜻하지 않습니다.
 GitHub 업로드의 완료 여부는 실제 원격 커밋과 실행 결과 보고를 기준으로 판단합니다.
 
+### 2026-12-30 · 공개 139 반영
+
+[공개 139](release-history-2026-12.md#public139) 배포와 검사를 기록했다. [탐험 출발](design/screens.md#screen-lumi)과 [별자리 일정](design/screens.md#screen-sky) 기준을 공개판에 맞추고, [최근 바뀐 정책](policy-updates.md)의 공개 대기 3건을 공개된 정책으로 옮겼다. 현재 문서에 남은 개발판 이름을 dev로 바꿨다. 지난 기록의 표기는 그대로 둔다.
+
 ### 2026-12-30 · dev 관측 목록 갱신
 
 [dev 직행](https://crazyjamy.github.io/playground/dustgame/)에서 관측 목록과 기록 분리를 확인했다. [배포 검증](sources-2026-12-21.md#pg-sky25)

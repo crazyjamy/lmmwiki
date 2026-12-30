@@ -363,7 +363,7 @@
 | --- | --- | --- |
 | 단위 | `npm run test:design` | 공통 컴포넌트, 버튼과 카드 표면, 모션·모서리·줄 높이·굵기 토큰 |
 | 브라우저 | `npm run test:design:browser` | 320~1280px 한국어·영어의 가로 넘침, 버튼 상태, 44px 터치 영역 |
-| 일일 | `scripts/design-nightly.sh` | 공개판과 테스트판에서 위 두 가지. 공통 렌더러 이름이 이 문서에 있는지도 확인 |
+| 일일 | `scripts/design-nightly.sh` | 공개판과 dev에서 위 두 가지. 공통 렌더러 이름이 이 문서에 있는지도 확인 |
 
 - 새 고정값은 오류다. 꼭 필요하면 이유와 화면을 검토한 뒤 `tests/fixtures/design-baseline.txt`에 그 행만 더한다.
 - 이 문서에서 [공통 렌더러](#journal-components) 다섯 개의 이름을 지우면 일일 검사에 검토 항목으로 나온다.
