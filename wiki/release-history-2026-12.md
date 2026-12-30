@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public136"></a>
+
+### 2026-12-30 · 공개 136 · 은하계 성장과 추억 앨범
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [성장 지도](design/screens.md#screen-galaxy)와 [추억 앨범](design/screens.md#screen-collection)을 공개했다. 탐험 귀환 개편과 다음 단계인 나리의 성장 퀘스트 연결은 제외했다. [공개 검사](sources-2026-12-21.md#public136)
+
+- 성장 17ab393, 3131f5f, c7b383a, f930ad0, dd3c250, 4bee0c9와 앨범 41aecac, a17ab6b, d836b7e, 8dc2c69, 68e5f12의 남은 변경을 순서대로 옮겼다. [변경 비교](https://github.com/crazyjamy/dustgame/compare/0f48435...780d90a)
+- [가이드 90f728a](https://github.com/crazyjamy/dustgame/commit/90f728a) · [배포 780d90a](https://github.com/crazyjamy/dustgame/commit/780d90a65a1177649e49d5bbe70d3ea7bba3974e) · 1.13.81-90f728ad-public.136 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52686087465)
+- [테스트판 병합 84b2213](https://github.com/crazyjamy/dustgame/commit/84b2213)에서 가이드만 갱신했다. 기존 게임 파일은 그대로 유지했다.
+
 <a id="public135"></a>
 
 ### 2026-12-30 · 공개 135 · 나리의 목표 카드
