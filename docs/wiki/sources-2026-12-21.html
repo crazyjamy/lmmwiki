@@ -22,6 +22,17 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-30일">12월 30일</h2>
+<p><a id="nari-all28"></a></p>
+<details class="history"><summary><h3 id="2026-12-30--2-8-나리-임무-흐름과-디자인-통합-점검"><span class="heading-date">2026-12-30</span>2-8 나리 임무 흐름과 디자인 통합 점검</h3></summary>
+<p>고양이 개발자 제니 · <a href="https://dustgame-web-git-codex-vercel-preview-star-1fcf.vercel.app/">일반 테스트판</a> · <a href="https://github.com/crazyjamy/dustgame/commit/eb0100ec1f3889cd80a05e3d6158545a02439c3f">목표 접기와 설명 정리 eb0100e</a> · <a href="https://github.com/crazyjamy/dustgame/commit/46e1c4565916f203a277fa4fb00c9d364a4f8bd8">하단 고정과 이야기 진행선 46e1c45</a> · <a href="https://vercel.com/star-1fcf/dustgame-web/9UF9vz7xB4tgFkBJudQC2qHwBczd">Vercel 성공</a>.</p>
+<ul>
+<li>15:53 KST에 배포 파일을 대조했다. 이후 스크롤 검사만 수정한 <a href="https://github.com/crazyjamy/dustgame/commit/f06fe8a080cc5778d0fe4eedefb48ae23ec13b4e">f06fe8a</a>도 <a href="https://vercel.com/star-1fcf/dustgame-web/BJso8jLzjzPc7s1nxn2Rggr15Mqa">배포 성공</a>. 15:54 KST에 다시 대조했다. 두 번 모두 <code>npm run build:web</code> 결과와 game-ffe81d1f735e9ade.mjs 및 CSS 21개가 일치했다. 공개 136 유지.</li>
+<li>초기 검사에서 열린 쉼터 조건 때문에 접은 대표 카드가 가려졌다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-nari-all/fold-320ko99.png">접은 뒤</a> 대표 카드와 열기 버튼을 다시 보여 주고, <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-nari-all/progress-375ko3.png">펼친 동안</a> 하단에 접기만 고정했다. 키보드로 열면 첫 추가 목표로 이동한다. 두 번 적용되던 목록 열기 효과 중 키보드 초점을 방해한 전환을 제거했다.</li>
+<li><a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-nari-all/progress-320ko99.png">쉼터 3/5</a>에서 읽은 세 편 사이 두 구간만 민트색으로 연결했다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-nari-all/cost-375ko3.png">골드 470/2400</a>의 배경은 유지했다. 첫 배포에서 320px의 여섯 자리 골드 마지막 숫자가 줄바꿈돼 체크를 이름 옆으로 옮겼다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-30-nari-all/cost-320ko99.png">Lv.100 비용</a>을 포함해 재화 충족 조합 네 가지와 재화 미차감을 확인했다.</li>
+<li>이전 합치기 선택자를 현행 버튼으로 바꾸고 첫 귀환 엽서 유무에 공통인 완료 알림을 검사했다. 중간에 실패한 하단 여백 토큰과 이야기 순서 검사도 수정했다. 최종 <code>npm test</code> 1,453건 통과, 실패 0건, 건너뜀 0건.</li>
+<li>별도 Chrome 저장에서 320~1280px 한영 화면을 확인했다. <code>node scripts/check-nari-costs.mjs</code>와 동일한 방식으로 일반 테스트 주소를 전달한 costs, journey, rewards, motion, galaxy, growth, expedition, return, focus, scroll, priority, furniture, shelter, stars 총 14종이 통과했다. 시작 → 나리 → 별 합치기 → 첫 이야기 → 행성 고리 수령 → 탐험 → 귀환 → 재접속, 성장 지도와 추억 앨범의 읽기·보상, 저장 실패 후 재시도와 중복 수령 방지를 확인했다. 실기기 앱과 화면 읽기 프로그램의 실제 음성은 미확인이다.</li>
+</ul>
+</details>
 <p><a id="icons6"></a></p>
 <details class="history"><summary><h3 id="버튼-아이콘과-상점-성장-안내">버튼 아이콘과 상점, 성장 안내</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자가 기존 useAnimations 우선 사용과 성장 정보 중복 정리를 요청했다. <a href="https://github.com/crazyjamy/dustgame/blob/956beaf/web/ui-icons.mjs">게임 아이콘</a>과 <a href="https://github.com/crazyjamy/dustgame/blob/956beaf/LICENSES.md">라이선스</a>를 확인하고 기존 도형을 재사용했다.</p>
