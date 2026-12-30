@@ -20,6 +20,8 @@
 
 ## 차기 기획
 
+**[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
+
 [13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-6 고마움 수령](stellar-life-roadmap.md#life-13-6) · [13-7 독립 검증](stellar-life-roadmap.md#life-13-7) · 공개 132 검증 완료.
 
 현재 검토 대기 또는 테스트 중인 티켓은 없다. 티켓 없이 dev에서 공개를 기다리는 변경은 [공개 여부 확인](policy-updates.md#policy-check)에 있다. [다음 기획](stellar-life-backlog.md#backlog-next)
@@ -164,6 +166,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-30 · [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)를 정리했다. 직접 플레이 만족 뒤 외부 테스트.
 - 2026-12-30 · [공개 139](sources-2026-12-21.md#public139)에서 탐험 출발을 카드 하나로 모으고 별자리 일정을 간단하게 했어요.
 - 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
 - 2026-12-30 · [공개 138](sources-2026-12-21.md#public138)에서 화면 모양을 하나로 맞추고 탐험, 별자리, 상점, 설정을 정리했어요.

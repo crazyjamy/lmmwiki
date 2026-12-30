@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 공개 139 이후 개선 범위 | [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230) · [공개 139 검증](sources-2026-12-21.md#public139) · [13단계 종료](stellar-life-roadmap.md#life-13-7) |
 | 테스트판 상점 | [확장 이야기 안내와 하단 구분선](sources-2026-12-21.md#shop-story-line) |
 | 테스트판 상점 | [성장 지도와 확장 카드 통일](sources-2026-12-21.md#shop-expansion) |
 | 테스트판 2-10 | [나리 통합 검사와 공개 137 후보 범위](sources-2026-12-21.md#nari-final210) |

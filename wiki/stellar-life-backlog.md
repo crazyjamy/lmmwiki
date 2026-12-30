@@ -62,7 +62,7 @@
 
 1~12단계의 생활감 연구를 이어받는 [13단계 · 살아 있는 은하계](stellar-life-roadmap.md)는 별도 로드맵이다. [13-2 밀집 기준](stellar-life-roadmap.md#life-13-2)은 공개 130에 반영했고 [13-1 최종 의견](stellar-life-roadmap.md#life-handoff)을 반영했다. [13-6·13-7](stellar-life-roadmap.md#life-13-6)은 [공개 132 검증](sources-2026-12-21.md#public132)으로 마쳤다. 현재 티켓 수와 상태에는 포함하지 않는다.
 
-검토 대기 중인 티켓은 없다. 2026-12-29 프로젝트 담당자 결정은 [보류와 만들지 않음](#backlog-closed)에 정리했다.
+검토 대기 중인 티켓은 없다. 2026-12-29 프로젝트 담당자 결정은 [보류와 만들지 않음](#backlog-closed)에 정리했다. 공개 139 이후의 안정화·직접 플레이 및 외부 테스트 보류 순서는 [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)에서 관리한다. 기존 티켓을 다시 열지 않는다.
 
 <a id="backlog-testing"></a>
 
