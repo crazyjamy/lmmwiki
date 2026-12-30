@@ -30,7 +30,7 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 139 · 6512737](https://github.com/crazyjamy/dustgame/commit/6512737dc8e5a2369f66a5487ef5f5e8e9c077e5)<br>1.13.81-036cc04f-public.139 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 139 · 6512737](https://github.com/crazyjamy/dustgame/commit/6512737dc8e5a2369f66a5487ef5f5e8e9c077e5)<br>1.13.81-036cc040-public.139 | 한국어 |
 | [dev](https://crazyjamy.github.io/playground/dustgame/) | [배포 버전](https://crazyjamy.github.io/playground/dustgame/VERSION.json) · [첫 배포 검증](sources-2026-12-21.md#pg-dev) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
