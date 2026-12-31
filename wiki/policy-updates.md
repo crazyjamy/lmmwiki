@@ -9,7 +9,7 @@
 12월 28일부터 30일까지 바뀐 게임 규칙을 한 장에 모았다. 자세한 규칙은 각 줄의 링크에 있다.
 
 - 기준 날짜: 2026-12-30 · 공개 96~139
-- 최종 수정일: 2026-12-30
+- 최종 수정일: 2026-12-31
 - 출처: [배포 이력](release-history.md) · [확정된 정책](stellar-life-backlog.md#release94) · [검증 기록](sources-2026-12-21.md) · 공개판과 dev 커밋 대조
 
 | 표시 | 뜻 |
@@ -26,7 +26,9 @@
 
 [dev](https://crazyjamy.github.io/playground/dustgame/)에만 있고 [공개 게임](https://crazyjamy.github.io/dustgame/)에는 아직 없는 변경을 적는다. 줄마다 **공개할지**만 정하면 된다.
 
-지금은 없다. 2026-12-30 dev의 변경까지 모두 [공개 139](release-history-2026-12.md#public139)로 공개했다.
+| 항목 | dev에서 달라진 점 | 검증 |
+| --- | --- | --- |
+| [도감과 추억 앨범](design/screens.md#screen-collection) `확인 필요` | 발견한 별 필터, 별자리 목록과 읽음 표시, 모험 엽서·기념 엽서·이야기 세 탭, 받은 엽서 우선 표시 | [도감](sources-2026-12-21.md#catalog31) · [앨범과 회차](sources-2026-12-21.md#album31) |
 
 <a id="policy-new"></a>
 

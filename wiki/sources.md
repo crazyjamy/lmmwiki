@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| dev 추억 앨범과 별자리 회차 | [화면 구성](design/screens.md#screen-collection) · [검증](sources-2026-12-21.md#album31) |
 | dev 도감과 이야기 | [화면 흐름](monthly-constellations.md#sky-screen) · [배포와 검증](sources-2026-12-21.md#catalog31) |
 | G1 핵심 재미와 플레이 유형 | [분석 결과](game-design-roadmap.md#g1-results) · [공통 관찰 기준](game-design-roadmap.md#g1-metrics) · [공개 코드 대조](sources-2026-12-21.md#game-g1-20261231) |
 | 게임성 개선 계획 | [G1~G8 로드맵](game-design-roadmap.md) · [기존 작업 중복 방지](game-design-roadmap.md#game-overlap) · [공개 139 기록](sources-2026-12-21.md#public139) · [기존 원정 분석](monthly-constellations-history.md#economy106) |
