@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-31 · 공개 140
+- 기준 날짜: 2026-12-31 · 공개 141
 - 최종 수정일: 2026-12-31
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -20,7 +20,7 @@
 
 ## 차기 기획
 
-**[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 dev에서 확인했다.
+**[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 [공개 141](sources-2026-12-21.md#public141)에서 확인했다.
 
 **[별 탄생과 보상 리듬](star-tempo-proposal.md)** · [E 전용 dev](https://crazyjamy.github.io/playground/dustgame/?tempo=E) · [G3~G8 결과](game-design-roadmap.md#tempo-e-results). 공개 미적용.
 
@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [공개 141](release-history-2026-12.md#public141)에서 첫 관측 뒤 새 별을 보관할 수 있게 하고 탭과 필터의 누름 폭, 성장 완료 배지를 고쳤다.
+
 - 2026-12-31 · [dev에서 첫 성장 안내와 탭·필터·성장 배지](sources-2026-12-21.md#fit31)를 재검증했다.
 
 - 2026-12-31 · [E 신규 저장](game-design-roadmap.md#tempo-e-results)에서 첫 10분 3건과 장기 모델 540시점을 확인했다.
@@ -185,7 +187,6 @@
 
 - 2026-12-31 · [50종 탄생·골드 경제 비교](star-tempo-proposal.md#tempo-economy-simulation) 30/90/180일 독립 모델과 저장 복원 차단 사항을 정리했다. 정책 변경 없음.
 
-- 2026-12-31 · [별 50종 탄생·골드·수령 반응](star-tempo-proposal.md)을 G3/G4/G6 검증 후보로 설계했다. 정책·게임 변경 없음.
 
 
 

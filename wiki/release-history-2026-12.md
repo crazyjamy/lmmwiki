@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public141"></a>
+
+### 2026-12-31 · 공개 141 · 첫 성장 안내와 조작 영역
+
+고양이 개발자 제니 · 프로젝트 담당자가 승인한 QA-052~055 네 건을 [공개 게임](https://crazyjamy.github.io/dustgame/)에 반영했다. dev의 책장 개편과 E 저장은 공개 범위에 포함하지 않았다.
+
+- [첫 성장 안내 8898127](https://github.com/crazyjamy/dustgame/commit/8898127fcabc1089b40bf745433ba8449bd2bcb6) → [943f536](https://github.com/crazyjamy/dustgame/commit/943f53661e16e29ef4bc6c8ce6dff945848d5354), [탭·필터·배지 e2f8539](https://github.com/crazyjamy/dustgame/commit/e2f8539d3dcd6a9a69451c2ba61f4f6584a2425f) → [279d602](https://github.com/crazyjamy/dustgame/commit/279d6027f681d925cbc2a2d218318f3a8123eefb). 공개판의 모듈 경로를 유지했다.
+- [공개 e25e25b](https://github.com/crazyjamy/dustgame/commit/e25e25b36d604326614de8fce20ec5dbd8fda105) · 1.13.81-279d6027-public.141 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52923821620) · [실제 배포 확인](sources-2026-12-21.md#public141).
+- [개발 브랜치 병합 89aeaaa](https://github.com/crazyjamy/dustgame/commit/89aeaaa3968ebad1c558b274fa42538ddefc76d9) 전후의 파일은 같다. dev 배포 값과 모듈 경로를 유지했다.
+
 <a id="public140"></a>
 
 ### 2026-12-31 · 공개 140 · 귀환 화면과 쿠폰
