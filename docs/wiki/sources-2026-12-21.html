@@ -22,6 +22,20 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-31일">12월 31일</h2>
+<p><a id="g2-ui"></a></p>
+<details class="history"><summary><h3 id="2026-12-31--g0g2-실플레이와-50종-추가-대조"><span class="heading-date">2026-12-31</span>G0·G2 실플레이와 50종 추가 대조</h3></summary>
+<p>고양이 개발자 제니 · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2-ui/README.md">검증 자료</a> · <a href="game-design-roadmap.html#g2-results">G2 판정</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-tempo-check/README.md">추가 모델</a> · <a href="star-tempo-proposal.html#tempo-results">G3·G4·G6 해석</a></p>
+<ul>
+<li>공개 139 main 6512737, VERSION 1.13.81-036cc040-public.139. 초기 dev 소스 b4d3b0a, 서비스 aeb05cc에서 귀환 화면 변경 d948ec8까지 동기화 후 <a href="https://github.com/crazyjamy/dustgame/commit/8898127fcabc1089b40bf745433ba8449bd2bcb6">게임 8898127</a> 반영. npm test 1,477 통과, 실패·건너뜀 0. playground update에서도 같은 결과. <a href="https://github.com/crazyjamy/playground/commit/8ce4dab07d02290175b967a535ea7c65441848f1">dev 배포 8ce4dab</a> · <a href="https://github.com/crazyjamy/playground/actions/runs/52887657147">Pages 성공</a> · <a href="https://crazyjamy.github.io/playground/dustgame/VERSION.json">버전</a> preview-8898127f와 번들 game-6120dda6b093f005.mjs 대조. <a href="https://crazyjamy.github.io/playground/dustgame/">dev</a>의 후속 도감·귀환 변경 734431a에서도 전파별 → 자리 → 첫 성장과 귀환·복원을 재확인했다.</li>
+<li>요정 결과 20조건. 기존 검사는 삭제된 환영 팝업을 기다렸다. 첫 수정에서 Lv.30·별 xp 4 합성 상태에 첫 자리 선택을 기대해 실패했다. 관측 검사만 Lv.1·xp 0으로 맞춰 첫날·부탁·탐험·발견 각 4건, 반복·저장 실패 각 2건 통과. 한영·동작 줄이기와 실패 시 이전 저장 확인. 나리 보상 4조건과 놀이 5조건 별도 통과.</li>
+<li>공개 139 합성 UI에서 12·50마리 각각 마지막 설치 자리를 행성 고리에 사용한 뒤 달 착륙 포드는 보관 목록으로 이동했다. 회수와 설치·놀이 후 +3. 자동 친구 배치 후 친구를 멀리 옮긴 합성 저장으로 재접속하면 청구 불가, 재배치 뒤 +3. 다시 열어 배치와 중복 차단 확인. 보관·탐험 부재와 자정 경계는 별도 엔진 검사다.</li>
+<li>일반 저장과 연습 모드, 공개 키와 playground: 키 분리 확인. 실제 사용자 데이터는 사용하지 않았다. 제안 설정은 모델에만 대입했다. 새 정책·공개 배포·실기기 체감은 승인·검증 전이다.</li>
+</ul>
+</details>
+<p><a id="star-tempo-sim-20261231"></a></p>
+<details class="history"><summary><h3 id="2026-12-31--50종-관측골드-3090180일-후보-비교"><span class="heading-date">2026-12-31</span>50종 관측·골드 30/90/180일 후보 비교</h3></summary>
+<p>공개 139 실제 배포본 VERSION.json 원본 <a href="https://github.com/crazyjamy/dustgame/commit/036cc0405988412e99781d0aee7c3c701ac1afdc">036cc04</a>. 로컬 격리 복제에서 5안, 360경로(1,080 시점 행), 고정 생산 3,000행, 장부 및 배치 상한 일치. 실행 코드·입력·CSV: <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-star-tempo-simulation/README.md">재현 방법</a>. <a href="star-tempo-proposal.html#tempo-economy-simulation">결과</a>. 기존 소스 검증 상한으로 A/B/D/E 3시간 오로라 lockProduction 후 restore 실패, 기준 성공. 실제 UI 신규 10분·전체 목표 경제·마이그레이션·실기기 미검증. 게임 코드와 공개판은 변경하지 않음.</p>
+</details>
 <p><a id="numbers31"></a></p>
 <details class="history"><summary><h3 id="2026-12-31--별-도감과-모험-엽서-고유번호-검증"><span class="heading-date">2026-12-31</span>별 도감과 모험 엽서 고유번호 검증</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청으로 <a href="https://crazyjamy.github.io/playground/dustgame/">dev</a>의 별 50종과 엽서 150장에 고유번호를 부여하고 미수집 칸 안에 장소와 실루엣을 표시했다. <a href="design/screens.html#screen-collection">화면 기준</a> · <a href="#slots31">직전 엽서 변경</a></p>

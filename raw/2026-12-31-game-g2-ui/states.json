@@ -1,0 +1,5658 @@
+[
+ {
+  "i": 0,
+  "t": 162,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 162,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 162,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 172,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 8,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 185,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 12,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 199,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 15,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 212,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 19,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 226,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 22,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 239,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 25,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 248,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 253,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 29,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 266,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 32,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 279,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 36,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 280,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 32,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 282,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 34,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 289,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 38,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 296,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 46,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 296,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 38,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 304,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 313,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 57,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 320,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 64,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 320,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 331,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 331,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 73,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 343,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 80,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 351,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 0,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 3,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 3,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 3,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 357,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 0,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 10,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 11,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "comet",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 11,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 11,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 11,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "mist",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 12,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "mist",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 364,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 0,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 21,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 22,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 22,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 24,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 25,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 25,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 25,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": {
+   "q": 1,
+   "uid": 1,
+   "goldPaused": true,
+   "end": 1798684719212,
+   "duration": 20,
+   "postcardStop": null
+  }
+ },
+ {
+  "i": 3,
+  "t": 26,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": {
+   "q": 0,
+   "uid": 1,
+   "goldPaused": true,
+   "end": 1798684719978,
+   "duration": 20,
+   "postcardStop": "bookshelf"
+  }
+ },
+ {
+  "i": 5,
+  "t": 26,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": {
+   "q": 1,
+   "uid": 1,
+   "goldPaused": true,
+   "end": 1798684720436,
+   "duration": 20,
+   "postcardStop": null
+  }
+ },
+ {
+  "i": 1,
+  "t": 397,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 25,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 46,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 47,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 48,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 49,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 49,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 50,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 411,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 38,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 61,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 429,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 50,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 94,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 32,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 445,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 64,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 94,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 32,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 446,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 103,
+  "spark": 38,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 462,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 75,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 127,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 57,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 481,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 13,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 495,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 100,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 6,
+  "t": 18,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 6,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 159,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 82,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 528,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 125,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 177,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 97,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 528,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 125,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 6,
+  "t": 42,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 6,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 6,
+  "t": 49,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 6,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 192,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 107,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 197,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": {
+   "q": 1,
+   "uid": 1,
+   "goldPaused": true,
+   "end": 1798684891403,
+   "duration": 20,
+   "postcardStop": null
+  }
+ },
+ {
+  "i": 3,
+  "t": 199,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": {
+   "q": 1,
+   "uid": 1,
+   "goldPaused": true,
+   "end": 1798684891403,
+   "duration": 20,
+   "postcardStop": null
+  }
+ },
+ {
+  "i": 1,
+  "t": 560,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 150,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 219,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 70,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 2,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 221,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 70,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 2,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 225,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 132,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 579,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 13,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 581,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 13,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 582,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 168,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 230,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 137,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 593,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 175,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 2,
+  "t": 600,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 13,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 600,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 181,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 600,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 103,
+  "spark": 38,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 252,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 254,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 605,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 185,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 254,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 157,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 258,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 157,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 620,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 196,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 269,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 165,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 620,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 103,
+  "spark": 38,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 0,
+  "t": 623,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "puff",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 103,
+  "spark": 38,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 634,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 200,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 305,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 182,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 669,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 220,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 678,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 69,
+  "spark": 220,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 327,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 198,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 342,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 207,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 694,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 127,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 365,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 226,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 376,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 232,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 738,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 409,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 257,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 775,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 777,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 778,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 779,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 780,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 788,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 1,
+  "t": 791,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "lavender",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 27,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 443,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 282,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 467,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 300,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 486,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 111,
+  "spark": 220,
+  "lv": 2,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 489,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 111,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 490,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 504,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 506,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 507,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 508,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 509,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 509,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 511,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 535,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 536,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 4,
+  "t": 600,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "tangerine",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 11,
+  "spark": 0,
+  "lv": 3,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "read": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "claimed": true,
+   "placed": true
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 5,
+  "t": 600,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mist",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 3,
+  "t": 600,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "comet",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 70,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 2,
+  "trip": null
+ },
+ {
+  "i": 8,
+  "t": 3,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 8,
+  "t": 11,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    false,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 8,
+  "t": 11,
+  "stars": [
+   [
+    1,
+    "crumb",
+    0,
+    false,
+    []
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 8,
+  "t": 21,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 8,
+  "t": 24,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": null
+ },
+ {
+  "i": 8,
+  "t": 25,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 60,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 0,
+  "trip": {
+   "q": 0,
+   "uid": 1,
+   "goldPaused": true,
+   "end": 1798685372575,
+   "duration": 20,
+   "postcardStop": null
+  }
+ },
+ {
+  "i": 8,
+  "t": 47,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ },
+ {
+  "i": 8,
+  "t": 49,
+  "stars": [
+   [
+    1,
+    "crumb",
+    2,
+    false,
+    [
+     0
+    ]
+   ],
+   [
+    2,
+    "mushroom",
+    0,
+    true,
+    []
+   ]
+  ],
+  "gold": 65,
+  "spark": 7,
+  "lv": 1,
+  "items": [
+   "rug"
+  ],
+  "mem": {
+   "version": 1,
+   "unlocked": [
+    0,
+    1,
+    3
+   ],
+   "read": [],
+   "claimed": false,
+   "placed": false
+  },
+  "count": 1,
+  "trip": null
+ }
+]

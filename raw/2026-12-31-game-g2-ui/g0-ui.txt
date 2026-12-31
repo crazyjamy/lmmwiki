@@ -1,0 +1,67 @@
+12 false auto ready rug cushion
+50 false auto ready rug cushion
+12 friend moved in fixture, UI re-placed and claimed
+12 false reload and duplicate check OK
+50 friend moved in fixture, UI re-placed and claimed
+12 true auto ready rug cushion
+50 true auto ready rug cushion
+50 false reload and duplicate check OK
+12 full 60
+6
+쉬고 있는 별
+보유 설치물
+
+설치물 자리 5 / 5
+
+설치물 획득 조건
+보관 중 1
+Lv.1 / 10
+달 착륙 포드
+자리 가득 참
+
+골드 생산량 +3%
+
+강화 관리
+설치물 상세
+은하계에 설치 중 5
+Lv.1 / 10
+행성 고리
+
+합치기 반짝이 +1
+
+강화 관리
+설치물 상세
+Lv.1 / 10
+미세중력 온실
+50 full 60
+6
++1
+쉬고 있는 별
+보유 설치물
+
+설치물 자리 10 / 10
+
+설치물 획득 조건
+보관 중 1
+Lv.1 / 10
+달 착륙 포드
+자리 가득 참
+
+골드 생산량 +3%
+
+강화 관리
+설치물 상세
+은하계에 설치 중 10
+Lv.1 / 10
+행성 고리
+
+합치기 반짝이 +1
+
+강화 관리
+설치물 상세
+Lv.1 / 10
+미
+12 recovered, played and claimed
+12 true reload and duplicate check OK
+50 recovered, played and claimed
+50 true reload and duplicate check OK

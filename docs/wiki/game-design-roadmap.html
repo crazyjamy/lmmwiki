@@ -19,7 +19,7 @@
 <li>기준 날짜: 2026-12-31 · <a href="release-history-2026-12.html#public139">공개 139</a> · <a href="sources-2026-12-21.html#public139">검증 기록</a></li>
 <li>최종 수정일: 2026-12-31</li>
 <li>작성: 고양이 개발자 제니</li>
-<li>상태: <strong>프로젝트 담당자 요청으로 단계 구체화 · G1 분석 완료 · G2 코드 경로 검증(첫 성장 안내 문제, 실플레이 미완료) · 후속 단계는 선행 결과에 따라 진행. 게임 정책 변경과 개발·공개 배포는 별도 승인.</strong></li>
+<li>상태: <strong>G1·G2 완료. 첫 성장 안내는 dev 검증 후 공개 대기. G3·G4 수치 비교와 G6 기존 수령 반응 검사 진행. <a href="star-tempo-proposal.html#tempo-results">신규 정책은 승인 전</a>.</strong></li>
 <li>출처: 2026-12-30 게임 기획자 관점 평가 및 후속 정리 요청 · <a href="ux-roadmap.html#remaining-hold-20261230">주간 UX</a> · <a href="stellar-life-roadmap.html#life-13-7">살아 있는 은하계 13단계</a> · <a href="stellar-life-backlog.html#backlog-next">기존 기획 백로그</a> · 아래 단계별 현행 정책과 과거 분석.</li>
 </ul>
 <p>이 로드맵은 기존 UX 개선이나 차기 기획 번호를 잇는 신규 기능 개발 계획이 아니다. <strong>별을 만나는 즐거움, 선택의 의미, 성장의 성취, 오래 함께 지낼 이유를 검증하는 게임 기획 연구</strong>다. G1~G8은 독립 번호이며 주간 UX 1~14단계, 생활감 13단계나 T 티켓 및 QA 번호를 재개하지 않는다.</p>
@@ -41,7 +41,7 @@
 </tr>
 <tr>
 <td>핵심 재미·첫 플레이</td>
-<td><a href="#g1">G1</a> · <a href="#g1-results">G1 결과</a> · <a href="#g2">G2</a> · <a href="#g2-results">G2 중간 결과</a></td>
+<td><a href="#g1">G1</a> · <a href="#g1-results">G1 결과</a> · <a href="#g2">G2</a> · <a href="#g2-results">G2 결과</a></td>
 </tr>
 <tr>
 <td>성장·경제·탐험</td>
@@ -122,20 +122,20 @@
 <tr>
 <td><a href="#g2">G2</a></td>
 <td>첫 10분·첫 성장</td>
-<td><a href="#g1-metrics">G1 지표</a> 정의 완료, 기존 안정화 및 신규 실화면 후속 확인</td>
-<td><a href="#g2-results">부분 검증 · 후속 필요</a></td>
+<td><a href="#g1-metrics">G1 지표</a> 정의 완료, 기존 안정화 및 신규 실화면 확인</td>
+<td><a href="#g2-results">플레이 완료 · 공개 대기</a></td>
 </tr>
 <tr>
 <td><a href="#g3">G3</a></td>
 <td>별·은하계 성장 속도</td>
 <td>G2 정체 원인과 현재 성장 정책 확보</td>
-<td>대기</td>
+<td><a href="star-tempo-proposal.html#tempo-results">50종 성장 비교</a> · 진행 중</td>
 </tr>
 <tr>
 <td><a href="#g4">G4</a></td>
 <td>플레이 방식별 경제 균형</td>
 <td>G3 성장 목표·공통 모델 입력</td>
-<td>대기</td>
+<td><a href="star-tempo-proposal.html#tempo-results">주기·적립 비교</a> · 진행 중</td>
 </tr>
 <tr>
 <td><a href="#g5">G5</a></td>
@@ -147,7 +147,7 @@
 <td><a href="#g6">G6</a></td>
 <td>자율 생활·교감의 체감</td>
 <td>G1 기준, 13-7 기록, 직접 플레이의 편중 증거</td>
-<td>대기</td>
+<td><a href="star-tempo-proposal.html#tempo-results">기존 반응 검사</a> · 진행 중</td>
 </tr>
 <tr>
 <td><a href="#g7">G7</a></td>
@@ -383,8 +383,81 @@
 <li><strong>종료:</strong> 모든 관찰에서 다음 행동에 접근 가능하고, 실제 정체 원인과 개선 여부가 기록됨. 막힘이 없으면 수정 없이 종료; 정책 조정이 필요하면 후보와 영향만 승인 요청.</li>
 </ul>
 <p><a id="g2-results"></a></p>
-<h3 id="g2-중간-결과--2026-12-31">G2 중간 결과 · 2026-12-31</h3>
-<p><strong>코드 경로 검증 완료 · 실제 신규 저장 10분 관찰 미완료 · 첫 성장 안내 막힘 수정 검토 필요.</strong> <a href="sources-2026-12-21.html#game-g2-20261231">검증 근거</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2/README.md">실행 스크립트 및 결과</a>. 기준은 공개 139의 Pages 배포 원본이다. 게임 main <code>6512737dc8e5a2369f66a5487ef5f5e8e9c077e5</code>, 빌드 <code>1.13.81-036cc040-public.139</code>, dev <code>eb54c7ad2f9d517f3ff8ad8d8fce5c6140ff7ee7</code>(분석 대상 제외).</p>
+<h3 id="g2-결과--2026-12-31">G2 결과 · 2026-12-31</h3>
+<p><strong>신규 플레이 검증 완료 · 안내 수정은 dev에만 반영 · 공개 대기.</strong> <a href="sources-2026-12-21.html#g2-ui">검증 기록</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2-ui/README.md">화면과 시간별 저장 표본</a> · <a href="qa.html#issues">진행 목록</a></p>
+<p>공개 139에서 처음 솔라 외의 별이 태어나면 나리가 두 마리를 모두 보관 후보에서 제외했다. 세 저장 모두 탐험을 보내지 않았는데도 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2-ui/before.png">루미의 모험 소식</a>만 나왔다. 첫 관측의 무작위성이나 재료 가격은 이 막힘의 원인이 아니었다.</p>
+<p><strong>수정 범위.</strong> 첫 이야기 전 두 자리만 있고 처음 솔라와 다른 한 마리가 모두 은하계에 있을 때, 솔라의 짝을 준비하도록 목표를 맞췄다. <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2-ui/seat3.png">나리</a>와 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2-ui/seat4.png">마중</a> 양쪽에서 새 별 한 마리를 제시한다. 직접 눌러야 보관되며, 보관한 별은 그대로 꺼낼 수 있다. 같은 솔라라면 곧바로 합치기를 확인한다. 관측 시간·확률·재료, 합치기, 보관, 보상과 저장 형식은 그대로다.</p>
+<h4 id="첫-10분--격리한-일반-저장-여섯-개">첫 10분 · 격리한 일반 저장 여섯 개</h4>
+<p>실시간 Chrome 자동 조작. 공개와 dev 각각 세 컨텍스트를 병렬로 실행했다. 시간은 진입 후 초 단위 관찰값으로 반올림했다. 교감은 문지르기 성공, 성장·출발은 버튼 조작, 이야기는 첫 장 표시, 귀환은 보상 수령 기준이다. 설치물은 행성 고리다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>저장 · 첫 별</th>
+<th>교감 / 마중</th>
+<th>성장 / 이야기 / 고리</th>
+<th>출발 / 귀환</th>
+<th>600초 골드 / 반짝이</th>
+<th>다음 행동 확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>공개 0 네뷸라</td>
+<td>51 / 56</td>
+<td>84 / 95 / 100</td>
+<td>114 / 154</td>
+<td>103 / 38</td>
+<td>네뷸라를 다시 꺼내고 확장 비용 확인</td>
+</tr>
+<tr>
+<td>공개 1 스텔라</td>
+<td>51 / 56</td>
+<td>84 / 95 / 100</td>
+<td>114 / 154</td>
+<td>69 / 181</td>
+<td>은하계 Lv.2에서 다음 확장까지 반짝이 39개</td>
+</tr>
+<tr>
+<td>공개 2 전파별</td>
+<td>51 / 56</td>
+<td>84 / 95 / 100</td>
+<td>114 / 154</td>
+<td>69 / 13</td>
+<td>전파별을 꺼내 친구 곁 배치. 각자 +3, 재접속 후 2/2</td>
+</tr>
+<tr>
+<td>dev 3 아이손</td>
+<td>2 / 5</td>
+<td>18 / 22 / 22</td>
+<td>25 / 46</td>
+<td>70 / 7</td>
+<td>두 번째 탐험 중 재접속, 귀환 후 다음 확장 확인</td>
+</tr>
+<tr>
+<td>dev 4 태양핵</td>
+<td>2 / 6</td>
+<td>17 / 21 / 21</td>
+<td>25 / 45</td>
+<td>11 / 0</td>
+<td>별모빌 복원 후 움브라 단서</td>
+</tr>
+<tr>
+<td>dev 5 암흑성운</td>
+<td>2 / 6</td>
+<td>18 / 22 / 22</td>
+<td>26 / 47</td>
+<td>65 / 7</td>
+<td>영어 전환 후 꺼내기와 확장 확인</td>
+</tr>
+</tbody>
+</table></div>
+<p>공개에서는 빛을 누르고 나리의 잘못된 안내를 닫은 뒤 새 별 상세에서 직접 보관하고 나리를 다시 열었다. dev는 ‘별 자리 정하기’에서 보관 한 번으로 솔라 조합이 준비됐다. 모두 처음 솔라 #1과 새 솔라 #3을 합쳐 #1이 Lv.2가 됐고 〈편지를 보냈어요〉를 읽었다. 무료 관측과 지정 관측은 각 1.4초, 첫 탐험은 20초로 필수 대기는 총 22.8초다. 공개에서는 출발 후 약 40초에 수령해 20초가량이 화면 확인·조작 대기였다. 첫 귀환 골드 +5와 암석 조각 +1을 받고 도안 발견과 미발견을 모두 봤다.</p>
+<p><strong>시간 가설 해석.</strong> 공개의 첫 교감은 움직이는 별 클릭 재시도와 조작 준비 때문에 30초를 넘겼다. dev는 경로를 아는 자동 조작으로 1분 안에 귀환했다. 1~3분 만남·3~5분 성장·5~10분 발견보다 빨랐지만 두 실행의 조작 간격이 다르다. 차이를 수정 효과로 환산하지 않는다. 순수 독서 시간, 자발적 교감과 재미는 미측정이다.</p>
+<p><strong>쉼터와 회귀.</strong> 공개 세 저장은 모두 10분에 2/3이었다. 저장 1은 351초와 693초에 반짝이 80·220개로 확장했다. 737초에 100골드로 고리를 강화하고 780초에 기억 5편과 별모빌을 완료했다. dev 4는 첫 교감 후 반짝이 7개에서 반복 문지르기로 300개까지 모아 490초에 강화하고 509초에 <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2-ui/mobile4.png">별모빌</a>을 받았다. 둘 다 새로고침 후 읽음 5/5, 수령·배치 유지. 성장 → 귀환 → 강화 순서도 가능하다. 반복 교감 293회분을 일반적인 10분 목표로 잡지 않는다.</p>
+<p><strong>판정과 남은 일.</strong> dev 세 경로 모두 다음 행동에 접근했고 공개에서의 정체 원인과 우회 방법을 기록했다. G2 종료 후 G3로 진행한다. G0는 <a href="ux-roadmap.html#remaining-hold-20261230">기존 항목</a>에서 관리한다. 사용자 체감·실기기, 공개 승인 및 공개 후 같은 경로 확인은 남았다. 5초·10초 예외와 새 생산 주기는 위 실플레이에 적용하지 않았다.</p>
+<h3 id="g2-이전-검증-기록--수정-전-기준선">G2 이전 검증 기록 · 수정 전 기준선</h3>
+<p>아래 G0·G2-1~3은 최초 분석 당시 기록이다. 미완료 표기는 위의 실플레이 결과로 갱신했다.</p>
+<p><strong>최초 분석 당시에는 코드 경로만 확인했다.</strong> <a href="sources-2026-12-21.html#game-g2-20261231">검증 근거</a> · <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-game-g2/README.md">실행 스크립트 및 결과</a>. 기준은 공개 139의 Pages 배포 원본이다. 게임 main <code>6512737dc8e5a2369f66a5487ef5f5e8e9c077e5</code>, 빌드 <code>1.13.81-036cc040-public.139</code>, dev <code>eb54c7ad2f9d517f3ff8ad8d8fce5c6140ff7ee7</code>(분석 대상 제외).</p>
 <p>이번에 공개 게임을 열었으나 브라우저에 기존 플레이 기록이 있었으므로 초기화하지 않았다. 공개 139 Pages 산출물을 다운로드하여 해시와 VERSION.json을 대조했지만 격리 브라우저 실행 파일·연결 제약으로 3회 × 실제 10분 플레이, 동작·가독성·조작 횟수·체감은 검증하지 못했다. 대신 <strong>해당 배포본의 원래 함수와 실제 첫 성장 UI 이벤트 처리 함수의 분기</strong>를 독립 상태에서 실행했다. 모달/렌더 등 화면 경계만 모의 함수로 대체했다. 재화를 주입하지 않은 세 가지 신규 게임 엔진 경로 및 명시적인 가상 경과 시간의 계산은 실제 브라우저 플레이 또는 사용자 실측과 다르다. G2 종료 처리를 하지 않는다.</p>
 <h4 id="선행-안정화-g0">선행 안정화 G0</h4>
 <div class="table-wrap"><table>
@@ -525,10 +598,10 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>종료 조건 미충족:</strong> 실제 UI 검증 전 G2를 완료하지 않고 G3를 열지 않는다. G0 검사 정합성 및 G2 초반 안내 문제의 현행 실화면 재현·개선 범위 승인→dev 수정→같은 신규 경로에서 다시 검증으로 연결한다. 사용자 기존 저장 초기화·게임 코드/정책 변경·dev 또는 공개 배포·외부 모집 없음.</p>
+<p><strong>후속 판정</strong> · 위 <a href="#g2-results">실플레이</a>로 안내 충돌과 수정 범위를 확인했다. 이전 엔진 분석은 수정 전 비교용으로 남긴다.</p>
 <p><a id="g3"></a></p>
 <h2 id="g3--성장-속도">G3 · 성장 속도</h2>
-<p><strong>검토 입력(2026-12-31):</strong> <a href="star-tempo-proposal.html#tempo-table">50종 탄생 설정표</a>의 첫/재관측 시간(최대 3시간)과 첫 성장 예외를 이 단계의 모델로 검증한다. G2 실제 신규 저장 검증 선행. 별도 단계/확정 정책 아님.</p>
+<p><strong>검토 입력(2026-12-31):</strong> <a href="star-tempo-proposal.html#tempo-table">50종 탄생 설정표</a>의 첫/재관측 시간(최대 3시간)과 첫 성장 예외를 이 단계의 모델로 검증한다. <a href="#g2-results">G2 완료</a> 후 <a href="star-tempo-proposal.html#tempo-results">50종 검증</a> 진행. 별도 단계/확정 정책 아님.</p>
 <p><strong>목표:</strong> 별의 성장과 은하계 확장이 서로 경쟁하거나 같은 행동만 반복시키는지 확인한다. G4는 비용·수급을, G3는 목표 도달과 성장의 체감을 담당한다.</p>
 <ul>
 <li>G3-1 · <a href="dust-growth.html#growth-merge">합치기</a> 및 <a href="dust-growth.html#growth-complete">성장 완료</a> 규칙으로 Lv.1→6의 실제 필요 별 수, 랜덤·부분/완전 조합의 재료 비용, 확보 불가·보관·탐험 중 예외를 계산한다. 최초 1종 완료와 대표 보통·특별·희귀 종류를 비교하고 기존 50종 자료는 재사용한다. 합치기에서 남길 별 선택·기록 승계·성장 완료 후 남은 동종 별의 대체 성장 조건을 구분한다.</li>
@@ -539,7 +612,7 @@
 </ul>
 <p><a id="g4"></a></p>
 <h2 id="g4--경제-균형">G4 · 경제 균형</h2>
-<p><strong>검토 입력(2026-12-31):</strong> <a href="star-tempo-proposal.html">50종 주기·금액 및 한도 후보</a>를 기존 G3/G4 공통 모델에서 대조. 최대 3시간의 한 회차 보상과 접속 빈도별 획득량을 검증하고 수치 확정 전 승인 요청.</p>
+<p><strong>검토 입력(2026-12-31):</strong> <a href="star-tempo-proposal.html">50종 주기·금액 및 한도 후보</a>를 기존 G3/G4 공통 모델에서 대조. <a href="star-tempo-proposal.html#tempo-economy-simulation">독립 30/90/180일 실행 결과</a>는 재사용하되 미반영 소비·저장 호환·실플레이만 후속 검증하고 단계 완료로 보지 않는다. 최대 3시간의 한 회차 보상과 접속 빈도별 획득량을 검증하고 수치 확정 전 승인 요청.</p>
 <p><strong>목표:</strong> 별을 많이 모으거나 자주 접속해야만 진행되는 구조인지 판정한다. 기존 <a href="currency-adventure-history.html#economy102">10-2~10-7</a>·<a href="qa.html#qa002">재화 QA</a>에서 이미 확인된 가격·지급 코드의 전수 검사를 재개하지 않는다.</p>
 <ul>
 <li>G4-1 · <a href="currency-adventure.html#economy-wallets">현행 재화 정책</a>, <a href="currency-adventure.html#gold-qa002">30분 생산 한도</a>, <a href="nari-missions.html#nari-wishes">나리 부탁</a>, <a href="room-furniture.html#room-levels">설치물·확장</a>을 이전 모델과 비교해 변경 입력표를 만든다. 기본 하루 반짝이는 드롭 1+부탁 3=별당 4개(모든 조건을 충족·수령한 경우). 소수 6마리 24개와 50마리 200개는 단순 수급 예시이며 실제 부재·미수령·설치물 효과는 별도다. 골드 한도는 보상 손실이나 페널티가 아니라 더 쌓이지 않는 구조임을 구별한다.</li>
@@ -623,7 +696,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>G1~G8은 <strong>검증 우선 계획</strong>으로 승인된 기능 목록이 아니다. G1은 공개 139 기준 정책·코드 대조와 판단 기준 정의를 마쳤다. G2는 공개 139 배포본의 코드 분기·보상 및 가상 시간 모델을 검증했으나 신규 브라우저 실플레이는 미완료다. G3~G8은 실행 전이다.</p>
+<p>G1~G8은 <strong>검증 우선 계획</strong>이다. G2의 첫 성장 안내 수정과 별별 시간 제안은 별개다. <a href="star-tempo-proposal.html#tempo-results">수치와 수령 반응</a>은 승인 전이며 G5·G7·G8은 대기한다.</p>
 <p><a id="game-hold"></a></p>
 <h2 id="보류-범위">보류 범위</h2>
 <ul>
@@ -635,6 +708,7 @@
 <p><a id="game-history"></a></p>
 <h2 id="변경-기록">변경 기록</h2>
 <ul>
+<li><p>2026-12-31 · <a href="#g2-results">신규 실플레이와 dev 수정</a>으로 G2 종료. <a href="star-tempo-proposal.html#tempo-results">G3·G4·G6 추가 검증</a>은 정책 승인 전이다.</p></li>
 <li><p>2026-12-31 · <a href="star-tempo-proposal.html">별 50종 탄생/골드/수령 반응</a> 검토 입력을 G3/G4/G6에 연결. G2~G8 진행 상태는 유지. 게임 코드·정책·배포 미변경.</p></li>
 <li><p>2026-12-31 · <a href="#g2-results">G2 중간 결과</a>. G0 코드 확인, 50종 최초 관측 분기·첫 성장 막힘과 세 가지 엔진 경로 확인. 신규 브라우저 10분 실측·수정·배포 미완료.</p></li>
 <li><p>2026-12-31 · <a href="#g1-results">G1 분석 완료</a>. 공개 139의 핵심 놀이 흐름, 네 가지 유형의 목표와 충돌, G2~G8의 관찰 기준을 정리했다. 기존 정책·코드·공개 배포 변경 없음.</p></li>

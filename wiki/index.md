@@ -20,7 +20,7 @@
 
 ## 차기 기획
 
-**[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · 기존 작업을 재사용하는 게임 기획 검증 계획. [G1 분석 완료](game-design-roadmap.md#g1-results), [G2 코드 경로 검증](game-design-roadmap.md#g2-results)에서 첫 성장 안내 문제 발견, 실플레이 후속 필요. 개발·공개는 별도 승인.
+**[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 dev에서 확인했다.
 
 **[별 탄생과 보상 리듬](star-tempo-proposal.md)** · 50종 탄생·골드·수령 반응 시안(검토 대기). [오르카 인계](star-tempo-proposal.md#tempo-orca), 기존 G3/G4/G6에서 검증.
 
@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
+
 - 2026-12-31 · [50종 탄생·골드 경제 비교](star-tempo-proposal.md#tempo-economy-simulation) 30/90/180일 독립 모델과 저장 복원 차단 사항을 정리했다. 정책 변경 없음.
 
 - 2026-12-31 · [별 50종 탄생·골드·수령 반응](star-tempo-proposal.md)을 G3/G4/G6 검증 후보로 설계했다. 정책·게임 변경 없음.
@@ -178,12 +180,11 @@
 
 - 2026-12-31 · [dev 모험 엽서](sources-2026-12-21.md#scroll31)를 페이지 이동 없이 끝까지 볼 수 있어요.
 
-- 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)에서 가능한 신규 관측 50종 분기를 검증하고 안내 막힘을 확인했다. 실플레이 후속 필요.
+- 2026-12-31 · [G2 수정 전 기준선](game-design-roadmap.md#g2-results)에서 최초 관측 50종 분기를 대조했다.
 - 2026-12-31 · [dev 추억 앨범과 별자리 회차](sources-2026-12-21.md#album31)에서 받은 엽서와 읽을 이야기를 먼저 볼 수 있어요.
 
 - 2026-12-31 · [dev 도감과 이야기](sources-2026-12-21.md#catalog31)에서 발견한 별, 남은 별자리와 새 이야기를 따로 볼 수 있어요.
 - 2026-12-31 · [G1 핵심 재미와 플레이 유형](game-design-roadmap.md#g1-results)을 공개 139 기준으로 분석했다. 게임 변경 없음.
 - 2026-12-30 · [게임성 개선 로드맵](game-design-roadmap.md)을 G1~G8로 구체화했다.
-- 2026-12-30 · [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)를 정리했다. 직접 플레이 만족 뒤 외부 테스트.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

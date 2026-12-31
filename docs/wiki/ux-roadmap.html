@@ -195,13 +195,13 @@
 <tbody>
 <tr>
 <td>1 · 안정화</td>
-<td><strong>요정 결과 검사 정합성</strong> · <a href="sources-2026-12-21.html#public133">공개 133 시간 초과</a>. 공개 139 및 dev의 <a href="https://github.com/crazyjamy/dustgame/blob/6512737dc8e5a2369f66a5487ef5f5e8e9c077e5/scripts/check-fairy-results.mjs">현재 검사</a>는 여전히 삭제된 <code>#welcome</code>과 <code>.discovery-guide</code>를 기다린다. 과거 발견 팝업 대신 은하계 환영 장면으로 검사를 맞춘다.</td>
-<td>현행 동선에서 intro/wish/trip/discovery/repeat/failed 20조건 재실행, 모션 감소·언어·재접속·저장 실패/중복 지급 확인. 최초 실패 위치와 실제 기능 결함을 구분. 대기 시간만 늘리거나 옛 팝업을 복구하지 않는다. 139의 통과 목록에는 이 검사가 확인되지 않는다.</td>
+<td><strong>검사 정합성 확인 완료</strong> · <a href="sources-2026-12-21.html#g2-ui">G0 결과</a>. 옛 환영 팝업 대신 현재 별 마중과 다음 버튼 확인.</td>
+<td>dev 20조건 및 저장 실패·중복 검사 통과. 공개 반영 전이다.</td>
 </tr>
 <tr>
 <td>2 · 돌봄 안정화</td>
-<td><strong>나리 예외 경로만 재현</strong> · 12-29 독립 분석의 설치 슬롯 경쟁(복수의 보관 설치물 부탁)과 자동 배치 후 친구가 멀어지는 조건은 <a href="nari-missions.html#nari-wishes">현행 부탁 정책</a>과 공개 139에서 다시 확인. 12·50마리, 자리 부족, 보관·탐험, 자정·재접속, 배치 보존 확인.</td>
-<td>실제 재현되면 기존 정책으로 최소 수정하고 정식 QA 절차 적용. 재현되지 않으면 수정 없이 종료. 이전 50마리 100~151회 추정은 공개 132의 보상 연출 개선 전 자료이므로 현재 실측으로 사용하지 않는다. 보상량·개별 권리를 유지한다.</td>
+<td><strong>나리 두 예외 재현 검사 완료</strong> · <a href="sources-2026-12-21.html#g2-ui">12·50마리 검사</a>. 설치 만석 후 회수·재설치와 친구 이동 후 재배치가 가능했다.</td>
+<td>보상·배치 피해 미재현. 보관·탐험·자정은 엔진으로 확인했다. 정책·코드 유지.</td>
 </tr>
 <tr>
 <td>3 · 직접 플레이</td>
@@ -215,7 +215,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>2026-12-31 · <a href="game-design-roadmap.html#g2-results">G2 선행 안정화 대조</a>: 요정 결과 검사 main/dev 동일, 현행 환영과 옛 선택자 불일치 지속. 12·50마리 나리 슬롯 경쟁 및 친구 이동의 상태/보상 엔진 검증은 정상(합성 상태), 실제 브라우저 및 20조건 검사는 미완료. 기존 1·2번은 종료하지 않는다. 첫 성장 안내의 후보 충돌은 G2에만 기록하고 신규 실제 경로 확인 뒤 기존 QA 절차에 인계한다.</p>
+<p>2026-12-31 · <a href="game-design-roadmap.html#g2-results">G2 실플레이</a>의 첫 성장 안내는 <a href="qa.html#issues">진행 목록</a>에서 공개 대기 중이다. 1·2번은 추가 개발 없이 검사를 마쳤다. 3번 담당자 체감은 자동 플레이로 대신하지 않는다.</p>
 <p>정기 독립 QA에서 확인한 제품 결함은 <a href="qa.html#rules">QA 절차</a>로 인계하고, 기획 의견은 <a href="open-questions.html#proposals">제안 목록</a>으로 분리한다. 현재 목록은 새 QA 등록이 아니다.</p>
 <h3 id="보류--다시-볼-조건">보류 · 다시 볼 조건</h3>
 <div class="table-wrap"><table>

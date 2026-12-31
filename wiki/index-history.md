@@ -19,6 +19,8 @@
 
 ### 12월 30일
 
+- 2026-12-30 · [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)를 정리했다. 직접 플레이 만족 뒤 외부 테스트.
+
 - 2026-12-30 · [공개 139](sources-2026-12-21.md#public139)에서 탐험 출발을 카드 하나로 모으고 별자리 일정을 간단하게 했어요.
 
 - 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)

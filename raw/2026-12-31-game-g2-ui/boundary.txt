@@ -1,0 +1,8 @@
+SLOT 12 slot limit 5 two kind0 rug cushion full safely blocked full reopened true received 3 duplicate/reload/day confirmed
+FRIEND 12 initial kind2; ready, friend moved not ready, same plan, claim blocked, repositioned/claimed 3
+SLOT 50 slot limit 10 two kind0 rug cushion full safely blocked full reopened true received 3 duplicate/reload/day confirmed
+FRIEND 50 initial kind2; ready, friend moved not ready, same plan, claim blocked, repositioned/claimed 3
+12 stored friend absent, blocked both, positions preserved
+12 trip friend absent, blocked both, positions preserved
+50 stored friend absent, blocked both, positions preserved
+50 trip friend absent, blocked both, positions preserved
