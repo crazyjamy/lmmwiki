@@ -19,6 +19,8 @@
 
 ### 12월 31일
 
+- 2026-12-31 · [E안 승인·신규 저장 개발 인계](star-tempo-proposal.md#tempo-orca-approved). 기존 저장 백업·복원 후 신규 경제/성장 검증, 공개 배포는 별도 승인.
+
 - 2026-12-31 · [E 최종 지급액·전체 소비 장기 검증](star-tempo-proposal.md#tempo-final-balance) 312경로 및 신규 저장 복원 차단을 오르카에 인계.
 
 - 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
