@@ -9,7 +9,7 @@
 별자리 88종의 이야기를 모으는 방법과 달력, 완성 조건의 현재 기준.
 
 - 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86)
-- 최종 수정일: 2026-12-28
+- 최종 수정일: 2026-12-31
 - 출처: 공개판 [이야기 적립](https://github.com/crazyjamy/dustgame/blob/5a01264/web/monthly-sky.mjs) · [관측 조건](https://github.com/crazyjamy/dustgame/blob/5a01264/web/constellation.mjs) · [원고 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/monthly-story-data.mjs). [대조 기록](sources-2026-12-21.md#nari-sky86)
 
 <a id="current-preview"></a>
@@ -70,6 +70,13 @@
 <a id="sky-screen"></a>
 
 ## 화면 흐름
+
+**[dev 도감 변경](sources-2026-12-21.md#catalog31) · 공개 139에는 미반영**
+
+- 도감 → 별 도감에서 발견한 별과 미발견 별을 따로 볼 수 있다. 성장 완료는 발견한 별 가운데 성장을 마친 종류다.
+- 루미의 달력에서 관측 날짜를 고른다. 도감 → 별자리에서는 수집한 이야기, 관측 기록, 남은 목록 중 내용이 있는 항목을 고른다. 첫 기록을 얻기 전에는 남은 별자리를 바로 보여 준다.
+- 서울의 미완성 별자리는 남은 별빛이 적은 순서로, 다른 하늘의 미수집 별자리는 이름순으로 찾는다. 긴 목록은 여덟 개씩 넘긴다.
+- 별자리별로 열린 편수와 새 이야기 수를 확인한다. 회차를 누르면 본문 뒤에 루미의 관측 노트가 나온다. 엽서와 보상 조건은 그대로다.
 
 ![별자리 달력. 날짜를 고르면 서울 밤 9시의 별자리와 모은 별빛, 관측 노트, 탐험 버튼이 이어진다](design/assets/sky-83/calendar.png)
 
