@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public144"></a>
+
+### 2026-12-31 · 공개 144 · 별 도감과 책장
+
+고양이 개발자 제니 · 프로젝트 담당자가 도감·책장·엽서·개인 기록과 별 상세 A안 공개를 승인했다. 다른 배포로 공개 143이 먼저 반영돼 그 저장 방식과 주소를 유지했다. 웹 게임만 배포했다.
+
+- dev → main 순서로 19개 커밋을 옮겼다. c2903a1 → ec7f0de, eb54c7a → 87204ee, 0e943ff → 4609d5e, aeb05cc → 5e91e1c, b4d3b0a → 4f949bb, 2607713 → b38cdc7, d3ba6b9 → 33d47f0, fc2f3fa → 6991440, 79ed3ec → fbfce39, fa042d7 → 079c9f8, cc436ce → c317582, 279f1d8 → 931d271, 9aa822c → 172e30a, 94fb466 → 5d5c1aa, cf8c75c → eceee1e, bea5818 → bf6f8d9, 4ddc606 → ed394ce, 3c94e3f → 2526472, e80a4e5 → 7f09393.
+- [기능 7f09393](https://github.com/crazyjamy/dustgame/commit/7f09393909077bb9b4fe536908ed68421102a2b1) · [배포 94a7278](https://github.com/crazyjamy/dustgame/commit/94a7278bd3d6069ab2daebbc4b075c51e26e015f) · 1.13.81-7f093939-public.144 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52943622269) · [검증](sources-2026-12-21.md#public144).
+- [dev 병합 1175a6f](https://github.com/crazyjamy/dustgame/commit/1175a6fbb301d8fa35f30e18d369afb280a23ab1) 전후 파일 차이 없음. 공개판의 별자리 모듈 이름과 캐시 설정은 공개판에서 유지하고 dev에서는 기존 파일 구조를 유지했다.
+
 <a id="public143"></a>
 
 ### 2026-12-31 · 공개 143 · 기본 주소 통합과 한 번의 새 출발
