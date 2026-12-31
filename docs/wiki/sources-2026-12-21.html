@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-31일">12월 31일</h2>
+<p><a id="newcatalog31"></a></p>
+<details class="history"><summary><h3 id="2026-12-31--신규-수집-2차"><span class="heading-date">2026-12-31</span>신규 수집 2차</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청으로 첫 발견 후 별 도감에서 새 칸을 강조했다. 최근 발견이 화면 밖일 때만 해당 칸으로 이동한다. 도감에서 다른 탭이나 화면으로 이동하거나 새로고침하면 강조가 끝난다. 저장 형식, 보상, 첫 발견 팝업 배치 규칙은 그대로다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/dc3443939445bf0eeab81f6aadf25aa3c284e721">개발 dc34439</a> · <a href="https://github.com/crazyjamy/playground/commit/ef3050b0eb4223dd3f58ff817272f2b80d295fcb">playground ef3050b</a> · <a href="https://github.com/crazyjamy/playground/actions/runs/52946982087">Pages 성공</a>. <a href="https://crazyjamy.github.io/playground/dustgame/">dev</a> VERSION.json의 sourceCommit 일치. 공개판 변경 없음.</li>
+<li>npm test 첫 실행은 독립 도감 테스트에서 새 표시 상태를 주입하지 않아 1,503 통과, 1 실패, 0 건너뜀. 테스트에 상태와 표시 전후 번호순 검증을 추가해 1,504 통과, 실패 및 건너뜀 0.</li>
+<li>node scripts/check-discovery.mjs 로컬과 dev에서 각각 8건 통과, 실패 및 건너뜀 0. 격리한 Chrome에서 은하계 진입 → 재료 선택 → 첫 발견 → 만나러 가기 → 별 상세 닫기 → 별 도감. 한국어 390px, 영어 320px 모두 03번은 스크롤 없이, 45번은 하단 메뉴 위에 표시됐다. 50칸 유지, 책장 왕복 시 강조 해제와 새로고침 시 등록 유지를 확인했다.</li>
+<li>동작 줄이기 320px, 보관함행 390px, 중복 430px, 재발견 1280px도 확인했다. 실물 휴대폰, 여러 종류를 연달아 발견한 후 한 번에 보는 동작은 미확인.</li>
+</ul>
+</details>
 <p><a id="discovery31"></a></p>
 <details class="history"><summary><h3 id="2026-12-31--신규-수집-1차"><span class="heading-date">2026-12-31</span>신규 수집 1차</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청으로 처음 발견한 종류에만 도감 번호와 이름, 소개 한 문장, 발견 진행도와 상세 연결을 추가했다. 기존 탄생 안내를 활용했다. 동작 줄이기에서는 결과를 즉시 표시한다. 다른 화면에서 탄생하면 첫 발견 안내에 번호만 더한다. 저장 구조와 보상은 그대로다.</p>
