@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-31일">12월 31일</h2>
+<p><a id="numbers31"></a></p>
+<details class="history"><summary><h3 id="2026-12-31--별-도감과-모험-엽서-고유번호-검증"><span class="heading-date">2026-12-31</span>별 도감과 모험 엽서 고유번호 검증</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청으로 <a href="https://crazyjamy.github.io/playground/dustgame/">dev</a>의 별 50종과 엽서 150장에 고유번호를 부여하고 미수집 칸 안에 장소와 실루엣을 표시했다. <a href="design/screens.html#screen-collection">화면 기준</a> · <a href="#slots31">직전 엽서 변경</a></p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/26077135c3e3bcf4ae08f6eb1276b8599359b5ad">개발 2607713</a> · <a href="https://github.com/crazyjamy/playground/commit/98a8e117a74c5a6cd125ddd20d53e522d2366def">playground 98a8e11</a> · <a href="https://github.com/crazyjamy/playground/actions/runs/52888513843">Pages 성공</a>. 배포 당시 VERSION.json 원본 SHA 일치. 공개 139 유지.</li>
+<li>npm test 및 bash scripts/update.sh 내부 npm test 각각 1,477개 통과, 실패 0, 건너뜀 0. node scripts/check-dex-grid.mjs 36조건, node scripts/check-collection-layout.mjs 24조건 통과.</li>
+<li>실제 dev 한국어 390·1280px와 영어 320px에서 시작 → 도감 → 추억 앨범으로 이동해 150칸과 나리 관측 1/2의 새로고침 유지 확인. 연습 모드에서 미수집 실루엣 149개, #001~#150의 연속 번호, 장소명과 레벨 표시 제거를 확인했다. 최근 엽서와 헬리아의 위성 온실 칸으로 같은 엽서를 열고 본문 하단 #091도 확인했다. 가로 넘침 없음.</li>
+<li>수집 및 해금 규칙은 유지했다. 150장 완성은 자동 테스트로만 확인했다.</li>
+</ul>
+</details>
 <p><a id="star-tempo-20261231"></a></p>
 <details class="history"><summary><h3 id="2026-12-31--별-50종-탄생골드수령-반응-후보"><span class="heading-date">2026-12-31</span>별 50종 탄생·골드·수령 반응 후보</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자의 탄생 및 골드 주기 최대 3시간, 반짝이/골드 수령 반응 요청을 <a href="star-tempo-proposal.html">50종 기획표</a>에 기록했다. 공개 139 원본 <a href="https://github.com/crazyjamy/dustgame/commit/6512737dc8e5a2369f66a5487ef5f5e8e9c077e5">6512737</a>의 아래 파일을 읽어 50종 순서·ID·희귀도와 캐릭터 표정/행동, 관측 pending 1.4초, 첫/재관측 구분 필요, 생산 금액·한도, 하루 반짝이 uid 규칙을 대조했다.</p>
