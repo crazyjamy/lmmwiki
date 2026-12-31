@@ -20,7 +20,7 @@
 | 카드와 목록 | [표면과 글자 역할](#comp-cards) · [스켈레톤 배경](#arrival) · [펼치기](#comp-records) | [card-surfaces.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css) |
 | 이야기 | [목록과 읽기 화면](#comp-story) | [story-timeline.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-timeline.mjs) · [story-reader-controls.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-reader-controls.mjs) |
 | 엽서, 단서, 도안, 필터 | [공통 렌더러](#journal-components) | [journal-components.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/journal-components.mjs) |
-| 제작 쿠폰 · dev | [사용 기준](#comp-ticket) · [직접 제작해 보기](../../docs/design-examples/index.html#ex-ticket) | [귀환 화면](https://github.com/crazyjamy/dustgame/blob/b48610b/web/dust.mjs#L6704) |
+| 제작 쿠폰 · 공개 140 | [사용 기준](#comp-ticket) · [직접 제작해 보기](../../docs/design-examples/index.html#ex-ticket) | [귀환 화면](https://github.com/crazyjamy/dustgame/blob/b48610b/web/dust.mjs#L6704) |
 | 탭과 입력 | [탭, 필터, 키보드](#comp-tabs) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
 | 팝업 | [크기와 이동](#comp-popup) · [설정](#settings-action-rows) · [처음 안내](#first-visit-guide) | [mobile-dialog.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/mobile-dialog.css) |
 | 알림과 보상 | [토스트, 보상 칩](#comp-feedback) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
@@ -225,7 +225,7 @@
 
 **대상 하나에 한 번만 할 수 있는 행동**을 보여 준다. 왼쪽에는 무엇을 얻고 무엇을 쓰는지, 오른쪽에는 실행할 행동을 둔다. 완료 후에도 같은 자리에서 결과를 확인할 수 있다. [직접 제작해 보기](../../docs/design-examples/index.html#ex-ticket)
 
-2026-12-31 기준 [dev 탐험 귀환](screens.md#screen-lumi)과 [수집 → 도안과 설치물](screens.md#screen-collection)에 적용했다. [설치물 획득 조건 상세](../sources-2026-12-21.md#claim-ticket31)에서는 같은 형태로 보상을 받는다. [구현과 검증](../sources-2026-12-21.md#coupon-pattern31)
+[공개 140](../release-history-2026-12.md#public140)부터 [탐험 귀환](screens.md#screen-lumi)과 [수집 → 도안과 설치물](screens.md#screen-collection)에 적용했다. [설치물 획득 조건 상세](../sources-2026-12-21.md#claim-ticket31)에서는 같은 형태로 보상을 받는다. [구현과 검증](../sources-2026-12-21.md#coupon-pattern31)
 
 | 상태 | 왼쪽 안내 | 절취선 오른쪽 |
 | --- | --- | --- |
@@ -251,7 +251,7 @@
 
 ### 테마 장식 쿠폰
 
-[dev 테마 수집](../sources-2026-12-21.md#theme-ticket31)에서 모든 별을 모은 테마는 ‘받을 수 있는 보상’으로 올라간다. 아직 장식을 받지 않았을 때만 쿠폰을 쓴다. 왼쪽에는 장식 이름과 자동 배치 안내를 쓰고 오른쪽에 ‘장식 받기’를 둔다.
+[테마 수집](../sources-2026-12-21.md#theme-ticket31)에서 모든 별을 모은 테마는 ‘받을 수 있는 보상’으로 올라간다. 아직 장식을 받지 않았을 때만 쿠폰을 쓴다. 왼쪽에는 장식 이름과 자동 배치 안내를 쓰고 오른쪽에 ‘장식 받기’를 둔다.
 
 수령하면 장식이 은하계에 놓이고 테마 완성 안내가 뜬다. 테마 카드에는 장식 이름과 ‘장식 보관하기’ 버튼이 남는다. 보관한 뒤에는 ‘은하계에 다시 놓기’로 바뀐다. 계속 관리할 수 있도록 이 자리에 완료 도장을 남기지 않는다.
 

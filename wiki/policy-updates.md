@@ -8,7 +8,7 @@
 
 12월 28일부터 30일까지 바뀐 게임 규칙을 한 장에 모았다. 자세한 규칙은 각 줄의 링크에 있다.
 
-- 기준 날짜: 2026-12-30 · 공개 96~139
+- 기준 날짜: 2026-12-31 · 공개 96~140
 - 최종 수정일: 2026-12-31
 - 출처: [배포 이력](release-history.md) · [확정된 정책](stellar-life-backlog.md#release94) · [검증 기록](sources-2026-12-21.md) · 공개판과 dev 커밋 대조
 
@@ -75,6 +75,7 @@
 | [귀환 뒤 보던 별](currency-adventure.md#return-selection) | 보상을 받아도 보던 별을 그대로 둔다. | [122](release-history-2026-12.md#public122) |
 | [마중](currency-adventure.md#return-friend) | 처음 인사를 나눈 별이 결과 화면에서 반긴다. 추가 보상은 없다. | [128](release-history-2026-12.md#public128) |
 | [귀환 결과](design/screens.md#screen-lumi) | 결과 화면에서 도안을 바로 제작하고 새 이야기로 이어 간다. 루미는 첫 귀환, 새 도안, 별자리 완성 때만 나온다.<br>*전에는 · 별 방문과 탐험 기록 바로가기가 있음* | [138](release-history-2026-12.md#public138) |
+| [제작과 수령 쿠폰](design/components.md#comp-ticket) | 귀환과 수집의 제작, 설치물 획득은 완료 도장을 보여 준다. 테마 장식은 첫 수령 후 보관·재배치 버튼으로 바뀐다. | [140](release-history-2026-12.md#public140) |
 | [탐험 출발](design/screens.md#screen-lumi) | 카드 하나에서 랜덤, 지정, 별자리 관측을 고르고 출발한다. 보상과 조건은 같다.<br>*전에는 · 방식마다 카드와 보내기 버튼이 따로 있음* | [139](release-history-2026-12.md#public139) |
 | [별자리 탭](design/screens.md#screen-sky) | 오늘의 별자리와 다음 할 일 하나만 먼저 보인다. 날짜, 비교, 추천, 기록은 한 번에 펼친다.<br>*전에는 · 모두 펼쳐져 있음* | [138](release-history-2026-12.md#public138) |
 | [별자리 일정](design/screens.md#screen-sky) | 고른 날짜와 지역의 일정만 보인다. 지난 관측 기록은 이야기 상세에서 연다.<br>*전에는 · 수집 상태와 주말로도 걸러 봄* | [139](release-history-2026-12.md#public139) |

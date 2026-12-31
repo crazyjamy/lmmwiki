@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-30 · [공개 139](release-history-2026-12.md#public139) · [공개 검사](sources-2026-12-21.md#public139)
+- 기준 날짜: 2026-12-31 · [공개 140](release-history-2026-12.md#public140) · [공개 검사](sources-2026-12-21.md#public140)
 - 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,7 +30,7 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 139 · 6512737](https://github.com/crazyjamy/dustgame/commit/6512737dc8e5a2369f66a5487ef5f5e8e9c077e5)<br>1.13.81-036cc040-public.139 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 140 · df9993f](https://github.com/crazyjamy/dustgame/commit/df9993fad26cd11abf2c32752b217bacd1e9f341)<br>1.13.81-8a0319f8-public.140 | 한국어 |
 | [dev](https://crazyjamy.github.io/playground/dustgame/) | [배포 버전](https://crazyjamy.github.io/playground/dustgame/VERSION.json) · [첫 배포 검증](sources-2026-12-21.md#pg-dev) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 

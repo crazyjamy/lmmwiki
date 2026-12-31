@@ -10,10 +10,22 @@
 공개판에 올린 변경의 커밋, 빌드, 검사, 테스트판 병합을 배포별로 적는다. 무엇이 언제 바뀌었는지는 [배포 이력](release-history.md)의 목록에서 먼저 찾는다. 제목을 누르면 본문이 열린다.
 
 - 기준 날짜: 항목별 표기. ‘현재’, ‘최신 공개’, ‘미확인’은 기록 당시의 상태다.
-- 최종 수정일: 2026-12-30
+- 최종 수정일: 2026-12-31
 - 출처: 각 항목의 커밋과 배포 링크. 2026-12-25에 [배포 이력](release-history.md)에서 본문을 바꾸지 않고 옮겼다. 본문의 ‘아래에 보존’한 11월 이력은 [11월 배포 기록](release-history-2026-11.md)에 있다.
 
 ## 12월 21일부터
+
+<a id="public140"></a>
+
+### 2026-12-31 · 공개 140 · 귀환 화면과 쿠폰
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 [공개 게임](https://crazyjamy.github.io/dustgame/)에 귀환 결과 정리와 [쿠폰](design/components.md#comp-ticket)을 적용했다. 재료 소모량, 지급 조건과 저장 형식은 유지했다.
+
+- 개발 브랜치의 d948ec8, 734431a, b48610b, 27656da, 220ad79, 1bfea8a를 차례로 옮겼다. 공개판의 수집 목표 문구와 도감, 엽서 화면은 유지했다.
+- [공개 df9993f](https://github.com/crazyjamy/dustgame/commit/df9993fad26cd11abf2c32752b217bacd1e9f341) · 1.13.81-8a0319f8-public.140 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52894311286) · [버전](https://crazyjamy.github.io/dustgame/VERSION.json)
+- [개발 브랜치 병합 1889245](https://github.com/crazyjamy/dustgame/commit/188924591bb4d4f529eb59bae3c50edf93cda0c7) 전후의 파일은 동일하다. dev 배포 값과 목표 설정 문구는 유지했다.
+
+[검사 결과](sources-2026-12-21.md#public140)
 
 <a id="public139"></a>
 
