@@ -8,7 +8,7 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-31 · 공개 141
+- 기준 날짜: 2026-12-31 · 공개 142
 - 최종 수정일: 2026-12-31
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
@@ -29,6 +29,7 @@
 
 | 공개 | 바뀐 것 | 배포 |
 | --- | --- | --- |
+| [142](release-history-2026-12.md#public142) | E 별도 저장, 50종 탄생·골드와 긴 탐험 | 12-31 · [e6f2e13](https://github.com/crazyjamy/dustgame/commit/e6f2e13201ae82b0cd0212f6378acca4c7fc5584) |
 | [141](release-history-2026-12.md#public141) | 첫 관측 뒤 새 별 보관 안내, 모은 별 탭과 상점 필터의 누름 폭, 성장 완료 표시 | 12-31 · [e25e25b](https://github.com/crazyjamy/dustgame/commit/e25e25b36d604326614de8fce20ec5dbd8fda105) |
 | [140](release-history-2026-12.md#public140) | 탐험 귀환 보상과 이야기 진행 구분, 제작·설치물 획득·테마 장식 쿠폰 | 12-31 · [df9993f](https://github.com/crazyjamy/dustgame/commit/df9993fad26cd11abf2c32752b217bacd1e9f341) |
 | [139](release-history-2026-12.md#public139) | 루미의 출발 카드 통합, 고른 날짜와 지역만 보이는 별자리 일정, 흐린 글자와 아이콘 개선 | 12-30 · [6512737](https://github.com/crazyjamy/dustgame/commit/6512737dc8e5a2369f66a5487ef5f5e8e9c077e5) |

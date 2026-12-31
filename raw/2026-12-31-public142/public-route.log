@@ -1,0 +1,134 @@
+390 빛을 눌러 새 별 만나기 · 5초
+360 Tap the light to meet a star · 5s
+1280 Tap the light to meet a star · 5s
+390 pending {
+  id: 'butterfly',
+  start: 1798709905589,
+  end: 1798709910589,
+  kind: 'free',
+  mode: 'random'
+}
+360 pending {
+  id: 'cookie',
+  start: 1798709905596,
+  end: 1798709910596,
+  kind: 'free',
+  mode: 'random'
+}
+1280 pending {
+  id: 'lily',
+  start: 1798709905838,
+  end: 1798709910838,
+  kind: 'free',
+  mode: 'random'
+}
+390 60
+7
+✦
+별빛 창가
+✦
+·
+✧
+·
+♡
+♡
+반가워, #2 나비성운!
+첫 발견 · 도감 2/50
+● 이 브라우저에 저장했어요
+360 60
+7
+✦
+Starlit window
+✦
+·
+✧
+·
+♡
+♡
+Hello, #2 Jupiter!
+First discovery · Collection 2/50
+● Saved in this browser
+1280 30s–3h
+✦
+·
+✧
+·
+Sola
+♡
+Aria
+♡
+Hello, #2 Aria!
+First discovery · Collection 2/50
+Galaxy
+Star collection
+Storage
+0
+Shop
+● Saved in this browser
+360 goal Choose a star in the journal.
+
+Open expedition journal
+1
+Send a star exploring
+Now
+2
+Wait for the return
+3
+Collect the rewards
+Ready to claim · 1
+Today’s wishes
+0/1
+Shelter memory pieces
+1/3
+390 goal 60
+7
++1
+✦
+별빛 창가
+✦
+·
+✧
+·
+● 이 브라우저에 저장했어요
+별빛 임무지기 나리
+지금 할 일 · 0/3
+루미와 첫 탐험
+
+수첩에서 탐험할 별을 골라요.
+
+탐험 수첩 열기
+1
+탐험 보내기
+지금
+2
+별이 돌아오기
+3
+귀환 보상 받기
+받을 보상 1개
+오늘의 부탁
+0/1
+쉼터의 기억 조각
+1/3
+1280 goal Choose a star in the journal.
+
+Open expedition journal
+1
+Send a star exploring
+Now
+2
+Wait for the return
+3
+Collect the rewards
+Ready to claim · 1
+Today’s wishes
+0/1
+Shelter memory pieces
+1/3
+390 butterfly 65 7 [ 1, 0, 0 ] 66173
+360 cookie 65 7 [ 1, 0, 0 ] 66175
+1280 lily 65 7 [ 1, 0, 0 ] 65967
+[
+  { status: 'fulfilled', value: undefined },
+  { status: 'fulfilled', value: undefined },
+  { status: 'fulfilled', value: undefined }
+]

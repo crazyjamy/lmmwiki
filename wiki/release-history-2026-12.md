@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public142"></a>
+
+### 2026-12-31 · 공개 142 · E 전용 링크와 긴 탐험
+
+고양이 개발자 제니 · 프로젝트 담당자의 공개 승인으로 [공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E)을 열었다. 기본 주소는 기존 게임과 저장을 유지한다. dev 책장 개편, iOS, itch.io는 이번 범위에 없다.
+
+- dev → main 순서로 6e96b9c → 235f9df, 68a9f5a → 8d1f4d6, 998ef44 → ed01ee1, 43a351e → 2214b4a, 57db9bb → aef2cea, db5af38 → fb81453, abb0942 → b14411c, a50e957 → 853eec5. 공개판의 모듈 버전과 앨범 이름을 유지했다.
+- [공개 e6f2e13](https://github.com/crazyjamy/dustgame/commit/e6f2e13201ae82b0cd0212f6378acca4c7fc5584) · 1.13.81-853eec5c-public.142 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52941040217) · [저장과 플레이 검사](sources-2026-12-21.md#public142).
+- [dev 병합 984a2fa](https://github.com/crazyjamy/dustgame/commit/984a2fadd7eb63726599014d71225f019e4841b7) 전후 파일 차이 없음. [저장 구분](save-release.md#save-data).
+
 <a id="public141"></a>
 
 ### 2026-12-31 · 공개 141 · 첫 성장 안내와 조작 영역

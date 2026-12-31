@@ -10,7 +10,7 @@
 - 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
 - 출처: 프로젝트 담당자의 2026-12-31 제안(탄생과 골드 생산을 천천히, 최대 3시간, 반짝이·골드 수령 시 해당 별의 반응), [공개 코드 대조](sources-2026-12-21.md#star-tempo-20261231), [게임성 개선 로드맵](game-design-roadmap.md)
-- 상태: **[E 신규 일반 저장 dev 적용](game-design-roadmap.md#tempo-e-results) · [탄생 간격 긍정 의견](game-design-roadmap.md#g8-followup) · 전체 만족 판단과 공개 대기.** [승인 기준](#tempo-approved) · [실행 순서](#tempo-orca-approved) · [비교 모델](#tempo-final-balance)
+- 상태: **[공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E) · [탄생 간격 긍정 의견](game-design-roadmap.md#g8-followup) · [공개 142](release-history-2026-12.md#public142) E 전용 링크 적용 · 전체 만족 판단 대기.** [승인 기준](#tempo-approved) · [실행 순서](#tempo-orca-approved) · [비교 모델](#tempo-final-balance)
 
 <a id="tempo-approved"></a>
 

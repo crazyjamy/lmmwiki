@@ -14,7 +14,7 @@
 - 출처: 공개판 [재화 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/economy.mjs) · [골드 누적](https://github.com/crazyjamy/dustgame/blob/5a01264/web/gold-clock.mjs) · [탐험 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-trips.mjs) · [선물 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-gifts.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
 
-**[E 신규 저장 dev 적용](game-design-roadmap.md#tempo-e-results) · 공개 미적용** [E 50종 지급액](star-tempo-proposal.md#tempo-approved)·1분~3시간 주기·30분 적립(최소 1주기)을 신규 저장에서 적용했다. 기존 선물·제작·강화·확장 비용과 지급/소비처는 먼저 유지한다. [전체 소비 검증](star-tempo-proposal.md#tempo-final-balance)과 [G4 실행 순서](star-tempo-proposal.md#tempo-orca-approved) 참조. 아래는 실제 현행 공개 기준으로 유지한다.
+**[공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E) · [공개 142](release-history-2026-12.md#public142) 별도 저장** [E 50종 지급액](star-tempo-proposal.md#tempo-approved)·1분~3시간 주기·30분 적립(최소 1주기)을 신규 저장에서 적용했다. 기존 선물·제작·강화·확장 비용과 지급/소비처는 먼저 유지한다. [전체 소비 검증](star-tempo-proposal.md#tempo-final-balance)과 [G4 실행 순서](star-tempo-proposal.md#tempo-orca-approved) 참조. 아래는 실제 현행 공개 기준으로 유지한다.
 
 | 찾는 것 | 이동 |
 | --- | --- |
@@ -114,7 +114,7 @@
 | 감람석 능선 | Lv.3, 이슬 정수 별 | 45초 · 8골드 · 감람석 1개 |
 | 달의 바다 | Lv.5 | 90초 · 10골드 · 현무암 1개 |
 
-[E 테스트판](game-design-roadmap.md#g5-moon-tempo)에서는 새로 출발하는 달의 바다가 70초다. 먼 하늘의 같은 목적지는 기본 105초, 최저 90초다. 진행 중인 탐험의 남은 시간과 보상은 그대로다.
+[E판](game-design-roadmap.md#g5-moon-tempo)에서는 새로 출발하는 달의 바다가 70초다. 먼 하늘의 같은 목적지는 기본 105초, 최저 90초다. 진행 중인 탐험의 남은 시간과 보상은 그대로다.
 
 | 보내는 방법 | 더 받는 것 |
 | --- | --- |
@@ -131,9 +131,9 @@
 
 <a id="long-expedition"></a>
 
-### 긴 탐험 · E 테스트판
+### 긴 탐험 · E판
 
-2026-12-31 · 프로젝트 담당자 승인으로 [E 테스트판](https://crazyjamy.github.io/playground/dustgame/?tempo=E)에 적용했다. 첫 탐험 보상을 받은 다음 **루미의 탐험 수첩 → 지정 탐험 → 목적지 → 긴 탐험**에서 시간을 고르고 출발한다. 바로 위의 일반 출발 버튼은 기존 짧은 탐험이다.
+2026-12-31 · 프로젝트 담당자 승인으로 [공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E)에 적용했다. 첫 탐험 보상을 받은 다음 **루미의 탐험 수첩 → 지정 탐험 → 목적지 → 긴 탐험**에서 시간을 고르고 출발한다. 바로 위의 일반 출발 버튼은 기존 짧은 탐험이다.
 
 | 선택 | 목적지 재료 | 사용 예 |
 | --- | ---: | --- |
@@ -144,7 +144,7 @@
 
 - 긴 탐험은 이동 시간을 포함한 고정 시간이다. 태양풍 감지기는 이동 시간만 줄인다. 이동이 끝나면 현지에서 생산이 재개된다. 일반 골드 적립 한도와 목적지별 회당 골드는 같다. 한 번의 탐험으로 기록하며 엽서·별빛은 지급하지 않는다.
 - 화면을 닫아도 저장된 귀환 시각이 지나면 보상을 받을 수 있다. 같은 브라우저의 같은 E 저장을 다시 연다. 보상을 직접 받아야 해당 별의 골드를 받거나 다음 탐험을 보낼 수 있다. 중간에 다른 탐험으로 바꿀 수 없다.
-- [재고와 성장 검토](game-design-roadmap.md#g5-long) · [근거](sources-2026-12-21.md#long-e31). 기본판·공개판 미적용.
+- [재고와 성장 검토](game-design-roadmap.md#g5-long) · [근거](sources-2026-12-21.md#long-e31). 기본판에는 적용되지 않는다.
 
 <a id="economy-send"></a>
 
