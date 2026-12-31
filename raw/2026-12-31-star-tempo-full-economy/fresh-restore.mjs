@@ -1,0 +1,4 @@
+const mode=process.argv[2],root='./'+mode+'/',mod=n=>import(root+n+'.mjs?v=public-growth35-20261215');
+const [E,C,S,{DUSTS}]=await Promise.all(['dust-engine','economy','one-sky','dust-data'].map(mod));let t=Date.parse('2027-01-04T00:00:00+09:00'),s=S.convertSky(E.createState(t));
+let ix=DUSTS.findIndex(x=>x.id==='aurora');let start=E.mix(s,{},t,()=> (ix+.1)/DUSTS.length);if(!start.ok||s.pending.id!=='aurora')throw Error('mix');if(mode==='E')s.pending.end=t+5000;let newborn=E.finishMix(s,s.pending.end).dust,now=newborn.goldAt+10800000;
+let before=C.goldProduction(s,newborn,now);C.lockProduction(s,newborn,now);let result={mode,id:newborn.id,amount:before.amount,cycles:newborn.pricedCycles,units:newborn.pricedUnits};try{E.restore(JSON.stringify(s),now);result.restore='ok'}catch(e){result.restore=String(e)}console.log(result)

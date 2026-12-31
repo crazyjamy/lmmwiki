@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 별 50종 E 최종 지급액·전 소비 모델 | [결과](star-tempo-proposal.md#tempo-final-balance) · [근거](sources-2026-12-21.md#tempo-final-full) |
 | 별 50종 경제 시뮬레이션 | [30/90/180일 결과](star-tempo-proposal.md#tempo-economy-simulation) · [실행 근거](sources-2026-12-21.md#star-tempo-sim-20261231) |
 | 별 50종 탄생·골드·수령 반응 | [추가 검증](star-tempo-proposal.md#tempo-results) · [공개 139 코드·산술 대조](sources-2026-12-21.md#star-tempo-20261231) |
 | G2 첫 성장 안내·G0 대조 | [실플레이](game-design-roadmap.md#g2-results) · [추가 검증](sources-2026-12-21.md#g2-ui) · [배포본 및 실행 근거](sources-2026-12-21.md#game-g2-20261231) |

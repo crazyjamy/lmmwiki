@@ -22,7 +22,7 @@
 
 **[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 dev에서 확인했다.
 
-**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · 50종 탄생·골드·수령 반응 시안(검토 대기). [오르카 인계](star-tempo-proposal.md#tempo-orca), 기존 G3/G4/G6에서 검증.
+**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · 50종 탄생·골드·수령 반응 시안(검토 대기). [오르카 인계](star-tempo-proposal.md#tempo-orca), 기존 G3/G4/G6에서 검증. [E 최종 지급액·통합 소비 모델](star-tempo-proposal.md#tempo-final-balance) 승인 대기.
 
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
@@ -170,6 +170,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [E 최종 지급액·전체 소비 장기 검증](star-tempo-proposal.md#tempo-final-balance) 312경로 및 신규 저장 복원 차단을 오르카에 인계.
 - 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
 
 - 2026-12-31 · [50종 탄생·골드 경제 비교](star-tempo-proposal.md#tempo-economy-simulation) 30/90/180일 독립 모델과 저장 복원 차단 사항을 정리했다. 정책 변경 없음.
