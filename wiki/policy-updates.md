@@ -28,7 +28,7 @@
 
 | 항목 | dev에서 달라진 점 | 검증 |
 | --- | --- | --- |
-| [도감과 추억 앨범](design/screens.md#screen-collection) `확인 필요` | 발견한 별 필터, 별자리 목록과 읽음 표시, 모험 엽서·기념 엽서·이야기 세 탭, 받은 엽서 우선 표시 | [도감](sources-2026-12-21.md#catalog31) · [앨범과 회차](sources-2026-12-21.md#album31) |
+| [도감과 추억 앨범](design/screens.md#screen-collection) `확인 필요` | 별 도감 50칸과 발견 수, 별자리 목록과 읽음 표시, 엽서·이야기 두 탭, 모험 엽서 수집판 50행과 세 장소 | [도감](sources-2026-12-21.md#catalog31) · [엽서 통합](sources-2026-12-21.md#slots31) |
 
 <a id="policy-new"></a>
 

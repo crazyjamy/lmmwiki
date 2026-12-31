@@ -168,6 +168,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [dev 별 도감과 엽서 앨범](sources-2026-12-21.md#slots31)에서 별마다 세 장소의 빈칸을 채워요.
+
 - 2026-12-31 · [dev 모험 엽서](sources-2026-12-21.md#scroll31)를 페이지 이동 없이 끝까지 볼 수 있어요.
 
 - 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)에서 가능한 신규 관측 50종 분기를 검증하고 안내 막힘을 확인했다. 실플레이 후속 필요.
@@ -179,6 +181,5 @@
 - 2026-12-30 · [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)를 정리했다. 직접 플레이 만족 뒤 외부 테스트.
 - 2026-12-30 · [공개 139](sources-2026-12-21.md#public139)에서 탐험 출발을 카드 하나로 모으고 별자리 일정을 간단하게 했어요.
 - 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
-- 2026-12-30 · [공개 138](sources-2026-12-21.md#public138)에서 화면 모양을 하나로 맞추고 탐험, 별자리, 상점, 설정을 정리했어요.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
