@@ -10,7 +10,7 @@
 지난 점검에서 나온 오류, 제안, 결정의 기록이다. 지금 남은 것은 [확인이 필요한 사항](open-questions.md)에 있다. 제목을 누르면 본문이 열린다. ‘미해결’, ‘테스트 적용’ 같은 상태는 기록 당시 그대로이며 지금 상태가 아니다.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-29
+- 최종 수정일: 2026-12-31
 - 출처: 각 항목의 근거 링크. 2026-12-25에 [확인이 필요한 사항](open-questions.md)에서 옮겼다. 작성자 표기 규칙에 따라 이름 한 곳을 ‘프로젝트 담당자’로 바꾼 것 말고는 본문을 고치지 않았다.
 
 <a id="review124"></a>
@@ -41,6 +41,7 @@
 
 | 등록일 | 제안 | 근거 | 상태 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [50종 탄생·골드·수령 반응](star-tempo-proposal.md) | [312경로·936시점 검증](star-tempo-proposal.md#tempo-final-balance) · [담당자 결정](../raw/2026-12-31-star-tempo-approval/decision.md) | 채택 · 2026-12-31. E 지급액·신규 저장 개발 및 기존 테스트 백업. [오르카 실행 순서](star-tempo-proposal.md#tempo-orca-approved), 공개 미적용. |
 | 2026-12-26 | 방이 찬 뒤 새로 태어난 별의 위치를 먼저 보여 주고, 같은 종이어도 그 친구를 다시 찾을 수 있는지 관찰한다. 위치 안내는 [공개 94](release-history-2026-12.md#public94)에 들어갔고, 다시 찾기는 [T-01](stellar-life-backlog.md#t-01)로 남았다. | [8-8 종합 검토](stellar-life-backlog-history.md#thread-8-8) · [체험 수첩](../raw/2026-12-26-stellar-8-8/review.html) | 채택 · 2026-12-29 프로젝트 담당자 결정. [T-01](stellar-life-backlog.md#t-01)로 공개됐다. |
 | 2026-12-26 | 짧은 방문은 재회 한 번으로 마치고, 더 머물면 같은 장소에 다녀온 두 친구의 이야기를 선택해서 보는 안을 검토한다. | [8-7 장기 비교](stellar-life-backlog-history.md#thread-8-7) · [검사](sources-2026-12-21.md#stellar-8-7) | 보류 · 2026-12-29 프로젝트 담당자 결정. [T-04](stellar-life-backlog.md#t-04)와 함께 다시 본다. |
 | 2026-12-25 | 귀환 시 실제 보상과 새 후일담만 먼저 보여 주고 새로 받은 모험 엽서에만 당시 친구의 이름과 번호를 연결하는 안을 검토한다. | [8-6 모험·엽서](stellar-life-backlog-history.md#thread-8-6) · [검사](sources-2026-12-21.md#stellar-8-6) | 티켓으로 이어감 · 2026-12-29 프로젝트 담당자 결정. [T-18](stellar-life-backlog.md#t-18)에서 검토한다. 승인 전이다. |

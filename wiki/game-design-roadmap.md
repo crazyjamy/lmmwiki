@@ -9,7 +9,7 @@
 - 기준 날짜: 2026-12-31 · [공개 139](release-history-2026-12.md#public139) · [검증 기록](sources-2026-12-21.md#public139)
 - 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
-- 상태: **G1·G2 완료. 첫 성장 안내는 dev 검증 후 공개 대기. G3·G4 수치 비교와 G6 기존 수령 반응 검사 진행. [신규 정책은 승인 전](star-tempo-proposal.md#tempo-results).**
+- 상태: **G1·G2 완료. 첫 성장 안내는 dev 검증 후 공개 대기. G3·G4 수치 비교와 G6 기존 수령 반응 검사 진행. [E 신규 저장 방향 승인 · 실행 순서](star-tempo-proposal.md#tempo-orca-approved), 백업·개발·검증 대기.**
 - 출처: 2026-12-30 게임 기획자 관점 평가 및 후속 정리 요청 · [주간 UX](ux-roadmap.md#remaining-hold-20261230) · [살아 있는 은하계 13단계](stellar-life-roadmap.md#life-13-7) · [기존 기획 백로그](stellar-life-backlog.md#backlog-next) · 아래 단계별 현행 정책과 과거 분석.
 
 이 로드맵은 기존 UX 개선이나 차기 기획 번호를 잇는 신규 기능 개발 계획이 아니다. **별을 만나는 즐거움, 선택의 의미, 성장의 성취, 오래 함께 지낼 이유를 검증하는 게임 기획 연구**다. G1~G8은 독립 번호이며 주간 UX 1~14단계, 생활감 13단계나 T 티켓 및 QA 번호를 재개하지 않는다.
@@ -42,12 +42,14 @@
 
 ## 진행 순서
 
+**최신 착수 기준:** [오르카 실행 순서](star-tempo-proposal.md#tempo-orca-approved)에서 순서 0~1(최신 차이 대조와 테스트 데이터 백업/복원)부터 진행한다. G1/G2 및 기존 UX 개선 재작업 금지. G4 저장 계약을 G3 탄생 구현에 앞서 검증하는 선행 조건만 추가한다.
+
 | 단계 | 목표 | 착수 조건 | 상태 |
 | --- | --- | --- | --- |
 | [G1](#g1) `완료` | 핵심 재미와 성공 조건 정의 | 공개 139 정책·코드 대조 | [분석 완료](#g1-results) |
 | [G2](#g2) | 첫 10분·첫 성장 | [G1 지표](#g1-metrics) 정의 완료, 기존 안정화 및 신규 실화면 확인 | [플레이 완료 · 공개 대기](#g2-results) |
-| [G3](#g3) | 별·은하계 성장 속도 | G2 정체 원인과 현재 성장 정책 확보 | [50종 성장 비교](star-tempo-proposal.md#tempo-results) · 진행 중 |
-| [G4](#g4) | 플레이 방식별 경제 균형 | G3 성장 목표·공통 모델 입력 | [E 최종 후보·전 소비 검증](star-tempo-proposal.md#tempo-final-balance) · 승인/저장·실플레이 검증 대기 |
+| [G3](#g3) | 별·은하계 성장 속도 | G2 정체 원인과 현재 성장 정책 확보 | [승인된 탄생 시간](star-tempo-proposal.md#tempo-approved) · 저장 선행 후 구현 |
+| [G4](#g4) | 플레이 방식별 경제 균형 | G3 성장 목표·공통 모델 입력 | [E 승인 · 백업/저장 검증 선행](star-tempo-proposal.md#tempo-orca-approved) · 구현 및 실플레이 대기 |
 | [G5](#g5) | 탐험 선택·별자리 수집 | G3·G4 기준 및 기존 원정 검증 | 대기 |
 | [G6](#g6) | 자율 생활·교감의 체감 | G1 기준, 13-7 기록, 직접 플레이의 편중 증거 | [기존 반응 검사](star-tempo-proposal.md#tempo-results) · 진행 중 |
 | [G7](#g7) | 중후반·성장 완료 이후 | G3~G6의 결과 | 대기 |
@@ -254,7 +256,7 @@ G0 항목은 기존 [남은 작업](ux-roadmap.md#remaining-hold-20261230)에 �
 
 ## G3 · 성장 속도
 
-**검토 입력(2026-12-31):** [50종 탄생 설정표](star-tempo-proposal.md#tempo-table)의 첫/재관측 시간(최대 3시간)과 첫 성장 예외를 이 단계의 모델로 검증한다. [G2 완료](#g2-results) 후 [50종 검증](star-tempo-proposal.md#tempo-results) 진행. 별도 단계/확정 정책 아님.
+**승인 입력(2026-12-31):** [50종 탄생 설정표](star-tempo-proposal.md#tempo-table)의 첫/재관측 시간과 첫 성장 예외를 신규 저장 기준으로 개발한다. [승인 후 실행 순서](star-tempo-proposal.md#tempo-orca-approved)의 백업·저장 계약 선행. G2 완료 보존, 공개 미적용.
 
 **목표:** 별의 성장과 은하계 확장이 서로 경쟁하거나 같은 행동만 반복시키는지 확인한다. G4는 비용·수급을, G3는 목표 도달과 성장의 체감을 담당한다.
 
@@ -268,7 +270,7 @@ G0 항목은 기존 [남은 작업](ux-roadmap.md#remaining-hold-20261230)에 �
 
 ## G4 · 경제 균형
 
-**검토 입력(2026-12-31):** [50종 주기·금액 및 한도 후보](star-tempo-proposal.md)를 기존 G3/G4 공통 모델에서 대조. [독립 30/90/180일 실행 결과](star-tempo-proposal.md#tempo-economy-simulation)는 재사용하되 미반영 소비·저장 호환·실플레이만 후속 검증하고 단계 완료로 보지 않는다. [E 최종 지급액·전 소비 모델](star-tempo-proposal.md#tempo-final-balance)에서 312경로를 추가 검증했다. 이후 새 저장 복원·실시간 플레이·소수 별 경로 검증만 후속 진행하고 수치 및 신규 저장 정책은 승인 요청. 최대 3시간 한 회차 보상과 적립 한도 구분 유지.
+**검토 입력(2026-12-31):** [50종 주기·금액 및 한도 후보](star-tempo-proposal.md)를 기존 G3/G4 공통 모델에서 대조. [독립 30/90/180일 실행 결과](star-tempo-proposal.md#tempo-economy-simulation)는 재사용하되 미반영 소비·저장 호환·실플레이만 후속 검증하고 단계 완료로 보지 않는다. [E 최종 지급액·전 소비 모델](star-tempo-proposal.md#tempo-final-balance)에서 312경로를 추가 검증했다. 담당자가 E안 및 신규 저장 기준 개발을 승인했다. [백업·저장 검증 선행 후 구현](star-tempo-proposal.md#tempo-orca-approved)하고, 실제 플레이와 소수 별 경로 검증을 완료한다. 추가 가격·보상 정책 및 공개는 별도 승인. 최대 3시간 한 회차 보상과 적립 한도 구분 유지.
 
 **목표:** 별을 많이 모으거나 자주 접속해야만 진행되는 구조인지 판정한다. 기존 [10-2~10-7](currency-adventure-history.md#economy102)·[재화 QA](qa.md#qa002)에서 이미 확인된 가격·지급 코드의 전수 검사를 재개하지 않는다.
 
@@ -339,7 +341,7 @@ G0 항목은 기존 [남은 작업](ux-roadmap.md#remaining-hold-20261230)에 �
 | 개발과 공개 | [개발·배포 절차](save-release.md#development-workflow) 및 기존 [역할 분담](stellar-life-roadmap.md#life-handoff) 유지. 담당자 승인 전 게임 수정·공개 배포 없음 |
 | 중단 기준 | 가설이 재현되지 않거나 기존 정책으로 만족할 경우 수정 없이 종료. 기존 이력 유지, 불필요한 수치·기능·QA 증가 방지 |
 
-G1~G8은 **검증 우선 계획**이다. G2의 첫 성장 안내 수정과 별별 시간 제안은 별개다. [수치와 수령 반응](star-tempo-proposal.md#tempo-results)은 승인 전이며 G5·G7·G8은 대기한다.
+G1~G8은 **검증 우선 계획**이다. G2의 첫 성장 안내 수정과 별별 시간 적용은 별개다. [E 최종 추천안과 신규 저장 기준](star-tempo-proposal.md#tempo-approved)은 승인됐으며 실제 개발·검증은 대기, G5·G7·G8은 선행 단계 완료 후 착수한다.
 
 <a id="game-hold"></a>
 

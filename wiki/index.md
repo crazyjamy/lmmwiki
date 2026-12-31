@@ -22,7 +22,7 @@
 
 **[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 dev에서 확인했다.
 
-**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · 50종 탄생·골드·수령 반응 시안(검토 대기). [오르카 인계](star-tempo-proposal.md#tempo-orca), 기존 G3/G4/G6에서 검증. [E 최종 지급액·통합 소비 모델](star-tempo-proposal.md#tempo-final-balance) 승인 대기.
+**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · E 지급액·신규 저장 개발 승인. [오르카 실행 순서](star-tempo-proposal.md#tempo-orca-approved)에서 백업·저장 검증부터 착수. [통합 소비 모델](star-tempo-proposal.md#tempo-final-balance), 공개 미적용.
 
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
@@ -170,6 +170,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [E안 승인·신규 저장 개발 인계](star-tempo-proposal.md#tempo-orca-approved). 기존 저장 백업·복원 후 신규 경제/성장 검증, 공개 배포는 별도 승인.
 - 2026-12-31 · [E 최종 지급액·전체 소비 장기 검증](star-tempo-proposal.md#tempo-final-balance) 312경로 및 신규 저장 복원 차단을 오르카에 인계.
 - 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
 
@@ -185,7 +186,5 @@
 - 2026-12-31 · [dev 추억 앨범과 별자리 회차](sources-2026-12-21.md#album31)에서 받은 엽서와 읽을 이야기를 먼저 볼 수 있어요.
 
 - 2026-12-31 · [dev 도감과 이야기](sources-2026-12-21.md#catalog31)에서 발견한 별, 남은 별자리와 새 이야기를 따로 볼 수 있어요.
-- 2026-12-31 · [G1 핵심 재미와 플레이 유형](game-design-roadmap.md#g1-results)을 공개 139 기준으로 분석했다. 게임 변경 없음.
-- 2026-12-30 · [게임성 개선 로드맵](game-design-roadmap.md)을 G1~G8로 구체화했다.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

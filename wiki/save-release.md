@@ -9,7 +9,7 @@
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
 - 기준 날짜: 2026-12-30 · [공개 139](release-history-2026-12.md#public139) · [공개 검사](sources-2026-12-21.md#public139)
-- 최종 수정일: 2026-12-30
+- 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
 
@@ -111,6 +111,8 @@ dev와 공개 게임은 같은 도메인에서 서로 다른 저장 키를 사�
 <a id="save-protect"></a>
 
 ### 기록 보호
+
+**차기 신규 저장 경제 테스트(2026-12-31 승인, 미구현):** [오르카 실행 순서의 백업·신규 저장 계약](star-tempo-proposal.md#tempo-orca-approved)을 적용한다. 기존 테스트 데이터의 기기별 내보내기·해시 확인·격리 복원 후 별도 신규 일반 저장을 생성한다. 원본 자동 삭제·덮어쓰기 금지, 백업 파일은 비공개 보관. 현행 저장 키와 공개판 동작은 유지하며 신규 버전 번호와 구/신 복원·원복 계약은 구현 시 검증한다. 공개 초기화·배포 승인 아님.
 
 | 상황 | 게임의 동작 |
 | --- | --- |
