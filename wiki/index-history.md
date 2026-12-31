@@ -19,6 +19,8 @@
 
 ### 12월 31일
 
+- 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
+
 - 2026-12-31 · [50종 탄생·골드 경제 비교](star-tempo-proposal.md#tempo-economy-simulation) 30/90/180일 독립 모델과 저장 복원 차단 사항을 정리했다. 정책 변경 없음.
 
 - 2026-12-31 · [별 50종 탄생·골드·수령 반응](star-tempo-proposal.md)을 G3/G4/G6 검증 후보로 설계했다. 정책·게임 변경 없음.

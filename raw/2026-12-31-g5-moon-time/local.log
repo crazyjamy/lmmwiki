@@ -1,0 +1,6 @@
+local-70-390 소요 시간 70초  지정 탐험에서는 엽서와 별빛을 얻을 수 없어요.  달 현무암 +1 골드 +10
+local-90-412 소요 시간 90초  지정 탐험에서는 엽서와 별빛을 얻을 수 없어요.  달 현무암 +1 골드 +10
+local-70-360 Duration: 52.5 s  No postcards or starlight on chosen expeditions.  Lunar basalt +1 G
+local-70-360 PASS 52.5 70 [ 0, 0, 1 ]
+local-70-390 PASS 70 70 [ 0, 0, 1 ]
+local-90-412 PASS 90 70 [ 0, 0, 1 ]

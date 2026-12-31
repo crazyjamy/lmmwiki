@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [E 달의 바다](game-design-roadmap.md#g5-moon-tempo)를 신규 출발부터 70초로 줄였다. 기본판은 90초를 유지한다.
+
 - 2026-12-31 · [G8 후속 확인](game-design-roadmap.md#g8-followup)에서 별별 탄생 간격에 대한 첫 의견과 배치 규모별 부탁·복귀 결과를 정리했다.
 
 - 2026-12-31 · [공개 141](release-history-2026-12.md#public141)에서 첫 관측 뒤 새 별을 보관할 수 있게 하고 탭과 필터의 누름 폭, 성장 완료 배지를 고쳤다.
@@ -185,7 +187,6 @@
 
 - 2026-12-31 · [E안 승인·신규 저장 개발 인계](star-tempo-proposal.md#tempo-orca-approved). 기존 저장 백업·복원 후 신규 경제/성장 검증, 공개 배포는 별도 승인.
 - 2026-12-31 · [E 최종 지급액·전체 소비 장기 검증](star-tempo-proposal.md#tempo-final-balance) 312경로 및 신규 저장 복원 차단을 오르카에 인계.
-- 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
 
 
 
