@@ -9,7 +9,7 @@
 별을 누르거나 가만히 지켜볼 때 나오는 표정, 몸짓, 빛의 현재 기준.
 
 - 기준 날짜: 2026-12-26 · [공개 86](../release-history-2026-12.md#public86) 코드. 교감은 [공개 77](../release-history-2026-12.md#public77)에서 적용
-- 최종 수정일: 2026-12-28
+- 최종 수정일: 2026-12-31
 - 출처: 공개판 [손길의 순서](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-touch.mjs) · [감정 우선순위](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-emotion-policy.mjs) · [성장별 표현](https://github.com/crazyjamy/dustgame/blob/5a01264/web/room-star-growth.mjs). [대조 기록](../sources-2026-12-21.md#design86)
 
 | 찾는 것 | 이동 |
@@ -149,6 +149,8 @@ Lv.3 이상 별은 가만히 있을 때 성격에 맞는 감정을 차례로 보
 - 주운 뒤의 웃음은 Lv.1~2에서 2° 또는 4° 기울임, Lv.3부터 0.75~1초의 몸짓이다. 자동 수집에는 나오지 않는다.
 
 생산량과 수령 조건은 [재화 정책](../currency-adventure.md#골드와-반짝이)을 따른다.
+
+검토 중(미확정): [별 50종의 반짝이·골드 수령 반응](../star-tempo-proposal.md#tempo-table)을 G6에서 기존 미소/표정/몸짓 재사용으로 검증한다. 현재 기준은 바뀌지 않음.
 
 <a id="bond-quiet"></a>
 

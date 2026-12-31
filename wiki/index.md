@@ -22,6 +22,8 @@
 
 **[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · 기존 작업을 재사용하는 게임 기획 검증 계획. [G1 분석 완료](game-design-roadmap.md#g1-results), [G2 코드 경로 검증](game-design-roadmap.md#g2-results)에서 첫 성장 안내 문제 발견, 실플레이 후속 필요. 개발·공개는 별도 승인.
 
+**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · 50종 탄생·골드·수령 반응 시안(검토 대기). [오르카 인계](star-tempo-proposal.md#tempo-orca), 기존 G3/G4/G6에서 검증.
+
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
 [13단계 · 살아 있는 은하계 로드맵](stellar-life-roadmap.md) · 기존 자율 생활과 부담 없는 돌봄의 후속 연구. [정리·제거·통합 우선](stellar-life-roadmap.md#life-reduction). [13-6 고마움 수령](stellar-life-roadmap.md#life-13-6) · [13-7 독립 검증](stellar-life-roadmap.md#life-13-7) · 공개 132 검증 완료.
@@ -168,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [별 50종 탄생·골드·수령 반응](star-tempo-proposal.md)을 G3/G4/G6 검증 후보로 설계했다. 정책·게임 변경 없음.
+
 - 2026-12-31 · [dev 별 도감과 엽서 앨범](sources-2026-12-21.md#slots31)에서 별마다 세 장소의 빈칸을 채워요.
 
 - 2026-12-31 · [dev 모험 엽서](sources-2026-12-21.md#scroll31)를 페이지 이동 없이 끝까지 볼 수 있어요.
@@ -180,6 +184,5 @@
 - 2026-12-30 · [게임성 개선 로드맵](game-design-roadmap.md)을 G1~G8로 구체화했다.
 - 2026-12-30 · [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)를 정리했다. 직접 플레이 만족 뒤 외부 테스트.
 - 2026-12-30 · [공개 139](sources-2026-12-21.md#public139)에서 탐험 출발을 카드 하나로 모으고 별자리 일정을 간단하게 했어요.
-- 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

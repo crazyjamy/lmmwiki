@@ -9,7 +9,7 @@
 골드와 반짝이를 얻고 쓰는 곳, 골드가 쌓이는 규칙, 탐험과 재료를 다룬다.
 
 - 기준 날짜: 2026-12-26 · [공개 86](release-history-2026-12.md#public86) · 원정 고르기는 [공개 104](release-history-2026-12.md#public104)
-- 최종 수정일: 2026-12-29
+- 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [재화 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/economy.mjs) · [골드 누적](https://github.com/crazyjamy/dustgame/blob/5a01264/web/gold-clock.mjs) · [탐험 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-trips.mjs) · [선물 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-gifts.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
@@ -167,6 +167,8 @@
 <a id="economy-open"></a>
 
 ## 검토 중 · 미확정
+
+- [별 50종 골드 주기·금액과 적립 한도 후보](star-tempo-proposal.md) · 공개 139 단순 산술 대조. G4 검증 전 기존 생산·수령·30분 한도 정책 유지.
 
 - 루미의 별빛 산책([기획 초안·미구현](currency-adventure-history.md#walk-draft)).
 - 직접 탐사 재활용([백로그](currency-adventure-history.md#survey-backlog)).

@@ -9,7 +9,7 @@
 별을 만나고, 같은 종류끼리 합쳐 키우고, 이야기를 읽은 뒤 성장을 마무리하는 규칙이다.
 
 - 기준 날짜: 2026-12-28 · [공개 102](release-history-2026-12.md#public102). 별 만나기는 [공개 107](release-history-2026-12.md#public107) · [한 은하계 전환](release-history-2026-12.md#public113)
-- 최종 수정일: 2026-12-29
+- 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [성장 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-engine.mjs) · [성장 완료 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-lifecycle.mjs) · [별 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-data.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
@@ -236,7 +236,7 @@ Lv.5부터 별마다 별명을 지을 수 있다. 별명이 없어도 게임을 
 
 ## 검토 중 · 미확정
 
-지금은 없다. 보류한 것은 [확인할 사항](open-questions.md#oq-decide)에서 본다.
+[50종 첫/재관측 탄생 시간과 첫 성장 예외](star-tempo-proposal.md) · G2 후속과 G3 검증 후보. 기존 탄생·조합·성장 정책 유지. 보류한 것은 [확인할 사항](open-questions.md#oq-decide)에서 본다.
 
 <a id="이-문서를-고칠-때"></a>
 

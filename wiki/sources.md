@@ -14,6 +14,7 @@
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| 별 50종 탄생·골드·수령 반응 | [기획 후보](star-tempo-proposal.md) · [공개 139 코드·산술 대조](sources-2026-12-21.md#star-tempo-20261231) |
 | G2 첫 성장 안내·G0 대조 | [중간 결과](game-design-roadmap.md#g2-results) · [배포본 및 실행 근거](sources-2026-12-21.md#game-g2-20261231) |
 | dev 별 도감과 추억 앨범 | [화면 구성](design/screens.md#screen-collection) · [검증](sources-2026-12-21.md#album31) · [모험 엽서 스크롤](sources-2026-12-21.md#scroll31) · [엽서 통합](sources-2026-12-21.md#slots31) |
 | dev 도감과 이야기 | [화면 흐름](monthly-constellations.md#sky-screen) · [배포와 검증](sources-2026-12-21.md#catalog31) |

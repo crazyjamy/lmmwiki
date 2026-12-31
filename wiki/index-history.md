@@ -19,6 +19,8 @@
 
 ### 12월 30일
 
+- 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
+
 - 2026-12-30 · [공개 138](sources-2026-12-21.md#public138)에서 화면 모양을 하나로 맞추고 탐험, 별자리, 상점, 설정을 정리했어요.
 - 2026-12-30 · [관측 목록의 간격과 표시 수](sources-2026-12-21.md#sky25) 테스트판.
 - 2026-12-30 · [선택한 날의 별자리와 루미의 노트](sources-2026-12-21.md#sky24) 테스트판.
