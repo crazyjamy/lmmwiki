@@ -15,6 +15,7 @@
 | 찾는 것 | 이동 |
 | --- | --- |
 | 제작 쿠폰 | [사용 기준](design/components.md#comp-ticket) · [근거와 적용 후보](sources-2026-12-21.md#coupon-pattern31) |
+| 12월 31일 플레이 검사 | [첫 성장·탭·필터·배지와 공개 문서](sources-2026-12-21.md#play1231) |
 | 별 50종 E안 승인·신규 저장 | [담당자 결정](../raw/2026-12-31-star-tempo-approval/decision.md) · [승인 및 오르카 실행 순서](star-tempo-proposal.md#tempo-orca-approved) |
 | 별 50종 E 최종 지급액·전 소비 모델 | [결과](star-tempo-proposal.md#tempo-final-balance) · [근거](sources-2026-12-21.md#tempo-final-full) |
 | 별 50종 경제 시뮬레이션 | [30/90/180일 결과](star-tempo-proposal.md#tempo-economy-simulation) · [실행 근거](sources-2026-12-21.md#star-tempo-sim-20261231) |

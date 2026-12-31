@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [플레이 검사](sources-2026-12-21.md#play1231)에서 첫 성장 안내, 탭과 필터 크기, 성장 완료 배지를 확인했다.
+
 - 2026-12-31 · [공개 140](release-history-2026-12.md#public140)에서 귀환 보상을 먼저 보여 주고, 제작과 첫 수령에 쿠폰을 적용했다.
 - 2026-12-31 · [제작 쿠폰](design/components.md#comp-ticket)의 사용 기준과 [완료 도장 예시](../docs/design-examples/index.html#ex-ticket)를 등록했다.
 
@@ -185,7 +187,6 @@
 
 - 2026-12-31 · [dev 모험 엽서](sources-2026-12-21.md#scroll31)를 페이지 이동 없이 끝까지 볼 수 있어요.
 
-- 2026-12-31 · [G2 수정 전 기준선](game-design-roadmap.md#g2-results)에서 최초 관측 50종 분기를 대조했다.
 
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)
