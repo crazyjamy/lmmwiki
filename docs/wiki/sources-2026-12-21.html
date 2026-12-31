@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-31일">12월 31일</h2>
+<p><a id="direct31"></a></p>
+<details class="history"><summary><h3 id="2026-12-31--책장에서-바로-읽기와-별-상세-표지엽서"><span class="heading-date">2026-12-31</span>책장에서 바로 읽기와 별 상세 표지·엽서</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청으로 <a href="https://crazyjamy.github.io/playground/dustgame/">dev</a>의 <a href="design/screens.html#screen-collection">책장</a>에서 표지를 누르면 읽던 곳이 열린다. 처음 읽을 때와 다시 읽을 때 성장 이야기 본문 높이가 달라 저장한 스크롤 위치가 어긋나던 문제를 공통 본문 구성으로 수정했다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/279f1d87ed820e8c9528d99e584e196a705a79ee">개발 279f1d8</a> · <a href="https://github.com/crazyjamy/playground/commit/7f108410c1e6d6e3f238cd903b559e4782461405">playground 7f10841</a> · <a href="https://github.com/crazyjamy/playground/actions/runs/52923313949">Pages 성공</a>. VERSION.json의 sourceCommit 일치. 공개판 변경 없음.</li>
+<li>npm test와 bash scripts/update.sh 안의 테스트 각각 1,492개 통과, 실패 0, 건너뜀 0. 로컬에서 node scripts/check-collection-layout.mjs 24조건, check-nari-galaxy.mjs 3조건 통과.</li>
+<li>실제 dev에서 node scripts/check-bookshelf.mjs 3조건, check-story-reading.mjs 4조건 통과. 한국어 390·320·1280px, 영어 320·1280px를 두 검사에 나누어 확인했다. 격리 저장으로 시작 → 모은 별 → 이야기 → 표지 → 본문 → 목록 팝업, 재접속 후 회차와 스크롤 위치, 첫 독서 +5 및 재독 중복 방지, 검색과 별자리 이동을 확인했다.</li>
+<li>별 상세 → 함께 쓴 이야기에서 솔라의 엽서 세 장을 열어 번호와 원문을 확인했다. 별도 얼음위성 저장에서 0/5 표지와 빈 엽서 3칸을 확인했다. 같은 브라우저에서 예시 저장을 교체하자 백업 보호 안내가 떠 별도 브라우저 문맥으로 분리했다. 전체 원고와 모든 기기 조합은 미확인.</li>
+</ul>
+</details>
 <p><a id="fit31"></a></p>
 <details class="history"><summary><h3 id="2026-12-31--첫-성장-안내와-탭필터배지-재검증"><span class="heading-date">2026-12-31</span>첫 성장 안내와 탭·필터·배지 재검증</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자 요청으로 <a href="#play1231">오후 검사</a>의 QA-053~055를 <a href="https://github.com/crazyjamy/dustgame/commit/e2f8539d3dcd6a9a69451c2ba61f4f6584a2425f">e2f8539</a>에서 수정했다. 기존 QA-052 수정과 함께 <a href="https://crazyjamy.github.io/playground/dustgame/">dev</a>에서 재검증했다. <a href="https://github.com/crazyjamy/playground/commit/d9261fe1ea7bb74b840b75eaf534602e5dcf5991">배포 커밋</a> · <a href="https://github.com/crazyjamy/playground/actions/runs/52923040555">Pages 성공</a> · 실제 VERSION의 sourceCommit 일치. 원본과 배포용 격리본 각각 npm test 1,492건 통과, 실패·건너뜀 0건. 공개 140은 그대로여서 <a href="qa.html#issues">네 건 모두 공개 대기</a>다.</p>
