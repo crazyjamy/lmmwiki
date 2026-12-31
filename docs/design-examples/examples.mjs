@@ -108,3 +108,25 @@ for (const control of document.querySelectorAll('[data-arrival]')) {
     target.classList.add('arrival-target', 'is-playing');
   });
 }
+
+const ticketDemo = document.querySelector('#ex-ticket');
+const [readyTicket, usedTicket] = ticketDemo.querySelectorAll('.demo-ticket');
+const fullRoom = ticketDemo.querySelector('#ticket-full');
+const craftButton = readyTicket.querySelector('button');
+function previewTicket() {
+  ticketDemo.querySelector('#ticket-cost').textContent = '소행성 암석 조각 3개 사용 · ' + (fullRoom.checked ? '자리 부족으로 보관' : '바로 설치');
+  usedTicket.hidden = true;
+  readyTicket.hidden = false;
+}
+fullRoom.addEventListener('change', previewTicket);
+ticketDemo.querySelector('#ticket-reset').addEventListener('click', () => {
+  previewTicket();
+  craftButton.focus({preventScroll:true});
+});
+craftButton.addEventListener('click', () => {
+  ticketDemo.querySelector('#ticket-result').textContent = fullRoom.checked ? '보관함에 넣었어요.' : '은하계에 놓았어요.';
+  readyTicket.hidden = true;
+  usedTicket.hidden = false;
+  usedTicket.focus({preventScroll:true});
+});
+previewTicket();

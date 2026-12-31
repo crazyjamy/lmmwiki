@@ -156,3 +156,41 @@ dialog#modal:not([open]) { display: none; }
   .arrival-list .arrival-target { background: var(--color-surface-hover, #283748); animation: none; }
 }
 @media (forced-colors: active) { .arrival-target { outline: 2px solid Highlight; } }
+
+/* dev b48610b · 귀환 제작 쿠폰 */
+#ex-ticket .demo-ticket {
+  --stub: 5.25rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--stub);
+  align-items: center;
+  max-width: 410px;
+  margin-top: 16px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--color-reward) 9%, var(--color-surface-panel));
+  box-shadow: inset 0 0 0 1px var(--color-reward-border);
+  mask: radial-gradient(circle at calc(100% - var(--stub)) 0,transparent 5px,black 6px) top / 100% 51% no-repeat,
+        radial-gradient(circle at calc(100% - var(--stub)) 100%,transparent 5px,black 6px) bottom / 100% 51% no-repeat;
+}
+#ex-ticket .demo-ticket[hidden] { display: none; }
+#ex-ticket .demo-ticket[role=status] { background: var(--color-surface-panel); box-shadow: inset 0 0 0 1px var(--color-border-subtle); }
+#ex-ticket .demo-ticket > div { padding: 12px; word-break: keep-all; overflow-wrap: anywhere; }
+#ex-ticket .demo-ticket p { margin: 4px 0 0; color: var(--color-text-secondary); font-size: 14px; line-height: 1.6; }
+#ex-ticket .demo-ticket > :is(button,span) {
+  display: grid; place-items: center; align-self: stretch; position: relative;
+  color: #85d9be; padding: 4px; outline-offset: -4px;
+}
+#ex-ticket .demo-ticket > :is(button,span)::before {
+  content: ""; position: absolute; inset: 8px auto 8px 0; border-left: 1px dashed currentColor; opacity: .65;
+}
+#ex-ticket .demo-ticket button {
+  color: var(--color-reward); background: color-mix(in srgb,currentColor 8%,transparent);
+  min-height: 48px; border: 0; font-size: 14px; cursor: pointer;
+}
+#ex-ticket .demo-ticket button:hover { background: color-mix(in srgb,currentColor 16%,transparent); }
+#ex-ticket .demo-ticket strong {
+  display: grid; justify-items: center; align-content: center; width: 66px; aspect-ratio: 1;
+  box-sizing: border-box; border: 1px solid currentColor; border-radius: 50%;
+  color: inherit; outline: 1px dashed currentColor; outline-offset: -4px;
+  transform: rotate(-9deg); font-size: 12px; white-space: nowrap;
+}

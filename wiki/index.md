@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [제작 쿠폰](design/components.md#comp-ticket)의 사용 기준과 [완료 도장 예시](../docs/design-examples/index.html#ex-ticket)를 등록했다.
+
 - 2026-12-31 · [E안 승인·신규 저장 개발 인계](star-tempo-proposal.md#tempo-orca-approved). 기존 저장 백업·복원 후 신규 경제/성장 검증, 공개 배포는 별도 승인.
 - 2026-12-31 · [E 최종 지급액·전체 소비 장기 검증](star-tempo-proposal.md#tempo-final-balance) 312경로 및 신규 저장 복원 차단을 오르카에 인계.
 - 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
@@ -185,6 +187,5 @@
 - 2026-12-31 · [G2 수정 전 기준선](game-design-roadmap.md#g2-results)에서 최초 관측 50종 분기를 대조했다.
 - 2026-12-31 · [dev 추억 앨범과 별자리 회차](sources-2026-12-21.md#album31)에서 받은 엽서와 읽을 이야기를 먼저 볼 수 있어요.
 
-- 2026-12-31 · [dev 도감과 이야기](sources-2026-12-21.md#catalog31)에서 발견한 별, 남은 별자리와 새 이야기를 따로 볼 수 있어요.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

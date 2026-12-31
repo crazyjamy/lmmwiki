@@ -9,7 +9,7 @@
 버튼, 카드, 이야기 목록, 팝업을 새로 만들거나 고칠 때 보는 기준이다. 화면마다 무엇을 보여 줄지는 [화면별 기준](screens.md), 색과 간격 값은 [토큰](tokens.md)을 따른다.
 
 - 기준 날짜: 2026-12-26 · [공개 87](../release-history-2026-12.md#public87) · 배경 강조는 [공개 96](../release-history-2026-12.md#public96)
-- 최종 수정일: 2026-12-30
+- 최종 수정일: 2026-12-31
 - 출처: 게임 저장소의 [컴포넌트 가이드](https://github.com/crazyjamy/dustgame/blob/820ffaa/COMPONENT-GUIDE.md)와 공개판 코드 · [대조 기록](../sources-2026-12-21.md#design86)
 
 <a id="current-preview"></a>
@@ -20,6 +20,7 @@
 | 카드와 목록 | [표면과 글자 역할](#comp-cards) · [스켈레톤 배경](#arrival) · [펼치기](#comp-records) | [card-surfaces.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/card-surfaces.css) |
 | 이야기 | [목록과 읽기 화면](#comp-story) | [story-timeline.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-timeline.mjs) · [story-reader-controls.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/story-reader-controls.mjs) |
 | 엽서, 단서, 도안, 필터 | [공통 렌더러](#journal-components) | [journal-components.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/journal-components.mjs) |
+| 제작 쿠폰 · dev | [사용 기준](#comp-ticket) · [직접 제작해 보기](../../docs/design-examples/index.html#ex-ticket) | [귀환 화면](https://github.com/crazyjamy/dustgame/blob/b48610b/web/dust.mjs#L6704) |
 | 탭과 입력 | [탭, 필터, 키보드](#comp-tabs) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
 | 팝업 | [크기와 이동](#comp-popup) · [설정](#settings-action-rows) · [처음 안내](#first-visit-guide) | [mobile-dialog.css](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/mobile-dialog.css) |
 | 알림과 보상 | [토스트, 보상 칩](#comp-feedback) | [dust.mjs](https://github.com/crazyjamy/dustgame/blob/820ffaa/web/dust.mjs) |
@@ -217,6 +218,36 @@
 
 - 같은 엽서는 어디서 열어도 제목, 본문, 서명의 순서가 같다. 읽은 뒤의 버튼만 연 화면에 맞춘다.
 - 모은 별의 도안 카드는 필요한 재료 수만큼 원형 칸을 두고 모은 만큼 채운다. 도안 이름 옆 책 버튼으로 탐험 이야기를 연다.
+
+<a id="comp-ticket"></a>
+
+## 제작 쿠폰
+
+**대상 하나에 한 번만 할 수 있는 행동**을 보여 준다. 왼쪽에는 무엇을 얻고 무엇을 쓰는지, 오른쪽에는 실행할 행동을 둔다. 완료 후에도 같은 자리에서 결과를 확인할 수 있다. [직접 제작해 보기](../../docs/design-examples/index.html#ex-ticket)
+
+2026-12-31 기준 [dev 탐험 귀환](screens.md#screen-lumi)에 적용했다. 다른 화면은 아래 검토 후보에만 포함한다. [구현과 검증](../sources-2026-12-21.md#coupon-pattern31)
+
+| 상태 | 왼쪽 안내 | 절취선 오른쪽 |
+| --- | --- | --- |
+| 도안 미발견 또는 재료 부족 | 얻는 법이나 더 필요한 수량을 안내한다. | 쿠폰을 그리지 않는다. |
+| 제작 가능 | 작은 돌의자 · 소행성 암석 조각 3개 사용 · 바로 설치 또는 자리 부족으로 보관 | 금빛 바탕의 ‘제작하기’만 누를 수 있다. |
+| 저장 성공 | 이름은 남기고 비용 자리에 ‘은하계에 놓았어요.’ 또는 ‘보관함에 넣었어요.’를 쓴다. | 금빛을 빼고 민트색 체크와 ‘제작 완료’ 도장을 찍는다. |
+| 저장 실패 | 재료와 제작 전 상태를 복원하고 실패를 알린다. | 도장을 찍지 않고 다시 시도할 수 있게 한다. |
+
+- 쿠폰은 재료가 드는 제작을 나타낸다. 할인이나 무료 교환으로 오해하지 않도록 누르기 전에 소모량을 보여 준다.
+- 위아래 홈과 점선은 그대로 두고 버튼을 없앤다. 완료 문구를 화면 읽기 도구에 전달하고 결과로 초점을 옮긴다. 색만으로 상태를 구분하지 않는다.
+- 제작 뒤 이야기를 읽고 돌아와도 도장을 유지한다. 다음 귀환 때 이미 제작한 가구의 쿠폰을 다시 띄우지 않는다.
+- 좁은 화면에서는 왼쪽 문구를 줄바꿈한다. 오른쪽 버튼의 터치 높이는 48px 이상으로 유지한다. [도장 스타일](https://github.com/crazyjamy/dustgame/blob/b48610b/web/notebook-layout.css#L668)
+
+### 다른 화면에 적용한다면
+
+| 우선순위 | 화면 | 적용 범위와 이유 |
+| --- | --- | --- |
+| 1 | 수집 → 도안과 설치물 | 귀환과 같은 제작이다. 재료가 모였을 때 하단 제작 부분만 바꾼다. 이야기 책 버튼, 남은 탐험과 배치 효과는 유지한다. |
+| 2 | 설치물 획득 조건 상세 | 조건을 달성한 한정 보상을 받을 때 ‘받아서 놓기’ 또는 ‘받아서 보관’을 표시한다. 받은 뒤에는 ‘획득 완료’로 구분한다. |
+| 조건부 | 테마 수집 → 장식 받기 | 첫 수령에만 맞는다. 이후 ‘장식 보관하기’와 ‘은하계에 다시 놓기’가 같은 자리를 쓰므로 관리 버튼을 가리면 기존 방식을 유지한다. |
+
+반복하는 골드 수령과 강화, 다시 읽는 이야기, 매일 갱신되는 고마움 받기에는 기존 버튼을 쓴다. 이미 받은 골드와 재료는 [보상 칩](#comp-feedback)으로 표시한다. 한 화면에 여러 쿠폰을 늘어놓으면 어떤 행동이 중요한지 다시 구분하기 어려워진다.
 
 <a id="comp-tabs"></a>
 
