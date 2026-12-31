@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public145"></a>
+
+### 2026-12-31 · 공개 145 · 별 수집과 감정 표현
+
+고양이 개발자 제니 · 프로젝트 담당자 승인으로 골드와 반짝이를 준 별의 반응, 조합과 보관함 안내, 첫 발견과 다시 만난 별, 수집 목표, 도감·테마 완성 안내와 성장 이야기 목차를 [정식 웹 게임](https://crazyjamy.github.io/dustgame/)에 배포했다. dev 저장 통합과 초기화, 배포 작업 도중 추가된 테마 장식 수령 안내는 제외했다.
+
+- dev에서 main으로 옮긴 기능 9건은 dc3a0a8 → 2e462f6, dc34439 → 71a1298, c639cb4 → d21f56e, 50fe5e5 → 0e9b854, 9cc44d4 → 557a2b1, 3277750 → a0c4979, 9ffb39d → 06e3c66, 68962e8 → 10cdaba, d7f4b6e → 0e62a6a.
+- [기능 0e62a6a](https://github.com/crazyjamy/dustgame/commit/0e62a6a9b4b53f10f92823f9e4c9ab7d0123840d) · [배포 2ef72ff](https://github.com/crazyjamy/dustgame/commit/2ef72ff5f3bcf29f6d2678bed23b490e96d3ab68) · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52953984893) · [검사 결과](sources-2026-12-21.md#public145).
+- [dev 병합 47fd1d8](https://github.com/crazyjamy/dustgame/commit/47fd1d86b01d4d4e8c624b4e3e259b31e83c1ec7) 전후 파일 차이 없음. dev의 장식 수령 안내와 저장 정책은 유지했다.
+
 <a id="public144"></a>
 
 ### 2026-12-31 · 공개 144 · 별 도감과 책장
