@@ -8,7 +8,7 @@
 
 지금 공개된 버전, 게임을 고쳐서 공개하는 절차, 플레이 기록을 저장하고 보호하는 방식이다.
 
-- 기준 날짜: 2026-12-31 · [공개 142](release-history-2026-12.md#public142) · [공개 검사](sources-2026-12-21.md#public142)
+- 기준 날짜: 2026-12-31 · [공개 143](release-history-2026-12.md#public143) · [공개 검사](sources-2026-12-21.md#public143)
 - 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
 - 출처: 공개판 [저장 파일 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-files.mjs) · [탭 간 저장 보호](https://github.com/crazyjamy/dustgame/blob/5a01264/web/save-lock.mjs) · [게임 개발 지침](https://github.com/crazyjamy/dustgame/blob/main/AGENTS.md) · [배포 문서](https://github.com/crazyjamy/dustgame/blob/main/DEPLOY.md). [대조 기록](sources-2026-12-21.md#save-release86)
@@ -30,7 +30,7 @@
 
 | 배포처 | 지금 버전 | 첫 실행 언어 |
 | --- | --- | --- |
-| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 142 · e6f2e13](https://github.com/crazyjamy/dustgame/commit/e6f2e13201ae82b0cd0212f6378acca4c7fc5584)<br>1.13.81-853eec5c-public.142 | 한국어 |
+| [공개 게임](https://crazyjamy.github.io/dustgame/) | [공개 143 · a5e6f19](https://github.com/crazyjamy/dustgame/commit/a5e6f19c3b1e34937f0789b4b6dce689f8a1025a)<br>1.13.81-94ff4324-public.143 | 한국어 |
 | [dev](https://crazyjamy.github.io/playground/dustgame/) | [배포 버전](https://crazyjamy.github.io/playground/dustgame/VERSION.json) · [첫 배포 검증](sources-2026-12-21.md#pg-dev) | 한국어 |
 | itch.io 업로드 파일 | 1.13.81-7856ff17-itch.3 | 영어 |
 
@@ -100,9 +100,9 @@
 
 | 항목 | 기준 |
 | --- | --- |
-| 저장 위치 | 플레이하는 브라우저(`tiny-dust-club-v1`). 설정은 따로 저장(`tiny-dust-settings-v1`) |
+| 저장 위치 | 공개 웹 브라우저 `tiny-dust-club-v1:E:launch` · 설정 `tiny-dust-settings-v1:E:launch` |
 | 옮기기 | 설정 → 나의 별 기록 → 기록 내보내기·불러오기 |
-| 파일 형식 | JSON `tiny-dust-save`, schemaVersion 3. 2와 예전 형식도 불러옴 |
+| 파일 형식 | 정식 웹은 JSON `tiny-dust-save`, schemaVersion 4. 기존 E 형식의 내보내기 파일은 수동으로 불러올 수 있다. 구형 일반판과는 호환되지 않는다. |
 | 파일 크기 | 5MB 이하 |
 | 계정 동기화 | 코드에서 찾지 못함. 도입 계획은 **미확인** |
 
@@ -112,7 +112,9 @@ dev와 공개 게임은 같은 도메인에서 서로 다른 저장 키를 사�
 
 ### 기록 보호
 
-**E 신규 일반 저장 · 공개 142** · [공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E)은 `tiny-dust-club-v1:E`를 사용한다. [기본 공개판](https://crazyjamy.github.io/dustgame/)은 기존 저장으로 열린다. 자동 이관은 없다. 공개 E판과 [E 전용 dev](https://crazyjamy.github.io/playground/dustgame/?tempo=E)에서만 일반 기록과 설정·복구 키 뒤에 `:E`를 붙인다. dev의 게임 키는 `playground:tiny-dust-club-v1:E`, 내보내기는 schemaVersion 4, 생산 시계 3, tempo 1이다. 원래 일반 저장은 [기본 dev](https://crazyjamy.github.io/playground/dustgame/)에서 다시 연다. 연습 모드는 세션 저장을 쓰므로 종료한 뒤 E 링크로 연다. 구버전과 E 간 가져오기를 거부한다. 구버전은 기존 읽기 경로와 버전 3 내보내기를 유지한다. 원복할 때는 E 파일을 먼저 내보내고 기존 주소에서 기존 기록을 연다. 수동 이관도 별도 승인 대상이다. [복원 검증](game-design-roadmap.md#tempo-e-results)
+**공개 143 · 정식판으로 통합** · 프로젝트 담당자 요청으로 [기본 주소](https://crazyjamy.github.io/dustgame/)에서 새 경제와 긴 탐험을 사용한다. 처음 업데이트를 연 브라우저는 이전 일반판과 E판 진행도에 관계없이 새 게임을 시작한다. 새로고침이나 다음 접속은 같은 기록을 이어간다. 예전 `?tempo=E` 북마크도 이 주소를 연다.
+
+이전 공개 저장 `tiny-dust-club-v1`과 `tiny-dust-club-v1:E`는 삭제·복사·자동 이관하지 않는다. 옛 링크로 예전 기록을 다시 여는 기능은 없다. 설정과 복구 키도 분리했다. 정식 저장의 접미사는 빌드 번호에 따라 바뀌지 않는다. dev 기본판과 dev E의 키는 유지했다. [전환 검증](sources-2026-12-21.md#public143)
 
 | 상황 | 게임의 동작 |
 | --- | --- |

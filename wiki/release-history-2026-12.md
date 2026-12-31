@@ -15,6 +15,16 @@
 
 ## 12월 21일부터
 
+<a id="public143"></a>
+
+### 2026-12-31 · 공개 143 · 기본 주소 통합과 한 번의 새 출발
+
+고양이 개발자 제니 · 프로젝트 담당자가 정식 적용과 업데이트 후 새 출발을 승인했다. [정식판](https://crazyjamy.github.io/dustgame/)에서 별별 탄생·생산과 긴 탐험을 바로 이용한다. 기존 두 공개 기록은 브라우저에 두고 새 저장을 쓴다. 옛 북마크는 기본 주소로 정리된다.
+
+- dev 66420c0 → main de07216, e795b8c → 94ff432. 공개판 모듈 버전을 유지했다.
+- [공개 a5e6f19](https://github.com/crazyjamy/dustgame/commit/a5e6f19c3b1e34937f0789b4b6dce689f8a1025a) · 1.13.81-94ff4324-public.143 · [Pages 성공](https://github.com/crazyjamy/dustgame/actions/runs/52943029246) · [검증 결과](sources-2026-12-21.md#public143).
+- [dev 병합 b0fff31](https://github.com/crazyjamy/dustgame/commit/b0fff31cc533177e5eba221d2d0e586234e67270) 전후 파일 차이 없음. dev 책장·개인 기록 개편과 iOS·itch.io는 이번 공개 범위에서 제외했다.
+
 <a id="public142"></a>
 
 ### 2026-12-31 · 공개 142 · E 전용 링크와 긴 탐험

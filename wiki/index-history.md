@@ -19,6 +19,8 @@
 
 ### 12월 31일
 
+- 2026-12-31 · [공개 140](release-history-2026-12.md#public140)에서 귀환 보상을 먼저 보여 주고, 제작과 첫 수령에 쿠폰을 적용했다.
+
 - 2026-12-31 · [제작 쿠폰](design/components.md#comp-ticket)의 사용 기준과 [완료 도장 예시](../docs/design-examples/index.html#ex-ticket)를 등록했다.
 
 - 2026-12-31 · [E안 승인·신규 저장 개발 인계](star-tempo-proposal.md#tempo-orca-approved). 기존 저장 백업·복원 후 신규 경제/성장 검증, 공개 배포는 별도 승인.

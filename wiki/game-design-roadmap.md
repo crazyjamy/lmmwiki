@@ -9,7 +9,7 @@
 - 기준 날짜: 2026-12-31 · [공개 139](release-history-2026-12.md#public139) · [검증 기록](sources-2026-12-21.md#public139)
 - 최종 수정일: 2026-12-31
 - 작성: 고양이 개발자 제니
-- 상태: **G1·G2 완료 · [G3~G8 E 검증 결과](#tempo-e-results) · [G8 후속 확인](#g8-followup) · [공개 142](release-history-2026-12.md#public142) E 전용 링크 적용 · 전체 만족 판단 대기.**
+- 상태: **G1·G2 완료 · [G3~G8 E 검증 결과](#tempo-e-results) · [G8 후속 확인](#g8-followup) · [공개 143](release-history-2026-12.md#public143) 기본 적용 · 전체 만족 판단 대기.**
 - 출처: 2026-12-30 게임 기획자 관점 평가 및 후속 정리 요청 · [주간 UX](ux-roadmap.md#remaining-hold-20261230) · [살아 있는 은하계 13단계](stellar-life-roadmap.md#life-13-7) · [기존 기획 백로그](stellar-life-backlog.md#backlog-next) · 아래 단계별 현행 정책과 과거 분석.
 
 이 로드맵은 기존 UX 개선이나 차기 기획 번호를 잇는 신규 기능 개발 계획이 아니다. **별을 만나는 즐거움, 선택의 의미, 성장의 성취, 오래 함께 지낼 이유를 검증하는 게임 기획 연구**다. G1~G8은 독립 번호이며 주간 UX 1~14단계, 생활감 13단계나 T 티켓 및 QA 번호를 재개하지 않는다.
@@ -42,7 +42,7 @@
 
 ## 진행 순서
 
-**최신 진행** · [공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E)은 별도 저장으로 시작한다. [공개 검증](sources-2026-12-21.md#public142) · [실행 순서](star-tempo-proposal.md#tempo-orca-approved)에 따른 [검증 결과](#tempo-e-results)를 먼저 읽는다. 아래 공개 139 분석과 G2 이력은 당시 기준이다.
+**최신 진행** · [정식판](https://crazyjamy.github.io/dustgame/)은 첫 접속에서 새로 시작하고 이후 진행을 이어간다. [공개 검증](sources-2026-12-21.md#public143) · [실행 순서](star-tempo-proposal.md#tempo-orca-approved)에 따른 [검증 결과](#tempo-e-results)를 먼저 읽는다. 아래 공개 139 분석과 G2 이력은 당시 기준이다.
 
 | 단계 | 목표 | 착수 조건 | 상태 |
 | --- | --- | --- | --- |

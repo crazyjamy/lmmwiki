@@ -8,7 +8,7 @@
 
 게임 **별이 머무는 곳**의 기획, 디자인, 운영 문서를 모았다.
 
-- 기준 날짜: 2026-12-31 · 공개 142
+- 기준 날짜: 2026-12-31 · 공개 143
 - 최종 수정일: 2026-12-31
 - 출처: [자료 목록](sources.md) · [위키 구성 요청](../raw/2026-11-18-wiki-request.md)
 
@@ -22,7 +22,7 @@
 
 **[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 [공개 141](sources-2026-12-21.md#public141)에서 확인했다.
 
-**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · [공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E) · [G8 후속 확인](game-design-roadmap.md#g8-followup). 기존 저장과 분리된다.
+**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · [정식판](https://crazyjamy.github.io/dustgame/) · [G8 후속 확인](game-design-roadmap.md#g8-followup). 기존 저장과 분리된다.
 
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [공개 143](release-history-2026-12.md#public143)에서 기본 주소를 통합했다. 이전 기록은 보존하고 한 번 새로 시작한다.
+
 - 2026-12-31 · [공개 142](release-history-2026-12.md#public142)에서 [공개 E판](https://crazyjamy.github.io/dustgame/?tempo=E)을 열었다. 기존 공개 주소는 저장을 유지한다.
 
 - 2026-12-31 · [E 긴 탐험](currency-adventure.md#long-expedition)에서 짧은 탐험을 유지하고 30분·2시간·8시간을 추가했다.
@@ -188,7 +190,6 @@
 
 - 2026-12-31 · [플레이 검사](sources-2026-12-21.md#play1231)에서 첫 성장 안내, 탭과 필터 크기, 성장 완료 배지를 확인했다.
 
-- 2026-12-31 · [공개 140](release-history-2026-12.md#public140)에서 귀환 보상을 먼저 보여 주고, 제작과 첫 수령에 쿠폰을 적용했다.
 
 
 
