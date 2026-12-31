@@ -15,6 +15,7 @@
 | 찾는 것 | 이동 |
 | --- | --- |
 | 첫 성장 안내와 누름 폭·배지 | [dev 재검증](sources-2026-12-21.md#fit31) |
+| G8 통합 플레이 | [부탁·복귀·책장과 첫 의견](sources-2026-12-21.md#g8-dec31) |
 | E 신규 저장 | [dev 검증과 근거](sources-2026-12-21.md#tempo-e-dev) |
 | 제작 쿠폰 | [사용 기준](design/components.md#comp-ticket) · [근거와 적용 후보](sources-2026-12-21.md#coupon-pattern31) |
 | 12월 31일 플레이 검사 | [첫 성장·탭·필터·배지와 공개 문서](sources-2026-12-21.md#play1231) |

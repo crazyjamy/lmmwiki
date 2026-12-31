@@ -22,7 +22,7 @@
 
 **[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 [공개 141](sources-2026-12-21.md#public141)에서 확인했다.
 
-**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · [E 전용 dev](https://crazyjamy.github.io/playground/dustgame/?tempo=E) · [G3~G8 결과](game-design-roadmap.md#tempo-e-results). 공개 미적용.
+**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · [E 전용 dev](https://crazyjamy.github.io/playground/dustgame/?tempo=E) · [G8 후속 확인](game-design-roadmap.md#g8-followup). 공개 미적용.
 
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [G8 후속 확인](game-design-roadmap.md#g8-followup)에서 별별 탄생 간격에 대한 첫 의견과 배치 규모별 부탁·복귀 결과를 정리했다.
+
 - 2026-12-31 · [공개 141](release-history-2026-12.md#public141)에서 첫 관측 뒤 새 별을 보관할 수 있게 하고 탭과 필터의 누름 폭, 성장 완료 배지를 고쳤다.
 
 - 2026-12-31 · [dev에서 첫 성장 안내와 탭·필터·성장 배지](sources-2026-12-21.md#fit31)를 재검증했다.
@@ -185,7 +187,6 @@
 - 2026-12-31 · [E 최종 지급액·전체 소비 장기 검증](star-tempo-proposal.md#tempo-final-balance) 312경로 및 신규 저장 복원 차단을 오르카에 인계.
 - 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)를 dev에서 검증하고 [50종 시간·골드·수령 반응](star-tempo-proposal.md#tempo-results)을 비교했다.
 
-- 2026-12-31 · [50종 탄생·골드 경제 비교](star-tempo-proposal.md#tempo-economy-simulation) 30/90/180일 독립 모델과 저장 복원 차단 사항을 정리했다. 정책 변경 없음.
 
 
 
