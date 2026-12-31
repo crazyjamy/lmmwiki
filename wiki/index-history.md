@@ -19,6 +19,8 @@
 
 ### 12월 30일
 
+- 2026-12-30 · [공개 139](sources-2026-12-21.md#public139)에서 탐험 출발을 카드 하나로 모으고 별자리 일정을 간단하게 했어요.
+
 - 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
 
 - 2026-12-30 · [공개 138](sources-2026-12-21.md#public138)에서 화면 모양을 하나로 맞추고 탐험, 별자리, 상점, 설정을 정리했어요.
