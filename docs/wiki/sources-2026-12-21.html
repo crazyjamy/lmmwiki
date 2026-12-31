@@ -22,6 +22,16 @@
 <li>출처: 각 항목의 근거 링크. 2026-12-25에 <a href="sources.html">자료 목록과 출처</a>에서 본문을 바꾸지 않고 옮겼다.</li>
 </ul>
 <h2 id="12월-31일">12월 31일</h2>
+<p><a id="oneDev31"></a></p>
+<details class="history"><summary><h3 id="2026-12-31--dev-단일-주소와-저장-기록"><span class="heading-date">2026-12-31</span>dev 단일 주소와 저장 기록</h3></summary>
+<p>고양이 개발자 제니 · 프로젝트 담당자 요청으로 <a href="https://crazyjamy.github.io/playground/dustgame/">dev</a>는 별 탄생·골드·탐험 조정안을 기본으로 쓴다. 기존 기본 기록을 우선하고 없으면 E 기록을 이어간다. 이전 E 링크에서는 tempo 인자만 없앤다. 원본 보관과 선택 불러오기는 <a href="save-release.html#save-protect">기록 보호</a>에 정리했다.</p>
+<ul>
+<li><a href="https://github.com/crazyjamy/dustgame/commit/c93f00a97ece2f1f9d9475af831d8eb50ec7670e">개발 c93f00a</a> · <a href="https://github.com/crazyjamy/playground/commit/238736206d4b0a61d9edbdf05b0d30d21359b2e8">playground 2387362</a> · <a href="https://github.com/crazyjamy/playground/actions/runs/52950852635">Pages</a>. 공개판 변경 없음.</li>
+<li>npm test 첫 실행 1,504 통과, 1 실패, 0 건너뜀. URL 테스트의 기대값이 문자열에서 origin을 읽던 오류를 고쳤다. 저장 전환 검사를 추가한 최종 npm test와 bash scripts/update.sh 모두 1,512 통과, 실패와 건너뜀 0. 미수령분과 50종의 생산 진행률, 중복 수령 방지, 탄생과 탐험 기한, 저장 실패 시 원본 유지 확인.</li>
+<li>Pages 성공과 실제 VERSION.json의 sourceCommit 일치를 확인했다. node scripts/check-one-dev.mjs 로컬 및 dev 각 3건 통과. 초기 검사에서 재접속 시 사라진 진입 버튼과 움직이는 동전의 정지를 기다려 시간 초과가 나서 첫 진입만 버튼을 누르고 동전의 실제 좌표를 터치하도록 고쳤다.</li>
+<li>격리된 Chrome 390px 한국어에서 은하계 진입 → 첫 무료 관측 → 옛 주소 접속 후 5초에 한 번 탄생, 두 기록이 있는 경우 기본 기록에서 기존 동전 수령 → 이전 E 기록 미리보기 → 기본 주소 재접속 → 연습 모드 진입·종료 후 잔액 유지 확인. 1280px 영어에서 E 기록만 있을 때 기본 주소와 옛 주소에서 같은 잔액 확인. 정식 저장 키와 E 원본은 그대로였다. 실물 휴대폰과 사용자의 실제 기록은 검사하지 않았다.</li>
+</ul>
+</details>
 <p><a id="repeatWelcome31"></a></p>
 <details class="history"><summary><h3 id="2026-12-31--신규-수집-4차"><span class="heading-date">2026-12-31</span>신규 수집 4차</h3></summary>
 <p>고양이 개발자 제니 · 프로젝트 담당자의 다음 단계 요청으로 이미 발견한 종류의 안내를 정리했다. 이름과 개체 번호, 보유 수를 표시하고 인사 전후 안내와 버튼 위치를 유지한다. 첫 이야기 안내와 보관함 경로는 유지했다. 첫 이야기를 읽은 뒤 은하계에서 맞은 별에 합칠 짝이 있으면 기존 합치기 확인 또는 선택 화면으로 이어진다. 이 경로에서는 기존 별을 남기는 쪽이 기본이다. 직접 누른 합치기와 드래그 경로는 원래 기준을 유지한다.</p>

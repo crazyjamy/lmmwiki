@@ -34,7 +34,7 @@
 
 ## 오르카 실행 순서
 
-**현재 결과** · [E 전용 dev](https://crazyjamy.github.io/playground/dustgame/?tempo=E)에서 별도 일반 저장으로 검증했다. [단계별 결과와 남은 판단](game-design-roadmap.md#tempo-e-results) · [저장과 원복](save-release.md#save-data). [탐험 시간 후속 검증](game-design-roadmap.md#g5-moon-tempo)에서 E의 달의 바다만 70초로 조정했다. 아래는 최초 인계 기준이다.
+**현재 결과** · [dev](https://crazyjamy.github.io/playground/dustgame/)의 기본 규칙으로 [통합했다](save-release.md#save-protect). [단계별 결과와 남은 판단](game-design-roadmap.md#tempo-e-results) · [저장과 원복](save-release.md#save-data). [탐험 시간 후속 검증](game-design-roadmap.md#g5-moon-tempo)에서 E의 달의 바다만 70초로 조정했다. 아래는 최초 인계 기준이다.
 
 **담당: 오르카 · 기존 G3~G8에서 수행 · 새 로드맵/QA 번호/중복 기능 생성 없음.** G1·G2는 완료 상태 보존. 이번 요청은 문서와 개발 방향 승인이지 게임 구현 완료·실제 백업 완료·배포 승인이 아니다. 기준 확인: 위키 main 직전 78cf11c, 게임 main 6512737(공개 139), dev 원본 d3ba6b9. 최신 dev 엽서 152장 통합은 별도 변경으로 보존한다. 실행 직전 다시 fetch하고 차이와 담당 작업 범위 기록.
 
