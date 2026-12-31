@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [E 반복 탐험과 현무암 소비](game-design-roadmap.md#g5-repeat)를 비교하고 달빛 선반 제작과 저장을 검사했다.
+
 - 2026-12-31 · [E 달의 바다](game-design-roadmap.md#g5-moon-tempo)를 신규 출발부터 70초로 줄였다. 기본판은 90초를 유지한다.
 
 - 2026-12-31 · [G8 후속 확인](game-design-roadmap.md#g8-followup)에서 별별 탄생 간격에 대한 첫 의견과 배치 규모별 부탁·복귀 결과를 정리했다.
@@ -186,7 +188,6 @@
 - 2026-12-31 · [제작 쿠폰](design/components.md#comp-ticket)의 사용 기준과 [완료 도장 예시](../docs/design-examples/index.html#ex-ticket)를 등록했다.
 
 - 2026-12-31 · [E안 승인·신규 저장 개발 인계](star-tempo-proposal.md#tempo-orca-approved). 기존 저장 백업·복원 후 신규 경제/성장 검증, 공개 배포는 별도 승인.
-- 2026-12-31 · [E 최종 지급액·전체 소비 장기 검증](star-tempo-proposal.md#tempo-final-balance) 312경로 및 신규 저장 복원 차단을 오르카에 인계.
 
 
 

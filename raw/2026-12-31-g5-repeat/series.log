@@ -1,0 +1,12 @@
+dev-70-360 Duration: 52.5 s  No postcards or starlight on chosen expeditions.  Lunar basalt +1 G
+dev-70-390 소요 시간 70초  지정 탐험에서는 엽서와 별빛을 얻을 수 없어요.  달 현무암 +1 골드 +10
+dev-70-360 PASS 1 52.5 70 [ 0, 0, 1 ] true 57879
+dev-70-360 Duration: 52.5 s  No postcards or starlight on chosen expeditions.  Lunar basalt +1 G
+dev-70-390 PASS 1 70 70 [ 0, 0, 1 ] false 74813
+dev-70-390 소요 시간 70초  지정 탐험에서는 엽서와 별빛을 얻을 수 없어요.  달 현무암 +1 골드 +10
+dev-70-360 PASS 2 52.5 80 [ 0, 0, 2 ] true 115552
+dev-70-360 Duration: 52.5 s  No postcards or starlight on chosen expeditions.  Lunar basalt +1 G
+dev-70-390 PASS 2 70 80 [ 0, 0, 2 ] false 149995
+dev-70-390 소요 시간 70초  지정 탐험에서는 엽서와 별빛을 얻을 수 없어요.  달 현무암 +1 골드 +10
+dev-70-360 PASS 3 52.5 90 [ 0, 0, 3 ] true 173488
+dev-70-390 PASS 3 70 90 [ 0, 0, 3 ] true 225446
