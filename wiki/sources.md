@@ -9,11 +9,12 @@
 문서의 내용이 어떤 자료와 확인에서 나왔는지 찾는 곳이다.
 
 - 기준 날짜: 2026-12-25
-- 최종 수정일: 2026-12-30
+- 최종 수정일: 2026-12-31
 - 출처: 아래 원본 자료와 기간별 검증 기록
 
 | 찾는 것 | 이동 |
 | --- | --- |
+| G1 핵심 재미와 플레이 유형 | [분석 결과](game-design-roadmap.md#g1-results) · [공통 관찰 기준](game-design-roadmap.md#g1-metrics) · [공개 코드 대조](sources-2026-12-21.md#game-g1-20261231) |
 | 게임성 개선 계획 | [G1~G8 로드맵](game-design-roadmap.md) · [기존 작업 중복 방지](game-design-roadmap.md#game-overlap) · [공개 139 기록](sources-2026-12-21.md#public139) · [기존 원정 분석](monthly-constellations-history.md#economy106) |
 | 공개 139 이후 개선 범위 | [남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230) · [공개 139 검증](sources-2026-12-21.md#public139) · [13단계 종료](stellar-life-roadmap.md#life-13-7) |
 | 테스트판 상점 | [확장 이야기 안내와 하단 구분선](sources-2026-12-21.md#shop-story-line) |
