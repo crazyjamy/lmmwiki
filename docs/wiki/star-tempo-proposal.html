@@ -20,7 +20,7 @@
 <li>최종 수정일: 2026-12-31</li>
 <li>작성: 고양이 개발자 제니</li>
 <li>출처: 프로젝트 담당자의 2026-12-31 제안(탄생과 골드 생산을 천천히, 최대 3시간, 반짝이·골드 수령 시 해당 별의 반응), <a href="sources-2026-12-21.html#star-tempo-20261231">공개 코드 대조</a>, <a href="game-design-roadmap.html">게임성 개선 로드맵</a></li>
-<li>상태: <strong>E 최종 추천안 채택 · 신규 저장 기준 개발 승인 · 실제 백업/구현/검증 대기.</strong> <a href="#tempo-approved">승인 기준</a> · <a href="#tempo-orca-approved">오르카 실행 순서</a> · <a href="#tempo-final-balance">기존 312경로 검증</a>. 공개 139 유지.</li>
+<li>상태: <strong><a href="game-design-roadmap.html#tempo-e-results">E 신규 일반 저장 dev 적용</a> · G8 담당자 판단 및 공개 대기.</strong> <a href="#tempo-approved">승인 기준</a> · <a href="#tempo-orca-approved">실행 순서</a> · <a href="#tempo-final-balance">비교 모델</a></li>
 </ul>
 <p><a id="tempo-approved"></a></p>
 <h2 id="승인-기준">승인 기준</h2>
@@ -66,6 +66,7 @@
 <p><strong>수치 원본:</strong> <a href="https://github.com/crazyjamy/lmmwiki/blob/main/raw/2026-12-31-star-tempo-full-economy/payout-final.csv">payout-final.csv</a>의 ID·first_ms·repeat_ms·cycle_ms·E_gold 50개 일치를 자동 검사한다. 코드 배열 순서에 의존하지 않고 ID로 대조. 기존 성장 배율·시설·모아 가산과 소수 잔여 계약은 보존하고, 기본 지급 정수는 변경하지 않는다. 기존 312경로/936시점 결과는 재설계의 비교 기준이지 콘텐츠 완료 시점에 대한 보장이나 사용자 테스트 결과가 아니다.</p>
 <p><a id="tempo-orca-approved"></a></p>
 <h2 id="오르카-실행-순서">오르카 실행 순서</h2>
+<p><strong>현재 결과</strong> · <a href="https://crazyjamy.github.io/playground/dustgame/?tempo=E">E 전용 dev</a>에서 별도 일반 저장으로 검증했다. <a href="game-design-roadmap.html#tempo-e-results">단계별 결과와 남은 판단</a> · <a href="save-release.html#save-data">저장과 원복</a>. 아래는 최초 인계 기준이다.</p>
 <p><strong>담당: 오르카 · 기존 G3~G8에서 수행 · 새 로드맵/QA 번호/중복 기능 생성 없음.</strong> G1·G2는 완료 상태 보존. 이번 요청은 문서와 개발 방향 승인이지 게임 구현 완료·실제 백업 완료·배포 승인이 아니다. 기준 확인: 위키 main 직전 78cf11c, 게임 main 6512737(공개 139), dev 원본 d3ba6b9. 최신 dev 엽서 152장 통합은 별도 변경으로 보존한다. 실행 직전 다시 fetch하고 차이와 담당 작업 범위 기록.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -152,7 +153,7 @@
 <li>기준 수치와 안정성을 먼저 보장한 뒤 한 번에 소범위 한 변경. A/B/D 비교 실험 재실행이나 기존 G1/G2/UX/13단계 전면 재작업 금지. 새 저장과 오래된 테스트 기록 비교는 분리. 실제 기기·브라우저 활동은 일반 저장, DEV는 경계값 검사용. 가상 180일 결과를 실제 장기 실측으로 표시하지 않는다.</li>
 <li>기존 성장 속도/값을 임의로 올리거나 내리는 것이 아니라, 승인된 E값으로 관측·첫 확장·재료·책 읽기·탐험·나리 정체 원인을 검증한다. 별 3/6/12마리에서 선택 가능한 활동·다음 목표가 보이고 3시간 대기 중 기존 콘텐츠를 즐길 수 있는지 우선 판단. 가격·확률·보상 개편 추가 필요 시 변경 전 전/후 근거와 영향 범위를 알리고 승인 요청.</li>
 <li>각 순서 종료 시 현재 SHA·변경 파일·자동테스트/실플레이·데이터 보존·남은 결함·다음 착수 여부를 관련 위키와 log에 기록. <a href="save-release.html#development-workflow">기존 개발 절차</a>에 맞춰 dev 배포·검증. 담당자 직접 플레이 승인 없이 공개 게임·앱·itch.io 변경 금지.</li>
-<li><strong>현재 진행 상태:</strong> 기획 승인 및 오르카 인계 완료, 실제 저장 백업/신규 키 생성/코드 수정/테스트판 적용은 미착수(이 문서 작업 기준). 개발 착수 후 증빙으로만 상태 갱신.</li>
+<li><strong>현재 진행 상태</strong> · 접근 가능한 저장 2건 백업·격리 복원 완료. <a href="sources-2026-12-21.html#tempo-e-dev">dev 적용 증빙</a>. 공개 140 및 앱에는 미반영.</li>
 </ul>
 <h3 id="오르카에-붙여넣을-요청">오르카에 붙여넣을 요청</h3>
 <blockquote>

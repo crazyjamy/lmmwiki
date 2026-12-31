@@ -14,7 +14,7 @@
 - 출처: 공개판 [재화 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/economy.mjs) · [골드 누적](https://github.com/crazyjamy/dustgame/blob/5a01264/web/gold-clock.mjs) · [탐험 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-trips.mjs) · [선물 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-gifts.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
 
-**차기 승인 기준(2026-12-31, 공개 미적용):** [E 50종 지급액](star-tempo-proposal.md#tempo-approved)·1분~3시간 주기·30분 적립(최소 1주기)을 신규 저장에서 적용할 목표로 채택했다. 기존 선물·제작·강화·확장 비용과 지급/소비처는 먼저 유지한다. [전체 소비 검증](star-tempo-proposal.md#tempo-final-balance)과 [G4 실행 순서](star-tempo-proposal.md#tempo-orca-approved) 참조. 아래는 실제 현행 공개 기준으로 유지한다.
+**[E 신규 저장 dev 적용](game-design-roadmap.md#tempo-e-results) · 공개 미적용** [E 50종 지급액](star-tempo-proposal.md#tempo-approved)·1분~3시간 주기·30분 적립(최소 1주기)을 신규 저장에서 적용했다. 기존 선물·제작·강화·확장 비용과 지급/소비처는 먼저 유지한다. [전체 소비 검증](star-tempo-proposal.md#tempo-final-balance)과 [G4 실행 순서](star-tempo-proposal.md#tempo-orca-approved) 참조. 아래는 실제 현행 공개 기준으로 유지한다.
 
 | 찾는 것 | 이동 |
 | --- | --- |

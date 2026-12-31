@@ -22,7 +22,7 @@
 
 **[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · [G1 분석](game-design-roadmap.md#g1-results)과 [G2 실플레이](game-design-roadmap.md#g2-results) 완료. 첫 성장 안내는 dev에서 확인했다.
 
-**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · E 지급액·신규 저장 개발 승인. [오르카 실행 순서](star-tempo-proposal.md#tempo-orca-approved)에서 백업·저장 검증부터 착수. [통합 소비 모델](star-tempo-proposal.md#tempo-final-balance), 공개 미적용.
+**[별 탄생과 보상 리듬](star-tempo-proposal.md)** · [E 전용 dev](https://crazyjamy.github.io/playground/dustgame/?tempo=E) · [G3~G8 결과](game-design-roadmap.md#tempo-e-results). 공개 미적용.
 
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
@@ -170,6 +170,8 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [E 신규 저장](game-design-roadmap.md#tempo-e-results)에서 첫 10분 3건과 장기 모델 540시점을 확인했다.
+
 - 2026-12-31 · [플레이 검사](sources-2026-12-21.md#play1231)에서 첫 성장 안내, 탭과 필터 크기, 성장 완료 배지를 확인했다.
 
 - 2026-12-31 · [공개 140](release-history-2026-12.md#public140)에서 귀환 보상을 먼저 보여 주고, 제작과 첫 수령에 쿠폰을 적용했다.
@@ -185,7 +187,6 @@
 
 - 2026-12-31 · [dev 이야기 책장](sources-2026-12-21.md#covers31)에서 연결된 이야기를 한 권씩 꺼내 읽고 마지막 회차로 돌아가요.
 
-- 2026-12-31 · [dev 모험 엽서](sources-2026-12-21.md#scroll31)를 페이지 이동 없이 끝까지 볼 수 있어요.
 
 
 

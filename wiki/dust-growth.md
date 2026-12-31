@@ -14,7 +14,7 @@
 - 출처: 공개판 [성장 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-engine.mjs) · [성장 완료 코드](https://github.com/crazyjamy/dustgame/blob/5a01264/web/star-lifecycle.mjs) · [별 데이터](https://github.com/crazyjamy/dustgame/blob/5a01264/web/dust-data.mjs). [대조 기록](sources-2026-12-21.md#growth-economy86)
 - 상태: 코드와 테스트로 확인. 화면에서 본 범위는 대조 기록에 있다.
 
-**차기 승인 기준(2026-12-31, 공개 미적용):** [50종 시간·E 지급액 승인](star-tempo-proposal.md#tempo-approved). 공개 139의 실제 동작은 아래에 그대로 기록한다. 신규 저장에서는 첫 만남 1분~3시간, 재관측 30초~1시간, 최초 무료 5초/첫 지정 짝 10초 각 1회. 기존 합치기·확률·성장 이야기 및 배웅·재초대 규칙을 보존하고 [G3 인계](star-tempo-proposal.md#tempo-orca-approved)에서 진입·저장·만석·나리 연결을 검증한다.
+**[E 신규 저장 dev 적용](game-design-roadmap.md#tempo-e-results) · 공개 미적용** [50종 시간·E 지급액 승인](star-tempo-proposal.md#tempo-approved). 공개 139의 실제 동작은 아래에 그대로 기록한다. 신규 저장에서는 첫 만남 1분~3시간, 재관측 30초~1시간, 최초 무료 5초/첫 지정 짝 10초 각 1회. 기존 합치기·확률·성장 이야기 및 배웅·재초대 규칙을 보존하고 [G3 결과](game-design-roadmap.md#tempo-e-results)에서 진입·저장·만석·나리 연결을 검증했다.
 
 | 찾는 것 | 이동 |
 | --- | --- |

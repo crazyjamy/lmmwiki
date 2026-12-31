@@ -1,0 +1,12 @@
+3 false false [] 58 19 3 []
+3 true false [ '1' ] 58 17 9 []
+stale blocked
+6 false false [] 58 19 3 []
+6 true false [ '1' ] 58 18 9 []
+12 false false [] 58 18 3 []
+12 true false [ '1' ] 58 19 9 []
+30 false false [] 58 20 3 []
+30 true false [ '1' ] 58 21 9 []
+50 false false [] 58 21 3 []
+50 true false [ '1' ] 58 27 9 []
+3 true true [] 58 17 0 []

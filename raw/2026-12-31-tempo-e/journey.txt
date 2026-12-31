@@ -1,0 +1,38 @@
+3 snap 3534 60 7 1 [ [ 'crumb', 0, false, [] ] ] [] undefined
+5 snap 3609 60 7 1 [ [ 'crumb', 0, false, [] ] ] [] undefined
+4 snap 3626 60 7 1 [ [ 'crumb', 0, false, [] ] ] [] undefined
+4 snap 14484 60 7 1 [ [ 'crumb', 0, false, [] ], [ 'lullaby', 0, false, [] ] ] [] undefined
+3 snap 14908 60 7 1 [ [ 'crumb', 0, false, [] ], [ 'snow', 0, false, [] ] ] [] undefined
+4 snap 14918 60 7 1 [ [ 'crumb', 0, false, [] ], [ 'lullaby', 0, true, [] ] ] [] undefined
+3 snap 15366 60 7 1 [ [ 'crumb', 0, false, [] ], [ 'snow', 0, true, [] ] ] [] undefined
+5 snap 15506 60 7 1 [ [ 'crumb', 0, false, [] ], [ 'mist', 0, false, [] ] ] [] undefined
+5 snap 15950 60 7 1 [ [ 'crumb', 0, false, [] ], [ 'mist', 0, true, [] ] ] [] undefined
+4 snap 33979 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [] undefined
+3 snap 34538 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [] undefined
+5 snap 35103 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [] undefined
+4 snap 37400 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 37894 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 38583 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
+4 snap 39049 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] 1798686944081
+3 snap 39584 60 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] 1798686944571
+4 snap 60859 65 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 61394 65 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 62019 65 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
+4 snap 63376 65 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 63785 65 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 64210 65 7 1 [ [ 'crumb', 2, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 267913 89 46 1 [ [ 'crumb', 4, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+4 snap 267919 89 46 1 [ [ 'crumb', 4, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 267903 89 46 1 [ [ 'crumb', 4, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 294662 89 46 1 [ [ 'crumb', 4, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+4 snap 294728 89 46 1 [ [ 'crumb', 4, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 294734 89 46 1 [ [ 'crumb', 4, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
+4 snap 492287 89 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 492488 89 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 492563 89 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 505424 113 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+4 snap 505642 113 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 505656 113 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
+3 snap 600101 113 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'snow', 0, true, [] ] ] [ 'rug' ] undefined
+4 snap 600104 113 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'lullaby', 0, true, [] ] ] [ 'rug' ] undefined
+5 snap 600101 113 2 2 [ [ 'crumb', 4, false, [ 0 ] ], [ 'mist', 0, true, [] ] ] [ 'rug' ] undefined
