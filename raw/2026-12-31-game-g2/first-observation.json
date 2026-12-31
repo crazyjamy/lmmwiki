@@ -1,0 +1,873 @@
+[
+  {
+    "id": "crumb",
+    "name": "솔라",
+    "goal": "merge",
+    "uid": 2,
+    "stage": 2,
+    "route": "merge",
+    "recipe": null,
+    "away": false
+  },
+  {
+    "id": "soot",
+    "name": "움브라",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "pink",
+    "name": "로제타",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "puff",
+    "name": "네뷸라",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "violet",
+    "name": "리라",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "star",
+    "name": "시리온",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 9,
+      "needs": [
+        [
+          "essence",
+          "spark",
+          3
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "milk",
+    "name": "아이오",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "toast",
+    "name": "베가",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "sprout",
+    "name": "청휘성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "moss",
+    "name": "미라",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 9,
+      "needs": [
+        [
+          "essence",
+          "leaf",
+          3
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "cloud",
+    "name": "구상성단",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "peach",
+    "name": "장밋빛성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "mint",
+    "name": "루나",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "coral",
+    "name": "적색거성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "clover",
+    "name": "카펠라",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 9,
+      "needs": [
+        [
+          "essence",
+          "leaf",
+          3
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "snow",
+    "name": "설원성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "dew",
+    "name": "셀레네",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "tangerine",
+    "name": "태양핵",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "night",
+    "name": "해왕성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "opal",
+    "name": "백색왜성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 9,
+      "needs": [
+        [
+          "essence",
+          "leaf",
+          3
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "linen",
+    "name": "타이탄",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "cookie",
+    "name": "목성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "puddle",
+    "name": "은하수",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "breeze",
+    "name": "태양풍",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "dew",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "honey",
+    "name": "황금성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "ember",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "ash",
+    "name": "중성자별",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "stardust",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "bubble",
+    "name": "코마",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "petal",
+    "name": "장미성운",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 15,
+      "needs": [
+        [
+          "essence",
+          "dew",
+          5
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "sesame",
+    "name": "왜행성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 15,
+      "needs": [
+        [
+          "essence",
+          "ember",
+          5
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "cocoa",
+    "name": "유로파",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 15,
+      "needs": [
+        [
+          "essence",
+          "stardust",
+          5
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "lemon",
+    "name": "헬리아",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 9,
+      "needs": [
+        [
+          "essence",
+          "spark",
+          3
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "lavender",
+    "name": "스텔라",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "seafoam",
+    "name": "트리톤",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "chestnut",
+    "name": "소행성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "lily",
+    "name": "아리아",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "dew",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "butterfly",
+    "name": "나비성운",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "ember",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "sugar",
+    "name": "얼음위성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "stardust",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "mushroom",
+    "name": "전파별",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "aurora",
+    "name": "오로라",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 15,
+      "needs": [
+        [
+          "essence",
+          "dew",
+          5
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "comet",
+    "name": "아이손",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 15,
+      "needs": [
+        [
+          "essence",
+          "ember",
+          5
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "lullaby",
+    "name": "펄서",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 15,
+      "needs": [
+        [
+          "essence",
+          "stardust",
+          5
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "ripple",
+    "name": "중력파",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 9,
+      "needs": [
+        [
+          "essence",
+          "spark",
+          3
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "flame",
+    "name": "초신성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "pearl",
+    "name": "스피카",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "dandelion",
+    "name": "산개성단",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "mist",
+    "name": "암흑성운",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "dew",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "ribbon",
+    "name": "성간운",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "ember",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "acorn",
+    "name": "칼리스토",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 6,
+      "needs": [
+        [
+          "essence",
+          "stardust",
+          2
+        ]
+      ],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "echo",
+    "name": "우주전파",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  },
+  {
+    "id": "rainbow",
+    "name": "프리즘성",
+    "goal": "duplicate",
+    "uid": 2,
+    "stage": 1,
+    "route": "modal",
+    "wrongMessage": true,
+    "recipe": {
+      "price": 0,
+      "needs": [],
+      "manualGoal": "recipe"
+    },
+    "away": false
+  }
+]

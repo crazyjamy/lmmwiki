@@ -20,7 +20,7 @@
 
 ## 차기 기획
 
-**[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · 기존 작업을 재사용하는 게임 기획 검증 계획. [G1 분석 완료](game-design-roadmap.md#g1-results), G2는 기존 안정화 확인 뒤 착수. 개발·공개는 별도 승인.
+**[게임성 개선 로드맵 G1~G8](game-design-roadmap.md)** · 기존 작업을 재사용하는 게임 기획 검증 계획. [G1 분석 완료](game-design-roadmap.md#g1-results), [G2 코드 경로 검증](game-design-roadmap.md#g2-results)에서 첫 성장 안내 문제 발견, 실플레이 후속 필요. 개발·공개는 별도 승인.
 
 **[남은 작업과 보류](ux-roadmap.md#remaining-hold-20261230)** · 공개 139 이후 직접 플레이 만족을 우선하고 외부 테스트는 앱 출시 준비 때 진행한다.
 
@@ -168,6 +168,7 @@
 
 ## 최근 업데이트
 
+- 2026-12-31 · [G2 첫 성장 안내](game-design-roadmap.md#g2-results)에서 가능한 신규 관측 50종 분기를 검증하고 안내 막힘을 확인했다. 실플레이 후속 필요.
 - 2026-12-31 · [dev 추억 앨범과 별자리 회차](sources-2026-12-21.md#album31)에서 받은 엽서와 읽을 이야기를 먼저 볼 수 있어요.
 
 - 2026-12-31 · [dev 도감과 이야기](sources-2026-12-21.md#catalog31)에서 발견한 별, 남은 별자리와 새 이야기를 따로 볼 수 있어요.
@@ -178,6 +179,5 @@
 - 2026-12-30 · [dev 바로 열기](https://crazyjamy.github.io/playground/dustgame/) · [배포 절차](save-release.md#development-workflow)
 - 2026-12-30 · [공개 138](sources-2026-12-21.md#public138)에서 화면 모양을 하나로 맞추고 탐험, 별자리, 상점, 설정을 정리했어요.
 - 2026-12-30 · [관측 목록의 간격과 표시 수](sources-2026-12-21.md#sky25) 테스트판.
-- 2026-12-30 · [선택한 날의 별자리와 루미의 노트](sources-2026-12-21.md#sky24) 테스트판.
 
 [지난 소식](index-history.md) · [전체 변경 기록](log.md)

@@ -1,0 +1,806 @@
+ALL FIRST OBSERVATION {
+  "count": 50,
+  "routes": {
+    "merge": 1,
+    "modal": 49
+  },
+  "directMerge": 1,
+  "exactNoCost": 28,
+  "paid": 21,
+  "minPrice": 6,
+  "maxPrice": 15,
+  "wrongBody": 49,
+  "wrongWithoutAway": 49,
+  "examples": [
+    {
+      "id": "crumb",
+      "name": "솔라",
+      "goal": "merge",
+      "uid": 2,
+      "stage": 2,
+      "route": "merge",
+      "recipe": null,
+      "away": false
+    },
+    {
+      "id": "star",
+      "name": "시리온",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 9,
+        "needs": [
+          [
+            "essence",
+            "spark",
+            3
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "moss",
+      "name": "미라",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 9,
+        "needs": [
+          [
+            "essence",
+            "leaf",
+            3
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "clover",
+      "name": "카펠라",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 9,
+        "needs": [
+          [
+            "essence",
+            "leaf",
+            3
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "opal",
+      "name": "백색왜성",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 9,
+        "needs": [
+          [
+            "essence",
+            "leaf",
+            3
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "breeze",
+      "name": "태양풍",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 6,
+        "needs": [
+          [
+            "essence",
+            "dew",
+            2
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "honey",
+      "name": "황금성",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 6,
+        "needs": [
+          [
+            "essence",
+            "ember",
+            2
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "ash",
+      "name": "중성자별",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 6,
+        "needs": [
+          [
+            "essence",
+            "stardust",
+            2
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "petal",
+      "name": "장미성운",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 15,
+        "needs": [
+          [
+            "essence",
+            "dew",
+            5
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "sesame",
+      "name": "왜행성",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 15,
+        "needs": [
+          [
+            "essence",
+            "ember",
+            5
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "cocoa",
+      "name": "유로파",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 15,
+        "needs": [
+          [
+            "essence",
+            "stardust",
+            5
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    },
+    {
+      "id": "lemon",
+      "name": "헬리아",
+      "goal": "duplicate",
+      "uid": 2,
+      "stage": 1,
+      "route": "modal",
+      "wrongMessage": true,
+      "recipe": {
+        "price": 9,
+        "needs": [
+          [
+            "essence",
+            "spark",
+            3
+          ]
+        ],
+        "manualGoal": "recipe"
+      },
+      "away": false
+    }
+  ]
+}
+SCENARIO {
+  "i": 0,
+  "first": "crumb",
+  "log": [
+    {
+      "label": "start",
+      "seconds": 0,
+      "gold": 60,
+      "sparkles": 6,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          false
+        ]
+      ],
+      "goal": "birth",
+      "memory": 0
+    },
+    {
+      "label": "free birth",
+      "seconds": 2.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          false
+        ],
+        [
+          2,
+          "crumb",
+          1,
+          false
+        ]
+      ],
+      "goal": "merge",
+      "memory": 0
+    },
+    {
+      "label": "first growth",
+      "seconds": 3.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          2,
+          false
+        ]
+      ],
+      "goal": "story",
+      "memory": 1
+    },
+    {
+      "label": "first story",
+      "seconds": 3.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          2,
+          false
+        ]
+      ],
+      "goal": "rug",
+      "memory": 1
+    },
+    {
+      "label": "ring",
+      "seconds": 3.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          2,
+          false
+        ]
+      ],
+      "goal": "adventure",
+      "memory": 1
+    },
+    {
+      "label": "first return (first discovery branch)",
+      "seconds": 23.9,
+      "gold": 65,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          2,
+          false
+        ]
+      ],
+      "goal": "room",
+      "memory": 2
+    },
+    {
+      "label": "600s engine model",
+      "seconds": 600,
+      "gold": 123,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          2,
+          false
+        ]
+      ],
+      "goal": "room",
+      "memory": 2
+    }
+  ],
+  "upgrade2": {
+    "gold": 240,
+    "sparkles": 80
+  },
+  "upgrade3": {
+    "gold": 660,
+    "sparkles": 220
+  },
+  "memory": {
+    "pieces": 2,
+    "read": 0,
+    "next": 0,
+    "canRead": true,
+    "complete": false
+  }
+}
+SCENARIO {
+  "i": 1,
+  "first": "soot",
+  "log": [
+    {
+      "label": "start",
+      "seconds": 0,
+      "gold": 60,
+      "sparkles": 6,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          false
+        ]
+      ],
+      "goal": "birth",
+      "memory": 0
+    },
+    {
+      "label": "free birth",
+      "seconds": 2.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          false
+        ],
+        [
+          2,
+          "soot",
+          1,
+          false
+        ]
+      ],
+      "goal": "duplicate",
+      "memory": 0
+    },
+    {
+      "label": "store Sola manually",
+      "seconds": 2.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "soot",
+          1,
+          false
+        ]
+      ],
+      "goal": "duplicate",
+      "memory": 0
+    },
+    {
+      "label": "first growth",
+      "seconds": 5.3,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "soot",
+          2,
+          false
+        ]
+      ],
+      "goal": "story",
+      "memory": 1
+    },
+    {
+      "label": "first story",
+      "seconds": 5.3,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "soot",
+          2,
+          false
+        ]
+      ],
+      "goal": "rug",
+      "memory": 1
+    },
+    {
+      "label": "ring",
+      "seconds": 5.3,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "soot",
+          2,
+          false
+        ]
+      ],
+      "goal": "adventure",
+      "memory": 1
+    },
+    {
+      "label": "first return (first discovery branch)",
+      "seconds": 25.3,
+      "gold": 65,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "soot",
+          2,
+          false
+        ]
+      ],
+      "goal": "room",
+      "memory": 2
+    },
+    {
+      "label": "600s engine model",
+      "seconds": 600,
+      "gold": 99,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "soot",
+          2,
+          false
+        ]
+      ],
+      "goal": "room",
+      "memory": 2
+    }
+  ],
+  "upgrade2": {
+    "gold": 240,
+    "sparkles": 80
+  },
+  "upgrade3": {
+    "gold": 660,
+    "sparkles": 220
+  },
+  "memory": {
+    "pieces": 2,
+    "read": 0,
+    "next": 0,
+    "canRead": true,
+    "complete": false
+  }
+}
+SCENARIO {
+  "i": 5,
+  "first": "star",
+  "log": [
+    {
+      "label": "start",
+      "seconds": 0,
+      "gold": 60,
+      "sparkles": 6,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          false
+        ]
+      ],
+      "goal": "birth",
+      "memory": 0
+    },
+    {
+      "label": "free birth",
+      "seconds": 2.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          false
+        ],
+        [
+          2,
+          "star",
+          1,
+          false
+        ]
+      ],
+      "goal": "duplicate",
+      "memory": 0
+    },
+    {
+      "label": "store Sola manually",
+      "seconds": 2.9,
+      "gold": 60,
+      "sparkles": 7,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "star",
+          1,
+          false
+        ]
+      ],
+      "goal": "duplicate",
+      "memory": 0
+    },
+    {
+      "label": "buy material",
+      "cost": 9,
+      "taps": 2
+    },
+    {
+      "label": "first growth",
+      "seconds": 7.5,
+      "gold": 60,
+      "sparkles": 0,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "star",
+          2,
+          false
+        ]
+      ],
+      "goal": "story",
+      "memory": 1
+    },
+    {
+      "label": "first story",
+      "seconds": 7.5,
+      "gold": 60,
+      "sparkles": 0,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "star",
+          2,
+          false
+        ]
+      ],
+      "goal": "rug",
+      "memory": 1
+    },
+    {
+      "label": "ring",
+      "seconds": 7.5,
+      "gold": 60,
+      "sparkles": 0,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "star",
+          2,
+          false
+        ]
+      ],
+      "goal": "adventure",
+      "memory": 1
+    },
+    {
+      "label": "first return (first discovery branch)",
+      "seconds": 27.5,
+      "gold": 65,
+      "sparkles": 0,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "star",
+          2,
+          false
+        ]
+      ],
+      "goal": "room",
+      "memory": 2
+    },
+    {
+      "label": "600s engine model",
+      "seconds": 600,
+      "gold": 101,
+      "sparkles": 0,
+      "galaxy": 1,
+      "stars": [
+        [
+          1,
+          "crumb",
+          1,
+          true
+        ],
+        [
+          2,
+          "star",
+          2,
+          false
+        ]
+      ],
+      "goal": "room",
+      "memory": 2
+    }
+  ],
+  "upgrade2": {
+    "gold": 240,
+    "sparkles": 80
+  },
+  "upgrade3": {
+    "gold": 660,
+    "sparkles": 220
+  },
+  "memory": {
+    "pieces": 2,
+    "read": 0,
+    "next": 0,
+    "canRead": true,
+    "complete": false
+  }
+}
