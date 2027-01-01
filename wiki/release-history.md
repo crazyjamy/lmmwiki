@@ -8,20 +8,28 @@
 
 공개 게임이 언제 어떻게 바뀌었는지 찾는 목록이다. 번호를 누르면 커밋, 빌드, 검사 결과가 있는 상세 기록으로 간다.
 
-- 기준 날짜: 2026-12-31 · 공개 145
-- 최종 수정일: 2026-12-31
+- 기준 날짜: 2027-01-01 · 공개 146
+- 최종 수정일: 2027-01-01
 - 출처: 번호, 날짜, 커밋은 게임 저장소 `main`의 `web/VERSION.json` 변경 기록과 대조했다. 바뀐 것은 상세 기록과 커밋 제목을 줄여 적었다.
 
 | 찾는 것 | 이동 |
 | --- | --- |
 | 지금 공개된 판 | [현행 기준](save-release.md#current-preview) |
-| 공개 번호로 찾기 | [12월 21일부터](#rel-late) · [12월 18~20일](#rel-mid) · [12월 12~17일](#rel-early) |
+| 공개 번호로 찾기 | [2027년 1월](#rel-jan27) · [12월 21일부터](#rel-late) · [12월 18~20일](#rel-mid) · [12월 12~17일](#rel-early) |
 | 공개 번호를 쓰기 전 | [12월 초 이전](#rel-before) |
-| 커밋, 빌드, 검사 결과 | [12월 배포 기록](release-history-2026-12.md) · [11월 배포 기록](release-history-2026-11.md) |
+| 커밋, 빌드, 검사 결과 | [2027년 1월 배포 기록](release-history-2027-01.md) · [12월 배포 기록](release-history-2026-12.md) · [11월 배포 기록](release-history-2026-11.md) |
 | 배포한 뒤 기록하기 | [적는 방법](#rel-write) |
 | 공개해도 되는지 판단하기 | [테스트와 공개 절차](save-release.md#development-workflow) |
 
 아래는 웹 게임의 배포다. iOS 앱은 웹 배포와 따로 설치한다. 테스트판에만 있는 변경은 넣지 않는다.
+
+<a id="rel-jan27"></a>
+
+## 2027년 1월
+
+| 공개 | 바뀐 것 | 배포 |
+| --- | --- | --- |
+| [146](release-history-2027-01.md#public146) | 테마 장식 수령과 목표 정렬, 탐험 귀환 버튼, 별 대사 서체 | 01-01 · [adbcdf1](https://github.com/crazyjamy/dustgame/commit/adbcdf106dd1e1140bcdbf92cec6ece138ac5ad9) |
 
 <a id="rel-late"></a>
 

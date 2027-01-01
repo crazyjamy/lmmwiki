@@ -10,7 +10,7 @@
 [전체 목차](index.md)에 있던 날짜별 소식과 이전 기획 시안 목록이다. 새 소식은 전체 목차에서, 자세한 작업 내용은 [변경 기록](log.md)에서 본다. 제목을 누르면 본문이 열린다. 문구와 상태 표기는 기록 당시 그대로다.
 
 - 기준 날짜: 항목별 표기
-- 최종 수정일: 2026-12-31
+- 최종 수정일: 2027-01-01
 - 출처: 각 항목의 근거 링크. 2026-12-25에 [전체 목차](index.md)에서 본문을 바꾸지 않고 옮겼다.
 
 <a id="recent-updates"></a>
@@ -18,6 +18,10 @@
 ## 날짜별 소식
 
 ### 12월 31일
+
+- 2026-12-31 · [dev에서 첫 성장 안내와 탭·필터·성장 배지](sources-2026-12-21.md#fit31)를 재검증했다.
+- 2026-12-31 · [E 신규 저장](game-design-roadmap.md#tempo-e-results)에서 첫 10분 3건과 장기 모델 540시점을 확인했다.
+- 2026-12-31 · [플레이 검사](sources-2026-12-21.md#play1231)에서 첫 성장 안내, 탭과 필터 크기, 성장 완료 배지를 확인했다.
 
 - 2026-12-31 · [공개 140](release-history-2026-12.md#public140)에서 귀환 보상을 먼저 보여 주고, 제작과 첫 수령에 쿠폰을 적용했다.
 
@@ -434,11 +438,11 @@
 
 2026-12-23 · [세 요정의 호흡과 시선](design/fairies-motion-history.md#guide-idle) · [대기 동작 재생](../docs/design-examples/guide-idle/index.html)
 
-- 2026-12-23 · [나리 3단계 성장 추천](nari-missions-history.md#nari-phase3) · [강화와 지정 목표 유지 확인](log.md#nari-phase3) · 테스트판
+- 2026-12-23 · [나리 3단계 성장 추천](nari-missions-history.md#nari-phase3) · [강화와 지정 목표 유지 확인](log-2026-12-21.md#nari-phase3) · 테스트판
 
 2026-12-23 · [루미 탐험 복귀 환영 · 테스트판](design/fairies-art-history.md#lumi-return) · [검증 기록](sources-2026-12-21.md#lumi-return)
 
-- 2026-12-23 · [나리 2단계](nari-missions-history.md#nari-phase2) · [QA-031과 첫 귀환 검증](log.md#nari-phase2) · 테스트판
+- 2026-12-23 · [나리 2단계](nari-missions-history.md#nari-phase2) · [QA-031과 첫 귀환 검증](log-2026-12-21.md#nari-phase2) · 테스트판
 
 2026-12-23 · [공개 76 · 선택 창이 가리는 별 옮기기](release-history-2026-12.md#public76) · [QA-028 확인](sources-2026-12-21.md#public76)
 
@@ -456,11 +460,11 @@
 
 2026-12-23 · [세 요정의 눈매와 볼터치](design/fairies-art-history.md#guide-gestures) · [표정과 손짓 비교](../docs/design-examples/guide-gestures/index.html?v=faces-1)
 
-2026-12-23 · [나리 본문 스크롤과 진행도](design/screens-history.md#qa030) · [테스트 기록](log.md#qa030)
+2026-12-23 · [나리 본문 스크롤과 진행도](design/screens-history.md#qa030) · [테스트 기록](log-2026-12-21.md#qa030)
 
 2026-12-23 · [루미와 나리의 손짓과 몸짓 8종](design/fairies-art-history.md#guide-gestures) · [모아와 함께 재생](../docs/design-examples/guide-gestures/index.html)
 
-2026-12-23 · [나리의 다음 행동 안내](nari-missions-history.md#nari-next) · [테스트 결과](log.md#nari-next)
+2026-12-23 · [나리의 다음 행동 안내](nari-missions-history.md#nari-next) · [테스트 결과](log-2026-12-21.md#nari-next)
 
 2026-12-23 · [모아의 머리카락에서 피어나는 빛방울](design/fairies-art-history.md#moa-gestures) · [동작 재생](../docs/design-examples/moa-gestures/index.html?v=drift-1)
 
@@ -526,11 +530,11 @@
 
 2026-12-23 · [3-39 별 위 수령 버튼과 교감 후 복귀](design/bond-history.md#pickup339) · [QA-028 비교 화면](sources-2026-12-21.md#qa028)
 
-2026-12-23 · [별과 골드·반짝이 수령 위치](log.md#qa028)
+2026-12-23 · [별과 골드·반짝이 수령 위치](log-2026-12-21.md#qa028)
 
 2026-12-23 · [교감 공개 전 점검과 보류 사유](design/bond-history.md#star-review338)
 
-2026-12-23 · [QA 번호 발급과 QA-027 검증 대기](log.md#qa027) · [진행 목록](qa.md#issues)
+2026-12-23 · [QA 번호 발급과 QA-027 검증 대기](log-2026-12-21.md#qa027) · [진행 목록](qa.md#issues)
 
 2026-12-23 · [iPhone에서 별 50마리와 30분 연속 교감](design/bond-history.md#star-soak337)
 
@@ -538,7 +542,7 @@
 
 2026-12-23 · [별 50종의 성장](design/bond-history.md#star-growth-live) · [교감 테스트판 화면](design/bond-history.md#star-preview-live) · [별 수와 효과에 따른 성능 비교](design/bond-history.md#star-perf337)
 
-2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens-history.md#qa026) · [검증과 다음 작업](log.md#qa026)
+2026-12-22 · [QA-026](qa.md#issues) · [모바일 별 선택 버튼과 교감 말풍선 기준](design/screens-history.md#qa026) · [검증과 다음 작업](log-2026-12-21.md#qa026)
 
 2026-12-23 · [공개 73](release-history-2026-12.md#public73) · [은하계 성장과 이야기](design/galaxy-growth-ux.md)
 
