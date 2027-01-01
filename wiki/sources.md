@@ -112,6 +112,8 @@
 
 ## 기간별 검증 기록
 
+- [dev 수집 목표에서 별 탄생까지](sources-2027-01-01.md#goalBirth01)
+
 - [게임성 연구 종합과 11-1 인계](sources-2026-12-21.md#stellar-handoff-11) · [다음 작업](stellar-life-backlog-history.md#resume-11-1)
 - [첫 기획 승인 검토안과 A·B 비교](sources-2026-12-21.md#stellar-approval) · [체험 인계](stellar-life-backlog-history.md#resume-review-play)
 - [차기 기획 10-3 성능과 회귀 계획](sources-2026-12-21.md#stellar-10-3) · [기획 승인 검토 인계](stellar-life-backlog-history.md#resume-approval)
